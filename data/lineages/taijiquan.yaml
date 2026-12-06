@@ -517,6 +517,11 @@ sources:
     published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 27 May 2016"
     foundAt: "https://chinesemartialstudies.com/2016/05/27/lives-of-chinese-martial-artists-17-chu-minyi-physician-politician-and-taijiquan-addict/"
     changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: Chu Minyi born 1884 (Wuxing, Zhejiang); Wu Jianquan agreed to teach him in Shanghai; he then studied with Xu Zhiyi, a disciple of Wu Jianquan, until about 1929; executed for treason in 1946."
+  - id: "plum-chu-guiting"
+    title: "Chu GuiTing: fighter and teacher"
+    published: "KaiMen, the Plum Publications blog (plumpub.com/kaimen), 5 June 2011"
+    foundAt: "https://www.plumpub.com/kaimen/2011/chu-gui-ting/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Chu Guiting (褚桂亭) born 26 July 1892 in Renqiu County, Hebei; died 16 February 1977; disciple of Yang Chengfu from age 28; studied Wudang sword under Li Jinglin from 1926."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1016,3 +1021,4 @@ links:
   - {teacher: "wu-jianquan", student: "chu-minyi", kind: "student", source: "kft-chu-minyi"}
   - {teacher: "wu-jianquan", student: "xu-zhiyi", kind: "disciple", source: "kft-chu-minyi"}
   - {teacher: "xu-zhiyi", student: "chu-minyi", kind: "student", source: "kft-chu-minyi"}
+  - {teacher: "li-jinglin", student: "chu-guiting", kind: "other-art", source: "plum-chu-guiting", note: "Wudang sword (Wudang jian), from 1926."}

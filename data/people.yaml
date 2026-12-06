@@ -410,7 +410,7 @@ people:
   - {id: "choy-hok-peng", name: "Choy Hok Peng"}
   - {id: "choy-kam-man", name: "Choy Kam Man"}
   - {id: "chu-fook-to", name: "Chu Fook-To"}
-  - {id: "chu-guiting", name: "Chu Guiting"}
+  - {id: "chu-guiting", name: "Chu Guiting", born: 1892, died: 1977, yearsSource: "taijiquan/plum-chu-guiting"}
   - {id: "chu-king-hung", name: "Chu King Hung", alsoKnownAs: ["朱景雄"]}
   - {id: "chu-minyi", name: "Chu Minyi", born: 1884, died: 1946, yearsSource: "taijiquan/kft-chu-minyi"}
   - {id: "chu-shong-tin", name: "Chu Shong-tin"}
@@ -529,6 +529,7 @@ people:
   - {id: "fu-zhongwen", name: "Fu Zhongwen"}
   - {id: "fung-siu-ching", name: "Fung Siu-ching"}
   - {id: "gao-baodong", name: "Gao Baodong"}
+  - {id: "gao-jian", name: "Gao Jian"}
   - {id: "gao-jiangheng", name: "Gao Jiangheng"}
   - {id: "gao-junkui", name: "Gao Junkui", alsoKnownAs: [Gao Zhikai]}
   - {id: "gao-tieniao", name: "Gao Tieniao"}
@@ -1069,7 +1070,7 @@ people:
   - {id: "ma-erniu", name: "Ma Erniu"}
   - {id: "ma-fengtu", name: "Ma Fengtu", alsoKnownAs: ["馬鳳圖", "Ma Feng Tu"]}
   - {id: "ma-gui", name: "Ma Gui", alsoKnownAs: ["馬貴"]}
-  - {id: "ma-hanqing", name: "Ma Hanqing", alsoKnownAs: ["Ma Han Qin", "Ma Han Qing"]}
+  - {id: "ma-hanqing", name: "Ma Hanqing", alsoKnownAs: ["Ma Han Qin", "Ma Han Qing"], born: 1920, died: 1997, yearsSource: "praying-mantis/plum-ma-hanqing"}
   - {id: "ma-hong", name: "Ma Hong", died: 2013, yearsSource: "taijiquan/rsf-ma-hong"}
   - {id: "ma-jiangbao", name: "Ma Jiangbao", alsoKnownAs: ["马江豹", "Ma Jiang Bao"], born: 1941, died: 2016, yearsSource: "taijiquan/rsf-ma-jiangbao"}
   - {id: "ma-jinbiao", name: "Ma Jinbiao", alsoKnownAs: ["马金镖"]}
@@ -1171,7 +1172,7 @@ people:
   - {id: "robert-chuckow", name: "Robert Chuckow"}
   - {id: "robert-coons", name: "Robert Coons"}
   - {id: "robert-lee", name: "Robert Lee"}
-  - {id: "robert-smith", name: "Robert Smith"}
+  - {id: "robert-smith", name: "Robert Smith", died: 2011, yearsSource: "baguazhang/plum-robert-smith"}
   - {id: "rock-ng", name: "Rock Ng", alsoKnownAs: ["Rock Kwok Tai Ng", "Wu Gaotai"], died: 2019, yearsSource: "taijiquan/rsf-rock-ng"}
   - {id: "rose-li", name: "Rose Li"}
   - {id: "sa-mingqi", name: "Sa Mingqi"}
@@ -1300,7 +1301,7 @@ people:
   - {id: "unnamed-old-monk", name: "An old monk (unnamed, per Yin Yuzhang 1932)"}
   - {id: "victor-chao", name: "Victor Chao"}
   - {id: "victor-kan", name: "Victor Kan"}
-  - {id: "vince-black", name: "Vince Black"}
+  - {id: "vince-black", name: "Vince Black", died: 2019, yearsSource: "baguazhang/plum-two-passings"}
   - {id: "vince-brown", name: "Vince Brown"}
   - {id: "wai-lunchoi", name: "Wai Lunchoi"}
   - {id: "wan-chun", name: "Wan Chun"}
