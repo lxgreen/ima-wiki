@@ -236,6 +236,7 @@ people:
   - {id: "cai-zhongshu", name: "Cai Zhongshu", alsoKnownAs: ["蔡忠叔"]}
   - {id: "cao-dean", name: "Cao Dean", alsoKnownAs: ["Cho Dak-on"]}
   - {id: "cao-jiwu", name: "Cao Jiwu"}
+  - {id: "cao-lianfang", name: "Cao Lianfang"}
   - {id: "cao-zhiqing", name: "Cao Zhiqing"}
   - {id: "cao-zhongsheng", name: "Cao Zhongsheng"}
   - {id: "cao-zuohou", name: "Cao Zuohou"}
@@ -270,6 +271,7 @@ people:
   - {id: "chan-yiu-min", name: "Chan Yiu-min", alsoKnownAs: ["陳汝棉"]}
   - {id: "chan-yuen-wu", name: "Chan Yuen-wu", alsoKnownAs: ["陳遠護"]}
   - {id: "chang-tung-sheng", name: "Chang Tung Sheng"}
+  - {id: "chang-yiu-chun", name: "Chang Yiu-Chun"}
   - {id: "chao-piaosheng", name: "Chao Piaosheng"}
   - {id: "che-caizao", name: "Che Caizao"}
   - {id: "che-xiangqian", name: "Che Xiangqian"}
@@ -464,6 +466,7 @@ people:
   - {id: "donald-mak", name: "Donald Mak"}
   - {id: "dong-huling", name: "Tung Huling", alsoKnownAs: ["董虎嶺", "Dong Huling"]}
   - {id: "dong-menglin", name: "Dong Menglin"}
+  - {id: "dong-runfang", name: "Dong Runfang"}
   - {id: "dong-xiusheng", name: "Dong Xiusheng"}
   - {id: "dong-yingjie", name: "Dong Yingjie", alsoKnownAs: ["董英傑"], born: 1897, died: 1961, yearsSource: "taijiquan/tl-dong-yingjie"}
   - {id: "dong-zengchen", name: "Dong Zengchen", alsoKnownAs: ["董增晨"]}
@@ -555,6 +558,7 @@ people:
   - {id: "gu-dandong", name: "Gu Dandong", alsoKnownAs: ["顾丹东"]}
   - {id: "gu-fengming", name: "Gu Fengming"}
   - {id: "gu-jian", name: "Gu Jian", alsoKnownAs: ["顾坚"]}
+  - {id: "gu-lisheng", name: "Gu Lisheng"}
   - {id: "gu-liuxin", name: "Gu Liuxin"}
   - {id: "gu-meisheng", name: "Gu Meisheng"}
   - {id: "guan-xuezhi", name: "Guan Xuezhi", alsoKnownAs: ["关学智"]}
@@ -910,6 +914,7 @@ people:
       - {text: "Master of Bajiquan, known by the nickname \"God Spear Li\".", sources: [wp-li-shuwen]}
       - {text: "Trained under Huang Sihai and Zhang Jingxing.", sources: [wp-li-shuwen]}
       - {text: "His students included Huo Diange, Zhang Xiangwu, Liu Yunqiao and Li Etang.", sources: [wp-li-shuwen]}
+  - {id: "li-shouqian", name: "Li Shouqian"}
   - {id: "li-sun", name: "Li Sun", alsoKnownAs: ["李隼"]}
   - {id: "li-taihe", name: "Li Taihe"}
   - {id: "li-tailiang", name: "Li Tailiang"}
@@ -1001,6 +1006,7 @@ people:
   - {id: "liu-xiaoling", name: "Liu Xiaoling"}
   - {id: "liu-xiheng", name: "Liu Xiheng"}
   - {id: "liu-ximao", name: "Liu Ximao"}
+  - {id: "liu-xizhe", name: "Liu Xizhe"}
   - {id: "liu-yingzhou", name: "Liu Yingzhou", alsoKnownAs: ["劉瀛洲"]}
   - {id: "liu-yinshan", name: "Liu Yinshan", alsoKnownAs: ["劉銀山"]}
   - {id: "liu-yuchun", name: "Liu Yuchun", alsoKnownAs: ["刘玉春"]}
@@ -1062,6 +1068,7 @@ people:
   - {id: "ma-mengle", name: "Ma Mengle", alsoKnownAs: ["Ma Mengluo"]}
   - {id: "ma-mingda", name: "Ma Mingda", alsoKnownAs: ["馬明達"]}
   - {id: "ma-qinglong", name: "Ma Qinglong", alsoKnownAs: ["馬青龍", "Ma Qing Long", "Master Ma"]}
+  - {id: "ma-runzhi", name: "Ma Runzhi"}
   - {id: "ma-sanyuan", name: "Ma Sanyuan"}
   - {id: "ma-shengli", name: "Ma Shengli", alsoKnownAs: ["马胜利"]}
   - {id: "ma-weiqi", name: "Ma Weiqi", alsoKnownAs: ["馬維棋"]}
@@ -1090,6 +1097,7 @@ people:
   - {id: "me-meihu", name: "Me Meihu", alsoKnownAs: ["Ma Meihu"]}
   - {id: "meng-hongfu", name: "Meng Hongfu", alsoKnownAs: ["מנג הונג פו"]}
   - {id: "meng-yan", name: "Meng Yan", alsoKnownAs: ["孟岩"]}
+  - {id: "miao-lian", name: "Miao Lian"}
   - {id: "michael-warren", name: "Michael Warren"}
   - {id: "mike-calandra", name: "Mike Calandra"}
   - {id: "mike-patterson", name: "Mike Patterson"}
@@ -1439,6 +1447,7 @@ people:
   - {id: "xin-jianhou", name: "Xin Jianhou", alsoKnownAs: ["辛健侯"]}
   - {id: "xin-sheng", name: "Xin Sheng", alsoKnownAs: ["辛生"]}
   - {id: "xing-xihuai", name: "Xing Xihuai", alsoKnownAs: ["邢喜怀"]}
+  - {id: "xiong-yanghe", name: "Xiong Yanghe"}
   - {id: "xiu-kunshan", name: "Xiu Kunshan"}
   - {id: "xu-baomei", name: "Xu Baomei"}
   - {id: "xu-fanzeng", name: "Xu Fanzeng", alsoKnownAs: ["שו פאן זנג"]}
@@ -1496,7 +1505,7 @@ people:
   - {id: "yang-shaohou", name: "Yang Shaohou", alsoKnownAs: ["楊少侯"]}
   - {id: "yang-shen", name: "Yang Shen", alsoKnownAs: ["杨沈"]}
   - {id: "yang-shouzhong", name: "Yang Shouzhong"}
-  - {id: "yang-wabu", name: "Yang WaBu", died: 2005, yearsSource: "taijiquan/cdk-deep"}
+  - {id: "yang-wabu", name: "Yang WaBu", alsoKnownAs: ["Young Wabu", "Wabu Young"], died: 2005, yearsSource: "taijiquan/cdk-deep"}
   - {id: "yang-weixin", name: "Yang Weixin"}
   - {id: "yang-yantao", name: "Yang Yantao"}
   - {id: "yang-yongyu", name: "Yang Yongyu"}
@@ -1538,6 +1547,7 @@ people:
   - {id: "yip-ho-sing", name: "Yip Ho-sing"}
   - {id: "yiu-choi", name: "Yiu Choi", alsoKnownAs: ["姚才"], born: 1890, died: 1956, yearsSource: "wing-chun/s2"}
   - {id: "yo-chiok-sam", name: "Yo Chiok Sam"}
+  - {id: "you-zhixue", name: "You Zhixue"}
   - {id: "yu-chiok-sam", name: "Yu Chiok Sam", alsoKnownAs: ["尤祝三", "尤凤标 (Weng's reference list)"]}
   - {id: "yu-dayou", name: "Yu Dayou"}
   - {id: "yu-guanpu", name: "Yu Guanpu", alsoKnownAs: ["Henry Poo Yee"]}
