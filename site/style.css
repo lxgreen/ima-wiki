@@ -1,6 +1,6 @@
 /*
- * Gong's look: ink on rice paper, few words, no boxes, one red accent. Yang (paper) is the default,
- * Yin (ink) is picked with the taijitu in the header and remembered. Fonts are Gong's trimmed web
+ * Ink on rice paper, few words, no boxes, one red accent. Yang (paper) is the default,
+ * Yin (ink) is picked with the taijitu in the header and remembered. Fonts are trimmed web
  * fonts (SIL OFL); Chinese characters outside the trimmed set fall back to the system's fonts.
  */
 @font-face { font-family: "Yuji"; src: url("fonts/YujiSyuku_400Regular.woff2") format("woff2"); font-display: swap; }

@@ -14,9 +14,8 @@ lineages (who taught whom), the curricula (what each art teaches), and the class
 
 ## Where the data came from
 
-The first records were seeded on 6 December 2026 from the lineage research and curriculum outlines
-gathered for Gong, a practice app for the internal arts. Gong uses the wiki's data under the same
-open licences as everyone else and has no special rights to it. The Xing Yi and Xin Yi lineage is
+The first records were seeded on 6 December 2026 from earlier sourced research on lineages and
+curriculum outlines. The Xing Yi and Xin Yi lineage is
 read from the chart by Nitzan Oren and Jonathan Bluestein and stays under CC BY-SA 4.0 with their
 credit.
 
