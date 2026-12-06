@@ -17,6 +17,9 @@ cpSync(join(ROOT, "site/assets"), join(OUT, "assets"), { recursive: true });
 cpSync(join(ROOT, "site/style.css"), join(OUT, "assets/style.css"));
 cpSync(join(ROOT, "site/app.js"), join(OUT, "assets/app.js"));
 const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="yin")document.documentElement.dataset.theme="yin"}catch(e){}`;
+const ver = (f) => createHash("sha256").update(readFileSync(join(ROOT, f))).digest("hex").slice(0, 10);
+const CSS_V = ver("site/style.css");
+const JS_V = ver("site/app.js");
 const themeHash = createHash("sha256").update(THEME_SCRIPT).digest("base64");
 writeFileSync(join(OUT, "_headers"), readFileSync(join(ROOT, "site/_headers"), "utf8").replace("sha256-INLINE", `sha256-${themeHash}`));
 
@@ -89,7 +92,7 @@ function page(path, { title, body, editFile, description }) {
 <title>${esc(title)} · Neijia Wiki</title>
 ${description ? `<meta name="description" content="${esc(description)}">` : ""}
 <script>${THEME_SCRIPT}</script>
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -114,7 +117,7 @@ ${body}
   <p>${edit}<a href="${REPO}/issues/new">Report a problem</a> · <a href="/contribute/">Contribute</a> · <a href="/license/">Licence</a></p>
   <p class="sub">Data CC0, articles CC BY-SA 4.0, except where a page says otherwise. Every claim names its source; lineage claims are the source's, not the wiki's.</p>
 </footer>
-<script src="/assets/app.js" defer></script>
+<script src="/assets/app.js?v=${JS_V}" defer></script>
 </body>
 </html>`;
   const dir = join(OUT, path);
