@@ -358,6 +358,17 @@ sources:
     foundAt: "http://internalarts.weebly.com/3/post/2009/06/39.html"
     changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Blog post of 16 June 2009, a translation; the page does not name the original. Its Hebrew spelling would also read Li Shuzhou; taken here as the chart's Li Xuzhou, who has the same teacher and students."
 
+  - id: "cdk-yiquan-ebook"
+    title: "Free Yiquan eBook"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 13 February 2008"
+    foundAt: "https://cookdingskitchen.blogspot.com/2008/02/free-yiquan-ebook.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site."
+  - id: "cdk-martial-acupuncturist"
+    title: "A Martial Acupuncturist's Perspective"
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 23 June 2014, guest post"
+    foundAt: "https://cookdingskitchen.blogspot.com/2014/06/a-martial-acupuncturists-perspective.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. The author on people he met in his teacher's house."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -871,6 +882,8 @@ people:
   - {id: "yang-yuebo", note: "Name romanised from the Hebrew of iaw-li-xuzhou (יאנג יואה בו); not checked against Chinese. Dead by 2009 [iaw-li-xuzhou]."}
   - {id: "zhang-kefa", note: "Name romanised from the Hebrew of iaw-li-xuzhou (ג'אנג קי פה); not checked against Chinese. Living in 2009 [iaw-li-xuzhou]; name and links only."}
 
+  - {id: "jp-lau"}
+  - {id: "yang-shaogen"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1454,3 +1467,5 @@ links:
   - {teacher: "li-xuzhou", student: "zhang-changtai", kind: "student", source: "iaw-li-xuzhou"}
   - {teacher: "li-xuzhou", student: "yang-yuebo", kind: "student", source: "iaw-li-xuzhou"}
   - {teacher: "li-xuzhou", student: "zhang-kefa", kind: "student", source: "iaw-li-xuzhou"}
+  - {teacher: "yao-chengrong", student: "jp-lau", kind: "student", source: "cdk-yiquan-ebook", note: "Author of a free Yiquan eBook (J.P. Lau's YiQuan Research)."}
+  - {teacher: "wang-xiangzhai", student: "yang-shaogen", kind: "student", source: "cdk-martial-acupuncturist", note: "\"The late Yang Shaogen, a student of Wang Xiangzhai\"."}

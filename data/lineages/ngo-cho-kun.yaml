@@ -36,6 +36,12 @@ sources:
     foundAt: "http://cookdingskitchen.blogspot.com/2021/01/chinese-internal-martial-arts-master-bp.html"
     changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site."
 
+  - id: "cdk-ngo-cho-kun-bible"
+    title: "The Bible of Ngo Cho Kun Kung Fu"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 7 January 2017"
+    foundAt: "https://cookdingskitchen.blogspot.com/2017/01/the-bible-of-ngo-cho-kun-kung-fu.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. Yo Chiok Sam wrote the 1917 book known as the Bible of Ngo Cho Kun."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -72,6 +78,7 @@ people:
   - {id: "chen-jingming", note: "Called a famed master of Wu Zu Quan (Five Ancestors Boxing 五祖拳) [cdk-bp-chan]."}
   - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
 
+  - {id: "yo-chiok-sam"}
 links:
   - {teacher: "fengyang-po", student: "chua-giok-beng", kind: "student", source: "s11"}
   - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11"}
@@ -90,3 +97,4 @@ links:
   - {teacher: "lu-wanding", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Nephew. The research file states the family tie and that he founded the Surakarta line; teaching is implied, not stated."}
   - {teacher: "shen-yangde", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Adopted son. Teaching is implied by the branch account, not stated."}
   - {teacher: "chen-jingming", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Five Ancestors Boxing."}
+  - {teacher: "chua-giok-beng", student: "yo-chiok-sam", kind: "disciple", source: "cdk-ngo-cho-kun-bible", note: "Author of the first known book on the art (1917)."}
