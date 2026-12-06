@@ -19,6 +19,13 @@ curriculum outlines. The Xing Yi and Xin Yi lineage is
 read from the chart by Nitzan Oren and Jonathan Bluestein and stays under CC BY-SA 4.0 with their
 credit.
 
+## Reuse the data
+
+All the records are in one file, [/data/v1.json](/data/v1.json): people, lineages, curricula and
+classic texts, rebuilt on every change. Its `version` changes exactly when the data changes, and
+each lineage states its licence. The same records are YAML files in the
+[repository](https://github.com/lxgreen/ima-wiki/tree/main/data).
+
 ## Help
 
 Corrections with sources are welcome: see [Contribute](/contribute/).

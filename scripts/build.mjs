@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { marked } from "marked";
 import { loadData, ROOT, splitItem } from "./data.mjs";
+import { writeBundle, BUNDLE_PATH } from "./bundle.mjs";
 
 const REPO = "https://github.com/lxgreen/ima-wiki";
 const OUT = join(ROOT, "dist");
@@ -421,5 +422,6 @@ writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\
 writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(join(OUT, "search.json"), JSON.stringify(search));
 writeFileSync(join(OUT, "stats.json"), JSON.stringify({ pages: pageCount, people: d.people.length, links, lineages: lineages.length, curricula: d.curricula.length }, null, 2));
-console.log(`Built ${pageCount} pages into dist/.`);
+const bundle = writeBundle(d, OUT, SITE);
+console.log(`Built ${pageCount} pages into dist/, and ${BUNDLE_PATH} (data version ${bundle.version}).`);
 if (!existsSync(join(OUT, "index.html"))) process.exit(1);
