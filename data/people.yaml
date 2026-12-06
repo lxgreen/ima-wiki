@@ -222,6 +222,7 @@ people:
   - {id: "bodhidharma", name: "Bodhidharma"}
   - {id: "bow-sim-mark", name: "Bow Sim Mark", alsoKnownAs: ["麥寶嬋", "Mark Bow Sim"]}
   - {id: "bp-chan", name: "B.P. Chan"}
+  - {id: "brandan-lai", name: "Brandan Lai"}
   - {id: "brian-r-hall", name: "Brian R. Hall"}
   - {id: "bruce-frantzis", name: "Bruce Frantzis"}
   - {id: "bruce-lee", name: "Bruce Lee", died: 1973, yearsSource: "wing-chun/kfm-bruce-lee"}
@@ -278,6 +279,7 @@ people:
   - {id: "chang-tung-sheng", name: "Chang Tung Sheng"}
   - {id: "chang-yiu-chun", name: "Chang Yiu-Chun"}
   - {id: "chao-piaosheng", name: "Chao Piaosheng"}
+  - {id: "chau-wing-tak", name: "Chau Wing Tak", died: 2009, yearsSource: "hung-gar/kfm-chau-wing-tak"}
   - {id: "che-caizao", name: "Che Caizao"}
   - {id: "che-runtian", name: "Che Runtian"}
   - {id: "che-xiangqian", name: "Che Xiangqian"}
@@ -398,9 +400,11 @@ people:
       - {text: "Chinese martial artist born in Huizhou, Guangdong, regarded as the modern founder of the southern Chinese Pak Mei (Bak Mei) system.", sources: [wp-cheung-lai-chuen]}
       - {text: "Systematised the style in the early 20th century and helped establish much of the curriculum Pak Mei schools use today.", sources: [wp-cheung-lai-chuen]}
       - {text: "Died in 1964.", sources: [wp-cheung-lai-chuen]}
+  - {id: "cheung-bo", name: "Cheung Bo"}
   - {id: "cheung-ng", name: "Cheung Ng", alsoKnownAs: ["張五", "Tan Sau Ng (攤手五)", "Jeung Ngh"]}
   - {id: "cheung-ping-lam", name: "Cheung Ping Lam", alsoKnownAs: ["張炳林"]}
   - {id: "cheung-yiu-chung", name: "Cheung Yiu Chung"}
+  - {id: "chi-shoujin", name: "Chi Shoujin"}
   - {id: "chin-king-woon", name: "Chin King Woon"}
   - {id: "chin-lik-keong", name: "Chin Lik Keong"}
   - {id: "ching-cho", name: "Ching Cho", alsoKnownAs: ["青草和尚"]}
@@ -415,6 +419,7 @@ people:
   - {id: "choi-dit-ngau", name: "Choi Dit-Ngau"}
   - {id: "chow-ah-nam", name: "Chow Ah-Nam"}
   - {id: "chow-chang-hoon", name: "Chow Chang-Hoon"}
+  - {id: "chow-fook", name: "Chow Fook"}
   - {id: "chow-tze-chuen", name: "Chow Tze Chuen"}
   - {id: "choy-fook", name: "Choy Fook", alsoKnownAs: ["Monk with the wounded head (爛頭和尚)"]}
   - {id: "choy-hok-peng", name: "Choy Hok Peng"}
@@ -459,6 +464,7 @@ people:
   - {id: "dave-meikle", name: "Dave Meikle"}
   - {id: "david-chin", name: "David Chin", born: 1943, died: 2020, yearsSource: "xingyi-xinyi/kfm-david-chin"}
   - {id: "david-lenkovitzki", name: "David Lenkovitzki"}
+  - {id: "dea-bak-do", name: "Dea Bak Do"}
   - {id: "deng-fuxin", name: "Deng Fuxin"}
   - {id: "deng-fuxing", name: "Deng Fuxing"}
   - {id: "deng-yunfeng", name: "Deng Yunfeng"}
@@ -517,6 +523,7 @@ people:
   - {id: "filipe-bido", name: "Filipe Bido"}
   - {id: "filippo-cuciuffo", name: "Filippo Cuciuffo"}
   - {id: "fok-bo-chuen", name: "Fok Bo-chuen"}
+  - {id: "fok-joy", name: "Fok Joy"}
   - {id: "fong-ha", name: "Fong Ha", died: 2019, yearsSource: "xingyi-xinyi/kfm-fong-ha"}
   - {id: "fong-wing-chun", name: "Fong Wing-chun", alsoKnownAs: ["Fang Qiniang"]}
   - {id: "fong-yuk-su", name: "Fong Yuk Su", alsoKnownAs: ["Fong Yuk Syu"]}
@@ -567,6 +574,7 @@ people:
   - {id: "genie-parker", name: "Genie Parker"}
   - {id: "george-xu", name: "George Xu", alsoKnownAs: ["Xu Guoming", "Xu Guming", "徐谷鸣"], facts: [{text: "Taken as the Xu Guming (徐谷鸣) whom the 1999 article names among Yu Hualong's students and calls the one who brought Xinyi Liuhe to the United States. Joined on the maintainer's decision (2026-12-06) by name and teacher; not a source's statement.", sources: [xingyi-xinyi/mn-yu-hualong]}]}
   - {id: "gerda-geddes", name: "Gerda Geddes", alsoKnownAs: ["Gerta Geddes"], died: 2006, yearsSource: "taijiquan/cdk-geddes"}
+  - {id: "go-bing", name: "Go Bing"}
   - {id: "gong-baoshan", name: "Gong Baoshan"}
   - {id: "gong-baotian", name: "Gong Baotian", alsoKnownAs: ["宫宝田"]}
   - {id: "gong-baozhai", name: "Gong Baozhai"}
@@ -1102,6 +1110,7 @@ people:
   - {id: "ma-hong", name: "Ma Hong", died: 2013, yearsSource: "taijiquan/rsf-ma-hong"}
   - {id: "ma-jiangbao", name: "Ma Jiangbao", alsoKnownAs: ["马江豹", "Ma Jiang Bao"], born: 1941, died: 2016, yearsSource: "taijiquan/rsf-ma-jiangbao"}
   - {id: "ma-jinbiao", name: "Ma Jinbiao", alsoKnownAs: ["马金镖"]}
+  - {id: "ma-kin-fung", name: "Ma Kin Fung"}
   - {id: "ma-lei", name: "Ma Lei", died: 2009, yearsSource: "praying-mantis/rsf-ma-lei"}
   - {id: "ma-ling", name: "Ma Ling"}
   - {id: "ma-mengle", name: "Ma Mengle", alsoKnownAs: ["Ma Mengluo"]}
@@ -1199,6 +1208,7 @@ people:
   - {id: "quanzhen-longmen", name: "Quanzhen Longmen (Dragon Gate) Daoist school", kind: "institution"}
   - {id: "ray-howard", name: "Ray Howard"}
   - {id: "ren-cai", name: "Ren Cai", alsoKnownAs: ["任才"]}
+  - {id: "ren-fengrui", name: "Ren Fengrui"}
   - {id: "ren-wenzhu", name: "Ren Wenzhu"}
   - {id: "ren-xiangrong", name: "Ren Xiangrong", alsoKnownAs: ["任向荣"]}
   - {id: "ren-zhicheng", name: "Ren Zhicheng", born: 1878, died: 1967, yearsSource: "baguazhang/cfi-bapanzhang"}
@@ -1303,6 +1313,7 @@ people:
   - {id: "sun-xikun", name: "Sun Xikun"}
   - {id: "sun-ximin", name: "Sun Ximin", alsoKnownAs: ["孙希民"]}
   - {id: "sun-yongtian", name: "Sun Yongtian"}
+  - {id: "sun-yu-fung", name: "Sun Yu Fung"}
   - {id: "sun-yuanchang", name: "Sun Yuanchang"}
   - {id: "sun-zhendai", name: "Sun Zhendai"}
   - {id: "sun-zhenyao", name: "Sun Zhenyao"}
@@ -1331,6 +1342,7 @@ people:
   - {id: "tom-morissey", name: "Tom Morissey"}
   - {id: "tommy-quan", name: "Tommy Quan"}
   - {id: "tong-xudong", name: "Tong Xudong"}
+  - {id: "tony-chuy", name: "Tony Chuy"}
   - {id: "tony-franklin", name: "Tony Franklin"}
   - {id: "troy-schott", name: "Troy Schott"}
   - {id: "tsang-gan", name: "Tsang Gan"}
@@ -1421,6 +1433,7 @@ people:
   - {id: "weng-jinzhu", name: "Weng Jinzhu", alsoKnownAs: ["翁金主"]}
   - {id: "william-cc-chen", name: "William CC Chen"}
   - {id: "william-cheung", name: "William Cheung"}
+  - {id: "wong-bil-hong", name: "Wong Bil Hong"}
   - {id: "wong-cheung", name: "Wong Cheung", alsoKnownAs: ["黃祥"]}
   - id: wong-fei-hung
     name: "Wong Fei-hung"
@@ -1448,6 +1461,7 @@ people:
   - {id: "wong-tai", name: "Wong Tai", alsoKnownAs: ["黃泰"]}
   - {id: "wong-wah-bo", name: "Wong Wah-bo", alsoKnownAs: ["黃華寶"]}
   - {id: "wong-wah-sam", name: "Wong Wah-sam", alsoKnownAs: ["王華三"]}
+  - {id: "woo-fai-ching", name: "Woo Fai Ching"}
   - {id: "wu-ahn-ming", name: "Wu Ahn Ming"}
   - {id: "wu-bingwen", name: "Wu Bingwen"}
   - {id: "wu-binlou", name: "Wu Binlou", born: 1898, died: 1977, yearsSource: "xingyi-xinyi/cfi-di-guoyong-1"}
@@ -1599,6 +1613,7 @@ people:
   - {id: "yc-chiang", name: "YC Chiang"}
   - {id: "ye-dami", name: "Ye Dami", alsoKnownAs: ["葉大密", "葉伯林"]}
   - {id: "yi-shilin", name: "Yi Shilin"}
+  - {id: "yim-shang-mo", name: "Yim Sheung Mo", alsoKnownAs: ["Yim Shang Mo"]}
   - {id: "yim-wing-chun", name: "Yim Wing-chun", alsoKnownAs: ["嚴詠春"]}
   - id: yin-fu
     name: "Yin Fu"
@@ -1613,6 +1628,7 @@ people:
   - {id: "yin-yuzhang", name: "Yin Yuzhang", alsoKnownAs: ["尹玉章"]}
   - {id: "yip-ho-sing", name: "Yip Ho-sing"}
   - {id: "yiu-choi", name: "Yiu Choi", alsoKnownAs: ["姚才"], born: 1890, died: 1956, yearsSource: "wing-chun/s2"}
+  - {id: "yiu-kay", name: "Yiu Kay"}
   - {id: "yo-chiok-sam", name: "Yo Chiok Sam"}
   - {id: "you-zhixue", name: "You Zhixue"}
   - {id: "yu-chiok-sam", name: "Yu Chiok Sam", alsoKnownAs: ["尤祝三", "尤凤标 (Weng's reference list)"]}
@@ -1622,16 +1638,19 @@ people:
   - {id: "yu-jun", name: "Yu Jun", alsoKnownAs: ["俞军"]}
   - {id: "yu-pengshi", name: "Yu Pengshi"}
   - {id: "yu-ping", name: "Yu Ping", alsoKnownAs: ["俞平"]}
+  - {id: "yu-tianlu", name: "Yu Tianlu", died: 2013, yearsSource: "praying-mantis/kfm-yu-tianlu"}
   - {id: "yu-yongnian", name: "Yu Yongnian", alsoKnownAs: ["于永年"], died: 2013, yearsSource: "xingyi-xinyi/rsf-yu-yongnian"}
   - {id: "yuan-changqing", name: "Yuan Changqing", alsoKnownAs: ["袁长青"]}
   - {id: "yuan-fengyi", name: "Yuan Fengyi", alsoKnownAs: ["袁鳳儀"]}
   - {id: "yuan-hongliang", name: "Yuan Hongliang", alsoKnownAs: ["袁红亮"]}
   - {id: "yuan-shaoliang", name: "Yuan Shaoliang"}
+  - {id: "yuan-tong", name: "Yuan Tong"}
   - {id: "yuan-weibin", name: "Yuan Weibin"}
   - {id: "yue-fei", name: "Yue Fei", alsoKnownAs: ["岳飞", "Yueh Fei"]}
   - {id: "yue-guichen", name: "Yue Guichen"}
   - {id: "yue-guining", name: "Yue Guining"}
   - {id: "yue-huanzhi", name: "Yue Huanzhi", alsoKnownAs: ["樂奐之"], died: 1960, yearsSource: "taijiquan/tl-yue-huanzhi"}
+  - {id: "yuen-chai-wan", name: "Yuen Chai Wan"}
   - {id: "yuen-hai", name: "Yuen Hai"}
   - id: yuen-kay-san
     name: "Yuen Kay-san"

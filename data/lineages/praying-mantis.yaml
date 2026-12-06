@@ -94,12 +94,22 @@ sources:
     title: "A Brief History of CCK TCPM"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by mantis108, 4 May 2006"
     foundAt: "https://forum.kungfumagazine.com/t/a-brief-history-of-cck-tcpm/35948"
-    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: the poster mantis108 (4 May 2006), giving his own reading of the lineage, writes Chiu Chuk Kai (1900-1991)."
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: the poster mantis108 (4 May 2006), giving his own reading of the lineage, writes Chiu Chuk Kai (1900-1991); Sun Yuanchang had many students around Haiyang, two of whom, Ren Fengrui and Chi Shoujin, taught in Yantai, where Chiu Chuk Kai learned from both."
   - id: "kfm-wong-jack-man"
     title: "RIP Grandmaster Wong Jackman"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 31 December 2018"
     foundAt: "https://forum.kungfumagazine.com/t/rip-grandmaster-wong-jackman/59446"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: Gene Ching (12 August 2019) gives the memoriam title 'Grandmaster Wong Jack Man 1941-2018' by Robert Louie; the thread opened on 31 December 2018."
+  - id: "kfm-yu-tianlu"
+    title: "R.I.P Yu Tianlu"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by B.Tunks, 21 October 2013"
+    foundAt: "https://forum.kungfumagazine.com/t/r-i-p-yu-tianlu/55888"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: B.Tunks (21 October 2013): Yu Tianlu, disciple of Lin Jingshan (Qixing Tanglang) and brother of the late Yu Tiancheng, died suddenly the day before in Yantai."
+  - id: "kfm-wong-hon-fun"
+    title: "Wong Hun Fun lineage"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by system, 1 May 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/wong-hun-fun-lineage/5322"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: a post by 'system' (2 May 2001): the poster's sifu Tony Chuy is a disciple of Brandan Lai (Dar Cheng), whose sifu was the late Wong Hon Fun."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -192,6 +202,11 @@ people:
   - {id: "paul-dermody"}
   - {id: "abraham-chu"}
   - {id: "chang-peng", note: "Kung fu brother and roommate of Lum Sang [kfil-poo-yee]."}
+  - {id: "ren-fengrui"}
+  - {id: "chi-shoujin"}
+  - {id: "yu-tianlu"}
+  - {id: "brandan-lai", note: "Also called Dar Cheng [kfm-wong-hon-fun]."}
+  - {id: "tony-chuy"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]."}
@@ -252,3 +267,10 @@ links:
   - {teacher: "yu-guanpu", student: "paul-dermody", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014. Second branch."}
   - {teacher: "yu-guanpu", student: "abraham-chu", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014. Third branch."}
   - {teacher: "chang-peng", student: "yu-guanpu", kind: "informal", source: "kfil-poo-yee", note: "After Lum Sang retired (1966) they studied the style together."}
+  - {teacher: "sun-yuanchang", student: "ren-fengrui", kind: "student", source: "kfm-cck-tcpm", note: "Haiyang."}
+  - {teacher: "sun-yuanchang", student: "chi-shoujin", kind: "student", source: "kfm-cck-tcpm", note: "Haiyang."}
+  - {teacher: "ren-fengrui", student: "chiu-chuk-kai", kind: "student", source: "kfm-cck-tcpm", note: "In Yantai."}
+  - {teacher: "chi-shoujin", student: "chiu-chuk-kai", kind: "student", source: "kfm-cck-tcpm", note: "In Yantai."}
+  - {teacher: "lin-jingshan", student: "yu-tianlu", kind: "disciple", source: "kfm-yu-tianlu", note: "Qixing Tanglang."}
+  - {teacher: "huang-hanxun", student: "brandan-lai", kind: "student", source: "kfm-wong-hon-fun"}
+  - {teacher: "brandan-lai", student: "tony-chuy", kind: "disciple", source: "kfm-wong-hon-fun"}
