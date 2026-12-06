@@ -443,6 +443,31 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 2 October 2019"
     foundAt: "https://forum.kungfumagazine.com/t/rip-fong-ha/59792"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: Gene Ching (2 October 2019) quotes a Slanted Flying news post of 27 September 2019: 'Fong Ha (1937? - 2019)', born in Guangzhou in about 1937; only the death year is used."
+  - id: "daoi-hai-yang"
+    title: "DAOI Talks (59): Xing Yi Special w/ @HaiYangChannel 🇨🇦"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 26 November 2024"
+    foundAt: "https://www.youtube.com/watch?v=zCmLwQohIqQ"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Hai Yang began Xingyi at 6 under his grandfather Yang Qinglin, a disciple of Zhang Zhaodong (both links already in the data); Chen taiji from Ma Hong and Yang Fengwu; Cheng style Bagua from his grandfather."
+  - id: "daoi-jeran-cho"
+    title: "DAOI Talks (24): Wing Chun, Xing Yi and Growing Up in Hong Kong w/ Jeran Cho (@kungfuronin)"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 28 November 2023"
+    foundAt: "https://www.youtube.com/watch?v=7IBuCk6MEeg"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Jeran Cho studied Xingyi and Bagua with Yang Hai in Montreal and became his first formal disciple."
+  - id: "daoi-jacky-yao"
+    title: "DAOI Talks (31): American Xingyiquan Baguzhang Institute w/ Master Jacky Yao Wu Hu"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 5 March 2024"
+    foundAt: "https://www.youtube.com/watch?v=vJfMd0b2SiQ"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Jacky Yao Wu Hu is called an inner disciple of Liu Jing Ru and Geng De Fu (Xingyi, Bagua, taiji)."
+  - id: "daoi-serna"
+    title: "DAOI Talks (37): From the Shaolin Temple to Traditional Xing Yi w/ Jose Carlos Serna Gonzalez"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 16 April 2024"
+    foundAt: "https://www.youtube.com/watch?v=w0QG1ehCGYg"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Jose Carlos Serna Gonzalez became a student of the Xi'an xingyi master Run Yan Nian, a Hui Muslim, and trained with him for ten years."
+  - id: "daoi-obata"
+    title: "DAOI Talks (47): Chinese Martial Arts in Japan w/ Ryosuke Obata @3spiritsryoken 🇯🇵"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 9 July 2024"
+    foundAt: "https://www.youtube.com/watch?v=-IE7PGSxbkw"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Ryosuke Obata met Master Zhao Yu Xiang in 1988 and changed to baguazhang and xingyi."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -972,6 +997,13 @@ people:
   - {id: "liu-yuanheng"}
   - {id: "meng-laorong"}
   - {id: "che-runtian"}
+  - {id: "jeran-cho"}
+  - {id: "jacky-yao-wu-hu"}
+  - {id: "geng-defu"}
+  - {id: "run-yan-nian"}
+  - {id: "jose-carlos-serna-gonzalez"}
+  - {id: "zhao-yu-xiang"}
+  - {id: "ryosuke-obata"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1253,7 +1285,7 @@ links:
   - {teacher: sha-guozheng, student: sha-junjie, kind: disciple}
   - {teacher: zhang-zhankui, student: jiang-rongqiao, kind: disciple}
   - {teacher: zhang-zhankui, student: han-muxia, kind: disciple}
-  - {teacher: zhang-zhankui, student: yang-qinglin, kind: disciple, note: "Also: blitz-yang-hai, as Zhang Zhaodong."}
+  - {teacher: zhang-zhankui, student: yang-qinglin, kind: disciple, note: "Also: blitz-yang-hai and daoi-hai-yang, as Zhang Zhaodong."}
   - {teacher: zhang-zhankui, student: zhao-daoxin, kind: disciple}
   - {teacher: zhang-zhankui, student: zhang-entong, kind: disciple}
   - {teacher: zhang-zhankui, student: wei-meiru, kind: disciple}
@@ -1266,7 +1298,7 @@ links:
   - {teacher: wang-peisheng, student: lu-shengli, kind: disciple}
   - {teacher: zhang-yun, student: strider-clark, kind: disciple, confidence: medium, note: The line to Strider Clark leaves a frame drawn around Zhang Yun and Lu Shengli together.}
   - {teacher: lu-shengli, student: strider-clark, kind: disciple, confidence: medium}
-  - {teacher: yang-qinglin, student: yang-hai, kind: disciple, note: "Also: blitz-yang-hai (his grandfather and first teacher, from about the age of seven)."}
+  - {teacher: yang-qinglin, student: yang-hai, kind: disciple, note: "Also: blitz-yang-hai (his grandfather and first teacher, from about the age of seven); daoi-hai-yang (from the age of 6)."}
   - {teacher: yang-hai, student: robert-coons, kind: disciple}
   - {teacher: wang-shujin, student: robert-smith, kind: disciple}
   - {teacher: wang-shujin, student: wang-fulai, kind: disciple}
@@ -1571,3 +1603,8 @@ links:
   - {teacher: "li-luoneng", student: "liu-yuanheng", kind: "student", source: "bj-li-luoneng", note: "Hebei."}
   - {teacher: "li-luoneng", student: "meng-laorong", kind: "student", source: "bj-li-luoneng", note: "Yunnan."}
   - {teacher: "song-huchen", student: "che-runtian", kind: "disciple", source: "bj-li-xuzhou", note: "Brought Song style xingyi to Tianjin together with Li Xuzhou."}
+  - {teacher: "yang-hai", student: "jeran-cho", kind: "disciple", source: "daoi-jeran-cho", note: "In Montreal; called his first formal disciple. Also Bagua."}
+  - {teacher: "liu-jingnru", student: "jacky-yao-wu-hu", kind: "disciple", source: "daoi-jacky-yao", note: "Called an inner disciple."}
+  - {teacher: "geng-defu", student: "jacky-yao-wu-hu", kind: "disciple", source: "daoi-jacky-yao", note: "Called an inner disciple."}
+  - {teacher: "run-yan-nian", student: "jose-carlos-serna-gonzalez", kind: "student", source: "daoi-serna", note: "Xi'an, about ten years from about 2006."}
+  - {teacher: "zhao-yu-xiang", student: "ryosuke-obata", kind: "student", source: "daoi-obata", note: "From 1988; baguazhang and xingyi."}

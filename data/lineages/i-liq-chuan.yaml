@@ -14,6 +14,11 @@ sources:
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
 
+  - id: "daoi-sam-chin"
+    title: "Master Sam Chin - DAOI Talks - Experts Series Ep 014"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 15 August 2023"
+    foundAt: "https://www.youtube.com/watch?v=YhFSOkONMj4"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Sam F.S. Chin trained from childhood under his father Chin Lik Keong, founder of I Liq Chuan."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -30,5 +35,7 @@ people:
   - {id: "sam-f-s-chin", note: "Living; inheritor of the I Liq Chuan tradition, founder of Zhong Xin Dao [BJ]."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade; name and role only [BJ]."}
 
+  - {id: "chin-lik-keong", note: "Founder of I Liq Chuan [daoi-sam-chin]."}
 links:
   - {teacher: "sam-f-s-chin", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
+  - {teacher: "chin-lik-keong", student: "sam-f-s-chin", kind: "student", source: "daoi-sam-chin", note: "From childhood; his father."}

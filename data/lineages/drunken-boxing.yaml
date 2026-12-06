@@ -62,6 +62,11 @@ sources:
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
 
+  - id: "daoi-schultz"
+    title: "DAOI Talks (19): Drunken Boxing, Internal Arts and more w/ Shifu Dan Schultz (@redjademartialartsofmchenry)"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 3 October 2023"
+    foundAt: "https://www.youtube.com/watch?v=VchGE4Un34Y"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Dan Schultz names Shifu Neil Ripski as his current teacher and teaches the Ma family arts."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -91,6 +96,7 @@ people:
   - {id: "neil-ripsky", note: "Living; named as the lineage holder of the Ma family / BaYingQuan [S11] and head of Red Jade Martial Arts. Trained at a Chin Woo club for eight years from 1986, then with Ma Qinglong [S10]; cut the Ma family's 24 systems to eight and renamed them BaYingQuan [S11]. Runs the Drunken Boxing Project documenting the Ma family drunken boxing [S20]; says that system is 'of Shaolin origins' [S17]. Wikipedia deleted the BaYingQuan article (2017) for lack of independent coverage; one editor called it 'the invention of Neil Ripski' [S5]."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade. [BJ] lists Neil Ripski and Chen Zhonghua among teachers he studied with for a few classes up to 1.5 years."}
 
+  - {id: "dan-schultz"}
 links:
   - {teacher: "su-can", student: "wong-fei-hung", kind: "legendary", source: "s1", note: "Also: S2. Hung Ga lines from Wong Fei-hung attribute their drunken boxing to So Chan (en.wiki, citation needed) [S1]; zh.wiki calls Su Can's drunken boxing a legend, with sources hard to verify [S2]. Not a stated personal teacher tie."}
   - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s9", note: "Drunken Luohan Boxing 'as taught by Luo Guangyu of Penglai, Shandong' (book, 1959)."}
@@ -98,3 +104,4 @@ links:
   - {teacher: "geng-dehai", student: "xu-hai", kind: "student", source: "s2", note: "Drunken Monkey; name read from 「許海之」."}
   - {teacher: "ma-qinglong", student: "neil-ripsky", kind: "student", source: "s10", note: "Also: S14, S20. Ma family style incl. drunken boxing; Ripski lived with him in Edmonton [S10][S14]. No source says formal discipleship. Ma's own lineage not found."}
   - {teacher: "neil-ripsky", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "Eight Shadow Immortals, Xinyi Liuhe and others [BJ]."}
+  - {teacher: "neil-ripsky", student: "dan-schultz", kind: "student", source: "daoi-schultz", note: "Ma family arts."}

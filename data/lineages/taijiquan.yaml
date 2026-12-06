@@ -557,6 +557,41 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by illusionfist, 13 October 2003"
     foundAt: "https://forum.kungfumagazine.com/t/sun-jian-yun-r-i-p/23424"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: illusionfist (13 October 2003): Sun Jianyun, daughter of Sun Lutang, died in the week of 2 October 2003."
+  - id: "daoi-hai-yang"
+    title: "DAOI Talks (59): Xing Yi Special w/ @HaiYangChannel 🇨🇦"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 26 November 2024"
+    foundAt: "https://www.youtube.com/watch?v=zCmLwQohIqQ"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Chen style taiji from Master Ma Hong and from his uncle Yang Fengwu."
+  - id: "daoi-meikle"
+    title: "DAOI Talks (39): Cheng style Ba Gua w/ Dave Meikle @chengbaguadude 🇨🇦"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 30 April 2024"
+    foundAt: "https://www.youtube.com/watch?v=KUIBi4yXTOE"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Dave Meikle studied taiji under Dr. Yuan Shaoliang in his youth."
+  - id: "daoi-ranne"
+    title: "DAOI Talks (44): Art & Science of Chen Style Taijiquan w/ Nabil Ranné 🇩🇪 @taijiquanTV"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 18 June 2024"
+    foundAt: "https://www.youtube.com/watch?v=DGP31TgaOXo"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Nabil Ranné is a disciple of Chen Yu, 12th generation of Chen taijiquan."
+  - id: "daoi-gullette"
+    title: "Ken Gullette - DAOI Talks - Experts Series Ep 007"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 13 June 2023"
+    foundAt: "https://www.youtube.com/watch?v=Dq2hcw7gfj4"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Since 1998 Ken Gullette has learned from Jim and Angela Criscimagna, Mark Wasson, Chen Xiaowang, Chen Xiaoxing, Chen Huixian and Nabil Ranne; main focus Chen style."
+  - id: "daoi-marshall"
+    title: "DAOI Talks (33): The Search for Real Tai Chi w/ Chris Marshall @ShorelineTaiChi"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 19 March 2024"
+    foundAt: "https://www.youtube.com/watch?v=aiIvsW9PL_c"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Chris Marshall studied Yang style under Xie Bingcan and Yang Jun."
+  - id: "daoi-russo"
+    title: "DAOI Talks (30): Tai Chi, Qigong, B. P. Chan, and More w/ Jim Russo"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 20 February 2024"
+    foundAt: "https://www.youtube.com/watch?v=dqYVJbShQDI"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Jim Russo studied with William C.C. Chen and B.P. Chan."
+  - id: "daoi-kathy-yang"
+    title: "Kathy Yang - DAOI Talks - Experts Series Ep 015"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 22 August 2023"
+    foundAt: "https://www.youtube.com/watch?v=UXw52nm05O4"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Kathy K. Yang trained taijiquan and Chinese martial arts from age six under Dr. Yang, Jwing-Ming."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -811,6 +846,22 @@ people:
   - {id: "chu-minyi"}
   - {id: "xu-zhiyi"}
   - {id: "li-yulin"}
+  - {id: "yang-fengwu"}
+  - {id: "dave-meikle"}
+  - {id: "yuan-shaoliang"}
+  - {id: "chen-yu"}
+  - {id: "nabil-ranne"}
+  - {id: "ken-gullette"}
+  - {id: "chen-xiaoxing"}
+  - {id: "chen-huixian"}
+  - {id: "jim-criscimagna"}
+  - {id: "angela-criscimagna"}
+  - {id: "mark-wasson"}
+  - {id: "xie-bingcan"}
+  - {id: "chris-marshall"}
+  - {id: "jim-russo"}
+  - {id: "kathy-yang"}
+  - {id: "bp-chan"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -937,7 +988,7 @@ links:
   - {teacher: "shen-hongxun", student: "an-woestenborghs", kind: "student", source: "tl-woestenborghs", note: "Taijiquan and Taiji Wuxigong. Also: tl-tradition."}
   - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade", note: "Dong and Yue style taijiquan, from 2020."}
   - {teacher: "chen-zhaokui", student: "ma-hong", kind: "student", source: "blitz-yang-hai", note: "Stated in the interviewer's question. Also: rsf-feng-zhiqiang (longarm)."}
-  - {teacher: "ma-hong", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Chen style; detailed instruction on postures and movements."}
+  - {teacher: "ma-hong", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Chen style; detailed instruction on postures and movements. Also: daoi-hai-yang."}
   - {teacher: "wu-jianquan", student: "ma-yueh-liang", kind: "disciple", source: "cdk-ma-yueh-liang", note: "His senior disciple; Wu took him only if he kept to Wu style, and he studied with him until Wu's death in 1942."}
   - {teacher: "ma-yueh-liang", student: "fei-gua-ching", kind: "student", source: "cdk-ma-yueh-liang", note: "Named among his many high-level students."}
   - {teacher: "zheng-manqing", student: "ben-lo", kind: "student", source: "cdk-ben-lo", note: "One of his earliest students in Taiwan. Also: qialance-matz (his first student in Taiwan). Also: cdk-visit-ben-lo (from 1949, his first major disciple)."}
@@ -1060,3 +1111,18 @@ links:
   - {teacher: "li-jinglin", student: "chu-guiting", kind: "other-art", source: "plum-chu-guiting", note: "Wudang sword (Wudang jian), from 1926."}
   - {teacher: "sun-lutang", student: "li-yulin", kind: "student", source: "tf-history", note: "Taijiquan."}
   - {teacher: "li-jinglin", student: "li-yulin", kind: "student", source: "tf-history", note: "Yang style."}
+  - {teacher: "yang-fengwu", student: "yang-hai", kind: "student", source: "daoi-hai-yang", note: "Chen style; his uncle."}
+  - {teacher: "yuan-shaoliang", student: "dave-meikle", kind: "student", source: "daoi-meikle"}
+  - {teacher: "chen-yu", student: "nabil-ranne", kind: "disciple", source: "daoi-ranne"}
+  - {teacher: "jim-criscimagna", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
+  - {teacher: "angela-criscimagna", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
+  - {teacher: "mark-wasson", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
+  - {teacher: "chen-xiaowang", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
+  - {teacher: "chen-xiaoxing", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
+  - {teacher: "chen-huixian", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
+  - {teacher: "nabil-ranne", student: "ken-gullette", kind: "student", source: "daoi-gullette", note: "Most recent teacher named."}
+  - {teacher: "xie-bingcan", student: "chris-marshall", kind: "student", source: "daoi-marshall", note: "Yang style."}
+  - {teacher: "yang-jun", student: "chris-marshall", kind: "student", source: "daoi-marshall", note: "Yang style."}
+  - {teacher: "william-cc-chen", student: "jim-russo", kind: "student", source: "daoi-russo"}
+  - {teacher: "bp-chan", student: "jim-russo", kind: "student", source: "daoi-russo"}
+  - {teacher: "yang-jwing-ming", student: "kathy-yang", kind: "student", source: "daoi-kathy-yang", note: "From age six; her father."}
