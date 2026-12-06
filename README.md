@@ -20,7 +20,8 @@ npm run serve     # preview
 
 Every build also writes `dist/data/v1.json` (served at https://neijia-wiki.org/data/v1.json): the
 whole data set as one JSON file for reuse, from `scripts/bundle.mjs`. `format` is its shape (a new
-shape gets a new file, v1 stays); `version` is a hash of the data; each lineage carries `license`.
+shape gets a new file, v1 stays); `version` is a hash of the data; each lineage carries `license`;
+`bios` hold each bio with its photo's address (`photo.url`) and licence.
 
 How to contribute: [CONTRIBUTING.md](CONTRIBUTING.md). Licences: [LICENSE.md](LICENSE.md).
 Agent instructions: [CLAUDE.md](CLAUDE.md).
