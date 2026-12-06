@@ -8,8 +8,10 @@
 #
 # It records what the chart draws, not what is historically settled. Names are spelled as the chart
 # prints them; a standard spelling is another name (alsoKnownAs). Links without a confidence were
-# clear; "medium" and "low" need a second look. One branch comes from Zhang Shijie's book and two
-# links from the Blue Jade lineages page; those links name their source.
+# clear; "medium" and "low" need a second look. One branch comes from Zhang Shijie's book, two
+# links from the Blue Jade lineages page, and further links from Jarek Szymanski's articles on China
+# From Inside (sources cfi-*); those links name their source. Where an article confirms a chart link,
+# the link's note says "Also: cfi-...".
 # People who may be alive (no year of death, born after 1920) carry no years.
 
 schema: 1
@@ -36,6 +38,60 @@ sources:
     published: "Blue Jade Martial Arts International, bluejadesociety.com"
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Four Xingyi chains of names on the page, read into data on 2026-11-23. All but two of their links were already on the chart; the page adds Cao Jiwu as teacher of Dai Wenxiong and Guo Weihan, where the chart puts Dai Longbang between them, and Zhou Jingxuan's years. The page does not say who was a disciple."
+  - id: "cfi-dai-history"
+    title: "Dai Family Xinyiquan: The Origins and Development"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/daihistory.html"
+    changes: "Read on 2026-12-06 for the Dai family links and the rival readings of Dai Longbang's teachers. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-xinyi-liuhe"
+    title: "Xinyi Liuhe Quan, the secret art of Chinese Muslims. Part One: Brief History"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/xylhhistory.html"
+    changes: "Read on 2026-12-06 for the Henan Muslim Xinyi Liuhe links. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-guo-weihan"
+    title: "Guo Weihan: The Missing Link in the History of Xingyiquan Found?"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/guoweihan.html"
+    changes: "Read on 2026-12-06 for the three readings of Li Luoneng's teacher and Guo Weihan's line. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-guo-weihan-2"
+    title: "Guo Weihan's Xinyiquan"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/guoweihanbis.html"
+    changes: "Read on 2026-12-06 for Guo Weihan's line and its training contents. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-di-guoyong-1"
+    title: "Interview with Mr. Di Guoyong, Xingyiquan expert from Beijing (Part 1)"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/diguoyong.html"
+    changes: "Read on 2026-12-06 for Di Guoyong's teachers and the Shang line. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-di-guoyong-2"
+    title: "Interview with Mr. Di Guoyong (Part 2)"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"
+    changes: "Read on 2026-12-06 for Shang style Xingyiquan contents. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-che-xingyi"
+    title: "Ode to Che Style Xingyiquan"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"
+    changes: "Read on 2026-12-06 for the Che Yizhai (Che Yonghong) line. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-three-fists"
+    title: "The Secret of Old Three Fists"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/xyxy/sanquan.html"
+    changes: "Read on 2026-12-06 for the people it names as students of Dai Kui, Lu Song'gao and Bao Ding. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-feng-zhiqiang"
+    title: "Interview with Mr. Feng Zhiqiang, Chen Style Taijiquan expert from Beijing"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/taiji/FZQinterview.html"
+    changes: "Read on 2026-12-06 for Hu Yaozhen's teachers. Facts only; the article's text and translations stay on the site."
 
 # What a link can be. The first two come from the chart's legend; the rest are readings.
 linkKinds:
@@ -411,6 +467,45 @@ people:
   - {id: "chen-mo"}
   - {id: "meng-yan"}
   - {id: "zhang-zenghui"}
+  - {id: "jin-shikui"}
+  - {id: "niu-xixian"}
+  - {id: "dai-hongxun"}
+  - {id: "ma-erniu"}
+  - {id: "li-guangheng"}
+  - {id: "guo-saner"}
+  - {id: "cheng-da"}
+  - {id: "cheng-er"}
+  - {id: "lu-haigen"}
+  - {id: "jia-dajun"}
+  - {id: "gao-jiangheng"}
+  - {id: "guo-he"}
+  - {id: "fan-jiayuan"}
+  - {id: "yang-runsheng"}
+  - {id: "yang-liren"}
+  - {id: "fan-zhengming"}
+  - {id: "lu-hui"}
+  - {id: "guo-yingchang"}
+  - {id: "guo-yingsheng"}
+  - {id: "duan-xifu"}
+  - {id: "huo-yongli"}
+  - {id: "wang-zhonglian"}
+  - {id: "ma-dayi"}
+  - {id: "li-caiting"}
+  - {id: "li-wenting"}
+  - {id: "li-yueting"}
+  - {id: "shang-zhirong"}
+  - {id: "wu-binlou"}
+  - {id: "wu-hongpu"}
+  - {id: "wang-changdong"}
+  - {id: "lu-xuelong"}
+  - {id: "wei-changyi"}
+  - {id: "sun-deyi"}
+  - {id: "zhang-yongyi"}
+  - {id: "yan-yuewu"}
+  - {id: "wu-chaoxiang"}
+  - {id: "li-yingang"}
+  - {id: "che-caizao"}
+  - {id: "che-xiangqian"}
 
 # Every link states its kind. confidence is given only when it is not high.
 links:
@@ -420,24 +515,24 @@ links:
   - {teacher: ji-longfeng, student: cao-jiwu, kind: disciple}
   - {teacher: ji-longfeng, student: li-shiming, kind: disciple}
   - {teacher: cao-jiwu, student: dai-lingbang, kind: disciple}
-  - {teacher: cao-jiwu, student: dai-longbang, kind: disciple}
+  - {teacher: cao-jiwu, student: dai-longbang, kind: disciple, note: "Also: cfi-dai-history (the common belief; some historians say Cao did not teach Dai)."}
   - {teacher: cao-jiwu, student: ma-xueli, kind: disciple}
   - {teacher: li-shiming, student: ma-xueli, kind: disciple}
-  - {teacher: dai-longbang, student: dai-erlu, kind: disciple}
-  - {teacher: dai-longbang, student: dai-dalu, kind: disciple}
-  - {teacher: dai-longbang, student: guo-weihan, kind: disciple}
+  - {teacher: dai-longbang, student: dai-erlu, kind: disciple, note: "Also: cfi-guo-weihan (father and son, per the Dai family chronicles)."}
+  - {teacher: dai-longbang, student: dai-dalu, kind: disciple, note: "Also: cfi-guo-weihan (father and son, per the Dai family chronicles)."}
+  - {teacher: dai-longbang, student: guo-weihan, kind: disciple, note: "Also: cfi-guo-weihan (Cao Jizhi, Gao Jiangheng and the Dai family say so)."}
   - {teacher: cao-jiwu, student: dai-erlu, kind: student, confidence: medium, source: blue-jade-lineages, note: "The Blue Jade page goes from Cao Jiwu straight to Dai Wenxiong and Guo Weihan; the chart puts Dai Longbang between them. Kept as the page has it."}
   - {teacher: cao-jiwu, student: guo-weihan, kind: student, confidence: medium, source: blue-jade-lineages, note: "The Blue Jade page goes from Cao Jiwu straight to Dai Wenxiong and Guo Weihan; the chart puts Dai Longbang between them. Kept as the page has it."}
   - {teacher: dai-erlu, student: dai-dalu, kind: exchange, note: Arrows in both directions.}
   - {teacher: dai-dalu, student: guo-weihan, kind: exchange, note: Arrows in both directions.}
-  - {teacher: guo-weihan, student: li-luoneng, kind: disciple}
-  - {teacher: dai-erlu, student: li-luoneng, kind: informal, note: "Arrow marked \"Written on Che Yizhai's gravestone\"."}
-  - {teacher: dai-erlu, student: dai-liangdong, kind: disciple}
-  - {teacher: dai-erlu, student: dai-wuchang, kind: disciple}
+  - {teacher: guo-weihan, student: li-luoneng, kind: disciple, note: "Also: cfi-guo-weihan (Disputed. The Dai family practitioners' reading [cfi-guo-weihan]; one of three readings)."}
+  - {teacher: dai-erlu, student: li-luoneng, kind: informal, note: "Arrow marked \"Written on Che Yizhai's gravestone\". Also: cfi-guo-weihan (Disputed. The Shanxi (Taigu) reading, which the article calls very possible; its only hard evidence is Che Yizhai's 1925 memorial tablet)."}
+  - {teacher: dai-erlu, student: dai-liangdong, kind: disciple, note: "Also: cfi-dai-history (to his nephew)."}
+  - {teacher: dai-erlu, student: dai-wuchang, kind: disciple, note: "Also: cfi-dai-history (to his son)."}
   - {teacher: dai-erlu, student: che-yizhai, kind: uncertain, note: "The chart itself marks this line \"???\"."}
   - {teacher: dai-liangdong, student: dai-kui, kind: disciple}
-  - {teacher: dai-wuchang, student: dai-kui, kind: disciple}
-  - {teacher: dai-kui, student: wang-yinghai, kind: disciple}
+  - {teacher: dai-wuchang, student: dai-kui, kind: disciple, note: "Also: cfi-dai-history (to his only son)."}
+  - {teacher: dai-kui, student: wang-yinghai, kind: disciple, note: "Also: cfi-three-fists (Wang Zhonglian is called Dai Kui's grandstudent)."}
   - {teacher: dai-kui, student: wang-guoan, kind: disciple}
   - {teacher: dai-kui, student: peng-tingjun, kind: disciple}
   - {teacher: dai-kui, student: yue-guining, kind: disciple, confidence: medium, note: "One of the two lines that reach Dai Kui from above runs on through his box to Yue Guining; it may instead come from Dai Liangdong."}
@@ -446,34 +541,34 @@ links:
   - {teacher: yan-longchang, student: jon-dyer, kind: disciple}
   - {teacher: wang-yinghai, student: li-tailiang, kind: disciple}
   - {teacher: peng-tingjun, student: wang-jiwu, kind: informal}
-  - {teacher: ma-xueli, student: zhang-zhicheng, kind: disciple}
-  - {teacher: zhang-zhicheng, student: li-zheng, kind: disciple}
+  - {teacher: ma-xueli, student: zhang-zhicheng, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
+  - {teacher: zhang-zhicheng, student: li-zheng, kind: disciple, note: "Also: cfi-xinyi-liuhe (his nephew)."}
   - {teacher: ma-xueli, student: ai-bao, kind: disciple}
-  - {teacher: ma-xueli, student: ma-xing, kind: disciple}
+  - {teacher: ma-xueli, student: ma-xing, kind: disciple, note: "Also: cfi-xinyi-liuhe (nephew)."}
   - {teacher: ai-bao, student: ma-sanyuan, kind: disciple, confidence: medium, note: "Ai Bao, Ma Sanyuan, Sun He, Ding Si, Lu Jinliang and Lu Qingkui stand on one vertical line; read here as a chain, teacher to student."}
   - {teacher: ma-sanyuan, student: sun-he, kind: disciple, confidence: medium}
   - {teacher: sun-he, student: ding-si, kind: disciple, confidence: medium}
   - {teacher: ding-si, student: lu-jinliang, kind: disciple, confidence: medium}
   - {teacher: lu-jinliang, student: lu-qingkui, kind: disciple, confidence: medium}
-  - {teacher: ma-xing, student: liu-wanyi, kind: disciple}
-  - {teacher: ma-xing, student: me-meihu, kind: disciple}
-  - {teacher: me-meihu, student: liu-wanyi, kind: student, note: Dashed arrow.}
-  - {teacher: liu-wanyi, student: ma-mengle, kind: disciple}
-  - {teacher: li-zheng, student: zhang-ju, kind: disciple}
-  - {teacher: zhang-ju, student: zhang-gen, kind: disciple}
-  - {teacher: zhang-ju, student: mai-zhuangtu, kind: disciple}
-  - {teacher: mai-zhuangtu, student: yuan-changqing, kind: disciple}
-  - {teacher: mai-zhuangtu, student: yuan-fengyi, kind: disciple}
-  - {teacher: mai-zhuangtu, student: mai-xueli, kind: disciple}
-  - {teacher: mai-zhuangtu, student: an-daqing, kind: disciple}
+  - {teacher: ma-xing, student: liu-wanyi, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
+  - {teacher: ma-xing, student: me-meihu, kind: disciple, note: "Also: cfi-xinyi-liuhe (to his son Ma Meihu)."}
+  - {teacher: me-meihu, student: liu-wanyi, kind: student, note: "Dashed arrow. Also: cfi-xinyi-liuhe (his cousin)."}
+  - {teacher: liu-wanyi, student: ma-mengle, kind: disciple, note: "Also: cfi-xinyi-liuhe (his best disciple)."}
+  - {teacher: li-zheng, student: zhang-ju, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
+  - {teacher: zhang-ju, student: zhang-gen, kind: disciple, note: "Also: cfi-xinyi-liuhe (his son)."}
+  - {teacher: zhang-ju, student: mai-zhuangtu, kind: disciple, note: "Also: cfi-xinyi-liuhe (his nephew)."}
+  - {teacher: mai-zhuangtu, student: yuan-changqing, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
+  - {teacher: mai-zhuangtu, student: yuan-fengyi, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
+  - {teacher: mai-zhuangtu, student: mai-xueli, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
+  - {teacher: mai-zhuangtu, student: an-daqing, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
   - {teacher: mai-zhuangtu, student: li-haisen, kind: disciple}
-  - {teacher: mai-zhuangtu, student: ding-zhaoxiang, kind: disciple}
+  - {teacher: mai-zhuangtu, student: ding-zhaoxiang, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
   - {teacher: yuan-fengyi, student: xu-wenzhong, kind: disciple}
-  - {teacher: yuan-fengyi, student: yang-dianqing, kind: disciple}
-  - {teacher: yuan-fengyi, student: song-guobin, kind: disciple}
-  - {teacher: yuan-fengyi, student: shang-xueli, kind: disciple}
+  - {teacher: yuan-fengyi, student: yang-dianqing, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students)."}
+  - {teacher: yuan-fengyi, student: song-guobin, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students)."}
+  - {teacher: yuan-fengyi, student: shang-xueli, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students)."}
   - {teacher: yuan-fengyi, student: mai-jinkui, kind: disciple}
-  - {teacher: yuan-fengyi, student: lu-songgao, kind: disciple}
+  - {teacher: yuan-fengyi, student: lu-songgao, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students)."}
   - {teacher: yuan-changqing, student: yang-dianqing, kind: disciple, note: "Drawn in a second colour (turquoise) beside the orange."}
   - {teacher: yang-dianqing, student: yang-hongshen, kind: disciple}
   - {teacher: yang-dianqing, student: chen-zhongquan, kind: disciple}
@@ -488,28 +583,28 @@ links:
   - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple}
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple}
-  - {teacher: lu-songgao, student: yu-hualong, kind: disciple}
+  - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: lu-songgao, student: qian-zhahong, kind: disciple}
-  - {teacher: lu-songgao, student: pei-xirong, kind: disciple}
-  - {teacher: an-daqing, student: bao-ding, kind: disciple}
-  - {teacher: bao-ding, student: pei-xirong, kind: disciple}
+  - {teacher: lu-songgao, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
+  - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
+  - {teacher: bao-ding, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: zhang-zibin, student: shi-xiaowu, kind: disciple}
   - {teacher: yang-yantao, student: shi-xiaowu, kind: informal}
   - {teacher: yu-hualong, student: yang-yantao, kind: disciple}
   - {teacher: yu-hualong, student: george-xu, kind: disciple}
   - {teacher: george-xu, student: neil-ripsky, kind: disciple}
   - {teacher: george-xu, student: jason-argos, kind: disciple, confidence: medium, note: "Drawn in yellow, the lower part striped; the chart does not say what that means."}
-  - {teacher: li-luoneng, student: che-yizhai, kind: disciple}
+  - {teacher: li-luoneng, student: che-yizhai, kind: disciple, note: "Also: cfi-che-xingyi (from 1856)."}
   - {teacher: li-luoneng, student: li-taihe, kind: disciple}
   - {teacher: li-luoneng, student: liu-qilan, kind: disciple}
-  - {teacher: li-luoneng, student: guo-yunshen, kind: disciple}
+  - {teacher: li-luoneng, student: guo-yunshen, kind: disciple, note: "Also: cfi-di-guoyong-2."}
   - {teacher: li-luoneng, student: he-yunheng, kind: disciple}
   - {teacher: li-luoneng, student: bai-xiyuan, kind: disciple}
   - {teacher: li-luoneng, student: song-shirong, kind: disciple}
-  - {teacher: che-yizhai, student: fan-yongqing, kind: disciple}
-  - {teacher: che-yizhai, student: li-fuzhen, kind: disciple}
+  - {teacher: che-yizhai, student: fan-yongqing, kind: disciple, note: "Also: cfi-che-xingyi."}
+  - {teacher: che-yizhai, student: li-fuzhen, kind: disciple, note: "Also: cfi-che-xingyi."}
   - {teacher: che-yizhai, student: liu-jian, kind: disciple}
-  - {teacher: che-yizhai, student: bu-xuekuan, kind: disciple}
+  - {teacher: che-yizhai, student: bu-xuekuan, kind: disciple, note: "Also: cfi-che-xingyi."}
   - {teacher: che-yizhai, student: wang-fuyuan, kind: disciple}
   - {teacher: fan-yongqing, student: yang-yongyu, kind: disciple}
   - {teacher: li-fuzhen, student: chen-jide, kind: disciple}
@@ -536,18 +631,18 @@ links:
   - {teacher: li-tailiang, student: alvin-chew, kind: disciple}
   - {teacher: li-tailiang, student: dan-regan, kind: disciple}
   - {teacher: li-tailiang, student: jon-page, kind: disciple}
-  - {teacher: wang-fuyuan, student: hu-yaozhen, kind: disciple}
+  - {teacher: wang-fuyuan, student: hu-yaozhen, kind: disciple, note: "Also: cfi-feng-zhiqiang."}
   - {teacher: wang-fuyuan, student: mu-xiuyi, kind: disciple}
-  - {teacher: wang-fuyuan, student: peng-tingjun, kind: disciple}
+  - {teacher: wang-fuyuan, student: peng-tingjun, kind: disciple, note: "Also: cfi-feng-zhiqiang."}
   - {teacher: wang-fuyuan, student: wang-jiwu, kind: disciple}
-  - {teacher: hu-yaozhen, student: feng-zhiqiang, kind: disciple}
+  - {teacher: hu-yaozhen, student: feng-zhiqiang, kind: disciple, note: "Also: cfi-feng-zhiqiang (Liuhe Xinyi; the interview says nine years, his biography two)."}
   - {teacher: chen-fake, student: feng-zhiqiang, kind: other-art, note: "Wavy line: a teacher from another art (Chen style Taiji Quan)."}
   - {teacher: mu-xiuyi, student: shang-changsuo, kind: disciple}
   - {teacher: shang-changsuo, student: cao-zhiqing, kind: disciple, confidence: medium, note: "One thick line runs from Mu Xiuyi through Shang Changsuo to Cao Zhiqing; read here as a chain."}
   - {teacher: wang-jiwu, student: zhang-baoyang, kind: disciple}
   - {teacher: wang-jiwu, student: wang-lianyi, kind: disciple}
   - {teacher: zhang-baoyang, student: du-fu-kun, kind: disciple}
-  - {teacher: liu-qilan, student: wang-fuyuan, kind: disciple}
+  - {teacher: liu-qilan, student: wang-fuyuan, kind: disciple, note: "Also: cfi-feng-zhiqiang."}
   - {teacher: liu-qilan, student: li-cunyi, kind: disciple}
   - {teacher: liu-qilan, student: liu-wenhua, kind: disciple}
   - {teacher: liu-qilan, student: geng-jishan, kind: disciple}
@@ -567,7 +662,7 @@ links:
   - {teacher: li-cunyi, student: li-bintang, kind: disciple}
   - {teacher: li-cunyi, student: zhang-junfeng, kind: disciple}
   - {teacher: li-cunyi, student: chu-guiting, kind: disciple}
-  - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple}
+  - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple, note: "Also: cfi-di-guoyong-1."}
   - {teacher: li-cunyi, student: jiang-rongqiao, kind: disciple}
   - {teacher: huang-bonian, student: fu-shuyun, kind: disciple}
   - {teacher: huang-bonian, student: he-fusheng, kind: disciple}
@@ -622,7 +717,7 @@ links:
   - {teacher: guo-yunshen, student: li-bao, kind: disciple}
   - {teacher: guo-yunshen, student: huang-gin-yi, kind: disciple}
   - {teacher: guo-yunshen, student: sun-lutang, kind: student, note: Dotted line.}
-  - {teacher: guo-yunshen, student: shang-yunxiang, kind: student, note: Dotted line.}
+  - {teacher: guo-yunshen, student: shang-yunxiang, kind: student, note: "Dotted line. Also: cfi-di-guoyong-1 (Guo passed many methods to Shang)."}
   - {teacher: guo-yunshen, student: wang-xiangzhai, kind: student, note: Dotted line.}
   - {teacher: li-kuiyuan, student: sun-lutang, kind: disciple}
   - {teacher: li-bao, student: wang-xiangzhai, kind: informal, note: Thick arrow.}
@@ -646,12 +741,12 @@ links:
   - {teacher: sun-jianyun, student: liu-shuchun, kind: disciple}
   - {teacher: sun-jianyun, student: per-nyfelt, kind: disciple}
   - {teacher: sun-jianyun, student: dave-martin, kind: disciple}
-  - {teacher: shang-yunxiang, student: li-wenbin, kind: disciple}
-  - {teacher: shang-yunxiang, student: liu-huapu, kind: disciple}
+  - {teacher: shang-yunxiang, student: li-wenbin, kind: disciple, note: "Also: cfi-di-guoyong-1 (the New Style, at the end of Shang's life)."}
+  - {teacher: shang-yunxiang, student: liu-huapu, kind: disciple, note: "Also: cfi-di-guoyong-1 (the Old Style)."}
   - {teacher: shang-yunxiang, student: jin-yunting, kind: disciple}
   - {teacher: shang-yunxiang, student: pei-xirong, kind: student, note: Dashed line.}
-  - {teacher: liu-huapu, student: zhao-zhong, kind: disciple}
-  - {teacher: zhao-zhong, student: di-guoyong, kind: disciple}
+  - {teacher: liu-huapu, student: zhao-zhong, kind: disciple, note: "Also: cfi-di-guoyong-1."}
+  - {teacher: zhao-zhong, student: di-guoyong, kind: disciple, note: "Also: cfi-di-guoyong-1 (from 1963)."}
   - {teacher: di-guoyong, student: byron-jacobs, kind: disciple}
   - {teacher: jin-yunting, student: liu-hungchieh, kind: disciple}
   - {teacher: liu-hungchieh, student: bruce-frantzis, kind: informal}
@@ -831,3 +926,52 @@ links:
   - {teacher: zhang-shijie, student: chen-mo, kind: student, source: zhang-shijie-book}
   - {teacher: zhang-shijie, student: meng-yan, kind: student, source: zhang-shijie-book}
   - {teacher: zhang-shijie, student: zhang-zenghui, kind: student, source: zhang-shijie-book}
+  - {teacher: dai-longbang, student: li-luoneng, kind: uncertain, source: cfi-guo-weihan, note: "Disputed. The Hebei reading, given by Sun Lutang (1916, 1923); the article doubts it on dates. Shanxi practitioners name Dai Wenxiong, Dai family practitioners name Guo Weihan [cfi-guo-weihan]; also in cfi-dai-history as the most common theory."}
+  - {teacher: li-zheng, student: dai-longbang, kind: uncertain, source: cfi-dai-history, note: Disputed. Taigu writings and oral tradition name a Li Zheng as the one Dai learned from; cfi-xinyi-liuhe says it is unclear whether this is Zhang Zhicheng's nephew or another man of that name.}
+  - {teacher: jin-shikui, student: dai-longbang, kind: other-art, source: cfi-dai-history, note: Mantis boxing; "said to have".}
+  - {teacher: niu-xixian, student: dai-longbang, kind: uncertain, source: cfi-dai-history, note: "Disputed. Yi Quan (Mind Boxing) in Kaifeng, as Republic-period books tell it; the article: true or not."}
+  - {teacher: niu-xixian, student: guo-weihan, kind: uncertain, source: cfi-guo-weihan, note: "Disputed. Gao Jiangheng's account (Shijiadian, 1841); unverified."}
+  - {teacher: li-zheng, student: guo-weihan, kind: uncertain, source: cfi-guo-weihan, note: Disputed. An oral account given by Gao Jiangheng; unverified.}
+  - {teacher: dai-wuchang, student: dai-hongxun, kind: student, source: cfi-dai-history, note: Family. Nephew of Dai Wuchang.}
+  - {teacher: dai-kui, student: ma-erniu, kind: disciple, source: cfi-guo-weihan}
+  - {teacher: li-luoneng, student: li-guangheng, kind: uncertain, source: cfi-guo-weihan, note: "Disputed. Rests on the book Xinyi Jingyi, which the article says cannot be checked."}
+  - {teacher: guo-weihan, student: guo-saner, kind: disciple, source: cfi-guo-weihan}
+  - {teacher: guo-weihan, student: cheng-da, kind: disciple, source: cfi-guo-weihan}
+  - {teacher: guo-weihan, student: cheng-er, kind: disciple, source: cfi-guo-weihan}
+  - {teacher: guo-weihan, student: lu-haigen, kind: disciple, source: cfi-guo-weihan}
+  - {teacher: guo-weihan, student: jia-dajun, kind: disciple, source: cfi-guo-weihan}
+  - {teacher: jia-dajun, student: gao-jiangheng, kind: student, source: cfi-guo-weihan}
+  - {teacher: lu-haigen, student: guo-he, kind: student, source: cfi-guo-weihan, note: "Also: cfi-guo-weihan-2."}
+  - {teacher: guo-he, student: fan-jiayuan, kind: student, source: cfi-guo-weihan, note: "Also: cfi-guo-weihan-2."}
+  - {teacher: fan-jiayuan, student: yang-runsheng, kind: student, source: cfi-guo-weihan}
+  - {teacher: fan-jiayuan, student: yang-liren, kind: student, source: cfi-guo-weihan}
+  - {teacher: fan-jiayuan, student: fan-zhengming, kind: student, source: cfi-guo-weihan}
+  - {teacher: fan-jiayuan, student: lu-hui, kind: student, source: cfi-guo-weihan}
+  - {teacher: fan-jiayuan, student: guo-yingchang, kind: student, source: cfi-guo-weihan}
+  - {teacher: fan-jiayuan, student: guo-yingsheng, kind: student, source: cfi-guo-weihan}
+  - {teacher: dai-kui, student: duan-xifu, kind: student, source: cfi-three-fists, note: Duan Xifu's disciple Huo Yongli is called Dai Kui's grandstudent.}
+  - {teacher: duan-xifu, student: huo-yongli, kind: disciple, source: cfi-three-fists}
+  - {teacher: wang-yinghai, student: wang-zhonglian, kind: student, source: cfi-three-fists, note: Family. Son of Wang Yinghai.}
+  - {teacher: ji-longfeng, student: ma-xueli, kind: legendary, source: cfi-xinyi-liuhe, note: A popular story; the article says the tie is not clear. Ma's Luoyang descendants name an unknown wandering master instead.}
+  - {teacher: ma-xueli, student: ma-sanyuan, kind: student, source: cfi-xinyi-liuhe, note: One of three known students of Ma Xueli.}
+  - {teacher: mai-zhuangtu, student: shang-xueli, kind: student, source: cfi-xinyi-liuhe, note: Learned from both Mai Zhuangtu and Yuan Fengyi.}
+  - {teacher: yuan-changqing, student: mai-jinkui, kind: student, source: cfi-xinyi-liuhe}
+  - {teacher: ma-dayi, student: shang-yunxiang, kind: other-art, source: cfi-di-guoyong-1, note: "Gongli boxing, as a child."}
+  - {teacher: li-cunyi, student: li-caiting, kind: student, source: cfi-di-guoyong-1, note: One of the three Li of Dingxing.}
+  - {teacher: li-cunyi, student: li-wenting, kind: student, source: cfi-di-guoyong-1, note: One of the three Li of Dingxing.}
+  - {teacher: li-cunyi, student: li-yueting, kind: student, source: cfi-di-guoyong-1, note: One of the three Li of Dingxing.}
+  - {teacher: shang-yunxiang, student: shang-zhirong, kind: student, source: cfi-di-guoyong-1, note: Family. Shang's daughter; the New Style.}
+  - {teacher: wu-binlou, student: di-guoyong, kind: other-art, source: cfi-di-guoyong-1, note: Chuojiao Fanzi.}
+  - {teacher: wu-hongpu, student: che-yizhai, kind: other-art, source: cfi-che-xingyi, note: "Shaolin boxing, from 1848."}
+  - {teacher: wang-changdong, student: che-yizhai, kind: other-art, source: cfi-che-xingyi, note: "Shaolin boxing, from 1848."}
+  - {teacher: che-yizhai, student: lu-xuelong, kind: disciple, source: cfi-che-xingyi, note: Named among Che's best-known disciples.}
+  - {teacher: wei-changyi, student: li-fuzhen, kind: other-art, source: cfi-che-xingyi, note: Chuojiao.}
+  - {teacher: sun-lutang, student: bu-xuekuan, kind: other-art, source: cfi-che-xingyi, note: Taijiquan and Baguazhang.}
+  - {teacher: bu-xuekuan, student: sun-deyi, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
+  - {teacher: bu-xuekuan, student: zhang-yongyi, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
+  - {teacher: bu-xuekuan, student: yan-yuewu, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
+  - {teacher: bu-xuekuan, student: wu-chaoxiang, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
+  - {teacher: bu-xuekuan, student: li-yingang, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
+  - {teacher: bu-xuekuan, student: che-caizao, kind: disciple, source: cfi-che-xingyi}
+  - {teacher: che-caizao, student: che-xiangqian, kind: student, source: cfi-che-xingyi, note: from 1950}
+  - {teacher: peng-tingjun, student: hu-yaozhen, kind: student, source: cfi-feng-zhiqiang, note: "The interview: Hu studied from Wang Fuyuan and his disciple Peng Tingjuan."}

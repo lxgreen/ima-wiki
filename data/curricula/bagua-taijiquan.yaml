@@ -1,0 +1,24 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: bagua-taijiquan
+name: Bagua Taijiquan
+alsoKnownAs: [Bagua Taiji Boxing]
+family: Internal arts
+summary: The Taijiquan handed down through Xia Guoxun, Liu Dekuan, Cheng Haiting and Guo Zhushan, as Jarek Szymanski described it. Neigong, single movements alone and with a partner, routines, pushing hands and free fighting.
+taughtIn:
+  - {lineage: baguazhang, line: bagua-taiji}
+sources:
+  - {title: "Origins and features of Bagua Taijiquan", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/bagua/baguatjq.html"}
+sections:
+  - name: Foundations
+    items: [Bagua Taijiquan Neigong, Bagua Taiji Gong, Gong Bu, Xu Bu]
+  - name: Single movements, alone
+    items: [Da Lan Que Wei (Big Grasp the Bird's Tail), Yun Shou (Wave Hands like Clouds), Da Bai He Liang Chi (Big White Crane Spreads its Wings), Teng Kong Ao Bu (Jump and Twist Step), Yan Zi Xi Shui (Swallow Plays in Water), San Yan Zhou (Three Hidden Elbows)]
+  - name: Single movements, with a partner
+    items: [Huang Ying Luo Jia (Oriole Lands on Rack), Yun Kai Shou (Wave and Open Hands like Clouds), Ye Ma Fen Zong]
+  - name: Short sequences
+    items: [Wan Gong She Yan (Bend Bow and Shoot Wild Goose), Zai Chui (Falling Fist), Gai Ma Chui (Horse Covering Fist), Wo Hu Ting Feng (Lying Tiger Listens to Wind)]
+  - name: Routines
+    items: [Bagua Taijiquan routine, Kun Bagua Taijiquan, Bagua Taijijian (sword)]
+  - name: Partner practice
+    items: [Tuishou (fixed and moving step), San Shou (free fighting)]

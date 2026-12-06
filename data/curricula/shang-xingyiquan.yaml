@@ -1,0 +1,37 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: shang-xingyiquan
+name: Shang style Xingyiquan
+alsoKnownAs: [Shang Yunxiang's Xingyiquan]
+family: Internal arts
+summary: Hebei Xingyiquan as taught in Shang Yunxiang's line (Liu Huapu, Zhao Zhong, Di Guoyong), as Di Guoyong described it in two interviews with Jarek Szymanski. Eagle Seize is called its mother fist.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: shang-yunxiang}
+sources:
+  - {title: "Interview with Mr. Di Guoyong, Xingyiquan expert from Beijing (Part 1)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyong.html"}
+  - {title: "Interview with Mr. Di Guoyong (Part 2)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
+sections:
+  - name: Standing
+    items: [San Ti Shi, Standing Methods (Zhuang Gong)]
+  - name: Foundations
+    items:
+      - {name: Eagle Seize (Ying Zhuo), note: "The \"mother fist\"."}
+      - Five Elements Fists (Wu Xing Quan)
+      - Twelve (Animal) Shapes (Shi Er Xing)
+      - Half-step Crushing Fist
+  - name: Single empty-hand routines
+    items: [Linked Fists (Lian Huan Quan), Six Harmonies (Liu He), Eight Postures (Ba Shi), Twelve Powerful Strikes (Shi Er Hong Chui), Mixed Strikes (Za Shi Chui)]
+  - name: Matched empty-hand routines
+    items:
+      - Five Elements Cannon (Wu Xing Pao)
+      - {name: Safe Body Cannon (An Shen Pao), note: "Called Cannon Close to the Body (Ai Shen Pao) in Shanxi."}
+  - name: Eight Characters Method (Ba Zi Gong)
+    items: [Zhan, Jie, Guo, Kua, Tiao, Ding, Yun, Ling]
+  - name: Weapons
+    note: "Five Elements, linked and Six Harmonies routines for each of the common weapons."
+    items: [Broadsword (Dao), Straight Sword (Jian), Stick (Gun), Spear (Qiang), Unicorn's Horn Broadsword (Lin Jiao Dao), Phoenix Wing Dang (Feng Chi Dang), Long pole (Da Ganzi)]
+  - name: Powers
+    items: [Qi Zuan Luo Fan (Rising, Drilling, Falling, Overturning), Wave Overturning Power (Fan Lang Jin), Wading Power (Tang Jin), Stepping on Power (Cai Jin), Explosive Power (Bao Fa Jin), Shaking Power (Dou Lou Jin)]
+  - name: Three Methods of Practice (San Zhong Lianfa)
+    note: "Guo Yunshen's three levels; Shanxi branches often reject treating them as steps."
+    items: [Obvious Power (Ming Jin), Hidden Power (An Jin), Neutralizing Power (Hua Jin)]
