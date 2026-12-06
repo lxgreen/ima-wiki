@@ -17,6 +17,22 @@ their ids.
 `sources:` at the top lists sources used by people's facts and years. A fact may also name a lineage
 source as `<lineage id>/<source id>`.
 
+## `bios/<id>.yaml`: a short life and a photo
+
+One file per person, named by the person's id, kept apart from `people.yaml` so that a bio can be
+edited on its own. Only for people known to be dead: either `people.yaml` gives a year of death, or
+the file says `deceased: {source}`. Someone who may be alive gets no bio and no photo.
+
+| Field | Meaning |
+|---|---|
+| `id` | the person's id in `people.yaml` |
+| `deceased` | `{source}`, when `people.yaml` has no year of death |
+| `bio` | `[{text, sources: [ids]}]`, a few sentences in our own words, each with its sources |
+| `sources` | `[{id, title, url, read?}]`, sources used only here; `people.yaml` and lineage sources may be cited too |
+| `photo` | `{file, width, height, caption, author, license, licenseTag?, licenseUrl?, source, alt?}`; the image is `data/photos/<file>`, `source` its page on Wikimedia Commons |
+
+Accepted photo licences: public domain, CC0, CC BY, CC BY-SA (a CC licence needs `licenseUrl`).
+
 ## `lineages/<id>.yaml`: one lineage
 
 | Field | Meaning |

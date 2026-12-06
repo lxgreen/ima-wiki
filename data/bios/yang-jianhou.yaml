@@ -1,0 +1,9 @@
+# Bio of yang-jianhou: CC0 1.0 (see LICENSE.md). Every sentence names its sources; written in our own words.
+id: yang-jianhou
+deceased: {source: wp-yang-jianhou}
+bio:
+  - {text: "Born in 1839, the third son of Yang Luchan.", sources: [wp-yang-jianhou, wp-yang-luchan]}
+  - {text: "His sons Yang Shaohou and Yang Chengfu both became tai chi teachers.", sources: [wp-yang-luchan]}
+  - {text: "Tian Zhaolin was among his students. He died in 1917.", sources: [wp-yang-jianhou]}
+sources:
+  - {id: wp-yang-jianhou, title: "\"Yang Jianhou\", English Wikipedia", url: "https://en.wikipedia.org/wiki/Yang_Jianhou", read: "Read on 2026-12-06 for this bio."}

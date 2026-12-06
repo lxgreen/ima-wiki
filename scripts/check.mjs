@@ -2,7 +2,9 @@
 // Fails on: invalid YAML, duplicate ids, a link, line or member naming nobody, a link with an unknown
 // source or kind, someone their own teacher, a fact or year without a source, a curriculum placed
 // under a lineage or person that does not exist, a curriculum or lineage without sources.
-import { loadData, splitItem } from "./data.mjs";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import { loadData, splitItem, ROOT } from "./data.mjs";
 
 const d = loadData();
 const errors = [...d.errors];
@@ -94,10 +96,39 @@ for (const { file, doc } of d.books) {
   if (doc.compareWith && !d.lineages.some((l) => l.doc.id === doc.compareWith)) err(file, `compareWith: unknown lineage "${doc.compareWith}"`);
 }
 
+// Bios and photos: one file per person in data/bios/. Only for people known to be dead: a year of
+// death in people.yaml, or `deceased` naming a source that says so. Photos only from open sources.
+const PHOTO_LICENCES = new Set(["Public domain", "CC0 1.0", "CC BY 4.0", "CC BY-SA 4.0", "CC BY 3.0", "CC BY-SA 3.0", "CC BY 2.0", "CC BY-SA 2.0"]);
+for (const { file, slug, doc } of d.bios) {
+  const p = people.get(doc.id);
+  if (doc.id !== slug) err(file, `id ${doc.id} differs from the file name`);
+  if (!p) { err(file, `${doc.id} is not in people.yaml`); continue; }
+  const local = new Set((doc.sources ?? []).map((s) => s.id));
+  for (const s of doc.sources ?? []) if (!s.id || !s.title || !s.url) err(file, `a source needs id, title and url: ${JSON.stringify(s)}`);
+  const known = (s) => local.has(s) || sourceKeys.has(s);
+  if (!p.died) {
+    if (!doc.deceased?.source) err(file, `${doc.id} has no year of death: a bio or photo needs deceased: {source} (living people get none)`);
+    else if (!known(doc.deceased.source)) err(file, `deceased: unknown source ${doc.deceased.source}`);
+  }
+  if (!doc.bio?.length && !doc.photo) err(file, "neither bio nor photo");
+  for (const b of doc.bio ?? []) {
+    if (!b.text) err(file, `a bio sentence without text`);
+    if (!b.sources?.length) err(file, `"${String(b.text).slice(0, 40)}...": no sources`);
+    for (const s of b.sources ?? []) if (!known(s)) err(file, `unknown source ${s}`);
+  }
+  if (doc.photo) {
+    const ph = doc.photo;
+    for (const k of ["file", "width", "height", "caption", "author", "license", "source"]) if (ph[k] == null) err(file, `photo: missing ${k}`);
+    if (ph.license && !PHOTO_LICENCES.has(ph.license)) err(file, `photo: licence "${ph.license}" is not an open licence this wiki accepts`);
+    if (ph.license && ph.license !== "Public domain" && !ph.licenseUrl) err(file, "photo: a CC licence needs licenseUrl");
+    if (ph.file && !existsSync(join(ROOT, "data/photos", ph.file))) err(file, `photo: data/photos/${ph.file} does not exist`);
+  }
+}
+
 if (errors.length) {
   console.error(`${errors.length} problem(s):\n` + errors.map((e) => `  - ${e}`).join("\n"));
   process.exit(1);
 }
 console.log(
-  `Data OK: ${d.people.length} people, ${d.lineages.length} lineages, ${d.curricula.length} curricula, ${d.books.length} books.`,
+  `Data OK: ${d.people.length} people, ${d.lineages.length} lineages, ${d.curricula.length} curricula, ${d.books.length} books, ${d.bios.length} bios.`,
 );
