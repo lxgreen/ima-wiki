@@ -211,7 +211,7 @@ people:
   - {id: "bao-ding", name: "Bao Ding", alsoKnownAs: ["Bao Xianting"], born: 1865, died: 1942, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
   - {id: "batuo", name: "Batuo", alsoKnownAs: ["Buddhabhadra"]}
   - {id: "ben-bar", name: "Ben Bar"}
-  - {id: "ben-lo", name: "Ben Lo", alsoKnownAs: ["Benjamin Lo"]}
+  - {id: "ben-lo", name: "Ben Lo", alsoKnownAs: ["Benjamin Lo"], born: 1927, died: 2018, yearsSource: "taijiquan/mt-ben-lo"}
   - {id: "benny-davidesko", name: "Benny Davidesko"}
   - {id: "bernard-kwan", name: "Bernard Kwan"}
   - {id: "bi-chengxia", name: "Bi Chengxia", alsoKnownAs: ["Yunpan Laozu", "Dong Menglin", "Huang Guan Daoren", "Bi Dengxia", "Dong Linmeng"]}
@@ -316,7 +316,7 @@ people:
   - {id: "chen-jingming", name: "Chen Jingming", alsoKnownAs: ["陳景銘"]}
   - {id: "chen-jingyi", name: "Chen Jingyi"}
   - {id: "chen-jinpo", name: "Chen Jinpo", alsoKnownAs: ["陈金坡"]}
-  - {id: "chen-jishen", name: "Chen Jishen"}
+  - {id: "chen-jishen", name: "Chen Jishen", born: 1809, died: 1865, yearsSource: "taijiquan/mt-chen-lineage"}
   - {id: "chen-kedi", name: "Chen Kedi"}
   - {id: "chen-kezhong", name: "Chen Kezhong", born: 1908, died: 1960, yearsSource: "taijiquan/cfi-small-frame"}
   - {id: "chen-lei", name: "Chen Lei", alsoKnownAs: ["陈磊"]}
@@ -355,7 +355,7 @@ people:
   - {id: "chen-yonghua", name: "Chen Yonghua"}
   - {id: "chen-youben", name: "Chen Youben", alsoKnownAs: ["陳有本"]}
   - {id: "chen-youlun", name: "Chen Youlun"}
-  - {id: "chen-zhaokui", name: "Chen Zhaokui", alsoKnownAs: ["陈照奎"]}
+  - {id: "chen-zhaokui", name: "Chen Zhaokui", alsoKnownAs: ["陈照奎"], born: 1928, died: 1981, yearsSource: "taijiquan/mt-chen-lineage"}
   - {id: "chen-zhaopi", name: "Chen Zhaopi", alsoKnownAs: ["陈照丕"]}
   - {id: "chen-zhengru", name: "Chen Zhengru"}
   - {id: "chen-zhiyi", name: "Chen Zhiyi"}
@@ -628,7 +628,7 @@ people:
   - {id: "harn-ching-tang", name: "Harn Ch'ing T'ang", alsoKnownAs: ["Han Qingtan"]}
   - {id: "harold-bellamy", name: "Harold Bellamy"}
   - {id: "harvey-sober", name: "Harvey Sober"}
-  - {id: "hawkins-cheung", name: "Hawkins Cheung"}
+  - {id: "hawkins-cheung", name: "Hawkins Cheung", died: 2019, yearsSource: "wing-chun/mt-hawkins-cheung"}
   - {id: "he-fusheng", name: "He Fusheng"}
   - {id: "he-jinghan", name: "He Jinghan"}
   - {id: "he-puren", name: "He Puren"}
@@ -707,7 +707,7 @@ people:
   - {id: "ip-shui", name: "Ip Shui"}
   - {id: "ip-tai-tak", name: "Ip Tai Tak"}
   - {id: "jake-burroughs", name: "Jake Burroughs"}
-  - {id: "james-cama", name: "James Cama"}
+  - {id: "james-cama", name: "James Cama", died: 2014, yearsSource: "wing-chun/mt-james-cama"}
   - {id: "james-mcneil", name: "James McNeil"}
   - {id: "jan-silberstorff", name: "Jan Silberstorff"}
   - {id: "jason-argos", name: "Jason Argos", alsoKnownAs: ["Kip Athan"]}
@@ -1141,7 +1141,7 @@ people:
   - {id: "ning-hongliang", name: "Ning Hongliang"}
   - {id: "nir-malhi", name: "Nir Malhi"}
   - {id: "nitzan-oren", name: "Nitzan Oren"}
-  - {id: "niu-chunming", name: "Niu Chunming"}
+  - {id: "niu-chunming", name: "Niu Chunming", born: 1881, died: 1961, yearsSource: "taijiquan/mt-niu-chunming"}
   - {id: "niu-xixian", name: "Niu Xixian"}
   - {id: "noam-klement", name: "Noam Klement"}
   - {id: "ou-yang", name: "Ou Yang"}
@@ -1215,7 +1215,7 @@ people:
   - {id: "shen-chaoqin", name: "Shen Chaoqin"}
   - {id: "shen-hongxun", name: "Shen Hongxun", alsoKnownAs: ["沈洪訓", "沈洪勳"], born: 1939, died: 2011, yearsSource: "taijiquan/tl-shen-hongxun"}
   - {id: "shen-jiarui", name: "Shen Jiarui"}
-  - {id: "shen-jiazhen", name: "Shen Jiazhen"}
+  - {id: "shen-jiazhen", name: "Shen Jiazhen", born: 1891, died: 1972, yearsSource: "taijiquan/mt-chen-lineage"}
   - {id: "shen-yangde", name: "Shen Yangde", alsoKnownAs: ["沈扬徳", "Sim Yang Tek"]}
   - {id: "shi-chenxu", name: "Shi Chenxu"}
   - {id: "shi-dechan", name: "Shi Dechan", alsoKnownAs: ["释德禅"]}
@@ -1556,7 +1556,7 @@ people:
   - {id: "yang-zhaolin", name: "Yang Zhaolin"}
   - {id: "yang-zhenduo", name: "Yang Zhenduo", born: 1926, died: 2020, yearsSource: "taijiquan/rsf-yang-zhenduo"}
   - {id: "yaniv-cohen", name: "Yaniv Cohen"}
-  - {id: "yao-chengguang", name: "Yao Chengguang"}
+  - {id: "yao-chengguang", name: "Yao Chengguang", died: 2026, yearsSource: "xingyi-xinyi/mt-yao-chengguang"}
   - {id: "yao-chengrong", name: "Yao Chengrong"}
   - {id: "yao-jizu", name: "Yao Jizu"}
   - id: yao-zongxun
@@ -1635,7 +1635,7 @@ people:
   - {id: "zhang-huchen", name: "Zhang Huchen"}
   - {id: "zhang-jingxing", name: "Zhang Jingxing"}
   - {id: "zhang-ju", name: "Zhang Ju"}
-  - {id: "zhang-junfeng", name: "Zhang Junfeng"}
+  - {id: "zhang-junfeng", name: "Zhang Junfeng", born: 1902, died: 1974, yearsSource: "baguazhang/mt-zhang-junfeng"}
   - {id: "zhang-kefa", name: "Zhang Kefa", alsoKnownAs: ["ג'אנג קי פה"]}
   - {id: "zhang-kezhi", name: "Zhang Kezhi", alsoKnownAs: ["張克治"]}
   - {id: "zhang-lijian", name: "Zhang Lijian", alsoKnownAs: ["张利剑"]}
