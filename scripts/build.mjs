@@ -175,6 +175,7 @@ function lineagePage({ doc: l, file }) {
     return `<li class="link-${esc(kind)}${kids.length && !open ? " folded" : ""}">${card}${kids.length ? `<ul>${kids.map((k) => node(k.student, k, depth + 1)).join("")}</ul>` : ""}</li>`;
   };
   const tree = `<div class="chart-tools"><button type="button" data-all="open">Unfold all</button><button type="button" data-all="fold">Fold to ${OPEN_DEPTH} generations</button><input type="search" class="find" placeholder="Find in this lineage" aria-label="Find in this lineage"><span class="legend">Links come from source [1] unless marked. <i class="l-disciple"></i>disciple <i class="l-student"></i>student <i class="l-legendary"></i>legend or disputed</span></div>
+<div class="stepper" aria-live="polite"></div>
 <div class="chart-wrap"><ul class="chart">${roots.map((r) => node(r, null, 0)).join("")}</ul></div>`;
   const other = (l.links ?? []).filter((k) => !TREE_KINDS.has(k.kind));
   const lic = LICENCE[licenceOf(l)];

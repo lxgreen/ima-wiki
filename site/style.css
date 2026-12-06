@@ -191,18 +191,32 @@ footer { max-width: 1080px; margin: 0 auto; padding: 16px 24px 40px; font-size: 
 .fold[aria-expanded="false"] { background: var(--red); color: #fff; }
 :root[data-theme="yin"] .fold[aria-expanded="false"] { color: #120d0c; }
 
-/* Phones: the same tree as an outline that folds, read top to bottom */
+/* Phones: one generation at a time. The path above, the person, their students below. */
+.stepper { display: none; }
 @media (max-width: 700px) {
-  .chart-wrap { width: auto; margin: 0; padding: 0; overflow: visible; }
-  .chart { display: block; --gap: 12px; --mid: 20px; }
-  .chart li { display: block; padding-left: var(--gap); }
-  .chart > li { padding-left: 0; }
-  .chart ul { padding-left: 6px; }
-  .node .who { display: flex; flex-direction: column; line-height: 1.25; }
-  .node .who .years { font-size: 13px; }
-  .fold { margin-left: auto; }
-  .chart ul::before { display: none; }
-  .chart ul > li:first-child::before { top: 0; }
-  .node { display: flex; white-space: normal; min-height: 36px; margin: 3px 0; padding: 4px 8px; }
+  .chart-wrap, .chart-tools [data-all], .legend { display: none; }
   .chart-tools .find { width: 100%; }
+  .stepper { display: block; }
+  .crumbs { display: flex; flex-wrap: wrap; gap: 2px 6px; font-size: 14px; color: var(--sub); margin: 4px 0 10px; }
+  .crumbs button { border: 0; background: none; padding: 0; font: inherit; color: var(--sub); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; cursor: pointer; }
+  .crumbs .sep { opacity: 0.6; }
+  .here { padding: 4px 0 12px; border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 var(--relief-hi); }
+  .here .name { font-family: var(--title); font-size: 30px; line-height: 1.2; filter: url(#press); }
+  .here .name a { text-decoration: none; }
+  .here .info { color: var(--sub); font-size: 14px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 2px; }
+  .steps-title { font-family: var(--medium); color: var(--sub); font-size: 14px; margin: 14px 0 2px; }
+  .steps { list-style: none; margin: 0; padding: 0; }
+  .steps li { border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 var(--relief-hi); }
+  .steps button {
+    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 8px 2px;
+    border: 0; background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  }
+  .steps .line { width: 22px; flex: none; border-top: 1.5px solid var(--ink); opacity: 0.6; }
+  .steps .line.l-student { border-top-style: dashed; }
+  .steps .line.l-legendary, .steps .line.l-uncertain { border-top: 1.5px dotted var(--red); opacity: 1; }
+  .steps .who { flex: 1; display: flex; flex-direction: column; line-height: 1.3; }
+  .steps .who small { color: var(--sub); font-size: 13px; }
+  .steps .more { font-family: var(--medium); font-size: 13px; color: var(--red-text); white-space: nowrap; }
+  .steps .ghost { color: var(--sub); }
+  .steps li.hit button { box-shadow: inset 3px 0 0 var(--red); padding-left: 8px; }
 }
