@@ -222,7 +222,7 @@ people:
   - {id: "bp-chan", name: "B.P. Chan"}
   - {id: "brian-r-hall", name: "Brian R. Hall"}
   - {id: "bruce-frantzis", name: "Bruce Frantzis"}
-  - {id: "bruce-lee", name: "Bruce Lee"}
+  - {id: "bruce-lee", name: "Bruce Lee", died: 1973, yearsSource: "wing-chun/kfm-bruce-lee"}
   - {id: "bu-bingquan", name: "Bu Bingquan"}
   - {id: "bu-enfu", name: "Bu Enfu"}
   - {id: "bu-xuekuan", name: "Bu Xuekuan", born: 1876, died: 1971, yearsSource: "xingyi-xinyi/cfi-che-xingyi"}
@@ -231,7 +231,7 @@ people:
   - {id: "cai-gang", name: "Cai Gang"}
   - {id: "cai-gongjing", name: "Cai Gongjing", alsoKnownAs: ["蔡公頸", "蔡公頌 (zh.wikipedia)"]}
   - {id: "cai-guiqin", name: "Cai Guiqin"}
-  - {id: "cai-longyun", name: "Cai Longyun", alsoKnownAs: ["蔡龍雲"]}
+  - {id: "cai-longyun", name: "Cai Longyun", alsoKnownAs: ["蔡龍雲"], born: 1928, died: 2015, yearsSource: "chaquan-huaquan-jingwu/kfm-cai-longyun"}
   - {id: "cai-mao", name: "Cai Mao"}
   - {id: "cai-tai", name: "Cai Tai"}
   - {id: "cai-wanzhi", name: "Cai Wanzhi"}
@@ -399,11 +399,11 @@ people:
   - {id: "chin-king-woon", name: "Chin King Woon"}
   - {id: "ching-cho", name: "Ching Cho", alsoKnownAs: ["青草和尚"]}
   - {id: "chiu-chi-ling", name: "Chiu Chi-ling"}
-  - {id: "chiu-chuk-kai", name: "Chiu Chuk Kai"}
+  - {id: "chiu-chuk-kai", name: "Chiu Chuk Kai", born: 1900, died: 1991, yearsSource: "praying-mantis/kfm-cck-tcpm"}
   - {id: "chiu-chung", name: "Chiu Chung"}
   - {id: "chiu-kau", name: "Chiu Kau", alsoKnownAs: ["Chiu Kao"]}
   - {id: "chiu-kow", name: "Chiu Kow", born: 1895, died: 1995, yearsSource: "hung-gar/cdk-chiu-wai"}
-  - {id: "chiu-wai", name: "Chiu Wai"}
+  - {id: "chiu-wai", name: "Chiu Wai", born: 1931, died: 2023, yearsSource: "hung-gar/kfm-chiu-wai"}
   - {id: "cho-duk-sang", name: "Cho Duk-sang"}
   - {id: "cho-sam", name: "Cho Sam", alsoKnownAs: ["曹森"]}
   - {id: "choi-dit-ngau", name: "Choi Dit-Ngau"}
@@ -448,7 +448,7 @@ people:
   - {id: "dang-fong", name: "Dang Fong", alsoKnownAs: ["Tang Fung"]}
   - {id: "dao-ji-seng", name: "Dao Ji Seng"}
   - {id: "dave-martin", name: "Dave Martin"}
-  - {id: "david-chin", name: "David Chin"}
+  - {id: "david-chin", name: "David Chin", born: 1943, died: 2020, yearsSource: "xingyi-xinyi/kfm-david-chin"}
   - {id: "david-lenkovitzki", name: "David Lenkovitzki"}
   - {id: "deng-fuxin", name: "Deng Fuxin"}
   - {id: "deng-fuxing", name: "Deng Fuxing"}
@@ -508,7 +508,7 @@ people:
   - {id: "filipe-bido", name: "Filipe Bido"}
   - {id: "filippo-cuciuffo", name: "Filippo Cuciuffo"}
   - {id: "fok-bo-chuen", name: "Fok Bo-chuen"}
-  - {id: "fong-ha", name: "Fong Ha"}
+  - {id: "fong-ha", name: "Fong Ha", died: 2019, yearsSource: "xingyi-xinyi/kfm-fong-ha"}
   - {id: "fong-wing-chun", name: "Fong Wing-chun", alsoKnownAs: ["Fang Qiniang"]}
   - {id: "fong-yuk-su", name: "Fong Yuk Su", alsoKnownAs: ["Fong Yuk Syu"]}
   - {id: "forrest-chang", name: "Forrest Chang"}
@@ -692,7 +692,7 @@ people:
       - {text: "Co-founder of the Chin Woo (Jingwu) Athletic Association, a martial arts school in Shanghai.", sources: [wp-huo-yuanjia]}
       - {text: "Died in Shanghai in 1910.", sources: [wp-huo-yuanjia]}
   - {id: "igor-zakashenski", name: "Igor Zakashenski"}
-  - {id: "ip-ching", name: "Ip Ching"}
+  - {id: "ip-ching", name: "Ip Ching", born: 1936, died: 2020, yearsSource: "wing-chun/kfm-ip-ching"}
   - {id: "ip-chun", name: "Ip Chun", alsoKnownAs: ["葉準"]}
   - id: ip-man
     name: "Ip Man"
@@ -714,7 +714,7 @@ people:
   - {id: "jee-shim", name: "Jee Shim"}
   - {id: "jee-sin", name: "Jee Sin", alsoKnownAs: ["至善"]}
   - {id: "jeong-yim", name: "Jeong Yim", alsoKnownAs: ["張炎", "Cheung Hung-sing (張鴻勝)"]}
-  - {id: "jesse-glover", name: "Jesse Glover"}
+  - {id: "jesse-glover", name: "Jesse Glover", died: 2012, yearsSource: "wing-chun/kfm-jesse-glover"}
   - {id: "jew-long", name: "Jew Long"}
   - id: ji-longfeng
     name: "Ji Longfeng"
@@ -798,7 +798,7 @@ people:
   - {id: "lai-chin", name: "Lai Chin", alsoKnownAs: ["Liquan Seng"]}
   - {id: "lai-tianzhao", name: "Lai Tianzhao"}
   - {id: "lam-chan-gwong", name: "Lam Chan-gwong", alsoKnownAs: ["林燦光"]}
-  - {id: "lam-cho", name: "Lam Cho", alsoKnownAs: ["林祖"]}
+  - {id: "lam-cho", name: "Lam Cho", alsoKnownAs: ["林祖"], died: 2012, yearsSource: "hung-gar/kfm-lam-cho"}
   - {id: "lam-chun-fai", name: "Lam Chun-fai", alsoKnownAs: ["林鎮輝"]}
   - {id: "lam-fuk-sing", name: "Lam Fuk-sing", alsoKnownAs: ["林福成"]}
   - {id: "lam-hao-hing", name: "Lam Hao-hing"}
@@ -1069,7 +1069,7 @@ people:
   - {id: "luo-dexiu", name: "Luo Dexiu"}
   - {id: "luo-guangyu", name: "Luo Guangyu", alsoKnownAs: ["羅光玉"]}
   - {id: "luo-jinhua", name: "Luo Jinhua"}
-  - {id: "luo-rongqiang", name: "Luo Rongqiang", alsoKnownAs: ["Mai Yu Qiang"]}
+  - {id: "luo-rongqiang", name: "Luo Rongqiang", alsoKnownAs: ["Mai Yu Qiang"], born: 1938, died: 2023, yearsSource: "bak-mei-lung-ying/kfm-mai-yu-qiang"}
   - {id: "luo-shiguang", name: "Luo Shiguang"}
   - {id: "luo-shimao", name: "Luo Shimao"}
   - {id: "luo-xingwu", name: "Luo Xingwu"}
@@ -1226,7 +1226,7 @@ people:
   - {id: "shi-lei", name: "Shi Lei"}
   - {id: "shi-qingsheng", name: "Shi Qingsheng"}
   - {id: "shi-shaonan", name: "Shi Shaonan"}
-  - {id: "shi-suxi", name: "Shi Suxi", alsoKnownAs: ["释素喜", "Geng Jinzhu 耿金柱"]}
+  - {id: "shi-suxi", name: "Shi Suxi", alsoKnownAs: ["释素喜", "Geng Jinzhu 耿金柱"], born: 1926, died: 2006, yearsSource: "shaolin/kfm-shi-suxi"}
   - {id: "shi-xiaowu", name: "Shi Xiaowu"}
   - {id: "shi-xingzheng", name: "Shi Xingzheng", alsoKnownAs: ["释行正", "释正行 (as S18 writes it)"]}
   - {id: "shi-yinle", name: "Shi Yinle", alsoKnownAs: ["释印乐"]}
@@ -1263,7 +1263,7 @@ people:
   - {id: "sun-he", name: "Sun He"}
   - {id: "sun-hongyan", name: "Sun Hongyan"}
   - {id: "sun-jianguo", name: "Sun Jianguo"}
-  - {id: "sun-jianyun", name: "Sun Jianyun", alsoKnownAs: ["孙剑云"]}
+  - {id: "sun-jianyun", name: "Sun Jianyun", alsoKnownAs: ["孙剑云"], died: 2003, yearsSource: "taijiquan/kfm-sun-jianyun"}
   - id: sun-lutang
     name: "Sun Lutang"
     alsoKnownAs: ["孙禄堂"]
@@ -1410,7 +1410,7 @@ people:
       - {text: "Practised and taught acupuncture, Dit Da and other traditional Chinese medicine at his family's Po Chi Lam clinic.", sources: [wp-wong-fei-hung]}
       - {text: "Two museums in his birthplace of Foshan honour him; he has been the subject of many films and TV series.", sources: [wp-wong-fei-hung]}
   - {id: "wong-fook-go", name: "Wong Fook Go"}
-  - {id: "wong-jack-man", name: "Wong Jack Man"}
+  - {id: "wong-jack-man", name: "Wong Jack Man", born: 1941, died: 2018, yearsSource: "praying-mantis/kfm-wong-jack-man"}
   - {id: "wong-kam-hung", name: "Wong Kam Hung"}
   - id: wong-kei-ying
     name: "Wong Kei-ying"
@@ -1648,7 +1648,7 @@ people:
   - {id: "zhang-songlin", name: "Zhang Songlin", alsoKnownAs: ["张松林"]}
   - {id: "zhang-wanying", name: "Zhang Wanying"}
   - {id: "zhang-wencheng", name: "Zhang Wencheng"}
-  - {id: "zhang-wenguang", name: "Zhang Wenguang", alsoKnownAs: ["張文廣"]}
+  - {id: "zhang-wenguang", name: "Zhang Wenguang", alsoKnownAs: ["張文廣"], born: 1915, died: 2010, yearsSource: "baguazhang/kfm-zhang-wenguang"}
   - {id: "zhang-xiangwu", name: "Zhang Xiangwu"}
   - {id: "zhang-yan", name: "Zhang Yan", alsoKnownAs: ["张彦"]}
   - {id: "zhang-yaoting", name: "Zhang Yaoting"}
