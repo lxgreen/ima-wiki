@@ -1,0 +1,52 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: vietnamese-wing-chun
+name: Vietnamese Wing Chun
+alsoKnownAs: [Vĩnh Xuân, Vinh Xuan, Vietnam Wing Chun, Vinh Xuan Quyen Phai]
+family: Southern arts
+summary: The line of Nguyen Te Cong (Yuen Chai Wan). Two lists that do not agree, kept apart, one from an encyclopedia of Wing Chun and one from a school of the line. Spellings as each source prints them.
+sources:
+  - {title: Vietnam Wing Chun System, by: WingChunPedia, url: "https://wingchunpedia.org/pmwiki.php/WCP/VietnamWingChun"}
+  - {title: Tieu Hinhy (Little Idea form), by: WingChunPedia, url: "https://wingchunpedia.org/pmwiki.php/WCP/TieuHinhy"}
+  - {title: Curriculum of Vietnam Wing Chun, by: "Igor Astashev, at Everything Wing Chun", url: "https://www.everythingwingchun.com/igor-astashev-vietnam-wing-chun-dvds-books-s/97.htm"}
+sections:
+  - name: Forms
+    note: "The detailed list of WingChunPedia, elementary level."
+    items:
+      - {name: Tieu Hinhy, note: "The little idea; taught first."}
+      - {name: Tieu Mai Hoa, note: "The bud of the plum tree."}
+      - {name: Dai Mai Hoa, note: "The bloom of the plum tree."}
+      - {name: Ngu-Hinh Quyen, note: "Five animal form."}
+      - {name: Tam Kiêu, note: "Seeking the bridge."}
+  - name: Sets of 108 movements
+    note: "Intermediate level of the same list."
+    items: [Bare-handed 108 movements, Yin Yang 108 movements, 108 movements in the four directions, Pa-Qua 108 movements, Tai Chi 108 movements, 108 movements of the wooden dummy, 108 movements in permutation, 108 movements of free comb]
+  - name: Forms in Cantonese names
+    note: "The short modern student list of WingChunPedia."
+    items: [Siu Lien Tao, Siu Mui Fa, Dai Mui Fa, Hok Ying Sao Bo, Muk Yan Jong]
+  - name: Forms of Igor Astashev's school
+    note: "As the school's own list spells them."
+    items: [Ba Thu Phap, Tieu Luin Dau, Mai Hua Bo, Khac Khin Ty Bo, Tieu Hin Yi, Khan Long Phap Ho Quyin, Tieu Mai Hua, Mop Nian Suon Thu Phap]
+  - name: Kicks
+    items: [Basic kicks, Supplementary kicks]
+  - name: Partner work
+    items:
+      - Chi Sao
+      - Sticky hands 108 movements
+      - {name: Niem Thu, note: "Sticky hands, in the school's spelling."}
+      - {name: Li Thu, note: "Fighting hands."}
+  - name: Weapons
+    items:
+      - {name: Luc Diem Ban Con, note: "Six and a half point pole."}
+      - {name: Bat Tram Dao, note: "Eight slashing knives; the school writes Tam Cham Dao."}
+      - {name: Vu Hoa Dao, note: "Saber."}
+      - {name: Gim, note: "Sword."}
+      - {name: Da Pa, note: "Trident."}
+  - name: Qigong and inner work
+    items:
+      - {name: Ngu Hinh Khi Cong, note: "Qigong of the five animals; also Ng Ying Hei Gung, Ngu Khin Khi Cong."}
+      - Kim Cuong Noi Cong
+      - Eight segments of Brocade
+      - I Chin Ching
+      - Loi Oanh Chuong
+      - Hard and soft Khi Cong

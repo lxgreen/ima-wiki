@@ -1,0 +1,833 @@
+# The Xing Yi / Xin Yi lineage as data.
+#
+# LICENCE: unlike the rest of data/, this file is CC BY-SA 4.0, not CC0. Most of its links are read
+# from the chart "Xing_yi_lineage_english.png" by Nitzan Oren and Jonathan Bluestein (with the help of
+# Jon Nicklin, Per Nyfelt and C. Fritz Froehlich), published under CC BY-SA. Credit the chart and its
+# authors wherever this data is shown, and share changes under the same licence. If the authors release
+# the data under CC0, change `license` below and this note.
+#
+# It records what the chart draws, not what is historically settled. Names are spelled as the chart
+# prints them; a standard spelling is another name (alsoKnownAs). Links without a confidence were
+# clear; "medium" and "low" need a second look. One branch comes from Zhang Shijie's book and two
+# links from the Blue Jade lineages page; those links name their source.
+# People who may be alive (no year of death, born after 1920) carry no years.
+
+schema: 1
+license: CC-BY-SA-4.0
+id: xingyi-xinyi
+title: "Xing Yi Quan, Xin Yi Liu He Quan, Dai Xin Yi Quan and Da Cheng Quan"
+
+sources:
+  - id: xingyi-lineage-chart
+    title: "Xing Yi Quan lineage chart (English)"
+    file: "Xing_yi_lineage_english.png"
+    creators: [Nitzan Oren, Jonathan Bluestein]
+    withHelpOf: [Jon Nicklin, Per Nyfelt, C. Fritz Froehlich]
+    foundAt: "https://en.wikipedia.org/wiki/Xingyiquan"
+    changes: "Transcribed from the image into data on 2026-11-20. Two pairs of duplicate boxes were merged, one unnamed box was left out, and the meaning of line styles outside the legend was interpreted; see linkKinds and the notes."
+  - id: zhang-shijie-book
+    title: "形意拳养生与实战"
+    creators: [Zhang Shijie, Zhao Liwen]
+    published: "Shanxi Science and Technology Press, 2012, ISBN 978-7-5377-4080-7"
+    changes: "The lineage table of Zhang Shijie (师承表), from a photo of the printed page, read into data on 2026-11-21. Names in pinyin, with the Chinese the book prints as another name. The book draws one kind of line, so every link is a plain teacher and student link; it does not say who was a disciple."
+  - id: blue-jade-lineages
+    title: "Lineages"
+    creators: [Jonathan Bluestein]
+    published: "Blue Jade Martial Arts International, bluejadesociety.com"
+    foundAt: "https://www.bluejadesociety.com/lineage-chart"
+    changes: "Four Xingyi chains of names on the page, read into data on 2026-11-23. All but two of their links were already on the chart; the page adds Cao Jiwu as teacher of Dai Wenxiong and Guo Weihan, where the chart puts Dai Longbang between them, and Zhou Jingxuan's years. The page does not say who was a disciple."
+
+# What a link can be. The first two come from the chart's legend; the rest are readings.
+linkKinds:
+  disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
+  student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
+  informal: "One-way arrow. Not in the legend; two of them are marked \"taught as a friend\". Read here as teaching outside a formal teacher and disciple tie."
+  exchange: "Arrows in both directions, or marked \"Knowledge exchange\". No teacher and no student; the order of the two names means nothing."
+  other-art: "Wavy line. Not in the legend; read here as a teacher from another art."
+  legendary: "Striped line. Not in the legend; read here as a traditional attribution, not a historical one."
+  uncertain: "Marked \"???\" by the chart itself."
+
+# The four titles printed on the chart, each with the people it is first drawn over.
+# Who belongs to a line follows from the links below it; many people descend from two.
+lines:
+  - {id: dai-xin-yi-quan, name: Dai Xin Yi Quan, startsAt: [dai-longbang, dai-lingbang]}
+  - {id: xin-yi-liu-he-quan, name: Xin Yi Liu He Quan, startsAt: [ma-xueli]}
+  - {id: xing-yi-quan, name: Xing Yi Quan, startsAt: [li-luoneng]}
+  - {id: da-cheng-quan, name: Da Cheng Quan, startsAt: [wang-xiangzhai]}
+
+# generation: the row the chart prints the box in (0 = "Li Luoneng's Generation",
+# 1 to 7 = "First" to "Seventh Generation (After Li Luoneng)"). No value: above those rows.
+people:
+  # Before the generation rows
+  - {id: "yueh-fei", note: "Legendary founder; the chart joins him to Ji Longfeng with a striped line."}
+  - {id: "the-shaolin-temple", note: "Drawn as a green box, joined to Ji Longfeng by a two-way arrow marked \"Knowledge exchange\"."}
+  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662"}
+  - {id: "cao-jiwu"}
+  - {id: "li-shiming"}
+  - {id: "dai-lingbang"}
+  - {id: "dai-longbang", born: 1732, died: 1801}
+  - {id: "ma-xueli", born: 1714, died: 1790}
+  - {id: "dai-erlu"}
+  - {id: "dai-dalu"}
+  - {id: "guo-weihan"}
+  - {id: "zhang-zhicheng"}
+  - {id: "ai-bao"}
+  - {id: "ma-xing", note: "Printed in the box: \"founder of Luoyang style XinYi LiuHe Quan\"."}
+  # Li Luoneng's Generation
+  - {id: "li-luoneng", born: 1807, died: 1888, generation: 0}
+  - {id: "li-zheng", generation: 0}
+  - {id: "dai-liangdong", generation: 0}
+  - {id: "dai-wuchang", generation: 0}
+  - {id: "ma-sanyuan", generation: 0}
+  - {id: "liu-wanyi", generation: 0}
+  - {id: "me-meihu", born: 1805, died: 1928, generation: 0, note: "Spelled as printed; probably \"Ma Meihu\"."}
+  # First Generation (After Li Luoneng)
+  - {id: "che-yizhai", generation: 1}
+  - {id: "li-taihe", generation: 1}
+  - {id: "liu-qilan", generation: 1}
+  - {id: "guo-yunshen", generation: 1}
+  - {id: "he-yunheng", generation: 1}
+  - {id: "bai-xiyuan", generation: 1}
+  - {id: "song-shirong", generation: 1}
+  - {id: "dai-kui", generation: 1}
+  - {id: "zhang-ju", generation: 1}
+  - {id: "sun-he", generation: 1}
+  # Second Generation
+  - {id: "fan-yongqing", generation: 2}
+  - {id: "li-fuzhen", generation: 2}
+  - {id: "liu-jian", generation: 2}
+  - {id: "bu-xuekuan", generation: 2}
+  - {id: "wang-yinghai", born: 1926, died: 2012, generation: 2}
+  - {id: "wang-guoan", generation: 2}
+  - {id: "yue-guining", generation: 2}
+  - {id: "wang-fuyuan", generation: 2}
+  - {id: "li-kuiyuan", generation: 2}
+  - {id: "liu-wenhua", generation: 2}
+  - {id: "geng-jishan", generation: 2}
+  - {id: "li-cunyi", generation: 2}
+  - {id: "li-zhengbeng", generation: 2}
+  - {id: "zhang-zhankui", generation: 2}
+  - {id: "wang-xiangzhai", generation: 2, note: "The chart sets his name beside the title \"Da Cheng Quan\"."}
+  - {id: "li-bao", generation: 2}
+  - {id: "huang-gin-yi", generation: 2}
+  - {id: "liu-dianchen", generation: 2}
+  - {id: "zhou-mingtai", generation: 2}
+  - {id: "su-mengchun", generation: 2}
+  - {id: "zhang-yaoxi", generation: 2}
+  - {id: "liu-fengchun", generation: 2}
+  - {id: "li-xuzhou", generation: 2}
+  - {id: "song-huchen", generation: 2}
+  - {id: "song-tielin", generation: 2}
+  - {id: "zhang-gen", generation: 2}
+  - {id: "mai-zhuangtu", generation: 2}
+  - {id: "ding-si", generation: 2}
+  - {id: "ma-mengle", generation: 2}
+  # Third Generation
+  - {id: "yang-yongyu", generation: 3}
+  - {id: "chen-jide", generation: 3}
+  - {id: "wu-zhitai", generation: 3}
+  - {id: "wu-lianfu", generation: 3}
+  - {id: "bu-bingquan", generation: 3}
+  - {id: "li-shiquan", generation: 3}
+  - {id: "yan-longchang", generation: 3}
+  - {id: "hu-yaozhen", generation: 3}
+  - {id: "mu-xiuyi", generation: 3}
+  - {id: "peng-tingjun", generation: 3}
+  - {id: "wang-jiwu", generation: 3}
+  - {id: "huang-bonian", generation: 3}
+  - {id: "hao-enguang", generation: 3}
+  - {id: "liu-yunji", generation: 3}
+  - {id: "sun-lutang", generation: 3}
+  - {id: "fu-zhensong", generation: 3}
+  - {id: "fu-jianqiu", generation: 3}
+  - {id: "dong-xiusheng", generation: 3, note: "Has two boxes in the chart: one under Liu Wenhua and Geng Jishan, one under Song Huchen. Merged here into one person."}
+  - {id: "geng-xiaguang", generation: 3}
+  - {id: "deng-yunfeng", generation: 3}
+  - {id: "xue-dian", generation: 3}
+  - {id: "li-bintang", generation: 3}
+  - {id: "zhang-junfeng", generation: 3}
+  - {id: "chu-guiting", generation: 3}
+  - {id: "shang-yunxiang", generation: 3}
+  - {id: "jiang-rongqiao", generation: 3}
+  - {id: "han-muxia", generation: 3}
+  - {id: "wang-shujin", generation: 3}
+  - {id: "yang-qinglin", generation: 3}
+  - {id: "zhao-daoxin", generation: 3}
+  - {id: "han-xingqiao", generation: 3}
+  - {id: "bu-enfu", generation: 3}
+  - {id: "kuo-lien-ying", generation: 3}
+  - {id: "yao-zongxun", generation: 3}
+  - {id: "kenichi-sawai", generation: 3}
+  - {id: "han-xingyuan", generation: 3}
+  - {id: "lee-ying-arng", generation: 3}
+  - {id: "zhang-entong", born: 1910, died: 1968, generation: 3}
+  - {id: "wei-meiru", generation: 3}
+  - {id: "jia-chunyuen", generation: 3}
+  - {id: "dong-ziying", generation: 3}
+  - {id: "yuan-weibin", generation: 3}
+  - {id: "qian-yusheng", generation: 3}
+  - {id: "zhao-huazhang", generation: 3}
+  - {id: "gong-kuifeng", generation: 3}
+  - {id: "zhou-luquan", generation: 3}
+  - {id: "li-guoliang", generation: 3}
+  - {id: "lu-zhongren", generation: 3}
+  - {id: "zhang-guiliang", generation: 3}
+  - {id: "zhao-yongchang", generation: 3}
+  - {id: "tian-zhonglan", generation: 3}
+  - {id: "song-guanghua", generation: 3, note: "The chart shows one student of his as \"???\"; that box is left out of the data."}
+  - {id: "hao-zhaoru", generation: 3}
+  - {id: "yuan-changqing", generation: 3}
+  - {id: "yuan-fengyi", generation: 3}
+  - {id: "lu-jinliang", generation: 3}
+  - {id: "mai-xueli", generation: 3}
+  - {id: "an-daqing", generation: 3}
+  - {id: "li-haisen", generation: 3}
+  - {id: "ding-zhaoxiang", generation: 3}
+  # Fourth Generation
+  - {id: "wang-hong", generation: 4}
+  - {id: "gao-baodong", generation: 4}
+  - {id: "yang-fansheng", died: 2014, generation: 4, note: "Printed \"(????-2014)\"."}
+  - {id: "li-tailiang", generation: 4}
+  - {id: "jon-dyer", generation: 4}
+  - {id: "chen-fake", born: 1887, died: 1957, generation: 4, note: "Printed in the box: \"Notable master of Chen style Taiji Quan\". A teacher from another art."}
+  - {id: "feng-zhiqiang", born: 1928, died: 2012, generation: 4, note: "Printed in the box: \"Founder of Hun Yuan Taiji Chen\"."}
+  - {id: "shang-changsuo", generation: 4}
+  - {id: "zhang-baoyang", generation: 4}
+  - {id: "wang-lianyi", generation: 4}
+  - {id: "fu-shuyun", generation: 4}
+  - {id: "he-fusheng", generation: 4}
+  - {id: "li-wenbin", generation: 4}
+  - {id: "hao-jiajun", generation: 4}
+  - {id: "li-yulin", generation: 4}
+  - {id: "luo-xingwu", generation: 4}
+  - {id: "cui-zhenxian", generation: 4}
+  - {id: "zheng-huixiang", generation: 4}
+  - {id: "lee-wingwah", generation: 4}
+  - {id: "sun-jianyun", generation: 4}
+  - {id: "zheng-huaixian", generation: 4}
+  - {id: "sun-zhendai", generation: 4}
+  - {id: "sun-cunzhou", generation: 4}
+  - {id: "chen-weiming", generation: 4}
+  - {id: "pei-xirong", born: 1913, generation: 4, note: "Has two boxes in the chart: one in the fourth generation of Xing Yi Quan (\"b. 1913\"), one in the fifth generation of Xin Yi Liu He Quan. Merged here into one person."}
+  - {id: "li-guicheng", born: 1914, died: 1990, generation: 4, note: "Possibly the same person as Li Guichang; the chart prints both names, each under a Dong Xiusheng box."}
+  - {id: "chen-xiangyi", generation: 4}
+  - {id: "wu-zizhen", generation: 4}
+  - {id: "zhang-songlin", generation: 4}
+  - {id: "kenneth-fish", generation: 4}
+  - {id: "hong-yixiang", generation: 4}
+  - {id: "robert-smith", generation: 4}
+  - {id: "liu-huapu", generation: 4}
+  - {id: "jin-yunting", generation: 4}
+  - {id: "wu-mengxia", generation: 4}
+  - {id: "wang-peisheng", generation: 4}
+  - {id: "wang-fulai", generation: 4}
+  - {id: "chen-yik-yan", generation: 4}
+  - {id: "han-jingchen", generation: 4}
+  - {id: "sha-guozheng", generation: 4}
+  - {id: "david-chin", generation: 4}
+  - {id: "yc-chiang", generation: 4}
+  - {id: "yao-chengrong", generation: 4}
+  - {id: "yao-chengguang", generation: 4}
+  - {id: "cui-ruibin", generation: 4}
+  - {id: "fong-ha", generation: 4}
+  - {id: "wu-ahn-ming", generation: 4}
+  - {id: "deng-fuxin", generation: 4}
+  - {id: "zhao-fujiang", born: 1929, died: 2007, generation: 4}
+  - {id: "zhou-jingxuan", born: 1964, died: 2014, generation: 4, note: "Years from the Blue Jade lineages page."}
+  - {id: "wu-bingwen", generation: 4}
+  - {id: "liang-kequan", generation: 4}
+  - {id: "li-guichang", generation: 4, note: "Possibly the same person as Li Guicheng; see there."}
+  - {id: "zhao-chuanhui", generation: 4}
+  - {id: "li-jinsheng", generation: 4}
+  - {id: "feng-zhengbao", generation: 4}
+  - {id: "xu-wenzhong", born: 1911, died: 1993, generation: 4}
+  - {id: "yang-dianqing", generation: 4}
+  - {id: "song-guobin", generation: 4}
+  - {id: "shang-xueli", generation: 4}
+  - {id: "lu-qingkui", generation: 4}
+  - {id: "mai-jinkui", generation: 4}
+  - {id: "lu-songgao", died: 1961, generation: 4}
+  - {id: "bao-ding", generation: 4}
+  # Fifth Generation
+  - {id: "liu-ximao", generation: 5}
+  - {id: "frank-wong", generation: 5}
+  - {id: "andre-chow", generation: 5}
+  - {id: "sudan-jeffers", generation: 5}
+  - {id: "vince-brown", generation: 5}
+  - {id: "forrest-chang", generation: 5}
+  - {id: "mark-li", generation: 5, note: "Printed \"Mark Li (son)\", under Li Tailiang."}
+  - {id: "alvin-chew", generation: 5}
+  - {id: "dan-regan", generation: 5}
+  - {id: "jon-page", generation: 5}
+  - {id: "cao-zhiqing", generation: 5}
+  - {id: "du-fu-kun", generation: 5}
+  - {id: "an-tianrong", generation: 5}
+  - {id: "li-tianji", generation: 5}
+  - {id: "luo-dacheng", generation: 5}
+  - {id: "liu-jingnru", generation: 5, note: "Spelled as printed; probably \"Liu Jingru\"."}
+  - {id: "cui-tongyi", generation: 5}
+  - {id: "he-shunding", generation: 5}
+  - {id: "gary-stier", generation: 5}
+  - {id: "tong-xudong", generation: 5}
+  - {id: "huo-peilin", generation: 5}
+  - {id: "sun-yongtian", generation: 5}
+  - {id: "liu-shuchun", generation: 5}
+  - {id: "per-nyfelt", generation: 5}
+  - {id: "dave-martin", generation: 5}
+  - {id: "song-zhiyong", generation: 5, note: "Possibly the same person as Song Ziyong; the chart prints both names."}
+  - {id: "pei-wujun", generation: 5}
+  - {id: "gao-tieniao", generation: 5}
+  - {id: "liu-xiaoling", generation: 5}
+  - {id: "su-dongchen", generation: 5, note: "The chart prints a footnote mark \"[7]\" beside this box; the footnote itself is not on the chart."}
+  - {id: "xu-hongji", generation: 5}
+  - {id: "abi-moriya", generation: 5}
+  - {id: "luo-dexiu", generation: 5}
+  - {id: "alan-pittman", generation: 5}
+  - {id: "zhao-zhong", generation: 5}
+  - {id: "bruce-frantzis", generation: 5}
+  - {id: "liu-hungchieh", generation: 5}
+  - {id: "bi-tianzou", generation: 5}
+  - {id: "nir-malhi", generation: 5}
+  - {id: "benny-davidesko", generation: 5}
+  - {id: "yang-hai", generation: 5, note: "Shifu Yang Hai; the Blue Jade page and his own channel write Hai Yang (Alex, 2026-11-23)."}
+  - {id: "zhang-yun", generation: 5}
+  - {id: "lu-shengli", generation: 5}
+  - {id: "wai-lunchoi", generation: 5}
+  - {id: "luo-jinhua", generation: 5}
+  - {id: "wen-linjun", generation: 5}
+  - {id: "sha-junjie", generation: 5}
+  - {id: "tyrone-jackson", generation: 5}
+  - {id: "filipe-bido", generation: 5}
+  - {id: "nitzan-oren", generation: 5, note: "One of the two creators of the chart."}
+  - {id: "mao-mingchun", generation: 5}
+  - {id: "vince-black", generation: 5}
+  - {id: "martin-laplatney", generation: 5}
+  - {id: "song-ziyong", generation: 5, note: "Possibly the same person as Song Zhiyong; see there."}
+  - {id: "tadzio-golgewicht", generation: 5}
+  - {id: "yang-hongshen", generation: 5}
+  - {id: "chen-zhongquan", generation: 5}
+  - {id: "hu-yibing", generation: 5, note: "Shares one box with Hu Yumei (\"Hu Yibing and Hu Yumei\")."}
+  - {id: "hu-yumei", generation: 5, note: "Shares one box with Hu Yibing (\"Hu Yibing and Hu Yumei\")."}
+  - {id: "lu-ruifa", generation: 5}
+  - {id: "zhang-zibin", generation: 5}
+  - {id: "li-zunsi", generation: 5}
+  - {id: "yu-hualong", generation: 5}
+  - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\"."}
+  # Sixth Generation
+  - {id: "hao-qingfu", generation: 6}
+  - {id: "miroslav-bakos", generation: 6}
+  - {id: "thomas-snowden", generation: 6}
+  - {id: "dale-shigenaga", generation: 6}
+  - {id: "james-mcneil", generation: 6}
+  - {id: "harold-bellamy", generation: 6}
+  - {id: "alessandro-mattioli", generation: 6}
+  - {id: "mike-patterson", generation: 6}
+  - {id: "xu-zhenwang", generation: 6}
+  - {id: "tim-cartmell", generation: 6}
+  - {id: "eran-gorner", generation: 6}
+  - {id: "alan-carrol", generation: 6}
+  - {id: "di-guoyong", generation: 6}
+  - {id: "yang-yusen", generation: 6}
+  - {id: "effi-dinar", generation: 6}
+  - {id: "robert-coons", generation: 6}
+  - {id: "strider-clark", generation: 6}
+  - {id: "ray-howard", generation: 6}
+  - {id: "richard-clear", generation: 6}
+  - {id: "jonathan-bluestein", generation: 6, note: "One of the two creators of the chart."}
+  - {id: "tom-bisio", generation: 6}
+  - {id: "hu-xiuqun", generation: 6}
+  - {id: "shi-xiaowu", generation: 6}
+  - {id: "yang-yantao", generation: 6}
+  - {id: "george-xu", generation: 6}
+  # Seventh Generation
+  - {id: "kama-guluma", generation: 7}
+  - {id: "michael-warren", generation: 7}
+  - {id: "tony-franklin", generation: 7}
+  - {id: "mark-kimzey", generation: 7}
+  - {id: "alex-shpigel", generation: 7}
+  - {id: "steve-cotter", generation: 7}
+  - {id: "c-fritz-froehlich", generation: 7}
+  - {id: "troy-schott", generation: 7}
+  - {id: "jake-burroughs", generation: 7}
+  - {id: "byron-jacobs", generation: 7}
+  - {id: "nik-ogura", generation: 7}
+  - {id: "yaniv-cohen", generation: 7}
+  - {id: "noam-klement", generation: 7}
+  - {id: "hector-ojeda", generation: 7}
+  - {id: "neil-ripsky", generation: 7, note: "Spelled as printed. Gong's own content spells the name \"Neil Ripski\"."}
+  - {id: "jason-argos", generation: 7}
+  # Zhang Shijie's branch, from the book (source zhang-shijie-book); no generation rows there.
+  - {id: "xin-jianhou"}
+  - {id: "zhang-dingyi"}
+  - {id: "zhang-guoliang"}
+  - {id: "xia-yingjiu"}
+  - {id: "hao-weizhen", note: "Known as a master of Wu (Hao) style Taijiquan. In the book his line comes to Zhang Shijie through Huo Mengkui."}
+  - {id: "huo-mengkui"}
+  - {id: "zhang-shijie", note: "Born 1946 in Shenyang; teaches Shang style Xing Yi Quan. Co-author of the book this branch comes from."}
+  - {id: "zhang-zhengbai"}
+  - {id: "jiang-ming"}
+  - {id: "na-kai"}
+  - {id: "pan-jing"}
+  - {id: "wang-shibo"}
+  - {id: "liu-zhenlan"}
+  - {id: "hu-bo"}
+  - {id: "ding-ning"}
+  - {id: "ren-cai"}
+  - {id: "tian-ye"}
+  - {id: "fang-liang"}
+  - {id: "zhang-bin"}
+  - {id: "li-huoran"}
+  - {id: "shi-zhixiong"}
+  - {id: "zou-xiaodong"}
+  - {id: "zhang-lijian"}
+  - {id: "li-guohong"}
+  - {id: "liang-shuang"}
+  - {id: "yang-shen"}
+  - {id: "liu-lianxing"}
+  - {id: "li-yongguang"}
+  - {id: "guan-xuezhi"}
+  - {id: "sun-ximin"}
+  - {id: "sun-haibao"}
+  - {id: "jia-haotian"}
+  - {id: "qu-chengbin"}
+  - {id: "li-zhanzhi"}
+  - {id: "hou-lijie"}
+  - {id: "chen-lei"}
+  - {id: "wu-xinjian"}
+  - {id: "zong-zhen"}
+  - {id: "yang-guonan"}
+  - {id: "zhu-zhenyu"}
+  - {id: "xiang-huiqun"}
+  - {id: "lin-huijun"}
+  - {id: "xin-sheng"}
+  - {id: "wang-wei"}
+  - {id: "zheng-guoxiang"}
+  - {id: "yu-ping"}
+  - {id: "yu-jun"}
+  - {id: "xu-guoqiao"}
+  - {id: "chen-fanming"}
+  - {id: "zhong-jifa"}
+  - {id: "li-sun"}
+  - {id: "chen-mo"}
+  - {id: "meng-yan"}
+  - {id: "zhang-zenghui"}
+
+# Every link states its kind. confidence is given only when it is not high.
+links:
+  - {teacher: yueh-fei, student: ji-longfeng, kind: legendary}
+  - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
+  - {teacher: the-shaolin-temple, student: li-shiming, kind: exchange, confidence: low, note: "A branch of the \"Knowledge exchange\" arrow points down to Li Shiming; what it means is not stated."}
+  - {teacher: ji-longfeng, student: cao-jiwu, kind: disciple}
+  - {teacher: ji-longfeng, student: li-shiming, kind: disciple}
+  - {teacher: cao-jiwu, student: dai-lingbang, kind: disciple}
+  - {teacher: cao-jiwu, student: dai-longbang, kind: disciple}
+  - {teacher: cao-jiwu, student: ma-xueli, kind: disciple}
+  - {teacher: li-shiming, student: ma-xueli, kind: disciple}
+  - {teacher: dai-longbang, student: dai-erlu, kind: disciple}
+  - {teacher: dai-longbang, student: dai-dalu, kind: disciple}
+  - {teacher: dai-longbang, student: guo-weihan, kind: disciple}
+  - {teacher: cao-jiwu, student: dai-erlu, kind: student, confidence: medium, source: blue-jade-lineages, note: "The Blue Jade page goes from Cao Jiwu straight to Dai Wenxiong and Guo Weihan; the chart puts Dai Longbang between them. Kept as the page has it."}
+  - {teacher: cao-jiwu, student: guo-weihan, kind: student, confidence: medium, source: blue-jade-lineages, note: "The Blue Jade page goes from Cao Jiwu straight to Dai Wenxiong and Guo Weihan; the chart puts Dai Longbang between them. Kept as the page has it."}
+  - {teacher: dai-erlu, student: dai-dalu, kind: exchange, note: Arrows in both directions.}
+  - {teacher: dai-dalu, student: guo-weihan, kind: exchange, note: Arrows in both directions.}
+  - {teacher: guo-weihan, student: li-luoneng, kind: disciple}
+  - {teacher: dai-erlu, student: li-luoneng, kind: informal, note: "Arrow marked \"Written on Che Yizhai's gravestone\"."}
+  - {teacher: dai-erlu, student: dai-liangdong, kind: disciple}
+  - {teacher: dai-erlu, student: dai-wuchang, kind: disciple}
+  - {teacher: dai-erlu, student: che-yizhai, kind: uncertain, note: "The chart itself marks this line \"???\"."}
+  - {teacher: dai-liangdong, student: dai-kui, kind: disciple}
+  - {teacher: dai-wuchang, student: dai-kui, kind: disciple}
+  - {teacher: dai-kui, student: wang-yinghai, kind: disciple}
+  - {teacher: dai-kui, student: wang-guoan, kind: disciple}
+  - {teacher: dai-kui, student: peng-tingjun, kind: disciple}
+  - {teacher: dai-kui, student: yue-guining, kind: disciple, confidence: medium, note: "One of the two lines that reach Dai Kui from above runs on through his box to Yue Guining; it may instead come from Dai Liangdong."}
+  - {teacher: yue-guining, student: yan-longchang, kind: disciple}
+  - {teacher: wang-guoan, student: yan-longchang, kind: disciple}
+  - {teacher: yan-longchang, student: jon-dyer, kind: disciple}
+  - {teacher: wang-yinghai, student: li-tailiang, kind: disciple}
+  - {teacher: peng-tingjun, student: wang-jiwu, kind: informal}
+  - {teacher: ma-xueli, student: zhang-zhicheng, kind: disciple}
+  - {teacher: zhang-zhicheng, student: li-zheng, kind: disciple}
+  - {teacher: ma-xueli, student: ai-bao, kind: disciple}
+  - {teacher: ma-xueli, student: ma-xing, kind: disciple}
+  - {teacher: ai-bao, student: ma-sanyuan, kind: disciple, confidence: medium, note: "Ai Bao, Ma Sanyuan, Sun He, Ding Si, Lu Jinliang and Lu Qingkui stand on one vertical line; read here as a chain, teacher to student."}
+  - {teacher: ma-sanyuan, student: sun-he, kind: disciple, confidence: medium}
+  - {teacher: sun-he, student: ding-si, kind: disciple, confidence: medium}
+  - {teacher: ding-si, student: lu-jinliang, kind: disciple, confidence: medium}
+  - {teacher: lu-jinliang, student: lu-qingkui, kind: disciple, confidence: medium}
+  - {teacher: ma-xing, student: liu-wanyi, kind: disciple}
+  - {teacher: ma-xing, student: me-meihu, kind: disciple}
+  - {teacher: me-meihu, student: liu-wanyi, kind: student, note: Dashed arrow.}
+  - {teacher: liu-wanyi, student: ma-mengle, kind: disciple}
+  - {teacher: li-zheng, student: zhang-ju, kind: disciple}
+  - {teacher: zhang-ju, student: zhang-gen, kind: disciple}
+  - {teacher: zhang-ju, student: mai-zhuangtu, kind: disciple}
+  - {teacher: mai-zhuangtu, student: yuan-changqing, kind: disciple}
+  - {teacher: mai-zhuangtu, student: yuan-fengyi, kind: disciple}
+  - {teacher: mai-zhuangtu, student: mai-xueli, kind: disciple}
+  - {teacher: mai-zhuangtu, student: an-daqing, kind: disciple}
+  - {teacher: mai-zhuangtu, student: li-haisen, kind: disciple}
+  - {teacher: mai-zhuangtu, student: ding-zhaoxiang, kind: disciple}
+  - {teacher: yuan-fengyi, student: xu-wenzhong, kind: disciple}
+  - {teacher: yuan-fengyi, student: yang-dianqing, kind: disciple}
+  - {teacher: yuan-fengyi, student: song-guobin, kind: disciple}
+  - {teacher: yuan-fengyi, student: shang-xueli, kind: disciple}
+  - {teacher: yuan-fengyi, student: mai-jinkui, kind: disciple}
+  - {teacher: yuan-fengyi, student: lu-songgao, kind: disciple}
+  - {teacher: yuan-changqing, student: yang-dianqing, kind: disciple, note: "Drawn in a second colour (turquoise) beside the orange."}
+  - {teacher: yang-dianqing, student: yang-hongshen, kind: disciple}
+  - {teacher: yang-dianqing, student: chen-zhongquan, kind: disciple}
+  - {teacher: chen-zhongquan, student: hector-ojeda, kind: disciple}
+  - {teacher: xu-wenzhong, student: feng-zhengbao, kind: informal}
+  - {teacher: song-guobin, student: hu-yibing, kind: disciple}
+  - {teacher: song-guobin, student: hu-yumei, kind: disciple}
+  - {teacher: hu-yibing, student: hu-xiuqun, kind: disciple}
+  - {teacher: hu-yumei, student: hu-xiuqun, kind: disciple}
+  - {teacher: shang-xueli, student: lu-ruifa, kind: disciple}
+  - {teacher: lu-qingkui, student: lu-ruifa, kind: disciple}
+  - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple}
+  - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
+  - {teacher: lu-songgao, student: li-zunsi, kind: disciple}
+  - {teacher: lu-songgao, student: yu-hualong, kind: disciple}
+  - {teacher: lu-songgao, student: qian-zhahong, kind: disciple}
+  - {teacher: lu-songgao, student: pei-xirong, kind: disciple}
+  - {teacher: an-daqing, student: bao-ding, kind: disciple}
+  - {teacher: bao-ding, student: pei-xirong, kind: disciple}
+  - {teacher: zhang-zibin, student: shi-xiaowu, kind: disciple}
+  - {teacher: yang-yantao, student: shi-xiaowu, kind: informal}
+  - {teacher: yu-hualong, student: yang-yantao, kind: disciple}
+  - {teacher: yu-hualong, student: george-xu, kind: disciple}
+  - {teacher: george-xu, student: neil-ripsky, kind: disciple}
+  - {teacher: george-xu, student: jason-argos, kind: disciple, confidence: medium, note: "Drawn in yellow, the lower part striped; the chart does not say what that means."}
+  - {teacher: li-luoneng, student: che-yizhai, kind: disciple}
+  - {teacher: li-luoneng, student: li-taihe, kind: disciple}
+  - {teacher: li-luoneng, student: liu-qilan, kind: disciple}
+  - {teacher: li-luoneng, student: guo-yunshen, kind: disciple}
+  - {teacher: li-luoneng, student: he-yunheng, kind: disciple}
+  - {teacher: li-luoneng, student: bai-xiyuan, kind: disciple}
+  - {teacher: li-luoneng, student: song-shirong, kind: disciple}
+  - {teacher: che-yizhai, student: fan-yongqing, kind: disciple}
+  - {teacher: che-yizhai, student: li-fuzhen, kind: disciple}
+  - {teacher: che-yizhai, student: liu-jian, kind: disciple}
+  - {teacher: che-yizhai, student: bu-xuekuan, kind: disciple}
+  - {teacher: che-yizhai, student: wang-fuyuan, kind: disciple}
+  - {teacher: fan-yongqing, student: yang-yongyu, kind: disciple}
+  - {teacher: li-fuzhen, student: chen-jide, kind: disciple}
+  - {teacher: yang-yongyu, student: wang-hong, kind: disciple}
+  - {teacher: chen-jide, student: wang-hong, kind: disciple}
+  - {teacher: wang-hong, student: liu-ximao, kind: disciple}
+  - {teacher: liu-ximao, student: hao-qingfu, kind: disciple}
+  - {teacher: liu-jian, student: wu-zhitai, kind: disciple}
+  - {teacher: liu-jian, student: wu-lianfu, kind: disciple}
+  - {teacher: wu-zhitai, student: gao-baodong, kind: disciple}
+  - {teacher: wu-lianfu, student: yang-fansheng, kind: disciple}
+  - {teacher: yang-fansheng, student: frank-wong, kind: student, confidence: medium, note: "A dotted line joins the short bar above these three; it may be meant for the whole group under Li Tailiang."}
+  - {teacher: yang-fansheng, student: andre-chow, kind: student, confidence: medium, note: "A dotted line joins the short bar above these three; it may be meant for the whole group under Li Tailiang."}
+  - {teacher: yang-fansheng, student: sudan-jeffers, kind: student, confidence: medium, note: "A dotted line joins the short bar above these three; it may be meant for the whole group under Li Tailiang."}
+  - {teacher: bu-xuekuan, student: bu-bingquan, kind: disciple}
+  - {teacher: bu-xuekuan, student: li-shiquan, kind: disciple}
+  - {teacher: li-shiquan, student: li-tailiang, kind: disciple}
+  - {teacher: li-tailiang, student: frank-wong, kind: disciple}
+  - {teacher: li-tailiang, student: andre-chow, kind: disciple}
+  - {teacher: li-tailiang, student: sudan-jeffers, kind: disciple}
+  - {teacher: li-tailiang, student: vince-brown, kind: disciple}
+  - {teacher: li-tailiang, student: forrest-chang, kind: disciple}
+  - {teacher: li-tailiang, student: mark-li, kind: disciple}
+  - {teacher: li-tailiang, student: alvin-chew, kind: disciple}
+  - {teacher: li-tailiang, student: dan-regan, kind: disciple}
+  - {teacher: li-tailiang, student: jon-page, kind: disciple}
+  - {teacher: wang-fuyuan, student: hu-yaozhen, kind: disciple}
+  - {teacher: wang-fuyuan, student: mu-xiuyi, kind: disciple}
+  - {teacher: wang-fuyuan, student: peng-tingjun, kind: disciple}
+  - {teacher: wang-fuyuan, student: wang-jiwu, kind: disciple}
+  - {teacher: hu-yaozhen, student: feng-zhiqiang, kind: disciple}
+  - {teacher: chen-fake, student: feng-zhiqiang, kind: other-art, note: "Wavy line: a teacher from another art (Chen style Taiji Quan)."}
+  - {teacher: mu-xiuyi, student: shang-changsuo, kind: disciple}
+  - {teacher: shang-changsuo, student: cao-zhiqing, kind: disciple, confidence: medium, note: "One thick line runs from Mu Xiuyi through Shang Changsuo to Cao Zhiqing; read here as a chain."}
+  - {teacher: wang-jiwu, student: zhang-baoyang, kind: disciple}
+  - {teacher: wang-jiwu, student: wang-lianyi, kind: disciple}
+  - {teacher: zhang-baoyang, student: du-fu-kun, kind: disciple}
+  - {teacher: liu-qilan, student: wang-fuyuan, kind: disciple}
+  - {teacher: liu-qilan, student: li-cunyi, kind: disciple}
+  - {teacher: liu-qilan, student: liu-wenhua, kind: disciple}
+  - {teacher: liu-qilan, student: geng-jishan, kind: disciple}
+  - {teacher: liu-qilan, student: zhang-zhankui, kind: disciple}
+  - {teacher: liu-qilan, student: liu-dianchen, kind: disciple}
+  - {teacher: liu-qilan, student: zhou-mingtai, kind: disciple}
+  - {teacher: liu-qilan, student: liu-fengchun, kind: disciple}
+  - {teacher: li-taihe, student: li-zhengbeng, kind: disciple}
+  - {teacher: li-zhengbeng, student: zhang-songlin, kind: disciple, confidence: medium, note: "A long black bar leaves Li Zhengbeng's box and ends at these two; it could be read as coming from Li Taihe."}
+  - {teacher: li-zhengbeng, student: jia-chunyuen, kind: disciple, confidence: medium, note: "A long black bar leaves Li Zhengbeng's box and ends at these two; it could be read as coming from Li Taihe."}
+  - {teacher: li-cunyi, student: wang-jiwu, kind: disciple}
+  - {teacher: li-cunyi, student: huang-bonian, kind: disciple}
+  - {teacher: li-cunyi, student: hao-enguang, kind: disciple}
+  - {teacher: li-cunyi, student: liu-yunji, kind: disciple}
+  - {teacher: li-cunyi, student: fu-jianqiu, kind: disciple}
+  - {teacher: li-cunyi, student: xue-dian, kind: disciple}
+  - {teacher: li-cunyi, student: li-bintang, kind: disciple}
+  - {teacher: li-cunyi, student: zhang-junfeng, kind: disciple}
+  - {teacher: li-cunyi, student: chu-guiting, kind: disciple}
+  - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple}
+  - {teacher: li-cunyi, student: jiang-rongqiao, kind: disciple}
+  - {teacher: huang-bonian, student: fu-shuyun, kind: disciple}
+  - {teacher: huang-bonian, student: he-fusheng, kind: disciple}
+  - {teacher: hao-enguang, student: hao-jiajun, kind: disciple}
+  - {teacher: hao-enguang, student: li-yulin, kind: disciple}
+  - {teacher: hao-enguang, student: luo-xingwu, kind: disciple}
+  - {teacher: hao-enguang, student: luo-dacheng, kind: disciple, confidence: medium}
+  - {teacher: luo-xingwu, student: luo-dacheng, kind: disciple, confidence: medium}
+  - {teacher: luo-xingwu, student: liu-jingnru, kind: disciple}
+  - {teacher: li-yulin, student: li-tianji, kind: disciple}
+  - {teacher: li-tianji, student: an-tianrong, kind: informal}
+  - {teacher: hao-jiajun, student: an-tianrong, kind: disciple}
+  - {teacher: he-fusheng, student: an-tianrong, kind: disciple}
+  - {teacher: li-wenbin, student: an-tianrong, kind: disciple}
+  - {teacher: li-yulin, student: an-tianrong, kind: disciple, confidence: medium, note: "Drawn in the colour of Sun Lutang's line."}
+  - {teacher: an-tianrong, student: c-fritz-froehlich, kind: disciple}
+  - {teacher: fu-shuyun, student: miroslav-bakos, kind: student}
+  - {teacher: he-shunding, student: miroslav-bakos, kind: student}
+  - {teacher: liu-yunji, student: cui-zhenxian, kind: disciple}
+  - {teacher: cui-zhenxian, student: cui-tongyi, kind: disciple, confidence: medium, note: "One line runs from Liu Yunji through Cui Zhenxian to Cui Tongyi; read here as a chain."}
+  - {teacher: liu-wenhua, student: dong-xiusheng, kind: disciple}
+  - {teacher: geng-jishan, student: dong-xiusheng, kind: disciple}
+  - {teacher: geng-jishan, student: geng-xiaguang, kind: disciple}
+  - {teacher: geng-jishan, student: deng-yunfeng, kind: disciple}
+  - {teacher: dong-xiusheng, student: li-guicheng, kind: disciple}
+  - {teacher: li-guicheng, student: song-zhiyong, kind: disciple}
+  - {teacher: geng-xiaguang, student: chen-xiangyi, kind: disciple}
+  - {teacher: deng-yunfeng, student: wu-zizhen, kind: disciple}
+  - {teacher: xue-dian, student: zhang-songlin, kind: disciple}
+  - {teacher: zhang-songlin, student: yang-hai, kind: informal}
+  - {teacher: li-bintang, student: zhang-junfeng, kind: informal}
+  - {teacher: fu-jianqiu, student: pei-xirong, kind: disciple}
+  - {teacher: liu-dianchen, student: dong-ziying, kind: disciple}
+  - {teacher: dong-ziying, student: deng-fuxin, kind: disciple}
+  - {teacher: jia-chunyuen, student: deng-fuxin, kind: disciple}
+  - {teacher: deng-fuxin, student: filipe-bido, kind: disciple}
+  - {teacher: zhou-mingtai, student: yuan-weibin, kind: disciple}
+  - {teacher: zhou-mingtai, student: qian-yusheng, kind: disciple}
+  - {teacher: zhou-mingtai, student: zhao-huazhang, kind: disciple}
+  - {teacher: zhou-mingtai, student: su-mengchun, kind: informal, note: "Marked \"(taught as friends)\"."}
+  - {teacher: zhou-mingtai, student: zhang-yaoxi, kind: informal, note: "Marked \"(taught as friends)\"."}
+  - {teacher: su-mengchun, student: gong-kuifeng, kind: disciple}
+  - {teacher: zhang-yaoxi, student: gong-kuifeng, kind: disciple}
+  - {teacher: gong-kuifeng, student: zhou-jingxuan, kind: disciple}
+  - {teacher: qian-yusheng, student: zhao-fujiang, kind: disciple}
+  - {teacher: zhao-huazhang, student: zhao-fujiang, kind: disciple}
+  - {teacher: zhao-fujiang, student: zhou-jingxuan, kind: student, note: Dashed line with arrows.}
+  - {teacher: liu-fengchun, student: zhou-luquan, kind: disciple}
+  - {teacher: zhou-luquan, student: liang-kequan, kind: disciple, confidence: medium, note: "One line runs from Liu Fengchun through Zhou Luquan to Liang Kequan; read here as a chain."}
+  - {teacher: liang-kequan, student: tim-cartmell, kind: informal, note: A long arrow across the chart.}
+  - {teacher: guo-yunshen, student: li-kuiyuan, kind: disciple}
+  - {teacher: guo-yunshen, student: li-bao, kind: disciple}
+  - {teacher: guo-yunshen, student: huang-gin-yi, kind: disciple}
+  - {teacher: guo-yunshen, student: sun-lutang, kind: student, note: Dotted line.}
+  - {teacher: guo-yunshen, student: shang-yunxiang, kind: student, note: Dotted line.}
+  - {teacher: guo-yunshen, student: wang-xiangzhai, kind: student, note: Dotted line.}
+  - {teacher: li-kuiyuan, student: sun-lutang, kind: disciple}
+  - {teacher: li-bao, student: wang-xiangzhai, kind: informal, note: Thick arrow.}
+  - {teacher: huang-gin-yi, student: kuo-lien-ying, kind: disciple}
+  - {teacher: sun-lutang, student: fu-zhensong, kind: exchange, note: Arrows in both directions.}
+  - {teacher: sun-lutang, student: li-yulin, kind: disciple}
+  - {teacher: sun-lutang, student: zheng-huixiang, kind: disciple}
+  - {teacher: sun-lutang, student: lee-wingwah, kind: disciple}
+  - {teacher: sun-lutang, student: sun-jianyun, kind: disciple}
+  - {teacher: sun-lutang, student: zheng-huaixian, kind: disciple}
+  - {teacher: sun-lutang, student: sun-zhendai, kind: disciple}
+  - {teacher: sun-lutang, student: sun-cunzhou, kind: disciple}
+  - {teacher: sun-lutang, student: chen-weiming, kind: disciple}
+  - {teacher: sun-lutang, student: cui-zhenxian, kind: disciple, confidence: medium}
+  - {teacher: sun-lutang, student: pei-xirong, kind: student, note: Dashed line.}
+  - {teacher: zheng-huixiang, student: he-shunding, kind: disciple}
+  - {teacher: lee-wingwah, student: gary-stier, kind: disciple}
+  - {teacher: sun-jianyun, student: tong-xudong, kind: disciple}
+  - {teacher: sun-jianyun, student: huo-peilin, kind: disciple}
+  - {teacher: sun-jianyun, student: sun-yongtian, kind: disciple}
+  - {teacher: sun-jianyun, student: liu-shuchun, kind: disciple}
+  - {teacher: sun-jianyun, student: per-nyfelt, kind: disciple}
+  - {teacher: sun-jianyun, student: dave-martin, kind: disciple}
+  - {teacher: shang-yunxiang, student: li-wenbin, kind: disciple}
+  - {teacher: shang-yunxiang, student: liu-huapu, kind: disciple}
+  - {teacher: shang-yunxiang, student: jin-yunting, kind: disciple}
+  - {teacher: shang-yunxiang, student: pei-xirong, kind: student, note: Dashed line.}
+  - {teacher: liu-huapu, student: zhao-zhong, kind: disciple}
+  - {teacher: zhao-zhong, student: di-guoyong, kind: disciple}
+  - {teacher: di-guoyong, student: byron-jacobs, kind: disciple}
+  - {teacher: jin-yunting, student: liu-hungchieh, kind: disciple}
+  - {teacher: liu-hungchieh, student: bruce-frantzis, kind: informal}
+  - {teacher: pei-xirong, student: pei-wujun, kind: disciple}
+  - {teacher: pei-xirong, student: gao-tieniao, kind: disciple}
+  - {teacher: pei-xirong, student: liu-xiaoling, kind: disciple}
+  - {teacher: pei-xirong, student: alessandro-mattioli, kind: disciple}
+  - {teacher: pei-wujun, student: alessandro-mattioli, kind: student, note: Dashed line.}
+  - {teacher: zhang-junfeng, student: kenneth-fish, kind: disciple}
+  - {teacher: zhang-junfeng, student: hong-yixiang, kind: disciple}
+  - {teacher: zhang-junfeng, student: wang-shujin, kind: student, note: Dashed line with arrows.}
+  - {teacher: hong-yixiang, student: su-dongchen, kind: disciple}
+  - {teacher: hong-yixiang, student: xu-hongji, kind: disciple}
+  - {teacher: hong-yixiang, student: luo-dexiu, kind: disciple}
+  - {teacher: hong-yixiang, student: abi-moriya, kind: disciple}
+  - {teacher: hong-yixiang, student: bruce-frantzis, kind: disciple}
+  - {teacher: hong-yixiang, student: robert-smith, kind: informal}
+  - {teacher: luo-dexiu, student: abi-moriya, kind: informal}
+  - {teacher: abi-moriya, student: eran-gorner, kind: disciple}
+  - {teacher: xu-hongji, student: thomas-snowden, kind: disciple}
+  - {teacher: xu-hongji, student: dale-shigenaga, kind: disciple}
+  - {teacher: xu-hongji, student: james-mcneil, kind: disciple}
+  - {teacher: xu-hongji, student: harold-bellamy, kind: disciple}
+  - {teacher: xu-hongji, student: mike-patterson, kind: disciple}
+  - {teacher: xu-hongji, student: xu-zhenwang, kind: disciple}
+  - {teacher: xu-zhenwang, student: tim-cartmell, kind: informal}
+  - {teacher: thomas-snowden, student: kama-guluma, kind: disciple}
+  - {teacher: thomas-snowden, student: michael-warren, kind: disciple}
+  - {teacher: dale-shigenaga, student: tony-franklin, kind: disciple}
+  - {teacher: dale-shigenaga, student: mark-kimzey, kind: disciple}
+  - {teacher: mike-patterson, student: alex-shpigel, kind: disciple}
+  - {teacher: mike-patterson, student: steve-cotter, kind: disciple}
+  - {teacher: tim-cartmell, student: c-fritz-froehlich, kind: disciple}
+  - {teacher: tim-cartmell, student: troy-schott, kind: disciple}
+  - {teacher: tim-cartmell, student: jake-burroughs, kind: disciple}
+  - {teacher: jiang-rongqiao, student: chen-yik-yan, kind: disciple}
+  - {teacher: jiang-rongqiao, student: sha-guozheng, kind: disciple}
+  - {teacher: sha-guozheng, student: luo-jinhua, kind: disciple}
+  - {teacher: sha-guozheng, student: wen-linjun, kind: disciple}
+  - {teacher: sha-guozheng, student: sha-junjie, kind: disciple}
+  - {teacher: zhang-zhankui, student: jiang-rongqiao, kind: disciple}
+  - {teacher: zhang-zhankui, student: han-muxia, kind: disciple}
+  - {teacher: zhang-zhankui, student: yang-qinglin, kind: disciple}
+  - {teacher: zhang-zhankui, student: zhao-daoxin, kind: disciple}
+  - {teacher: zhang-zhankui, student: zhang-entong, kind: disciple}
+  - {teacher: zhang-zhankui, student: wei-meiru, kind: disciple}
+  - {teacher: zhang-zhankui, student: wang-shujin, kind: student, note: Dotted line.}
+  - {teacher: han-muxia, student: wu-mengxia, kind: disciple}
+  - {teacher: han-muxia, student: wang-peisheng, kind: disciple}
+  - {teacher: wu-mengxia, student: bi-tianzou, kind: disciple}
+  - {teacher: bi-tianzou, student: yang-yusen, kind: disciple}
+  - {teacher: wang-peisheng, student: zhang-yun, kind: disciple}
+  - {teacher: wang-peisheng, student: lu-shengli, kind: disciple}
+  - {teacher: zhang-yun, student: strider-clark, kind: disciple, confidence: medium, note: The line to Strider Clark leaves a frame drawn around Zhang Yun and Lu Shengli together.}
+  - {teacher: lu-shengli, student: strider-clark, kind: disciple, confidence: medium}
+  - {teacher: yang-qinglin, student: yang-hai, kind: disciple}
+  - {teacher: yang-hai, student: robert-coons, kind: disciple}
+  - {teacher: wang-shujin, student: robert-smith, kind: disciple}
+  - {teacher: wang-shujin, student: wang-fulai, kind: disciple}
+  - {teacher: wang-shujin, student: bruce-frantzis, kind: disciple}
+  - {teacher: robert-smith, student: alan-pittman, kind: disciple, confidence: medium, note: "Drawn in the colour of Wang Shujin's line."}
+  - {teacher: alan-pittman, student: alan-carrol, kind: disciple}
+  - {teacher: wang-fulai, student: nir-malhi, kind: disciple}
+  - {teacher: wang-fulai, student: benny-davidesko, kind: disciple}
+  - {teacher: nir-malhi, student: effi-dinar, kind: disciple}
+  - {teacher: wei-meiru, student: zhang-entong, kind: informal}
+  - {teacher: zhang-entong, student: zhao-fujiang, kind: disciple}
+  - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple}
+  - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple}
+  - {teacher: wang-xiangzhai, student: han-xingqiao, kind: disciple}
+  - {teacher: wang-xiangzhai, student: bu-enfu, kind: disciple}
+  - {teacher: wang-xiangzhai, student: kuo-lien-ying, kind: disciple}
+  - {teacher: wang-xiangzhai, student: yao-zongxun, kind: disciple}
+  - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple}
+  - {teacher: wang-xiangzhai, student: han-xingyuan, kind: disciple}
+  - {teacher: wang-xiangzhai, student: lee-ying-arng, kind: disciple}
+  - {teacher: wang-xiangzhai, student: zhang-entong, kind: disciple}
+  - {teacher: kuo-lien-ying, student: david-chin, kind: disciple}
+  - {teacher: kuo-lien-ying, student: yc-chiang, kind: disciple}
+  - {teacher: han-xingqiao, student: chen-yik-yan, kind: disciple}
+  - {teacher: han-xingqiao, student: han-jingchen, kind: disciple}
+  - {teacher: chen-yik-yan, student: wai-lunchoi, kind: disciple}
+  - {teacher: wai-lunchoi, student: ray-howard, kind: disciple}
+  - {teacher: wai-lunchoi, student: nik-ogura, kind: disciple, confidence: medium, note: "Two parallel lines run down to Nik Ogura, one of them through Ray Howard."}
+  - {teacher: ray-howard, student: nik-ogura, kind: disciple, confidence: medium}
+  - {teacher: yao-zongxun, student: yao-chengrong, kind: disciple}
+  - {teacher: yao-zongxun, student: yao-chengguang, kind: disciple}
+  - {teacher: yao-zongxun, student: cui-ruibin, kind: disciple}
+  - {teacher: han-xingyuan, student: fong-ha, kind: disciple}
+  - {teacher: lee-ying-arng, student: wu-ahn-ming, kind: disciple}
+  - {teacher: wu-ahn-ming, student: tyrone-jackson, kind: disciple}
+  - {teacher: tyrone-jackson, student: richard-clear, kind: disciple}
+  - {teacher: song-shirong, student: li-xuzhou, kind: disciple}
+  - {teacher: song-shirong, student: song-huchen, kind: disciple}
+  - {teacher: song-shirong, student: song-tielin, kind: disciple}
+  - {teacher: li-xuzhou, student: lu-zhongren, kind: disciple}
+  - {teacher: li-xuzhou, student: zhang-guiliang, kind: disciple}
+  - {teacher: lu-zhongren, student: li-guoliang, kind: informal, note: "Marked \"(taught as a friend)\"."}
+  - {teacher: li-guoliang, student: zhou-jingxuan, kind: disciple}
+  - {teacher: zhang-guiliang, student: wu-bingwen, kind: disciple}
+  - {teacher: wu-bingwen, student: nitzan-oren, kind: disciple}
+  - {teacher: zhou-jingxuan, student: nitzan-oren, kind: disciple}
+  - {teacher: nitzan-oren, student: jonathan-bluestein, kind: disciple}
+  - {teacher: jonathan-bluestein, student: yaniv-cohen, kind: disciple}
+  - {teacher: jonathan-bluestein, student: noam-klement, kind: disciple}
+  - {teacher: song-huchen, student: dong-xiusheng, kind: disciple}
+  - {teacher: dong-xiusheng, student: li-guichang, kind: disciple}
+  - {teacher: li-guichang, student: mao-mingchun, kind: disciple}
+  - {teacher: li-guichang, student: vince-black, kind: disciple}
+  - {teacher: li-guichang, student: martin-laplatney, kind: disciple}
+  - {teacher: li-guichang, student: song-ziyong, kind: disciple}
+  - {teacher: song-ziyong, student: martin-laplatney, kind: informal}
+  - {teacher: vince-black, student: tom-bisio, kind: disciple}
+  - {teacher: martin-laplatney, student: jake-burroughs, kind: disciple}
+  - {teacher: mao-mingchun, student: tim-cartmell, kind: informal, note: Joins the long arrow from Liang Kequan.}
+  - {teacher: song-tielin, student: zhao-yongchang, kind: disciple}
+  - {teacher: song-tielin, student: tian-zhonglan, kind: disciple}
+  - {teacher: song-tielin, student: song-guanghua, kind: disciple}
+  - {teacher: song-tielin, student: hao-zhaoru, kind: disciple}
+  - {teacher: zhao-yongchang, student: zhao-chuanhui, kind: disciple}
+  - {teacher: tian-zhonglan, student: li-jinsheng, kind: disciple}
+  - {teacher: li-jinsheng, student: tadzio-golgewicht, kind: disciple}
+  - {teacher: hao-zhaoru, student: feng-zhengbao, kind: disciple}
+  # Zhang Shijie's branch, from the book.
+  - {teacher: shang-yunxiang, student: xin-jianhou, kind: student, source: zhang-shijie-book}
+  - {teacher: shang-yunxiang, student: zhang-dingyi, kind: student, source: zhang-shijie-book}
+  - {teacher: xin-jianhou, student: zhang-guoliang, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-dingyi, student: xia-yingjiu, kind: student, source: zhang-shijie-book}
+  - {teacher: hao-weizhen, student: huo-mengkui, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-guoliang, student: zhang-shijie, kind: student, source: zhang-shijie-book}
+  - {teacher: xia-yingjiu, student: zhang-shijie, kind: student, source: zhang-shijie-book}
+  - {teacher: huo-mengkui, student: zhang-shijie, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zhang-zhengbai, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: jiang-ming, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: na-kai, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: pan-jing, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: wang-shibo, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: liu-zhenlan, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: hu-bo, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: ding-ning, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: ren-cai, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: tian-ye, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: fang-liang, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zhang-bin, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: li-huoran, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: shi-zhixiong, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zou-xiaodong, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zhang-lijian, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: li-guohong, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: liang-shuang, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: yang-shen, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: liu-lianxing, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: li-yongguang, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: guan-xuezhi, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: sun-ximin, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: sun-haibao, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: jia-haotian, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: qu-chengbin, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: li-zhanzhi, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: hou-lijie, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: chen-lei, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: wu-xinjian, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zong-zhen, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: yang-guonan, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zhu-zhenyu, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: xiang-huiqun, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: lin-huijun, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: xin-sheng, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: wang-wei, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zheng-guoxiang, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: yu-ping, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: yu-jun, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: xu-guoqiao, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: chen-fanming, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zhong-jifa, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: li-sun, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: chen-mo, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: meng-yan, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: zhang-zenghui, kind: student, source: zhang-shijie-book}

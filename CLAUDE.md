@@ -1,0 +1,68 @@
+# IMA Wiki: instructions for agents
+
+You are working on the IMA Wiki: open, sourced records of the internal martial arts. Read this file
+and CONTRIBUTING.md before any change. The founding brief is the report "IMA Wiki: research and
+recommendations" (2026-12-06); this file is its working summary.
+
+## What this project is
+
+- **Narrow and data-first.** Lineages (who taught whom), classic texts, and curricula (what an art
+  teaches). Not an open encyclopedia of everything. Articles exist only where data cannot carry it.
+- **A Git repository of YAML and Markdown, built into a static site.** No server, no database.
+  `data/` holds the records, `articles/` the prose, `scripts/` the check and the build, `site/` the
+  look. Hosted on Cloudflare Pages from `main`.
+- **Edits come as pull requests the maintainer (Alex, @lxgreen) reviews.** Nobody publishes directly.
+- **Same shape as Gong's lineage data** (people stored once, lineages hold links between ids), so
+  records can move between the two without conversion. Gong uses this data exactly as anyone may; it
+  has no special rights.
+
+## Rules every change must keep
+
+1. **Every claim has a source.** A link names its `source`; a fact or a year names its sources. No
+   source, no merge. Never write a name, date, link or form from memory, including your own training
+   data. If you cannot open the source, do not add the claim.
+2. **Lineage claims are attributed, not asserted.** The data records what a source says ("the chart
+   draws X under Y"), never who is the true heir. When sources disagree, keep both readings, each with
+   its source, and mark none right (`uncertain`, `exchange`, a note).
+3. **Living people are handled conservatively.** Someone who may be alive (no year of death, born after
+   1920) gets name, other names and attributed links only: no years, no photo, no private details. A
+   removal or correction request from the person is honoured quickly.
+4. **Facts, not copied text.** Take facts from any source; write the wording yourself; quote only
+   short passages with attribution. Never copy a blog post, forum post, book chapter or a modern
+   translation (for example Paul Brennan's) into the wiki: link to it. Wikipedia text may be adapted
+   only into CC BY-SA articles, with attribution. Wikidata (CC0) may be imported.
+5. **No promotion.** A school may be named with a link; no prices, sales pitches or "best" claims.
+6. **Conflict of interest is declared** in the pull request (a teacher editing their own lineage, Gong
+   work, the maintainer's own teachers).
+7. **No amounts in curricula.** Names and grouping only: no counts, minutes, sets, weights or recipes.
+8. **Licences are fixed:** data CC0 1.0, articles CC BY-SA 4.0, never NonCommercial. A data file that
+   cannot be CC0 says so with `license:` and a header comment (today only
+   `data/lineages/xingyi-xinyi.yaml`, CC BY-SA 4.0 from the Oren/Bluestein chart). Never add NC
+   material. Contributors license their work, they do not assign it.
+9. **Lineages that teachers typed into Gong are theirs.** They enter the wiki only by the teacher's
+   explicit opt-in, never by copying from Gong's database.
+10. **AI help is allowed for drafting only.** Every claim an agent adds must come from a source the
+    agent actually opened, and a person checks it in review. Say in the PR which sources you opened.
+
+## Working in the repository
+
+- `npm install`, then `npm run check` (data checks) and `npm run build` (check + site into `dist/`).
+  `npm run serve` previews `dist/`. CI runs the same on every pull request; keep it green.
+- Data layout and fields: `data/SCHEMA.md`. Ids are lowercase-hyphenated pinyin or the common
+  romanisation; one person, one id, across every lineage. Two people of one name stay two ids.
+- Names stay as the source prints them; other spellings and Chinese characters go in `alsoKnownAs`.
+- Keep files small and readable; keep the existing order of entries; quote YAML strings that contain
+  `: `, `?`, `#` or a leading special character.
+- The look follows Gong (rice paper, ink, one red, Yuji Syuku / Ma Shan Zheng / Noto Sans, Yin and
+  Yang themes, a faint public-domain painting on the paper). Keep it simple: plain HTML from
+  `scripts/build.mjs`, one stylesheet, one small script, no framework.
+- Branch from `main`, open a pull request to `main`, describe the sources you used.
+
+## Scope today
+
+Seeded 2026-12-06 from Gong's sourced lineage research and base curricula: Chinese arts only. Left out
+on purpose: non-Chinese arts (karate, kendo, BJJ, systema, KEPAP, western boxing, Tong Bu Dao
+lineage) and the Eighteen Luohan Palm curriculum, which came from a living teacher's school material
+and needs his consent. Classic texts (`data/books/`) are planned: Qi Jiguang (1561), Huang Zongxi and
+Huang Baijia (1669, 1676), Sun Lutang (1915), each to be checked against the original text before it
+is added.

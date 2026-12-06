@@ -1,0 +1,115 @@
+# Bajiquan and Piguazhang: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: bajiquan
+title: "Bajiquan and Piguazhang"
+
+sources:
+  - id: s2
+    title: "\"八卦掌\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/八卦掌"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s15
+    title: "Miao Ganjie, Baji Boxing (1936), with Xu Zhen preface and Jiang Rongqiao article, tr. Paul Brennan 2015"
+    foundAt: "https://brennantranslation.wordpress.com/2015/12/30/baji-boxing/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s22
+    title: "\"Bajiquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Bajiquan"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s23
+    title: "\"八极拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/八极拳"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s27
+    title: "\"Piguaquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Piguaquan"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s29
+    title: "\"Li Shuwen\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Li_Shuwen"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s31
+    title: "\"Liu Yunqiao\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Liu_Yunqiao"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: bj
+    title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
+    foundAt: "https://www.bluejadesociety.com/lineage-chart"
+    changes: "Read for Gong's lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "mengcun", name: "Mengcun (Hui) lineage", startsAt: ["wu-zhong"]}
+  - {id: "luotuan", name: "Luotuan (Han) lineage", startsAt: ["wu-zhong"]}
+  - {id: "wutan", name: "Wutan", startsAt: ["liu-yunqiao"]}
+  - {id: "pigua-nanpi", name: "Piguazhang, Nanpi branch", startsAt: ["guo-dafa"]}
+  - {id: "pigua-yanshan", name: "Piguazhang, Yanshan branch", startsAt: ["zhuo-baomei"]}
+  - {id: "pigua-guoshu", name: "Piguazhang, combined at the Central Guoshu Institute (1928)", startsAt: ["ma-yingtu", "guo-changsheng"]}
+
+people:
+  - {id: "lai", note: "Legendary figure. Daoist of the baji origin story in the Cang County annals (1933), the Wu family manual and the Pobei manuscript; the Wu family itself regards it as legend [S22]."}
+  - {id: "pi", note: "Legendary figure. Lai's disciple in the same story [S22]. The research file does not say whom Lai or Pi taught."}
+  - {id: "wu-zhong", born: 1712, died: 1802, note: "Hui, of Mengcun, Cangzhou, Hebei; earliest practitioner clearly identified in written history; instructor at Prince Xun's court; taught c. 30 years in Mengcun [S22]; early-Qing \"大槍王\", taught in Luotuan and Mengcun [S23]. Who named the art is DISPUTED: Wu Ying 吴溁 in 1790 [S22] vs Li Dazhong 李大忠 (1810–1874) of Luotuan [S23]."}
+  - {id: "wu-rong", note: "Wu Zhong's daughter [S23]."}
+  - {id: "huang-sihai", note: "Popularised baji in the late Qing [S23]."}
+  - {id: "zhang-jingxing"}
+  - {id: "li-shuwen", died: 1934, note: "Years: born 1864 [S29] or 1860 [S22]; died 24 Jan 1934, place disputed (Weixian, Shandong or Xiaozhan, Tianjin) [S29] Popularised baji in the late Qing [S23]; the \"bodyguard style\" reputation comes from his students [S22]."}
+  - {id: "huo-diange", note: "Puyi's bodyguard [S22]. Dates not found."}
+  - {id: "li-chenwu", note: "Mao's bodyguard [S22]."}
+  - {id: "zhang-xiangwu", note: "Also taught Liu Yunqiao Yang taiji [S31]."}
+  - {id: "li-etang"}
+  - {id: "liu-yunqiao", born: 1909, died: 1992, note: "Born Jibeitou village, Cangzhou; KMT agent, instructor to Chiang's guards [S22]; went to Taiwan 1949, taught in the Presidential guard from 1968, founded the Wutan centre [S31]; taught both Baji and Pigua [S27]. Many [S31] claims are tagged \"citation needed\"."}
+  - {id: "zhang-yaoting", note: "Mizong teacher of Liu Yunqiao [S31]."}
+  - {id: "gong-baotian", note: "Bagua teacher of Liu Yunqiao [S31]; see baguazhang.yaml."}
+  - {id: "ding-zicheng", note: "Liuhe tanglang teacher of Liu Yunqiao [S31]."}
+  - {id: "wang-yunzhang", note: "Bafan teacher of Liu Yunqiao [S31]."}
+  - {id: "guo-dafa", note: "Head of the mid-Qing Nanpi branch [S27]; spelling as en.wikipedia, other spellings unverified."}
+  - {id: "zhuo-baomei", note: "Head of the mid-Qing Yanshan branch (Qinglong and slow forms) [S27]; spelling as en.wikipedia, other spellings unverified."}
+  - {id: "ma-yingtu", born: 1898, died: 1956, note: "With Guo Changsheng combined the Yanshan and Nanpi lines plus elements of the 24 Tongbei forms at the Central Guoshu Institute, 1928 [S27]; with Ma Fengtu introduced baji there [S22] (zh.wikipedia [S23] does not mention this, ⚠)."}
+  - {id: "guo-changsheng", born: 1896, died: 1967, note: "Combined the Pigua lineages with Ma Yingtu, 1928 [S27]. Years and his teacher Liu Yushun from [BJ]."}
+  - {id: "li-dengshan", note: "With Xie Yutang heads Blue Jade's Pigua chain [BJ]."}
+  - {id: "xie-yutang"}
+  - {id: "liu-yushun"}
+  - {id: "gu-fengming"}
+  - {id: "peng-zhiqi"}
+  - {id: "wang-lianhe"}
+  - {id: "zhou-jingxuan", born: 1964, died: 2014, note: "Also in the Xingyi chart [BJ]."}
+  - {id: "jonathan-bluestein", note: "Living; head of Blue Jade Martial Arts International; name and role only [BJ]."}
+
+links:
+  - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
+  - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]."}
+  - {teacher: "huang-sihai", student: "li-shuwen", kind: "student", source: "s29"}
+  - {teacher: "zhang-jingxing", student: "li-shuwen", kind: "student", source: "s29"}
+  - {teacher: "li-shuwen", student: "huo-diange", kind: "student", source: "s22"}
+  - {teacher: "li-shuwen", student: "li-chenwu", kind: "student", source: "s22"}
+  - {teacher: "li-shuwen", student: "liu-yunqiao", kind: "disciple", source: "s22", note: "Also: S29, S31. Closed-door student from 1916 [S31]; called his last student [S29]."}
+  - {teacher: "li-shuwen", student: "zhang-xiangwu", kind: "student", source: "s29"}
+  - {teacher: "li-shuwen", student: "li-etang", kind: "student", source: "s29"}
+  - {teacher: "zhang-yaoting", student: "liu-yunqiao", kind: "student", source: "s31", note: "Mizong, 1914 [S31]."}
+  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Bagua, 1933 [S31]."}
+  - {teacher: "ding-zicheng", student: "liu-yunqiao", kind: "student", source: "s31", note: "Liuhe tanglang [S31]."}
+  - {teacher: "wang-yunzhang", student: "liu-yunqiao", kind: "student", source: "s31", note: "Bafan [S31]."}
+  - {teacher: "zhang-xiangwu", student: "liu-yunqiao", kind: "student", source: "s31", note: "Yang taiji [S31]."}
+  - {teacher: "li-dengshan", student: "liu-yushun", kind: "student", source: "bj"}
+  - {teacher: "xie-yutang", student: "liu-yushun", kind: "student", source: "bj"}
+  - {teacher: "liu-yushun", student: "guo-changsheng", kind: "student", source: "bj"}
+  - {teacher: "guo-changsheng", student: "gu-fengming", kind: "student", source: "bj"}
+  - {teacher: "gu-fengming", student: "peng-zhiqi", kind: "student", source: "bj"}
+  - {teacher: "gu-fengming", student: "wang-lianhe", kind: "student", source: "bj"}
+  - {teacher: "peng-zhiqi", student: "zhou-jingxuan", kind: "student", source: "bj"}
+  - {teacher: "wang-lianhe", student: "zhou-jingxuan", kind: "student", source: "bj"}
+  - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "bj"}

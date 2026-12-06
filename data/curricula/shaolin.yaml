@@ -1,0 +1,85 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: shaolin
+name: Shaolin Quan
+hanzi: 少林拳
+alsoKnownAs: [Shaolin kung fu, Songshan Shaolin]
+family: Northern arts
+summary: The Songshan Shaolin forms the sources name, with staff and other weapons, paired forms and qigong. No one school teaches all of them.
+sources:
+  - {title: Shaolin kung fu, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Shaolin_kung_fu"}
+  - {title: "Styles, Forms, and Weapons of Shaolin", by: Maling Shaolin Kung Fu Academy, url: "https://shaolin-kungfu.com/styles-forms-weapons-of-shaolin/", year: 2025}
+  - {title: Shaolin forms examples, by: Kunyu Mountain Shaolin academy, url: "https://www.chineseshaolins.com/Shaolin-forms-examples.html"}
+  - {title: "少林拳圖解 (Shaolin Boxing Illustrated)", by: "Jin Jiafu and Jin Yiming, translated by Paul Brennan", year: 1931, url: "https://brennantranslation.wordpress.com/2020/07/31/teachings-of-jin-jiafu/"}
+  - {title: "少林護山子門羅漢拳圖影 (Midnight Style Luohan Boxing)", by: "Zhu Xiatian, translated by Paul Brennan", year: 1930, url: "https://brennantranslation.wordpress.com/2021/03/31/midnight-style-luohan-boxing/"}
+sections:
+  - name: Foundation
+    items: [Stretching, Stances, Kicks]
+  - name: Hand forms
+    items:
+      - Luohan Shiba Shou | 罗汉十八手
+      - Xiao Hong Quan | 小洪拳
+      - Da Hong Quan | 大洪拳
+      - Tongbi Quan | 通臂拳
+      - Pao Quan | 炮拳
+      - Qi Xing Quan | 七星拳
+      - Chang Hu Xin Yi Men | 长护心意门拳
+      - Mei Hua Quan | 梅花拳
+      - Zhao Yang Quan | 昭阳拳
+      - Luohan Quan | 罗汉拳
+      - {name: Hushan Zimen Luohan Quan, hanzi: 少林護山子門羅漢拳, note: "One Luohan set, the subject of Zhu Xiatian's 1930 book."}
+      - Taizu Chang Quan | 太祖长拳
+  - name: Weapons
+    items: [Yin Shou Gun, Spear, Broadsword, Straight sword, Pudao, Three-section staff]
+  - name: Paired forms
+    items: [Two-person hand forms, Weapon paired drills, Sanda]
+  - name: Qigong
+    items:
+      - Yi Jin Jing | 易筋经
+  - name: First set of Jin Jiafu
+    note: "The first Shaolin set as taught in Nanjing by Jin Jiafu, from the 1931 book. Repeated postures are written once. English names are the translator's."
+    items:
+      - name: The five stances
+        hanzi: 五襠
+        items:
+          - Bow stance | 弓襠
+          - Horse stance | 馬襠
+          - Crouching stance | 躺襠
+          - Shivering-chicken stance | 寒鷄襠
+          - Tying-a-duck stance | 鴉弦襠
+      - name: Postures of the first set
+        hanzi: 少林拳第一路
+        items:
+          - Salute | 請手
+          - Left Threading and Flourishing Hands | 左穿花手
+          - Right Threading and Flourishing Hands | 右穿花手
+          - Oriole Lands on Its Perch | 黃鶯落架
+          - Embrace the Moon | 懷中抱月
+          - Left Cannon Firing into the Sky | 左冲天砲
+          - Right Cannon Firing into the Sky | 右冲天砲
+          - Horse Stance, Thrust Punch | 馬襠衝拳
+          - Double Pouring Fists | 雙貫拳
+          - Wild Goose Lands on the Sandy Beach | 雁落沙灘
+          - Elbow Strike to the Chest | 頂心肘
+          - White Crane Shows Its Wings | 白鶴亮翅
+          - Backfist | 掛面拳
+          - Elbow Strike to the Ribs | 肋下肘
+          - Push Down, Palm Strike | 捺擊掌
+          - Phoenix Lands on the Sunny Slope | 單鳳朝陽
+          - Twisted Step, Drawing a Bow | 抝步拉弓
+          - Bow and Arrow Stance, Thrust Punch | 弓箭衝拳
+          - Withdrawing Fist, Cutting Palm | 抽拳切掌
+          - Double Carrying Fists | 雙挑拳
+          - Crouching Stance, Cutting Palm | 躺襠切掌
+          - Double Covering Fists | 雙蓋拳
+          - Kick from the Chest | 懷心腿
+          - Second Son Puts on His Jacket | 二郎擔衫
+          - Defending under the Sleeve, Cutting Palm | 袖底切掌
+          - Monkey Steals a Peach | 猴兒摘桃
+          - Turn Around, Splitting Strike | 翻身劈擊
+          - Sideways Flourish, Big Dipper Position | 偏花七星
+          - Double Crashing Fists | 雙撞拳
+          - Meteor Chases the Moon | 流星趕月
+          - Golden Rooster Stands on One Leg | 金鷄獨立
+          - Double Circling Hands | 雙圈手
+          - Big-Dipper Position, Closing Posture | 七星收手

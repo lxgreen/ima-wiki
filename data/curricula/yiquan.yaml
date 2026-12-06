@@ -1,0 +1,55 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yiquan
+name: Yiquan
+hanzi: 意拳
+alsoKnownAs: [Dachengquan, Da Cheng Quan, 大成拳, I Chuan]
+family: Internal arts
+summary: Wang Xiangzhai's art, without fixed routines. Its seven methods, from standing to free fighting.
+taughtIn:
+  - {lineage: xingyi-xinyi, line: da-cheng-quan}
+sources:
+  - {title: 意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/意拳"}
+  - {title: Yiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yiquan"}
+  - {title: Yiquan Academy training program, by: International Yiquan Academy, url: "https://yiquan-academy.blogspot.com/2012/08/yiquan-academy-training-program.html", year: 2012}
+  - {title: Yiquan Rumen, by: "Yao Chengrong, translated by J. P. Lau", url: "https://neigong.net/2007/07/29/yiquan-rumen/"}
+  - {title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
+sections:
+  - name: Zhan zhuang
+    items:
+      - name: Health postures
+        items: [Wuji posture, Holding the Balloon, Sitting posture, Lying posture]
+      - name: Combat postures
+        items:
+          - Basic combat posture
+          - Taming the Tiger | 伏虎樁
+          - Landing Dragon | 降龍樁
+          - One-leg posture
+      - name: Postures of the 1929 book
+        note: "Wang Xiangzhai names four standing methods and merges them into Hunyuan Zhuang."
+        items:
+          - Ziwu Zhuang | 子午樁
+          - San Cai Zhuang | 三才樁
+          - Hunyuan Zhuang | 渾元樁
+  - name: Shi li
+    items: [Basic shi li, Tui shou shi li, San shou shi li, Body work shi li]
+  - name: Mocabu
+    items:
+      - Friction step | 摩擦步
+  - name: Fa li
+    items: [Forward fa li, Fa li with steps, Fist, Palm, Kicks]
+  - name: Shi sheng
+    items:
+      - Shi sheng | 试声
+  - name: Tui shou
+    items: [Single pushing hands, Double pushing hands, Free pushing hands]
+  - name: San shou
+    items: [Reaction training, Light san shou, San shou]
+  - name: Jian wu
+    items:
+      - Jian wu | 健舞
+  - name: Techniques of the 1929 book
+    note: "Chapters of Wang Xiangzhai's early book; the later programme does not list them."
+    items:
+      - Dragon techniques | 龍法
+      - Tiger techniques | 虎法

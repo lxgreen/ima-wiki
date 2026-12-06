@@ -1,0 +1,78 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: neijia-quan
+name: Neijia Quan
+hanzi: 內家拳
+alsoKnownAs: [Boxing of the Internal School, Wang Zhengnan's boxing, 內家拳法]
+family: Internal arts
+summary: The boxing of Wang Zhengnan as his student Huang Baijia wrote it down in 1676. Two sets, the Six Lines and the Ten Sections of Brocade, and the named fighting techniques. A historical record; the text also lists hand and step methods by single words.
+sources:
+  - {title: "王征南先生傳 (Biography of Wang Zhengnan), also known as 內家拳法", by: "Huang Baijia, translated by Paul Brennan", year: 1676, url: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/"}
+sections:
+  - name: Six Lines
+    note: "六路. The postures as the text explains them one by one. English names are the translator's."
+    items:
+      - Dipper Posture | 斗門
+      - Through-the-Arm | 通臂
+      - Immortal Points to the Sky | 仙人朝天勢
+      - Embrace the Moon | 抱月
+      - Lifting a Rod | 揚鞭
+      - Cruel Hammering | 煞鎚
+      - Thrust and Wrap | 衝擄
+      - Swing Both Wings | 兩翅搖擺
+  - name: Ten Sections of Brocade
+    note: "十段錦. The text says the two sets are mostly the same material: the Six Lines tighten, the Ten Sections open out again."
+    items:
+      - Tiger Sits on Its Mountain | 坐山虎勢
+      - Three Quick Chasing Steps | 急步三追
+      - Two Sabers, Withdrawing Steps | 雙刀歛步
+      - Rolling Chops with Three Advances and Retreats | 滚斫進退三廻
+      - Punch Across the Body to Each Side | 分身十字
+      - Prop Up a Saber and Chop, Return to Barracks | 架刀斫歸營寨
+      - Knotted Fists, Grinding Step | 紐拳碾步
+      - Rolling Chop, Retreat to Face Original Direction | 滚斫退歸原路
+      - Advancing like Slipping into a Sheath | 縚搥連進
+      - Rolling Chop, Jump Back to Starting Point | 滚斫歸初飛步
+      - Golden Rooster Stands on One Leg, Pull the Bowstring Taut | 金雞立緊攀弓
+      - Level Horse-Riding Stance, Look to Both Sides | 坐馬四平兩顧
+  - name: Named fighting techniques
+    note: "The text names them and does not describe them."
+    items:
+      - Reaching Punch, Rolling Chop | 長拳滚斫
+      - Spread the Center, Crossed-Body Kick | 分心十字
+      - Swinging an Elbow to Force the Door | 擺肘逼門
+      - Waving an Iron Fan Against the Wind | 迎風銕扇
+      - Tossing Out an Object Before You | 棄物投先
+      - Pushing an Elbow into the Crotch | 推肘補陰
+      - Turning His Center to Hammer His Ribs | 彎心杵肋
+      - Emperor Shun Is Thrown into the Well | 舜子投井
+      - Scissoring Kick to the Wrist | 剪腕點節
+      - Sun Breaking Through Dawn Clouds | 紅霞貫日
+      - Dark Clouds Hide the Moon | 烏雲掩月
+      - Ape Offers Fruit | 猿猴獻果
+      - Coil an Elbow In, Curl Up and Bump | 綰肘褁靠
+      - Immortal Shows a Palm | 仙人照掌
+      - Bend the Bow in a Lunging Step | 彎弓大步
+      - Share an Embrace with the Moon | 兊換胞月
+      - Left and Right Lifting a Rod | 左右揚鞭
+      - Sealing the Door with an Iron Bar | 銕門閂
+      - Hanging Up Fish | 柳穿魚
+      - Filling His Belly with Agony | 滿肚疼
+      - Successive Arrows | 連枝箭
+      - Lifting Up a Gold Piece | 一提金
+      - Double Penholders | 雙架筆
+      - Arhat Drops to the Ground | 金剛跌
+      - Push Open the Window with Both Hands | 雙推窓
+      - Leading a Sheep | 順牽羊
+      - Untangling a Rope | 亂抽麻
+      - Swallow Tilts Up a Cheek | 燕擡腮
+      - Tiger Hides Its Head | 虎抱頭
+      - Wrapping All the Way Around the Waist | 四把腰
+  - name: The chops
+    note: "The text says chopping matters most in this boxing, names four kinds and adds Wang Zhengnan's own. Hanzi as printed; the English of each was not read."
+    items:
+      - Gun Zhuo | 滚斫
+      - Liuye Zhuo | 柳葉斫
+      - Shizi Zhuo | 十字斫
+      - Leigong Zhuo | 雷公斫
+      - Pan Zhuo | 盤斫

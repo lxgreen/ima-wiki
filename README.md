@@ -1,0 +1,25 @@
+# IMA Wiki
+
+Open, sourced records of the internal martial arts: who taught whom, what each art teaches, and the
+classic texts behind them. Every claim names its source. Data is CC0, articles are CC BY-SA 4.0.
+
+- `data/people.yaml`: everyone, each once.
+- `data/lineages/*.yaml`: one file per lineage, links between people with their sources.
+- `data/curricula/*.yaml`: outlines of what an art teaches (names and grouping, no amounts).
+- `data/books/`: classic texts (planned).
+- `articles/`: prose pages (Markdown).
+- `scripts/check.mjs`: data checks. `scripts/build.mjs`: the static site.
+
+```sh
+npm install
+npm run build     # checks the data, writes dist/
+npm run serve     # preview
+```
+
+How to contribute: [CONTRIBUTING.md](CONTRIBUTING.md). Licences: [LICENSE.md](LICENSE.md).
+Agent instructions: [CLAUDE.md](CLAUDE.md).
+
+## Hosting
+
+Cloudflare Pages, built from `main`: build command `npm run build`, output directory `dist`,
+environment variable `NODE_VERSION=22`. Pull requests get preview builds.

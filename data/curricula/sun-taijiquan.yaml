@@ -1,0 +1,66 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: sun-taijiquan
+name: Sun Taijiquan
+hanzi: 孫氏太極拳
+alsoKnownAs: [Sun-style tai chi, Sun Taiji]
+family: Internal arts
+summary: The taiji of Sun Lutang as his 1921 book and his daughter's 1957 book give it. The two standing postures, the solo set in both printings, its postures for single practice, and pushing hands.
+sources:
+  - {title: "太極拳學 (A Study of Taiji Boxing)", by: "Sun Lutang, translated by Paul Brennan", year: 1921, url: "https://brennantranslation.wordpress.com/2015/04/28/the-taiji-manual-of-sun-lutang/"}
+  - {title: "太極拳 (Taiji Boxing)", by: "Sun Jianyun, translated by Paul Brennan", year: 1957, url: "https://brennantranslation.wordpress.com/2015/03/08/sun-style-taiji/"}
+sections:
+  - name: Standing
+    note: "The first two chapters of the 1921 book."
+    items:
+      - Wuji posture | 無極
+      - Taiji posture | 太極
+  - name: Solo set
+    note: "Sun Jianyun writes that her version follows her father's later practice and differs slightly from his book."
+    items:
+      - {name: Taiji Boxing set of the 1921 book, hanzi: 太極拳學}
+      - {name: Taiji Boxing set of the 1957 book, hanzi: 太極拳}
+  - name: Postures of the set
+    note: "Postures the set returns to, for practice one at a time. English names are the translator's."
+    items:
+      - Lazily Pulling Back the Jacket | 懶扎衣
+      - Opening Hands | 開手
+      - Closing Hands | 合手
+      - Single Whip | 單鞭
+      - Raise the Hand | 提手上式
+      - White Crane Shows Its Wings | 白鶴亮翅
+      - Brush Past Your Knee in a Crossed Stance | 摟膝拗步
+      - Play the Lute | 手揮琵琶
+      - Advance, Parrying Block, Punch | 進步搬攔捶
+      - Sealing Shut | 如封似閉
+      - Hiding Tiger Pushes the Mountain | 抱虎推山
+      - Guarding Punch Under the Elbow | 肘下看捶
+      - Turn Around to Drive Away the Monkey | 倒攆猴
+      - Three Through the Back | 三通背
+      - Clouding Hands | 雲手
+      - Rising Up and Reaching Out to the Horse | 高探馬
+      - Right Lifting Kick | 右起腳
+      - Left Lifting Kick | 左起腳
+      - Turn and Kick | 轉身踢腳
+      - Step Successively, Punch | 踐步打捶
+      - Turn Around, Double Kick | 翻身二起
+      - Draping the Body, Crouching-Tiger Posture | 披身伏虎
+      - Right Pressing Kick | 右蹬腳
+      - Diagonal Single Whip | 斜單鞭
+      - Wild Horse Sends Its Mane Side to Side | 野馬分鬃
+      - Right Through-the-Back Palm | 右通背掌
+      - Maiden Sends the Shuttle Through | 玉女穿梭
+      - Lowering from Clouding Hands | 雲手下勢
+      - Rooster Stands on One Leg | 更雞獨立
+      - Crossed-Body Swinging Lotus Kick | 十字擺蓮
+      - Advance, Punch to the Crotch | 進步指𦡁捶
+      - Lowering from Single Whip | 單鞭下勢
+      - Step Forward, Big-Dipper Posture | 上步七星
+      - Step Back, Sitting-Tiger Posture | 退步跨虎
+      - Turn-to-the-Corner Swinging Lotus Kick | 轉角擺蓮
+      - Bend the Bow, Shoot the Tiger | 彎弓射虎
+      - Double Rushing Punches | 雙撞捶
+      - Passive and Active Merge into One | 陰陽混一
+  - name: Pushing hands
+    items:
+      - Pushing hands methods | 太極拳推手法

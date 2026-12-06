@@ -1,0 +1,314 @@
+// Builds the static site into dist/: a page per lineage, person, curriculum and article, an index,
+// and search.json for the search box. No framework: plain HTML strings, one stylesheet, one script.
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { join } from "node:path";
+import { createHash } from "node:crypto";
+import { marked } from "marked";
+import { loadData, ROOT, splitItem } from "./data.mjs";
+
+const REPO = "https://github.com/lxgreen/ima-wiki";
+const OUT = join(ROOT, "dist");
+const d = loadData();
+if (d.errors.length) throw new Error(d.errors.join("\n"));
+
+rmSync(OUT, { recursive: true, force: true });
+mkdirSync(OUT, { recursive: true });
+cpSync(join(ROOT, "site/assets"), join(OUT, "assets"), { recursive: true });
+cpSync(join(ROOT, "site/style.css"), join(OUT, "assets/style.css"));
+cpSync(join(ROOT, "site/app.js"), join(OUT, "assets/app.js"));
+const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="yin")document.documentElement.dataset.theme="yin"}catch(e){}`;
+const themeHash = createHash("sha256").update(THEME_SCRIPT).digest("base64");
+writeFileSync(join(OUT, "_headers"), readFileSync(join(ROOT, "site/_headers"), "utf8").replace("sha256-INLINE", `sha256-${themeHash}`));
+
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// ---- Indexes -------------------------------------------------------------------------------
+
+const people = new Map(d.people.map((p) => [p.id, p]));
+const lineages = d.lineages.map((l) => l.doc);
+const lineageFile = new Map(d.lineages.map((l) => [l.doc.id, l.file]));
+/** person id -> [{ lineage, member }] */
+const memberships = new Map();
+for (const l of lineages)
+  for (const m of l.people ?? []) {
+    if (!memberships.has(m.id)) memberships.set(m.id, []);
+    memberships.get(m.id).push({ lineage: l, member: m });
+  }
+/** person id -> curricula placed under them */
+const curriculaUnder = new Map();
+for (const { doc } of d.curricula)
+  for (const t of doc.taughtIn ?? [])
+    if (t.person) curriculaUnder.set(t.person, [...(curriculaUnder.get(t.person) ?? []), doc]);
+
+const peopleSource = new Map(d.peopleSources.map((s) => [s.id, s]));
+const sourceOf = (key) => {
+  if (peopleSource.has(key)) return peopleSource.get(key);
+  const [lin, sid] = key.split("/");
+  return lineages.find((l) => l.id === lin)?.sources?.find((s) => s.id === sid);
+};
+
+const licenceOf = (l) => l.license ?? "CC0-1.0";
+const LICENCE = {
+  "CC0-1.0": { name: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
+  "CC-BY-SA-4.0": { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+};
+
+// ---- Pieces --------------------------------------------------------------------------------
+
+const personUrl = (id) => `/people/${id}/`;
+const personLink = (id) => `<a href="${personUrl(id)}">${esc(people.get(id)?.name ?? id)}</a>`;
+const years = (x) =>
+  x.years ? esc(x.years) : x.born || x.died ? `${x.born ?? "?"}–${x.died ?? ""}` : "";
+
+function sourceCite(s) {
+  if (!s) return "";
+  const who = s.creators?.length ? `${esc(s.creators.join(", "))}, ` : s.by ? `${esc(s.by)}, ` : "";
+  const title = s.foundAt || s.url ? `<a href="${esc(s.foundAt ?? s.url)}" rel="nofollow">${esc(s.title)}</a>` : esc(s.title);
+  const extra = [s.published, s.year].filter(Boolean).map(esc).join(", ");
+  return `${who}${title}${extra ? `, ${extra}` : ""}`;
+}
+
+const TAIJI = `<svg viewBox="-52 -52 104 104" width="26" height="26" aria-hidden="true" focusable="false"><circle r="50" class="taiji-yang"/><path class="taiji-yin" d="M0,-50 A50,50 0 0,1 0,50 A25,25 0 0,1 0,0 A25,25 0 0,0 0,-50 Z"/><circle cy="-25" r="7" class="taiji-yin"/><circle cy="25" r="7" class="taiji-yang"/><circle r="50" class="taiji-rim"/></svg>`;
+
+const PRESS = `<svg class="relief-defs" width="0" height="0" aria-hidden="true"><filter id="press" x="-10%" y="-20%" width="120%" height="140%"><feOffset in="SourceAlpha" dy="1.5" result="dn"/><feComposite in="dn" in2="SourceAlpha" operator="out" result="lipShape"/><feGaussianBlur in="lipShape" stdDeviation="0.4" result="lipSoft"/><feFlood style="flood-color:var(--relief-hi)"/><feComposite in2="lipSoft" operator="in" result="lip"/><feOffset in="SourceAlpha" dy="-1" result="up"/><feComposite in="up" in2="SourceAlpha" operator="out" result="rimShape"/><feFlood style="flood-color:var(--relief-shade);flood-opacity:.35"/><feComposite in2="rimShape" operator="in" result="rim"/><feMerge><feMergeNode in="lip"/><feMergeNode in="rim"/><feMergeNode in="SourceGraphic"/></feMerge></filter></svg>`;
+
+const paintings = readdirSync(join(ROOT, "site/assets/art/season")).filter((f) => f.endsWith(".webp")).sort();
+const moons = readdirSync(join(ROOT, "site/assets/art/moon")).filter((f) => f.endsWith(".webp")).sort();
+
+let pageCount = 0;
+function page(path, { title, body, editFile, description }) {
+  const edit = editFile
+    ? `<a href="${REPO}/edit/main/${editFile}">Suggest an edit</a> · <a href="${REPO}/blob/main/${editFile}">Data</a> · `
+    : "";
+  const html = `<!doctype html>
+<html lang="en" data-theme="yang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)} · IMA Wiki</title>
+${description ? `<meta name="description" content="${esc(description)}">` : ""}
+<script>${THEME_SCRIPT}</script>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+${PRESS}
+<div class="day-art" aria-hidden="true" data-paintings="${paintings.join(",")}" data-moons="${moons.join(",")}"></div>
+<header class="top">
+  <a class="wordmark" href="/">IMA Wiki</a>
+  <nav class="nav">
+    <a href="/lineages/">Lineages</a>
+    <a href="/curricula/">Curricula</a>
+    <a href="/people/">People</a>
+    <a href="/about/">About</a>
+  </nav>
+  <div class="search"><input type="search" placeholder="Search names" aria-label="Search names" autocomplete="off"><ul class="results" hidden></ul></div>
+  <button type="button" class="theme-toggle" aria-label="Switch Yin and Yang theme" title="Switch Yin and Yang theme">${TAIJI}</button>
+</header>
+<main>
+${body}
+</main>
+<footer>
+  <p>${edit}<a href="${REPO}/issues/new">Report a problem</a> · <a href="/contribute/">Contribute</a> · <a href="/license/">Licence</a></p>
+  <p class="sub">Data CC0, articles CC BY-SA 4.0, except where a page says otherwise. Every claim names its source; lineage claims are the source's, not the wiki's.</p>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>`;
+  const dir = join(OUT, path);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), html);
+  pageCount++;
+}
+
+// ---- Lineage pages -------------------------------------------------------------------------
+
+const TREE_KINDS = new Set(["disciple", "student", "legendary", "uncertain"]);
+
+function lineagePage({ doc: l, file }) {
+  const srcIds = new Map((l.sources ?? []).map((s) => [s.id, s]));
+  const firstSrc = l.sources?.[0]?.id;
+  const cite = (k) => {
+    const sid = k.source ?? firstSrc;
+    return sid ? `<a class="cite" href="#src-${esc(sid)}">[${esc(sid)}]</a>` : "";
+  };
+  const memberOf = new Map((l.people ?? []).map((m) => [m.id, m]));
+  const children = new Map();
+  const hasTeacher = new Set();
+  for (const k of l.links ?? []) {
+    if (!TREE_KINDS.has(k.kind)) continue;
+    if (!children.has(k.teacher)) children.set(k.teacher, []);
+    children.get(k.teacher).push(k);
+    hasTeacher.add(k.student);
+  }
+  const roots = (l.people ?? []).map((m) => m.id).filter((id) => !hasTeacher.has(id) && children.has(id));
+  const shown = new Set();
+  const node = (id, via) => {
+    const m = memberOf.get(id) ?? {};
+    const y = years(m);
+    const tag = via && via.kind !== "disciple" ? ` <span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
+    const conf = via?.confidence ? ` <span class="kind">${esc(via.confidence)} confidence</span>` : "";
+    const head = `${personLink(id)}${y ? ` <span class="years">${y}</span>` : ""}${tag}${conf}${via ? ` ${cite(via)}` : ""}`;
+    if (shown.has(id)) return `<li class="${via ? `link-${esc(via.kind)}` : ""}">${head} <span class="sub">(see above)</span></li>`;
+    shown.add(id);
+    const kids = children.get(id) ?? [];
+    return `<li class="${via ? `link-${esc(via.kind)}` : ""}">${head}${kids.length ? `<ul>${kids.map((k) => node(k.student, k)).join("")}</ul>` : ""}</li>`;
+  };
+  const tree = `<ul class="tree">${roots.map((r) => node(r)).join("")}</ul>`;
+  const other = (l.links ?? []).filter((k) => !TREE_KINDS.has(k.kind));
+  const lic = LICENCE[licenceOf(l)];
+  const lines = (l.lines ?? [])
+    .map((x) => `<li><strong>${esc(x.name)}</strong>, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")}</li>`)
+    .join("");
+  const curr = d.curricula.filter((c) => (c.doc.taughtIn ?? []).some((t) => t.lineage === l.id));
+  const kinds = Object.entries(l.linkKinds ?? {})
+    .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`)
+    .join("");
+  const body = `
+<h1 class="title">${esc(l.title)}</h1>
+<p class="lead">${(l.people ?? []).length} people and ${(l.links ?? []).length} links, each link with the source that states it. A lineage is a graph, not a tree: someone with several teachers appears under the first and is marked "see above" under the others.</p>
+${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
+${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
+<h2>Who taught whom</h2>
+${tree}
+${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span>${k.note ? ` ${esc(k.note)}` : ""} ${cite(k)}</li>`).join("")}</ul>` : ""}
+${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
+<h2>Kinds of link</h2><dl class="kinds">${kinds}</dl>
+<h2>Sources</h2>
+<ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}"><span class="sid">${esc(s.id)}</span> ${sourceCite(s)}${s.changes ? `<br><span class="sub">${esc(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
+  page(`lineages/${l.id}`, { title: l.title, body, editFile: file, description: `Lineage of ${l.title}, with sources.` });
+}
+
+// ---- Person pages --------------------------------------------------------------------------
+
+function personPage(p) {
+  const ms = memberships.get(p.id) ?? [];
+  const blocks = ms
+    .map(({ lineage: l, member: m }) => {
+      const first = l.sources?.[0]?.id;
+      const c = (k) => {
+        const sid = k.source ?? first;
+        return sid ? `<a class="cite" href="/lineages/${l.id}/#src-${esc(sid)}">[${esc(sid)}]</a>` : "";
+      };
+      const row = (other, k) =>
+        `<li>${personLink(other)} <span class="kind">${esc(k.kind)}</span>${k.note ? ` <span class="sub">${esc(k.note)}</span>` : ""} ${c(k)}</li>`;
+      const teachers = (l.links ?? []).filter((k) => k.student === p.id);
+      const students = (l.links ?? []).filter((k) => k.teacher === p.id);
+      const y = years(m);
+      return `<section class="in-lineage">
+<h2><a href="/lineages/${l.id}/">${esc(l.title)}</a></h2>
+${y || m.generation != null || m.note ? `<p>${y ? `Years in this lineage's sources: ${y}. ` : ""}${m.generation != null ? `Generation row ${esc(m.generation)}. ` : ""}${m.note ? esc(m.note) : ""}</p>` : ""}
+${teachers.length ? `<h3>Teachers</h3><ul>${teachers.map((k) => row(k.teacher, k)).join("")}</ul>` : ""}
+${students.length ? `<h3>Students</h3><ul>${students.map((k) => row(k.student, k)).join("")}</ul>` : ""}
+</section>`;
+    })
+    .join("");
+  const facts = (p.facts ?? [])
+    .map((f) => `<li>${esc(f.text)} ${(f.sources ?? []).map((s) => `<span class="cite">[${sourceCite(sourceOf(s))}]</span>`).join(" ")}</li>`)
+    .join("");
+  const curr = curriculaUnder.get(p.id) ?? [];
+  const yrs = p.born || p.died ? `${p.born ?? "?"}–${p.died ?? ""}` : "";
+  const body = `
+<h1 class="title">${esc(p.name)}</h1>
+${p.alsoKnownAs?.length ? `<p class="aka">${p.alsoKnownAs.map(esc).join(" · ")}</p>` : ""}
+${yrs ? `<p>${yrs} <span class="cite">[${sourceCite(sourceOf(p.yearsSource))}]</span></p>` : ""}
+${facts ? `<ul class="facts">${facts}</ul>` : ""}
+${curr.length ? `<p>Curricula placed under ${esc(p.name)}: ${curr.map((c) => `<a href="/curricula/${c.id}/">${esc(c.name)}</a>`).join(", ")}</p>` : ""}
+${blocks}`;
+  page(`people/${p.id}`, { title: p.name, body, editFile: d.peopleFile, description: `${p.name}: teachers, students and sources.` });
+}
+
+// ---- Curriculum pages ----------------------------------------------------------------------
+
+function curriculumPage({ doc: c, file }) {
+  const item = (it) => {
+    const { name, hanzi, note, items } = splitItem(it);
+    const label = `${esc(name)}${hanzi ? ` <span class="hanzi">${esc(hanzi)}</span>` : ""}${note ? ` <span class="sub">${esc(note)}</span>` : ""}`;
+    return items ? `<li class="group"><strong>${label}</strong><ul>${items.map(item).join("")}</ul></li>` : `<li>${label}</li>`;
+  };
+  const where = (c.taughtIn ?? [])
+    .map((t) => {
+      const l = lineages.find((x) => x.id === t.lineage);
+      if (t.person) return `${personLink(t.person)} and those below, in <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
+      const line = l?.lines?.find((x) => x.id === t.line);
+      return `the ${esc(line?.name ?? t.line)} line of <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
+    })
+    .join("; ");
+  const body = `
+<h1 class="title">${esc(c.name)}${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</h1>
+${c.alsoKnownAs?.length ? `<p class="aka">${c.alsoKnownAs.map(esc).join(" · ")}</p>` : ""}
+<p class="lead">${esc(c.summary)}</p>
+<p class="sub">An outline: names of practices and their grouping as the sources below give them. No counts or amounts. Branches differ.</p>
+${where ? `<p>Taught in: ${where}.</p>` : ""}
+${(c.sections ?? []).map((s) => `<h2>${esc(s.name)}</h2>${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}<ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}
+<h2>Sources</h2>
+<ol class="sources">${(c.sources ?? []).map((s) => `<li>${sourceCite(s)}</li>`).join("")}</ol>`;
+  page(`curricula/${c.id}`, { title: c.name, body, editFile: file, description: `${c.name}: outline of the curriculum, with sources.` });
+}
+
+// ---- Articles (Markdown) -------------------------------------------------------------------
+
+function articlePage(path, mdFile, editFile) {
+  const md = readFileSync(join(ROOT, mdFile), "utf8");
+  const title = md.match(/^#\s+(.+)$/m)?.[1] ?? path;
+  const html = marked.parse(md).replace(/<h1>/, '<h1 class="title">');
+  page(path, { title, body: `<article class="prose">${html}</article>`, editFile });
+}
+
+// ---- Build ---------------------------------------------------------------------------------
+
+d.lineages.forEach(lineagePage);
+d.people.forEach(personPage);
+d.curricula.forEach(curriculumPage);
+
+const families = new Map();
+for (const { doc } of d.curricula) families.set(doc.family ?? "Other", [...(families.get(doc.family ?? "Other") ?? []), doc]);
+const famOrder = ["Internal arts", ...[...families.keys()].filter((f) => f !== "Internal arts").sort()];
+const curriculaList = famOrder
+  .filter((f) => families.has(f))
+  .map((f) => `<h2>${esc(f)}</h2><ul class="cols">${families.get(f).sort((a, b) => a.name.localeCompare(b.name)).map((c) => `<li><a href="/curricula/${c.id}/">${esc(c.name)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</li>`).join("")}</ul>`)
+  .join("");
+const lineageList = `<ul class="cols">${[...lineages].sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} people</span></li>`).join("")}</ul>`;
+
+page("lineages", { title: "Lineages", body: `<h1 class="title">Lineages</h1><p class="lead">Who taught whom, art by art. Every link names its source.</p>${lineageList}` });
+page("curricula", { title: "Curricula", body: `<h1 class="title">Curricula</h1><p class="lead">Outlines of what each art teaches: names of practices in groups, from named sources, without amounts.</p>${curriculaList}` });
+
+const byLetter = new Map();
+for (const p of [...d.people].sort((a, b) => a.name.localeCompare(b.name))) {
+  const k = p.name[0].toUpperCase();
+  byLetter.set(k, [...(byLetter.get(k) ?? []), p]);
+}
+page("people", {
+  title: "People",
+  body: `<h1 class="title">People</h1><p class="lead">Everyone in the lineages, each stored once. ${d.people.length} people.</p>${[...byLetter].map(([k, ps]) => `<h2>${esc(k)}</h2><ul class="cols">${ps.map((p) => `<li>${personLink(p.id)}</li>`).join("")}</ul>`).join("")}`,
+});
+
+articlePage("about", "articles/about.md", "articles/about.md");
+articlePage("contribute", "CONTRIBUTING.md", "CONTRIBUTING.md");
+articlePage("license", "LICENSE.md", "LICENSE.md");
+
+const links = lineages.reduce((n, l) => n + (l.links ?? []).length, 0);
+page("", {
+  title: "Home",
+  description: "Open, sourced data on the lineages, classic texts and curricula of the internal martial arts.",
+  body: `
+<h1 class="title home">IMA Wiki</h1>
+<p class="lead">Open, sourced records of the internal martial arts: who taught whom, what each art teaches, and the classic texts behind them. Every claim names its source. Free to reuse.</p>
+<p class="stats">${d.people.length} people · ${links} teacher and student links · ${lineages.length} lineages · ${d.curricula.length} curricula</p>
+<h2>Lineages</h2>${lineageList}
+<h2>Curricula</h2><p><a href="/curricula/">All ${d.curricula.length} curricula</a>, grouped by family.</p>
+<h2>Classic texts</h2><p class="sub">Coming: Qi Jiguang (1561), Huang Zongxi and Huang Baijia (1669, 1676), Sun Lutang (1915), each checked against the original.</p>`,
+});
+
+writeFileSync(join(OUT, "404.html"), readFileSync(join(OUT, "index.html"), "utf8").replace(/<main>[\s\S]*<\/main>/, '<main><h1 class="title">Not found</h1><p><a href="/">Back to the start</a></p></main>'));
+
+const search = [
+  ...d.people.map((p) => ({ n: p.name, a: (p.alsoKnownAs ?? []).join(" "), u: personUrl(p.id), k: "person" })),
+  ...lineages.map((l) => ({ n: l.title, a: "", u: `/lineages/${l.id}/`, k: "lineage" })),
+  ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
+];
+writeFileSync(join(OUT, "search.json"), JSON.stringify(search));
+writeFileSync(join(OUT, "stats.json"), JSON.stringify({ pages: pageCount, people: d.people.length, links, lineages: lineages.length, curricula: d.curricula.length }, null, 2));
+console.log(`Built ${pageCount} pages into dist/.`);
+if (!existsSync(join(OUT, "index.html"))) process.exit(1);

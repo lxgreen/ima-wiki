@@ -1,0 +1,21 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: iron-palm
+name: Iron Palm
+hanzi: 鐵砂掌
+alsoKnownAs: [Tie Sha Zhang, Iron Sand Palm]
+family: Qigong and conditioning
+summary: Qigong, the strikes on the bag, and the care of the hands afterwards. Methods differ between teachers; liniment and care belong to the practice.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: neil-ripsky}
+sources:
+  - {title: Iron palm, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Iron_palm"}
+  - {title: The Complete Iron Palm Method (lesson list), by: Chris Lomas, url: "https://www.ironpalmproductions.com/courses/the-complete-iron-palm-method/"}
+  - {title: "Book 1: Iron Palm Fundamentals (table of contents)", by: Brian Gray, year: 2008}
+sections:
+  - name: Qigong
+    items: [Standing meditation, Horse stance, Gu Yu Cheung Iron Palm Qigong]
+  - name: Bag striking
+    items: [Palm, Back of the hand, Side of the palm, Fingertips, Base of the palm]
+  - name: After training
+    items: [Liniment and massage]

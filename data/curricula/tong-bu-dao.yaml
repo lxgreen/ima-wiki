@@ -1,0 +1,39 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: tong-bu-dao
+name: Tong Bu Dao
+alsoKnownAs: [The Synchronous Way, The Way of Synchronicity]
+family: Internal arts
+summary: Jonathan Bluestein's own curriculum, as his 2019 article outlines it. Material of Xing Yi Quan, Pigua Zhang, Jook Lum Southern Mantis and Bagua Zhang taught one after another over eighteen levels.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: jonathan-bluestein}
+sources:
+  - {title: The Synchronous Way, by: "Jonathan Bluestein, at Cook Ding's Kitchen", year: 2019, url: "http://cookdingskitchen.blogspot.com/2019/12/the-synchronous-way.html"}
+sections:
+  - name: Standing
+    note: "Levels one to eight, with the basics."
+    items: [Zhang Zhuang, San Ti Shi]
+  - name: Basics
+    items:
+      - Jiben Gong
+      - name: Stepping
+        items:
+          - {name: Gōng Bù, note: "Bow step."}
+          - {name: Mǎ Bù, note: "Horse step."}
+          - {name: Bàn Bù, note: "Half-step."}
+          - {name: Fúhǔ Bù, note: "Tiger-taming step."}
+          - {name: Māo Bù, note: "Cat step."}
+          - {name: Xiè Bù, note: "Crab step."}
+          - {name: Hóu Bù, note: "Monkey step."}
+          - {name: Qīxīng Bù, note: "Seven-star step, from Pigua Zhang."}
+          - {name: Sìjiǎo Bù, note: "Four-corner step, from Jook Lum Southern Mantis."}
+          - {name: Sì Bù Pán Gēn, note: "Four-step coiling root, from Bagua Zhang."}
+      - Single movements and combinations
+      - Fa jin
+  - name: Long form
+    note: "Levels nine to twelve."
+    items:
+      - {name: Hun Yuan Quan, note: "The Fist of Smooth Roundness."}
+  - name: Bagua Zhang and weapons
+    note: "Levels thirteen to eighteen; the article names no single practice."
+    items: [Orthodox Bagua Zhang, Weaponry]

@@ -1,0 +1,52 @@
+# Eighteen Luohan Palm: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: luohan-palm
+title: "Eighteen Luohan Palm"
+
+sources:
+  - id: s10
+    title: "Kellie Winzinowich (2023), Interview with Sifu Neil Ripski (podcast page)"
+    foundAt: "https://keepingitrealwithkellie.substack.com/p/interview-with-sifu-neil-ripski-6ab"
+    changes: "Read for Gong's lineage research (lineage site, full-text)."
+  - id: s15
+    title: "Neil Ripski (2016), Brothers in Arms"
+    foundAt: "https://neilthekungfuguy.wordpress.com/2016/01/11/brothers-in-arms/"
+    changes: "Read for Gong's lineage research (lineage site, full-text)."
+  - id: s21
+    title: "Neil Ripski (2019), 18 Lohan Palm: Martial Art (Excerpt)"
+    foundAt: "https://neilthekungfuguy.wordpress.com/2019/12/20/18-lohan-palm-martial-art-excerpt/"
+    changes: "Read for Gong's lineage research (lineage site, full-text)."
+  - id: s35
+    title: "Dr. Qi Ming Chen, Ming Town Refresh Health Centre (archived 2019)"
+    foundAt: "https://web.archive.org/web/2019/http://www.mtrhc.com/dr-qi-ming-chen"
+    changes: "Read for Gong's lineage research (lineage site, full-text). Clinic bio; medicine only, no martial arts."
+  - id: s36
+    title: "Shaolin Eighteen Lohan Palm Lineage, lohanpalm.com (Ripski's course site), read 2026-11-27"
+    foundAt: "https://www.lohanpalm.com/eighteen-lohan-lineage"
+    changes: "Read for Gong's lineage research (lineage site, full-text)."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "eighteen-luohan-palm", name: "Eighteen Luohan Palm", startsAt: ["lama-tenzin"]}
+
+people:
+  - {id: "lama-tenzin", note: "Tibetan lama; came to Guangzhou in the 1960s, settled at a temple in the White Cloud Mountains; taught Chen Qiming ~30 years until his death [S36]. Ripski 2019 calls Chen's Lohan teacher 'the Monk Dan Zhen Dat Ga' [S21]; that this is the same man is my reading (Dan Zhen ~ Tenzin), unconfirmed. LEGEND per [S36]: the art came from Southern Shaolin via a Tibetan monastery."}
+  - {id: "chen-qiming", note: "Born Guangzhou 1945 [S35][S36] (lohanpalm.com home page says 1953: DISPUTED); TCM doctor; to Edmonton 2002 [S35]. Hung Ga as a child; master at Chin Woo, helped found its Guangzhou branch [S21]; 18 Luohan Palm from Lama Tenzin [S36]. Recognised Ripski as holder of the complete lineage June 2013 [S36]."}
+  - {id: "neil-ripsky", note: "Living; head of Red Jade Martial Arts. Disciple of Chen Qiming in 18 Luohan Palm [S10][S15]. See drunken-boxing.yaml for the Ma family."}
+
+links:
+  - {teacher: "lama-tenzin", student: "chen-qiming", kind: "student", source: "s36", note: "18 Luohan Palm, from the 1960s, ~30 years [S36]."}
+  - {teacher: "chen-qiming", student: "neil-ripsky", kind: "disciple", source: "s10", note: "Also: S15. 18 Luohan Palm qigong; 'Today I am Sifu's disciple' [S15]; 'formally discipling' [S10]."}

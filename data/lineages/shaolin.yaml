@@ -1,0 +1,123 @@
+# Shaolin Monastery: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: shaolin
+title: "Shaolin Monastery"
+
+sources:
+  - id: s1
+    title: "Shaolin kung fu, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Shaolin_kung_fu"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s2
+    title: "Northern Praying Mantis, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Northern_Praying_Mantis"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s4
+    title: "少林寺, zh.wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/少林寺"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s6
+    title: "Judkins, The Book Club: The Shaolin Monastery (Shahar), Introduction and Chapters 1–2, Kung Fu Tea"
+    foundAt: "https://chinesemartialstudies.com/2012/11/07/the-book-club-the-shaolin-monastery-by-meir-shahar-introduction-and-chapters-1-2/"
+    changes: "Read for Gong's lineage research (scholarship, full-text)."
+  - id: s11
+    title: "Judkins, Bodhidharma, Historical Fiction, Hyper-Real Religion and Shaolin Kung Fu, Kung Fu Tea"
+    foundAt: "https://chinesemartialstudies.com/2014/03/28/bodhidharma-historical-fiction-hyper-real-religion-and-shaolin-kung-fu/"
+    changes: "Read for Gong's lineage research (scholarship, full-text)."
+  - id: s12
+    title: "Embattled abbot's ordination certificate revoked, Henan provincial government (English), 2025-07-29"
+    foundAt: "https://english.henan.gov.cn/2025/07-29/3185212.html"
+    changes: "Read for Gong's lineage research (primary source, summary-only). Official news; the schema has no news type."
+  - id: s13
+    title: "Shi Suxi, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Shi_Suxi"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s14
+    title: "Shi De Yang, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Shi_De_Yang"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s15
+    title: "Preserving Shaolin's Secrets: The Legacy of Grandmaster Shi De Qian and the Shaolin Quan Pu, shaolin-kungfu.com"
+    foundAt: "https://shaolin-kungfu.com/?p=7956"
+    changes: "Read for Gong's lineage research (lineage site, summary-only). Commercial school; partisan."
+  - id: s16
+    title: "Buddhistdoor article on Master Dejian"
+    foundAt: "https://www.buddhistdoor.net/?p=14164"
+    changes: "Read for Gong's lineage research (primary source, summary-only). Buddhist news site, interview-based; the schema has no news type."
+  - id: s17
+    title: "Judkins, Through a Lens Darkly (6): China Rediscovers the Shaolin Temple, Kung Fu Tea"
+    foundAt: "https://chinesemartialstudies.com/2020/11/08/through-a-lens-darkly-6-china-rediscovers-the-shaolin-temple-igniting-a-kung-fu-craze/"
+    changes: "Read for Gong's lineage research (scholarship, full-text)."
+  - id: s18
+    title: "Shaolin Monastery, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Shaolin_Monastery"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s19
+    title: "Chinanews (中新网), 2015-08-06, on the Shaolin generation poem"
+    foundAt: "https://www.chinanews.com.cn/m/cul/2015/08-06/7452109.shtml"
+    changes: "Read for Gong's lineage research (primary source, summary-only). Chinese news citing the 1782 stele; could not be opened in the verification pass."
+  - id: s20
+    title: "Xueting Fuyu, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Xueting_Fuyu"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s21
+    title: "Shaolin Temple names new abbot, Henan provincial government (English), 2025-07-30"
+    foundAt: "https://english.henan.gov.cn/2025/07-30/3185576.html"
+    changes: "Read for Gong's lineage research (primary source, summary-only). Official news; the schema has no news type."
+  - id: bj
+    title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
+    foundAt: "https://www.bluejadesociety.com/lineage-chart"
+    changes: "Read for Gong's lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "monastery", name: "Songshan Shaolin Monastery", startsAt: ["shaolin-monastery"]}
+  - {id: "xueting-caodong", name: "Xueting Caodong line", startsAt: ["xueting-fuyu"]}
+  - {id: "li-family-southern-fist", name: "Li Family Southern Shaolin Fist", startsAt: ["li-sao"]}
+
+people:
+  - {id: "shaolin-monastery", years: "founded 495", note: "Henan. Founded 495 (Northern Wei) [S18]. Monks fought for Li Shimin in 621, but the Tang record names no martial technique [S1]. Ming warrior monks fought the wokou pirates 1553–1555 [S1]. Sacked 1641; burned by Shi Yousan's troops 1928 [S18]. Revival after the 1982 film Shaolin Temple [S17]. Abbots the research file names, in order: Batuo (first) [S18]; Xueting Fuyu (Yuan) [S20]; Shi Xingzheng, Shi Dechan (honorary), Shi Suxi [S13]; Shi Yongxin (1999–2025) [S12]; Shi Yinle (2025–) [S21]."}
+  - {id: "bodhidharma", note: "Legendary figure. LEGEND, and scholarly CONSENSUS that it is false: founder of Shaolin boxing. The legend comes from the Yijin jing (1624), written by a Daoist under a pen name [S1][S11]; Shahar finds no evidence that Bodhidharma visited Shaolin [S6]. zh.wikipedia repeats the Damo Cave and 'nine years facing the wall' tradition without comment [S4]."}
+  - {id: "li-jing", note: "General at the end of the lineage from Bodhidharma that the Yijin jing claims [S1]. Its prefaces were written in the names of 'great generals from China's distant past' [S11]."}
+  - {id: "batuo", note: "First abbot, sponsored by Emperor Xiaowen [S18]."}
+  - {id: "xueting-fuyu", born: 1203, died: 1275, note: "Caodong abbot under the Yuan. Composed the 70-character generation poem [S20][S4] and founded the Xueting Caodong line [S4]. LEGEND / weakly sourced: three three-year symposia of martial artists to form one Shaolin style (en.wikipedia, citing only school sites) [S20]. The Mantis legend's Abbot 'Fu Ju 福居' is called a legendary figure based on him [S2]."}
+  - {id: "yu-dayou", note: "c. 1560. Found the monks' staff technique disappointing and taught the monks Zongqing and Pucong; Tang Hao linked the staff set 'Five Tigers Interception' to his teaching [S1]."}
+  - {id: "zongqing", note: "Shaolin monk taught the staff by Yu Dayou [S1]."}
+  - {id: "pucong", note: "Shaolin monk taught the staff by Yu Dayou [S1]."}
+  - {id: "shi-xingzheng", note: "32nd generation [S4][S19][S20]. Abbot during the Cultural Revolution [S4]; abbot 1986–1987 in en.wikipedia's list [S18]; called the 29th abbot [S20]."}
+  - {id: "shi-dechan", note: "31st generation, former honorary abbot [S19]. One of about 12 monks left in the late Cultural Revolution [S4]. Named as a supporter of the monk Yongxiang 释永祥 [S15]."}
+  - {id: "shi-chenxu", note: "Teacher of Shi Suxi [S13]."}
+  - {id: "shi-suxi", born: 1924, died: 2006, note: "30th generation. Abbot after Xingzheng (official) and Dechan (honorary); resigned in the 1990s [S13]. Born 24 Sept. 1924 (lunar) [S13]."}
+  - {id: "shi-deyang", note: "Living; name and role only. 31st generation; called 'current master of the fighting monks' [S13][S14]."}
+  - {id: "shi-dejian", note: "Living; name and role only. Called '18th generation master of the Yonghuatang' and heir to Shaolin Xinyiba; teaches Chan-Wu-Yi 禅武医 [S16]."}
+  - {id: "shi-yongxin", note: "Living; name and role only. Abbot from 1999 [S12] until July 2025 [S12][S21]."}
+  - {id: "shi-yinle", note: "Living; name and role only. Abbot from July 2025 [S21][S18]; also abbot of White Horse Temple [S21]."}
+  - {id: "li-sao", note: "Head of the Li Family Southern Shaolin Fist chain [BJ]; nothing else known here."}
+  - {id: "li-family", note: "The family as a whole, as [BJ] prints it; no names given."}
+  - {id: "brian-r-hall", note: "Living; name and role only [BJ]."}
+  - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
+
+links:
+  - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
+  - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
+  - {teacher: "yu-dayou", student: "zongqing", kind: "student", source: "s1"}
+  - {teacher: "yu-dayou", student: "pucong", kind: "student", source: "s1"}
+  - {teacher: "shi-chenxu", student: "shi-suxi", kind: "student", source: "s13"}
+  - {teacher: "shi-suxi", student: "shi-deyang", kind: "disciple", source: "s13", note: "Also: S14. 'Close disciple' [S13][S14]."}
+  - {teacher: "shi-suxi", student: "shi-dejian", kind: "student", source: "s16", note: "S16 names Suxi as his mentor."}
+  - {teacher: "li-sao", student: "li-family", kind: "student", source: "bj", note: "Family."}
+  - {teacher: "li-family", student: "brian-r-hall", kind: "student", source: "bj"}
+  - {teacher: "brian-r-hall", student: "jonathan-bluestein", kind: "student", source: "bj"}

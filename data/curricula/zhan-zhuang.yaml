@@ -1,0 +1,23 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: zhan-zhuang
+name: Zhan Zhuang
+hanzi: 站樁
+alsoKnownAs: [Standing post, Standing meditation, Pile standing]
+family: Qigong and conditioning
+summary: Standing postures named across the internal arts.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: neil-ripsky}
+sources:
+  - {title: Zhan zhuang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Zhan_zhuang"}
+  - {title: Xingyiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
+  - {title: "宇宙樁 (Cosmic Stance), from 太極拳譜", by: "Guo Lianyin, translated by Paul Brennan", year: 1962, url: "https://brennantranslation.wordpress.com/2026/10/26/poetry-in-stillness/"}
+sections:
+  - name: Postures
+    items:
+      - Wuji Zhuang
+      - Hun Yuan Zhuang | 浑圆桩
+      - San Ti Shi | 三体势
+      - Fuhu Zhuang
+      - Xianglong Zhuang
+      - {name: Cosmic Stance, hanzi: 宇宙樁, note: "From Guo Lianyin's 1962 text; it has a left and a right position."}

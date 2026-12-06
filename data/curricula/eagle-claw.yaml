@@ -1,0 +1,98 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: eagle-claw
+name: Eagle Claw
+hanzi: 鷹爪翻子
+alsoKnownAs: [Ying Zhao Fan Zi, Ying Jow Pai]
+family: Northern arts
+summary: The three core sets, the other hand forms, the spear and other weapons, partner forms and the 108 locks. Follows the Chen Zizheng line.
+sources:
+  - {title: Eagle Claw, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Eagle_Claw"}
+  - {title: My Ying Zhao Fan Zi Curriculum, by: Nick Scrima, year: 2026, url: "https://www.kungfutoday.com/my-ying-zhao-fan-zi-curriculum-eagle-claw-fan-zi/"}
+  - {title: Notes on Hang Kuen Sup Lo, by: Wang Lianghe, year: 2015, url: "https://eagleclawlibrary.blogspot.com/2015/05/notes-on-hang-kuen-sup-lo-walking-fist.html"}
+  - {title: "鷹爪連拳 (Eagle Claw Fifty-Line Continuous Boxing)", by: "Chen Zizheng and Huang Weiqing, translated by Paul Brennan", year: 1928, url: "https://brennantranslation.wordpress.com/2020/10/30/a-glimpse-of-the-eagle-claw-continuous-boxing-set/"}
+sections:
+  - name: Core sets
+    items:
+      - Xing Quan | 行拳
+      - name: Lian Quan
+        hanzi: 連拳
+        note: "The fifty lines as Chen Zizheng's 1928 list names them. English is the translator's."
+        items:
+          - "Line 1, Press Down and Hit | 壓打"
+          - "Line 2, Carry and Hit | 挑打"
+          - "Line 3, Snapping Fists | 弸拳"
+          - "Line 4, Scoop and Carry | 劐挑"
+          - "Line 5, Covering the Horse, Triple Chopping Fists | 盖馬三拳"
+          - "Line 6, Overturning Fists | 翻拳"
+          - "Line 7, Waist-Smashing Palm | 腰殺掌"
+          - "Line 8, Swinging-Step Walking | 擺步行"
+          - "Line 9, Continuous Palm Strikes | 轉環掌"
+          - "Line 10, Coiling Elbow, Knock and Hit | 纏肘頓打"
+          - "Line 11, Carry Up High, Press Down Low | 高挑低壓式"
+          - "Line 12, Straight-Stance Punch | 順步拳"
+          - "Line 13, Retreat, Knock and Hit | 退步頓打式"
+          - "Line 14, Crowding Elbow | 靠肘"
+          - "Line 15, Shaking the Sleeves | 㨪袖"
+          - "Line 16, Throwing Fist | 摔拳"
+          - "Line 17, Wind Sweeps Away the Leaves | 順風掃葉"
+          - "Line 18, Grab, Raising Strike to the Groin | 叼手撩陰"
+          - "Line 19, Knock and Hit | 頓打"
+          - "Line 20, Crowd and Hit | 靠打"
+          - "Line 21, Grab, Dodging-Step Palm Strike | 叼手閃步掌"
+          - "Line 22, Capturing the Wrist | 擄腕"
+          - "Line 23, Hurling Fist | 扔拳"
+          - "Line 24, Catching Incoming Punches | 抓法尖拳"
+          - "Line 25, Grab, Overturning Fist | 叼手翻拳"
+          - "Line 26, Guarding Elbow, Inserting Palm | 護肘插掌"
+          - "Line 27, Wiping the Eyebrow | 抺眉"
+          - "Line 28, Embracing the Moon | 抱月"
+          - "Line 29, Deflecting Elbows Outward | 外辦肘"
+          - "Line 30, Drilling Fist | 鑽拳"
+          - "Line 31, Upward Coiling Elbow | 上纏肘"
+          - "Line 32, Downward Coiling Elbow | 下纏肘"
+          - "Line 33, Upward Snaring Hand | 上捆手"
+          - "Line 34, Downward Snaring Hand | 下捆手"
+          - "Line 35, Grab and Hit | 叼打"
+          - "Line 36, Embrace and Hit | 挾打"
+          - "Line 37, Eight Overturnings | 八翻式"
+          - "Line 38, Hoist and Hit | 挎打"
+          - "Line 39, Capture and Hit | 擄打"
+          - "Line 40, Eagle's Claws Forcefully Seizing | 鷹爪力的抓法"
+          - "Line 41, Walking Steps, Grab and Hit | 行步叼打"
+          - "Line 42, Dodge and Spread | 閃展"
+          - "Line 43, Cramming the Body, Crowd and Hit | 貼身靠打"
+          - "Line 44, Throwing Techniques | 摔身法"
+          - "Line 45, Immortal Switches Places with His Shadow | 仙人換影"
+          - "Line 46, Hiding the Flower under a Leaf | 葉裏藏花"
+          - "Line 47, Invade with Stubborn Steps | 插硬步"
+          - "Line 48, Invade with Backward Steps | 後插步"
+          - "Line 49, Step Forward with Urgent Steps | 激步的上法"
+          - "Line 50, Forward and Back Stamping Kicks | 前後跐腿"
+  - name: Hand forms
+    items:
+      - Luohan Quan
+      - Xiao Mian Zhang | 小棉掌
+      - Da Mian Zhang | 大棉掌
+      - Xiao Hu Yan | 小虎眼
+      - Mei Hua Quan | 梅花拳
+      - Tai Zu Quan | 太祖拳
+      - Ba Bu Chui | 八步捶
+      - Xiao Xiong Quan | 小雄拳
+      - Da Xiong Quan | 大雄拳
+      - Wu Hu Quan | 五虎拳
+  - name: Weapons
+    items:
+      - Li Hua Qiang | 梨花槍
+      - Liu He Dao | 六合刀
+      - Shaolin Gun | 少林棍
+      - Damo Jian | 達摩劍
+      - Chun Qiu Da Dao | 春秋大刀
+  - name: Partner forms
+    items:
+      - Dui Mian Zhang | 對棉掌
+      - Dui Bai Ling Ba | 對百零八
+      - Lei Fung Dui Gun
+      - 108 Qinna | 百零八擒拿
+  - name: Claw training
+    items: [Fingertip push-ups, Grip work, Holding jars, Catching bags]

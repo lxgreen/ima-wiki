@@ -1,0 +1,31 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: dai-xinyi-quan
+name: Dai Xinyi Quan
+hanzi: 戴氏心意拳
+alsoKnownAs: [Dai Xin Yi Quan, Dai family Xinyiquan]
+family: Internal arts
+summary: The Dai family art of Qixian. The squatting monkey and dantian work first, then the three fists, the five elements, the animals and the routines. The sources name few of its practices one by one.
+taughtIn:
+  - {lineage: xingyi-xinyi, line: dai-xin-yi-quan}
+sources:
+  - {title: Tutorials, by: Dai Family Xinyiquan association, url: "https://daifamilyxinyiquan.com/tutorials"}
+  - {title: Origins, by: Dai Family Xinyiquan association, url: "https://daifamilyxinyiquan.com/origins"}
+  - {title: "Dai Family Xinyiquan, 1985, early footage", by: Owen Schilling, url: "https://boulderinternalmartialarts.blogspot.com/2020/07/dai-family-xinyiquan-1985-early-footage.html"}
+sections:
+  - name: Dantian work
+    items:
+      - Squatting Monkey | 蹲猴
+      - Two-step Monkey
+      - Seven Hands linked form
+  - name: Three fists
+    items:
+      - Three Fists form
+  - name: Five elements
+    items: [Pi Quan, Beng Quan, Zuan Quan, Pao Quan, Heng Quan, Five Elements interlinked forms]
+  - name: Animals
+    items: [Ten Large Animals, Seven Small Animals]
+  - name: Routines
+    items: [Si Ba, Er Ba, Zha Shi, Cannon Fist routines, Seven Cannons, Five Shoulder strikes]
+  - name: Weapons
+    items: [Liuhe Dao, Liuhe sword, Liuhe spear, Liuhe stick, Emei blade, Iron chopsticks]

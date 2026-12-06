@@ -1,0 +1,54 @@
+# Tongbeiquan: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: tongbeiquan
+title: "Tongbeiquan"
+
+sources:
+  - id: s24
+    title: "\"Tongbeiquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Tongbeiquan"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s25
+    title: "\"Tongbei Quan\", Yin Cheng Gong Fa Association (Zhang Yun), c. 2000"
+    foundAt: "https://www.ycgf.org/Articles/Tongbei_JAMA/arti_TB.html"
+    changes: "Read for Gong's lineage research (lineage site, summary-only)."
+  - id: s26
+    title: "Zhao Qiuju, Deng Lingling, Ling Jingyuan, \"Historical Inheritance Trend and Technique Evolution Characteristics of Tongbei Quan\", J. Shenyang Sport Univ. 36(4), 2017 (abstract only)"
+    foundAt: "https://stxb.magtech.com.cn/EN/Y2017/V36/I4/128"
+    changes: "Read for Gong's lineage research (scholarship, full-text)."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "qi-old", name: "Qi family, \"old Qi\"", startsAt: ["qi-xin"]}
+  - {id: "qi-young", name: "Qi family, \"young Qi\"", startsAt: ["qi-taichang"]}
+  - {id: "wuxing", name: "Wuxing (five element) Tongbei", startsAt: ["xu-jianchi"]}
+  - {id: "shi", name: "Shi style (Baiyuan)", startsAt: ["shi-hongsheng"]}
+
+people:
+  - {id: "qi-xin", years: "active in the Daoguang era (1821–1850) [S25]; mid/late Qing [S24]", note: "Of Zhejiang; taught in Gu'an County, Hebei; style first called \"Qi-style\", later renamed tongbei (Xu Jianchi's Boxing Chronicles, 1931) [S24]. Qi style is the most practised today [S24]."}
+  - {id: "qi-taichang", note: "Son of Qi Xin; \"young Qi\" vs \"old Qi\" [S24][S25]. Dates not found."}
+  - {id: "xu-jianchi", note: "Combined both Qi lines as Wuxing Tongbei (en.wikipedia spelling inconsistent) [S24]; called the fourth-generation master who proposed principles of posture, skill and theory [S26]; author of Boxing Chronicles (1931) [S24]. Teacher not named."}
+  - {id: "lu-yunqing"}
+  - {id: "shi-hongsheng", years: "Daoguang period [S24][S25]", note: "Shi style, sometimes called heiquan 黑拳 (\"Black Fist\") and viewed as heterodox [S24]."}
+  - {id: "zhang-wencheng", note: "Beijing garrison officer; strict line [S24][S25]."}
+  - {id: "ma-xiaohe", note: "Added forms [S24][S25]."}
+
+links:
+  - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]."}
+  - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25."}
+  - {teacher: "shi-hongsheng", student: "zhang-wencheng", kind: "student", source: "s24", note: "Also: S25."}
+  - {teacher: "shi-hongsheng", student: "ma-xiaohe", kind: "student", source: "s24", note: "Also: S25."}
+  - {teacher: "lu-yunqing", student: "qi-xin", kind: "uncertain", source: "s25", note: "Disputed. Some Qi practitioners doubt Qi Xin learned from Lu Yunqing [S25]."}

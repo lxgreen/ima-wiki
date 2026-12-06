@@ -1,0 +1,40 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yi-jin-jing
+name: Yi Jin Jing
+hanzi: 易筋經
+alsoKnownAs: [Yijinjing, Sinew Changing Classic, Twelve Posture Yijinjing]
+family: Qigong and conditioning
+summary: The twelve postures of the old drawings as Wang Huaiqi's 1917 handbook gives them, his supplementary methods, and the other printed versions as whole sets.
+sources:
+  - {title: "易筋經十二勢圖說 (A Handbook for Twelve Posture Yijinjing)", by: "Wang Huaiqi, translated by Paul Brennan", year: 1917, url: "https://brennantranslation.wordpress.com/2017/11/30/wang-huaiqi-on-twelve-posture-yijinjing/"}
+  - {title: Translations of Chinese martial arts manuals (list of books), by: Paul Brennan, url: "https://brennantranslation.wordpress.com/"}
+sections:
+  - name: The twelve postures
+    note: "Wang Huaiqi teaches the three Wei Tuo postures as one, so his handbook counts ten. English names are the translator's."
+    items:
+      - Wei Tuo Presents a Scepter, first | 韋馱獻杵第一勢
+      - Wei Tuo Presents a Scepter, second | 韋馱獻杵第二勢
+      - Wei Tuo Presents a Scepter, third | 韋馱獻杵第三勢
+      - Pluck the Stars to Rotate the Big Dipper | 摘星換斗勢
+      - Reaching Out Claws and Showing Wings | 出爪亮翅勢
+      - Turning Backward to Pull Nine Oxen by the Tail | 倒拽九牛尾勢
+      - Nine Demons Unsheath Horse-Beheading Sabers | 九鬼拔馬刀勢
+      - Three Basins Lowered to the Ground | 三盤落地勢
+      - Blue Dragon Extends a Claw | 靑龍探爪勢
+      - Crouching Tiger Pounces on Its Prey | 臥虎撲食勢
+      - Deeply Bowing Forward | 打躬勢
+      - Wagging the Tail | 掉尾勢
+  - name: Supplementary methods
+    note: "From Wang Huaiqi's handbook."
+    items:
+      - Training the fingers | 練指法
+      - Exercising the eye muscles | 活動眼肌法
+      - Training the legs | 練腿法
+      - Striking training for hands and feet | 撻練手足法
+      - Rubbing the limbs | 摩擦四肢法
+  - name: Other printed versions
+    note: "Known here by their books only; their postures were not read."
+    items:
+      - {name: Twenty-Four Posture Yijinjing, hanzi: 易筋經廿四式, note: "Wang Huaiqi, 1917."}
+      - {name: Damo's Yijinjing of Jin Tisheng, hanzi: 真本達摩易筋經, note: "Jin Tisheng, 1936."}

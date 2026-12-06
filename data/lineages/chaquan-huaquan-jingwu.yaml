@@ -1,0 +1,84 @@
+# Chaquan, Huaquan and Jingwu: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: chaquan-huaquan-jingwu
+title: "Chaquan, Huaquan and Jingwu"
+
+sources:
+  - id: s24
+    title: "Grandmaster Luo Guangyu, melakawushu blog (2010)"
+    foundAt: "https://melakawushu.blogspot.com/2010/02/grandmaster-luo-guangyu.html"
+    changes: "Read for Gong's lineage research (blog, summary-only). Practitioner blog; cites the Chinese Wushu Encyclopaedia."
+  - id: s29
+    title: "Chaquan, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Chaquan"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only). Page carries a 'needs citations' warning."
+  - id: s30
+    title: "查拳, zh.wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/查拳"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s31
+    title: "Nick Scrima, The Jing Wu Athletic Association and the 10 Standard Forms, Kung Fu Today"
+    foundAt: "https://www.kungfutoday.com/the-jing-wu-athletic-association-and-the-10-standard-forms/"
+    changes: "Read for Gong's lineage research (blog, summary-only). School blog."
+  - id: s32
+    title: "Huaquan, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Huaquan"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only). Sources largely school sites and popular books."
+  - id: s33
+    title: "Judkins, Lives of Chinese Martial Artists (10): Chen Shichao and Chen Gongzhe, Kung Fu Tea"
+    foundAt: "https://chinesemartialstudies.com/2013/10/18/lives-of-chinese-martial-artists-10-chen-shichao-and-chen-gongzhe-creating-the-jingwu-revolution/"
+    changes: "Read for Gong's lineage research (scholarship, full-text)."
+  - id: s34
+    title: "Nick Scrima, Ying Zhao Fan Zi, Mizong Luohan, and the Connection with Jing Wu, Kung Fu Today"
+    foundAt: "https://www.kungfutoday.com/ying-zhao-fan-zi-mizong-luohan-and-the-connection-with-jing-wu/"
+    changes: "Read for Gong's lineage research (blog, summary-only). School blog."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "chaquan", name: "Chaquan", startsAt: ["zha-mier"]}
+  - {id: "huaquan-cai", name: "Huaquan, Cai family", startsAt: ["cai-tai", "cai-gang"]}
+  - {id: "jingwu", name: "Jingwu (Chin Woo) Athletic Association", startsAt: ["jingwu-association"]}
+
+people:
+  - {id: "zha-mier", note: "Legendary figure. LEGEND: a Hui general of the late Ming, from Central Asia or Xinjiang, who fell ill in Shandong on an anti-pirate campaign and taught the local Hui who nursed him [S30][S29]. English Wikipedia's infobox gives 'Sha Da Chuan' as founder [S29]."}
+  - {id: "ma-jinbiao", born: 1881, note: "Hui, of Jinan. Became known after the 1928 Hangzhou contest [S30]. His son Ma Junling 马峻岭 co-founded the Qunying Wushu Society in Shanghai (1947) [S30]. Reviewed Wu Zhiqing's 《六路查拳》 (1928) [S30]."}
+  - {id: "bai-zijing"}
+  - {id: "sai-hehong"}
+  - {id: "yang-hongxiu", note: "Named only as a teacher of Ma Jinbiao [S30]."}
+  - {id: "zhang-chongsheng"}
+  - {id: "sha-zhengtao"}
+  - {id: "cai-mao", note: "Legendary figure. LEGEND: originator, of Mount Hua (Tang). English Wikipedia also says the art may date to the Liu Song near Mount Hua [S32]."}
+  - {id: "cai-tai", note: "Jining [S32]."}
+  - {id: "cai-gang", note: "Jining [S32]."}
+  - {id: "cai-wanzhi", note: "Credited with The Secrets of Huaquan; his role is uncertain [S32]."}
+  - {id: "cai-guiqin", born: 1877, note: "Learned from his grandfather and from Ding Yushan; settled in Shanghai in the 1920s [S32]."}
+  - {id: "ding-yushan"}
+  - {id: "cai-longyun", note: "Son of Cai Guiqin; worked with the Chinese Wushu committee in the 1950s [S32]."}
+  - {id: "jingwu-association", years: "founded 1910", note: "Founded in Shanghai in 1910 [S31] ('in the closing years of the Qing' [S33]) by Chen Gongzhe, Chen Tiesheng, Lu Weichang and Chen Yingshi, with Chen Shichao joining later [S33]. Masters known to have taught there: Chen Zizheng (Eagle Claw) and Luo Guangyu (Seven Star Mantis) [S34][S24]."}
+  - {id: "huo-yuanjia", born: 1868, died: 1910, note: "Hired as chief instructor and died within months [S31][S33]. Judkins calls his role a 'foundation myth': the committee made him its 'spiritual father' after his death [S33]."}
+  - {id: "zhao-lianhe", born: 1883, died: 1945, note: "Developed the ten standard Jingwu forms after Huo's death; they 'have nothing to do with' Huo [S31]."}
+
+links:
+  - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
+  - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
+  - {teacher: "yang-hongxiu", student: "ma-jinbiao", kind: "student", source: "s30"}
+  - {teacher: "zhang-chongsheng", student: "ma-jinbiao", kind: "student", source: "s30"}
+  - {teacher: "sha-zhengtao", student: "ma-jinbiao", kind: "student", source: "s30"}
+  - {teacher: "cai-tai", student: "cai-wanzhi", kind: "student", source: "s32", note: "Chain as English Wikipedia gives it; the kind of tie is not stated."}
+  - {teacher: "cai-gang", student: "cai-wanzhi", kind: "student", source: "s32", note: "Chain as English Wikipedia gives it; the kind of tie is not stated."}
+  - {teacher: "cai-wanzhi", student: "cai-guiqin", kind: "student", source: "s32", note: "Chain as English Wikipedia gives it. Cai Guiqin learned from his grandfather, who is not named; the file does not say the grandfather is Cai Wanzhi."}
+  - {teacher: "ding-yushan", student: "cai-guiqin", kind: "student", source: "s32"}
+  - {teacher: "cai-guiqin", student: "cai-longyun", kind: "student", source: "s32", note: "Family. Son."}

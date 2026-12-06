@@ -1,0 +1,58 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yang-taijiquan
+name: Yang Taijiquan
+hanzi: 楊氏太極拳
+alsoKnownAs: [Yang-style tai chi, Yang Taiji]
+family: Internal arts
+summary: The long form of Yang Chengfu and the short forms drawn from it, the weapons, and push hands.
+sources:
+  - {title: Yang-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yang-style_tai_chi"}
+  - {title: Tai Chi Forms, by: Andrew Plitt, url: "https://sites.google.com/view/andrewplitt/tai-chi-forms"}
+  - {title: Pushing hands, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Pushing_hands"}
+  - {title: "太極拳使用法 (Methods of Applying Taiji Boxing)", by: "Yang Chengfu, translated by Paul Brennan", year: 1931, url: "https://brennantranslation.wordpress.com/2011/11/24/methods-of-applying-taiji-boxing-taiji-quan-shiyong-fa/"}
+  - {title: "太極拳刀劍桿散手合編 (Taiji Compiled: The Boxing, Saber, Sword, Pole, and Sparring)", by: "Chen Yanlin, translated by Paul Brennan", year: 1943, url: "https://brennantranslation.wordpress.com/2014/03/18/taiji-boxing-according-to-chen-yanlin/"}
+sections:
+  - name: Stance work
+    note: "Part three of Chen Yanlin's 1943 book."
+    items:
+      - Horse-Riding Stance | 馬步站樁
+      - Three-Line Stance | 川字式站樁
+      - Basic stamping kick, single posture | 單練式基本採腿法
+  - name: Forms
+    items: [Long form, 24 form, 10 form, 16 form]
+  - name: Weapons
+    items:
+      - Taijijian | 太極劍
+      - Taijidao | 太極刀
+      - Taijiqiang | 太極槍
+      - Long pole drills | 大桿
+      - name: Thrusting pole
+        hanzi: 太極扎桿
+        items:
+          - Solo thrusting pole | 單人扎桿法
+          - Two-person level-circle sticking pole | 雙人平圓沾黏扎桿法
+          - Two-person vertical-circle sticking pole | 雙人立體圓形沾黏扎桿法
+          - Two-person moving-step four stabs | 雙人動步刺心刺腿刺肩刺喉四桿法
+  - name: Push hands
+    items:
+      - Fixed-step push hands
+      - Moving-step push hands
+      - Freestyle push hands
+      - name: Fixed-step single techniques
+        hanzi: 定步推手單式練習法
+        note: "The eight of Chen Yanlin's 1943 book."
+        items:
+          - Single-Hand Push and Neutralize | 單手按化推手法
+          - Double-Hand Level Circle Stick and Adhere | 雙手平圓沾黏推手法
+          - Double-Hand Push and Rollback | 雙手按捋推手法
+          - Double-Hand Single Rollback | 雙手單捋推手法
+          - Double-Hand Push and Neutralize | 雙手按化推手法
+          - Double-Hand Rollback and Press | 雙手捋擠推手法
+          - Double-Hand Folding | 雙手摺叠推手法
+          - Single-Hand Vertical Circling | 單手立圓推手法
+      - Four techniques, fixed step | 定步推手掤捋擠按四手法
+      - Four techniques, moving step | 活步推手掤捋擠按四手法
+      - Large Rollback, fixed method | 固定大捋法
+      - Large Rollback, free method | 不固定大捋法
+      - Two-person sparring set | 太極散手對打

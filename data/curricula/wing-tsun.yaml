@@ -1,0 +1,59 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wing-tsun
+name: WingTsun (EWTO)
+alsoKnownAs: [Wing Tsun, WT, Leung Ting WingTsun, EWTO WingTsun]
+family: Southern arts
+summary: The Leung Ting line as the European WingTsun Organisation of Keith Kernspecht grades it. Forms, Chi-Sao sections, the Lat-Sao fighting programmes and self-defence themes of the twelve student grades, then the higher grades, as two EWTO schools print them.
+sources:
+  - {title: Schülergrad Programme 1 - 12, by: EWTO-Zentrum Dresden, url: "http://www.ewto-zentrum-dresden.de/level-2.html"}
+  - {title: Graduierungen, by: WingTsun-Akademie Bisingen, url: "https://www.wt-akademie-bisingen.de/wingtsun/graduierungen/"}
+  - {title: New Master grades, by: WingTsun-Welt (EWTO), url: "https://www.wingtsunwelt.com/node/8877"}
+sections:
+  - name: Forms
+    note: "Student grades learn Siu Nim Tau and Cham-Kiu in parts; Biu Tze begins after the twelfth grade, the dummy in the higher grades."
+    items:
+      - Siu Nim Tau
+      - Cham-Kiu
+      - {name: Biu Tze, note: "Printed as the third form."}
+      - {name: Wooden dummy form, note: "Holzpuppe."}
+  - name: Chi-Sao
+    items:
+      - {name: Dan-Chi, note: "One-armed Chi-Sao."}
+      - {name: Poon-Sao, note: "Two-armed Chi-Sao."}
+      - First section of Chi-Sao
+      - Lap-Dar cycle
+      - Chi-Sao sections one to four
+      - Chi-Sao sections five to seven
+      - Chi-Sao sections of the third form
+      - Chi-Sao sections of the wooden dummy
+      - Chi-Gerk sections
+  - name: Lat-Sao
+    note: "The fighting programmes of the student grades. English names are our gloss of the German."
+    items:
+      - {name: "First Lat-Sao: basic drill, fist and kick distance", note: "BasisDrill."}
+      - "Second Lat-Sao: basic drill, fist and kick distance"
+      - {name: "Third Lat-Sao: shoving drill", note: "SchubsDrill."}
+      - "Fourth Lat-Sao: adapting by reactions and footwork"
+      - "Fifth Lat-Sao: elbow and knee strikes"
+      - "Sixth Lat-Sao: kick and counter-kick"
+      - "Seventh Lat-Sao: grappler to the upper body"
+      - "Eighth Lat-Sao: grappler to the lower body"
+      - Attacks from Man-Wu Sao
+  - name: Single techniques
+    items: [Chain punches with forward step, Chain punches with turning, Pak-Sao, Tan-Sao, Gan-Sao, Gam-Sao, Kwan-Sao, Jut-Sao, Bong-Gerk, Yap-Gerk, Pad training]
+  - name: Adaptation exercises
+    note: "Anpassungsübungen; in the later grades numbered ReakTsun one to six."
+    items: [ReakTsun]
+  - name: Self-defence
+    note: "Themes of the student grades, glossed from the German."
+    items: [Lightning attacks against left and right leads, Defence on the ground against kicks to the head, Defence on the ground against punches to the head, Defence against headlock, Defence against heel and leg locks, Defence against neck cranks, Defence against arm locks, Stopping a grappler standing, Stopping a grappler on the ground, Against several attackers, Against striking and stabbing weapons, Controlling an attacker without injury]
+  - name: Weapons
+    note: "Master grades."
+    items:
+      - {name: Long pole, note: "Langstock."}
+      - {name: Double knives, note: "Doppelmesser."}
+      - Double knives against long pole
+      - Escrima basic attacks
+  - name: Chi Kung
+    items: [WT-ChiKung]

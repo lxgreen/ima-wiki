@@ -1,0 +1,23 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wu-hao-taijiquan
+name: Wu (Hao) Taijiquan
+hanzi: 武式太極拳
+alsoKnownAs: [Wu (Hao)-style tai chi, Hao style, Wu Yuxiang style]
+family: Internal arts
+summary: The small frame art of Wu Yuxiang and the Hao family. The forms taught in the Hao line, weapons, push hands.
+sources:
+  - {title: Wu (Hao)-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wu_(Hao)-style_tai_chi"}
+  - {title: "武式太極拳 (Wu Yuxiang Style Taiji Boxing)", by: "Hao Shaoru, translated by Paul Brennan", year: 1963, url: "https://brennantranslation.wordpress.com/2013/06/01/hao-style-taiji/"}
+sections:
+  - name: Forms
+    items: [Hao Shaoru 49-posture form, Hao Yueru 96-posture form, Hao Weizhen old form, 108-posture form]
+  - name: Weapons
+    items: [Straight sword, Sabre, Staff]
+  - name: Push hands
+    items:
+      - Stationary push hands
+      - Stepping push hands
+      - Two-person routines
+      - Freestyle
+      - {name: Advance and retreat push hands, hanzi: 進三步半退三步半, note: "The introduction to Hao Shaoru's 1963 book gives this as the only stepping of Wu style push hands."}

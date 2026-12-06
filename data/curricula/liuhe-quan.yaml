@@ -1,0 +1,64 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: liuhe-quan
+name: Liuhe Quan
+hanzi: 六合拳
+alsoKnownAs: [Liuhe Boxing, Shaolin Liuhe Men, 六合門]
+family: Northern arts
+summary: The Shaolin Liuhe school of Liu Dekuan and Zhao Xinzhou, by Wan Laisheng's 1929 chapter. The basic solo set in full, the two-person set, and the kicks and weapons the chapter names.
+sources:
+  - {title: "六合拳 (Liuhe Boxing), from 武術滙宗", by: "Wan Laisheng, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2023/03/30/liuhe-boxing/"}
+sections:
+  - name: Hand shapes and stretching
+    items:
+      - Fist | 拳式
+      - Willow-leaf palm | 柳葉掌
+      - Hook | 鉤式
+      - Deeply Bowing | 打躬式
+      - Working the Winch | 打轆轤式
+  - name: The six kicks
+    note: "The chapter names them and does not describe them."
+    items:
+      - Snaring kick | 綑腿
+      - Encircling kick | 轉環腿
+      - Linking kick | 連腿
+      - Checking kick | 截腿
+      - Jumping kick | 踔腿
+      - Kick to the groin | 撩陰腿
+  - name: Liuhe solo set
+    note: "The basic set of the school, the only one of its sets the chapter gives. Repeated postures are written once. English names are the translator's."
+    items:
+      - Rolling Hands, Sitting-Tiger Posture | 滾手虎坐
+      - Step Forward, Fists Facing Each Other | 上步對錘
+      - Stomp, Cannon to the Sky | 震腳通天炮
+      - Sideways Fist, Raising Punch | 橫拳撩陰錘
+      - Grabbing Hand, Reverse Kick | 摓手倒踢
+      - Step Forward, Three Continuous Punches | 上步連環三錘
+      - Black Dragon Searches the Sea | 烏龍探海
+      - Planting Punch | 栽錘
+      - Charging Punch | 插打
+      - White Crane Shows Its Wings | 白鶴亮翅
+      - Swallow Snatches a Bug over the Water | 燕子掠水
+      - Three Loops to Try to Catch the Moon | 三環套月
+      - Step Forward, Concealing Hand | 上步掖掌
+      - Down-the-Chest Punch | 下膛錘
+      - Backfist | 反面錘
+      - Advance, Three Continuous Punches | 進步連環三錘
+      - Greedy Hand, Raising Kick to the Groin | 要手撩陰腳
+      - Left and Right Cannon Punches | 左右炮錘
+      - Throwing Palm, Threading Palms | 摔掌穿掌
+      - Hawk Turns Over | 鷂子翻身
+      - Hate the World Because There Is No Handle to Control It | 恨地無環
+      - Digging Kick | 掘子腳
+      - Fighting-Tiger Posture | 打虎式
+      - Closing Posture | 收式
+  - name: Two-person set
+    items:
+      - {name: Continuous Boxing two-person set, hanzi: 赤尻連拳, note: "The chapter says it comes from Monkey Boxing."}
+  - name: Weapons
+    note: "Named in the chapter, not described there."
+    items:
+      - Liuhe Yang Family Spear | 六合楊家鎗
+      - Liuhe saber | 六合刀
+      - Double swords | 雙劍
+      - Single hook-sword | 單鉤

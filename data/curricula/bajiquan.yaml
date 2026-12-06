@@ -1,0 +1,50 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: bajiquan
+name: Bajiquan
+hanzi: 八極拳
+alsoKnownAs: [Baji Quan, Eight Extremes Fist]
+family: Northern arts
+summary: Standing, the single movements, Xiao Baji and Da Baji, the six openings, the paired form and the long spear.
+sources:
+  - {title: Bajiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Bajiquan"}
+  - {title: Introduction, by: Ba Ji Quan Association R.O.C., url: "https://bajiquan.org.tw/en/introduction/"}
+  - {title: Bajiquan wiki, by: r/bajiquan community}
+sections:
+  - name: Standing
+    items: [Zhan zhuang, Horse stance]
+  - name: Jingang Bashi
+    items:
+      - Xiang Long | 降龙
+      - Fu Hu | 伏虎
+      - Fen Xin Zhang | 分心掌
+      - Chuan Chui | 穿捶
+      - Gai Chui | 盖捶
+      - Ye Ma Zhang | 野马掌
+      - Peng Zhou Tui Shan | 捧肘推山
+      - Dan Feng Zhang | 单凤掌
+  - name: Forms
+    items:
+      - Xiao Baji | 小八極
+      - Da Baji | 大八極
+      - Baji Lianhuan | 八極連環
+  - name: Liu Da Kai
+    items:
+      - Ding | 頂
+      - Bao | 抱
+      - Ti | 提
+      - Dan | 單
+      - Kua | 胯
+      - Chan | 纏
+  - name: Ba Da Zhao
+    items:
+      - Ba Da Zhao | 八大招
+  - name: Paired
+    items:
+      - Baji Duida | 対打
+  - name: Weapons
+    items:
+      - Liu He Da Qiang | 六合大枪
+      - Chun Yang Jian
+      - San Yin Dao
+      - Xing Zhe Bang

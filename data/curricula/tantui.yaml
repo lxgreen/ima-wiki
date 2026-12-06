@@ -1,0 +1,46 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: tantui
+name: Tantui
+hanzi: 彈腿
+alsoKnownAs: [Tan Tui, Ten-Line Tantui, Muslim Tantui, 教門彈腿, 潭腿]
+family: Northern arts
+summary: The ten lines of Tantui as Wu Zhiqing's 1922 handbook teaches them, each line drilled on its own before they are joined, and the longer version of another school.
+sources:
+  - {title: "教門彈腿圖說 (A Handbook for the Muslim Art of Tantui)", by: "Wu Zhiqing, translated by Paul Brennan", year: 1922, url: "https://brennantranslation.wordpress.com/2017/07/31/ten-line-tantui/"}
+  - {title: Translations of Chinese martial arts manuals (list of books), by: Paul Brennan, url: "https://brennantranslation.wordpress.com/"}
+  - {title: "潭腿圖說 (Illustrated Handbook for Tantui)", by: "He Guangxian and Hu Jian, translated by Paul Brennan", year: 1917, url: "https://brennantranslation.wordpress.com/2013/01/27/twelve-line-tantui/"}
+sections:
+  - name: The ten lines
+    note: "Names from the old ten-line song printed in the book; English is the translator's. The book drills each line alone, then joins them."
+    items:
+      - Line 1, Thrusting and Sweeping | 衝掃似扁擔
+      - Line 2, Cross-Shaped Body | 十字人拉鑽
+      - Line 3, Covering Punch | 盖捶雙披打
+      - Line 4, Turning and Sliding | 轉磨生奇關
+      - Line 5, Cutting Punch | 裁捶登來益
+      - Line 6, Encounter and Watch | 堪管封畢然
+      - Line 7, Double Bracing | 雙稱十字腿
+      - Line 8, Stand and Stamp | 庒跥如轉環
+      - Line 9, Spring Lock | 碰鎖重閃門
+      - Line 10, Cutting Flowers | 裁花如箭彈
+  - name: The twelve lines
+    note: "The twelve-line version, by the names in He Guangxian and Hu Jian's 1917 handbook. English is the translator's."
+    items:
+      - Twelve-line 1, Thrust Punch | 衝拳
+      - Twelve-line 2, Kick and Strike | 踢打
+      - Twelve-line 3, Chop and Tie | 劈紥
+      - Twelve-line 4, Prop and Peel | 撑剝
+      - Twelve-line 5, Side Strike | 側搥
+      - Twelve-line 6, Single Spreading | 單展
+      - Twelve-line 7, Double Spreading | 雙展
+      - Twelve-line 8, Sit like a Mound | 墪坐
+      - Twelve-line 9, Touch and Lock | 碰鎖
+      - Twelve-line 10, Arrow Kick | 箭彈
+      - "Twelve-line 11, Above, Between, Below | 上中下"
+      - Twelve-line 12, Advance with Sideways Drumming | 進步橫擂
+  - name: The whole routine
+    items:
+      - Ten-Line Tantui | 十路彈腿
+      - Twelve-Line Tantui | 十二路潭腿
+      - {name: Fourteen-Line Tantui, hanzi: 十四路彈腿, note: "The version of Huang Hanxun's 1973 book."}

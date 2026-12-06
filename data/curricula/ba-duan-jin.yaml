@@ -1,0 +1,38 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: ba-duan-jin
+name: Ba Duan Jin
+hanzi: 八段錦
+alsoKnownAs: [Baduanjin, Eight Pieces of Brocade, Eight Section Brocade]
+family: Qigong and conditioning
+summary: The standing set of eight, in the most common version and in the version of a 1936 book. Take the one you teach.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: neil-ripsky}
+sources:
+  - {title: Baduanjin qigong, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Baduanjin_qigong"}
+  - {title: 八段锦, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/八段锦"}
+  - {title: "真本岳飛八段錦 (An Authentic Depiction of Yue Fei's Baduanjin)", by: "Jin Tisheng, translated by Paul Brennan", year: 1936, url: "https://brennantranslation.wordpress.com/2020/03/29/the-baduanjin-manual-of-jin-tisheng/"}
+  - {title: "拳術餘論問答集 (Taiji Boxing Q&A, with Baduanjin instructions)", by: "Shi Diaomei, translated by Paul Brennan", url: "https://brennantranslation.wordpress.com/2024/09/30/shi-diaomeis-baduanjin-instructions/"}
+sections:
+  - name: The standing set
+    note: "Shi Diaomei's book prints these same eight lines in another order: after the fourth come the fists with glaring eyes, the heel drops, the head and tail, and last the hands to the feet."
+    items:
+      - Two Hands Hold up the Heavens | 双手托天理三焦
+      - Drawing the Bow to Shoot the Eagle | 左右开弓似射雕
+      - Separate Heaven and Earth | 调理脾胃须单举
+      - Wise Owl Gazes Backwards | 五劳七伤向后瞧
+      - Sway the Head and Shake the Tail | 摇头摆尾去心火
+      - Two Hands Hold the Feet | 两手攀足固肾腰
+      - Clench the Fists and Glare Fiercely | 攥拳怒目增气力
+      - Bouncing on the Toes | 背后七颠百病消
+  - name: The standing set of Jin Tisheng
+    note: "The 1936 book says its version differs from the common ones. The Chinese lines are the book's; the English names are plain renderings of them."
+    items:
+      - Rise from the Ground and Prop up the Sky | 拔地擎天理三焦
+      - Draw the Bow as if Shooting an Eagle | 開弓勢須如射雕
+      - One Hand Props to Tend Spleen and Stomach | 調理脾胃手單托
+      - Look Behind to Cure Strain | 欲治勞傷向後瞧
+      - Grip Firmly and Fix the Gaze | 固握定睛增齊力
+      - Hold the Toes and Sway | 攀趾搖擺實腎腰
+      - Lift a Foot and Stand Tall | 搬足矗立去心火
+      - Bend, Rise and Bounce Seven Times | 俯仰七顚百病消

@@ -1,0 +1,29 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: i-liq-chuan
+name: I Liq Chuan
+alsoKnownAs: [Zhong Xin Dao, ILC]
+family: Internal arts
+summary: The art of the Chin family as Sam F.S. Chin teaches it, in the order of its student levels. The fifteen basic exercises are not named one by one in the pages read.
+sources:
+  - {title: I Liq Chuan, by: EverybodyWiki, url: "https://en.everybodywiki.com/I_Liq_Chuan"}
+  - {title: Student curriculum, by: iliqchuan.com, url: "https://www.iliqchuan.com/student-curriculum"}
+  - {title: Beginner's guide, by: iliqchuan.com, url: "https://iliqchuan.com/beginners-guide"}
+  - {title: Sam F.S. Chin, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Sam_FS_Chin"}
+sections:
+  - name: Basic exercises
+    note: "Student levels one and two."
+    items: [Structure and energy, Basic exercises 1-10, Basic exercises 11-15]
+  - name: Forms
+    note: "Student levels three and four."
+    items: [21 Form, Butterfly Form]
+  - name: Spinning hands
+    items: [Spinning hands fixed, Spinning hands moving]
+  - name: Sticky hands
+    items: [Sticky hands upper hand, Sticky hands lower hand, Sticky hands free-style moving]
+  - name: Applications
+    note: "The last two student levels."
+    items: [Chin Na, San Da]
+  - name: Other courses named
+    note: "Titles of Sam Chin's published courses."
+    items: [Chi Kung for Health, Five Elements, Phoenix Eye, Tai Chi point training, Nei Gong and engagement qualities]

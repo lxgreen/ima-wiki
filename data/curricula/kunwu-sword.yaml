@@ -1,0 +1,44 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: kunwu-sword
+name: Kunwu Sword
+hanzi: 昆吾劍
+alsoKnownAs: [Kunwu Jian, 昆吾劍法]
+family: Northern arts
+summary: The Kunwu sword by Li Lingxiao's 1935 manual. One long set walked back and forth in ten sections, and the ten one-word techniques it is built from.
+sources:
+  - {title: "昆吾劍譜 (Kunwu Sword Manual)", by: "Li Lingxiao, translated by Paul Brennan", year: 1935, url: "https://brennantranslation.wordpress.com/2013/07/20/the-kunwu-sword-manual-of-li-lingxiao/"}
+sections:
+  - name: The ten-word formula
+    note: "昆吾劍法十字訣. English names are the translator's."
+    items:
+      - Prop | 托
+      - Smear | 抹
+      - Carry | 捧
+      - Tap | 點
+      - Roll | 捲
+      - Hook | 刁
+      - Hang | 掛
+      - Break | 折
+      - Stab | 刺
+      - Stand | 站
+  - name: The set
+    note: "The manual gives the set posture by posture and maps its footwork in ten sections, going back and forth."
+    items:
+      - name: Kunwu sword set
+        hanzi: 昆吾劍
+        items:
+          - Kunwu sword, section one | 第一段
+          - Kunwu sword, section two | 第二段
+          - Kunwu sword, section three | 第三段
+          - Kunwu sword, section four | 第四段
+          - Kunwu sword, section five | 第五段
+          - Kunwu sword, section six | 第六段
+          - Kunwu sword, section seven | 第七段
+          - Kunwu sword, section eight | 第八段
+          - Kunwu sword, section nine | 第九段
+          - Kunwu sword, section ten | 第十段
+  - name: Partner work
+    note: "The manual has a chapter on the essentials of sparring with the sword."
+    items:
+      - Sword sparring | 對劍

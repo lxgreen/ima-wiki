@@ -1,0 +1,19 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: li-family-southern-shaolin
+name: Li Family Southern Shaolin Fist
+hanzi: 李家少林拳
+alsoKnownAs: [Li Family Shaolin]
+family: Southern arts
+summary: A start only. The five shapes and the birds that the Blue Jade Society's page names for the art; it names no forms or weapons, and no other source was found.
+sources:
+  - {title: "What do we teach?", by: "Jonathan Bluestein, Blue Jade Society", url: "https://www.bluejadesociety.com/what-do-we-teach"}
+sections:
+  - name: Five shapes
+    items: [Tiger, White Crane, Snake, Panther, Dragon]
+  - name: Ten birds
+    note: "The page says ten and prints these names, Swallow and Red Heron run together."
+    items: [Raven, Hawk, Sparrow, Black Crane, Swallow, Red Heron, Kun Peng, Phoenix, Golden Pheasant]
+  - name: Other training
+    note: "Named in general only; the teacher fills these in."
+    items: [Body conditioning, Partner exercises, Weapons, Hard qigong, Soft qigong]

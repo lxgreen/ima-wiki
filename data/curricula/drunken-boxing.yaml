@@ -1,0 +1,44 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: drunken-boxing
+name: Drunken Boxing
+hanzi: 醉拳
+alsoKnownAs: [Zui Quan, Drunken Fist, Zuiquan]
+family: Northern arts
+summary: Drunken sets differ from line to line. This outline holds what the sources share. Hands, steps, falls, the Eight Immortals and the named sets.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: neil-ripsky}
+sources:
+  - {title: Drunken boxing, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Drunken_boxing"}
+  - {title: 醉拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/醉拳"}
+  - {title: "Style Fundamentals: Zui Quan", by: Académie Wukong Wushu, url: "https://wukongwushu.com/style-fundamentals-zui-quan/", year: 2020}
+sections:
+  - name: Hands and steps
+    items:
+      - Cup-holding fist | 端杯拳
+      - Siping fist | 四平拳
+      - Phoenix-eye fist
+      - Willow-leaf palm | 柳叶掌
+      - Bottle finger | 酒瓶指
+      - Drunken step | 醉步
+  - name: Falls and tumbles
+    items:
+      - Yao Zi Fan Shen | 鹞子翻身
+      - Li Yu Da Ting | 鲤鱼打挺
+      - Qiang Bei | 抢背
+      - Pu Hu | 扑虎
+      - Pan Tui Die | 盘腿跌
+      - Jian Tui Die | 剪腿跌
+      - Zai Bei | 栽碑
+      - Die Cha | 跌叉
+      - Wu Long Jiao Zhu | 乌龙绞柱
+  - name: Eight Immortals
+    items: [Lü Dongbin, Li Tieguai, Han Zhongli, Lan Caihe, Zhang Guolao, Cao Guojiu, Han Xiangzi, He Xiangu]
+  - name: Sets
+    items:
+      - Zui Ba Xian | 醉八仙
+      - Taibai Zuijiu | 太白醉酒
+      - Lu Zhishen Zui Da Shanmen | 鲁智深醉打山门
+      - Zui Luohan | 醉羅漢
+  - name: Weapons
+    items: [Drunken staff, Drunken sword]

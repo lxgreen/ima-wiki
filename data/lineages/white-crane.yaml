@@ -1,0 +1,96 @@
+# Fujian White Crane: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: white-crane
+title: "Fujian White Crane"
+
+sources:
+  - id: s1
+    title: "Fujian White Crane (English Wikipedia)"
+    foundAt: "https://en.wikipedia.org/wiki/Fujian_White_Crane"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s2
+    title: "Fang Qiniang (English Wikipedia)"
+    foundAt: "https://en.wikipedia.org/wiki/Fang_Qiniang"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s3
+    title: "白鶴拳 (Chinese Wikipedia)"
+    foundAt: "https://zh.wikipedia.org/wiki/白鶴拳"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text). Cites the Yongchun gazetteer and lineage manuals, no years."
+  - id: s4
+    title: "Benjamin Judkins (2013, reposted 2019), Lives of Chinese Martial Artists (9): Woman Ding Number Seven, Kung Fu Tea"
+    foundAt: "https://chinesemartialstudies.com/2019/11/14/lives-of-chinese-martial-artists-9-woman-ding-number-seven-founder-of-the-fujian-yongchun-boxing-tradition/"
+    changes: "Read for Gong's lineage research (blog, full-text). Scholar's blog essay."
+  - id: s8
+    title: "Zhou Kunmin, A study on the origins of Okinawa Karate and Southern Shaolin Boxing from Quanzhou, trans. Andreas Quast"
+    foundAt: "https://ryukyu-bugei.com/?p=8479"
+    changes: "Read for Gong's lineage research (lineage site, summary-only). Translated essay in an Urasoe City report; the author is president of a Quanzhou Wuzuquan association (partisan). Not checked."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "yongchun-pan", name: "Yongchun (Weng Gong Ci gym) Pan family line", startsAt: ["fang-qiniang"]}
+  - {id: "feeding-crane", name: "Feeding / Eating Crane (Taiwan)", startsAt: ["lin-deshun"]}
+  - {id: "crying-crane", name: "Crying / Whooping Crane (Fuzhou)", startsAt: ["pan-yuba"]}
+  - {id: "shaking-crane", name: "Shaking / Jumping Crane", startsAt: ["fang-shipei"]}
+
+people:
+  - {id: "fang-zhonggong", note: "Legendary figure. LEGEND: Fang Qiniang's father, a Southern Shaolin monk or lay disciple skilled in 18 Luohan Hands who fled to Fujian after the temple's destruction [S1][S3]; possibly one person under several names. en.wikipedia's Fang Qiniang page calls him Fang Zhengdong and puts the destruction under Qianlong [S2]. Judkins: the Shaolin father is later folklore [S4]."}
+  - {id: "chen-yonghua", note: "Legendary figure. In a zh.wikipedia variant story, teacher of Fang Qiniang as a daughter of the Chongzhen emperor hiding in Fuzhou."}
+  - {id: "fang-qiniang", note: "Years: Kangxi era per the Yongchun gazetteer [S3]; teaching about 1660–1680 if the entry is from the 1684 edition (Judkins) [S4]; Shunzhi, Jiajing-reign and mid-17th-c. birth claims also exist [S1][S3] Gazetteer: she and her husband Zeng Si were banished to Yongchun, lived outside the west gate and taught there [S3]; Judkins reads the entry as 'Ding Number Seven', who taught 24 disciples [S4]. The entry names no style and no crane [S4]. Judkins: probably a real teacher; the crane story is later folklore [S4]. LEGEND: learned from watching a crane after her father's death [S1][S2]. Marriage DISPUTED: Zeng Si vs never married (Lee family Flying Crane) vs Hung Hei-gun (Hung Gar legend) [S1][S3]."}
+  - {id: "zeng-si", note: "Fang Qiniang's husband in the gazetteer [S3] (en.wikipedia marks the marriage 'citation needed' [S1]); third name in the Pan family line [S1]. The research file does not say whether he is the Zeng Sishu 曾四叔 of the Feeding Crane chain."}
+  - {id: "zheng-li", note: "Fang Qiniang's chief student, with his own gazetteer entry (Judkins) [S4]; characters from zh.wikipedia's lineage list [S3]. The research file does not say whether he is the Zheng Lishu 鄭禮叔 of the Feeding Crane chain."}
+  - {id: "pan-xian", note: "Romanisation added; the research file gives only characters. Lineage-internal list sourced to yongchunbaihechuen.com."}
+  - {id: "pan-duijin", note: "Romanisation added. The list continues '… → 潘瓊琪'."}
+  - {id: "zeng-sishu"}
+  - {id: "zheng-lishu"}
+  - {id: "cai-zhongshu"}
+  - {id: "cai-gongjing", note: "en.wikipedia writes 蔡公頸, zh.wikipedia 蔡公頌."}
+  - {id: "lin-deshun", note: "Went to Japanese-ruled Taiwan in 1927 as private teacher to Liu Gu; Feeding Crane spread in Taiwan from there."}
+  - {id: "liu-gu"}
+  - {id: "liu-yinshan", note: "Best-known Feeding Crane teacher in Taiwan."}
+  - {id: "liu-zhangyi", note: "Last named in the en/zh chain; zh.wikipedia continues the Liu family line to Liu Hanhong 劉瀚霟 [S3]."}
+  - {id: "lin-shixian", note: "Taught Yongchun crane in Fuzhou at the end of the Qing; zh.wikipedia calls him '6th generation' from Wang Daxing 王打興 [S3]."}
+  - {id: "pan-yuba", note: "Blended in Luohan boxing and created Crying Crane."}
+  - {id: "xie-zhongxiang", years: "born 1852 per Zhou Kunmin [S8]", note: "Of Changle [S1][S3]."}
+  - {id: "fang-shipei", note: "Created Shaking Crane at the end of the Qing by combining the four crane styles; teacher not named. His descendants met Wang Xiangzhai in 1913."}
+  - {id: "fang-yongcang", note: "Shaking Crane, Fujian; relation to Fang Shipei not stated."}
+  - {id: "wang-xiangzhai", note: "Visited Fang Yongcang in Fujian in 1923, years before founding Yiquan."}
+  - {id: "higaonna-kanryo", years: "1853–1915 per Zhou Kunmin [S8]"}
+  - {id: "miyagi-chojun"}
+  - {id: "zhou-zihe"}
+  - {id: "kanbun-uechi", note: "Studied 'Pangai-noon' in Fuzhou; en.wikipedia calls the White Crane link vague [S1]."}
+
+links:
+  - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公)."}
+  - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
+  - {teacher: "fang-qiniang", student: "zheng-li", kind: "student", source: "s4", note: "Also: S3, S8. Chief of 24 disciples per the gazetteer as read by Judkins [S4]; Zhou Kunmin cites a Chuan Quan-pu giving 28 disciples [S8]."}
+  - {teacher: "fang-qiniang", student: "zeng-si", kind: "student", source: "s1", note: "Pan family list 方掌光 → 方七娘 → 曾四 → 潘賢 → 潘堆金 → … (lineage-internal). In the gazetteer the two are husband and wife who taught together [S3]."}
+  - {teacher: "zeng-si", student: "pan-xian", kind: "student", source: "s1", note: "Lineage-internal list."}
+  - {teacher: "pan-xian", student: "pan-duijin", kind: "student", source: "s1", note: "Lineage-internal list."}
+  - {teacher: "fang-qiniang", student: "zeng-sishu", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "zeng-sishu", student: "zheng-lishu", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "zheng-lishu", student: "cai-zhongshu", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "cai-zhongshu", student: "cai-gongjing", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "cai-gongjing", student: "lin-deshun", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "lin-deshun", student: "liu-gu", kind: "student", source: "s1", note: "Also: S3. Private teacher to the wealthy Liu Gu in Taiwan from 1927 [S3]."}
+  - {teacher: "liu-gu", student: "liu-yinshan", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "liu-yinshan", student: "liu-zhangyi", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "lin-shixian", student: "pan-yuba", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "pan-yuba", student: "xie-zhongxiang", kind: "exchange", source: "s1", note: "Told as pan-yuba teaching xie-zhongxiang. Disputed. Also: S3. en/zh Wikipedia: Lin Shixian → Pan Yuba → Xie Zhongxiang [S1][S3]. Zhou Kunmin reverses it: Pan Yuba was a successor of Xie Zongxiang under Guangxu [S8]. Shown, not resolved."}
+  - {teacher: "xie-zhongxiang", student: "pan-yuba", kind: "exchange", source: "s8", note: "Told as xie-zhongxiang teaching pan-yuba. Disputed. Zhou Kunmin's order [S8]; see the opposite link."}
+  - {teacher: "fang-yongcang", student: "wang-xiangzhai", kind: "informal", source: "s3", note: "Wang visited Fang Yongcang in Fujian in 1923; the source says 'visited', not that he studied."}
+  - {teacher: "xie-zhongxiang", student: "higaonna-kanryo", kind: "uncertain", source: "s3", note: "Disputed. Also: S8. Some identify Higaonna's Fuzhou teacher 'Ru Ru Ko' 如如哥 with Xie; Lin Jingfeng's research holds Xie could not have been the teacher [S3]. Zhou Kunmin asserts it, citing a 1989 site confirmation and a monument [S8]."}
+  - {teacher: "xie-zhongxiang", student: "miyagi-chojun", kind: "uncertain", source: "s3", note: "Disputed. Same 'Ru Ru Ko' identification; disputed by Lin Jingfeng's research [S3]."}
+  - {teacher: "zhou-zihe", student: "kanbun-uechi", kind: "uncertain", source: "s1", note: "Disputed. Also: S8. en.wikipedia: teacher possibly Zhou Zihe, now disputed [S1]. Zhou Kunmin asserts Uechi learned from Zhou Zihe in 1897 [S8]."}

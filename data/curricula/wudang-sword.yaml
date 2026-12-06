@@ -1,0 +1,47 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wudang-sword
+name: Wudang Sword
+hanzi: 武當劍
+alsoKnownAs: [Wudang Jian, Wudang sword of Li Jinglin, 武當劍法]
+family: Internal arts
+summary: The Wudang sword as taught by Li Jinglin, by Huang Yuanxiu's 1931 book. Thirteen techniques, circles, and partner work in stages up to free sparring.
+sources:
+  - {title: "武當劍法大要 (Essentials of the Wudang Sword Art)", by: "Huang Yuanxiu, as taught by Li Jinglin, translated by Paul Brennan", year: 1931, url: "https://brennantranslation.wordpress.com/2014/06/01/wudang-sword/"}
+sections:
+  - name: The thirteen techniques
+    note: "English names are the translator's. The book also sets the hand positions on a yin-yang circle (陰陽圈)."
+    items:
+      - {name: Drawing, hanzi: 抽, note: "Upper and lower."}
+      - {name: Dragging, hanzi: 帶, note: "Vertical blade and horizontal blade."}
+      - {name: Lifting, hanzi: 提, note: "Front and rear."}
+      - {name: Blocking, hanzi: 格, note: "Lower and overturned."}
+      - {name: Striking, hanzi: 擊, note: "Straight and reverse."}
+      - {name: Stabbing, hanzi: 刺, note: "Side blade and flat blade."}
+      - Tapping | 點
+      - {name: Flicking, hanzi: 崩, note: "Upright and overturned."}
+      - Chopping | 劈
+      - {name: Checking, hanzi: 截, note: "Horizontal, left, right and reverse."}
+      - {name: Stirring, hanzi: 攪, note: "Horizontal and vertical."}
+      - Pressing | 壓
+      - Clearing | 洗
+  - name: Solo practice
+    note: "The first of the book's four stages. Its fundamentals are eyes, hands, body and footwork."
+    items:
+      - Solo practice of the techniques | 個人單練
+  - name: Partner work
+    note: "Stages two to four of the book, with the two partner drills it gives before them."
+    items:
+      - Two-person sword triangles | 對劍三角法
+      - Passive sword circle | 陰劍圈
+      - Active sword circle | 陽劍圈
+      - name: Sparring set
+        hanzi: 武當劍對練
+        items:
+          - Sparring set, section one | 第一套
+          - Sparring set, section two | 第二套
+          - Sparring set, section three | 第三套
+          - Sparring set, section four | 第四套
+          - Sparring set, section five | 第五套
+      - Lively-stepping sparring set | 活步對劍
+      - Free sparring | 散劍

@@ -1,0 +1,48 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: zimen
+name: Zimen
+hanzi: 字門
+alsoKnownAs: [Zimen Boxing, Zi Men Quan, 字門拳]
+family: Southern arts
+summary: The eighteen one-word techniques of Zimen and its eight ground techniques, by the contents of Hu Yisheng's 1933 book.
+sources:
+  - {title: "字門正宗 (Authentic Zimen Boxing)", by: "Hu Yisheng, translated by Paul Brennan", year: 1933, url: "https://brennantranslation.wordpress.com/2014/10/29/zimen-boxing/"}
+sections:
+  - name: Eight primary techniques
+    note: "The book lists eight primary and ten secondary techniques, each named by one word. English names are the translator's."
+    items:
+      - Testing | 殘
+      - Sending | 推
+      - Aiding | 援
+      - Seizing | 奪
+      - Pulling | 牽
+      - Pushing | 捺
+      - Crowding | 逼
+      - Absorbing | 吸
+  - name: Ten secondary techniques
+    items:
+      - Sticking | 貼
+      - Hoisting | 攛
+      - Curving | 圈
+      - Inserting | 插
+      - Throwing | 拋
+      - Propping | 托
+      - Rubbing | 擦
+      - Scattering | 撒
+      - Vanishing | 呑
+      - Ejecting | 吐
+  - name: Eight ground techniques
+    items:
+      - Lion Shakes Its Fur | 獅子抖毛勢
+      - Rukh Spreads Its Wings | 大鵬展翅勢
+      - Iron Ox Plows the Land | 鐵牛耕地勢
+      - Butterfly Closes Its Wings | 蝴蝶合撲勢
+      - Official Slips into Each of His Sleeves | 轅門左右勢
+      - Tuck and Roll to Gain Ground | 翻騰舒展勢
+      - Sleepy Sheep Curls Up in the Grass | 眠羊捲草勢
+      - Shivering Chicken Wraps Itself in Dirt | 寒鷄抱𣎴勢
+  - name: Sitting
+    note: "The last chapter of the book."
+    items:
+      - Meditation | 靜坐

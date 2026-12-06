@@ -1,0 +1,28 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: northern-shaolin
+name: Northern Shaolin
+hanzi: 北派少林拳
+alsoKnownAs: [Northern Shaolin Boxing, 北少林]
+family: Northern arts
+summary: The ten hand sets as the posture lists of Long Zixiang's school in Hong Kong number and name them, and the two-person set.
+sources:
+  - {title: "北派少林拳譜 (Northern Shaolin Boxing Posture Lists)", by: "Long Zixiang, translated by Paul Brennan", year: 1960, url: "https://brennantranslation.wordpress.com/2012/01/09/the-ten-hand-sets-of-northern-shaolin/"}
+  - {title: Translations of Chinese martial arts manuals (list of books), by: Paul Brennan, url: "https://brennantranslation.wordpress.com/"}
+sections:
+  - name: The ten hand sets
+    note: "Numbered as the contents page of the posture lists numbers them. English names are the translator's."
+    items:
+      - First set, Open Door | 開門少林拳
+      - Second set, Guided Path | 領路少林拳
+      - Third set, Riding a Horse | 坐馬少林拳
+      - Fourth set, Through the Center | 穿心少林拳
+      - Fifth set, Martial Skill | 武藝少林拳
+      - Sixth set, Short Fighting | 短打少林拳
+      - Seventh set, Plum Blossom | 梅花少林拳
+      - Eighth set, Free-Footed | 拔步少林拳
+      - Ninth set, Continuous | 連環少林拳
+      - Tenth set, Exemplary | 式法少林拳
+  - name: Paired
+    items:
+      - {name: Northern Shaolin two-person set, hanzi: 北派少林拳對折, note: "By the title of the 1959 book of Long Zixiang and Yan Shangwu."}

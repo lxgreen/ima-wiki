@@ -1,0 +1,30 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: liuhebafa
+name: Liuhebafa
+hanzi: 六合八法
+alsoKnownAs: [Liu He Ba Fa, Xinyi Liuhebafa, 心意六合八法, Hua Yue Xin Yi Liu He Ba Fa Quan, 華岳心意六合八法拳, Water Boxing, 水拳]
+family: Internal arts
+summary: The line of Wu Yihui. The main set in its two parts from Chen Yiren's 1969 book, and what two later teachers' lines name beside it; they do not agree on the extra sets, so both stay.
+sources:
+  - {title: "六合八法拳學 (A Study of Liuhebafa Boxing)", by: "Chen Yiren, translated by Paul Brennan", year: 1969, url: "https://brennantranslation.wordpress.com/2021/05/04/liuhebafa-demonstrated-by-chen-yiren/"}
+  - {title: The Liuhe Bafa Heritage of Tao Pingxiang, by: "Nick Scrima, Kung Fu Today", url: "https://www.kungfutoday.com/six-harmonies-eight-methods-water-boxing/"}
+  - {title: Liu Ho Pa Fa (article 4), by: "liuhopafa.com, line of Wai Lun Choi", url: "https://liuhopafa.com/article-4"}
+sections:
+  - name: Solo set
+    note: "The book prints the set in two parts. Tao Pingxiang's line calls it the 66 Postures Form."
+    items:
+      - Liuhebafa Boxing set, part one | 上段
+      - Liuhebafa Boxing set, part two | 下段
+  - name: Other sets
+    note: "Named in Wai Lun Choi's line, where the animal forms are the basics."
+    items: [Twelve Animal set, Tiger versus Dragon fighting form, Swimming Dragon, Mother and Sons Eight Linked Palms]
+  - name: Inner work
+    note: "Named in Tao Pingxiang's line."
+    items:
+      - {name: Liuhe Bafa Qigong, hanzi: 桩法, note: "Called Zhuang Fa; nei gong, not standing still."}
+      - {name: Hun Yuan Qiu, hanzi: 混元球, note: "Ball exercises."}
+  - name: Weapons
+    note: "Tao Pingxiang's line says the sword is the art's only weapon."
+    items:
+      - {name: Qing Long Jian, hanzi: 青龍劍, note: "Green Dragon Sword, earlier Yu Guan Jian 玉關劍."}

@@ -1,0 +1,56 @@
+# Eagle Claw: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: eagle-claw
+title: "Eagle Claw"
+
+sources:
+  - id: s3
+    title: "Eagle Claw, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Eagle_Claw"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only). Mixed sources."
+  - id: s23
+    title: "Randy Brown, Research Notes: The Origins of Wang Lang of Tángláng Quán"
+    foundAt: "https://randy-brown-ln28.squarespace.com/blog/2021/1/20/research-notes-the-origins-of-wang-lang-of-tnglng-qun-"
+    changes: "Read for Gong's lineage research (blog, summary-only)."
+  - id: s34
+    title: "Nick Scrima, Ying Zhao Fan Zi, Mizong Luohan, and the Connection with Jing Wu, Kung Fu Today"
+    foundAt: "https://www.kungfutoday.com/ying-zhao-fan-zi-mizong-luohan-and-the-connection-with-jing-wu/"
+    changes: "Read for Gong's lineage research (blog, summary-only). School blog."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "yingzhao-fanzi", name: "Eagle Claw Fanzi", startsAt: ["liu-shijun"]}
+  - {id: "jingwu-eagle-claw", name: "Jingwu Eagle Claw branches", startsAt: ["chen-zizheng"]}
+
+people:
+  - {id: "yue-fei", note: "Legendary figure. LEGEND: creator of Eagle Claw. His biographies do not mention him creating a style; Shahar traces Yue Fei attributions to later periods [S3]. Brown argues the attribution arose in the late Qing [S23]. The file names no student of his."}
+  - {id: "lai-chin", note: "Late Ming Fanzi expert said to have merged 'Yue Shi San Shou' into Fanzi sets; this rests on English Wikipedia alone and its reliability is unclear [S3]. No teacher or student named."}
+  - {id: "fa-cheng"}
+  - {id: "dao-ji-seng"}
+  - {id: "liu-shijun", years: "c. 1827–1910", note: "Xiong County, Baoding, Hebei. Regarded as the founder of Eagle Claw Fanzi; taught troops in a Beijing barracks [S3]."}
+  - {id: "liu-dekuan-eagle-claw", note: "Student of Liu Shijun; uncle of Liu Chengyou [S3]."}
+  - {id: "liu-chengyou"}
+  - {id: "liu-qiwen"}
+  - {id: "chen-zizheng", born: 1878, died: 1933, note: "One of the first masters to hold a Jingwu teaching post; took Zhao Lianhe's ten Jingwu forms into his system [S34][S3]."}
+
+links:
+  - {teacher: "fa-cheng", student: "liu-shijun", kind: "student", source: "s3"}
+  - {teacher: "dao-ji-seng", student: "liu-shijun", kind: "student", source: "s3"}
+  - {teacher: "liu-shijun", student: "liu-dekuan-eagle-claw", kind: "student", source: "s3"}
+  - {teacher: "liu-dekuan-eagle-claw", student: "liu-chengyou", kind: "student", source: "s3", note: "Family. Uncle; Liu Chengyou trained under him first [S3]."}
+  - {teacher: "liu-shijun", student: "liu-chengyou", kind: "student", source: "s3", note: "After training under his uncle Liu Dekuan [S3]."}
+  - {teacher: "liu-chengyou", student: "liu-qiwen", kind: "student", source: "s3", note: "One of his main students [S3]."}
+  - {teacher: "liu-chengyou", student: "chen-zizheng", kind: "student", source: "s3", note: "One of his main students [S3]."}

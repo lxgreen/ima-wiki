@@ -1,0 +1,54 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: ziranmen
+name: Ziranmen
+hanzi: 自然門
+alsoKnownAs: [Natural Boxing, Ziran Quan, 自然拳]
+family: Internal arts
+summary: Natural Boxing as Wan Laisheng wrote it down in 1929. Stretching, the circle-walking basics, the kicks, the one set, the conditioning tools and the weapons he names.
+sources:
+  - {title: "自然拳 (Natural Boxing), from 武術滙宗", by: "Wan Laisheng, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2024/03/08/natural-boxing-ziran-quan/"}
+sections:
+  - name: Stretching
+    items:
+      - Blue Elephant Inhales a Needle | 靑象吸針式
+      - Inward Triangle Feet | 倒八字式
+      - Outward Triangle Feet | 正八字式
+  - name: Basic practice
+    note: "Walked in a circle, in the order the book gives. The book says the tools below come only after long work on the forward rolling hands."
+    items:
+      - Showing the Tablet of Authority | 令牌式
+      - Forward Rolling Hands | 內圈手
+      - name: Ghost-Head Hands
+        hanzi: 鬼頭手
+        items:
+          - Active hands | 陽手
+          - Passive hands | 陰手
+      - Toe Kick | 跕踢式
+      - Swinging Snap Kick | 駢踢式
+      - Tiptoe Walking | 跕行式
+  - name: Kicks
+    items:
+      - Outward Swinging Kick | 外駢式
+      - Inward Swinging Kick | 足心駢式
+      - Store and Swing | 藏駢式
+      - Hidden Toe Kick | 藏跕式
+  - name: Set
+    items:
+      - Natural Boxing set | 自然拳法
+  - name: Conditioning tools
+    note: "The six the book shows. It names more without showing them."
+    items:
+      - Mother and Child Spheres | 子母球
+      - Sandbag | 沙包
+      - Tiger's-Mouth Stick | 虎口棒
+      - Mandarin-Duck Rings | 鴛鴦環
+      - Triangle Stakes | 三角樁
+      - Balancing Stake | 上樁
+      - Basket Walking | 走簸籮
+  - name: Weapons
+    note: "Named in the book, not described."
+    items:
+      - Snapping staff | 彈棍
+      - Eight Immortals single-head staff | 八仙單頭棍
+      - Saber | 單刀

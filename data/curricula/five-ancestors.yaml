@@ -1,0 +1,21 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: five-ancestors
+name: Five Ancestors
+hanzi: 五祖拳
+alsoKnownAs: [Wuzuquan, Ngo Cho Kun, Ngor Chor]
+family: Southern arts
+summary: Sam Chien first and for life, then the further forms. Only a few are named here, from one forum list; add your own line's.
+sources:
+  - {title: Wuzuquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wuzuquan"}
+  - {title: "What forms are in your Style? (Wuzuquan list)", by: MartialTalk forum, url: "https://martialtalk.com/threads/what-forms-are-in-your-style.65149/page-2"}
+sections:
+  - name: Foundation
+    items:
+      - Sam Chien | 三戰
+  - name: Forms
+    items: [Tian Te Lin Chian, Pieng Ma Chien, Li Sip Kun, Se Mun Pa Kah, Song Sui Kun, Sam Chien Sip Li]
+  - name: Two-man forms
+    items: [Two-man forms, Sticking hands]
+  - name: Conditioning
+    items: [Iron body, Breathing methods]

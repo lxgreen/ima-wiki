@@ -1,0 +1,135 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: praying-mantis
+name: Praying Mantis
+hanzi: 螳螂拳
+alsoKnownAs: [Tanglang Quan, Northern Praying Mantis, Tang Lang]
+family: Northern arts
+summary: The core forms shared by the Seven Star, Plum Blossom and Taiji branches. Each branch adds many of its own.
+sources:
+  - {title: Northern Praying Mantis, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Northern_Praying_Mantis"}
+  - {title: The Core Forms of Taiji Mantis Kung Fu, by: "Will Wain-Williams, Kung Fu Magazine", year: 2024, url: "https://www.kungfumagazine.com/news/special-reports/the-core-forms-of-taiji-mantis-kung-fu"}
+  - {title: Mantis boxing sets of Huang Hanxun (list of translated books), by: Paul Brennan, url: "https://brennantranslation.wordpress.com/"}
+  - {title: "螳螂拳術闡秘 (Secrets of the Mantis Boxing Art)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1946, url: "https://brennantranslation.wordpress.com/2020/08/31/secrets-of-the-mantis-boxing-art/"}
+  - {title: "羅漢功 (The Luohan Exercises)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1958, url: "https://brennantranslation.wordpress.com/2021/09/17/the-eighteen-luohan-exercises-according-to-wong-honfan/"}
+sections:
+  - name: Single movements
+    items:
+      - Mi Shou
+      - name: The twelve hand methods
+        note: "Huang Hanxun's 1946 book gives them as twelve single words."
+        items:
+          - Gou | 勾
+          - Lou | 摟
+          - Cai | 採
+          - Gua | 掛
+          - Diao | 刁
+          - Jin | 進
+          - Beng | 崩
+          - Da | 打
+          - Zhan | 粘
+          - Nian | 黏
+          - Tie | 貼
+          - Kao | 靠
+      - name: The eight hardnesses
+        hanzi: 八剛
+        note: "Eight hard techniques named in the 1946 book. English names are the translator's."
+        items:
+          - Mt. Tai Crushes the Head | 泰山壓頂
+          - Straight Punch to the Face | 迎面直統
+          - Straight Stance, Double Palms | 順步雙掌
+          - The Piling Elbow Attacks Unstoppably | 疊肘硬拱
+          - Crowd Through the Doorway and Lean Against the Wall | 貼門靠璧
+          - Crushing Avalanche Subdues the Ground | 硬崩伏底
+          - Double Snaring Hands | 左右雙棍
+          - Wrist-Down Elbow-Up Lock | 摔捋兩分
+      - {name: Wheeling and winching, hanzi: 翻車轆轆捶, note: "Chapter six of the 1946 book."}
+      - name: Basic Fourteen-Line Set
+        hanzi: 基本十四路
+        note: "The fourteen lines as the 1946 book lists them."
+        items:
+          - Crushing Kick | 軋腳
+          - Hanging Kick | 掛腿
+          - Chopping Through the Dam | 劈閘
+          - Seizing Technique | 採手
+          - Black Tiger Steals the Heart | 黑虎偷心
+          - Swinging Kick | 圈腳
+          - Stealth Hand | 偷手
+          - Wheeling to the Four Directions | 四面翻車
+          - Snaring Hand | 棍手
+          - Left and Right Trapping | 左右圈套
+          - Golden Rooster Sucks In His Gut | 金雞攝膆
+          - Oriole Pecks Out the Eyes | 黃鶯戮眼
+          - Low Dragging | 低牽
+          - Millstone Hands | 磨盤
+  - name: Core forms
+    items:
+      - {name: Beng Bu, hanzi: 崩步, note: "Huang Hanxun's books write 崩步; some schools write 蹦步."}
+      - Luan Jie | 乱接
+      - Lan Jie | 攔截
+      - Fen Shen Ba Zhou | 分身八肘
+      - Zhai Yao | 拳中摘要
+      - Zhai Yao, first set | 一路摘要
+      - Zhai Yao, second set | 二路摘要
+      - Zhai Yao, third set | 三路摘要
+      - Fan Che
+      - Da Fan Che | 大番車
+  - name: Sets published by Huang Hanxun
+    note: "Each is the subject of one of his books; the English names are the translator's."
+    items:
+      - Dodging Hardness | 躱剛
+      - Charging Punches | 插捶
+      - Eighteen Elders | 十八叟
+      - Plum Blossom Fists | 梅花拳
+      - Plum Blossoms Falling | 梅花落
+      - Plum Blossom Hands | 梅花手
+      - White Ape Steals a Peach | 白猿偷桃
+      - White Ape Leaves the Cave | 白猿出洞
+      - Large-Scale Postures | 大架式
+      - Small-Scale Postures | 小架式
+      - Black Tiger Blocks the Path | 黑虎交叉
+      - Soft and Nimble Boxing | 柔靈拳
+      - Linked Brocade Boxing | 連環錦套
+      - Charging to the Four Directions | 四路奔打
+      - Mantis Steals a Peach | 螳螂偷桃
+      - Mantis Leaves the Cave | 螳螂出洞
+      - Fourteen-Line Tantui | 十四路彈腿
+      - Flying Goose Palms | 飛雁掌
+      - Descending Eagle Palms | 落鷹掌
+      - Continuous Boxing | 連拳
+  - name: Qigong
+    items:
+      - name: Luohan Gong
+        hanzi: 羅漢功
+        note: "The eighteen exercises as Huang Hanxun's 1958 book names them, from the teaching of Luo Guangyu. English names are the translator's."
+        items:
+          - Immortal Performs a Salutation | 仙人拱手
+          - Xiang Yu Lifts the Cauldron | 霸王舉鼎
+          - Left and Right Arranging Flowers | 左右揷花
+          - Old Tree Twists Its Roots | 枯樹盤根
+          - Night Demon Searches the Sea | 夜叉探海
+          - Push Open the Window to Let the Light In | 推窓亮格
+          - Wei Tuo Shows His Club | 韋陀献杵
+          - Old Monk Goes into a Trance | 老僧入禅
+          - Iron Ox Plows the Field | 鐵牛耕地
+          - Blue Dragon Swings Its Tail | 青龍擺尾
+          - Left and Right Mounting a Horse | 左右騎馬
+          - Swallow Takes Up Water | 燕子啅水
+          - Tiger Lunges at a Man | 虎逩人身
+          - Chen Xiyi Falls into a Deep Sleep | 陳團大困
+          - Salutations Between Father and Son | 父子請禮
+          - Carp Flips Over | 鯉魚打挺
+          - Zhang Liao Presents a Robe | 張遼献袍
+          - Vase Hanging from Golden Hooks | 金鈎掛瓶
+  - name: Conditioning
+    note: "Named in the 1946 book as a training of the school."
+    items:
+      - Iron Palm | 鐵砂掌
+  - name: Weapons
+    note: "Named in the 1946 book."
+    items:
+      - "Yan Qing's Saber | 浪子燕青刀"
+      - {name: Mantis Liuhe Staff, hanzi: 螳螂六合棍, note: "The subject of one of Huang Hanxun's books."}
+      - {name: Spring and Autumn Halberd, hanzi: 春秋大刀, note: "The subject of one of Huang Hanxun's books."}
+      - {name: Nine-Section Whip, hanzi: 九節地躺鞭, note: "The subject of one of Huang Hanxun's books."}
+      - Tiger Tail Three-Section Staff | 虎尾三節棍

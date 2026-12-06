@@ -1,0 +1,73 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+# Names and their grouping only, each read from the sources below; no amounts (the teacher states those).
+schema: 1
+id: xingyi-quan
+name: Xingyi Quan
+hanzi: 形意拳
+alsoKnownAs: [Xing Yi Quan, Hsing I Chuan, Xingyiquan]
+family: Internal arts
+summary: Hebei and Shanxi Xingyi as most schools list it. Standing, the five fists, the twelve animals, linking and paired forms, weapons.
+taughtIn:
+  - {lineage: xingyi-xinyi, line: xing-yi-quan}
+sources:
+  - {title: Xingyiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
+  - {title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
+  - {title: Xingyiquan (Straight Line Boxing), by: Wudang Dan Pai academy, url: "https://www.wudangdanpai.com/xingyiquan"}
+  - {title: Partner Forms, by: Qingxiao Xinyi-Dao, url: "https://sites.google.com/site/abodeoflaughter/xingyiquan/paired-practice"}
+  - {title: "Xing Yi Quan: An Introduction to Form and Will Boxing", by: Scott Jensen, year: 2013}
+  - {title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
+  - {title: "形意拳學 (A Study of Xingyi Boxing)", by: "Sun Lutang, translated by Paul Brennan", year: 1915, url: "https://brennantranslation.wordpress.com/2015/05/01/the-xingyi-manual-of-sun-lutang/"}
+  - {title: "形意拳術 (The Art of Xingyi Boxing)", by: "Li Jianqiu, translated by Paul Brennan", year: 1919, url: "https://brennantranslation.wordpress.com/2013/02/23/the-xingyi-manual-of-li-jianqiu/"}
+  - {title: "形意拳術抉微 (Selected Subtleties of the Xingyi Boxing Art)", by: "Liu Dianchen, translated by Paul Brennan", year: 1921, url: "https://brennantranslation.wordpress.com/2012/09/29/the-xingyi-manual-of-liu-dianchen/"}
+  - {title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
+  - {title: Xing Yi Demonstration (video titles), by: Hai Yang, url: "https://www.youtube.com/playlist?list=PLFlSvqfCTaVTRPZgNE2XDTxT--huXqWsd"}
+sections:
+  - name: Standing
+    items:
+      - San Ti Shi | 三体势
+      - Wuji Zhuang
+      - Hunyuan Zhuang
+      - Fuhu Zhuang | 伏虎樁
+      - Xianglong Zhuang | 降龍樁
+  - name: Stepping
+    items:
+      - Plow step | 摩擦步
+      - Chicken step | 雞形步
+      - Following step
+  - name: Five fists
+    note: "Schools order them differently. Sun Lutang (1915) and Li Jianqiu (1919) teach Pi, Beng, Zuan, Pao, Heng."
+    items:
+      - Pi Quan | 劈拳
+      - Zuan Quan | 鑽拳
+      - Beng Quan | 崩拳
+      - Pao Quan | 炮拳
+      - Heng Quan | 橫拳
+  - name: Twelve animals
+    items: [Dragon, Tiger, Monkey, Horse, Alligator, Rooster, Sparrowhawk, Swallow, Snake, Tai bird, Eagle, Bear]
+  - name: Linking forms
+    items:
+      - {name: Wu Xing Lian Huan, hanzi: 五行连环, note: "The books of Sun Lutang, Li Jianqiu and Liu Dianchen call it Advance and Retreat Continuous Boxing, 進退連環拳."}
+      - Ba Shi | 八式
+      - Shi Er Xing Lian Huan
+      - Za Shi Chui
+      - Hu Xing Ba Shi
+      - 17-Posture Routine | 河北形意十七式
+      - 12 Fists Form
+  - name: Paired forms
+    items:
+      - Wu Xing Pao | 五行炮
+      - Wu Hua Pao | 五花炮
+      - Jiu Quan | 九拳
+      - An Shen Pao | 安身炮
+      - Push hands
+  - name: Weapons
+    items:
+      - Liu He Qiang
+      - Wu Xing Jian
+      - Wu Xing Dao
+      - San Gun
+      - Twelve Animal Sword
+      - Advance and Retreat Continuous Sword
+      - Five Element Spear
+      - Twelve Animal Spear
+      - Advance and Retreat Continuous Spear

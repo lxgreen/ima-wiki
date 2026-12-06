@@ -1,0 +1,22 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: chen-practical-method
+name: Chen Taijiquan Practical Method
+alsoKnownAs: [Practical Method, Hong Junsheng Taijiquan, Chen Style Taijiquan Practical Method]
+family: Internal arts
+summary: The line of Hong Junsheng as Chen Zhonghua teaches it. The foundation exercises and the two routines; no separate push-hands drills or weapons are named in the pages read.
+sources:
+  - {title: Chen Style Taijiquan Practical Method of Grandmaster Hong Junsheng, by: "Chen Zhonghua, practicalmethod.com", year: 2013, url: "https://practicalmethod.com/2013/03/chen-style-tajiquan-practical-method-of-grandmaster-hong-junsheng/"}
+  - {title: Basic Foundations, by: practicalmethod.com, year: 2010, url: "https://practicalmethod.com/2010/11/basic-foundations-online-video-trailer/"}
+  - {title: "Online courses, level one", by: practicalmethod.com, url: "https://practicalmethod.com/category/chen-zhonghua-taiji-products-shop-books-dvds-online-videos-weapons-training-tools/chen-style-taijiquan-practical-method-online-courses/online-taiji-coures-level-one"}
+sections:
+  - name: Foundations
+    note: "Done standing in place and with steps."
+    items: [Positive circle, Negative circle, Twisting the towel, Six sealing and four closing, Fetch water, Shaking the pole, Bang exercise, Circle corrections for alignment]
+  - name: Routines
+    items:
+      - {name: Yilu, note: "The first set."}
+      - {name: Cannon Fist, note: "The second routine."}
+  - name: Push hands
+    note: "Hong's article says form and push hands are not separate in this method; no drills are named."
+    items: [Push hands]

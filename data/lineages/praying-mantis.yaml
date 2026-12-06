@@ -1,0 +1,160 @@
+# Praying Mantis (Tanglangquan): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: praying-mantis
+title: "Praying Mantis (Tanglangquan)"
+
+sources:
+  - id: s2
+    title: "Northern Praying Mantis, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Northern_Praying_Mantis"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s5
+    title: "螳螂拳, zh.wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/螳螂拳"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s22
+    title: "Randy Brown, A summarized re-written history of Mantis Boxing"
+    foundAt: "https://randy-brown-ln28.squarespace.com/blog/to-dissect-a-mantis"
+    changes: "Read for Gong's lineage research (blog, summary-only). Practitioner-researcher; relies on his own lineage charts."
+  - id: s23
+    title: "Randy Brown, Research Notes: The Origins of Wang Lang of Tángláng Quán"
+    foundAt: "https://randy-brown-ln28.squarespace.com/blog/2021/1/20/research-notes-the-origins-of-wang-lang-of-tnglng-qun-"
+    changes: "Read for Gong's lineage research (blog, summary-only)."
+  - id: s24
+    title: "Grandmaster Luo Guangyu, melakawushu blog (2010)"
+    foundAt: "https://melakawushu.blogspot.com/2010/02/grandmaster-luo-guangyu.html"
+    changes: "Read for Gong's lineage research (blog, summary-only). Practitioner blog; cites the Chinese Wushu Encyclopaedia."
+  - id: s25
+    title: "七星螳螂拳 Short History of Qixing, Philippine Wen Yang site"
+    foundAt: "https://sites.google.com/site/philippinewenyang/七星螳螂拳-qixing-tanglang-fist"
+    changes: "Read for Gong's lineage research (lineage site, summary-only). Partisan, internally inconsistent."
+  - id: s26
+    title: "Will Wain-Williams, The Core Forms of Taiji Mantis Kung Fu, Kung Fu Magazine"
+    foundAt: "https://www.kungfumagazine.com/news/special-reports/the-core-forms-of-taiji-mantis-kung-fu"
+    changes: "Read for Gong's lineage research (blog, summary-only). Magazine article by a lineage practitioner; partly anecdotal."
+  - id: s27
+    title: "Origins of 8 Step Mantis according to Plum Blossom Praying Mantis tradition, Kung Fu Magazine forum"
+    foundAt: "https://forum.kungfumagazine.com/t/origins-of-8-step-mantis-according-to-plum-blossom-praying-mantis-tradition-n/7705"
+    changes: "Read for Gong's lineage research (forum, summary-only). Second-hand claims; cites JAMA."
+  - id: s28
+    title: "Southern Praying Mantis, English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Southern_Praying_Mantis"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: bj
+    title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
+    foundAt: "https://www.bluejadesociety.com/lineage-chart"
+    changes: "Read for Gong's lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "northern-core", name: "Northern Mantis, early chain", startsAt: ["li-bingxiao"]}
+  - {id: "plum-blossom", name: "Plum Blossom Mantis", startsAt: ["liang-xuexiang"]}
+  - {id: "taiji", name: "Taiji Mantis / Taiji Plum Blossom Mantis", startsAt: ["song-zide", "sun-yuanchang", "hao-lianru"]}
+  - {id: "seven-star", name: "Seven Star Mantis", startsAt: ["li-sanjian"]}
+  - {id: "six-harmonies", name: "Six Harmonies Mantis", startsAt: ["wei-san"]}
+  - {id: "eight-step", name: "Eight Step Mantis", startsAt: ["jiang-hualong", "wei-xiaotang"]}
+  - {id: "chow-gar", name: "Chow Gar Southern Mantis", startsAt: ["chow-ah-nam"]}
+  - {id: "chu-gar", name: "Chu Gar Southern Mantis", startsAt: ["chu-fook-to"]}
+  - {id: "kwong-sai-jook-lum", name: "Kwong Sai Jook Lum Southern Mantis", startsAt: ["som-dot"]}
+  - {id: "iron-ox", name: "Iron Ox Southern Mantis", startsAt: ["hung-mei", "choi-dit-ngau"]}
+
+people:
+  - {id: "wang-lang", note: "Legendary figure. LEGEND: founder, a man of Jimo, Shandong, late Ming or early Qing, who watched a mantis catch a cicada; 'no historical evidence' [S5]. Other versions: one of 18 masters gathered at Shaolin by 'Fu Ju' in the Song, or he lost a contest to General Han Tong [S2]. Liang Xuexiang's manuscripts credit him [S26]. Brown finds no historical Wang Lang doing mantis and suggests the name of the Three Kingdoms official Wang Lang (d. 228) was attached in the late Qing [S23]."}
+  - {id: "li-bingxiao", years: "Qianlong to Daoguang reigns [S5]; 1713–1813 [S22]", note: "Brown treats him as the earliest verified figure [S22]."}
+  - {id: "zhao-qilu", years: "Jiaqing to Xianfeng reigns [S5]; 1764–1847 [S22]"}
+  - {id: "liang-xuexiang", years: "Daoguang to Guangxu reigns [S5]; 1810–1895 [S26][S22]; 1790–1860 [S2]", note: "From Haiyang county; an escort (biaoshi); probably the first to teach openly. His three manuscripts credit Wang Lang but do not name his own teacher [S26]. First to use the name 'Plum Blossom' [S2]."}
+  - {id: "jiang-hualong", born: 1855, died: 1924, note: "Taught in Laiyang, Yantai and Dalian [S26]. With Song Zide and the Long Fist man Li Danbai 李丹白 developed Quanzhong Zhaiyao 拳中摘要 [S26]. Claimed origin of Eight Step (DISPUTED) [S2][S27]."}
+  - {id: "liang-jingchuan"}
+  - {id: "sun-yuanchang"}
+  - {id: "hao-hong"}
+  - {id: "xiu-kunshan"}
+  - {id: "hao-lianru", note: "His sons and grandson (not named) merged Taiji and Plum Blossom [S2]."}
+  - {id: "cao-zuohou"}
+  - {id: "song-zide", note: "Founded Taiji Mantis [S26]; source of the Cui Shoushan / Wang Yushan Taiji line [S2]. Opposed renaming Jiang Hualong's 'Liuhe Quan' as Eight Step [S27]."}
+  - {id: "cui-shoushan"}
+  - {id: "wang-yushan"}
+  - {id: "zhao-zhuxi"}
+  - {id: "li-sanjian", note: "Credited with Seven Star [S25][S2]. Brown argues this credit is a tribute or branding move, since Li 'never did mantis boxing' [S22]."}
+  - {id: "wang-yunsheng", years: "1854–1926 [S25][S2]; birth about 1862 in another account [S25]"}
+  - {id: "fan-xudong", note: "Yantai [S25]."}
+  - {id: "luo-guangyu", born: 1888, died: 1944, note: "Born in Yantai or Penglai. Taught at Shanghai Jingwu from 1913 [S24] or from 1919 [S25] (DISPUTED). Moved to Hong Kong in 1932 to teach at Jingwu; returned to Shanghai 1942 [S24]. Took Seven Star to southern China and the world through Jingwu [S2][S24]."}
+  - {id: "huang-hanxun"}
+  - {id: "zhao-zhimin"}
+  - {id: "ma-chengxin"}
+  - {id: "wong-kam-hung"}
+  - {id: "guo-jialu"}
+  - {id: "yang-weixin"}
+  - {id: "lin-jingshan"}
+  - {id: "wang-zhuanyi", note: "Wang Yunsheng's grandson [S25]."}
+  - {id: "wei-san", note: "Had a liuhequan/xingyi background [S22]."}
+  - {id: "lin-shichun"}
+  - {id: "ding-zicheng"}
+  - {id: "feng-huanyi", note: "Renamed Jiang Hualong's 'Liuhe Quan' as Eight Step, per Profatilov (JAMA) quoted on the forum [S27]."}
+  - {id: "wei-xiaotang", note: "Taiwan. First verifiable Eight Step teacher [S2][S27]. Wrote 《八步螳螂拳》 (逸文出版社) [S5]."}
+  - {id: "chow-ah-nam", years: "c. 1800", note: "Said to have trained at Southern Shaolin (LEGEND) [S28]."}
+  - {id: "wong-fook-go"}
+  - {id: "lau-soei", born: 1866, died: 1942, note: "Recognised as founding teacher of modern Chow Gar. Chow Gar and Chu Gar disagree over whether he taught Chu Gar [S28]. A claimed link between Kwong Sai Jook Lum and 'Lau Shui' (so spelled; the file does not say it is the same man) has been refuted [S28]."}
+  - {id: "ip-shui", born: 1912, died: 2004}
+  - {id: "chu-fook-to", note: "Legendary figure. Ming royal claimed by Chu Gar (LEGEND) [S28]."}
+  - {id: "som-dot", years: "late 18th to early 19th c.", note: "[BJ] spells him San Da (Da Bo); read here as the same man."}
+  - {id: "lee-siem-see", note: "[BJ] gives Li Guanqing (Li Chanshi); Li Chanshi is the Mandarin of Lee Siem See, so read as the same man."}
+  - {id: "cheung-yiu-chung", note: "Taught in Bao'an from 1929 [S28]."}
+  - {id: "lum-sang", born: 1910, died: 1991, note: "Taught in New York from 1942 [S28]. [BJ] gives Lin Sheng (Li Ronghui), 1910-1991; Li Ronghui is unexplained."}
+  - {id: "hung-mei", note: "Legendary figure. Of Emei; legendary founder of Iron Ox [S28]."}
+  - {id: "choi-dit-ngau", note: "Named for Iron Ox; the research file gives no teacher or student [S28]."}
+  - {id: "yu-guanpu", born: 1939, died: 2018}
+  - {id: "sapir-tal", note: "Living; name and role only [BJ]."}
+  - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
+
+links:
+  - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
+  - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]."}
+  - {teacher: "liang-xuexiang", student: "jiang-hualong", kind: "student", source: "s5"}
+  - {teacher: "liang-xuexiang", student: "liang-jingchuan", kind: "student", source: "s2"}
+  - {teacher: "liang-xuexiang", student: "sun-yuanchang", kind: "student", source: "s2"}
+  - {teacher: "liang-xuexiang", student: "hao-hong", kind: "student", source: "s2"}
+  - {teacher: "liang-xuexiang", student: "xiu-kunshan", kind: "student", source: "s2"}
+  - {teacher: "liang-xuexiang", student: "hao-lianru", kind: "student", source: "s2", note: "The ✔ in the research file names 郝蓮茹 only."}
+  - {teacher: "liang-xuexiang", student: "cao-zuohou", kind: "student", source: "s22", note: "Brown adds him [S22]."}
+  - {teacher: "song-zide", student: "cui-shoushan", kind: "student", source: "s2", note: "S2 says Song Zide's line 'leads to' Cui Shoushan; a direct tie is not stated."}
+  - {teacher: "song-zide", student: "wang-yushan", kind: "student", source: "s2", note: "S2 says Song Zide's line 'leads to' Wang Yushan; a direct tie is not stated."}
+  - {teacher: "sun-yuanchang", student: "zhao-zhuxi", kind: "student", source: "s2", note: "S2 says Sun Yuanchang's line 'leads to' Zhao Zhuxi; a direct tie is not stated."}
+  - {teacher: "jiang-hualong", student: "song-zide", kind: "uncertain", source: "s2", note: "Disputed. Also: S26. Song Zide's place DISPUTED: Kung Fu Magazine puts him in Jiang Hualong's circle, co-developing Quanzhong Zhaiyao with Jiang and Li Danbai [S26]; English Wikipedia lists him separately [S2]. Neither source states a teacher tie."}
+  - {teacher: "li-sanjian", student: "wang-yunsheng", kind: "uncertain", source: "s2", note: "Disputed. Also: S22, S25. Chain per [S25][S2]. Disputed whether Li taught Wang directly or only after losing to him [S25]; Brown says Li 'never did mantis boxing' [S22]."}
+  - {teacher: "wang-yunsheng", student: "fan-xudong", kind: "student", source: "s2", note: "Also: S22, S25. Brown names Wang Rongsheng as Fan Xudong's teacher [S22]."}
+  - {teacher: "fan-xudong", student: "luo-guangyu", kind: "student", source: "s2", note: "Also: S24, S25. From 1906 [S24]."}
+  - {teacher: "fan-xudong", student: "guo-jialu", kind: "disciple", source: "s25"}
+  - {teacher: "fan-xudong", student: "yang-weixin", kind: "disciple", source: "s25"}
+  - {teacher: "fan-xudong", student: "lin-jingshan", kind: "disciple", source: "s25"}
+  - {teacher: "fan-xudong", student: "wang-zhuanyi", kind: "disciple", source: "s25"}
+  - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s2", note: "Also: S24, S25. The ✔(S2) on this claim checks the characters 羅光玉, not the students."}
+  - {teacher: "luo-guangyu", student: "zhao-zhimin", kind: "student", source: "s2", note: "Also: S24, S25."}
+  - {teacher: "luo-guangyu", student: "ma-chengxin", kind: "student", source: "s2", note: "Also: S24, S25."}
+  - {teacher: "luo-guangyu", student: "wong-kam-hung", kind: "student", source: "s2", note: "Also: S24, S25."}
+  - {teacher: "li-bingxiao", student: "wei-san", kind: "informal", source: "s22", note: "Wei San 'reportedly met' Li Bingxiao; this rests only on an oral lineage note [S22]."}
+  - {teacher: "wei-san", student: "lin-shichun", kind: "student", source: "s2", note: "Also: S22."}
+  - {teacher: "lin-shichun", student: "ding-zicheng", kind: "student", source: "s2", note: "Also: S22."}
+  - {teacher: "jiang-hualong", student: "feng-huanyi", kind: "uncertain", source: "s2", note: "Disputed. Also: S27. Eight Step origin DISPUTED. Profatilov (JAMA, quoted on the forum): Jiang Hualong blended Mantis, Bagua, Xingyi and Tongbei c. 1912 as 'Liuhe Quan', and Feng Huanyi renamed it [S27]. Other posters dispute this [S27]. English Wikipedia calls the Jiang Hualong origin weaker than the Wei Xiaotang line [S2]."}
+  - {teacher: "feng-huanyi", student: "wei-xiaotang", kind: "student", source: "s2", note: "Also: S27."}
+  - {teacher: "chow-ah-nam", student: "wong-fook-go", kind: "student", source: "s28"}
+  - {teacher: "wong-fook-go", student: "lau-soei", kind: "student", source: "s28"}
+  - {teacher: "lau-soei", student: "ip-shui", kind: "student", source: "s28"}
+  - {teacher: "som-dot", student: "lee-siem-see", kind: "student", source: "s28"}
+  - {teacher: "lee-siem-see", student: "cheung-yiu-chung", kind: "student", source: "s28"}
+  - {teacher: "lee-siem-see", student: "lum-sang", kind: "student", source: "s28"}
+  - {teacher: "lum-sang", student: "yu-guanpu", kind: "student", source: "bj"}
+  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj"}
+  - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj"}

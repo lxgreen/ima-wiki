@@ -1,0 +1,29 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: chen-taijiquan
+name: Chen Taijiquan
+hanzi: 陳氏太極拳
+alsoKnownAs: [Chen-style tai chi, Chen Taiji]
+family: Internal arts
+summary: Chen Village large frame. Standing and silk reeling, Yilu then Erlu, the five push hands methods, weapons, pole and single-posture work.
+sources:
+  - {title: Chen-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Chen-style_tai_chi"}
+  - {title: "Overlapping Steps: Traditional Training Methods in Chen Village Taijiquan", by: "David Gaffney, Journal of Asian Martial Arts 14:4", year: 2005, url: "https://chentaijiquangb.com/new-page-1"}
+  - {title: Chen Taijiquan Forms, by: Jian Taiji, url: "https://jiantaiji.co.uk/chen-taijiquan/chen-taijiquan-forms"}
+  - {title: "陳氏世傳太極拳術 (The Inherited Chen Family Taiji Boxing Art)", by: "Chen Ziming, translated by Paul Brennan", year: 1932, url: "https://brennantranslation.wordpress.com/2017/08/31/taiji-boxing-according-to-chen-ziming/"}
+sections:
+  - name: Foundation
+    items: [Zhan zhuang, Silk reeling, Loosening exercises]
+  - name: Forms
+    items:
+      - Laojia Yilu | 老架一路
+      - Laojia Erlu | 老架二路
+      - Xinjia Yilu | 新架一路
+      - Xinjia Erlu | 新架二路
+      - {name: Thirteen Sections set, hanzi: 十三勢, note: "The name of the set in Chen Ziming's 1932 book."}
+  - name: Push hands
+    items: [Wan Hua, Ding Bu, Huan Bu, Da Lu, Luan Cai Hua, Free pushing]
+  - name: Weapons
+    items: [Sword, Broadsword, Spear, Halberd, Pole, Double sword, Double broadsword]
+  - name: Supplementary training
+    items: [Long pole shaking, Single-posture fajin]

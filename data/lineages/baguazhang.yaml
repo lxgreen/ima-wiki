@@ -1,0 +1,213 @@
+# Baguazhang: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: baguazhang
+title: "Baguazhang"
+
+sources:
+  - id: s1
+    title: "\"Baguazhang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Baguazhang"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s2
+    title: "\"八卦掌\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/八卦掌"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s3
+    title: "\"Dong Haichuan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Dong_Haichuan"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s4
+    title: "\"Bagua Zhang: Life of Dong Haichuan\" (stele epitaph translation), Boulder Internal Arts blog (Owen Schilling), 17 Jan 2018"
+    foundAt: "https://boulderinternalmartialarts.blogspot.com/2018/01/bagua-zhang-life-of-dong-haichuan-by.html"
+    changes: "Read for Gong's lineage research (blog, full-text)."
+  - id: s7
+    title: "\"【非遗】文安八卦掌\", thepaper.cn"
+    foundAt: "https://m.thepaper.cn/baijiahao_18378032"
+    changes: "Read for Gong's lineage research (blog, summary-only)."
+  - id: s8
+    title: "\"董海川\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/董海川"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: s9
+    title: "Dan Miller, \"The Circle Walk Practice of Ba Gua Zhang\" (Pa Kua Chang Journal), reposted on Boulder Internal Arts, 10 May 2011"
+    foundAt: "https://boulderinternalmartialarts.blogspot.com/2011/05/circle-walk-practice-of-ba-gua-zhang-by_10.html"
+    changes: "Read for Gong's lineage research (blog, full-text)."
+  - id: s10
+    title: "Ottawa Chinese Martial Arts, Bagua page 002A (2002/03)"
+    foundAt: "https://www.oocities.org/ottawakungfu/250Bagau002A.htm"
+    changes: "Read for Gong's lineage research (lineage site, summary-only)."
+  - id: s11
+    title: "Ottawa Chinese Martial Arts, Bagua page 002"
+    foundAt: "https://www.oocities.org/ottawakungfu/250Bagau002.htm"
+    changes: "Read for Gong's lineage research (lineage site, summary-only)."
+  - id: s13
+    title: "Sun Lutang, A Study of Bagua Boxing (1917), tr. Paul Brennan 2015"
+    foundAt: "https://brennantranslation.wordpress.com/2015/04/30/the-bagua-manual-of-sun-lutang/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s14
+    title: "Yin Yuzhang, A Concise Book of Bagua Palming (1932), tr. Paul Brennan 2017"
+    foundAt: "https://brennantranslation.wordpress.com/2017/04/27/the-bagua-manual-of-yin-yuzhang/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s16
+    title: "Kung Fu Tea, \"Lives of Chinese Martial Artists (23): Fu Zhen Song\", 11 Jun 2020"
+    foundAt: "https://chinesemartialstudies.com/2020/06/11/lives-of-chinese-martial-artists-23-fu-zhen-song-southbound-tiger/"
+    changes: "Read for Gong's lineage research (blog, full-text)."
+  - id: s17
+    title: "Benjamin Judkins, Kung Fu Tea, \"Lives of Chinese Martial Artists (4): Sun Lutang… (Part III)\", 14 Jan 2013"
+    foundAt: "https://chinesemartialstudies.com/2013/01/14/lives-of-the-chinese-martial-artists-4-sun-lutangs-unified-theory-of-the-chinese-martial-arts-daoist-spirituality-health-and-boxing-part-iii/"
+    changes: "Read for Gong's lineage research (blog, full-text)."
+  - id: s20
+    title: "MartialTalk, \"Mud walking not from Dong Haichuan\", Apr 2013"
+    foundAt: "https://martialtalk.com/threads/mud-walking-not-from-dong-haichuan.109325"
+    changes: "Read for Gong's lineage research (forum, summary-only)."
+  - id: s21
+    title: "YMAA, \"The History of Baguazhang\" (based on Liang/Yang/Wu book)"
+    foundAt: "https://ftp.ymaa.com/articles/the-history-of-baguazhang"
+    changes: "Read for Gong's lineage research (lineage site, summary-only)."
+  - id: s28
+    title: "\"Liang Zhenpu\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Liang_Zhenpu"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s30
+    title: "\"Cheng Tinghua\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Cheng_Tinghua"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s31
+    title: "\"Liu Yunqiao\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Liu_Yunqiao"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text)."
+  - id: bj
+    title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
+    foundAt: "https://www.bluejadesociety.com/lineage-chart"
+    changes: "Read for Gong's lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "yin", name: "Yin style", startsAt: ["yin-fu"]}
+  - {id: "cheng", name: "Cheng style", startsAt: ["cheng-tinghua"]}
+  - {id: "liang", name: "Liang style", startsAt: ["liang-zhenpu"]}
+  - {id: "ma", name: "Ma style", startsAt: ["ma-weiqi"]}
+  - {id: "shi", name: "Shi style", startsAt: ["shi-jidong"]}
+  - {id: "song", name: "Song style (plum-flower palm)", startsAt: ["song-changrong"]}
+  - {id: "liu", name: "Liu style", startsAt: ["liu-fengchun", "liu-baozhen"]}
+  - {id: "fan", name: "Fan style", startsAt: ["fan-zhiyong"]}
+  - {id: "fu", name: "Fu style", startsAt: ["fu-zhensong"]}
+  - {id: "cheng-sun", name: "Sun sub-style of Cheng", startsAt: ["sun-lutang"]}
+  - {id: "cheng-gao", name: "Gao sub-style of Cheng", startsAt: ["gao-yisheng"]}
+  - {id: "xingyi-bagua", name: "Xingyi Baguazhang", startsAt: ["zhang-zhankui"]}
+
+people:
+  - {id: "dong-haichuan", died: 1882, note: "Years: born 1797 [S2][S7][S21]; 1797 or 1813 [S3]; around 1813 per Kang Gewu as reported by Judkins [S17]; 1798 [S11]. Died 25 Oct 1882 in Beijing [S3][S21]; winter 1882 [S4]. Earliest historically attested figure of bagua; served as a eunuch in a prince's household (Prince Su's palace per the 1883 stele [S4]); began teaching 1874 per [S8]. His teacher is unknown/unverifiable [S13][S14][S8]. Sun Lutang (1916/17): Dong met \"a unique man\" in Anhui [S13]. Per Kang Gewu he studied Ba Fan Quan with a cousin [S9][S17]."}
+  - {id: "unnamed-daoist", note: "Legendary figure. The stele says \"a Taoist\" taught Dong a special art [S4]."}
+  - {id: "unnamed-old-monk", note: "Legendary figure. Yin Yuzhang: a young monk circle-walking by a tree threw Dong; then an old monk taught him [S14]."}
+  - {id: "bi-chengxia", note: "Legendary figure. On Mt. Jiuhua; account held by the Han Muxia and Gao Yisheng lines and rejected by other sources [S8]. YMAA names Dong Menglin (Huang Guan Daoren, a.k.a. Bi Dengxia / Bi Chengxia) [S21]."}
+  - {id: "guo-yuanji", note: "Legendary figure. Added by the Ottawa site, with Erlangquan at Shaolin (unsourced aggregate) [S11]."}
+  - {id: "quanzhen-longmen", note: "Kang Gewu's thesis: Dong may have joined it and combined its \"Zhuan Tian Zun\" circle-walking with Ba Fan Quan [S9][S17]."}
+  - {id: "yin-fu", born: 1842, died: 1909, note: "Yin style; \"Ox-tongue palm\" 牛舌掌; palace guard instructor [S2]."}
+  - {id: "cheng-tinghua", born: 1848, died: 1900, note: "Cheng style; from Shen County, Hebei; eyeglass-maker's apprentice in Beijing; shot by German soldiers in 1900 [S30]; \"Dragon-claw palm\" 龙爪掌 [S2]; took part in Boxer events [S1]."}
+  - {id: "liang-zhenpu", born: 1863, died: 1932, note: "Liang style; disciple of Dong from 1877 [S28]."}
+  - {id: "ma-weiqi", note: "Ma style [S1]. Dates not found."}
+  - {id: "shi-jidong", note: "Shi style [S1]. Dates not found."}
+  - {id: "ma-gui", note: "Teacher disputed: Dong [S1][S3] or Yin Fu [S16]."}
+  - {id: "song-changrong", note: "Plum-flower palm; Song style with Song Yongxiang 宋永祥 [S1]."}
+  - {id: "liu-fengchun", note: "Liu style [S1]."}
+  - {id: "liu-baozhen", note: "Liu style [S1]; Kang Gewu reportedly traced Yin-Yang Bapanzhang to Dong via Liu Baozhen of Wen'an (forum claim, unsourced) [S20]."}
+  - {id: "liu-dekuan", note: "His \"64 linear palms\" are in Liang style [S28]."}
+  - {id: "fan-zhiyong", note: "Fan style [S1]."}
+  - {id: "jia-qishan", note: "Dong's student and Fu Zhensong's teacher per Kung Fu Tea [S16]."}
+  - {id: "fu-zhensong", years: "1872–1953, birth year disputed [S16]", note: "Fu style [S1]."}
+  - {id: "li-cunyi"}
+  - {id: "zhang-zhankui", note: "Combined Xingyi with bagua as \"Xingyi Baguazhang\" [S2]."}
+  - {id: "han-fushun"}
+  - {id: "wei-jixiang"}
+  - {id: "gu-buyun"}
+  - {id: "si-yuangong"}
+  - {id: "quan-kaiting"}
+  - {id: "cheng-youlong", note: "Son of Cheng Tinghua [S2]."}
+  - {id: "cheng-youxin", note: "Son of Cheng Tinghua [S2]."}
+  - {id: "li-wenbiao"}
+  - {id: "zhou-yuxiang"}
+  - {id: "gao-yisheng", note: "Gao sub-style of Cheng [S1]; his line holds the Bi Chengxia origin account [S8]."}
+  - {id: "sun-lutang", note: "Sun sub-style of Cheng [S1]; author of A Study of Bagua Boxing (1917), the first published bagua book [S13]."}
+  - {id: "yin-yuzhang", note: "Yin Fu's fourth son; author of A Concise Book of Bagua Palming (1932) [S14]. Chinese name corrected (✎) from 尹玉璋, the form zh.wikipedia uses [S2]."}
+  - {id: "gong-baotian", note: "Listed in the Yin line [S2]."}
+  - {id: "gong-baoshan", note: "Listed in the Yin line [S2]."}
+  - {id: "gong-baozhai", note: "Listed in the Yin line [S2]."}
+  - {id: "liu-yunqiao", born: 1909, died: 1992, note: "Listed in the Yin line [S2] (which writes 刘云樵); learned bagua from Gong Baotian in 1933 [S31]. Mainly a Bajiquan figure; see bajiquan.yaml."}
+  - {id: "liu-qilan", note: "Xingyi teacher of Zhang Zhankui [S2]."}
+  - {id: "jiang-rongqiao"}
+  - {id: "han-muxia", note: "His line holds the Bi Chengxia origin account [S8]."}
+  - {id: "shang-yunxiang"}
+  - {id: "huang-bonian"}
+  - {id: "li-ziming", note: "Moved Dong's tomb in 1981 and added 9 names to the stele [S4]; 1993 book on Dong, source of the Taiping assassin story [S8]."}
+  - {id: "fu-shoubo", note: "Student of Cheng Tinghua per [BJ] only; not in the research file."}
+  - {id: "yang-hai", note: "Living; Shifu Yang Hai, written Hai Yang by [BJ] and his channel (confirmed by Alex 2026-11-23). His Xingyi line is in the Xingyi chart (grandfather Yang Qinglin)."}
+  - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
+
+links:
+  - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
+  - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
+  - {teacher: "bi-chengxia", student: "dong-haichuan", kind: "legendary", source: "s8", note: "Also: S21. ✔ on [S8] only. Held by the Han Muxia and Gao Yisheng lines, rejected by other sources [S8]; YMAA version names Dong Menglin [S21]."}
+  - {teacher: "guo-yuanji", student: "dong-haichuan", kind: "legendary", source: "s11", note: "Low-reliability aggregate site, unsourced."}
+  - {teacher: "quanzhen-longmen", student: "dong-haichuan", kind: "uncertain", source: "s9", note: "Disputed. Also: S17. Kang Gewu's field research (1979–81 [S7] / 1980–82 [S9]): Dong may have joined the school; called the most widely accepted reconstruction [S17], \"not without gaps\" [S17]; Kang could not determine where Dong went [S9]."}
+  - {teacher: "dong-haichuan", student: "yin-fu", kind: "student", source: "s1", note: "Also: S2, S14."}
+  - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14."}
+  - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]."}
+  - {teacher: "dong-haichuan", student: "ma-weiqi", kind: "student", source: "s1", note: "Also: S8."}
+  - {teacher: "dong-haichuan", student: "shi-jidong", kind: "student", source: "s1", note: "Also: S8."}
+  - {teacher: "dong-haichuan", student: "ma-gui", kind: "uncertain", source: "s1", note: "Disputed. Also: S3. ✔ on [S3]. Listed as Dong's student by en.wikipedia [S1][S3]; Kung Fu Tea calls Ma Gui a senior disciple of Yin Fu [S16]."}
+  - {teacher: "dong-haichuan", student: "song-changrong", kind: "student", source: "s1", note: "Also: S8. ✔ on [S1]."}
+  - {teacher: "dong-haichuan", student: "liu-fengchun", kind: "student", source: "s1", note: "Also: S8."}
+  - {teacher: "dong-haichuan", student: "liu-baozhen", kind: "student", source: "s1"}
+  - {teacher: "dong-haichuan", student: "liu-dekuan", kind: "disciple", source: "s1", note: "\"Listed as disciple\" [S1]."}
+  - {teacher: "dong-haichuan", student: "fan-zhiyong", kind: "student", source: "s1", note: "Also: S8."}
+  - {teacher: "dong-haichuan", student: "jia-qishan", kind: "student", source: "s16"}
+  - {teacher: "dong-haichuan", student: "fu-zhensong", kind: "uncertain", source: "s3", note: "Disputed. Also: S16. en.wikipedia lists him among those taught by Dong [S3]; Kung Fu Tea says he was not a direct Dong student: his teacher was Jia Qishan [S16]."}
+  - {teacher: "dong-haichuan", student: "li-cunyi", kind: "student", source: "s7", note: "Also: S21."}
+  - {teacher: "dong-haichuan", student: "zhang-zhankui", kind: "student", source: "s7", note: "Also: S21. zh.wikipedia says he learned bagua via Cheng Tinghua \"on Dong's behalf at Dong's grave\" [S2]."}
+  - {teacher: "dong-haichuan", student: "han-fushun", kind: "student", source: "s7", note: "Also: S21."}
+  - {teacher: "dong-haichuan", student: "wei-jixiang", kind: "student", source: "s8"}
+  - {teacher: "dong-haichuan", student: "gu-buyun", kind: "student", source: "s8"}
+  - {teacher: "dong-haichuan", student: "si-yuangong", kind: "student", source: "s8"}
+  - {teacher: "dong-haichuan", student: "quan-kaiting", kind: "student", source: "s8"}
+  - {teacher: "cheng-tinghua", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
+  - {teacher: "yin-fu", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
+  - {teacher: "shi-jidong", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
+  - {teacher: "liu-fengchun", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
+  - {teacher: "jia-qishan", student: "fu-zhensong", kind: "uncertain", source: "s16", note: "Disputed. Kung Fu Tea's version [S16]; en.wikipedia instead lists him as taught by Dong [S3]."}
+  - {teacher: "ma-gui", student: "fu-zhensong", kind: "student", source: "s16", note: "Later studied with Ma Gui [S16]."}
+  - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]."}
+  - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]."}
+  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the research file does not say Cheng taught him directly."}
+  - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the research file does not say Cheng taught him directly."}
+  - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the research file does not say Cheng taught him directly."}
+  - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]."}
+  - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]."}
+  - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. Fourth son [S14]."}
+  - {teacher: "yin-fu", student: "ma-gui", kind: "uncertain", source: "s16", note: "Disputed. Senior disciple of Yin Fu per Kung Fu Tea [S16]; en.wikipedia lists him as Dong's student [S1][S3]."}
+  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the research file does not say Yin Fu taught him directly."}
+  - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the research file does not say Yin Fu taught him directly."}
+  - {teacher: "yin-fu", student: "gong-baozhai", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the research file does not say Yin Fu taught him directly."}
+  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]."}
+  - {teacher: "liu-qilan", student: "zhang-zhankui", kind: "student", source: "s2", note: "Xingyi, not bagua."}
+  - {teacher: "zhang-zhankui", student: "jiang-rongqiao", kind: "student", source: "s21"}
+  - {teacher: "zhang-zhankui", student: "han-muxia", kind: "student", source: "s21"}
+  - {teacher: "li-cunyi", student: "shang-yunxiang", kind: "student", source: "s21"}
+  - {teacher: "li-cunyi", student: "huang-bonian", kind: "student", source: "s21"}
+  - {teacher: "liang-zhenpu", student: "li-ziming", kind: "student", source: "s7", note: "Also: S28."}
+  - {teacher: "cheng-tinghua", student: "fu-shoubo", kind: "student", source: "bj"}
+  - {teacher: "fu-shoubo", student: "yang-hai", kind: "student", source: "bj"}
+  - {teacher: "yang-hai", student: "jonathan-bluestein", kind: "student", source: "bj"}

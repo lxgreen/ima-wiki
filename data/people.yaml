@@ -1,0 +1,1242 @@
+# Everyone of every lineage, each once (CC0, see LICENSE.md). A lineage file names who stands in it
+# by id and links those ids; what is known of a person beyond the lineages (years with their source,
+# facts) lives here. Every fact and year names its source: an id of `sources` below, or
+# <lineage>/<source> of a lineage file. Nothing is written from memory. People who may be alive get no
+# years, no photo and no private details.
+#
+# Kept apart on purpose: Liu Dekuan of Eagle Claw is not the bagua Liu Dekuan (liu-dekuan-eagle-claw);
+# Fong Wing-chun of Hung Gar is not Fang Qiniang of White Crane (a legend equates them, the sources don't).
+
+schema: 1
+
+sources:
+  - id: wp-sun-lutang
+    title: "\"Sun Lutang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Sun_Lutang"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-yang-luchan
+    title: "\"Yang Luchan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Yang_Luchan"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-yang-chengfu
+    title: "\"Yang Chengfu\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Yang_Chengfu"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-chen-fake
+    title: "\"Chen Fake\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Chen_Fake"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-chen-wangting
+    title: "\"Chen Wangting\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Chen_Wangting"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-chen-changxing
+    title: "\"Chen Changxing\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Chen_Changxing"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-wu-yuxiang
+    title: "\"Wu Yuxiang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wu_Yuxiang"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-wu-jianquan
+    title: "\"Wu Jianquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wu_Jianquan"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-wu-quanyou
+    title: "\"Wu Quanyou\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wu_Quanyou"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-hao-weizhen
+    title: "\"Hao Weizhen\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Hao_Weizhen"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-dong-haichuan
+    title: "\"Dong Haichuan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Dong_Haichuan"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-yin-fu
+    title: "\"Yin Fu\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Yin_Fu"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-cheng-tinghua
+    title: "\"Cheng Tinghua\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Cheng_Tinghua"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-liang-zhenpu
+    title: "\"Liang Zhenpu\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Liang_Zhenpu"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-gao-yisheng
+    title: "\"Gao Yisheng\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Gao_Yisheng"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-guo-yunshen
+    title: "\"Guo Yunshen\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Guo_Yunshen"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-li-luoneng
+    title: "\"Li Luoneng\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Li_Luoneng"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-ji-jike
+    title: "\"Ji Jike\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Ji_Jike"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-dai-longbang
+    title: "\"Dai Longbang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Dai_Longbang"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-shang-yunxiang
+    title: "\"Shang Yunxiang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Shang_Yunxiang"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-wang-xiangzhai
+    title: "\"Wang Xiangzhai\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wang_Xiangzhai"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-wang-shujin
+    title: "\"Wang Shujin\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wang_Shujin"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-kenichi-sawai
+    title: "\"Kenichi Sawai\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Kenichi_Sawai"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-yao-zongxun
+    title: "\"Yao Zongxun\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Yao_Zongxun"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-kuo-lien-ying
+    title: "\"Kuo Lien-ying\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Kuo_Lien-ying"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-jiang-rongqiao
+    title: "\"Jiang Rongqiao\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Jiang_Rong_Qiao"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-fu-zhensong
+    title: "\"Fu Zhensong\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Fu_Zhensong"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-li-shuwen
+    title: "\"Li Shuwen\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Li_Shuwen"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-liu-yunqiao
+    title: "\"Liu Yunqiao\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Liu_Yunqiao"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-huo-yuanjia
+    title: "\"Huo Yuanjia\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Huo_Yuanjia"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-chan-heung
+    title: "\"Chan Heung\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Chan_Heung"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-wong-kei-ying
+    title: "\"Wong Kei-ying\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wong_Kei-ying"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-wong-fei-hung
+    title: "\"Wong Fei-hung\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wong_Fei-hung"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-lam-sai-wing
+    title: "\"Lam Sai-wing\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Lam_Sai-wing"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-lau-kar-leung
+    title: "\"Lau Kar-leung\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Lau_Kar-leung"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-leung-jan
+    title: "\"Leung Jan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Leung_Jan"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-chan-wah-shun
+    title: "\"Chan Wah-shun\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Chan_Wah-shun"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-ip-man
+    title: "\"Ip Man\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Ip_Man"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-yuen-kay-shan
+    title: "\"Yuen Kay-shan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Yuen_Kay-shan"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-higaonna-kanry
+    title: "\"Higaonna Kanryō\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Higaonna_Kanry%C5%8D"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-cheung-lai-chuen
+    title: "\"Cheung Lai-chuen\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Cheung_Lai-chuen"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-lam-yiu-gwai
+    title: "\"Lam Yiu-gwai\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Lam_Yiu-gwai"
+    changes: "Read for Gong's teacher profiles on 2026-12-02: the lead and the infobox."
+
+people:
+  - {id: "abi-moriya", name: "Abi Moriya"}
+  - {id: "ai-bao", name: "Ai Bao"}
+  - {id: "alan-carrol", name: "Alan Carrol"}
+  - {id: "alan-pittman", name: "Alan Pittman"}
+  - {id: "alessandro-mattioli", name: "Alessandro Mattioli"}
+  - {id: "alex-co", name: "Alex Co"}
+  - {id: "alex-shpigel", name: "Alex Shpigel"}
+  - {id: "alfonzo-ang-hua-kun", name: "Alfonzo Ang Hua Kun", alsoKnownAs: ["洪樺群"]}
+  - {id: "alvin-chew", name: "Alvin Chew"}
+  - {id: "an-daqing", name: "An Daqing"}
+  - {id: "an-tianrong", name: "An Tianrong"}
+  - {id: "andre-chow", name: "Andre Chow"}
+  - {id: "avior-cohen", name: "Avior Cohen"}
+  - {id: "bai-xiyuan", name: "Bai Xiyuan"}
+  - {id: "bai-zijing", name: "Bai Zijing"}
+  - {id: "bak-mei-monk", name: "Bak Mei", alsoKnownAs: ["白眉", "Pak Mei", "White Eyebrow"]}
+  - {id: "bao-ding", name: "Bao Ding"}
+  - {id: "batuo", name: "Batuo", alsoKnownAs: ["Buddhabhadra"]}
+  - {id: "ben-bar", name: "Ben Bar"}
+  - {id: "benny-davidesko", name: "Benny Davidesko"}
+  - {id: "bi-chengxia", name: "Bi Chengxia", alsoKnownAs: ["Yunpan Laozu", "Dong Menglin", "Huang Guan Daoren", "Bi Dengxia"]}
+  - {id: "bi-tianzou", name: "Bi Tianzou"}
+  - {id: "bodhidharma", name: "Bodhidharma"}
+  - {id: "brian-r-hall", name: "Brian R. Hall"}
+  - {id: "bruce-frantzis", name: "Bruce Frantzis"}
+  - {id: "bruce-lee", name: "Bruce Lee"}
+  - {id: "bu-bingquan", name: "Bu Bingquan"}
+  - {id: "bu-enfu", name: "Bu Enfu"}
+  - {id: "bu-xuekuan", name: "Bu Xuekuan"}
+  - {id: "byron-jacobs", name: "Byron Jacobs"}
+  - {id: "c-fritz-froehlich", name: "C. Fritz Froehlich"}
+  - {id: "cai-gang", name: "Cai Gang"}
+  - {id: "cai-gongjing", name: "Cai Gongjing", alsoKnownAs: ["蔡公頸", "蔡公頌 (zh.wikipedia)"]}
+  - {id: "cai-guiqin", name: "Cai Guiqin"}
+  - {id: "cai-longyun", name: "Cai Longyun"}
+  - {id: "cai-mao", name: "Cai Mao"}
+  - {id: "cai-tai", name: "Cai Tai"}
+  - {id: "cai-wanzhi", name: "Cai Wanzhi"}
+  - {id: "cai-zhongshu", name: "Cai Zhongshu", alsoKnownAs: ["蔡忠叔"]}
+  - {id: "cao-dean", name: "Cao Dean", alsoKnownAs: ["Cho Dak-on"]}
+  - {id: "cao-jiwu", name: "Cao Jiwu"}
+  - {id: "cao-zhiqing", name: "Cao Zhiqing"}
+  - {id: "cao-zuohou", name: "Cao Zuohou"}
+  - {id: "chan-cheung", name: "Chan Cheung", alsoKnownAs: ["Robert Chan"]}
+  - {id: "chan-dak", name: "Chan Dak"}
+  - id: chan-heung
+    name: "Chan Heung"
+    alsoKnownAs: ["陳享"]
+    born: 1806
+    died: 1875
+    yearsSource: "wp-chan-heung"
+    facts:
+      - {text: "Founder of the Choy Li Fut martial arts system, born in King Mui (Jing Mei) village, Guangdong.", sources: [wp-chan-heung]}
+      - {text: "Trained in Fut Gar with his uncle, Li Gar with Li Yau-San and Choy Gar with the monk Choy Fook.", sources: [wp-chan-heung]}
+      - {text: "Formally established Choy Li Fut in 1836, naming it to honour his teachers and the Buddha.", sources: [wp-chan-heung]}
+  - {id: "chan-hon-chung", name: "Chan Hon-chung"}
+  - {id: "chan-koon-pak", name: "Chan Koon-pak", alsoKnownAs: ["陳官伯"]}
+  - {id: "chan-ngau-sing", name: "Chan Ngau-sing"}
+  - {id: "chan-on-pak", name: "Chan On-pak", alsoKnownAs: ["陳安伯"]}
+  - {id: "chan-sun-chiu", name: "Chan Sun-chiu", alsoKnownAs: ["陳燊樵"]}
+  - {id: "chan-tai-san", name: "Chan Tai San", alsoKnownAs: ["陳泰山"]}
+  - id: chan-wah-shun
+    name: "Chan Wah-shun"
+    alsoKnownAs: ["陳華順", "Money changer Wah (找錢華)"]
+    facts:
+      - {text: "Martial artist, also known as Money Changer Wah, who studied Wing Chun under Leung Jan.", sources: [wp-chan-wah-shun]}
+      - {text: "Born in Shunde District, Foshan; ran a currency exchange near Leung Jan's herbal clinic.", sources: [wp-chan-wah-shun]}
+      - {text: "Known for teaching Ip Man.", sources: [wp-chan-wah-shun]}
+  - {id: "chan-yiu-chi", name: "Chan Yiu-chi", alsoKnownAs: ["陳耀墀"]}
+  - {id: "chan-yiu-min", name: "Chan Yiu-min", alsoKnownAs: ["陳汝棉"]}
+  - {id: "chan-yuen-wu", name: "Chan Yuen-wu", alsoKnownAs: ["陳遠護"]}
+  - {id: "che-yizhai", name: "Che Yizhai"}
+  - {id: "chen-bingwang", name: "Chen Bingwang"}
+  - id: chen-changxing
+    name: "Chen Changxing"
+    alsoKnownAs: ["陳長興"]
+    born: 1771
+    died: 1853
+    yearsSource: "wp-chen-changxing"
+    facts:
+      - {text: "Tai chi master of the 6th generation of Chen-style tai chi, from Chen Village, Henan.", sources: [wp-chen-changxing]}
+      - {text: "Best known as the teacher of Yang Luchan; scholars disagree about which style he taught Yang.", sources: [wp-chen-changxing]}
+      - {text: "The Chen family genealogy lists him as a martial arts instructor but does not describe his style.", sources: [wp-chen-changxing]}
+  - id: chen-fake
+    name: "Chen Fake"
+    alsoKnownAs: ["Chen Fa'ke", "陈发科"]
+    born: 1887
+    died: 1957
+    yearsSource: "wp-chen-fake"
+    facts:
+      - {text: "Chinese martial artist and teacher of the Chen family's tai chi style, raised in Chen Village, Henan.", sources: [wp-chen-fake]}
+      - {text: "Moved to Beijing in 1928 to teach.", sources: [wp-chen-fake]}
+      - {text: "Left no writings of his own; his life is known mainly through his sons and students, especially Hong Junsheng.", sources: [wp-chen-fake]}
+  - {id: "chen-fanming", name: "Chen Fanming", alsoKnownAs: ["陈反明"]}
+  - {id: "chen-jide", name: "Chen Jide"}
+  - {id: "chen-jingbo", name: "Chen Jingbo", alsoKnownAs: ["陈敬伯"]}
+  - {id: "chen-lei", name: "Chen Lei", alsoKnownAs: ["陈磊"]}
+  - {id: "chen-mo", name: "Chen Mo", alsoKnownAs: ["陈默"]}
+  - {id: "chen-qiming", name: "Chen Qiming", alsoKnownAs: ["Chen Qi Ming", "Qi Ming Chen"]}
+  - {id: "chen-qingping", name: "Chen Qingping", alsoKnownAs: ["陈清萍", "陈清苹"]}
+  - id: chen-wangting
+    name: "Chen Wangting"
+    alsoKnownAs: ["陈王廷", "Chen Zouting"]
+    born: 1580
+    died: 1660
+    yearsSource: "wp-chen-wangting"
+    facts:
+      - {text: "Ming dynasty military officer, also known as Chen Zouting, who may have founded Chen-style tai chi.", sources: [wp-chen-wangting]}
+      - {text: "Commanded the Wen County garrison and returned to his family settlement when the Qing dynasty began.", sources: [wp-chen-wangting]}
+      - {text: "Credited with inventing the first push hands exercises.", sources: [wp-chen-wangting]}
+  - {id: "chen-weiming", name: "Chen Weiming"}
+  - {id: "chen-xiangyi", name: "Chen Xiangyi"}
+  - {id: "chen-xiaowang", name: "Chen Xiaowang"}
+  - {id: "chen-xin", name: "Chen Xin", alsoKnownAs: ["陳鑫"]}
+  - {id: "chen-xiuzhong", name: "Chen Xiuzhong", alsoKnownAs: ["陳秀中"]}
+  - {id: "chen-yik-yan", name: "Chen Yik Yan"}
+  - {id: "chen-yonghua", name: "Chen Yonghua"}
+  - {id: "chen-youben", name: "Chen Youben", alsoKnownAs: ["陳有本"]}
+  - {id: "chen-zhaokui", name: "Chen Zhaokui", alsoKnownAs: ["陈照奎"]}
+  - {id: "chen-zhaopi", name: "Chen Zhaopi", alsoKnownAs: ["陈照丕"]}
+  - {id: "chen-zhonghua", name: "Chen Zhonghua"}
+  - {id: "chen-zhongquan", name: "Chen Zhongquan"}
+  - {id: "chen-ziming", name: "Chen Ziming", alsoKnownAs: ["陈子明"]}
+  - {id: "chen-zizheng", name: "Chen Zizheng", alsoKnownAs: ["陳子正"]}
+  - id: cheng-tinghua
+    name: "Cheng Tinghua"
+    alsoKnownAs: ["程廷華", "Cheng Yingfang", "Spectacles Cheng"]
+    facts:
+      - {text: "Chinese martial artist, also known as Cheng Yingfang, who practised shuaijiao and baguazhang.", sources: [wp-cheng-tinghua]}
+      - {text: "Studied under Dong Haichuan and founded the Cheng style of baguazhang.", sources: [wp-cheng-tinghua]}
+      - {text: "Moved to Beijing to apprentice with an eyeglass-maker; was shot by German soldiers in 1900 during the Boxer Rebellion.", sources: [wp-cheng-tinghua]}
+  - {id: "cheng-youlong", name: "Cheng Youlong", alsoKnownAs: ["程有龙"]}
+  - {id: "cheng-youxin", name: "Cheng Youxin", alsoKnownAs: ["程有信"]}
+  - {id: "cheung-bing-fat", name: "Cheung Bing Fat", alsoKnownAs: ["張炳發"]}
+  - {id: "cheung-bing-keung", name: "Cheung Bing Keung", alsoKnownAs: ["張炳祥"]}
+  - {id: "cheung-bing-sum", name: "Cheung Bing Sum", alsoKnownAs: ["張炳森"]}
+  - id: cheung-lai-chuen
+    name: "Cheung Lai-chuen"
+    alsoKnownAs: ["張禮泉", "Jeung Lai-chuen"]
+    born: 1882
+    died: 1964
+    yearsSource: "wp-cheung-lai-chuen"
+    facts:
+      - {text: "Chinese martial artist born in Huizhou, Guangdong, regarded as the modern founder of the southern Chinese Pak Mei (Bak Mei) system.", sources: [wp-cheung-lai-chuen]}
+      - {text: "Systematised the style in the early 20th century and helped establish much of the curriculum Pak Mei schools use today.", sources: [wp-cheung-lai-chuen]}
+      - {text: "Died in 1964.", sources: [wp-cheung-lai-chuen]}
+  - {id: "cheung-ng", name: "Cheung Ng", alsoKnownAs: ["張五", "Tan Sau Ng (攤手五)", "Jeung Ngh"]}
+  - {id: "cheung-ping-lam", name: "Cheung Ping Lam", alsoKnownAs: ["張炳林"]}
+  - {id: "cheung-yiu-chung", name: "Cheung Yiu Chung"}
+  - {id: "ching-cho", name: "Ching Cho", alsoKnownAs: ["青草和尚"]}
+  - {id: "chiu-chi-ling", name: "Chiu Chi-ling"}
+  - {id: "chiu-chung", name: "Chiu Chung"}
+  - {id: "chiu-kau", name: "Chiu Kau", alsoKnownAs: ["Chiu Kao"]}
+  - {id: "chiu-wai", name: "Chiu Wai"}
+  - {id: "cho-duk-sang", name: "Cho Duk-sang"}
+  - {id: "cho-sam", name: "Cho Sam", alsoKnownAs: ["曹森"]}
+  - {id: "choi-dit-ngau", name: "Choi Dit-Ngau"}
+  - {id: "chow-ah-nam", name: "Chow Ah-Nam"}
+  - {id: "choy-fook", name: "Choy Fook", alsoKnownAs: ["Monk with the wounded head (爛頭和尚)"]}
+  - {id: "chu-fook-to", name: "Chu Fook-To"}
+  - {id: "chu-guiting", name: "Chu Guiting"}
+  - {id: "chu-king-hung", name: "Chu King Hung", alsoKnownAs: ["朱景雄"]}
+  - {id: "chu-shong-tin", name: "Chu Shong-tin"}
+  - {id: "chua-giok-beng", name: "Chua Giok Beng", alsoKnownAs: ["蔡玉明", "Cai Yuming", "Pan Be Ho"]}
+  - {id: "cui-ruibin", name: "Cui Ruibin"}
+  - {id: "cui-shoushan", name: "Cui Shoushan"}
+  - {id: "cui-tongyi", name: "Cui Tongyi"}
+  - {id: "cui-zhenxian", name: "Cui Zhenxian"}
+  - {id: "daai-yuk", name: "Daai Yuk", alsoKnownAs: ["大玉禪師", "Daai Yuk Sim Si"]}
+  - {id: "dai-dalu", name: "Dai Dalu", alsoKnownAs: ["Dai Wenliang"]}
+  - {id: "dai-dong-fong", name: "Dai Dong-fong"}
+  - {id: "dai-erlu", name: "Dai Erlu", alsoKnownAs: ["Dai Wenxiong"]}
+  - {id: "dai-kui", name: "Dai Kui"}
+  - {id: "dai-liangdong", name: "Dai Liangdong"}
+  - {id: "dai-lingbang", name: "Dai Lingbang"}
+  - id: dai-longbang
+    name: "Dai Longbang"
+    facts:
+      - {text: "Chinese martial artist from Shanxi who practised Xinyiquan, the forerunner of Xingyiquan, and studied under Cao Jiwu.", sources: [wp-dai-longbang]}
+      - {text: "Wrote The Six Harmonies Fists, the style's principal written text, in which he stated he did not invent the art.", sources: [wp-dai-longbang]}
+      - {text: "His son Dai Wenxiong accepted Li Luoneng as a student.", sources: [wp-dai-longbang]}
+  - {id: "dai-wuchang", name: "Dai Wuchang"}
+  - {id: "dale-shigenaga", name: "Dale Shigenaga"}
+  - {id: "dan-regan", name: "Dan Regan"}
+  - {id: "dang-fong", name: "Dang Fong", alsoKnownAs: ["Tang Fung"]}
+  - {id: "dao-ji-seng", name: "Dao Ji Seng"}
+  - {id: "dave-martin", name: "Dave Martin"}
+  - {id: "david-chin", name: "David Chin"}
+  - {id: "deng-fuxin", name: "Deng Fuxin"}
+  - {id: "deng-yunfeng", name: "Deng Yunfeng"}
+  - {id: "di-guoyong", name: "Di Guoyong"}
+  - {id: "ding-ning", name: "Ding Ning", alsoKnownAs: ["丁宁"]}
+  - {id: "ding-si", name: "Ding Si"}
+  - {id: "ding-yushan", name: "Ding Yushan"}
+  - {id: "ding-zhaoxiang", name: "Ding Zhaoxiang"}
+  - {id: "ding-zicheng", name: "Ding Zicheng", alsoKnownAs: ["丁子成"]}
+  - {id: "doc-fai-wong", name: "Doc-Fai Wong"}
+  - id: dong-haichuan
+    name: "Dong Haichuan"
+    alsoKnownAs: ["董海川"]
+    facts:
+      - {text: "Chinese martial artist widely credited as the founder of Baguazhang.", sources: [wp-dong-haichuan]}
+      - {text: "Born in Zhu village in Wen'an County, Hebei.", sources: [wp-dong-haichuan]}
+      - {text: "His students included Fu Zhensong, Yin Fu, Ma Gui, Cheng Tinghua and Liang Zhenpu.", sources: [wp-dong-haichuan]}
+  - {id: "dong-xiusheng", name: "Dong Xiusheng"}
+  - {id: "dong-yingjie", name: "Dong Yingjie"}
+  - {id: "dong-ziying", name: "Dong Ziying"}
+  - {id: "du-fu-kun", name: "Du Fu Kun"}
+  - {id: "effi-dinar", name: "Effi Dinar"}
+  - {id: "eran-gorner", name: "Eran Gorner"}
+  - {id: "fa-cheng", name: "Fa Cheng"}
+  - {id: "fan-xudong", name: "Fan Xudong"}
+  - {id: "fan-yongqing", name: "Fan Yongqing"}
+  - {id: "fan-zhiyong", name: "Fan Zhiyong", alsoKnownAs: ["范志勇"]}
+  - {id: "fang-liang", name: "Fang Liang", alsoKnownAs: ["方亮"]}
+  - {id: "fang-qiniang", name: "Fang Qiniang", alsoKnownAs: ["方七娘", "Ding Number Seven (Judkins)"]}
+  - {id: "fang-shipei", name: "Fang Shipei", alsoKnownAs: ["方世培"]}
+  - {id: "fang-yongcang", name: "Fang Yongcang", alsoKnownAs: ["方永蒼"]}
+  - {id: "fang-zhonggong", name: "Fang Zhonggong", alsoKnownAs: ["方種公", "Fang Zhang Guang (方掌光)", "Fang Zhong (方種)", "Fang Hui Shi (方惠石)", "Fang Zhengdong"]}
+  - {id: "feng-huanyi", name: "Feng Huanyi", alsoKnownAs: ["馮環義"]}
+  - {id: "feng-zhengbao", name: "Feng Zhengbao"}
+  - {id: "feng-zhiqiang", name: "Feng Zhiqiang"}
+  - {id: "fengyang-po", name: "Fengyang Po (master from Anhui)", alsoKnownAs: ["凤阳婆"]}
+  - {id: "filipe-bido", name: "Filipe Bido"}
+  - {id: "fok-bo-chuen", name: "Fok Bo-chuen"}
+  - {id: "fong-ha", name: "Fong Ha"}
+  - {id: "fong-wing-chun", name: "Fong Wing-chun", alsoKnownAs: ["Fang Qiniang"]}
+  - {id: "forrest-chang", name: "Forrest Chang"}
+  - {id: "frank-wong", name: "Frank Wong"}
+  - {id: "fu-jianqiu", name: "Fu Jianqiu"}
+  - {id: "fu-sheng-yuan", name: "Fu Sheng Yuan"}
+  - {id: "fu-shoubo", name: "Fu Shoubo"}
+  - {id: "fu-shuyun", name: "Fu Shuyun"}
+  - id: fu-zhensong
+    name: "Fu Zhensong"
+    born: 1872
+    died: 1953
+    yearsSource: "wp-fu-zhensong"
+    facts:
+      - {text: "Chinese martial artist, courtesy name Fu Qiankun, born in Mapo village, Biyang County, Henan.", sources: [wp-fu-zhensong]}
+      - {text: "Third-generation baguazhang master who founded Fu Style Baguazhang; known as one of the \"Five Northern Tigers\".", sources: [wp-fu-zhensong]}
+      - {text: "His listed teachers include Chen Yanxi, Ma Gui, Cheng Tinghua, Sun Lutang and Yang Chengfu.", sources: [wp-fu-zhensong]}
+  - {id: "fu-zhongwen", name: "Fu Zhongwen"}
+  - {id: "fung-siu-ching", name: "Fung Siu-ching"}
+  - {id: "gao-baodong", name: "Gao Baodong"}
+  - {id: "gao-tieniao", name: "Gao Tieniao"}
+  - id: gao-yisheng
+    name: "Gao Yisheng"
+    alsoKnownAs: ["高义盛"]
+    born: 1866
+    died: 1951
+    yearsSource: "wp-gao-yisheng"
+    facts:
+      - {text: "Founder of the Gao style of baguazhang, born in Shandong Province.", sources: [wp-gao-yisheng]}
+      - {text: "Studied baguazhang under Song Changrong and then Zhou Yuxiang, and xingyiquan with Li Cunyi.", sources: [wp-gao-yisheng]}
+      - {text: "Returned to his home village in 1911 and began teaching his own Gao-style system.", sources: [wp-gao-yisheng]}
+  - {id: "gary-stier", name: "Gary Stier"}
+  - {id: "geng-dehai", name: "Geng Dehai", alsoKnownAs: ["耿德海"]}
+  - {id: "geng-jishan", name: "Geng Jishan"}
+  - {id: "geng-xiaguang", name: "Geng Xiaguang"}
+  - {id: "george-xu", name: "George Xu", alsoKnownAs: ["Xu Guoming"]}
+  - {id: "gong-baoshan", name: "Gong Baoshan"}
+  - {id: "gong-baotian", name: "Gong Baotian", alsoKnownAs: ["宫宝田"]}
+  - {id: "gong-baozhai", name: "Gong Baozhai"}
+  - {id: "gong-kuifeng", name: "Gong Kuifeng"}
+  - {id: "gu-buyun", name: "Gu Buyun"}
+  - {id: "gu-fengming", name: "Gu Fengming"}
+  - {id: "guan-xuezhi", name: "Guan Xuezhi", alsoKnownAs: ["关学智"]}
+  - {id: "guo-changsheng", name: "Guo Changsheng"}
+  - {id: "guo-dafa", name: "Guo Dafa"}
+  - {id: "guo-fen", name: "Guo Fen"}
+  - {id: "guo-jialu", name: "Guo Jialu"}
+  - {id: "guo-weihan", name: "Guo Weihan", alsoKnownAs: ["Guoweihan"]}
+  - {id: "guo-yuanji", name: "Guo Yuanji", alsoKnownAs: ["Iron Stick Taoist"]}
+  - id: guo-yunshen
+    name: "Guo Yunshen"
+    born: 1829
+    died: 1898
+    yearsSource: "wp-guo-yunshen"
+    facts:
+      - {text: "19th-century Chinese xingyiquan master of the Hebei school, trained under Li Luoneng.", sources: [wp-guo-yunshen]}
+      - {text: "His signature technique was Beng Quan.", sources: [wp-guo-yunshen]}
+      - {text: "His students included Sun Lutang and his nephew Wang Xiangzhai, who founded dachengquan.", sources: [wp-guo-yunshen]}
+  - {id: "gwong-wai", name: "Gwong Wai", alsoKnownAs: ["廣惠"]}
+  - {id: "gwong-zeon", name: "Gwong Zeon", alsoKnownAs: ["廣進禅师"]}
+  - {id: "ha-hon-hung", name: "Ha Hon Hung", alsoKnownAs: ["夏漢雄"]}
+  - {id: "han-fushun", name: "Han Fushun"}
+  - {id: "han-jingchen", name: "Han Jingchen"}
+  - {id: "han-muxia", name: "Han Muxia"}
+  - {id: "han-xingqiao", name: "Han Xingqiao"}
+  - {id: "han-xingyuan", name: "Han Xingyuan"}
+  - {id: "hao-enguang", name: "Hao Enguang"}
+  - {id: "hao-hong", name: "Hao Hong"}
+  - {id: "hao-jiajun", name: "Hao Jiajun"}
+  - {id: "hao-lianru", name: "Hao Lianru", alsoKnownAs: ["郝蓮茹"]}
+  - {id: "hao-qingfu", name: "Hao Qingfu"}
+  - {id: "hao-shaoru", name: "Hao Shaoru", alsoKnownAs: ["郝少如"]}
+  - id: hao-weizhen
+    name: "Hao Weizhen"
+    alsoKnownAs: ["郝為真", "郝为真"]
+    born: 1842
+    died: 1920
+    yearsSource: "wp-hao-weizhen"
+    facts:
+      - {text: "Chinese teacher of Wu Yuxiang's style of tai chi, taught by Wu Yuxiang's nephew Li Yiyu.", sources: [wp-hao-weizhen]}
+      - {text: "Passed the art to his son and grandson, which is why the style is sometimes called Wu (Hao)-style.", sources: [wp-hao-weizhen]}
+      - {text: "One of his best-known students was Sun Lutang.", sources: [wp-hao-weizhen]}
+  - {id: "hao-yueru", name: "Hao Yueru", alsoKnownAs: ["郝月如"]}
+  - {id: "hao-zhaoru", name: "Hao Zhaoru"}
+  - {id: "harold-bellamy", name: "Harold Bellamy"}
+  - {id: "hawkins-cheung", name: "Hawkins Cheung"}
+  - {id: "he-fusheng", name: "He Fusheng"}
+  - {id: "he-shunding", name: "He Shunding"}
+  - {id: "he-yunheng", name: "He Yunheng"}
+  - {id: "he-zhaoyuan", name: "He Zhaoyuan", alsoKnownAs: ["和兆元"]}
+  - {id: "hector-ojeda", name: "Hector Ojeda"}
+  - {id: "heyang-shi", name: "Heyang Shi (master from Shandong)", alsoKnownAs: ["鹤(河)阳师"]}
+  - id: higaonna-kanryo
+    name: "Higaonna Kanryo"
+    born: 1853
+    died: 1915
+    yearsSource: "wp-higaonna-kanry"
+    facts:
+      - {text: "Ryukyuan martial artist who founded the style then known as Naha-te.", sources: [wp-higaonna-kanry]}
+      - {text: "Studied Fujian White Crane kung fu in Fuzhou, China, under Ryū Ryū Ko before returning to Okinawa.", sources: [wp-higaonna-kanry]}
+      - {text: "His student Chōjun Miyagi later founded Gōjū-ryū karate.", sources: [wp-higaonna-kanry]}
+  - {id: "ho-kam-ming", name: "Ho Kam-ming"}
+  - {id: "ho-lai", name: "Ho Lai", alsoKnownAs: ["何禮"]}
+  - {id: "hong-yixiang", name: "Hong Yixiang"}
+  - {id: "hou-lijie", name: "Hou Lijie", alsoKnownAs: ["侯立杰"]}
+  - {id: "hu-bo", name: "Hu Bo", alsoKnownAs: ["胡博"]}
+  - {id: "hu-xiuqun", name: "Hu Xiuqun"}
+  - {id: "hu-yaozhen", name: "Hu Yaozhen"}
+  - {id: "hu-yibing", name: "Hu Yibing"}
+  - {id: "hu-yuen-chou", name: "Hu Yuen-chou", alsoKnownAs: ["胡雲綽"]}
+  - {id: "hu-yumei", name: "Hu Yumei"}
+  - {id: "huang-bonian", name: "Huang Bonian"}
+  - {id: "huang-gin-yi", name: "Huang Gin Yi"}
+  - {id: "huang-hanxun", name: "Huang Hanxun", alsoKnownAs: ["黃漢勛", "Wong Honfan", "Wong Hon Fun", "Mantis King"]}
+  - {id: "huang-sihai", name: "Huang Sihai", alsoKnownAs: ["黄四海"]}
+  - {id: "hung-gun-biu", name: "Hung Gun-biu"}
+  - {id: "hung-hei-gun", name: "Hung Hei-gun", alsoKnownAs: ["洪熙官"]}
+  - {id: "hung-mei", name: "Hung Mei"}
+  - {id: "huo-diange", name: "Huo Diange", alsoKnownAs: ["霍殿閣"]}
+  - {id: "huo-mengkui", name: "Huo Mengkui", alsoKnownAs: ["霍梦魁"]}
+  - {id: "huo-peilin", name: "Huo Peilin"}
+  - id: huo-yuanjia
+    name: "Huo Yuanjia"
+    alsoKnownAs: ["霍元甲"]
+    born: 1868
+    died: 1910
+    yearsSource: "wp-huo-yuanjia"
+    facts:
+      - {text: "Chinese martial artist who practised Mizongyi, born in Jinghai County, Tianjin.", sources: [wp-huo-yuanjia]}
+      - {text: "Co-founder of the Chin Woo (Jingwu) Athletic Association, a martial arts school in Shanghai.", sources: [wp-huo-yuanjia]}
+      - {text: "Died in Shanghai in 1910.", sources: [wp-huo-yuanjia]}
+  - {id: "igor-zakashenski", name: "Igor Zakashenski"}
+  - {id: "ip-ching", name: "Ip Ching"}
+  - {id: "ip-chun", name: "Ip Chun", alsoKnownAs: ["葉準"]}
+  - id: ip-man
+    name: "Ip Man"
+    alsoKnownAs: ["葉問", "葉繼問 (birth name)"]
+    born: 1893
+    died: 1972
+    yearsSource: "wp-ip-man"
+    facts:
+      - {text: "Chinese Wing Chun teacher, born Ip Kai-man in Foshan, who was taught by Chan Wah-shun and later trained with Leung Bik in Hong Kong.", sources: [wp-ip-man]}
+      - {text: "Moved to Hong Kong and taught Wing Chun there from the early 1950s; in 1967 he and his students founded the Ving Tsun Athletic Association.", sources: [wp-ip-man]}
+      - {text: "His best-known student was Bruce Lee.", sources: [wp-ip-man]}
+  - {id: "ip-shui", name: "Ip Shui"}
+  - {id: "ip-tai-tak", name: "Ip Tai Tak"}
+  - {id: "jake-burroughs", name: "Jake Burroughs"}
+  - {id: "james-mcneil", name: "James McNeil"}
+  - {id: "jason-argos", name: "Jason Argos", alsoKnownAs: ["Kip Athan"]}
+  - {id: "jee-shim", name: "Jee Shim"}
+  - {id: "jee-sin", name: "Jee Sin", alsoKnownAs: ["至善"]}
+  - {id: "jeong-yim", name: "Jeong Yim", alsoKnownAs: ["張炎", "Cheung Hung-sing (張鴻勝)"]}
+  - id: ji-longfeng
+    name: "Ji Longfeng"
+    alsoKnownAs: ["Ji Jike"]
+    born: 1588
+    died: 1662
+    yearsSource: "wp-ji-jike"
+    facts:
+      - {text: "Martial artist from Yongji, Shanxi, also known as Ji Longfeng.", sources: [wp-ji-jike]}
+      - {text: "Widely considered the originator of Xingyiquan; he created Xinyiquan, its precursor.", sources: [wp-ji-jike]}
+      - {text: "Based the art's fundamentals on the spear techniques for which he was known.", sources: [wp-ji-jike]}
+  - {id: "jia-chunyuen", name: "Jia Chunyuen"}
+  - {id: "jia-haotian", name: "Jia Haotian", alsoKnownAs: ["贾浩天"]}
+  - {id: "jia-qishan", name: "Jia Qishan"}
+  - {id: "jiang-fa", name: "Jiang Fa", alsoKnownAs: ["蒋发", "蒋法"]}
+  - {id: "jiang-hualong", name: "Jiang Hualong", alsoKnownAs: ["姜化龍", "云生 (style name)"]}
+  - {id: "jiang-ming", name: "Jiang Ming", alsoKnownAs: ["江明"]}
+  - id: jiang-rongqiao
+    name: "Jiang Rongqiao"
+    born: 1891
+    died: 1974
+    yearsSource: "wp-jiang-rongqiao"
+    facts:
+      - {text: "Martial artist from Hebei who specialised in internal martial arts.", sources: [wp-jiang-rongqiao]}
+      - {text: "Developed his own Bagua system, known as Jiang Style Baguazhang.", sources: [wp-jiang-rongqiao]}
+      - {text: "From 1926 taught kung fu in Nanjing, where he helped create forms combining Bagua, Xingyi and tai chi.", sources: [wp-jiang-rongqiao]}
+  - {id: "jin-yunting", name: "Jin Yunting"}
+  - {id: "jingwu-association", name: "Jingwu (Chin Woo) Athletic Association", alsoKnownAs: ["精武體育會"], kind: "institution"}
+  - {id: "jiu-chow", name: "Jiu Chow"}
+  - {id: "jiu-wan", name: "Jiu Wan", alsoKnownAs: ["招允"]}
+  - {id: "jon-dyer", name: "Jon Dyer"}
+  - {id: "jon-page", name: "Jon Page"}
+  - {id: "jonathan-bluestein", name: "Jonathan Bluestein"}
+  - {id: "juk-faat-wan", name: "Juk Faat Wan", alsoKnownAs: ["竺法雲"]}
+  - {id: "kama-guluma", name: "Kama Guluma"}
+  - {id: "kanbun-uechi", name: "Kanbun Uechi"}
+  - {id: "ke-hing-ma", name: "Ke Hing-ma"}
+  - {id: "keith-r-kernspecht", name: "Keith R. Kernspecht"}
+  - id: kenichi-sawai
+    name: "Kenichi Sawai"
+    born: 1903
+    died: 1988
+    yearsSource: "wp-kenichi-sawai"
+    facts:
+      - {text: "Japanese martial artist and army colonel who founded Taiki Seisei Kenpo, usually called Taikiken.", sources: [wp-kenichi-sawai]}
+      - {text: "Met Yiquan founder Wang Xiangzhai in Beijing after moving to Manchuria in 1931; most of his training came from Wang's student Yao Zongxun.", sources: [wp-kenichi-sawai]}
+      - {text: "Returned to Japan in 1947 and taught at Meiji Shrine.", sources: [wp-kenichi-sawai]}
+  - {id: "kenneth-fish", name: "Kenneth Fish"}
+  - {id: "kot-siu-wong", name: "Kot Siu Wong", alsoKnownAs: ["葛肇煌"]}
+  - id: kuo-lien-ying
+    name: "Kuo Lien Ying"
+    born: 1895
+    died: 1984
+    yearsSource: "wp-kuo-lien-ying"
+    facts:
+      - {text: "Martial artist born in Inner Mongolia who brought Guang Ping Yang tai chi to the United States.", sources: [wp-kuo-lien-ying]}
+      - {text: "At 23 became an inner-door disciple of Wang Jiao-yu, a student of Yang Banhou; later studied xingyiquan and baguazhang.", sources: [wp-kuo-lien-ying]}
+      - {text: "Moved to Taiwan and in 1965 settled in San Francisco's Chinatown, where he founded a school; died in 1984.", sources: [wp-kuo-lien-ying]}
+  - {id: "lai", name: "Lai (the leper)", alsoKnownAs: ["癞"]}
+  - {id: "lai-chin", name: "Lai Chin", alsoKnownAs: ["Liquan Seng"]}
+  - {id: "lam-chan-gwong", name: "Lam Chan-gwong", alsoKnownAs: ["林燦光"]}
+  - {id: "lam-cho", name: "Lam Cho", alsoKnownAs: ["林祖"]}
+  - {id: "lam-chun-fai", name: "Lam Chun-fai", alsoKnownAs: ["林鎮輝"]}
+  - {id: "lam-fuk-sing", name: "Lam Fuk-sing", alsoKnownAs: ["林福成"]}
+  - {id: "lam-hao-hing", name: "Lam Hao-hing"}
+  - {id: "lam-hap", name: "Lam Hap", alsoKnownAs: ["林合", "Lam Ah Hap"]}
+  - {id: "lam-qing-yun", name: "Lam Qing-yun"}
+  - id: lam-sai-wing
+    name: "Lam Sai-wing"
+    alsoKnownAs: ["林世榮"]
+    born: 1860
+    died: 1943
+    yearsSource: "wp-lam-sai-wing"
+    facts:
+      - {text: "Hung Gar martial artist from Nanhai, Guangdong, who learned from his family and from other masters including Wong Fei-hung.", sources: [wp-lam-sai-wing]}
+      - {text: "Founded the Wu Ben Tang school in Guangzhou.", sources: [wp-lam-sai-wing]}
+      - {text: "Served as a hand-to-hand combat instructor from 1917 to 1923 and moved to Hong Kong in 1928, where he taught.", sources: [wp-lam-sai-wing]}
+  - {id: "lam-sek", name: "Lam Sek", alsoKnownAs: ["林石", "Lam Shek"]}
+  - {id: "lam-wun-gwong", name: "Lam Wun-gwong", alsoKnownAs: ["林煥光", "Lam Woon Kwong"]}
+  - id: lam-yiu-gwai
+    name: "Lam Yiu-gwai"
+    alsoKnownAs: ["林耀桂"]
+    facts:
+      - {text: "Martial artist born in Huizhou, Guangdong, credited with spreading Southern Dragon (Lung Ying) kung fu.", sources: [wp-lam-yiu-gwai]}
+      - {text: "Friend and later relative by marriage of Bak Mei master Jeung Lai-chuen; both taught combat at the Whampoa Military Academy.", sources: [wp-lam-yiu-gwai]}
+      - {text: "Opened Dragon style schools in Guangzhou in the 1920s and later moved to Hong Kong, where he died in 1966.", sources: [wp-lam-yiu-gwai]}
+  - {id: "lam-yun", name: "Lam Yun"}
+  - {id: "lama-tenzin", name: "Lama Tenzin", alsoKnownAs: ["Dan Zhen Dat Ga"]}
+  - {id: "lao-dat-sang", name: "Lao Dat-sang", alsoKnownAs: ["Pao Fa Lien"]}
+  - {id: "lau-cham", name: "Lau Cham"}
+  - {id: "lau-hong", name: "Lau Hong", alsoKnownAs: ["劉康"]}
+  - id: lau-kar-leung
+    name: "Lau Kar-leung"
+    born: 1934
+    died: 2013
+    yearsSource: "wp-lau-kar-leung"
+    facts:
+      - {text: "Hong Kong martial artist, filmmaker, fight choreographer and actor, born in Guangzhou; also credited as Liu Chia-liang.", sources: [wp-lau-kar-leung]}
+      - {text: "Belonged to a Hung Ga lineage traced to Wong Fei-hung.", sources: [wp-lau-kar-leung]}
+      - {text: "Best known for his 1970s and 1980s films for Shaw Brothers Studio, many starring Gordon Liu.", sources: [wp-lau-kar-leung]}
+  - {id: "lau-soei", name: "Lau Soei"}
+  - {id: "lee-fat", name: "Lee Fat"}
+  - {id: "lee-sai-keung", name: "Lee Sai Keung", alsoKnownAs: ["李世強"]}
+  - {id: "lee-siem-see", name: "Lee Siem See", alsoKnownAs: ["Li Chanshi", "Li Guanqing"]}
+  - {id: "lee-wingwah", name: "Lee Wingwah"}
+  - {id: "lee-ying-arng", name: "Lee Ying Arng"}
+  - {id: "lei-mung", name: "Lei Mung", alsoKnownAs: ["李矇"]}
+  - {id: "leung-bik", name: "Leung Bik", alsoKnownAs: ["梁璧和"]}
+  - {id: "leung-bok-chao", name: "Leung Bok-chao", alsoKnownAs: ["梁博儔"]}
+  - {id: "leung-foon", name: "Leung Foon", alsoKnownAs: ["梁寬"]}
+  - id: leung-jan
+    name: "Leung Jan"
+    alsoKnownAs: ["梁贊", "Leung Tak-wing (梁德榮, birth name)"]
+    facts:
+      - {text: "Wing Chun practitioner from Heshan, Guangdong, born Leung Tak-wing.", sources: [wp-leung-jan]}
+      - {text: "Among the earliest Wing Chun practitioners with a well-documented history.", sources: [wp-leung-jan]}
+      - {text: "Known in Foshan as Mr. Jan of Foshan.", sources: [wp-leung-jan]}
+  - {id: "leung-lan-kwai", name: "Leung Lan-kwai", alsoKnownAs: ["梁蘭桂"]}
+  - {id: "leung-sheung", name: "Leung Sheung", alsoKnownAs: ["梁相"]}
+  - {id: "leung-siu-hoi", name: "Leung Siu Hoi", alsoKnownAs: ["Sai Kwan (西關) Leung Siu Hoi"]}
+  - {id: "leung-ting", name: "Leung Ting"}
+  - {id: "leung-yee-tai", name: "Leung Yee-tai", alsoKnownAs: ["梁二娣"]}
+  - {id: "li-baikui", name: "Li Baikui"}
+  - {id: "li-bao", name: "Li Bao", alsoKnownAs: ["Li Zhenshan"]}
+  - {id: "li-bingxiao", name: "Li Bingxiao", alsoKnownAs: ["李秉霄", "李二鉤", "Two Hooks Li"]}
+  - {id: "li-bintang", name: "Li Bintang"}
+  - {id: "li-chenwu", name: "Li Chenwu"}
+  - {id: "li-cunyi", name: "Li Cunyi"}
+  - {id: "li-dengshan", name: "Li Dengshan"}
+  - {id: "li-etang", name: "Li Etang"}
+  - {id: "li-family", name: "Li Family", kind: "institution"}
+  - {id: "li-fuzhen", name: "Li Fuzhen"}
+  - {id: "li-guichang", name: "Li Guichang"}
+  - {id: "li-guicheng", name: "Li Guicheng"}
+  - {id: "li-guohong", name: "Li Guohong", alsoKnownAs: ["李国红"]}
+  - {id: "li-guoliang", name: "Li Guoliang"}
+  - {id: "li-haisen", name: "Li Haisen"}
+  - {id: "li-huoran", name: "Li Huoran", alsoKnownAs: ["李豁然"]}
+  - {id: "li-jing", name: "Li Jing"}
+  - {id: "li-jinsheng", name: "Li Jinsheng"}
+  - {id: "li-jiushi", name: "Li Jiushi", alsoKnownAs: ["李九史"]}
+  - {id: "li-kuiyuan", name: "Li Kuiyuan"}
+  - id: li-luoneng
+    name: "Li Luoneng"
+    alsoKnownAs: ["Li Nengran"]
+    born: 1807
+    died: 1888
+    yearsSource: "wp-li-luoneng"
+    facts:
+      - {text: "Martial artist from Shen County, Hebei, who learned Xinyi in Shanxi from Dai Wenxiong, training with him for about ten years.", sources: [wp-li-luoneng]}
+      - {text: "Modified the style he learned and renamed the art from Xinyi to Xingyi.", sources: [wp-li-luoneng]}
+      - {text: "His student Guo Yunshen taught Wang Xiangzhai.", sources: [wp-li-luoneng]}
+  - {id: "li-qixuan", name: "Li Qixuan", alsoKnownAs: ["李啟軒"]}
+  - {id: "li-sanjian", name: "Li Sanjian", alsoKnownAs: ["李三剑", "Li Zhijian"]}
+  - {id: "li-sao", name: "Li Sao"}
+  - {id: "li-shiming", name: "Li Shiming"}
+  - {id: "li-shiquan", name: "Li Shiquan"}
+  - id: li-shuwen
+    name: "Li Shuwen"
+    alsoKnownAs: ["李書文", "神槍李"]
+    facts:
+      - {text: "Master of Bajiquan, known by the nickname \"God Spear Li\".", sources: [wp-li-shuwen]}
+      - {text: "Trained under Huang Sihai and Zhang Jingxing.", sources: [wp-li-shuwen]}
+      - {text: "His students included Huo Diange, Zhang Xiangwu, Liu Yunqiao and Li Etang.", sources: [wp-li-shuwen]}
+  - {id: "li-sun", name: "Li Sun", alsoKnownAs: ["李隼"]}
+  - {id: "li-taihe", name: "Li Taihe"}
+  - {id: "li-tailiang", name: "Li Tailiang"}
+  - {id: "li-tianji", name: "Li Tianji"}
+  - {id: "li-wenbiao", name: "Li Wenbiao", alsoKnownAs: ["李文彪"]}
+  - {id: "li-wenbin", name: "Li Wenbin"}
+  - {id: "li-xuzhou", name: "Li Xuzhou"}
+  - {id: "li-yau-san", name: "Li Yau-san", alsoKnownAs: ["李友山"]}
+  - {id: "li-yaxuan", name: "Li Yaxuan", alsoKnownAs: ["李雅轩"]}
+  - {id: "li-yiyu", name: "Li Yiyu", alsoKnownAs: ["李亦畬"]}
+  - {id: "li-yongguang", name: "Li Yongguang", alsoKnownAs: ["李永光"]}
+  - {id: "li-yulin", name: "Li Yulin"}
+  - {id: "li-zhanzhi", name: "Li Zhanzhi", alsoKnownAs: ["李占志"]}
+  - {id: "li-zheng", name: "Li Zheng"}
+  - {id: "li-zhengbeng", name: "Li Zhengbeng"}
+  - {id: "li-ziming", name: "Li Ziming", alsoKnownAs: ["Li Zhiming"]}
+  - {id: "li-zunsi", name: "Li Zunsi"}
+  - {id: "liang-jingchuan", name: "Liang Jingchuan"}
+  - {id: "liang-kequan", name: "Liang Kequan"}
+  - {id: "liang-shuang", name: "Liang Shuang", alsoKnownAs: ["梁爽"]}
+  - {id: "liang-xuexiang", name: "Liang Xuexiang", alsoKnownAs: ["梁學香"]}
+  - id: liang-zhenpu
+    name: "Liang Zhenpu"
+    alsoKnownAs: ["梁振蒲"]
+    born: 1863
+    died: 1932
+    yearsSource: "wp-liang-zhenpu"
+    facts:
+      - {text: "Chinese martial artist and founder of Liang Style Baguazhang, born in Ji County, Hebei.", sources: [wp-liang-zhenpu]}
+      - {text: "Became a direct disciple of Dong Haichuan in 1877 and also learned from Cheng Tinghua, Yin Fu, Shi Jidong and Liu Fengchun.", sources: [wp-liang-zhenpu]}
+      - {text: "He is the only student of Dong Haichuan buried beside Dong's tomb; Li Ziming was one of his students.", sources: [wp-liang-zhenpu]}
+  - {id: "lin-deshun", name: "Lin Deshun", alsoKnownAs: ["林德順"]}
+  - {id: "lin-huijun", name: "Lin Huijun", alsoKnownAs: ["林惠军"]}
+  - {id: "lin-jingshan", name: "Lin Jingshan"}
+  - {id: "lin-jiuru", name: "Lin Jiuru", alsoKnownAs: ["林九如"]}
+  - {id: "lin-shichun", name: "Lin Shichun"}
+  - {id: "lin-shixian", name: "Lin Shixian", alsoKnownAs: ["林世咸", "林世威 (zh.wikipedia)"]}
+  - {id: "lin-shui-gang", name: "Lin Shui Gang", alsoKnownAs: ["林水港", "Liem Tjoei Kang"]}
+  - {id: "ling-wan-kai", name: "Ling Wan-kai"}
+  - {id: "liu-baozhen", name: "Liu Baozhen", alsoKnownAs: ["劉寶珍"]}
+  - {id: "liu-chengyou", name: "Liu Chengyou", alsoKnownAs: ["劉成有"]}
+  - {id: "liu-dekuan", name: "Liu Dekuan", alsoKnownAs: ["劉德寬"]}
+  - {id: "liu-dekuan-eagle-claw", name: "Liu Dekuan"}
+  - {id: "liu-dianchen", name: "Liu Dianchen"}
+  - {id: "liu-fengchun", name: "Liu Fengchun"}
+  - {id: "liu-gu", name: "Liu Gu", alsoKnownAs: ["劉故"]}
+  - {id: "liu-huapu", name: "Liu Huapu"}
+  - {id: "liu-hungchieh", name: "Liu Hungchieh"}
+  - {id: "liu-jian", name: "Liu Jian"}
+  - {id: "liu-jingnru", name: "Liu Jingnru", alsoKnownAs: ["Liu Jingru"]}
+  - {id: "liu-lianxing", name: "Liu Lianxing", alsoKnownAs: ["刘连兴"]}
+  - {id: "liu-qilan", name: "Liu Qilan", alsoKnownAs: ["刘奇兰"]}
+  - {id: "liu-qiwen", name: "Liu Qiwen"}
+  - {id: "liu-shijun", name: "Liu Shijun", alsoKnownAs: ["劉士俊"]}
+  - {id: "liu-shuchun", name: "Liu Shuchun"}
+  - {id: "liu-wanyi", name: "Liu Wanyi"}
+  - {id: "liu-wenhua", name: "Liu Wenhua"}
+  - {id: "liu-xiaoling", name: "Liu Xiaoling"}
+  - {id: "liu-ximao", name: "Liu Ximao"}
+  - {id: "liu-yinshan", name: "Liu Yinshan", alsoKnownAs: ["劉銀山"]}
+  - {id: "liu-yunji", name: "Liu Yunji"}
+  - id: liu-yunqiao
+    name: "Liu Yunqiao"
+    alsoKnownAs: ["劉雲樵"]
+    born: 1909
+    died: 1992
+    yearsSource: "wp-liu-yunqiao"
+    facts:
+      - {text: "Chinese army colonel and martial artist from Cangzhou, Hebei, best known for Bajiquan.", sources: [wp-liu-yunqiao]}
+      - {text: "A closed-door disciple of Li Shuwen.", sources: [wp-liu-yunqiao]}
+      - {text: "Moved to Taiwan in 1949, founded the Wutan Martial Arts Promotion Center, and died in Taipei in 1992.", sources: [wp-liu-yunqiao]}
+  - {id: "liu-yushun", name: "Liu Yushun"}
+  - {id: "liu-zhangyi", name: "Liu Zhangyi", alsoKnownAs: ["劉長益"]}
+  - {id: "liu-zhenlan", name: "Liu Zhenlan", alsoKnownAs: ["刘贞兰"]}
+  - {id: "lo-man-kam", name: "Lo Man-kam"}
+  - {id: "lok-yiu", name: "Lok Yiu", alsoKnownAs: ["駱耀"]}
+  - {id: "lu-jinliang", name: "Lu Jinliang"}
+  - {id: "lu-qingkui", name: "Lu Qingkui"}
+  - {id: "lu-ruifa", name: "Lu Ruifa"}
+  - {id: "lu-shengli", name: "Lu Shengli"}
+  - {id: "lu-songgao", name: "Lu Songgao"}
+  - {id: "lu-wanding", name: "Lu Wanding", alsoKnownAs: ["盧萬定", "Lo Ban Teng"]}
+  - {id: "lu-yunqing", name: "Lu Yunqing"}
+  - {id: "lu-zhongren", name: "Lu Zhongren"}
+  - {id: "lui-charn", name: "Lui Charn", alsoKnownAs: ["雷粲"]}
+  - {id: "luk-ah-choi", name: "Luk Ah-choi", alsoKnownAs: ["陸阿采"]}
+  - {id: "lum-sang", name: "Lum Sang", alsoKnownAs: ["Lin Sheng", "Li Ronghui"]}
+  - {id: "luo-dacheng", name: "Luo Dacheng"}
+  - {id: "luo-dexiu", name: "Luo Dexiu"}
+  - {id: "luo-guangyu", name: "Luo Guangyu", alsoKnownAs: ["羅光玉"]}
+  - {id: "luo-jinhua", name: "Luo Jinhua"}
+  - {id: "luo-xingwu", name: "Luo Xingwu"}
+  - {id: "ma-chai", name: "Ma Chai"}
+  - {id: "ma-chengxin", name: "Ma Chengxin"}
+  - {id: "ma-gui", name: "Ma Gui", alsoKnownAs: ["馬貴"]}
+  - {id: "ma-jinbiao", name: "Ma Jinbiao", alsoKnownAs: ["马金镖"]}
+  - {id: "ma-mengle", name: "Ma Mengle"}
+  - {id: "ma-qinglong", name: "Ma Qinglong", alsoKnownAs: ["馬青龍", "Ma Qing Long", "Master Ma"]}
+  - {id: "ma-sanyuan", name: "Ma Sanyuan"}
+  - {id: "ma-weiqi", name: "Ma Weiqi", alsoKnownAs: ["馬維棋"]}
+  - {id: "ma-xiaohe", name: "Ma Xiaohe"}
+  - {id: "ma-xing", name: "Ma Xing"}
+  - {id: "ma-xueli", name: "Ma Xueli"}
+  - {id: "ma-yingtu", name: "Ma Yingtu", alsoKnownAs: ["馬英圖", "Ma Yintu"]}
+  - {id: "mai-jinkui", name: "Mai Jinkui"}
+  - {id: "mai-xueli", name: "Mai Xueli"}
+  - {id: "mai-zhuangtu", name: "Mai Zhuangtu"}
+  - {id: "mao-mingchun", name: "Mao Mingchun"}
+  - {id: "mao-yim", name: "Mao Yim", alsoKnownAs: ["繆炎"]}
+  - {id: "mark-kimzey", name: "Mark Kimzey"}
+  - {id: "mark-li", name: "Mark Li"}
+  - {id: "martin-laplatney", name: "Martin Laplatney"}
+  - {id: "me-meihu", name: "Me Meihu"}
+  - {id: "meng-yan", name: "Meng Yan", alsoKnownAs: ["孟岩"]}
+  - {id: "michael-warren", name: "Michael Warren"}
+  - {id: "mike-patterson", name: "Mike Patterson"}
+  - {id: "miroslav-bakos", name: "Miroslav Bakos"}
+  - {id: "miyagi-chojun", name: "Miyagi Chojun"}
+  - {id: "moy-yat", name: "Moy Yat"}
+  - {id: "mu-xiuyi", name: "Mu Xiuyi"}
+  - {id: "na-kai", name: "Na Kai", alsoKnownAs: ["那凯"]}
+  - {id: "neil-ripsky", name: "Neil Ripski", alsoKnownAs: ["Neil Ripsky"]}
+  - {id: "ng-chung-so", name: "Ng Chung-so", alsoKnownAs: ["吳仲素"]}
+  - {id: "ng-jiu", name: "Ng Jiu", alsoKnownAs: ["吳耀"]}
+  - {id: "ng-mui", name: "Ng Mui", alsoKnownAs: ["五枚"]}
+  - {id: "nik-ogura", name: "Nik Ogura"}
+  - {id: "nir-malhi", name: "Nir Malhi"}
+  - {id: "nitzan-oren", name: "Nitzan Oren"}
+  - {id: "niu-chunming", name: "Niu Chunming"}
+  - {id: "noam-klement", name: "Noam Klement"}
+  - {id: "painted-face-kam", name: "Painted-Face Kam"}
+  - {id: "pan-duijin", name: "Pan Duijin", alsoKnownAs: ["潘堆金"]}
+  - {id: "pan-jing", name: "Pan Jing", alsoKnownAs: ["潘静"]}
+  - {id: "pan-nam", name: "Pan Nam", alsoKnownAs: ["彭南"]}
+  - {id: "pan-xian", name: "Pan Xian", alsoKnownAs: ["潘賢"]}
+  - {id: "pan-yuba", name: "Pan Yuba", alsoKnownAs: ["潘嶼八"]}
+  - {id: "pei-wujun", name: "Pei Wujun"}
+  - {id: "pei-xirong", name: "Pei Xirong"}
+  - {id: "peng-tingjun", name: "Peng Tingjun"}
+  - {id: "peng-zhiqi", name: "Peng Zhiqi"}
+  - {id: "per-nyfelt", name: "Per Nyfelt"}
+  - {id: "pi", name: "Pi", alsoKnownAs: ["癖"]}
+  - {id: "pucong", name: "Pucong"}
+  - {id: "qi-taichang", name: "Qi Taichang"}
+  - {id: "qi-xin", name: "Qi Xin"}
+  - {id: "qian-yusheng", name: "Qian Yusheng"}
+  - {id: "qian-zhahong", name: "Qian Zhahong", alsoKnownAs: ["Qian Zhaohong"]}
+  - {id: "qu-chengbin", name: "Qu Chengbin", alsoKnownAs: ["曲成彬"]}
+  - {id: "quan-kaiting", name: "Quan Kaiting", alsoKnownAs: ["全凱亭"]}
+  - {id: "quanzhen-longmen", name: "Quanzhen Longmen (Dragon Gate) Daoist school", kind: "institution"}
+  - {id: "ray-howard", name: "Ray Howard"}
+  - {id: "ren-cai", name: "Ren Cai", alsoKnownAs: ["任才"]}
+  - {id: "richard-clear", name: "Richard Clear"}
+  - {id: "robert-coons", name: "Robert Coons"}
+  - {id: "robert-smith", name: "Robert Smith"}
+  - {id: "sai-hehong", name: "Sai Hehong"}
+  - {id: "sam-f-s-chin", name: "Sam F.S. Chin"}
+  - {id: "sapir-tal", name: "Sapir Tal"}
+  - {id: "sha-guozheng", name: "Sha Guozheng"}
+  - {id: "sha-junjie", name: "Sha Junjie"}
+  - {id: "sha-zhengtao", name: "Sha Zhengtao"}
+  - {id: "shang-changsuo", name: "Shang Changsuo"}
+  - {id: "shang-xueli", name: "Shang Xueli"}
+  - id: shang-yunxiang
+    name: "Shang Yunxiang"
+    alsoKnownAs: ["尚云祥"]
+    facts:
+      - {text: "Xingyiquan master, also known as Shang Jiting, active in the late Qing and early Republic of China.", sources: [wp-shang-yunxiang]}
+      - {text: "Born in Leling, Shandong Province.", sources: [wp-shang-yunxiang]}
+  - {id: "shaolin-monastery", name: "Songshan Shaolin Monastery", alsoKnownAs: ["少林寺"], kind: "institution"}
+  - {id: "shen-yangde", name: "Shen Yangde", alsoKnownAs: ["沈扬徳", "Sim Yang Tek"]}
+  - {id: "shi-chenxu", name: "Shi Chenxu"}
+  - {id: "shi-dechan", name: "Shi Dechan", alsoKnownAs: ["释德禅"]}
+  - {id: "shi-dejian", name: "Shi Dejian", alsoKnownAs: ["Master Dejian"]}
+  - {id: "shi-deyang", name: "Shi Deyang", alsoKnownAs: ["释德扬"]}
+  - {id: "shi-hongsheng", name: "Shi Hongsheng"}
+  - {id: "shi-jidong", name: "Shi Jidong", alsoKnownAs: ["史計棟"]}
+  - {id: "shi-suxi", name: "Shi Suxi", alsoKnownAs: ["释素喜", "Geng Jinzhu 耿金柱"]}
+  - {id: "shi-xiaowu", name: "Shi Xiaowu"}
+  - {id: "shi-xingzheng", name: "Shi Xingzheng", alsoKnownAs: ["释行正", "释正行 (as S18 writes it)"]}
+  - {id: "shi-yinle", name: "Shi Yinle", alsoKnownAs: ["释印乐"]}
+  - {id: "shi-yongxin", name: "Shi Yongxin", alsoKnownAs: ["释永信"]}
+  - {id: "shi-zhixiong", name: "Shi Zhixiong", alsoKnownAs: ["施志雄"]}
+  - {id: "si-yuangong", name: "Si Yuangong"}
+  - {id: "som-dot", name: "Som Dot", alsoKnownAs: ["San Da", "Da Bo"]}
+  - {id: "song-changrong", name: "Song Changrong", alsoKnownAs: ["宋長榮"]}
+  - {id: "song-guanghua", name: "Song Guanghua"}
+  - {id: "song-guobin", name: "Song Guobin"}
+  - {id: "song-huchen", name: "Song Huchen"}
+  - {id: "song-shirong", name: "Song Shirong"}
+  - {id: "song-tielin", name: "Song Tielin"}
+  - {id: "song-zhiyong", name: "Song Zhiyong"}
+  - {id: "song-zide", name: "Song Zide", alsoKnownAs: ["宋子德"]}
+  - {id: "song-ziyong", name: "Song Ziyong"}
+  - {id: "steve-cotter", name: "Steve Cotter"}
+  - {id: "strider-clark", name: "Strider Clark"}
+  - {id: "su-can", name: "Su Can", alsoKnownAs: ["蘇燦", "So Chan", "Beggar So", "蘇乞兒"]}
+  - {id: "su-dongchen", name: "Su Dongchen"}
+  - {id: "su-mengchun", name: "Su Mengchun"}
+  - {id: "sudan-jeffers", name: "Sudan Jeffers"}
+  - {id: "sum-nung", name: "Sum Nung", alsoKnownAs: ["岑能"]}
+  - {id: "sun-cunzhou", name: "Sun Cunzhou", alsoKnownAs: ["孙存周"]}
+  - {id: "sun-haibao", name: "Sun Haibao", alsoKnownAs: ["孙海宝"]}
+  - {id: "sun-he", name: "Sun He"}
+  - {id: "sun-jianyun", name: "Sun Jianyun", alsoKnownAs: ["孙剑云"]}
+  - id: sun-lutang
+    name: "Sun Lutang"
+    alsoKnownAs: ["孙禄堂"]
+    born: 1860
+    died: 1933
+    yearsSource: "wp-sun-lutang"
+    facts:
+      - {text: "Chinese neijia martial arts master and founder of the syncretic Sun-style tai chi.", sources: [wp-sun-lutang]}
+      - {text: "Born in Hebei as Sun Fuquan; his baguazhang teacher Cheng Tinghua gave him the name Sun Lutang.", sources: [wp-sun-lutang]}
+      - {text: "Skilled in xingyiquan and baguazhang before learning Wu (Hao)-style tai chi from Hao Weizhen.", sources: [wp-sun-lutang]}
+  - {id: "sun-ximin", name: "Sun Ximin", alsoKnownAs: ["孙希民"]}
+  - {id: "sun-yongtian", name: "Sun Yongtian"}
+  - {id: "sun-yuanchang", name: "Sun Yuanchang"}
+  - {id: "sun-zhendai", name: "Sun Zhendai"}
+  - {id: "tadzio-golgewicht", name: "Tadzio Golgewicht"}
+  - {id: "tam-sam", name: "Tam Sam", alsoKnownAs: ["譚三"]}
+  - {id: "tan-ka-hong", name: "Tan Ka Hong", alsoKnownAs: ["Hong Ho (pen name)"]}
+  - {id: "tan-kiong-beng", name: "Tan Kiong Beng", alsoKnownAs: ["陈京铭"]}
+  - {id: "the-shaolin-temple", name: "The Shaolin Temple", kind: "institution"}
+  - {id: "thomas-snowden", name: "Thomas Snowden"}
+  - {id: "tian-ye", name: "Tian Ye", alsoKnownAs: ["田野"]}
+  - {id: "tian-zhonglan", name: "Tian Zhonglan"}
+  - {id: "tim-cartmell", name: "Tim Cartmell"}
+  - {id: "tit-kiu-saam", name: "Tit Kiu Saam", alsoKnownAs: ["鐵橋三", "Leung Kwan (梁坤)"]}
+  - {id: "tom-bisio", name: "Tom Bisio"}
+  - {id: "tong-xudong", name: "Tong Xudong"}
+  - {id: "tony-franklin", name: "Tony Franklin"}
+  - {id: "troy-schott", name: "Troy Schott"}
+  - {id: "tsang-gan", name: "Tsang Gan"}
+  - {id: "tse-brothers", name: "Tse brothers"}
+  - {id: "tsui-yiu-cheung", name: "Tsui Yiu-cheung"}
+  - {id: "tyrone-jackson", name: "Tyrone Jackson"}
+  - {id: "unnamed-daoist", name: "A Taoist (unnamed, per the 1883 stele)"}
+  - {id: "unnamed-old-monk", name: "An old monk (unnamed, per Yin Yuzhang 1932)"}
+  - {id: "victor-kan", name: "Victor Kan"}
+  - {id: "vince-black", name: "Vince Black"}
+  - {id: "vince-brown", name: "Vince Brown"}
+  - {id: "wai-lunchoi", name: "Wai Lunchoi"}
+  - {id: "wang-fulai", name: "Wang Fulai"}
+  - {id: "wang-fuyuan", name: "Wang Fuyuan"}
+  - {id: "wang-guoan", name: "Wang Guoan"}
+  - {id: "wang-hong", name: "Wang Hong"}
+  - {id: "wang-jiwu", name: "Wang Jiwu"}
+  - {id: "wang-lang", name: "Wang Lang", alsoKnownAs: ["王朗"]}
+  - {id: "wang-lianhe", name: "Wang Lianhe"}
+  - {id: "wang-lianyi", name: "Wang Lianyi"}
+  - {id: "wang-maozhai", name: "Wang Maozhai"}
+  - {id: "wang-peisheng", name: "Wang Peisheng"}
+  - {id: "wang-shibo", name: "Wang Shibo", alsoKnownAs: ["王实博"]}
+  - id: wang-shujin
+    name: "Wang Shujin"
+    born: 1904
+    died: 1981
+    yearsSource: "wp-wang-shujin"
+    facts:
+      - {text: "Chinese martial artist, also known as Wang Heng Sun, who practised baguazhang, taijiquan and xingyiquan.", sources: [wp-wang-shujin]}
+      - {text: "Promoted these arts outside China and was the first to teach them in Taiwan and Japan.", sources: [wp-wang-shujin]}
+      - {text: "Was also a spiritual leader in the Yiguandao sect.", sources: [wp-wang-shujin]}
+  - {id: "wang-wei", name: "Wang Wei", alsoKnownAs: ["王伟"]}
+  - id: wang-xiangzhai
+    name: "Wang Xiangzhai"
+    born: 1885
+    died: 1963
+    yearsSource: "wp-wang-xiangzhai"
+    facts:
+      - {text: "Chinese xingyiquan master who founded Yiquan, later renamed Dachengquan in the 1940s.", sources: [wp-wang-xiangzhai]}
+      - {text: "Born in Hebei; as a sickly child he was sent to the xingyiquan master Guo Yunshen to improve his health.", sources: [wp-wang-xiangzhai]}
+      - {text: "Late in life researched the healing uses of zhanzhuang (standing meditation) and worked with hospitals; he died in Tianjin in 1963.", sources: [wp-wang-xiangzhai]}
+  - {id: "wang-yinghai", name: "Wang Yinghai"}
+  - {id: "wang-yunsheng", name: "Wang Yunsheng", alsoKnownAs: ["Wang Rongsheng"]}
+  - {id: "wang-yunzhang", name: "Wang Yunzhang"}
+  - {id: "wang-yushan", name: "Wang Yushan"}
+  - {id: "wang-zhuanyi", name: "Wang Zhuanyi"}
+  - {id: "wang-zongyue", name: "Wang Zongyue", alsoKnownAs: ["王宗岳"]}
+  - {id: "wei-jixiang", name: "Wei Jixiang"}
+  - {id: "wei-meiru", name: "Wei Meiru"}
+  - {id: "wei-san", name: "Wei San", alsoKnownAs: ["De Lin"]}
+  - {id: "wei-xiaotang", name: "Wei Xiaotang", alsoKnownAs: ["衛笑堂"]}
+  - {id: "wei-yinnan", name: "Wei Yinnan", alsoKnownAs: ["魏隐南"]}
+  - {id: "wen-linjun", name: "Wen Linjun"}
+  - {id: "weng-chaoyan", name: "Weng Chaoyan", alsoKnownAs: ["翁朝言"]}
+  - {id: "weng-jinzhu", name: "Weng Jinzhu", alsoKnownAs: ["翁金主"]}
+  - {id: "william-cheung", name: "William Cheung"}
+  - {id: "wong-cheung", name: "Wong Cheung", alsoKnownAs: ["黃祥"]}
+  - id: wong-fei-hung
+    name: "Wong Fei-hung"
+    alsoKnownAs: ["黃飛鴻", "黃錫祥 (birth name)"]
+    born: 1847
+    died: 1925
+    yearsSource: "wp-wong-fei-hung"
+    facts:
+      - {text: "19th-century Chinese martial artist and physician, born Wong Sek-cheung, who practised in Guangzhou; considered an expert in Hung Ga kung fu.", sources: [wp-wong-fei-hung]}
+      - {text: "Practised and taught acupuncture, Dit Da and other traditional Chinese medicine at his family's Po Chi Lam clinic.", sources: [wp-wong-fei-hung]}
+      - {text: "Two museums in his birthplace of Foshan honour him; he has been the subject of many films and TV series.", sources: [wp-wong-fei-hung]}
+  - {id: "wong-fook-go", name: "Wong Fook Go"}
+  - {id: "wong-kam-hung", name: "Wong Kam Hung"}
+  - id: wong-kei-ying
+    name: "Wong Kei-ying"
+    alsoKnownAs: ["黃麒英"]
+    facts:
+      - {text: "Cantonese Hung Gar martial artist and physician from Guangdong.", sources: [wp-wong-kei-ying]}
+      - {text: "One of the Ten Tigers of Canton, known for the Tiger Crane Paired Form Fist.", sources: [wp-wong-kei-ying]}
+      - {text: "Father of Wong Fei-hung, who inherited his martial arts and medical skills.", sources: [wp-wong-kei-ying]}
+  - {id: "wong-lei-giu", name: "Wong Lei-giu"}
+  - {id: "wong-shun-leung", name: "Wong Shun-leung"}
+  - {id: "wong-tai", name: "Wong Tai", alsoKnownAs: ["黃泰"]}
+  - {id: "wong-wah-bo", name: "Wong Wah-bo", alsoKnownAs: ["黃華寶"]}
+  - {id: "wong-wah-sam", name: "Wong Wah-sam", alsoKnownAs: ["王華三"]}
+  - {id: "wu-ahn-ming", name: "Wu Ahn Ming"}
+  - {id: "wu-bingwen", name: "Wu Bingwen"}
+  - {id: "wu-gongyi", name: "Wu Gongyi"}
+  - {id: "wu-gongzao", name: "Wu Gongzao"}
+  - {id: "wu-hua-tai", name: "Wu Hua-tai"}
+  - id: wu-jianquan
+    name: "Wu Jianquan"
+    alsoKnownAs: ["吴鉴泉"]
+    facts:
+      - {text: "Chinese teacher and founder of Wu-style tai chi, taught by his father Wu Quanyou.", sources: [wp-wu-jianquan]}
+      - {text: "From 1914 taught at the Beijing Physical Culture Research Institute, the first school to offer tai chi to the general public.", sources: [wp-wu-jianquan]}
+      - {text: "Moved to Shanghai in 1928 and founded the Jianquan Taijiquan Association in 1935.", sources: [wp-wu-jianquan]}
+  - {id: "wu-kam-sing", name: "Wu Kam-sing"}
+  - {id: "wu-lianfu", name: "Wu Lianfu"}
+  - {id: "wu-mengxia", name: "Wu Mengxia"}
+  - id: wu-quanyou
+    name: "Wu Quanyou"
+    alsoKnownAs: ["吳全佑"]
+    born: 1834
+    died: 1902
+    yearsSource: "wp-wu-quanyou"
+    facts:
+      - {text: "Chinese tai chi teacher of Manchu descent; his son Wu Jianquan is credited with founding Wu-style tai chi.", sources: [wp-wu-quanyou]}
+      - {text: "Served as a military officer in the Yellow Banner camp and the Imperial Guards Brigade during the Qing dynasty.", sources: [wp-wu-quanyou]}
+      - {text: "Became a disciple of Yang Banhou and, after retiring, ran a school in Beijing.", sources: [wp-wu-quanyou]}
+  - {id: "wu-rong", name: "Wu Rong", alsoKnownAs: ["吴荣", "吳榮"]}
+  - {id: "wu-tunan", name: "Wu Tunan"}
+  - {id: "wu-xinjian", name: "Wu Xinjian", alsoKnownAs: ["吴新建"]}
+  - {id: "wu-yinghua", name: "Wu Yinghua"}
+  - id: wu-yuxiang
+    name: "Wu Yuxiang"
+    alsoKnownAs: ["武禹襄"]
+    facts:
+      - {text: "Chinese martial artist and teacher who founded Wu (Hao)-style tai chi.", sources: [wp-wu-yuxiang]}
+      - {text: "Senior student of Yang Luchan who also studied briefly with Chen Qingping.", sources: [wp-wu-yuxiang]}
+      - {text: "His theoretical writings were a source of what are now known as the tai chi classics; his nephew Li Yiyu also learned his style.", sources: [wp-wu-yuxiang]}
+  - {id: "wu-zhitai", name: "Wu Zhitai"}
+  - {id: "wu-zhong", name: "Wu Zhong", alsoKnownAs: ["吴钟", "吳鐘"]}
+  - {id: "wu-zizhen", name: "Wu Zizhen"}
+  - {id: "xia-yingjiu", name: "Xia Yingjiu", alsoKnownAs: ["夏英久"]}
+  - {id: "xiang-huiqun", name: "Xiang Huiqun", alsoKnownAs: ["向辉群"]}
+  - {id: "xie-yutang", name: "Xie Yutang"}
+  - {id: "xie-zhongxiang", name: "Xie Zhongxiang", alsoKnownAs: ["謝崇祥", "Xie Zongxiang", "Ruru", "Ru Ru Ko (如如哥)"]}
+  - {id: "xin-jianhou", name: "Xin Jianhou", alsoKnownAs: ["辛健侯"]}
+  - {id: "xin-sheng", name: "Xin Sheng", alsoKnownAs: ["辛生"]}
+  - {id: "xing-xihuai", name: "Xing Xihuai", alsoKnownAs: ["邢喜怀"]}
+  - {id: "xiu-kunshan", name: "Xiu Kunshan"}
+  - {id: "xu-guoqiao", name: "Xu Guoqiao", alsoKnownAs: ["徐国桥"]}
+  - {id: "xu-hai", name: "Xu Hai", alsoKnownAs: ["許海"]}
+  - {id: "xu-hongji", name: "Xu Hongji"}
+  - {id: "xu-jianchi", name: "Xu Jianchi", alsoKnownAs: ["Xiu Jianchi", "Xiujianchi"]}
+  - {id: "xu-wenzhong", name: "Xu Wenzhong"}
+  - {id: "xu-zhenwang", name: "Xu Zhenwang"}
+  - {id: "xue-dian", name: "Xue Dian"}
+  - {id: "xueting-fuyu", name: "Xueting Fuyu", alsoKnownAs: ["雪庭福裕", "Fu Yu"]}
+  - {id: "yan-longchang", name: "Yan Longchang"}
+  - {id: "yang-banhou", name: "Yang Banhou"}
+  - id: yang-chengfu
+    name: "Yang Chengfu"
+    alsoKnownAs: ["杨澄甫", "Yang Zhaoqing"]
+    born: 1883
+    died: 1936
+    yearsSource: "wp-yang-chengfu"
+    facts:
+      - {text: "Teacher of Yang-style tai chi; son of Yang Jianhou and grandson of Yang Luchan.", sources: [wp-yang-chengfu]}
+      - {text: "Taught tai chi to the public at the Beijing Physical Culture Research Institute from 1914 to 1928, then moved to Shanghai in 1928.", sources: [wp-yang-chengfu]}
+      - {text: "His large-frame form became the standard for Yang-style tai chi; he wrote two books on the style, in 1931 and 1934.", sources: [wp-yang-chengfu]}
+  - {id: "yang-dianqing", name: "Yang Dianqing"}
+  - {id: "yang-fansheng", name: "Yang Fansheng"}
+  - {id: "yang-fenghou", name: "Yang Fenghou"}
+  - {id: "yang-guonan", name: "Yang Guonan", alsoKnownAs: ["杨国南"]}
+  - {id: "yang-hai", name: "Hai Yang", alsoKnownAs: ["Yang Hai"]}
+  - {id: "yang-hongshen", name: "Yang Hongshen"}
+  - {id: "yang-hongxiu", name: "Yang Hongxiu", alsoKnownAs: ["杨鸿修"]}
+  - {id: "yang-jianhou", name: "Yang Jianhou"}
+  - {id: "yang-jieyu", name: "Yang Jieyu", alsoKnownAs: ["杨捷玉"]}
+  - {id: "yang-jun", name: "Yang Jun"}
+  - id: yang-luchan
+    name: "Yang Luchan"
+    alsoKnownAs: ["杨露禅", "Yang Fukui"]
+    born: 1799
+    died: 1872
+    yearsSource: "wp-yang-luchan"
+    facts:
+      - {text: "Chinese teacher of internal-style tai chi, credited as the founder of Yang-style tai chi.", sources: [wp-yang-luchan]}
+      - {text: "Came from a poor farming and working-class family in Yongnian County, Hebei.", sources: [wp-yang-luchan]}
+      - {text: "Studied under Chen Changxing, a 14th-generation member of the Chen family.", sources: [wp-yang-luchan]}
+  - {id: "yang-qinglin", name: "Yang Qinglin"}
+  - {id: "yang-shaohou", name: "Yang Shaohou"}
+  - {id: "yang-shen", name: "Yang Shen", alsoKnownAs: ["杨沈"]}
+  - {id: "yang-shouzhong", name: "Yang Shouzhong"}
+  - {id: "yang-weixin", name: "Yang Weixin"}
+  - {id: "yang-yantao", name: "Yang Yantao"}
+  - {id: "yang-yongyu", name: "Yang Yongyu"}
+  - {id: "yang-yusen", name: "Yang Yusen"}
+  - {id: "yang-zhaolin", name: "Yang Zhaolin"}
+  - {id: "yang-zhenduo", name: "Yang Zhenduo"}
+  - {id: "yaniv-cohen", name: "Yaniv Cohen"}
+  - {id: "yao-chengguang", name: "Yao Chengguang"}
+  - {id: "yao-chengrong", name: "Yao Chengrong"}
+  - id: yao-zongxun
+    name: "Yao Zongxun"
+    born: 1917
+    died: 1985
+    yearsSource: "wp-yao-zongxun"
+    facts:
+      - {text: "Chinese martial artist and the formal successor of Wang Xiangzhai, founder of Yiquan.", sources: [wp-yao-zongxun]}
+      - {text: "Father of Yao Chengguang and Yao Chengrong, who both teach in Beijing.", sources: [wp-yao-zongxun]}
+  - {id: "yat-chum-dai-si", name: "Yat Chum Dai-si"}
+  - {id: "yc-chiang", name: "YC Chiang"}
+  - {id: "yim-wing-chun", name: "Yim Wing-chun", alsoKnownAs: ["嚴詠春"]}
+  - id: yin-fu
+    name: "Yin Fu"
+    alsoKnownAs: ["尹福", "Skinny Yin"]
+    born: 1840
+    died: 1909
+    yearsSource: "wp-yin-fu"
+    facts:
+      - {text: "Chinese baguazhang practitioner, disciple of Dong Haichuan, and founder of Yin Style Baguazhang.", sources: [wp-yin-fu]}
+      - {text: "Was Dong's earliest student in Prince Duan's palace and later supervised security guards serving the emperor in the Forbidden City.", sources: [wp-yin-fu]}
+      - {text: "Taught in eastern Beijing, which gives the style the name Dong-cheng Zhang.", sources: [wp-yin-fu]}
+  - {id: "yin-yuzhang", name: "Yin Yuzhang", alsoKnownAs: ["尹玉章"]}
+  - {id: "yip-ho-sing", name: "Yip Ho-sing"}
+  - {id: "yiu-choi", name: "Yiu Choi", alsoKnownAs: ["姚才"]}
+  - {id: "yu-chiok-sam", name: "Yu Chiok Sam", alsoKnownAs: ["尤祝三", "尤凤标 (Weng's reference list)"]}
+  - {id: "yu-dayou", name: "Yu Dayou"}
+  - {id: "yu-guanpu", name: "Yu Guanpu", alsoKnownAs: ["Henry Poo Yee"]}
+  - {id: "yu-hualong", name: "Yu Hualong"}
+  - {id: "yu-jun", name: "Yu Jun", alsoKnownAs: ["俞军"]}
+  - {id: "yu-ping", name: "Yu Ping", alsoKnownAs: ["俞平"]}
+  - {id: "yuan-changqing", name: "Yuan Changqing"}
+  - {id: "yuan-fengyi", name: "Yuan Fengyi"}
+  - {id: "yuan-weibin", name: "Yuan Weibin"}
+  - {id: "yue-fei", name: "Yue Fei", alsoKnownAs: ["岳飞"]}
+  - {id: "yue-guining", name: "Yue Guining"}
+  - {id: "yueh-fei", name: "Yueh Fei"}
+  - {id: "yuen-hai", name: "Yuen Hai"}
+  - id: yuen-kay-san
+    name: "Yuen Kay-san"
+    alsoKnownAs: ["阮奇山"]
+    facts:
+      - {text: "Wing Chun master, also called Yuen Lo-jia, born in Foshan.", sources: [wp-yuen-kay-shan]}
+      - {text: "The youngest of five brothers, known as \"Foshan Yuen Lo-jia\" (Yuen the Fifth of Foshan).", sources: [wp-yuen-kay-shan]}
+      - {text: "Son of Yuen Chong Ming, owner of a firework monopoly; he died in Foshan in 1956.", sources: [wp-yuen-kay-shan]}
+  - {id: "zang-wai-bok", name: "Zang Wai Bok", alsoKnownAs: ["曾惠博"]}
+  - {id: "zeng-si", name: "Zeng Si", alsoKnownAs: ["曾四"]}
+  - {id: "zeng-sishu", name: "Zeng Sishu", alsoKnownAs: ["曾四叔"]}
+  - {id: "zha-mier", name: "Zha Mier", alsoKnownAs: ["查密爾"]}
+  - {id: "zhang-baoyang", name: "Zhang Baoyang"}
+  - {id: "zhang-bin", name: "Zhang Bin", alsoKnownAs: ["张宾"]}
+  - {id: "zhang-chongsheng", name: "Zhang Chongsheng"}
+  - {id: "zhang-chuchen", name: "Zhang Chuchen", alsoKnownAs: ["张楚臣"]}
+  - {id: "zhang-dingyi", name: "Zhang Dingyi", alsoKnownAs: ["张定一"]}
+  - {id: "zhang-entong", name: "Zhang Entong"}
+  - {id: "zhang-gen", name: "Zhang Gen"}
+  - {id: "zhang-guiliang", name: "Zhang Guiliang"}
+  - {id: "zhang-guoliang", name: "Zhang Guoliang", alsoKnownAs: ["张国良"]}
+  - {id: "zhang-jingxing", name: "Zhang Jingxing"}
+  - {id: "zhang-ju", name: "Zhang Ju"}
+  - {id: "zhang-junfeng", name: "Zhang Junfeng"}
+  - {id: "zhang-lijian", name: "Zhang Lijian", alsoKnownAs: ["张利剑"]}
+  - {id: "zhang-sanfeng", name: "Zhang Sanfeng", alsoKnownAs: ["张三丰"]}
+  - {id: "zhang-shijie", name: "Zhang Shijie", alsoKnownAs: ["张世杰"]}
+  - {id: "zhang-songlin", name: "Zhang Songlin"}
+  - {id: "zhang-wencheng", name: "Zhang Wencheng"}
+  - {id: "zhang-xiangwu", name: "Zhang Xiangwu"}
+  - {id: "zhang-yan", name: "Zhang Yan", alsoKnownAs: ["张彦"]}
+  - {id: "zhang-yaoting", name: "Zhang Yaoting"}
+  - {id: "zhang-yaoxi", name: "Zhang Yaoxi"}
+  - {id: "zhang-yun", name: "Zhang Yun"}
+  - {id: "zhang-yunzhang", name: "Zhang Yunzhang", alsoKnownAs: ["张云章"]}
+  - {id: "zhang-zenghui", name: "Zhang Zenghui", alsoKnownAs: ["张增辉"]}
+  - {id: "zhang-zhankui", name: "Zhang Zhankui", alsoKnownAs: ["张占魁", "Zhang Zhaodong"]}
+  - {id: "zhang-zhengbai", name: "Zhang Zhengbai", alsoKnownAs: ["张正柏"]}
+  - {id: "zhang-zhicheng", name: "Zhang Zhicheng"}
+  - {id: "zhang-zibin", name: "Zhang Zibin"}
+  - {id: "zhang-zongyu", name: "Zhang Zongyu", alsoKnownAs: ["张宗禹"]}
+  - {id: "zhao-bin", name: "Zhao Bin"}
+  - {id: "zhao-chuanhui", name: "Zhao Chuanhui"}
+  - {id: "zhao-daoxin", name: "Zhao Daoxin"}
+  - {id: "zhao-fujiang", name: "Zhao Fujiang"}
+  - {id: "zhao-huazhang", name: "Zhao Huazhang"}
+  - {id: "zhao-lianhe", name: "Zhao Lianhe", alsoKnownAs: ["趙連和"]}
+  - {id: "zhao-qilu", name: "Zhao Qilu", alsoKnownAs: ["趙起祿", "Zhao Zhu 趙珠"]}
+  - {id: "zhao-yongchang", name: "Zhao Yongchang"}
+  - {id: "zhao-youbin", name: "Zhao Youbin"}
+  - {id: "zhao-zhimin", name: "Zhao Zhimin", alsoKnownAs: ["趙志民", "Chiu Chi Man"]}
+  - {id: "zhao-zhong", name: "Zhao Zhong"}
+  - {id: "zhao-zhuxi", name: "Zhao Zhuxi"}
+  - {id: "zheng-guoxiang", name: "Zheng Guoxiang", alsoKnownAs: ["郑国祥"]}
+  - {id: "zheng-huaixian", name: "Zheng Huaixian"}
+  - {id: "zheng-huixiang", name: "Zheng Huixiang"}
+  - {id: "zheng-li", name: "Zheng Li", alsoKnownAs: ["鄭禮"]}
+  - {id: "zheng-lishu", name: "Zheng Lishu", alsoKnownAs: ["鄭禮叔"]}
+  - {id: "zheng-manqing", name: "Cheng Man-ch'ing", alsoKnownAs: ["Zheng Manqing"]}
+  - {id: "zhong-jifa", name: "Zhong Jifa", alsoKnownAs: ["钟季法"]}
+  - {id: "zhou-jingxuan", name: "Zhou Jingxuan"}
+  - {id: "zhou-luquan", name: "Zhou Luquan"}
+  - {id: "zhou-mingtai", name: "Zhou Mingtai"}
+  - {id: "zhou-yuxiang", name: "Zhou Yuxiang", alsoKnownAs: ["周玉祥"]}
+  - {id: "zhou-zihe", name: "Zhou Zihe"}
+  - {id: "zhu-yuzhai", name: "Zhu Yuzhai", alsoKnownAs: ["朱愚齋"]}
+  - {id: "zhu-zhenyu", name: "Zhu Zhenyu", alsoKnownAs: ["朱振宇"]}
+  - {id: "zhuo-baomei", name: "Zhuo Baomei"}
+  - {id: "zong-zhen", name: "Zong Zhen", alsoKnownAs: ["宗臻"]}
+  - {id: "zongqing", name: "Zongqing"}
+  - {id: "zou-xiaodong", name: "Zou Xiaodong", alsoKnownAs: ["邹晓东"]}

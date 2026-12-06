@@ -1,0 +1,36 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: bak-mei
+name: Bak Mei
+hanzi: 白眉
+alsoKnownAs: [Pak Mei, White Eyebrow, Bai Mei]
+family: Southern arts
+summary: Hand forms and weapons in the order one school of the Cheung Lai Chuen line teaches them. Names and order vary between schools.
+sources:
+  - {title: Bak Mei Kung Fu Forms, by: Canada Bak Mei Martial Arts Association, url: "https://bakmei.ca/forms"}
+  - {title: Bak Mei, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Bak_Mei"}
+sections:
+  - name: Hand forms
+    items:
+      - Jik Bo | 直步
+      - Sup Gee Kuen | 十字拳
+      - Sam Mun Baat Gua | 三門八卦
+      - Ying Jow Lim Kiu | 鷹爪黏橋
+      - Chut Sup Yee Day Saat | 七十二地煞
+      - Say Mun Baat Gua | 四門八卦
+      - Gow Bo Tui | 九步推
+      - Fu Bo Mor Kiu | 虎步摩橋
+      - Sup Baat Mor Kiu | 十八摩橋
+      - Ng Ying Kuen | 五形拳
+      - Mang Fu Chut Lum | 猛虎出林
+  - name: Weapons
+    items:
+      - Dai Jun Gwun | 大陣棍
+      - Fei Fung Sheung Do | 飛鳳雙刀
+      - Ying Cheung | 纓槍
+      - Seen Fa Bo Dung | 仙花寶凳
+      - Wui Wan Sheung Gwai | 回還雙拐
+      - Ng Hang Jung Lan Gwun | 五行中攔棍
+      - Dai Pa | 大扒
+  - name: Sparring
+    items: [Free sparring]

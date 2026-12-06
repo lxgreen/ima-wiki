@@ -1,0 +1,88 @@
+// Data checks, run in CI on every pull request and before every build.
+// Fails on: invalid YAML, duplicate ids, a link, line or member naming nobody, a link with an unknown
+// source or kind, someone their own teacher, a fact or year without a source, a curriculum placed
+// under a lineage or person that does not exist, a curriculum or lineage without sources.
+import { loadData, splitItem } from "./data.mjs";
+
+const d = loadData();
+const errors = [...d.errors];
+const err = (where, msg) => errors.push(`${where}: ${msg}`);
+
+const LICENCES = new Set(["CC0-1.0", "CC-BY-SA-4.0"]);
+const people = new Map();
+for (const p of d.people) {
+  if (!p.id || !p.name) err(d.peopleFile, `a person without id or name: ${JSON.stringify(p)}`);
+  if (people.has(p.id)) err(d.peopleFile, `person ${p.id} is listed twice`);
+  people.set(p.id, p);
+}
+const lineageIds = new Set(d.lineages.map((l) => l.doc.id));
+const sourceKeys = new Set(d.peopleSources.map((s) => s.id));
+for (const l of d.lineages) for (const s of l.doc.sources ?? []) sourceKeys.add(`${l.doc.id}/${s.id}`);
+
+for (const p of d.people) {
+  if ((p.born || p.died) && !p.yearsSource) err(d.peopleFile, `${p.id}: years without yearsSource`);
+  if (p.yearsSource && !sourceKeys.has(p.yearsSource)) err(d.peopleFile, `${p.id}: unknown yearsSource ${p.yearsSource}`);
+  for (const f of p.facts ?? []) {
+    if (!f.sources?.length) err(d.peopleFile, `${p.id}: a fact without sources`);
+    for (const s of f.sources ?? []) if (!sourceKeys.has(s)) err(d.peopleFile, `${p.id}: unknown source ${s}`);
+  }
+}
+
+for (const { file, slug, doc } of d.lineages) {
+  if (doc.id !== slug) err(file, `id ${doc.id} differs from the file name`);
+  if (doc.license && !LICENCES.has(doc.license)) err(file, `unknown license ${doc.license}`);
+  if (!doc.sources?.length) err(file, "no sources");
+  const srcs = new Set((doc.sources ?? []).map((s) => s.id));
+  const kinds = new Set(Object.keys(doc.linkKinds ?? {}));
+  const members = new Set();
+  for (const m of doc.people ?? []) {
+    if (!people.has(m.id)) err(file, `member ${m.id} is not in people.yaml`);
+    if (members.has(m.id)) err(file, `member ${m.id} is listed twice`);
+    members.add(m.id);
+  }
+  for (const k of doc.links ?? []) {
+    const at = `${k.teacher} -> ${k.student}`;
+    if (!members.has(k.teacher)) err(file, `${at}: teacher is not a member`);
+    if (!members.has(k.student)) err(file, `${at}: student is not a member`);
+    if (k.teacher === k.student) err(file, `${at}: own teacher`);
+    if (!kinds.has(k.kind)) err(file, `${at}: kind ${k.kind} is not in linkKinds`);
+    if (k.source && !srcs.has(k.source)) err(file, `${at}: unknown source ${k.source}`);
+  }
+  for (const line of doc.lines ?? [])
+    for (const s of line.startsAt ?? []) if (!members.has(s)) err(file, `line ${line.id} starts at non-member ${s}`);
+}
+
+for (const { file, slug, doc } of d.curricula) {
+  if (doc.id !== slug) err(file, `id ${doc.id} differs from the file name`);
+  if (!doc.sources?.length) err(file, "no sources");
+  for (const t of doc.taughtIn ?? []) {
+    if (!lineageIds.has(t.lineage)) err(file, `taughtIn: unknown lineage ${t.lineage}`);
+    if (t.person && !people.has(t.person)) err(file, `taughtIn: unknown person ${t.person}`);
+    const lin = d.lineages.find((l) => l.doc.id === t.lineage)?.doc;
+    if (t.line && lin && !(lin.lines ?? []).some((x) => x.id === t.line)) err(file, `taughtIn: unknown line ${t.line}`);
+  }
+  const seen = new Set();
+  const walk = (items) => {
+    for (const it of items ?? []) {
+      const { name, items: sub } = splitItem(it);
+      if (!name) err(file, `an item without a name: ${JSON.stringify(it)}`);
+      if (sub) walk(sub);
+      else {
+        const n = String(name).toLowerCase();
+        if (seen.has(n)) err(file, `"${name}" is written twice`);
+        seen.add(n);
+      }
+    }
+  };
+  for (const s of doc.sections ?? []) walk(s.items);
+}
+
+for (const { file, doc } of d.books) if (!doc.sources?.length && !doc.url) err(file, "no source or url");
+
+if (errors.length) {
+  console.error(`${errors.length} problem(s):\n` + errors.map((e) => `  - ${e}`).join("\n"));
+  process.exit(1);
+}
+console.log(
+  `Data OK: ${d.people.length} people, ${d.lineages.length} lineages, ${d.curricula.length} curricula, ${d.books.length} books.`,
+);

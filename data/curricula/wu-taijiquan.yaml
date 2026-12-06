@@ -1,0 +1,20 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wu-taijiquan
+name: Wu Taijiquan
+hanzi: 吳氏太極拳
+alsoKnownAs: [Wu-style tai chi, Wu Jianquan style]
+family: Internal arts
+summary: The Wu Jianquan family art. Stance work, the long form, sword and sabre, pushing hands and throws.
+sources:
+  - {title: Wu-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wu-style_tai_chi"}
+  - {title: 108-form Wu family tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/108_form_Wu_family_tai_chi"}
+sections:
+  - name: Foundation
+    items: [Horse stance, Qigong]
+  - name: Forms
+    items: [Long form]
+  - name: Weapons
+    items: [Sword, Sabre]
+  - name: Partner work
+    items: [Pushing hands, Throws and tumbling, Joint locks, Sparring]

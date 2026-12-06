@@ -1,0 +1,56 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: xinyi-liuhe-quan
+name: Xinyi Liuhe Quan
+hanzi: 心意六合拳
+alsoKnownAs: [Xin Yi Liu He Quan, Xinyiliuhequan, Ten Animals]
+family: Internal arts
+summary: The Henan and Shanghai art. Chicken step, the single movements (ba), the ten big forms and Si Ba Chui. It has no five fists.
+taughtIn:
+  - {lineage: xingyi-xinyi, line: xin-yi-liu-he-quan}
+sources:
+  - {title: 心意六合拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/心意六合拳"}
+  - {title: Xingyiquan (section on Xinyi Liuhe Quan), by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
+  - {title: Xin Yi Liu He Collection (discs of Li Rubo), by: Plum Publishing, url: "https://www.plumpub.com/sales/vcd/coll_xinyi.htm"}
+  - {title: Xin Yi Liu He Quan, by: "Zhou Minde, Shanghai Chin Woo"}
+  - {title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
+sections:
+  - name: Standing and stepping
+    items:
+      - Ji Bu | 雞步
+      - Long Diao Bang | 龍調膀
+  - name: Single movements
+    items:
+      - Dan Ba | 单把
+      - Shuang Ba
+      - Yao Shan Ba | 摇闪把
+      - Huai Bao Wan Shi Ba | 怀抱顽石把
+      - Yi Tou Sui Bei Ba | 一头碎碑把
+      - Zhui Feng Gan Yue Ba | 追风赶月把
+      - Tiao Ling | 挑领
+      - Ying Zhuo | 鹰捉
+      - Heng Quan | 横拳
+      - Shi Zi Ba
+      - Long Xing Heng Guo Ba
+  - name: Ten big forms
+    items:
+      - Dragon | 龙形
+      - Tiger | 虎形
+      - Monkey | 猴形
+      - Horse | 马形
+      - Chicken | 鸡形
+      - Swallow | 燕形
+      - Sparrowhawk | 鹞形
+      - Snake | 蛇形
+      - Bear | 熊形
+      - Eagle | 鹰形
+  - name: Routines
+    items:
+      - Si Ba Chui | 四把捶
+  - name: Conditioning
+    items:
+      - Pole shaking
+      - Pai Da Gong
+  - name: Weapons
+    items:
+      - Xin Yi saber

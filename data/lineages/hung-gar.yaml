@@ -1,0 +1,98 @@
+# Hung Gar (Hung Kuen): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: hung-gar
+title: "Hung Gar (Hung Kuen)"
+
+sources:
+  - id: s12
+    title: "Hung Ga (English Wikipedia)"
+    foundAt: "https://en.wikipedia.org/wiki/Hung_Ga"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text). Cites popular manuals."
+  - id: s13
+    title: "洪拳 (Chinese Wikipedia)"
+    foundAt: "https://zh.wikipedia.org/wiki/洪拳"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text). Thin citations."
+  - id: s14
+    title: "Wong Fei-hung (English Wikipedia)"
+    foundAt: "https://en.wikipedia.org/wiki/Wong_Fei-hung"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text). Cites Foshan museum pages."
+  - id: s15
+    title: "Benjamin Judkins (2014), Telling stories about Wong Fei Hung and Ip Man, Kung Fu Tea"
+    foundAt: "https://chinesemartialstudies.com/2014/02/07/telling-stories-about-wong-fei-hung-and-ip-man-the-evolution-of-a-heroic-type/"
+    changes: "Read for Gong's lineage research (blog, full-text). Scholar's blog essay."
+  - id: s16
+    title: "Lam Sai-wing (English Wikipedia)"
+    foundAt: "https://en.wikipedia.org/wiki/Lam_Sai-wing"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text). Cites lineage sites."
+  - id: s17
+    title: "Ling Nan Hung Kuen exhibition: community page, City University of Hong Kong"
+    foundAt: "https://www.cityu.edu.hk/bg/exhibitions/ling-nan-hung-kuen/community.html"
+    changes: "Read for Gong's lineage research (scholarship, summary-only). University exhibition page; could not be opened for verification, so claims from it are unchecked."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "wong-family", name: "Wong Kei-ying / Wong Fei-hung line", startsAt: ["wong-kei-ying"]}
+  - {id: "tang-fung", name: "Tang Fung (Dang Fong) branch", startsAt: ["dang-fong"]}
+  - {id: "lam", name: "Lam family branch", startsAt: ["lam-sai-wing"]}
+  - {id: "chiu", name: "Chiu family branch", startsAt: ["chiu-kau"]}
+  - {id: "lau", name: "Lau family branch", startsAt: ["lau-cham"]}
+
+people:
+  - {id: "jee-sin", note: "Legendary figure. LEGEND: monk at a Southern Shaolin temple (characters from [S13])."}
+  - {id: "hung-hei-gun", note: "Legendary figure. LEGEND: combined tiger with the crane learned from his wife, giving 'Tiger-Crane' [S12]. zh.wikipedia: the claim that he founded the style 'began as a legend' [S13]."}
+  - {id: "fong-wing-chun", note: "Legendary figure. LEGEND: Hung Hei-gun's wife; equated with Fang Qiniang of the White Crane story [S12]."}
+  - {id: "luk-ah-choi", years: "not found", note: "Semi-legendary: en.wikipedia lists him among legendary Shaolin students [S12]; zh.wikipedia says he taught Wong Tai at Hoi Tong temple in old age [S13]."}
+  - {id: "wong-tai", years: "ca. 1782–1867 (zh.wikipedia, uncited there) [S13]"}
+  - {id: "wong-kei-ying", born: 1810, died: 1886, note: "Dates from zh.wikipedia, uncited there [S13]. One of the 'Ten Tigers of Canton' [S12][S14]; credited with the Tiger-Crane Double Form 虎鶴雙形拳 [S13]."}
+  - {id: "tit-kiu-saam", born: 1813, died: 1886, note: "Bridge-hand master from Nanhai."}
+  - {id: "lam-fuk-sing", note: "Passed the Iron Wire form 鐵線拳 to Wong Fei-hung."}
+  - {id: "wong-fei-hung", years: "9 Jul 1847 – 17 Apr 1925 [S14]; 1847–1924 [S13][S15]", note: "Po Chi Lam 寶芝林 clinic opened 1886, destroyed 1924 [S14]. Systematised four core routines: Taming the Tiger, Tiger-Crane, Five Animals, Iron Wire [S12]. Wife Mok Kwai-lan 莫桂蘭 [S14]. Judkins: very little concrete information a historian would accept; fame mostly posthumous, his popular image largely a media creation [S15]. 'Tiger after the Ten Tigers' title sourced only to a self-published book [S14]."}
+  - {id: "lam-sai-wing", years: "1860–1943 [S16]; 1861–1943 [S13]", note: "Taught the Butchers' Association in Hong Kong from 1922; founded Nam Mou Athletic Association 1934 [S17] (the verification log notes S16 says invited about 1926, moved to Hong Kong 1928). Expanded Five Animals into the Ten Form fist [S12]."}
+  - {id: "leung-foon", note: "Student of Wong Fei-hung."}
+  - {id: "dang-fong", note: "Student of Wong Fei-hung; a branch bears his name [S12]."}
+  - {id: "ling-wan-kai", note: "Student of Wong Fei-hung."}
+  - {id: "wu-kam-sing", note: "Named as one of Lam Sai-wing's other teachers."}
+  - {id: "lam-cho", born: 1910, died: 2012, note: "Lam Sai-wing's adopted nephew and successor; schools at Pottinger St (early 1930s) and the Blue House, Wan Chai (post-war) [S16][S17]."}
+  - {id: "lam-chun-fai", note: "Son of Lam Cho; continued the line."}
+  - {id: "chan-hon-chung", born: 1909, died: 1991, note: "Received Lam Sai-wing's system; gym 1938."}
+  - {id: "chiu-kau", years: "not found"}
+  - {id: "chiu-chi-ling", note: "Son of Chiu Kau."}
+  - {id: "chiu-wai", note: "Son of Chiu Kau."}
+  - {id: "lau-cham", years: "not found"}
+  - {id: "lau-kar-leung", years: "not found"}
+  - {id: "zhu-yuzhai", note: "Wrote the Wong Fei-hung biography 黃飛鴻別傳, a source of much later lore; co-author/publisher of Lam Sai-wing's manuals. No scholarly assessment of its reliability found."}
+
+links:
+  - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
+  - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
+  - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia; the research file treats Luk Ah-choi as semi-legendary (not marked LEGEND)."}
+  - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found')."}
+  - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5."}
+  - {teacher: "tit-kiu-saam", student: "lam-fuk-sing", kind: "student", source: "s12", note: "Also: S13."}
+  - {teacher: "lam-fuk-sing", student: "wong-fei-hung", kind: "student", source: "s12", note: "Also: S13, S14. Iron Wire form at age 13 [S14]."}
+  - {teacher: "wong-fei-hung", student: "lam-sai-wing", kind: "student", source: "s14"}
+  - {teacher: "wong-fei-hung", student: "leung-foon", kind: "student", source: "s14"}
+  - {teacher: "wong-fei-hung", student: "dang-fong", kind: "student", source: "s14"}
+  - {teacher: "wong-fei-hung", student: "ling-wan-kai", kind: "student", source: "s14"}
+  - {teacher: "wu-kam-sing", student: "lam-sai-wing", kind: "student", source: "s16", note: "Lam Sai-wing also learned from family members and others (unnamed)."}
+  - {teacher: "lam-sai-wing", student: "lam-cho", kind: "student", source: "s16", note: "Family. Also: S17. Adopted nephew/successor. Only Lam Cho's dates carry a ✔ mark; the relationship is unmarked."}
+  - {teacher: "lam-cho", student: "lam-chun-fai", kind: "student", source: "s17", note: "Family. Son."}
+  - {teacher: "lam-sai-wing", student: "chan-hon-chung", kind: "student", source: "s12", note: "Also: S16."}
+  - {teacher: "lam-sai-wing", student: "chiu-kau", kind: "student", source: "s12", note: "Also: S16."}
+  - {teacher: "chiu-kau", student: "chiu-chi-ling", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described."}
+  - {teacher: "chiu-kau", student: "chiu-wai", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described."}
+  - {teacher: "lau-cham", student: "lau-kar-leung", kind: "student", source: "s12", note: "Family. Also: S16. Lau family line."}
+  - {teacher: "lam-sai-wing", student: "zhu-yuzhai", kind: "student", source: "s13", note: "Also: S16."}

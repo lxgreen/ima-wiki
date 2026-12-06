@@ -1,0 +1,54 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: piguazhang
+name: Piguazhang
+hanzi: 劈掛掌
+alsoKnownAs: [Pigua Zhang, Piguaquan, Pigua Quan, 劈挂拳]
+family: Northern arts
+summary: Basic exercises, single methods, sets and weapons as a Kung Fu Magazine article lists them, with the names the encyclopedia gives for the Nanpi and Yanshan lines. Often taught beside Bajiquan.
+sources:
+  - {title: Piguaquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Piguaquan"}
+  - {title: Pigua Quan, by: Kung Fu Magazine forum, url: "https://forum.kungfumagazine.com/t/pigua-quan/1420"}
+  - {title: The Synchronous Way, by: "Jonathan Bluestein, at Cook Ding's Kitchen", year: 2019, url: "http://cookdingskitchen.blogspot.com/2019/12/the-synchronous-way.html"}
+sections:
+  - name: Basics
+    items:
+      - Dan Pi Zhang
+      - {name: Shier da tangzi, note: "Twelve big sets of exercises, done as a warm-up."}
+      - {name: Da jiazi, note: "Big framework."}
+      - {name: Qīxīng Bù, note: "Seven-star step, as Jonathan Bluestein names it."}
+      - name: Methods
+        items:
+          - {name: Pi, note: "Chopping palm."}
+          - {name: Gua, note: "Hanging, back of the palm."}
+          - {name: Shuai fa, note: "Throwing the arms."}
+          - {name: Lun fa, note: "Waving the arms."}
+  - name: Forms
+    items:
+      - Qinglong forms
+      - Pigua slow forms
+      - Yapmon Piguaquan
+      - "Piguaquan, second set"
+      - Qinglongquan
+      - Gua quan
+      - Taishuquan
+      - Feihuquan
+      - Liutuishi
+      - Liutui jiazi
+      - Tongbei shilu tantui
+  - name: Weapons
+    items:
+      - Feng Mo Gun | 瘋魔棍
+      - Pigua Dao
+      - Pigua shuang dao
+      - Miao Dao
+      - Qiqiang
+      - Liuhe daqiang
+      - Tongbei xiaojian
+      - Qishisan jian
+      - Lanmenjue
+      - Wushiwu gun
+      - Bashiba gun
+      - Sanjiegun
+      - Fengtou gou
+      - Short stick

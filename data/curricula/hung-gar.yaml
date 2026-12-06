@@ -1,0 +1,40 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: hung-gar
+name: Hung Gar
+hanzi: 洪家
+alsoKnownAs: [Hung Ga, Hung Kuen, 洪拳]
+family: Southern arts
+summary: The Wong Fei-hung line. Stance and bridge training, the four pillar forms, weapons and paired sets.
+sources:
+  - {title: Hung Ga, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Hung_Ga"}
+  - {title: 洪拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/洪拳"}
+  - {title: "What forms are in your Style? (Lam family list)", by: MartialTalk forum, url: "https://martialtalk.com/threads/what-forms-are-in-your-style.65149/page-2"}
+sections:
+  - name: Stances and bridges
+    items:
+      - Sei Ping Ma | 四平马
+      - Ji Ng Ma | 子午马
+      - Diu Ma | 吊马
+      - Twelve bridge hands | 十二桥手
+  - name: Pillar forms
+    items:
+      - Gung Gee Fook Fu Kuen | 工字伏虎拳
+      - Fu Hok Seung Ying Kuen | 虎鹤双形拳
+      - Ng Ying Kuen | 五形拳
+      - Sup Ying Kuen
+      - Tid Sin Kuen | 铁线拳
+  - name: Other hand forms
+    items: [Lau Gar Kuen, Chin Cheung, Ban Bo Kuen]
+  - name: Weapons
+    items:
+      - Ng Long Baat Gwa Gwan | 五郎八卦棍
+      - Hang Che Pang
+      - Butterfly swords | 蝴蝶双刀
+      - Single broadsword
+      - Spring and Autumn guandao | 春秋大刀
+      - Tiger fork
+  - name: Paired sets
+    items: [Gung Gee Doy Da, Fu Hok Seung Ying Doy Da, Seung Tao Kwan Doy Da]
+  - name: Lion dance
+    items: [Lion dance | 狮艺]

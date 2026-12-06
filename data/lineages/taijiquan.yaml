@@ -1,0 +1,255 @@
+# Taijiquan: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: taijiquan
+title: "Taijiquan"
+
+sources:
+  - id: s1
+    title: "\"Tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Tai_chi"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s2
+    title: "\"太极拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/太极拳"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s3
+    title: "\"Chen-style tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Chen-style_tai_chi"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s4
+    title: "\"Yang-style tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Yang-style_tai_chi"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s5
+    title: "\"Wu (Hao)-style tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wu_(Hao)-style_tai_chi"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s6
+    title: "\"Wu-style tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wu-style_tai_chi"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s7
+    title: "\"Sun-style tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Sun-style_tai_chi"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s8
+    title: "B. Judkins, \"Zhang Sanfeng, Political Ideology, Myth Making and the Great Taijiquan Debate\", Kung Fu Tea, 2014"
+    foundAt: "https://chinesemartialstudies.com/2014/04/04/zhang-sanfeng-political-ideology-myth-making-and-the-great-taijiquan-debate/"
+    changes: "Read for Gong's lineage research (blog, full-text)."
+  - id: s9
+    title: "\"Zhaobao tai chi\", English Wikipedia (partisan citations)"
+    foundAt: "https://en.wikipedia.org/wiki/Zhaobao_tai_chi"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s11
+    title: "D. Wile, \"The Many Lives of Yang Luchan: Mythopoesis, Media, and the Martial Imagination\", Martial Arts Studies 13 (2023), pp. 83–97"
+    foundAt: "https://orca.cardiff.ac.uk/157163/1/Wile.pdf"
+    changes: "Read for Gong's lineage research (scholarship, summary-only)."
+  - id: s12
+    title: "Mark Cheng, \"What's Zhaobao Tai Chi?\", chenstyle.com"
+    foundAt: "https://chenstyle.com/?p=2063"
+    changes: "Read for Gong's lineage research (lineage site, full-text)."
+  - id: s13
+    title: "\"Zhaobao Taijiquan\" thread, Kung Fu Magazine forum"
+    foundAt: "https://forum.kungfumagazine.com/t/zhaobao-taijiquan/4075"
+    changes: "Read for Gong's lineage research (forum, full-text)."
+  - id: s14
+    title: "Paul Brennan, Brennan Translation, index page"
+    foundAt: "https://brennantranslation.wordpress.com/"
+    changes: "Read for Gong's lineage research (primary source, summary-only)."
+  - id: s15
+    title: "Tang Hao (1936), trans. P. Brennan, \"Tang Hao's Analysis of Wang Zongyue\""
+    foundAt: "https://brennantranslation.wordpress.com/2023/11/30/tang-haos-analysis-of-wang-zongyue/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s16
+    title: "Li Yiyu (1881), trans. P. Brennan, \"The Taiji Classics\""
+    foundAt: "https://brennantranslation.wordpress.com/2013/05/25/the-taiji-classics/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s17
+    title: "Sun Lutang (1919/1921), trans. P. Brennan, \"The Taiji Manual of Sun Lutang\""
+    foundAt: "https://brennantranslation.wordpress.com/2015/04/28/the-taiji-manual-of-sun-lutang/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s18
+    title: "\"Tai chi classics\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Tai_chi_classics"
+    changes: "Read for Gong's lineage research (encyclopedia, summary-only)."
+  - id: s19
+    title: "Zhang Lixin, \"关于民国时期太极拳著作中'序'的研究\", 体育学刊 2013(2) (abstract only)"
+    foundAt: "https://tyxk.scnu.edu.cn/a/20240803/3731.html"
+    changes: "Read for Gong's lineage research (scholarship, full-text)."
+  - id: s20
+    title: "Yang Chengfu (1931), trans. P. Brennan, \"Methods of Applying Taiji Boxing\""
+    foundAt: "https://brennantranslation.wordpress.com/2011/11/24/methods-of-applying-taiji-boxing-taiji-quan-shiyong-fa/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s21
+    title: "Chen Xin (1919/1933), trans. P. Brennan, \"Chen Xin, Section One\""
+    foundAt: "https://brennantranslation.wordpress.com/2025/03/26/chen-xin-section-one/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: s22
+    title: "Chen Ziming (1932), trans. P. Brennan, \"Taiji Boxing according to Chen Ziming\""
+    foundAt: "https://brennantranslation.wordpress.com/2017/08/31/taiji-boxing-according-to-chen-ziming/"
+    changes: "Read for Gong's lineage research (primary source, full-text)."
+  - id: bj
+    title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
+    foundAt: "https://www.bluejadesociety.com/lineage-chart"
+    changes: "Read for Gong's lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+  - id: rj15
+    title: "Neil Ripski (2016), Brothers in Arms"
+    foundAt: "https://neilthekungfuguy.wordpress.com/2016/01/11/brothers-in-arms/"
+    changes: "Read for Gong's lineage research (lineage site, full-text)."
+  - id: rj24
+    title: "Class of 2004 (1), Chen Zhonghua Taiji (practicalmethod.com)"
+    foundAt: "https://practicalmethod.com/2010/03/class-of-2004-1/"
+    changes: "Read for Gong's lineage research (lineage site, full-text)."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "chen", name: "Chen style", startsAt: ["chen-wangting"]}
+  - {id: "chen-old-frame", name: "Chen style, Old Frame", startsAt: ["chen-changxing"]}
+  - {id: "chen-new-frame", name: "Chen style, New Frame", startsAt: ["chen-fake"]}
+  - {id: "chen-small-frame", name: "Chen style, Small Frame", startsAt: ["chen-youben"]}
+  - {id: "zhaobao", name: "Zhaobao", startsAt: ["jiang-fa", "chen-qingping"]}
+  - {id: "yang", name: "Yang style", startsAt: ["yang-luchan"]}
+  - {id: "wu-hao", name: "Wu (Hao) style", startsAt: ["wu-yuxiang"]}
+  - {id: "wu", name: "Wu style", startsAt: ["wu-quanyou"]}
+  - {id: "sun", name: "Sun style", startsAt: ["sun-lutang"]}
+
+people:
+  - {id: "zhang-sanfeng", note: "Legendary figure. LEGEND. Daoist immortal of Wudang said to have created taiji; dated to the Song (Yang Chengfu preface, per zh.wiki) [S2] or the Yuan (Sun Lutang 1919) [S17] ✔. Mainstream in Republican-era prefaces [S19] ✔. Historians treat it as myth: earliest martial link is Huang Zongxi's 1669 epitaph [S1]; Tang Hao calls the attribution a later addition [S15] ✔; see also [S8] ✔."}
+  - {id: "wang-zongyue", note: "DISPUTED. Credited with the Taijiquan Lun; Wu Yuxiang (per zh.wiki) makes him founder or transmitter [S2]. Tang Hao dates him to the Qianlong era (spear manual preface 1795, active about 1791) and argues he learned taiji in Henan near Chen Village rather than founding it [S15] ✔. No verifiable records exist [S5]; Wile calls him \"mysterious\" [S11]. The \"salt shop\" manual was attributed to him [S5][S18]."}
+  - {id: "jiang-fa", note: "DISPUTED. First generation of Zhaobao on its own account [S9]. Chen Ziming (1932): a contemporary of Chen Wangting, said to be the attendant beside him in a portrait [S22] ✔. Wile treats him as part of an Internal School lineage borrowed from Huang Zongxi's epitaph [S11]."}
+  - {id: "xing-xihuai", note: "2nd generation in Zhaobao's own lineage list [S9]."}
+  - {id: "zhang-chuchen", note: "3rd generation in Zhaobao's own lineage list [S9]."}
+  - {id: "chen-jingbo", note: "4th generation in Zhaobao's own lineage list [S9]."}
+  - {id: "zhang-zongyu", note: "5th generation in Zhaobao's own lineage list [S9]."}
+  - {id: "zhang-yan", note: "6th generation in Zhaobao's own lineage list [S9]."}
+  - {id: "he-zhaoyuan", note: "8th generation in Zhaobao's own lineage list; founder of the He-style offshoot [S9]."}
+  - {id: "chen-wangting", born: 1580, died: 1660, years: "1580–1660 [S1]; not given [S3]; Chongzhen to Kangxi reigns [S22]", note: "9th generation of the Chen clan. Codified seven routines, including the 108-form Long Fist and Cannon Fist [S3]. Created taiji per Tang Hao, Gu Liuxin and Chen Ziming [S2][S22] ✔. The research file names no teacher or student for him; the chain from him to Chen Changxing is not given."}
+  - {id: "chen-bingwang", note: "Father of Chen Changxing per the Chen genealogy [S22] ✔."}
+  - {id: "chen-changxing", born: 1771, died: 1853, note: "14th generation. Condensed the open-hand corpus into two routines, the basis of Old Frame [S3]."}
+  - {id: "li-baikui", note: "Named in Yang Chengfu's 1931 chart as a student of Chen Changxing [S20] ✔."}
+  - {id: "chen-youben", born: 1780, died: 1858, note: "14th generation. Credited with Small Frame (小架) [S3]."}
+  - {id: "chen-qingping", born: 1795, died: 1868, note: "Moved to Zhaobao [S3]. His teacher is DISPUTED: Chen Youben (Chen view) or Zhang Yan (Zhaobao view); see links."}
+  - {id: "chen-xin", born: 1849, died: 1929, note: "16th generation (also given as 8th; the page is inconsistent) [S3]. Author of Chen Style Taiji Boxing Illustrated (陳氏太極拳圖說), manuscript finished 1919, published 1933 [S21] ✔."}
+  - {id: "chen-ziming", died: 1951, note: "Author of the 1932 book; calls Chen Xin \"my teacher\" [S22] ✔. Associated with Small Frame [S3]."}
+  - {id: "chen-fake", born: 1887, died: 1957, note: "17th generation. Years as English Wikipedia's Chen Fake article gives them (see people/people.yaml, wp-chen-fake); this file had 1958. Moved to Beijing in 1928 and taught the Large Frame that became the Beijing branch [S3]. Uncle of Chen Zhaopi [S3]."}
+  - {id: "chen-zhaopi", born: 1893, died: 1972, note: "18th generation; Chen Fake's nephew (the research file does not say who taught him). Taught Old Frame in the village from 1958; published a book in 1930 [S3][S14]."}
+  - {id: "chen-zhaokui", born: 1928, died: 1981, note: "18th generation; Chen Fake's son. His teaching in the village became New Frame [S3]."}
+  - {id: "chen-xiaowang", note: "Listed by en.wiki as current head of Chen style [S3]."}
+  - {id: "yang-luchan", born: 1799, died: 1872, note: "Birth year calculated by Gu Liuxin; returned to Yongnian around 1849 [S11]. Taught the Imperial Palace Battalion from 1850 [S4]. DISPUTED biography: Tang Hao's bondservant thesis places him in the Chen Dehu household in Yongnian [S11]; Wile notes he left no gazetteer entry, genealogy, epitaph or official Qing record [S11]."}
+  - {id: "yang-fenghou", note: "Son of Yang Luchan [S4][S20]."}
+  - {id: "yang-banhou", note: "Second son of Yang Luchan; taught outsiders [S4]. Author of Explaining Taiji Principles (太極法說), dated 1875 [S14] or \"possibly 1875 or later\" [S1]."}
+  - {id: "yang-jianhou", note: "Third son of Yang Luchan [S4]."}
+  - {id: "yang-zhaolin", note: "Son of Yang Fenghou [S20] ✔."}
+  - {id: "yang-shaohou", note: "Son of Yang Jianhou [S4]."}
+  - {id: "yang-chengfu", born: 1883, died: 1936, note: "Son of Yang Jianhou [S20] ✔. Standardised and popularised the large frame; moved to Shanghai in the 1920s [S4]."}
+  - {id: "niu-chunming", born: 1881, died: 1961, note: "Listed as a disciple of Yang Jianhou [S4]."}
+  - {id: "dong-yingjie"}
+  - {id: "chen-weiming", note: "Author of Taijiquan Shu and Taiji Da Wen, 1925–29 [S14]."}
+  - {id: "fu-zhongwen", born: 1903, died: 1994}
+  - {id: "li-yaxuan", born: 1894, died: 1976}
+  - {id: "zheng-manqing", note: "Shortened and simplified the form [S4]. Strongly endorsed the Zhang Sanfeng myth during the Cultural Revolution [S8] ✔."}
+  - {id: "yang-shouzhong", died: 1985, note: "Yang Chengfu's eldest son; in Hong Kong from 1949; died 1985 per the page [S4]."}
+  - {id: "ip-tai-tak", born: 1929, died: 2004}
+  - {id: "chu-king-hung", note: "Heads the ITCCA [S4]."}
+  - {id: "yang-zhenduo", born: 1926, died: 2020, note: "\"Fourth Lineage Holder\" [S4]."}
+  - {id: "yang-jun", note: "Named Fifth Lineage Holder in 2009 [S4]."}
+  - {id: "fu-sheng-yuan", born: 1931, died: 2017}
+  - {id: "zhao-bin", born: 1906, died: 1999}
+  - {id: "zhao-youbin", note: "Called the current head and senior lineage holder of his branch [S4]."}
+  - {id: "wu-yuxiang", born: 1812, died: 1880, note: "Wealthy family of Yongnian, Hebei [S5]. zh.wiki says he helped Yang Luchan go to study with Chen Changxing [S2]. His writings may have linked the art to taiji philosophy [S1]."}
+  - {id: "li-yiyu", born: 1832, died: 1892, note: "Nephew of Wu Yuxiang. His 1881 manual says \"It is not known who Taiji Boxing came from\" [S16] ✔."}
+  - {id: "li-qixuan", born: 1835, died: 1899, note: "Nephew of Wu Yuxiang [S5]."}
+  - {id: "hao-weizhen", born: 1849, died: 1920, note: "The first outsider to master the art; received Li Yiyu's handwritten manual in 1881 [S16] (that detail unchecked)."}
+  - {id: "hao-yueru", born: 1877, died: 1935, note: "The research file names no teacher for him."}
+  - {id: "hao-shaoru", died: 1983, years: "1907 or 1908–1983", note: "Published Wu Yuxiang Style Taiji Boxing in 1963, with commentary by Gu Liuxin [S5][S14]."}
+  - {id: "wu-quanyou", born: 1834, died: 1902, note: "Generation 1 of Wu style [S6]."}
+  - {id: "wang-maozhai"}
+  - {id: "guo-fen"}
+  - {id: "wu-jianquan", born: 1870, died: 1942, note: "Generation 2; treated as co-founder by the family. Founded the Jianquan Taijiquan Association (鑑泉太極拳社) in Shanghai, 1935 [S6]."}
+  - {id: "wu-tunan"}
+  - {id: "wu-gongyi", born: 1900, died: 1970, note: "Generation 3. Moved the family headquarters to Hong Kong, 1948 [S6]."}
+  - {id: "wu-gongzao", born: 1903, died: 1983, note: "Generation 3. Author of Wu Family T'ai Chi Ch'uan (吳家太極拳), dated 1935 [S18][S14] or cited in a 1980 edition [S6]."}
+  - {id: "wu-yinghua", born: 1907, died: 1997, note: "Generation 3. Stayed in Shanghai with her husband Ma Yueliang. The page calls her both Gongyi's sister and Quanyou's granddaughter (inconsistent) [S6]."}
+  - {id: "sun-lutang", born: 1861, died: 1932, note: "Merged his earlier xingyi and bagua practice with taiji while keeping three distinct systems [S17] ✔; his xingyi and bagua teachers are not named. Taijiquan Xue: preface October 1919, published June 1921 [S17] ✔."}
+  - {id: "sun-cunzhou", born: 1893, died: 1963, note: "Child of Sun Lutang [S7]."}
+  - {id: "sun-jianyun", born: 1914, died: 2003, note: "Child of Sun Lutang [S7]; wrote Taiji Boxing (1957) [S14]."}
+  - {id: "avior-cohen", note: "Living; Chen taijiquan, Chen Village lineage, as [BJ] states; his own teachers not given."}
+  - {id: "chen-zhonghua", note: "Living; Chen taijiquan, Practical Method lineage [BJ]; also Neil Ripski's teacher (drunken-boxing tree)."}
+  - {id: "neil-ripsky", note: "Living; head of Red Jade Martial Arts. Full-time Practical Method course with Chen Zhonghua, Jan–Apr 2004, Edmonton [RJ24]. See drunken-boxing.yaml."}
+  - {id: "jonathan-bluestein", note: "Living; head of Blue Jade; name and role only [BJ]."}
+
+links:
+  - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
+  - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
+  - {teacher: "wang-zongyue", student: "jiang-fa", kind: "uncertain", source: "s2", note: "Disputed. Also: S9, S15. Wu Yuxiang (per zh.wiki) has Wang pass the art to Jiang Fa [S2]; Zhaobao's chain likewise [S9]. Tang Hao says it is \"not clear where\" the claim that Wang taught Jiang Fa came from [S15] ✔ ✎ (was: finds \"no basis\")."}
+  - {teacher: "jiang-fa", student: "chen-changxing", kind: "uncertain", source: "s2", note: "Disputed. Also: S11, S22. Asserted in Wu Yuxiang's version (per zh.wiki) [S2], Yang Chengfu's account and Jin Enzhong's genealogy (per Wile) [S11]. Chen Ziming (1932): Jiang Fa was Chen Wangting's contemporary, and the claim that he taught Changxing \"is actually a mistake\" [S22] ✔. The mark is on Chen Ziming's rebuttal; the assertions are unchecked."}
+  - {teacher: "chen-bingwang", student: "chen-changxing", kind: "uncertain", source: "s22", note: "Disputed. Per the Chen genealogy, Changxing's skill came from his father Chen Bingwang [S22] ✔. Kind disputed only because rival teachers (Wang Zongyue, Jiang Fa) are claimed for Changxing; this is the Chen-side and historians' account."}
+  - {teacher: "chen-changxing", student: "li-baikui", kind: "student", source: "s20", note: "Yang Chengfu's 1931 chart lists Chen Changxing's students as Yang Luchan, Li Baikui, and his sons and nephews (unnamed) [S20] ✔ ✎ (was: their sons and nephews)."}
+  - {teacher: "chen-youben", student: "chen-qingping", kind: "uncertain", source: "s22", note: "Disputed. Chen Ziming: Chen Qingping was Chen Youben's most talented student [S22] ✔, so Qingping's taiji would be Chen-derived. Rival version: Zhang Yan, on Zhaobao's own chain [S9]."}
+  - {teacher: "chen-xin", student: "chen-ziming", kind: "student", source: "s22", note: "Chen Ziming calls Chen Xin \"my teacher\" [S22] ✔."}
+  - {teacher: "chen-fake", student: "chen-zhaokui", kind: "student", source: "s3", note: "Family. Zhaokui is Fake's son and brought Fake's Beijing method to the village, where it became New Frame [S3]."}
+  - {teacher: "chen-zhaopi", student: "chen-xiaowang", kind: "student", source: "s3", note: "The \"Four Buddha's Warrior Attendants\" (Four Jingang / Four Tigers) are named as students of Zhaopi and Zhaokui as a group; promoted the style overseas from 1983 [S3]."}
+  - {teacher: "chen-zhaokui", student: "chen-xiaowang", kind: "student", source: "s3", note: "See the Chen Zhaopi link: the page names the four as students of both, without splitting [S3]."}
+  - {teacher: "jiang-fa", student: "xing-xihuai", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage, cited to lineage-side books and sites [S9]."}
+  - {teacher: "xing-xihuai", student: "zhang-chuchen", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
+  - {teacher: "zhang-chuchen", student: "chen-jingbo", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
+  - {teacher: "chen-jingbo", student: "zhang-zongyu", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
+  - {teacher: "zhang-zongyu", student: "zhang-yan", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
+  - {teacher: "zhang-yan", student: "chen-qingping", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage makes Chen Qingping 7th generation [S9]; another version makes him 5th, with Jiang Fa teaching in Zhaobao about 1644–1651 [S13] ✔. Rival version: Chen Youben as his teacher [S22] ✔."}
+  - {teacher: "chen-qingping", student: "he-zhaoyuan", kind: "student", source: "s9", note: "Stated only in Zhaobao's own lineage list [S9]."}
+  - {teacher: "chen-changxing", student: "yang-luchan", kind: "student", source: "s1", note: "Also: S2, S3, S4, S11, S16, S20. From 1820 [S4]. DISPUTED length of study: 18 years [S1]; \"more than ten years\" (Li Yiyu 1881) [S16] ✔; about ten years (Wile's reading of Li) [S11]. DISPUTED circumstances: bondservant thesis [S11]; Wu Yuxiang helped him go (zh.wiki) [S2]. Also in Yang Chengfu's 1931 chart [S20] ✔."}
+  - {teacher: "yang-luchan", student: "yang-fenghou", kind: "student", source: "s4", note: "Family. Also: S20. Listed as Yang Luchan's son in the documented lineage [S4]; the research file does not separately state that Luchan taught him."}
+  - {teacher: "yang-luchan", student: "yang-banhou", kind: "student", source: "s4", note: "Family. Also: S20. Second son [S4]; the research file does not separately state that Luchan taught him."}
+  - {teacher: "yang-luchan", student: "yang-jianhou", kind: "student", source: "s4", note: "Family. Also: S20. Third son [S4]; the research file does not separately state that Luchan taught him."}
+  - {teacher: "yang-fenghou", student: "yang-zhaolin", kind: "student", source: "s4", note: "Family. Also: S20. Taught his son Zhaolin [S20] ✔."}
+  - {teacher: "yang-jianhou", student: "yang-chengfu", kind: "student", source: "s4", note: "Family. Also: S20. Taught his son Zhaoqing, i.e. Chengfu [S20] ✔."}
+  - {teacher: "yang-jianhou", student: "yang-shaohou", kind: "student", source: "s4", note: "Family. Shaohou is Jianhou's son [S4]; teaching not separately stated."}
+  - {teacher: "yang-jianhou", student: "niu-chunming", kind: "disciple", source: "s4"}
+  - {teacher: "yang-chengfu", student: "dong-yingjie", kind: "student", source: "s4"}
+  - {teacher: "yang-chengfu", student: "chen-weiming", kind: "student", source: "s4", note: "Also: S14."}
+  - {teacher: "yang-chengfu", student: "fu-zhongwen", kind: "student", source: "s4"}
+  - {teacher: "yang-chengfu", student: "li-yaxuan", kind: "student", source: "s4"}
+  - {teacher: "yang-chengfu", student: "zheng-manqing", kind: "student", source: "s4"}
+  - {teacher: "yang-chengfu", student: "yang-shouzhong", kind: "student", source: "s4", note: "Family. Shouzhong is Chengfu's eldest son and heads a branch [S4]; teaching not separately stated."}
+  - {teacher: "yang-shouzhong", student: "ip-tai-tak", kind: "student", source: "s4"}
+  - {teacher: "yang-shouzhong", student: "chu-king-hung", kind: "student", source: "s4"}
+  - {teacher: "yang-zhenduo", student: "yang-jun", kind: "student", source: "s4", note: "Fourth to Fifth Lineage Holder (2009) [S4]."}
+  - {teacher: "fu-zhongwen", student: "fu-sheng-yuan", kind: "student", source: "s4"}
+  - {teacher: "zhao-bin", student: "zhao-youbin", kind: "student", source: "s4"}
+  - {teacher: "yang-luchan", student: "wu-yuxiang", kind: "student", source: "s5", note: "Also: S16. About ten years from the early 1840s, in the Wu family's pharmacy premises [S5]. Li Yiyu: Wu got only the \"general idea\", because Yang was \"not willing to teach just anyone\" [S16] ✔."}
+  - {teacher: "chen-qingping", student: "wu-yuxiang", kind: "student", source: "s5", note: "Also: S16, S17. At Zhaobao, Huaiqing prefecture, Henan. DISPUTED duration: \"over a month\" (Li Yiyu 1881 [S16] ✔; en.wiki [S5]) versus \"several months\" (Sun Lutang 1919/1921 [S17] ✔)."}
+  - {teacher: "wu-yuxiang", student: "li-yiyu", kind: "disciple", source: "s5", note: "Also: S16. Nephew; Wu's nephews were his only disciples [S5]. Began learning in 1853 [S16] ✔."}
+  - {teacher: "wu-yuxiang", student: "li-qixuan", kind: "disciple", source: "s5", note: "Nephew; Wu's nephews were his only disciples [S5]."}
+  - {teacher: "li-yiyu", student: "hao-weizhen", kind: "disciple", source: "s5", note: "Also: S16. Li Yiyu's disciple [S5]; received Li's handwritten manual in 1881 [S16] (left unmarked in the verification log)."}
+  - {teacher: "hao-yueru", student: "hao-shaoru", kind: "student", source: "s5"}
+  - {teacher: "hao-weizhen", student: "sun-lutang", kind: "student", source: "s5", note: "Also: S7. Taught by Hao Weizhen in Beijing from 1914 [S5]."}
+  - {teacher: "yang-luchan", student: "wu-quanyou", kind: "student", source: "s4", note: "Also: S6."}
+  - {teacher: "yang-banhou", student: "wu-quanyou", kind: "disciple", source: "s4", note: "Also: S6. Yang Banhou was Wu Quanyou's \"first formal teacher\" [S4]."}
+  - {teacher: "wu-quanyou", student: "wang-maozhai", kind: "student", source: "s6"}
+  - {teacher: "wu-quanyou", student: "guo-fen", kind: "student", source: "s6"}
+  - {teacher: "wu-quanyou", student: "wu-jianquan", kind: "student", source: "s6", note: "Inferred from the generation table (gen. 1 to gen. 2) [S6]; the research file does not state the relation."}
+  - {teacher: "wu-jianquan", student: "wu-tunan", kind: "student", source: "s2"}
+  - {teacher: "wu-jianquan", student: "wu-gongyi", kind: "student", source: "s6", note: "Inferred from the generation table (gen. 2 to gen. 3) [S6]."}
+  - {teacher: "wu-jianquan", student: "wu-gongzao", kind: "student", source: "s6", note: "Inferred from the generation table (gen. 2 to gen. 3) [S6]."}
+  - {teacher: "wu-jianquan", student: "wu-yinghua", kind: "student", source: "s6", note: "Inferred from the generation table (gen. 2 to gen. 3) [S6]."}
+  - {teacher: "yang-shaohou", student: "sun-lutang", kind: "informal", source: "s7", note: "The Sun-style page lists influence from Yang Shaohou [S7]."}
+  - {teacher: "yang-chengfu", student: "sun-lutang", kind: "informal", source: "s7", note: "The Sun-style page lists influence from Yang Chengfu [S7]."}
+  - {teacher: "wu-jianquan", student: "sun-lutang", kind: "informal", source: "s7", note: "The Sun-style page lists influence from Wu Jianquan [S7]."}
+  - {teacher: "sun-lutang", student: "sun-cunzhou", kind: "student", source: "s7", note: "Family. Listed among Sun Lutang's children in the Sun-style section [S7]; teaching not separately stated."}
+  - {teacher: "sun-lutang", student: "sun-jianyun", kind: "student", source: "s7", note: "Family. Listed among Sun Lutang's children in the Sun-style section [S7]; teaching not separately stated."}
+  - {teacher: "avior-cohen", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
+  - {teacher: "chen-zhonghua", student: "neil-ripsky", kind: "student", source: "rj15", note: "Also: RJ24. Chen taijiquan; full-time course Jan–Apr 2004, Edmonton [RJ24]."}
+  - {teacher: "chen-zhonghua", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}

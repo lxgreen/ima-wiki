@@ -1,0 +1,120 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: baguazhang
+name: Baguazhang
+hanzi: 八卦掌
+alsoKnownAs: [Bagua Zhang, Pa Kua Chang, Eight Trigram Palm]
+family: Internal arts
+summary: Circle walking, the mother palms, the animals of Yin style, linking sets, pair practice and weapons. Branches differ; keep what your line teaches.
+sources:
+  - {title: Baguazhang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Baguazhang"}
+  - {title: Cheng-style baguazhang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Cheng-style_baguazhang"}
+  - {title: Yin-style baguazhang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yin-style_baguazhang"}
+  - {title: Baguazhang training contents, by: YMAA, url: "https://ymaa.com/articles/baguazhang-training-contents"}
+  - {title: Ma Gui Bagua System, by: Sydney Ma Gui Bagua study group, url: "https://sites.google.com/site/sydmagui/ma-gui-bagua-system"}
+  - {title: "八卦拳學 (A Study of Bagua Boxing)", by: "Sun Lutang, translated by Paul Brennan", year: 1917, url: "https://brennantranslation.wordpress.com/2015/04/30/the-bagua-manual-of-sun-lutang/"}
+  - {title: "八卦掌簡編 (A Concise Book of Bagua Palming)", by: "Yin Yuzhang, translated by Paul Brennan", year: 1932, url: "https://brennantranslation.wordpress.com/2017/04/27/the-bagua-manual-of-yin-yuzhang/"}
+  - {title: "八卦劍學 (A Study of Bagua Sword)", by: "Sun Lutang, translated by Paul Brennan", year: 1927, url: "https://brennantranslation.wordpress.com/2015/04/26/bagua-sword/"}
+sections:
+  - name: Standing
+    items:
+      - Zhan zhuang
+      - Gongfu Zhuang | 功夫樁
+      - Wuji posture | 無極
+      - Taiji posture | 太極
+  - name: Circle walking
+    items:
+      - Turning the circle
+      - Ding Shi | 定式
+  - name: Mother palms
+    items:
+      - Single Change Palm | 單換掌
+      - Double Change Palm | 雙換掌
+      - Smooth Posture Palm | 順勢掌
+      - Eight mother palms | 八大母掌
+  - name: Animal systems
+    note: Yin style, Xie Peiqi line.
+    items: [Lion, Unicorn, Snake, Bear, Dragon, Phoenix, Rooster, Monkey]
+  - name: Eight trigram forms
+    note: "Cheng line, in the order of Sun Lutang's 1917 book: Hawk stands where Yin style has Rooster."
+    items:
+      - Lion form | 獅形
+      - Unicorn form | 麟形
+      - Snake form | 蛇形
+      - Hawk form | 鷂形
+      - Dragon form | 龍形
+      - Bear form | 熊形
+      - Phoenix form | 鳳形
+      - Monkey form | 猴形
+  - name: Named palms
+    note: "The palms that make up the eight techniques of Yin Yuzhang's 1932 book."
+    items:
+      - Switching palm | 換掌
+      - Connecting palm | 搭掌
+      - Spreading palm | 開掌
+      - Threading palm | 穿掌
+      - Pouncing palm | 撲掌
+      - Propping palm | 托掌
+      - Smacking palm | 搷掌
+      - Carrying palm | 挑掌
+      - Shocking palm | 震掌
+      - Bracing palm | 掖掌
+      - Raising palm | 撩掌
+      - Thrusting palm | 沖掌
+      - Slicing palm | 切掌
+      - Pushing palm | 推掌
+      - Checking palm | 截掌
+      - Slashing palm | 削掌
+      - Smashing palm | 砸掌
+      - Throwing palm | 摔掌
+      - Chopping palm | 批掌
+      - Embracing palm | 抱掌
+      - Closing palm | 閉掌
+      - Seeking palm | 探掌
+      - Bumping palm | 靠掌
+      - Pressing palm, solo | 擠掌
+      - Crashing palm | 撞掌
+  - name: Sets
+    items:
+      - Ba Xing Zhang
+      - Long Xing Baguazhang
+      - Jiu Gong San Pan Zhang
+      - You Shen Bagua Lian Huan Zhang
+      - Sixty-four hands | 六十四手
+  - name: Pair practice
+    items: [Changing palms, Drawing and leading, Spearing palms, Pressing palm, Coiling palms, Baguazhang Dui Lian]
+  - name: Weapons
+    items:
+      - Bagua Dao | 八卦刀
+      - Bagua Jian | 八卦劍
+      - name: Bagua sword of Sun Lutang
+        hanzi: 八卦劍學
+        note: "Cheng line, by the 1927 book: two opening postures, then one sword technique for each trigram, walked on the circle. English names are the translator's."
+        items:
+          - Nonpolarity sword posture | 無極劍
+          - Grand polarity sword posture | 太極劍
+          - Qian trigram sword | 乾卦劍
+          - Kun trigram sword | 坤卦劍
+          - Kan trigram sword | 坎卦劍
+          - Li trigram sword | 離卦劍
+          - Zhen trigram sword | 震卦劍
+          - Gen trigram sword | 艮卦劍
+          - Xun trigram sword | 巽卦劍
+          - Dui trigram sword | 兌卦劍
+      - name: Ten basic actions of the Bagua sword
+        hanzi: 八卦劍應用要法十字
+        note: "Chapter fourteen of the same book."
+        items:
+          - Sword carrying | 挑
+          - Sword propping | 托
+          - Sword smearing | 抹
+          - Sword hanging | 掛
+          - Sword slicing | 㓲
+          - Sword gathering | 搜
+          - Sword sealing | 閉
+          - Sword sweeping | 掃
+          - Sword complying | 順
+          - Sword checking | 截
+      - Deer horn knives | 鹿角刀
+      - Staff
+      - Spear

@@ -1,0 +1,82 @@
+# Choy Li Fut: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: choy-li-fut
+title: "Choy Li Fut"
+
+sources:
+  - id: s18
+    title: "Choy Li Fut (English Wikipedia)"
+    foundAt: "https://en.wikipedia.org/wiki/Choy_Li_Fut"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text). Cites lineage books and sites."
+  - id: s19
+    title: "Jeong Yim (English Wikipedia)"
+    foundAt: "https://en.wikipedia.org/wiki/Jeong_Yim"
+    changes: "Read for Gong's lineage research (encyclopedia, full-text). Partisan in tone. At verification it was a two-paragraph stub with no sources; it still gives 1824–1893, 張炎 / 張鴻勝, Xinhui and the teachers Li Yau-san, Chan Heung and monk Ching Cho, but not the rest of the Hung Sing-side narrative."
+  - id: s20
+    title: "Benjamin Judkins (2013), Lives of the Chinese martial artists (5): Lau Bun, Kung Fu Tea"
+    foundAt: "https://chinesemartialstudies.com/2013/02/20/lives-of-the-chinese-martial-artists-5-lau-bun-a-kung-fu-pioneer-in-america/"
+    changes: "Read for Gong's lineage research (blog, full-text). Scholar's blog essay; relies on Zeng Zhaosheng, Guangdong Wushu Shi (1989)."
+  - id: s21
+    title: "Great-Grandmaster Jeong Yim, Plum Blossom International Federation (Doc-Fai Wong)"
+    foundAt: "https://plumblossom.net/ChoyLiFut/jeongyim.html"
+    changes: "Read for Gong's lineage research (lineage site, full-text). King Mui side, partisan."
+  - id: s22
+    title: "Kung Fu Magazine forum thread titles (not opened): 'Cheung Hung Sing and the intentional spread of misinformation by bitter rivals'; 'Choy Lee Fut does not own the Hung Sing name'"
+    foundAt: "https://forum.kungfumagazine.com/t/cheung-hung-sing-and-the-intentiol-spread-of-misinformation-by-bitter-rivals/59990"
+    changes: "Read for Gong's lineage research (forum, summary-only). Only the titles were seen. Second thread: https://forum.kungfumagazine.com/t/choy-lee-fut-does-not-own-the-hung-sing-name/56686"
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "king-mui", name: "King Mui / Chan family line", startsAt: ["chan-heung"]}
+  - {id: "hung-sing", name: "Fut San Hung Sing", startsAt: ["jeong-yim"]}
+  - {id: "buk-sing", name: "Buk Sing", startsAt: ["tam-sam"]}
+
+people:
+  - {id: "chan-heung", born: 1806, note: "Born 23 Aug 1806, King Mui 京梅, San Woi; formally founded the style 1836; sent out 18 disciples 1848; returned home 1867; died aged 69 [S18]. 'Recognised as founder internationally' is tagged [S19] but marked ⚠ not in source text."}
+  - {id: "chan-yuen-wu", note: "Chan Heung's uncle; taught him Fut Gar."}
+  - {id: "li-yau-san", note: "Taught Chan Heung Li Gar [S18]."}
+  - {id: "choy-fook", note: "Monk; taught Chan Heung Choy Gar [S18]. The characters 蔡福 given in the research file are marked ⚠ not in source text, so they are left out here. Earlier figures 獨杖禪師 and 至善禪師 are named above him as legendary-level, with no stated link."}
+  - {id: "chan-on-pak", note: "Son of Chan Heung."}
+  - {id: "chan-koon-pak", note: "Son of Chan Heung."}
+  - {id: "chan-yiu-chi"}
+  - {id: "chan-sun-chiu", years: "died 22 Apr 2013"}
+  - {id: "hu-yuen-chou", note: "Teacher of Doc-Fai Wong."}
+  - {id: "doc-fai-wong", note: "Called a 5th-generation King Mui successor [S18]; head of the Plum Blossom International Federation, the King Mui side of the Jeong Yim dispute [S21]."}
+  - {id: "jeong-yim", years: "1824–1893 [S19]; death date not agreed, probably 1893–94 (Judkins) [S20]", note: "Head of the Fut San Hung Sing hall. DISPUTED: whether he was only Chan Heung's student or a co-founder with his own training (see links). Also disputed: his death (pier ambush at 33 vs illness at about 69 vs rumoured poisoning) [S19] and birthplace (Xinhui vs Sanshui) [S19], both ⚠ not in the current source text (S19 now gives only Xinhui). Partisan forum threads exist [S22]."}
+  - {id: "ching-cho", note: "Monk; named by the Hung Sing side as Jeong Yim's teacher 1841–1849 [S19]."}
+  - {id: "chan-ngau-sing", note: "Hung Sing successor. Characters 陳偶成 and dates 1864–1926 appear in the research file but are marked ⚠ not in S18 or S19, so they are left out here."}
+  - {id: "yuen-hai", note: "Hung Sing successor. Characters 阮系 appear in the research file but are marked ⚠ not in S18 or S19."}
+  - {id: "lui-charn"}
+  - {id: "tam-sam", note: "Founder of Buk Sing 北勝 [S18]. Dates 1873–1942 in the research file are marked ⚠ not in S18 or S19, so they are left out here."}
+
+links:
+  - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar."}
+  - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar."}
+  - {teacher: "choy-fook", student: "chan-heung", kind: "student", source: "s18", note: "Choy Gar."}
+  - {teacher: "chan-heung", student: "chan-on-pak", kind: "student", source: "s18", note: "Family. Son."}
+  - {teacher: "chan-heung", student: "chan-koon-pak", kind: "student", source: "s18", note: "Family. Son."}
+  - {teacher: "chan-on-pak", student: "chan-yiu-chi", kind: "student", source: "s18", note: "The research file gives 'sons Chan On-pak and Chan Koon-pak → Chan Yiu-chi' without saying which son; recorded from both."}
+  - {teacher: "chan-koon-pak", student: "chan-yiu-chi", kind: "student", source: "s18", note: "See the Chan On-pak link."}
+  - {teacher: "chan-yiu-chi", student: "chan-sun-chiu", kind: "student", source: "s18"}
+  - {teacher: "hu-yuen-chou", student: "doc-fai-wong", kind: "student", source: "s18"}
+  - {teacher: "chan-heung", student: "jeong-yim", kind: "student", source: "s19", note: "Also: S21. Both sides name Chan Heung as a teacher. King Mui side: Jeong Yim was Chan Heung's student, appointed by him in 1867 to head the Fut San Hung Sing studio (founded 1848 by Chan Din-yao and Chan Din-fune); the 'co-founder' story comes from a fictional storybook by 'Nim Fut San Yen' [S21]. Hung Sing side: he learned from Chan Heung from c.1836 [S19] (the date is ⚠ not in the current S19 text)."}
+  - {teacher: "ching-cho", student: "jeong-yim", kind: "uncertain", source: "s19", note: "Disputed. Hung Sing side: 1841–1849 with the monk Ching Cho, who sent him to Foshan and named him Hung-sing [S19]; S19 still names Ching Cho as a teacher, but the dates and narrative are ⚠ not in the current text. King Mui side treats him as Chan Heung's student only [S21]."}
+  - {teacher: "li-yau-san", student: "jeong-yim", kind: "uncertain", source: "s19", note: "Disputed. Hung Sing side: learned from Li Yau-san as a child [S19]; S19 still names Li Yau-san as a teacher. Not part of the King Mui account [S21]."}
+  - {teacher: "jeong-yim", student: "chan-heung", kind: "exchange", confidence: "low", source: "s19", note: "Told as jeong-yim teaching chan-heung. Disputed. Hung Sing side: Jeong Yim, as 'co-founder', shared Ching Cho's Fut Gar with Chan Heung in Hong Kong (1864–67) [S19] ⚠ not in source text. King Mui side calls the co-founder story fiction [S21]."}
+  - {teacher: "jeong-yim", student: "chan-ngau-sing", kind: "student", source: "s18", note: "Also: S19. Named as a successor; the research file's marks on this line cover only characters, dates and the Lui Charn → Tam Sam step."}
+  - {teacher: "jeong-yim", student: "yuen-hai", kind: "student", source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
+  - {teacher: "jeong-yim", student: "lui-charn", kind: "student", source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
+  - {teacher: "lui-charn", student: "tam-sam", kind: "student", source: "s18", note: "en.wikipedia warns that accounts of Tam Sam's training and split from Lui Charn vary and should be treated with caution [S18]."}
