@@ -46,6 +46,12 @@ sources:
     foundAt: "https://cookdingskitchen.blogspot.com/2010/09/hung-gar-master-chiu-wai.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
+  - id: "kft-mok-kwai-lan"
+    title: "Lives of Chinese Martial Artists (11): Mok Kwai Lan - The Mistress of Hung Gar"
+    creators: [Benjamin Judkins]
+    published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 13 May 2018"
+    foundAt: "https://chinesemartialstudies.com/2018/05/13/lives-of-chinese-martial-artists-11-mok-kwai-lan-the-mistress-of-hung-gar/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: Mok Kwai Lan, wife (concubine) of Wong Fei Hung, trained first by her uncle in Mok Gar; ran Hung Gar schools in Hong Kong (1944-1969, then to 1980); best-known student Lee Chan Wor; died in Hong Kong on 3 November 1982, aged 90."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -89,6 +95,8 @@ people:
   - {id: "chiu-kow", born: 1895, died: 1995, note: "1895-1995 [cdk-chiu-wai]."}
   - {id: "siu-ying", born: 1904, died: 2002, note: "1904-2002 [cdk-chiu-wai]."}
 
+  - {id: "mok-kwai-lan", note: "Wife (concubine) of Wong Fei Hung; after his death headed Hung Gar schools in Hong Kong [kft-mok-kwai-lan]."}
+  - {id: "lee-chan-wor"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -115,3 +123,4 @@ links:
   - {teacher: "lam-sai-wing", student: "siu-ying", kind: "disciple", source: "cdk-chiu-wai"}
   - {teacher: "chiu-kow", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His father, from age seven."}
   - {teacher: "siu-ying", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His mother, from age seven."}
+  - {teacher: "mok-kwai-lan", student: "lee-chan-wor", kind: "student", source: "kft-mok-kwai-lan", note: "Called her best-known student [kft-mok-kwai-lan]."}
