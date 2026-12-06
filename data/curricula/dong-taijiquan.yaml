@@ -1,0 +1,18 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: dong-taijiquan
+name: Dong style Taijiquan
+hanzi: 董氏太極拳
+family: Internal arts
+summary: The taijiquan of Dong Yingjie's line, as the Taoist Lifestyle page on him describes it. It joins the Yang large and small frames with Wu (Hao) internal methods and martial applications. A long form and a fast form, three weapons and push hands.
+taughtIn:
+  - {lineage: taijiquan, person: dong-yingjie}
+sources:
+  - {title: "Dong Yingjie (董英傑)", by: Taoist-Lifestyle.Com, url: "https://www.taoist-lifestyle.com/lineage-dong-yingjie"}
+sections:
+  - name: Hand forms
+    items: [Traditional Long Form, "Yingjie Fast Form | 英傑快拳"]
+  - name: Weapons
+    items: [Sword, Saber, Spear]
+  - name: Partner work
+    items: [Push hands]

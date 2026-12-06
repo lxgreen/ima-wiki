@@ -117,6 +117,51 @@ sources:
     published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
     foundAt: "http://www.chinafrominside.com/ma/taiji/FZQinterview.html"
     changes: "Read on 2026-12-06 for Chen Fake's students. Facts only; the article's text and translations stay on the site."
+  - id: "tl-tradition"
+    title: "Our Taoist Tradition: Neidan, Cultivation and Lineage"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/our-taoist-tradition"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-vercammen"
+    title: "Prof. dr. Dan K.J. Vercammen"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/dan-vercammen"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-fu-qinglong"
+    title: "Fu Qinglong (傅青龍)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-fu-qinglong"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-yue-huanzhi"
+    title: "Yue Huanzhi (樂奐之)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-yue-huanzhi"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-tian-zhaolin"
+    title: "Tian Zhaolin (田兆麟)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-tian-zhaolin"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-dong-yingjie"
+    title: "Dong Yingjie (董英傑)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-dong-yingjie"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-shen-hongxun"
+    title: "Shen Hongxun (沈洪勳)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-shen-hongxun"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-woestenborghs"
+    title: "An Woestenborghs"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/an-woestenborghs"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-verkade"
+    title: "Angela J.H. Verkade (Fu Danrong)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/angela-verkade"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -125,7 +170,7 @@ linkKinds:
   legendary: "A traditional attribution the research marks as legend."
   uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
   exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
-  other-art: "Not used in this lineage."
+  other-art: "A teacher from another art (the note names it)."
 
 lines:
   - {id: "chen", name: "Chen style", startsAt: ["chen-wangting"]}
@@ -168,7 +213,7 @@ people:
   - {id: "yang-shaohou", note: "Son of Yang Jianhou [S4]."}
   - {id: "yang-chengfu", born: 1883, died: 1936, note: "Son of Yang Jianhou [S20] ✔. Standardised and popularised the large frame; moved to Shanghai in the 1920s [S4]."}
   - {id: "niu-chunming", born: 1881, died: 1961, note: "Listed as a disciple of Yang Jianhou [S4]."}
-  - {id: "dong-yingjie"}
+  - {id: "dong-yingjie", born: 1897, died: 1961, note: "Born 8 November 1897; the page says 1898 is often printed, and its own title gives 1898 [tl-dong-yingjie]. Opened a taijiquan school in Hong Kong in 1936; wrote Taiji Boxing Explained (1948) [tl-dong-yingjie]."}
   - {id: "chen-weiming", note: "Author of Taijiquan Shu and Taiji Da Wen, 1925–29 [S14]."}
   - {id: "fu-zhongwen", born: 1903, died: 1994}
   - {id: "li-yaxuan", born: 1894, died: 1976}
@@ -232,6 +277,25 @@ people:
   - {id: "li-jingwu"}
   - {id: "shen-jiazhen"}
   - {id: "gu-liuxin"}
+  - {id: "tian-zhaolin", born: 1891, note: "Born in Beijing; died 1959 or 1960 (the page gives both) [tl-tian-zhaolin]. Taught a middle frame between the small and large frames [tl-tian-zhaolin]."}
+  - {id: "tian-yingjia"}
+  - {id: "wang-chengjie"}
+  - {id: "chen-yanlin", note: "Author of a 1943 manual on taijiquan and its weapons [tl-tian-zhaolin]."}
+  - {id: "ye-dami"}
+  - {id: "liu-yingzhou"}
+  - {id: "li-zengkui"}
+  - {id: "li-xiangyuan"}
+  - {id: "dong-huling"}
+  - {id: "yue-huanzhi", note: "Years c. 1900–1960; a caption gives 1899 [tl-yue-huanzhi]. Learned Chen style as a child in Henan, teacher not named; moved to Shanghai before the Second World War [tl-yue-huanzhi]."}
+  - {id: "shen-hongxun", born: 1939, died: 2011, note: "Taught Buqi and Taiji Wuxigong; his teachers also included others in qigong, tuina and meditation [tl-shen-hongxun]."}
+  - {id: "gu-meisheng"}
+  - {id: "xie-rongkang"}
+  - {id: "kao-tao"}
+  - {id: "monica-esposito", born: 1962, died: 2011, note: "Scholar; her MA thesis was on Shen Hongxun's Wuxigong [tl-shen-hongxun]."}
+  - {id: "fu-qinglong", note: "Learned Hebei Xingyi and Cheng style Bagua from teachers the page does not name; took only a few closed-door students [tl-fu-qinglong]."}
+  - {id: "dan-vercammen", note: "Studied at Fudan University in 1985–1986 [tl-shen-hongxun]."}
+  - {id: "an-woestenborghs", born: 1955, died: 2019, note: "Began Yang style in Belgium about 1980 in the Zheng Manqing tradition, teacher not named [tl-woestenborghs]."}
+  - {id: "angela-verkade"}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -260,7 +324,7 @@ links:
   - {teacher: "yang-jianhou", student: "yang-chengfu", kind: "student", source: "s4", note: "Family. Also: S20. Taught his son Zhaoqing, i.e. Chengfu [S20] ✔."}
   - {teacher: "yang-jianhou", student: "yang-shaohou", kind: "student", source: "s4", note: "Family. Shaohou is Jianhou's son [S4]; teaching not separately stated."}
   - {teacher: "yang-jianhou", student: "niu-chunming", kind: "disciple", source: "s4"}
-  - {teacher: "yang-chengfu", student: "dong-yingjie", kind: "student", source: "s4"}
+  - {teacher: "yang-chengfu", student: "dong-yingjie", kind: "student", source: "s4", note: "Also: tl-dong-yingjie (principal disciple and assistant), tl-tradition."}
   - {teacher: "yang-chengfu", student: "chen-weiming", kind: "student", source: "s4", note: "Also: S14."}
   - {teacher: "yang-chengfu", student: "fu-zhongwen", kind: "student", source: "s4"}
   - {teacher: "yang-chengfu", student: "li-yaxuan", kind: "student", source: "s4"}
@@ -331,3 +395,30 @@ links:
   - {teacher: "chen-fake", student: "li-jingwu", kind: "student", source: "cfi-feng-zhiqiang"}
   - {teacher: "chen-fake", student: "shen-jiazhen", kind: "student", source: "cfi-feng-zhiqiang"}
   - {teacher: "chen-fake", student: "gu-liuxin", kind: "student", source: "cfi-feng-zhiqiang"}
+  - {teacher: "yang-jianhou", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "His first teacher, in the older small frame. Also: tl-tradition."}
+  - {teacher: "yang-shaohou", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "Small frame, after Yang Jianhou's death. Also: tl-tradition."}
+  - {teacher: "yang-chengfu", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "Large frame. Also: tl-tradition."}
+  - {teacher: "tian-zhaolin", student: "tian-yingjia", kind: "student", source: "tl-tian-zhaolin", note: "Family. Son and successor."}
+  - {teacher: "tian-zhaolin", student: "wang-chengjie", kind: "disciple", source: "tl-tian-zhaolin", note: "Adopted disciple."}
+  - {teacher: "tian-zhaolin", student: "chen-yanlin", kind: "student", source: "tl-tian-zhaolin"}
+  - {teacher: "tian-zhaolin", student: "ye-dami", kind: "student", source: "tl-tian-zhaolin"}
+  - {teacher: "liu-yingzhou", student: "dong-yingjie", kind: "other-art", source: "tl-dong-yingjie", note: "His first teacher, in Sanhuang Paochui."}
+  - {teacher: "li-zengkui", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie"}
+  - {teacher: "yang-shaohou", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie", note: "Small frame."}
+  - {teacher: "li-xiangyuan", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie", note: "Wu (Hao) style methods."}
+  - {teacher: "hao-weizhen", student: "li-xiangyuan", kind: "disciple", source: "tl-dong-yingjie"}
+  - {teacher: "dong-yingjie", student: "dong-huling", kind: "student", source: "tl-dong-yingjie", note: "Family. Eldest son."}
+  - {teacher: "dong-yingjie", student: "yue-huanzhi", kind: "student", source: "tl-yue-huanzhi", note: "His main taiji teacher. Also: tl-dong-yingjie, tl-tradition."}
+  - {teacher: "yue-huanzhi", student: "shen-hongxun", kind: "student", source: "tl-yue-huanzhi", note: "His main taiji student, from age eleven. Also: tl-shen-hongxun, tl-tradition."}
+  - {teacher: "yue-huanzhi", student: "fu-qinglong", kind: "student", source: "tl-fu-qinglong", note: "Also: tl-yue-huanzhi, tl-tradition."}
+  - {teacher: "yue-huanzhi", student: "gu-meisheng", kind: "student", source: "tl-yue-huanzhi", note: "Passed on his curriculum in China."}
+  - {teacher: "yue-huanzhi", student: "xie-rongkang", kind: "student", source: "tl-yue-huanzhi", note: "Passed on his curriculum in China."}
+  - {teacher: "yue-huanzhi", student: "kao-tao", kind: "uncertain", source: "tl-yue-huanzhi", note: "Disputed. Some lineages name Kao Tao as his student; the page says this may be wrong."}
+  - {teacher: "tian-zhaolin", student: "shen-hongxun", kind: "student", source: "tl-shen-hongxun", note: "Applications and internal coordination."}
+  - {teacher: "tian-zhaolin", student: "fu-qinglong", kind: "uncertain", source: "tl-fu-qinglong", note: "Disputed. The Fu Qinglong page says Tian taught him weapons, push hands and sanshou; the site's tradition page says only that Tian's teaching influenced this line [tl-tradition]."}
+  - {teacher: "shen-hongxun", student: "dan-vercammen", kind: "student", source: "tl-shen-hongxun", note: "In-house student, 1985–1987. Also: tl-vercammen."}
+  - {teacher: "shen-hongxun", student: "monica-esposito", kind: "student", source: "tl-shen-hongxun", note: "Taijiquan, qigong and neidan."}
+  - {teacher: "fu-qinglong", student: "dan-vercammen", kind: "disciple", source: "tl-fu-qinglong", note: "Called his principal inheritor in the West and sole foreign disciple; met in 1988 [tl-shen-hongxun]. Also: tl-vercammen, tl-tradition."}
+  - {teacher: "fu-qinglong", student: "an-woestenborghs", kind: "student", source: "tl-woestenborghs", note: "Also: tl-tradition."}
+  - {teacher: "shen-hongxun", student: "an-woestenborghs", kind: "student", source: "tl-woestenborghs", note: "Taijiquan and Taiji Wuxigong. Also: tl-tradition."}
+  - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade", note: "Dong and Yue style taijiquan, from 2020."}
