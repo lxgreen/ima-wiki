@@ -928,7 +928,7 @@ people:
   - {id: "li-taihe", name: "Li Taihe"}
   - {id: "li-tailiang", name: "Li Tailiang"}
   - {id: "li-tangyin", name: "Li Tangyin"}
-  - {id: "li-tianji", name: "Li Tianji"}
+  - {id: "li-tianji", name: "Li Tianji", born: 1914, died: 1996, yearsSource: "taijiquan/tf-history"}
   - {id: "li-wenbiao", name: "Li Wenbiao", alsoKnownAs: ["李文彪"]}
   - {id: "li-wenbin", name: "Li Wenbin"}
   - {id: "li-wenting", name: "Li Wenting"}
@@ -941,7 +941,7 @@ people:
   - {id: "li-yiyu", name: "Li Yiyu", alsoKnownAs: ["李亦畬"], born: 1832, died: 1890, yearsSource: "taijiquan/cdk-wu-quanyou"}
   - {id: "li-yongguang", name: "Li Yongguang", alsoKnownAs: ["李永光"]}
   - {id: "li-yueting", name: "Li Yueting"}
-  - {id: "li-yulin", name: "Li Yulin"}
+  - {id: "li-yulin", name: "Li Yulin", born: 1888, died: 1965, yearsSource: "taijiquan/tf-history"}
   - {id: "li-zengkui", name: "Li Zengkui", alsoKnownAs: ["李增魁"]}
   - {id: "li-zhanzhi", name: "Li Zhanzhi", alsoKnownAs: ["李占志"]}
   - {id: "li-zhaoyin", name: "Li Zhaoyin"}
@@ -1071,7 +1071,7 @@ people:
   - {id: "ma-dehan", name: "Ma Dehan"}
   - {id: "ma-erniu", name: "Ma Erniu"}
   - {id: "ma-fengtu", name: "Ma Fengtu", alsoKnownAs: ["馬鳳圖", "Ma Feng Tu"]}
-  - {id: "ma-gui", name: "Ma Gui", alsoKnownAs: ["馬貴"]}
+  - {id: "ma-gui", name: "Ma Gui", alsoKnownAs: ["馬貴"], born: 1852, died: 1942, yearsSource: "baguazhang/tf-ma-gui"}
   - {id: "ma-hanqing", name: "Ma Hanqing", alsoKnownAs: ["Ma Han Qin", "Ma Han Qing"], born: 1920, died: 1997, yearsSource: "praying-mantis/plum-ma-hanqing"}
   - {id: "ma-hong", name: "Ma Hong", died: 2013, yearsSource: "taijiquan/rsf-ma-hong"}
   - {id: "ma-jiangbao", name: "Ma Jiangbao", alsoKnownAs: ["马江豹", "Ma Jiang Bao"], born: 1941, died: 2016, yearsSource: "taijiquan/rsf-ma-jiangbao"}
@@ -1095,7 +1095,7 @@ people:
   - {id: "ma-yifang", name: "Ma Yifang"}
   - {id: "ma-yingtu", name: "Ma Yingtu", alsoKnownAs: ["馬英圖", "Ma Yintu"]}
   - {id: "ma-yue", name: "Ma Yue"}
-  - {id: "ma-yueh-liang", name: "Ma Yueh-liang", alsoKnownAs: ["馬岳樑", "Ma Yueliang"]}
+  - {id: "ma-yueh-liang", name: "Ma Yueh-liang", alsoKnownAs: ["馬岳樑", "Ma Yueliang"], born: 1901, died: 1998, yearsSource: "taijiquan/tf-wu-style"}
   - {id: "mai-jinkui", name: "Mai Jinkui"}
   - {id: "mai-xueli", name: "Mai Xueli"}
   - {id: "mai-zhuangtu", name: "Mai Zhuangtu", alsoKnownAs: ["买壮图"], born: 1829, died: 1892, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
@@ -1442,7 +1442,7 @@ people:
       - {text: "Became a disciple of Yang Banhou and, after retiring, ran a school in Beijing.", sources: [wp-wu-quanyou]}
   - {id: "wu-rong", name: "Wu Rong", alsoKnownAs: ["吴荣", "吳榮"]}
   - {id: "wu-tai-sin", name: "Wu Tai Sin"}
-  - {id: "wu-taikwei", name: "Wu Tai Kwei"}
+  - {id: "wu-taikwei", name: "Wu Tai Kwei", born: 1923, died: 1970, yearsSource: "taijiquan/tf-wu-style"}
   - {id: "wu-tunan", name: "Wu Tunan"}
   - {id: "wu-xinjian", name: "Wu Xinjian", alsoKnownAs: ["吴新建"]}
   - {id: "wu-xiufeng", name: "Wu Xiufeng"}
@@ -1508,7 +1508,7 @@ people:
   - {id: "yang-hongshen", name: "Yang Hongshen"}
   - {id: "yang-hongxiu", name: "Yang Hongxiu", alsoKnownAs: ["杨鸿修"]}
   - {id: "yang-jiacang", name: "Yang Jiacang"}
-  - {id: "yang-jianhou", name: "Yang Jianhou", alsoKnownAs: ["楊健侯"]}
+  - {id: "yang-jianhou", name: "Yang Jianhou", alsoKnownAs: ["楊健侯"], born: 1839, died: 1917, yearsSource: "taijiquan/tf-yang-style"}
   - {id: "yang-jieyu", name: "Yang Jieyu", alsoKnownAs: ["杨捷玉"]}
   - {id: "yang-jun", name: "Yang Jun"}
   - {id: "yang-jwing-ming", name: "Yang Jwing-Ming"}

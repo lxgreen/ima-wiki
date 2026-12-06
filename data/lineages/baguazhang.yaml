@@ -323,6 +323,11 @@ sources:
     published: "Smiling Tiger Martial Arts (smilingtiger.net), Joseph Crandall's school site"
     foundAt: "https://www.smilingtiger.net/cheng_youlong.htm"
     changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from the Kung Fu Tea / Plum link network). Facts only; the text stays on the site. Used: the page names Cheng Youlong also as Haiting and lists his students Sun Xikun, Lu Hongbin, Ma Dehan and Chen Panling."
+  - id: "tf-ma-gui"
+    title: "Ma Gui Bagua Zhang"
+    published: "Taiji Forum (taiji-forum.com), 11 March 2015"
+    foundAt: "https://taiji-forum.com/other-chinese-internal-arts/ma-gui-bagua-zhang/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Ma Gui (1852-1942) is called a student of both Yin Fu and Dong Haichuan, starting at twelve with no earlier martial training; the line is taught in the west by Andrea Falk and her teacher Li Baohua."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -360,7 +365,7 @@ people:
   - {id: "liang-zhenpu", born: 1863, died: 1932, note: "Liang style; disciple of Dong from 1877 [S28]. Died 1932; Chinese sources give 1948 [tl-liang-zhenpu]. Nicknamed Old Clothes Liang (估衣梁) [tl-liang-zhenpu]."}
   - {id: "ma-weiqi", note: "Ma style [S1]. Dates not found."}
   - {id: "shi-jidong", note: "Shi style [S1]. Dates not found."}
-  - {id: "ma-gui", note: "Teacher disputed: Dong [S1][S3] or Yin Fu [S16]."}
+  - {id: "ma-gui", note: "Teacher disputed: Dong [S1][S3] or Yin Fu [S16]; Taiji Forum calls him a student of both [tf-ma-gui]."}
   - {id: "song-changrong", note: "Plum-flower palm; Song style with Song Yongxiang 宋永祥 [S1]."}
   - {id: "liu-fengchun", note: "Liu style [S1]."}
   - {id: "liu-baozhen", note: "Liu style [S1]; Smiling Tiger, translating Lin Guohua, gives 1861–1922 [stma-liu-baozhen]; Kang Gewu reportedly traced Yin-Yang Bapanzhang to Dong via Liu Baozhen of Wen'an (forum claim, unsourced) [S20]."}

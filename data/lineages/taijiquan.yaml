@@ -522,6 +522,21 @@ sources:
     published: "KaiMen, the Plum Publications blog (plumpub.com/kaimen), 5 June 2011"
     foundAt: "https://www.plumpub.com/kaimen/2011/chu-gui-ting/"
     changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Chu Guiting (褚桂亭) born 26 July 1892 in Renqiu County, Hebei; died 16 February 1977; disciple of Yang Chengfu from age 28; studied Wudang sword under Li Jinglin from 1926."
+  - id: "tf-history"
+    title: "Tai Chi History"
+    published: "Taiji Forum (taiji-forum.com), 3 July 2014"
+    foundAt: "https://taiji-forum.com/tai-chi-taiji/tai-chi-philosophy/tai-chi-history/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Li Tianji (1914-1996) learned from his father Li Yulin (1888-1965); Li Yulin trained taijiquan with Sun Lutang and learned Yang style from Li Jinglin."
+  - id: "tf-wu-style"
+    title: "Wu Style"
+    published: "Taiji Forum (taiji-forum.com), 7 September 2014"
+    foundAt: "https://taiji-forum.com/tai-chi-taiji/tai-chi-styles/wu-style/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Wu Tai Kwei (1923-1970), grandson of Wu Jianquan; Ma Yueh Liang (1901-1998). The page gives Wu Yinghua 1907-1996, the site's Traditional Wu Style page 1906-1997: not entered."
+  - id: "tf-yang-style"
+    title: "Yang Style"
+    published: "Taiji Forum (taiji-forum.com), 7 September 2014"
+    foundAt: "https://taiji-forum.com/tai-chi-taiji/tai-chi-styles/yang-style/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Yang Jianhou (1839-1917), third son of Yang Luchan."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -775,6 +790,7 @@ people:
   - {id: "song-weiyi"}
   - {id: "chu-minyi"}
   - {id: "xu-zhiyi"}
+  - {id: "li-yulin"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -1022,3 +1038,5 @@ links:
   - {teacher: "wu-jianquan", student: "xu-zhiyi", kind: "disciple", source: "kft-chu-minyi"}
   - {teacher: "xu-zhiyi", student: "chu-minyi", kind: "student", source: "kft-chu-minyi"}
   - {teacher: "li-jinglin", student: "chu-guiting", kind: "other-art", source: "plum-chu-guiting", note: "Wudang sword (Wudang jian), from 1926."}
+  - {teacher: "sun-lutang", student: "li-yulin", kind: "student", source: "tf-history", note: "Taijiquan."}
+  - {teacher: "li-jinglin", student: "li-yulin", kind: "student", source: "tf-history", note: "Yang style."}
