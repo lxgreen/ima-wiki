@@ -129,6 +129,11 @@ sources:
     published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
     foundAt: "https://www.taoist-lifestyle.com/angela-verkade"
     changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "mn-yu-hualong"
+    title: "Shanghai Beach: Yu Hualong, the first generation master of Xinyi Liuhequan"
+    published: "iMedia (min.news), 2026-12-04, an English machine translation of a Chinese article by a student of Lv Ruifang"
+    foundAt: "https://min.news/en/culture/3b9ae048dc413b91680502a9d47237a8.html"
+    changes: "Page 1 of 2 read on 2026-12-06 (text supplied by the maintainer; the site is not reachable from the agent's network). The translation is rough: names are read through it and need a check against the Chinese original. Facts only."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -403,7 +408,7 @@ people:
   - {id: "lu-ruifa", generation: 5}
   - {id: "zhang-zibin", generation: 5}
   - {id: "li-zunsi", generation: 5}
-  - {id: "yu-hualong", generation: 5}
+  - {id: "yu-hualong", generation: 5, note: "From a Hui family of Zhoujiakou (Zhoukou), Henan; learned Chaquan as a child, Xinyi Liuhe at home, then went to Shanghai at 18 and studied with Lu Songgao there [mn-yu-hualong]."}
   - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\"."}
   # Sixth Generation
   - {id: "hao-qingfu", generation: 6}
@@ -551,6 +556,10 @@ people:
   - {id: "cai-longyun"}
   - {id: "zhou-minde"}
   - {id: "angela-verkade"}
+  - {id: "chen-jinpo", note: "Taught Xinyi Liuhe in Zhoujiakou, Henan [mn-yu-hualong]."}
+  - {id: "yuan-hongliang", note: "Son of Yuan Changqing [mn-yu-hualong]."}
+  - {id: "liu-fengqi", note: "Chaquan teacher in Yu Hualong's home village [mn-yu-hualong]."}
+  - {id: "ma-xiaoquan", note: "Chaquan master who taught in Chenzhou and Jieshou [mn-yu-hualong]."}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -1027,3 +1036,8 @@ links:
   - {teacher: "cai-longyun", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Xingyiquan, at the Shanghai Sports University."}
   - {teacher: "zhou-minde", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Xinyiliuhequan among other arts."}
   - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade", note: "Xingyiquan and Shidaxing, as the page names them."}
+  - {teacher: "liu-fengqi", student: "yu-hualong", kind: "other-art", source: "mn-yu-hualong", note: "Chaquan, from the age of five."}
+  - {teacher: "ma-xiaoquan", student: "yu-hualong", kind: "other-art", source: "mn-yu-hualong", note: "Chaquan; Ma first refused him, then taught him fully."}
+  - {teacher: "chen-jinpo", student: "yu-hualong", kind: "student", source: "mn-yu-hualong", note: "Xinyi Liuhe for about a year, from the age of 14."}
+  - {teacher: "yuan-hongliang", student: "yu-hualong", kind: "student", source: "mn-yu-hualong", note: "Xinyi Liuhe, in Yuan's village, while Yu taught Chaquan there; before Shanghai."}
+  - {teacher: "li-haisen", student: "yuan-changqing", kind: "student", source: "mn-yu-hualong", note: "The article says Yuan Changqing learned from Li Haisen, a cousin of Mai Zhuangtu; the chart draws Yuan under Mai Zhuangtu. Both readings kept."}
