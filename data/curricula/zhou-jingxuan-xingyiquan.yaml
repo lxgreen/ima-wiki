@@ -1,0 +1,41 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+# The site is in Hebrew: names it prints only in Hebrew are translated or romanised here.
+schema: 1
+id: zhou-jingxuan-xingyiquan
+name: Xingyiquan of Zhou Jingxuan's Shang Wu Zhai
+alsoKnownAs: [Shang Wu Zhai Xing Yi Quan]
+family: Internal arts
+summary: "Xingyi as Nitzan Oren's Hebrew site for the Shang Wu Zhai school (Zhou Jingxuan's line, Tianjin and Israel) lays it out: standing first, then the five fists, the spear, the twelve shapes and the eight-character exercises, with a separate order of internal-skill training."
+taughtIn:
+  - {lineage: xingyi-xinyi, person: zhou-jingxuan}
+sources:
+  - {title: "Xing Yi Quan (שינג אי צ'ואן), from a saved copy of the offline site", by: Nitzan Oren, url: "http://internalarts.weebly.com/page.html"}
+  - {title: "The twelve shapes (תריסר הצורות), from a saved copy of the offline site", by: Nitzan Oren, url: "http://internalarts.weebly.com/twelveshapes.html"}
+  - {title: "Exercises (תרגילים), from a saved copy of the offline site", by: Nitzan Oren, url: "http://internalarts.weebly.com/1514151214901497150014971501.html"}
+  - {title: "Gong fu training (גונג פו), from a saved copy of the offline site", by: Nitzan Oren, url: "http://internalarts.weebly.com/1490149315041490-15081493.html"}
+  - {title: "About (אודות), from a saved copy of the offline site", by: Nitzan Oren, url: "http://internalarts.weebly.com/14881493149114931514.html"}
+sections:
+  - name: Standing
+    note: "Training starts here; the site says most lines stand these."
+    items: [Wuji Zhuang, San Ti Shi, Hunyuan Zhuang, Xianglong Zhuang, Fuhu Zhuang]
+  - name: Five fists
+    note: "Also called the five phases; practised keeping the six harmonies."
+    items: [Five fists]
+  - name: Stepping
+    items:
+      - {name: Four-step circling of the base, note: "Walking around a small square; shown as learned from the Shanxi line."}
+  - name: Spear
+    note: "The page calls the spear the first weapon of Xingyi."
+    items: [Spear rubbing, Ten triples of Xingyi]
+  - name: Twelve shapes
+    note: "In the order of the twelve shapes page. The Xing Yi Quan page lists a sparrow and a tortoise where this page has the hawk and the Tuo."
+    items: [Dragon, Tiger, Monkey, Horse, {name: Tuo, note: "Water lizard; some lines say a water insect or a crocodile."}, Rooster, Hawk, Swallow, Snake, Tai bird, Eagle, Bear]
+  - name: Eight characters (Ba Zi Gong)
+    note: "Eight movements for eight powers, then a set built on them."
+    items: [Zhan, Jie, Guo, Kua, Tiao, Ding, Yun, Ling, Eight Gong sentences]
+  - name: Internal skill
+    note: "In this order on the gong fu page; names translated from the Hebrew."
+    items: [Muscle relaxation, Endurance of the posture muscles, Training the intent, Strengthening the frame, Hanging the muscles on the skeleton, Moving the structure, Feeling for force, Standing on a boat]
+  - name: Weapons
+    note: "Weapons Nitzan Oren names from his training with Zhou Jingxuan; not all belong to Xingyi."
+    items: [Miao Dao, Feng Mo Gun, Whip staff, Twin iron maces, Shaolin tiger-head hooks, Jingang Bashi straight sword, Xingyi spear, Pigua sword]
