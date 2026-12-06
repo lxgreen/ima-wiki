@@ -85,6 +85,11 @@ sources:
     published: "KaiMen, the Plum Publications blog (plumpub.com/kaimen), 12 August 2007"
     foundAt: "https://www.plumpub.com/kaimen/2007/review-praying-mantis-dvd/"
     changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Ma Han Qin (1920-1997) was Gao Jian's teacher; Gao Jian was his 8th-generation disciple in Liuhe (Six Harmonies) mantis and lives in Australia."
+  - id: "kfil-poo-yee"
+    title: "Grand-Master Henry Poo Yee"
+    published: "The Chinese Academy for Kung-Fu Southern Praying Mantis (kung-fu.co.il), Sapir Tal's school site, Israel"
+    foundAt: "https://www.kung-fu.co.il/en/grand-master-poo-yee/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Henry Poo Yee 1939-2018; met Lam Sang (Lam Wing Fay) in New York in 1955 and became his disciple; after Lam Sang retired he shared study with Lam Sang's kung fu brother Chang Peng; in 2014 accepted eight formal disciples: Sapir Tal, Peter Goulbourne, Tommy Quan, Eddie Urbistondo, Alfonso Sailinas, Pete Scheers, Paul Dermody, Abraham (Abe) Chu."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -169,6 +174,14 @@ people:
   - {id: "lin-jiakun"}
   - {id: "zhong-fusheng"}
   - {id: "gao-jian", note: "Liuhe (Six Harmonies) praying mantis, Australia [plum-ma-hanqing]."}
+  - {id: "peter-goulbourne"}
+  - {id: "tommy-quan"}
+  - {id: "eddie-urbistondo"}
+  - {id: "alfonso-sailinas"}
+  - {id: "pete-scheers"}
+  - {id: "paul-dermody"}
+  - {id: "abraham-chu"}
+  - {id: "chang-peng", note: "Kung fu brother and roommate of Lum Sang [kfil-poo-yee]."}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]."}
@@ -205,8 +218,8 @@ links:
   - {teacher: "som-dot", student: "lee-siem-see", kind: "student", source: "s28"}
   - {teacher: "lee-siem-see", student: "cheung-yiu-chung", kind: "student", source: "s28"}
   - {teacher: "lee-siem-see", student: "lum-sang", kind: "student", source: "s28"}
-  - {teacher: "lum-sang", student: "yu-guanpu", kind: "student", source: "bj"}
-  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Jook Lum Southern Mantis as Henry Poo Yee passed it on)."}
+  - {teacher: "lum-sang", student: "yu-guanpu", kind: "student", source: "bj", note: "Also: kfil-poo-yee (from 1955 in New York; named his fourth-generation heir in 1984)."}
+  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Jook Lum Southern Mantis as Henry Poo Yee passed it on). Also: kfil-poo-yee (formal disciple, 2014)."}
   - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Sapir Tal is called Henry Poo Yee's disciple)."}
   - {teacher: "ma-hanqing", student: "ma-lei", kind: "student", source: "rsf-ma-lei", note: "Family. Father and son; that the son learned from his father is implied by the memorial, not stated."}
   - {teacher: "li-bingxiao", student: "zhao-zhu", kind: "disciple", source: "cdk-taiji-mantis", note: "Called his best disciple."}
@@ -221,3 +234,11 @@ links:
   - {teacher: "lin-jiakun", student: "zhang-kezhi", kind: "other-art", source: "kft-peng-hanping", note: "Five Animals Southern Shaolin, brought to Taiwan in 1946 [kft-peng-hanping]."}
   - {teacher: "zhong-fusheng", student: "peng-hanping", kind: "other-art", source: "kft-peng-hanping", note: "Northern Eagle Claw; called his last and informal student [kft-peng-hanping]."}
   - {teacher: "ma-hanqing", student: "gao-jian", kind: "disciple", source: "plum-ma-hanqing", note: "Liuhe tanglang; called an 8th-generation disciple."}
+  - {teacher: "yu-guanpu", student: "peter-goulbourne", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014."}
+  - {teacher: "yu-guanpu", student: "tommy-quan", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014. Head branch."}
+  - {teacher: "yu-guanpu", student: "eddie-urbistondo", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014."}
+  - {teacher: "yu-guanpu", student: "alfonso-sailinas", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014."}
+  - {teacher: "yu-guanpu", student: "pete-scheers", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014."}
+  - {teacher: "yu-guanpu", student: "paul-dermody", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014. Second branch."}
+  - {teacher: "yu-guanpu", student: "abraham-chu", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014. Third branch."}
+  - {teacher: "chang-peng", student: "yu-guanpu", kind: "informal", source: "kfil-poo-yee", note: "After Lum Sang retired (1966) they studied the style together."}
