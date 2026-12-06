@@ -131,9 +131,10 @@ sources:
     changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
   - id: "mn-yu-hualong"
     title: "Shanghai Beach: Yu Hualong, the first generation master of Xinyi Liuhequan"
-    published: "iMedia (min.news), 2026-12-04, an English machine translation of a Chinese article by a student of Lv Ruifang"
+    creators: [Zhang Binghai]
+    published: "Shaolin and Taiji (a Chinese martial arts journal), 1999, no. 10; read as an English machine-translated repost on iMedia (min.news), 2026-12-04"
     foundAt: "https://min.news/en/culture/3b9ae048dc413b91680502a9d47237a8.html"
-    changes: "Page 1 of 2 read on 2026-12-06 (text supplied by the maintainer; the site is not reachable from the agent's network). The translation is rough: names are read through it and need a check against the Chinese original. Facts only."
+    changes: "Both pages read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Written in 1999 while Yu Hualong was alive; it does not give his years. The author is a student of Lv Ruifang. The translation is rough: names are read through it and need a check against the Chinese original. Facts only."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -560,6 +561,14 @@ people:
   - {id: "yuan-hongliang", note: "Son of Yuan Changqing [mn-yu-hualong]."}
   - {id: "liu-fengqi", note: "Chaquan teacher in Yu Hualong's home village [mn-yu-hualong]."}
   - {id: "ma-xiaoquan", note: "Chaquan master who taught in Chenzhou and Jieshou [mn-yu-hualong]."}
+  - {id: "liu-rushi"}
+  - {id: "gu-jian"}
+  - {id: "ma-shengli"}
+  - {id: "xu-guming", note: "In San Francisco [mn-yu-hualong]."}
+  - {id: "xu-ji"}
+  - {id: "tao-guangwen", note: "From Shanghai [mn-yu-hualong]."}
+  - {id: "zhang-dingrong"}
+  - {id: "gu-dandong"}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -1041,3 +1050,11 @@ links:
   - {teacher: "chen-jinpo", student: "yu-hualong", kind: "student", source: "mn-yu-hualong", note: "Xinyi Liuhe for about a year, from the age of 14."}
   - {teacher: "yuan-hongliang", student: "yu-hualong", kind: "student", source: "mn-yu-hualong", note: "Xinyi Liuhe, in Yuan's village, while Yu taught Chaquan there; before Shanghai."}
   - {teacher: "li-haisen", student: "yuan-changqing", kind: "student", source: "mn-yu-hualong", note: "The article says Yuan Changqing learned from Li Haisen, a cousin of Mai Zhuangtu; the chart draws Yuan under Mai Zhuangtu. Both readings kept."}
+  - {teacher: "yu-hualong", student: "liu-rushi", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "gu-jian", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "ma-shengli", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "xu-guming", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "xu-ji", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "tao-guangwen", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "zhang-dingrong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "gu-dandong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
