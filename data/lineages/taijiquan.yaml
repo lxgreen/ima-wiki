@@ -499,6 +499,12 @@ sources:
     published: "China From Inside (chinafrominside.com), VCD catalogue"
     foundAt: "http://www.chinafrominside.com/ma/store.html"
     changes: "Read in full on 2026-12-06 through the web.archive.org 2024 copy. Only the biographical notes used: Wan Laisheng (1902-1992), Wang Peisheng (1919-2004). A catalogue: no sales content taken."
+  - id: "ctc-yang-shaohou"
+    title: "What happened to Yang Shao Hou Taiji?"
+    creators: [Classical Tai Chi Blog]
+    published: "Classical Tai Chi Blog (classicaltaichi.blogspot.com), 29 December 2010, with readers' comments"
+    foundAt: "https://classicaltaichi.blogspot.com/2010/12/what-happened-to-yang-shao-hou-taiji_29.html"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Used: the blog quotes a mid-1970s China Wushu Magazine interview (translated by Key Sun and Leroy Clark) with Chang Yiu-Chun, who says he studied with Yang Shaohou from 1911 until Yang's death in 1930; the interview lists Yang Shaohou's disciples: Wu Tunan, Ma Runzhi, Tian Zhaolin, You Zhixue, Dong Runfang, Liu Xizhe, Xiong Yanghe, Li Shouqian, Miao Lian, Gu Lisheng, Cao Lianfang. A reader's comment (Hermann) gives Xiong Yanghe other origins (Liu Zhongfang, Yin Tianxi, Yang Jianhou). Second-hand: the blog's quotation of a translated interview. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -738,6 +744,16 @@ people:
   - {id: "leung-king-yu"}
   - {id: "leung-hung"}
   - {id: "paul-eng"}
+  - {id: "chang-yiu-chun"}
+  - {id: "ma-runzhi"}
+  - {id: "you-zhixue"}
+  - {id: "dong-runfang"}
+  - {id: "liu-xizhe"}
+  - {id: "xiong-yanghe"}
+  - {id: "li-shouqian"}
+  - {id: "miao-lian"}
+  - {id: "gu-lisheng"}
+  - {id: "cao-lianfang"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -900,7 +916,7 @@ links:
   - {teacher: "hao-weizhen", student: "li-shengduan", kind: "disciple", source: "rsf-wu-lineages", note: "Xingtai."}
   - {teacher: "hao-weizhen", student: "wang-wanqing", kind: "disciple", source: "rsf-wu-lineages", note: "Xingtai."}
   - {teacher: "hao-weizhen", student: "hao-zhongtian", kind: "disciple", source: "rsf-wu-lineages", note: "Xingtai."}
-  - {teacher: "yang-shaohou", student: "wu-tunan", kind: "uncertain", source: "rsf-yang-lineages", note: "Disputed. One of several branches that say they learned from Yang Shaohou; their forms all look different from one another [rsf-yang-lineages]."}
+  - {teacher: "yang-shaohou", student: "wu-tunan", kind: "uncertain", source: "rsf-yang-lineages", note: "Disputed. One of several branches that say they learned from Yang Shaohou; their forms all look different from one another [rsf-yang-lineages]. Also: ctc-yang-shaohou lists him among Yang Shaohou's disciples (a 1970s interview with Chang Yiu-Chun, as quoted)."}
   - {teacher: "yang-shaohou", student: "zhang-huchen", kind: "uncertain", source: "rsf-yang-lineages", note: "Disputed. One of several branches that say they learned from Yang Shaohou [rsf-yang-lineages]."}
   - {teacher: "yang-shaohou", student: "li-shoujian", kind: "uncertain", source: "rsf-yang-lineages", note: "Disputed. One of several branches that say they learned from Yang Shaohou [rsf-yang-lineages]."}
   - {teacher: "yang-jianhou", student: "hu-xingzhai", kind: "student", source: "rsf-yang-lineages"}
@@ -969,3 +985,13 @@ links:
   - {teacher: "hong-junsheng", student: "peter-wu", kind: "student", source: "rsf-peter-wu"}
   - {teacher: "chen-weiming", student: "leung-king-yu", kind: "disciple", source: "rsf-chen-weiming-students", note: "His senior disciple, by a forum member whose teacher is Leung's son."}
   - {teacher: "leung-hung", student: "paul-eng", kind: "student", source: "rsf-paul-eng", note: "Yang style, in New York."}
+  - {teacher: "yang-shaohou", student: "chang-yiu-chun", kind: "student", source: "ctc-yang-shaohou", note: "Chang's own words in a 1970s interview, as quoted by the blog: with Yang from 1911 until Yang's death in 1930."}
+  - {teacher: "yang-shaohou", student: "ma-runzhi", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted."}
+  - {teacher: "yang-shaohou", student: "you-zhixue", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted."}
+  - {teacher: "yang-shaohou", student: "dong-runfang", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted."}
+  - {teacher: "yang-shaohou", student: "liu-xizhe", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted."}
+  - {teacher: "yang-shaohou", student: "xiong-yanghe", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted (Taiwan). A reader's comment on the same page names other teachers of Xiong: Liu Zhongfang, Yin Tianxi, Yang Jianhou."}
+  - {teacher: "yang-shaohou", student: "li-shouqian", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted (Taiwan)."}
+  - {teacher: "yang-shaohou", student: "miao-lian", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted."}
+  - {teacher: "yang-shaohou", student: "gu-lisheng", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted."}
+  - {teacher: "yang-shaohou", student: "cao-lianfang", kind: "disciple", source: "ctc-yang-shaohou", note: "In the disciples list of the Chang Yiu-Chun interview, as quoted."}
