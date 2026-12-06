@@ -410,7 +410,7 @@ people:
   - {id: "gu-buyun"}
   - {id: "si-yuangong"}
   - {id: "quan-kaiting"}
-  - {id: "cheng-youlong", note: "Son of Cheng Tinghua [S2]. Smiling Tiger calls him Cheng Youlong (Haiting) and Cheng Tinghua's eldest son [stma-cheng-youlong][stma-liu-dekuan], which suggests he is the same person as cheng-haiting; kept apart until checked."}
+  - {id: "cheng-youlong", note: "Son of Cheng Tinghua [S2]. Smiling Tiger calls him Cheng Youlong (Haiting) and Cheng Tinghua's eldest son [stma-cheng-youlong][stma-liu-dekuan], and China From Inside calls Cheng Haiting, Cheng Tinghua's oldest son, 'also called Cheng Youlong' [cfi-bagua-taiji]: one person."}
   - {id: "cheng-youxin", note: "Son of Cheng Tinghua [S2]."}
   - {id: "li-wenbiao"}
   - {id: "zhou-yuxiang"}
@@ -466,7 +466,6 @@ people:
   - {id: "wen-dasheng"}
   - {id: "yang-luchan"}
   - {id: "xia-guoxun"}
-  - {id: "cheng-haiting"}
   - {id: "guo-zhushan"}
   - {id: "jiang-xinshan"}
   - {id: "zhang-wanying"}
@@ -651,9 +650,7 @@ links:
   - {teacher: "guo-gumin", student: "wen-dasheng", kind: "informal", source: "cfi-bapanzhang", note: "Pointers after Fan Fenglan died in 1967."}
   - {teacher: "yang-luchan", student: "xia-guoxun", kind: "uncertain", source: "cfi-bagua-taiji", note: "\"It is said\"; Xia is said to have been Yang's son-in-law."}
   - {teacher: "xia-guoxun", student: "liu-dekuan", kind: "student", source: "cfi-bagua-taiji", note: "Also sworn brothers."}
-  - {teacher: "liu-dekuan", student: "cheng-haiting", kind: "student", source: "cfi-bagua-taiji", note: "Cheng Haiting is called Cheng Tinghua's eldest son."}
-  - {teacher: "cheng-haiting", student: "guo-zhushan", kind: "student", source: "cfi-bagua-taiji"}
-  - {teacher: "cheng-haiting", student: "jiang-xinshan", kind: "student", source: "cfi-bagua-taiji"}
+  - {teacher: "cheng-youlong", student: "jiang-xinshan", kind: "student", source: "cfi-bagua-taiji", note: "As Cheng Haiting."}
   - {teacher: "cheng-tinghua", student: "guo-zhushan", kind: "uncertain", source: "cfi-bagua-taiji", note: "Disputed. Guo is counted as Cheng Tinghua's disciple because Cheng Haiting taught him in his father's name."}
   - {teacher: "li-cunyi", student: "guo-zhushan", kind: "disciple", source: "cfi-bagua-taiji", note: "Xingyi; official disciple at eight, also adopted son."}
   - {teacher: "guo-zhushan", student: "zhang-wanying", kind: "student", source: "cfi-bagua-taiji"}
@@ -723,10 +720,10 @@ links:
   - {teacher: "cs-tang", student: "bernard-kwan", kind: "disciple", source: "cdk-cultural-differences", note: "Baguazhang and Yiquan, in Hong Kong; a formal disciple in 2011."}
   - {teacher: "fu-zhensong", student: "liang-qiangya", kind: "disciple", source: "rsf-liang-qiangya", note: "Called his last known surviving disciple."}
   - {teacher: "li-ziming", student: "vince-black", kind: "student", source: "plum-two-passings", note: "Named first among the teachers he studied with."}
-  - {teacher: "liu-dekuan", student: "cheng-youlong", kind: "student", source: "stma-liu-dekuan", note: "His taijiquan (bagua taijiquan) and baguazhang methods."}
+  - {teacher: "liu-dekuan", student: "cheng-youlong", kind: "student", source: "stma-liu-dekuan", note: "His taijiquan (bagua taijiquan) and baguazhang methods. Also: cfi-bagua-taiji (as Cheng Haiting)."}
   - {teacher: "liu-dekuan", student: "wu-junshan", kind: "student", source: "stma-liu-dekuan", note: "Taijiquan (bagua taijiquan)."}
   - {teacher: "shi-jidong", student: "wu-junshan", kind: "disciple", source: "stma-liu-dekuan"}
-  - {teacher: "cheng-youlong", student: "guo-zhushan", kind: "student", source: "stma-liu-dekuan", note: "Taught in his father Cheng Tinghua's name."}
+  - {teacher: "cheng-youlong", student: "guo-zhushan", kind: "student", source: "stma-liu-dekuan", note: "Taught in his father Cheng Tinghua's name. Also: cfi-bagua-taiji (as Cheng Haiting)."}
   - {teacher: "wu-junshan", student: "zhang-xiangwu", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
   - {teacher: "wu-junshan", student: "fu-shuyun", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
   - {teacher: "wu-junshan", student: "he-fusheng", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
