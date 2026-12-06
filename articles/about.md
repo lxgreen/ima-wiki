@@ -21,8 +21,8 @@ credit.
 
 ## Reuse the data
 
-All the records are in one file, [/data/v1.json](/data/v1.json): people, lineages, curricula and
-classic texts, rebuilt on every change. Its `version` changes exactly when the data changes, and
+All the records are in one file, [/data/v1.json](/data/v1.json): people, lineages, curricula,
+classic texts and bios (with their photos' addresses and licences), rebuilt on every change. Its `version` changes exactly when the data changes, and
 each lineage states its licence. The same records are YAML files in the
 [repository](https://github.com/lxgreen/ima-wiki/tree/main/data).
 

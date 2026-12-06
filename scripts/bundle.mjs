@@ -1,7 +1,8 @@
 // The whole data set as one JSON file, for anyone who reuses it: dist/data/v1.json.
 // `format` is the shape of this file (a new shape gets a new file name, v2.json, and v1 stays);
 // `version` is a hash of the data, so it changes exactly when the data changes. The records are the
-// YAML files as they are (comments left out), each lineage with its licence spelled out.
+// YAML files as they are (comments left out), each lineage with its licence spelled out. Bios come
+// with their photo's address on the site (`photo.url`); a photo keeps the licence its source gives it.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
@@ -21,6 +22,9 @@ export function makeBundle(d, site) {
     lineages: d.lineages.map(({ doc }) => ({ ...doc, license: doc.license ?? "CC0-1.0" })),
     curricula: d.curricula.map(({ doc }) => doc),
     books: d.books.map(({ doc }) => doc).filter((b) => b.id),
+    bios: d.bios.map(({ doc }) =>
+      doc.photo ? { ...doc, photo: { ...doc.photo, url: `${site}/photos/${doc.photo.file}` } } : doc,
+    ),
   };
   const version = createHash("sha256").update(JSON.stringify(data)).digest("hex").slice(0, 16);
   return {
@@ -29,7 +33,7 @@ export function makeBundle(d, site) {
     site,
     source: "https://github.com/lxgreen/ima-wiki",
     licence:
-      "Data CC0 1.0, except a lineage whose `license` says otherwise (CC BY-SA 4.0: credit its sources' creators and share changes alike).",
+      "Data CC0 1.0, except a lineage whose `license` says otherwise (CC BY-SA 4.0: credit its sources' creators and share changes alike). A bio's photo keeps the licence in its `photo.license` (credit its `author` and `source`).",
     licences: LICENCES,
     ...data,
   };
