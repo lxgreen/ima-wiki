@@ -468,6 +468,11 @@ sources:
     published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 9 July 2024"
     foundAt: "https://www.youtube.com/watch?v=-IE7PGSxbkw"
     changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Ryosuke Obata met Master Zhao Yu Xiang in 1988 and changed to baguazhang and xingyi."
+  - id: "rsf-xue-dian-article"
+    title: "article by me on Xue Dian and Dragon style Xingyi"
+    published: "The Rum Soaked Fist forum (rumsoakedfist.org), thread started November 2008"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=2592"
+    changes: "Read in full on 2026-12-06 in a browser (logged-in session). Member posts, not a published source: each claim is attributed to its poster and post id. Facts only. Used: kenneth fish (p43396, 25 November 2008): the late Zhang Wanru (John Chang), who taught mostly taiji in Baltimore, was a student of Li Bingchen, who had studied extensively with Li Taihe. xingyijuan (p43670, 26 November 2008): the Shanxi master Dong Xiusheng learned from Li Cunyi when Li went to Shanxi."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1004,6 +1009,8 @@ people:
   - {id: "jose-carlos-serna-gonzalez"}
   - {id: "zhao-yu-xiang"}
   - {id: "ryosuke-obata"}
+  - {id: "zhang-wanru"}
+  - {id: "li-bingchen"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1608,3 +1615,6 @@ links:
   - {teacher: "geng-defu", student: "jacky-yao-wu-hu", kind: "disciple", source: "daoi-jacky-yao", note: "Called an inner disciple."}
   - {teacher: "run-yan-nian", student: "jose-carlos-serna-gonzalez", kind: "student", source: "daoi-serna", note: "Xi'an, about ten years from about 2006."}
   - {teacher: "zhao-yu-xiang", student: "ryosuke-obata", kind: "student", source: "daoi-obata", note: "From 1988; baguazhang and xingyi."}
+  - {teacher: "li-taihe", student: "li-bingchen", kind: "student", source: "rsf-xue-dian-article", note: "Studied extensively with him [kenneth fish p43396]."}
+  - {teacher: "li-bingchen", student: "zhang-wanru", kind: "student", source: "rsf-xue-dian-article", note: "[kenneth fish p43396]."}
+  - {teacher: "li-cunyi", student: "dong-xiusheng", kind: "student", source: "rsf-xue-dian-article", note: "When Li went to Shanxi; Dong was already a master [xingyijuan p43670]."}
