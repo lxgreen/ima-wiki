@@ -1,0 +1,35 @@
+# Classic text record. Data CC0 1.0. Facts only; translations are linked, never copied.
+id: qi-jiguang-quanjing
+title: "Boxing Classic: Essentials"
+hanzi: "拳經捷要篇"
+author: {name: "Qi Jiguang", hanzi: "戚繼光"}
+year: "late 1500s"
+yearSource: kft-fist-cannon
+partOf: "Chapter 14 of the Jixiao Xinshu 紀效新書; later reprinted in the Wubei Zhi"
+partOfSource: kft-fist-cannon
+summary: "A Ming general's chapter on unarmed boxing for training soldiers: thirty-two postures drawn from Song Taizu's long fist, and a list of the boxing and weapon styles he knew of."
+read:
+  - {title: "Martial Classics: The Complete Fist Cannon in Verse (Kung Fu Tea, translation by Chad Eisner)", url: "https://chinesemartialstudies.com/2018/10/25/martial-classics-the-complete-fist-cannon-in-verse/", kind: translation}
+contents:
+  - name: "Postures"
+    source: kft-fist-cannon
+    items:
+      - {name: "Thirty-two postures", note: "drawn from Song Taizu's thirty-two stances of long fist; names in the linked translation"}
+  - name: "Styles of his day, as the chapter names them"
+    source: kft-fist-cannon
+    items:
+      - {name: "Song Taizu", items: ["32 stances of long fist", "Six step fist", "Monkey fist", "Decoy fist"]}
+      - {name: "Wen family", items: ["72 step fist", "36 locks", "24 throws of Testing Horse", "8 dodging turns", "20 short hits"]}
+      - "Lu Hong's 8 take-downs"
+      - "Cotton fist (short hit)"
+      - "Li Bantian of Shandong: kicks"
+      - "Eagle Claw King: grappling"
+      - "Zhang: 1,000 throws"
+      - "Zhang Baijing: striking"
+  - name: "Staff and spear named alongside"
+    source: kft-fist-cannon
+    items: ["Shaolin Temple staff", "Qingtian staff", "Yang family spear", "Baozi style staff"]
+sources:
+  - id: kft-fist-cannon
+    title: "Martial Classics: The Complete Fist Cannon in Verse"
+    foundAt: "https://chinesemartialstudies.com/2018/10/25/martial-classics-the-complete-fist-cannon-in-verse/"

@@ -77,7 +77,22 @@ for (const { file, slug, doc } of d.curricula) {
   for (const s of doc.sections ?? []) walk(s.items);
 }
 
-for (const { file, doc } of d.books) if (!doc.sources?.length && !doc.url) err(file, "no source or url");
+for (const { file, doc } of d.books) {
+  if (!doc.sources?.length && !doc.url) { err(file, "no source or url"); continue; }
+  if (!doc.id) continue;
+  const sids = new Set(doc.sources.map((s) => s.id));
+  const known = new Set(d.people.map((p) => p.id));
+  const needSrc = (sid, what) => { if (!sids.has(sid)) err(file, `${what}: unknown or missing source "${sid}"`); };
+  if (doc.author?.id && !known.has(doc.author.id)) err(file, `author: unknown person "${doc.author.id}"`);
+  needSrc(doc.yearSource, "year");
+  for (const k of doc.claims ?? []) {
+    for (const x of [k.teacher, k.student]) if (x?.id && !known.has(x.id)) err(file, `claim: unknown person "${x.id}"`);
+    needSrc(k.source, "claim");
+  }
+  for (const n of doc.claimNotes ?? []) needSrc(n.source, "note");
+  for (const s of doc.contents ?? []) needSrc(s.source, `contents "${s.name}"`);
+  if (doc.compareWith && !d.lineages.some((l) => l.doc.id === doc.compareWith)) err(file, `compareWith: unknown lineage "${doc.compareWith}"`);
+}
 
 if (errors.length) {
   console.error(`${errors.length} problem(s):\n` + errors.map((e) => `  - ${e}`).join("\n"));

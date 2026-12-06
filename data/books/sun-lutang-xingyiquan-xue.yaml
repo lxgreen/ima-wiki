@@ -1,0 +1,43 @@
+# Classic text record. Data CC0 1.0. Facts only; translations are linked, never copied.
+id: sun-lutang-xingyiquan-xue
+title: "A Study of Xingyi Boxing"
+hanzi: "形意拳學"
+author: {id: sun-lutang, hanzi: "孫祿堂"}
+year: "1915"
+yearSource: brennan-sun-xingyi
+summary: "Sun Lutang's first book: Xingyi from its stance and five fists to the twelve animals and two-person play, with the line of teachers he learned it through."
+read:
+  - {title: "The Xingyi Manual of Sun Lutang (Brennan Translation, 2015)", url: "https://brennantranslation.wordpress.com/2015/05/01/the-xingyi-manual-of-sun-lutang/", kind: translation}
+claims:
+  - {teacher: {id: yueh-fei}, student: {id: ji-longfeng}, kind: legendary, note: "through Yue Fei's boxing manuals, found in the Zhongnan Mountains", source: brennan-sun-xingyi}
+  - {teacher: {id: ji-longfeng}, student: {id: cao-jiwu}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: cao-jiwu}, student: {id: dai-longbang}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: dai-longbang}, student: {id: li-luoneng}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: li-luoneng}, student: {id: guo-yunshen}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: li-luoneng}, student: {id: liu-qilan}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: li-luoneng}, student: {id: song-shirong}, kind: student, note: "宋世榮; the translation prints Song Shiyuan", source: brennan-sun-xingyi}
+  - {teacher: {id: li-luoneng}, student: {id: che-yizhai}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: li-luoneng}, student: {id: bai-xiyuan}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: guo-yunshen}, student: {id: li-kuiyuan}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: liu-qilan}, student: {id: li-cunyi}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: liu-qilan}, student: {id: geng-jishan}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: liu-qilan}, student: {id: zhou-mingtai}, kind: student, source: brennan-sun-xingyi}
+  - {teacher: {id: li-kuiyuan}, student: {id: sun-lutang}, kind: student, source: brennan-sun-xingyi}
+claimNotes:
+  - {text: "The preface says the art began with Damo and was developed by Yue Fei in the Song dynasty.", source: brennan-sun-xingyi}
+  - {text: "The preface also names Xu Zhan'ao under Guo Yunshen; the wiki has no record of him yet.", source: brennan-sun-xingyi}
+compareWith: xingyi-xinyi
+contents:
+  - name: "Foundations"
+    source: brennan-sun-xingyi
+    items: ["Nonpolarity | 無極", "Emptiness containing one qi | 虛無含一氣", "Grand polarity | 太極", "The two aspects | 兩儀", "Three substances | 三體"]
+  - name: "Five fists"
+    source: brennan-sun-xingyi
+    items: ["Chopping | 劈拳", "Crashing | 崩拳", "Drilling | 躦拳", "Blasting | 炮拳", "Crossing | 横拳", "Advance and retreat linked | 進退連環", "Five elements cannon | 五行炮"]
+  - name: "Twelve animals"
+    source: brennan-sun-xingyi
+    items: ["Dragon | 龍形", "Tiger | 虎形", "Monkey | 猴形", "Horse | 馬形", "Alligator | 鼉形", "Rooster | 鷄形", "Hawk | 鷂形", "Swallow | 燕形", "Snake | 蛇形", "Kestrel | 𩿡形", "Eagle | 鷹形", "Bear | 熊形", "Mixed postures | 雜式捶", "Settled-body cannon (two people) | 安身炮"]
+sources:
+  - id: brennan-sun-xingyi
+    title: "Sun Lutang, 形意拳學 (1915), translated by Paul Brennan (2015)"
+    foundAt: "https://brennantranslation.wordpress.com/2015/05/01/the-xingyi-manual-of-sun-lutang/"
