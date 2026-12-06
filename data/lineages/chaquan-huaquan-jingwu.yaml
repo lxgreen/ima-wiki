@@ -37,6 +37,12 @@ sources:
     title: "Nick Scrima, Ying Zhao Fan Zi, Mizong Luohan, and the Connection with Jing Wu, Kung Fu Today"
     foundAt: "https://www.kungfutoday.com/ying-zhao-fan-zi-mizong-luohan-and-the-connection-with-jing-wu/"
     changes: "Read for the lineage research (blog, summary-only). School blog."
+  - id: "cdk-wang-ziping"
+    title: "Kung Fu Legend: Wang Ziping"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 27 December 2018; an excerpt of a Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2018/12/kung-fu-legend-wang-ziping.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -70,6 +76,7 @@ people:
   - {id: "jingwu-association", years: "founded 1910", note: "Founded in Shanghai in 1910 [S31] ('in the closing years of the Qing' [S33]) by Chen Gongzhe, Chen Tiesheng, Lu Weichang and Chen Yingshi, with Chen Shichao joining later [S33]. Masters known to have taught there: Chen Zizheng (Eagle Claw) and Luo Guangyu (Seven Star Mantis) [S34][S24]."}
   - {id: "huo-yuanjia", born: 1868, died: 1910, note: "Hired as chief instructor and died within months [S31][S33]. Judkins calls his role a 'foundation myth': the committee made him its 'spiritual father' after his death [S33]."}
   - {id: "zhao-lianhe", born: 1883, died: 1945, note: "Developed the ten standard Jingwu forms after Huo's death; they 'have nothing to do with' Huo [S31]."}
+  - {id: "wang-ziping", born: 1881, died: 1973, note: "1881-1973; a Muslim of Cangzhou [cdk-wang-ziping]."}
 
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -82,3 +89,4 @@ links:
   - {teacher: "cai-wanzhi", student: "cai-guiqin", kind: "student", source: "s32", note: "Chain as English Wikipedia gives it. Cai Guiqin learned from his grandfather, who is not named; the file does not say the grandfather is Cai Wanzhi."}
   - {teacher: "ding-yushan", student: "cai-guiqin", kind: "student", source: "s32"}
   - {teacher: "cai-guiqin", student: "cai-longyun", kind: "student", source: "s32", note: "Family. Son."}
+  - {teacher: "yang-hongxiu", student: "wang-ziping", kind: "student", source: "cdk-wang-ziping"}

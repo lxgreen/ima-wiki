@@ -161,25 +161,67 @@ sources:
     creators: [Jonathan Bluestein]
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, October 2015, guest post"
     foundAt: "http://cookdingskitchen.blogspot.com/2015/10/the-history-of-xingyiquan-and-yiquan.html"
-    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. The author argues for his readings; they are his, attributed, not asserted."
+    changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site. The author argues for his readings; they are his, attributed, not asserted."
   - id: "cdk-master-zhou"
     title: "Master Zhou: The Man, The Artist, The Teacher"
     creators: [Jonathan Bluestein]
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 30 December 2012, guest post"
     foundAt: "https://cookdingskitchen.blogspot.com/2012/12/master-zhou-man-artist-teacher.html"
-    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
+    changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
   - id: "cdk-lost-art"
     title: "A Lost Martial Art (guest article \"The Lost Art of Buddah's Guardian\")"
     creators: [Jonathan Bluestein]
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, September 2015, guest post"
     foundAt: "http://cookdingskitchen.blogspot.com/2015/09/a-lost-martial-art.html"
-    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
+    changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
   - id: "cdk-bp-chan"
     title: "Chinese Internal Martial Arts Master B.P. Chan"
     creators: [Kenneth Cohen]
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 7 January 2021; an excerpt of Cohen's memoir of his teacher on qigonghealing.com"
     foundAt: "http://cookdingskitchen.blogspot.com/2021/01/chinese-internal-martial-arts-master-bp.html"
-    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+    changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site."
+  - id: "cdk-li-zhongxuan"
+    title: "The World of Martial Arts That Has Long Since Passed"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 15 June 2013; an excerpt of Li Zhongxuan's memoir in Nitzan Oren and Jonathan Bluestein's translation"
+    foundAt: "https://cookdingskitchen.blogspot.com/2013/06/the-world-of-martial-arts-that-has-long.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-tang-shou-dao"
+    title: "The Evolution of Tang Shou Dao Xingyiquan"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 19 July 2022; quotes the Kingdom Warrior Academy blog"
+    foundAt: "https://cookdingskitchen.blogspot.com/2022/07/the-evolution-of-tang-shou-dao.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-hong-yixiang"
+    title: "Hong Yi-Xiang"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 8 June 2009"
+    foundAt: "https://cookdingskitchen.blogspot.com/2009/06/hong-yi-xiang.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-authentic-xingyi"
+    title: "Authentic Xingyiquan"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 27 March 2012; an interview with Franklin Fick"
+    foundAt: "https://cookdingskitchen.blogspot.com/2012/03/authentic-xingyiquan.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-reminiscing"
+    title: "Reminiscing"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 9 February 2026; quotes Ellis Amdur on his own training"
+    foundAt: "https://cookdingskitchen.blogspot.com/2026/02/reminiscing.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-yiquan-essentials"
+    title: "The Three Essentials of Yiquan's Wang Xiang Zhai"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 24 July 2014; quotes the Taoist Meditation blog"
+    foundAt: "https://cookdingskitchen.blogspot.com/2014/07/the-three-essentials-of-yiquans-wang.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-longsword"
+    title: "The Brilliance of the Chinese Longsword"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 1 October 2014, guest post"
+    foundAt: "https://cookdingskitchen.blogspot.com/2014/10/the-brilliance-of-chinese-longsword.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -204,7 +246,7 @@ people:
   # Before the generation rows
   - {id: "yue-fei", note: "Legendary founder; the chart joins him to Ji Longfeng with a striped line."}
   - {id: "the-shaolin-temple", note: "Drawn as a green box, joined to Ji Longfeng by a two-way arrow marked \"Knowledge exchange\"."}
-  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662", note: "cdk-xingyi-yiquan, read through a summary, gives 1602-1683 or 1588-1682."}
+  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662", note: "cdk-xingyi-yiquan gives 1602-1683 or 1588-1682."}
   - {id: "cao-jiwu"}
   - {id: "li-shiming"}
   - {id: "dai-lingbang"}
@@ -665,6 +707,17 @@ people:
   - {id: "cui-fushan"}
   - {id: "bp-chan", born: 1922, died: 2002, note: "Born 30 May 1922 in Fujian; died 17 March 2002 [cdk-bp-chan]. Taught taiji, bagua, xingyi, Yunnan boxing and Daoist meditation in New York in the 1970s [cdk-bp-chan]."}
   - {id: "chow-chang-hoon"}
+  - {id: "tang-weilu"}
+  - {id: "guo-zizhang"}
+  - {id: "li-zhongxuan", note: "Studied with three students of Li Cunyi; his memoir was translated by Nitzan Oren and Jonathan Bluestein [cdk-li-zhongxuan]."}
+  - {id: "ding-zhitao", note: "Li Zhongxuan's gongfu brother [cdk-li-zhongxuan]."}
+  - {id: "hong-yimian"}
+  - {id: "hong-yiwen"}
+  - {id: "gong-zhongxiang"}
+  - {id: "franklin-fick"}
+  - {id: "ellis-amdur"}
+  - {id: "lam-kam-chuen"}
+  - {id: "liu-fengming"}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -816,11 +869,11 @@ links:
   - {teacher: li-cunyi, student: hao-enguang, kind: disciple}
   - {teacher: li-cunyi, student: liu-yunji, kind: disciple}
   - {teacher: li-cunyi, student: fu-jianqiu, kind: disciple}
-  - {teacher: li-cunyi, student: xue-dian, kind: disciple}
+  - {teacher: li-cunyi, student: xue-dian, kind: disciple, note: "Also: cdk-li-zhongxuan."}
   - {teacher: li-cunyi, student: li-bintang, kind: disciple}
-  - {teacher: li-cunyi, student: zhang-junfeng, kind: disciple}
-  - {teacher: li-cunyi, student: chu-guiting, kind: disciple}
-  - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple, note: "Also: cfi-di-guoyong-1."}
+  - {teacher: li-cunyi, student: zhang-junfeng, kind: disciple, note: "Also: cdk-tang-shou-dao (Hebei xingyi, privately in Tianjin)."}
+  - {teacher: li-cunyi, student: chu-guiting, kind: disciple, note: "Also: cdk-authentic-xingyi (a top disciple)."}
+  - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple, note: "Also: cfi-di-guoyong-1. Also: cdk-li-zhongxuan."}
   - {teacher: li-cunyi, student: jiang-rongqiao, kind: disciple}
   - {teacher: huang-bonian, student: fu-shuyun, kind: disciple}
   - {teacher: huang-bonian, student: he-fusheng, kind: disciple}
@@ -913,11 +966,11 @@ links:
   - {teacher: pei-xirong, student: liu-xiaoling, kind: disciple}
   - {teacher: pei-xirong, student: alessandro-mattioli, kind: disciple}
   - {teacher: pei-wujun, student: alessandro-mattioli, kind: student, note: Dashed line.}
-  - {teacher: zhang-junfeng, student: kenneth-fish, kind: disciple}
-  - {teacher: zhang-junfeng, student: hong-yixiang, kind: disciple}
+  - {teacher: zhang-junfeng, student: kenneth-fish, kind: disciple, note: "Also: cdk-tang-shou-dao."}
+  - {teacher: zhang-junfeng, student: hong-yixiang, kind: disciple, note: "Also: cdk-tang-shou-dao, cdk-hong-yixiang (Gao bagua, xingyi and taiji)."}
   - {teacher: zhang-junfeng, student: wang-shujin, kind: student, note: Dashed line with arrows.}
   - {teacher: hong-yixiang, student: su-dongchen, kind: disciple}
-  - {teacher: hong-yixiang, student: xu-hongji, kind: disciple}
+  - {teacher: hong-yixiang, student: xu-hongji, kind: disciple, note: "Also: cdk-tang-shou-dao."}
   - {teacher: hong-yixiang, student: luo-dexiu, kind: disciple}
   - {teacher: hong-yixiang, student: abi-moriya, kind: disciple}
   - {teacher: hong-yixiang, student: bruce-frantzis, kind: disciple}
@@ -972,7 +1025,7 @@ links:
   - {teacher: nir-malhi, student: effi-dinar, kind: disciple}
   - {teacher: wei-meiru, student: zhang-entong, kind: informal}
   - {teacher: zhang-entong, student: zhao-fujiang, kind: disciple}
-  - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple}
+  - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple, note: "Also: cdk-reminiscing (one of his teachers)."}
   - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed)."}
   - {teacher: wang-xiangzhai, student: han-xingqiao, kind: disciple}
   - {teacher: wang-xiangzhai, student: bu-enfu, kind: disciple}
@@ -1205,9 +1258,22 @@ links:
   - {teacher: "wang-xiangzhai", student: "wang-xuanjie", kind: "disciple", source: "cdk-xingyi-yiquan", note: "One of his last disciples."}
   - {teacher: "wang-xiangzhai", student: "yu-pengshi", kind: "disciple", source: "cdk-xingyi-yiquan", note: "Adam D. Frank, as quoted in the article."}
   - {teacher: "wang-xiangzhai", student: "li-jianyu", kind: "disciple", source: "cdk-xingyi-yiquan", note: "A photo caption."}
-  - {teacher: "wang-xiangzhai", student: "yu-yongnian", kind: "uncertain", source: "cdk-xingyi-yiquan", note: "Disputed. The article's text calls him Wang's grand-student, a caption calls him one of Wang's notable students."}
+  - {teacher: "wang-xiangzhai", student: "yu-yongnian", kind: "uncertain", source: "cdk-xingyi-yiquan", note: "Disputed. The article's text calls him Wang's grand-student, a caption calls him one of Wang's notable students. Also: cdk-yiquan-essentials (calls him Wang's student 于永年, died 2014)."}
   - {teacher: "bu-enfu", student: "cui-fushan", kind: "student", source: "cdk-xingyi-yiquan", note: "Called Wang Xiangzhai's grand-student."}
   - {teacher: "yao-zongxun", student: "kenichi-sawai", kind: "student", source: "cdk-xingyi-yiquan", note: "Wang did not care to teach Sawai himself; Sawai learned mostly from Yao."}
   - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "cdk-lost-art", note: "Zhou was his grand-teacher, but he learned most of his Pigua and some of his Xingyi from him directly. Also: cdk-master-zhou (studied under him on two occasions)."}
   - {teacher: "zheng-huaixian", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Training in various arts, the author thinks most likely xingyi."}
   - {teacher: "chow-chang-hoon", student: "bp-chan", kind: "uncertain", source: "cdk-bp-chan", note: "Disputed. Chan may have learned xingyi from him; the author could not confirm it."}
+  - {teacher: "li-cunyi", student: "tang-weilu", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe."}
+  - {teacher: "li-cunyi", student: "guo-zizhang", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe."}
+  - {teacher: "tang-weilu", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan"}
+  - {teacher: "shang-yunxiang", student: "li-zhongxuan", kind: "disciple", source: "cdk-li-zhongxuan", note: "Accepted him as a disciple."}
+  - {teacher: "xue-dian", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan"}
+  - {teacher: "tang-weilu", student: "ding-zhitao", kind: "student", source: "cdk-li-zhongxuan"}
+  - {teacher: "zhang-junfeng", student: "hong-yimian", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with her siblings."}
+  - {teacher: "zhang-junfeng", student: "hong-yiwen", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with his siblings."}
+  - {teacher: "chu-guiting", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi", note: "Taiji, xingyi and weapons."}
+  - {teacher: "gong-zhongxiang", student: "franklin-fick", kind: "student", source: "cdk-authentic-xingyi", note: "Fick translated his teacher's book."}
+  - {teacher: "wang-shujin", student: "ellis-amdur", kind: "student", source: "cdk-reminiscing", note: "From 1977."}
+  - {teacher: "yu-yongnian", student: "lam-kam-chuen", kind: "uncertain", source: "cdk-yiquan-essentials", note: "Disputed. The post calls him a student or a grand-student of Yu Yongnian."}
+  - {teacher: "liu-fengming", student: "song-guobin", kind: "disciple", source: "cdk-longsword", note: "Xinyi Liuhe miao dao."}

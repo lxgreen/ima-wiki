@@ -21,6 +21,12 @@ sources:
     title: "Zhao Qiuju, Deng Lingling, Ling Jingyuan, \"Historical Inheritance Trend and Technique Evolution Characteristics of Tongbei Quan\", J. Shenyang Sport Univ. 36(4), 2017 (abstract only)"
     foundAt: "https://stxb.magtech.com.cn/EN/Y2017/V36/I4/128"
     changes: "Read for the lineage research (scholarship, full-text)."
+  - id: "cdk-ma-family"
+    title: "Ma Family Tong Bei and Piqua"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 26 January 2020; reposts Chad Eisner's Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2020/01/ma-family-tong-bei-and-piqua.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -45,6 +51,10 @@ people:
   - {id: "shi-hongsheng", years: "Daoguang period [S24][S25]", note: "Shi style, sometimes called heiquan 黑拳 (\"Black Fist\") and viewed as heterodox [S24]."}
   - {id: "zhang-wencheng", note: "Beijing garrison officer; strict line [S24][S25]."}
   - {id: "ma-xiaohe", note: "Added forms [S24][S25]."}
+  - {id: "ma-fengtu", note: "馬鳳圖; called the founder of Ma family Tongbei [cdk-ma-family]."}
+  - {id: "ma-yue"}
+  - {id: "ma-mingda", note: "馬明達; youngest son of Ma Fengtu, a historian of Chinese martial arts [cdk-ma-family]."}
+  - {id: "chad-eisner"}
 
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]."}
@@ -52,3 +62,6 @@ links:
   - {teacher: "shi-hongsheng", student: "zhang-wencheng", kind: "student", source: "s24", note: "Also: S25."}
   - {teacher: "shi-hongsheng", student: "ma-xiaohe", kind: "student", source: "s24", note: "Also: S25."}
   - {teacher: "lu-yunqing", student: "qi-xin", kind: "uncertain", source: "s25", note: "Disputed. Some Qi practitioners doubt Qi Xin learned from Lu Yunqing [S25]."}
+  - {teacher: "ma-fengtu", student: "ma-yue", kind: "student", source: "cdk-ma-family", note: "Family. His son; teaching is not stated separately."}
+  - {teacher: "ma-fengtu", student: "ma-mingda", kind: "student", source: "cdk-ma-family", note: "Family. His youngest son; teaching is not stated separately."}
+  - {teacher: "ma-yue", student: "chad-eisner", kind: "student", source: "cdk-ma-family"}

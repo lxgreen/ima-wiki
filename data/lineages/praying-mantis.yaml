@@ -49,12 +49,12 @@ sources:
     title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
-  - id: "cdk-wing-chun"
-    title: "The Internal Path of Wing Chun"
-    creators: [Jonathan Bluestein]
-    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 11 August 2017, guest post"
-    foundAt: "http://cookdingskitchen.blogspot.com/2017/08/the-internal-path-of-wing-chun.html"
-    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+  - id: "cdk-taiji-mantis"
+    title: "Taiji Mantis Kung Fu"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 2 January 2020; quotes Zhou Zhendong's book Monkey Steals Peach in English translation"
+    foundAt: "https://cookdingskitchen.blogspot.com/2020/01/taiji-mantis-kung-fu.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -124,6 +124,7 @@ people:
   - {id: "yu-guanpu", born: 1939, died: 2018}
   - {id: "sapir-tal", note: "Living; name and role only [BJ]."}
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
+  - {id: "zhao-zhu", note: "赵珠 [cdk-taiji-mantis]."}
 
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
@@ -162,5 +163,6 @@ links:
   - {teacher: "lee-siem-see", student: "cheung-yiu-chung", kind: "student", source: "s28"}
   - {teacher: "lee-siem-see", student: "lum-sang", kind: "student", source: "s28"}
   - {teacher: "lum-sang", student: "yu-guanpu", kind: "student", source: "bj"}
-  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Jook Lum Southern Mantis as Henry Poo Yee passed it on)."}
-  - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Sapir Tal is called Henry Poo Yee's disciple)."}
+  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj"}
+  - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj"}
+  - {teacher: "li-bingxiao", student: "zhao-zhu", kind: "disciple", source: "cdk-taiji-mantis", note: "Called his best disciple."}
