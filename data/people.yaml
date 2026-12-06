@@ -527,7 +527,7 @@ people:
   - {id: "geng-jishan", name: "Geng Jishan"}
   - {id: "geng-xiaguang", name: "Geng Xiaguang"}
   - {id: "genie-parker", name: "Genie Parker"}
-  - {id: "george-xu", name: "George Xu", alsoKnownAs: ["Xu Guoming"]}
+  - {id: "george-xu", name: "George Xu", alsoKnownAs: ["Xu Guoming", "Xu Guming", "徐谷鸣"], facts: [{text: "Taken as the Xu Guming (徐谷鸣) whom the 1999 article names among Yu Hualong's students and calls the one who brought Xinyi Liuhe to the United States. Joined on the maintainer's decision (2026-12-06) by name and teacher; not a source's statement.", sources: [xingyi-xinyi/mn-yu-hualong]}]}
   - {id: "gong-baoshan", name: "Gong Baoshan"}
   - {id: "gong-baotian", name: "Gong Baotian", alsoKnownAs: ["宫宝田"]}
   - {id: "gong-baozhai", name: "Gong Baozhai"}
@@ -1397,7 +1397,6 @@ people:
   - {id: "xiu-kunshan", name: "Xiu Kunshan"}
   - {id: "xu-baomei", name: "Xu Baomei"}
   - {id: "xu-fanzeng", name: "Xu Fanzeng", alsoKnownAs: ["שו פאן זנג"]}
-  - {id: "xu-guming", name: "Xu Guming", alsoKnownAs: ["徐谷鸣"]}
   - {id: "xu-guoqiao", name: "Xu Guoqiao", alsoKnownAs: ["徐国桥"]}
   - {id: "xu-hai", name: "Xu Hai", alsoKnownAs: ["許海"]}
   - {id: "xu-hongji", name: "Xu Hongji"}
