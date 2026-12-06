@@ -1,0 +1,24 @@
+# Classic text record. Data CC0 1.0. Facts only; translations are linked, never copied.
+id: huang-zongxi-wang-zhengnan
+title: "Epitaph for Wang Zhengnan"
+hanzi: "王征南墓誌銘"
+author: {name: "Huang Zongxi", hanzi: "黃宗羲"}
+year: "1669"
+yearSource: weinert-2019
+summary: "A grave inscription for the boxer Wang Zhengnan that names an 'internal school' (內家) and traces it back to Zhang Sanfeng."
+read:
+  - {title: "Original text (Chinese Wikisource)", url: "https://zh.wikisource.org/zh-hant/%E7%8E%8B%E5%BE%81%E5%8D%97%E5%A2%93%E8%AA%8C%E9%8A%98", kind: original}
+  - {title: "Weinert 2019, German translation and study (JOMAR 2/4)", url: "https://jomar.dshs-koeln.de/wp-content/uploads/2022/01/Eine-Gedenkinschrift-aus-dem-17.-Jahrhundert-und-ihre-Rolle-als-Quelle-fuer-die-chinesischen-Kampfkuenste.pdf", kind: study}
+claims:
+  - {teacher: {id: zhang-sanfeng}, student: {gap: "links the text does not name"}, kind: legendary, source: weinert-2019}
+  - {teacher: {name: "Shan Sinan"}, student: {name: "Wang Zhengnan"}, kind: student, source: weinert-2019}
+claimNotes:
+  - {text: "Wang Zhengnan died without a successor, the epitaph says.", source: weinert-2019}
+  - {text: "Guan Baiyi (1912) read the epitaph's Wang Zong as Wang Zongyue; Weinert treats this as contested.", source: weinert-2019}
+sources:
+  - id: weinert-2019
+    title: "Weinert 2019, Eine Gedenkinschrift aus dem 17. Jahrhundert und ihre Rolle als Quelle für die chinesischen Kampfkünste, JOMAR 2(4)"
+    foundAt: "https://jomar.dshs-koeln.de/wp-content/uploads/2022/01/Eine-Gedenkinschrift-aus-dem-17.-Jahrhundert-und-ihre-Rolle-als-Quelle-fuer-die-chinesischen-Kampfkuenste.pdf"
+  - id: wikisource-wzn
+    title: "王征南墓誌銘, Chinese Wikisource"
+    foundAt: "https://zh.wikisource.org/zh-hant/%E7%8E%8B%E5%BE%81%E5%8D%97%E5%A2%93%E8%AA%8C%E9%8A%98"

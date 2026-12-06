@@ -100,6 +100,7 @@ ${PRESS}
   <nav class="nav">
     <a href="/lineages/">Lineages</a>
     <a href="/curricula/">Curricula</a>
+    <a href="/books/">Texts</a>
     <a href="/people/">People</a>
     <a href="/about/">About</a>
   </nav>
@@ -268,6 +269,83 @@ ${(c.sections ?? []).map((s) => `<h2>${esc(s.name)}</h2>${s.note ? `<p class="su
   page(`curricula/${c.id}`, { title: c.name, body, editFile: file, description: `${c.name}: outline of the curriculum, with sources.` });
 }
 
+
+// ---- Book pages (classic texts) ------------------------------------------------------------
+
+const books = d.books.filter((b) => b.doc.id).sort((a, b) => parseInt(a.doc.year.replace(/\D/g, "") || "0") - parseInt(b.doc.year.replace(/\D/g, "") || "0") || a.doc.year.localeCompare(b.doc.year));
+const who = (x) => {
+  if (x.gap) return `<span class="gap">${esc(x.gap)}</span>`;
+  if (x.id && people.has(x.id)) return personLink(x.id);
+  return `<span class="unrecorded" title="Not in the wiki yet">${esc(x.name ?? x.id)}</span>`;
+};
+const authorName = (a) => (a.id && people.has(a.id) ? personLink(a.id) : esc(a.name));
+const hanziOf = (a) => (a.hanzi ? ` <span class="hanzi">${esc(a.hanzi)}</span>` : "");
+const kKey = (x) => x.id ?? `~${x.name ?? x.gap}`;
+
+function compare(book, k) {
+  const l = lineages.find((x) => x.id === book.compareWith);
+  if (!l || !k.teacher.id || !k.student.id) return null;
+  const ls = (l.links ?? []).filter((x) => x.student === k.student.id);
+  if (!ls.length) return { mark: "new", text: "not drawn in the wiki's lineage" };
+  if (ls.some((x) => x.teacher === k.teacher.id)) return { mark: "same", text: "the lineage draws the same" };
+  return { mark: "diff", text: `the lineage draws ${people.get(k.student.id)?.name} under ${ls.map((x) => `${personLink(x.teacher)}${x.kind !== "disciple" ? ` (${esc(x.kind)})` : ""}`).join(" and ")}` };
+}
+
+function bookPage({ doc: b, file }) {
+  const srcNo = new Map((b.sources ?? []).map((s, i) => [s.id, i + 1]));
+  const cite = (sid) => (sid && srcNo.has(sid) ? `<a class="cite" href="#src-${esc(sid)}">[${srcNo.get(sid)}]</a>` : "");
+  const claims = b.claims ?? [];
+  const kids = new Map();
+  const hasT = new Set();
+  for (const k of claims) {
+    kids.set(kKey(k.teacher), [...(kids.get(kKey(k.teacher)) ?? []), k]);
+    hasT.add(kKey(k.student));
+  }
+  const roots = [...new Set(claims.map((k) => kKey(k.teacher)))].filter((t) => !hasT.has(t));
+  const lin = lineages.find((x) => x.id === b.compareWith);
+  const tally = { same: 0, diff: 0, new: 0 };
+  const node = (x, via) => {
+    const c = via ? compare(b, via) : null;
+    if (c) tally[c.mark]++;
+    const tag = via && via.kind !== "student" && via.kind !== "disciple" ? ` <span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
+    const head = `${who(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${via ? ` ${cite(via.source)}` : ""}${c && c.mark !== "same" ? `<div class="cmp cmp-${c.mark}">${c.mark === "diff" ? "Differs: " : ""}${c.text}</div>` : ""}`;
+    const ks = kids.get(kKey(x)) ?? [];
+    return `<li class="${via ? `link-${esc(via.kind)}` : ""}${c ? ` m-${c.mark}` : ""}">${head}${ks.length ? `<ul>${ks.map((k) => node(k.student, k)).join("")}</ul>` : ""}</li>`;
+  };
+  const tree = roots.map((r) => node(claims.find((k) => kKey(k.teacher) === r).teacher)).join("");
+  const item = (it) => {
+    const { name, hanzi, note, items } = splitItem(it);
+    const label = `${esc(name)}${hanzi ? ` <span class="hanzi">${esc(hanzi)}</span>` : ""}${note ? ` <span class="sub">${esc(note)}</span>` : ""}`;
+    return items ? `<li class="group"><strong>${label}</strong><ul>${items.map(item).join("")}</ul></li>` : `<li>${label}</li>`;
+  };
+  const reads = (b.read ?? []).map((r) => `<li><span class="chip">${esc(r.kind)}</span> <a href="${esc(r.url)}" rel="nofollow">${esc(r.title)}</a></li>`).join("");
+  const summaryCmp = lin && (tally.same + tally.diff + tally.new)
+    ? `<p class="cmp-sum">Against the wiki's <a href="/lineages/${lin.id}/">${esc(lin.title)}</a>: <strong>${tally.same}</strong> links drawn the same, <strong class="red">${tally.diff}</strong> differ, <strong>${tally.new}</strong> not drawn there. The wiki keeps both readings and marks neither right.</p>`
+    : "";
+  const body = `
+<p class="crumb"><a href="/books/">Classic texts</a></p>
+<h1 class="title">${esc(b.title)}${b.hanzi ? ` <span class="hanzi">${esc(b.hanzi)}</span>` : ""}</h1>
+<p class="byline">${authorName(b.author)}${hanziOf(b.author)} · <span class="year">${esc(b.year)}</span> ${cite(b.yearSource)}</p>
+${b.partOf ? `<p class="sub">${esc(b.partOf)} ${cite(b.partOfSource)}</p>` : ""}
+<p class="lead">${esc(b.summary)}</p>
+<h2>Read it</h2>
+<ul class="reads">${reads}</ul>
+<p class="sub">Translations are linked, never copied. The wiki records facts the text states, in its own words.</p>
+${claims.length ? `<h2>Who taught whom, as this text tells it</h2>${summaryCmp}<ul class="tree book-tree">${tree}</ul>` : ""}
+${(b.claimNotes ?? []).length ? `<ul class="claim-notes">${b.claimNotes.map((n) => `<li>${esc(n.text)} ${cite(n.source)}</li>`).join("")}</ul>` : ""}
+${(b.contents ?? []).length ? `<h2>What it teaches</h2><p class="sub">Names and grouping only, as the text orders them.</p>${b.contents.map((s) => `<h3>${esc(s.name)} ${cite(s.source)}</h3><ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}` : ""}
+<h2>Sources</h2>
+<ol class="sources">${(b.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
+  page(`books/${b.id}`, { title: b.title, body, editFile: file, description: `${b.title} (${b.year}): what it says about lineage and curriculum, with sources.` });
+}
+
+const bookCard = ({ doc: b }) => {
+  const n = (b.claims ?? []).length;
+  const m = (b.contents ?? []).reduce((a, s) => a + (s.items ?? []).length, 0);
+  return `<li class="book-card"><a href="/books/${b.id}/"><span class="year">${esc(b.year)}</span><span class="bt">${b.hanzi ? `<span class="hanzi big">${esc(b.hanzi)}</span>` : ""}<span class="name">${esc(b.title)}</span><span class="sub">${esc(b.author.name ?? people.get(b.author.id)?.name)}</span></span><span class="chips">${n ? `<span class="chip">${n} lineage links</span>` : ""}${m ? `<span class="chip">${m} contents</span>` : ""}</span></a></li>`;
+};
+const bookList = `<ol class="books">${books.map(bookCard).join("")}</ol>`;
+
 // ---- Articles (Markdown) -------------------------------------------------------------------
 
 function articlePage(path, mdFile, editFile) {
@@ -282,6 +360,8 @@ function articlePage(path, mdFile, editFile) {
 d.lineages.forEach(lineagePage);
 d.people.forEach(personPage);
 d.curricula.forEach(curriculumPage);
+books.forEach(bookPage);
+page("books", { title: "Classic texts", body: `<h1 class="title">Classic texts</h1><p class="lead">Old books and inscriptions behind the arts: what each one says about who taught whom and what was taught, checked against the text and linked, never copied.</p>${bookList}<p class="sub">Next: Huang Baijia's Internal School boxing method, each added once checked against the original.</p>` });
 
 const families = new Map();
 for (const { doc } of d.curricula) families.set(doc.family ?? "Other", [...(families.get(doc.family ?? "Other") ?? []), doc]);
@@ -319,7 +399,7 @@ page("", {
 <p class="stats">${d.people.length} people · ${links} teacher and student links · ${lineages.length} lineages · ${d.curricula.length} curricula</p>
 <h2>Lineages</h2>${lineageList}
 <h2>Curricula</h2><p><a href="/curricula/">All ${d.curricula.length} curricula</a>, grouped by family.</p>
-<h2>Classic texts</h2><p class="sub">Coming: Qi Jiguang (1561), Huang Zongxi and Huang Baijia (1669, 1676), Sun Lutang (1915), each checked against the original.</p>`,
+<h2>Classic texts</h2>${bookList}`,
 });
 
 writeFileSync(join(OUT, "404.html"), readFileSync(join(OUT, "index.html"), "utf8").replace(/<main>[\s\S]*<\/main>/, '<main><h1 class="title">Not found</h1><p><a href="/">Back to the start</a></p></main>'));
@@ -327,10 +407,11 @@ writeFileSync(join(OUT, "404.html"), readFileSync(join(OUT, "index.html"), "utf8
 const search = [
   ...d.people.map((p) => ({ n: p.name, a: (p.alsoKnownAs ?? []).join(" "), u: personUrl(p.id), k: "person" })),
   ...lineages.map((l) => ({ n: l.title, a: "", u: `/lineages/${l.id}/`, k: "lineage" })),
+  ...books.map(({ doc: b }) => ({ n: b.title, a: [b.hanzi, b.author.name, b.year].filter(Boolean).join(" "), u: `/books/${b.id}/`, k: "text" })),
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
 ];
 const SITE = "https://neijia-wiki.org";
-const urls = ["/", "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/",
+const urls = ["/", "/books/", ...books.map((b) => `/books/${b.doc.id}/`), "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/",
   ...lineages.map((l) => `/lineages/${l.id}/`), ...d.people.map((p) => personUrl(p.id)),
   ...d.curricula.map((c) => `/curricula/${c.doc.id}/`)];
 writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);

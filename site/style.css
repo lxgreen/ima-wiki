@@ -219,4 +219,30 @@ footer { max-width: 1080px; margin: 0 auto; padding: 16px 24px 40px; font-size: 
   .steps .more { font-family: var(--medium); font-size: 13px; color: var(--red-text); white-space: nowrap; }
   .steps .ghost { color: var(--sub); }
   .steps li.hit button { box-shadow: inset 3px 0 0 var(--red); padding-left: 8px; }
+/* Classic texts */
+.crumb { font-size: 14px; margin: 0; color: var(--sub); }
+.byline { font-family: var(--medium); margin-top: -6px; }
+.byline .year, .book-card .year { color: var(--red-text); }
+.chip { display: inline-block; font-size: 12px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--sub); margin-right: 4px; }
+.reads { list-style: none; padding: 0; } .reads li { margin: 6px 0; }
+.books { list-style: none; padding: 0; margin: 12px 0 8px; position: relative; display: grid; gap: 10px; }
+.books::before { content: ""; position: absolute; left: 98px; top: 8px; bottom: 8px; border-left: 1px solid var(--line); }
+.book-card a { display: grid; grid-template-columns: 90px 1fr auto; gap: 16px; align-items: center; padding: 10px 12px 10px 0; text-decoration: none; border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 var(--relief-hi); }
+.book-card a:hover { background: var(--red-soft); }
+.book-card .year { font-family: var(--medium); text-align: right; font-size: 14px; position: relative; }
+.book-card .bt { display: flex; flex-direction: column; padding-left: 4px; }
+.book-card .hanzi.big { font-size: 22px; line-height: 1.2; }
+.book-card .name { font-family: var(--medium); }
+.book-tree .unrecorded { border-bottom: 1px dashed var(--sub); }
+.book-tree .gap { color: var(--sub); font-style: italic; }
+.cmp { font-size: 13px; color: var(--sub); margin: 0 0 2px; }
+.cmp-diff { color: var(--red-text); }
+.cmp-sum { border-left: 3px solid var(--red); padding: 4px 12px; max-width: 760px; }
+.cmp-sum .red { color: var(--red-text); }
+.claim-notes { font-size: 15px; color: var(--sub); padding-left: 18px; }
+h3 { font-family: var(--medium); font-size: 16px; margin: 18px 0 4px; }
+@media (max-width: 640px) {
+  .book-card a { grid-template-columns: 64px 1fr; }
+  .book-card .chips { grid-column: 2; }
+  .books::before { left: 72px; }
 }
