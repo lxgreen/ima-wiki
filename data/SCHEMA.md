@@ -1,7 +1,7 @@
 # Data schema
 
-Plain YAML, checked by `scripts/check.mjs`. Same shape as Gong's lineage data, so files move between
-the two without conversion.
+Plain YAML, checked by `scripts/check.mjs`. People are stored once; lineages hold only links between
+their ids.
 
 ## `people.yaml`: everyone, each once
 
