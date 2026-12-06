@@ -417,6 +417,17 @@ sources:
     published: "China From Inside (chinafrominside.com), VCD catalogue"
     foundAt: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"
     changes: "Read in full on 2026-12-06 through the web.archive.org 2024 copy. Only the biographical note used: Shang Changsuo (1905-1973). A catalogue: no sales content taken."
+  - id: "bj-li-luoneng"
+    title: "A Short Biography of Late Master Li Luoneng"
+    creators: [Wu Dianke, Cheng Suren]
+    published: "Blue Jade Martial Arts International (bluejadesociety.com), Jonathan Bluestein's school site, PDF (English translation, translator not named)"
+    foundAt: "https://www.bluejadesociety.com/_files/ugd/0cde99_b0638e0f0f954bf6a3510a07cd218d3a.pdf"
+    changes: "Read in full on 2026-12-06 (PDF linked from the Blue Jade lineage pages, fetched in a browser, text extracted locally). Facts only; the text stays on the site. Used: Li Laonong (Li Nengran) 1807-1888; learned from Dai Erlu, who formally made him his successor in 1855; first disciple Che Yonghong (1856), then Song Shirong, Song Shide, Li Guangxiang, He Yunheng; in Hebei Guo Yunshen, Liu Qilan, Zhang Shude, Liu Xiaolan, Li Jingzhai, Liu Yuanheng; Bai Xiyuan (Jiangsu); Meng Laorong (Yunnan)."
+  - id: "bj-li-xuzhou"
+    title: "A Short Biography of late master Li Xuzhou"
+    published: "Blue Jade Martial Arts International (bluejadesociety.com), Jonathan Bluestein's school site, PDF (author unknown, as the PDF says)"
+    foundAt: "https://www.bluejadesociety.com/_files/ugd/0cde99_360d2beeb7984f338f4fba6394c3edf4.pdf"
+    changes: "Read in full on 2026-12-06 (PDF linked from the Blue Jade lineage pages, fetched in a browser, text extracted locally). Facts only; the text stays on the site. Used: Li Xuzhou 1903-1962; together with Song Huchen's disciple Che Runtian he brought Song style xingyi to Tianjin; disciples include Xu Fanzeng, Lu Zhongren, Zhou Lianju, Zhang Guiliang, Meng Hongfu, Zhang Changtai, Yang Yuebo, Lu Zhengwen and Zhang Qifa."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -938,6 +949,14 @@ people:
   - {id: "kenny-gong"}
   - {id: "lloyd-day"}
   - {id: "tom-morissey"}
+  - {id: "song-shide"}
+  - {id: "li-guangxiang"}
+  - {id: "zhang-shude"}
+  - {id: "liu-xiaolan"}
+  - {id: "li-jingzhai"}
+  - {id: "liu-yuanheng"}
+  - {id: "meng-laorong"}
+  - {id: "che-runtian"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -956,7 +975,7 @@ links:
   - {teacher: dai-erlu, student: dai-dalu, kind: exchange, note: Arrows in both directions.}
   - {teacher: dai-dalu, student: guo-weihan, kind: exchange, note: Arrows in both directions.}
   - {teacher: guo-weihan, student: li-luoneng, kind: disciple, note: "Also: cfi-guo-weihan (Disputed. The Dai family practitioners' reading [cfi-guo-weihan]; one of three readings)."}
-  - {teacher: dai-erlu, student: li-luoneng, kind: informal, note: "Arrow marked \"Written on Che Yizhai's gravestone\". Also: cfi-guo-weihan (Disputed. The Shanxi (Taigu) reading, which the article calls very possible; its only hard evidence is Che Yizhai's 1925 memorial tablet)."}
+  - {teacher: dai-erlu, student: li-luoneng, kind: informal, note: "Arrow marked \"Written on Che Yizhai's gravestone\". Also: bj-li-luoneng (taught by Dai Erlu, made his successor in 1855). Also: cfi-guo-weihan (Disputed. The Shanxi (Taigu) reading, which the article calls very possible; its only hard evidence is Che Yizhai's 1925 memorial tablet)."}
   - {teacher: dai-erlu, student: dai-liangdong, kind: disciple, note: "Also: cfi-dai-history (to his nephew)."}
   - {teacher: dai-erlu, student: dai-wuchang, kind: disciple, note: "Also: cfi-dai-history (to his son)."}
   - {teacher: dai-erlu, student: che-yizhai, kind: uncertain, note: "The chart itself marks this line \"???\"."}
@@ -1024,7 +1043,7 @@ links:
   - {teacher: yu-hualong, student: george-xu, kind: disciple}
   - {teacher: george-xu, student: neil-ripsky, kind: disciple}
   - {teacher: george-xu, student: jason-argos, kind: disciple, confidence: medium, note: "Drawn in yellow, the lower part striped; the chart does not say what that means."}
-  - {teacher: li-luoneng, student: che-yizhai, kind: disciple, note: "Also: cfi-che-xingyi (from 1856), iaw-xingyi-history."}
+  - {teacher: li-luoneng, student: che-yizhai, kind: disciple, note: "Also: cfi-che-xingyi (from 1856), iaw-xingyi-history, bj-li-luoneng (his first disciple, 1856)."}
   - {teacher: li-luoneng, student: li-taihe, kind: disciple}
   - {teacher: li-luoneng, student: liu-qilan, kind: disciple, note: "Also: iaw-xingyi-history."}
   - {teacher: li-luoneng, student: guo-yunshen, kind: disciple, note: "Also: cfi-di-guoyong-2, iaw-xingyi-history."}
@@ -1529,3 +1548,11 @@ links:
   - {teacher: "wang-xuanjie", student: "jin-leiming", kind: "disciple", source: "rsf-jin-leiming", note: "Dachengquan, formal bai shi in 1993."}
   - {teacher: "kenny-gong", student: "lloyd-day", kind: "student", source: "rsf-lloyd-day", note: "Hebei xingyi and Jiang baguazhang; also from Gong's senior students."}
   - {teacher: "tom-morissey", student: "lloyd-day", kind: "student", source: "rsf-lloyd-day"}
+  - {teacher: "li-luoneng", student: "song-shide", kind: "student", source: "bj-li-luoneng", note: "With his brother Song Shirong, in Shanxi."}
+  - {teacher: "li-luoneng", student: "li-guangxiang", kind: "student", source: "bj-li-luoneng", note: "Shanxi. Possibly the Li Guangheng of other sources; kept apart."}
+  - {teacher: "li-luoneng", student: "zhang-shude", kind: "student", source: "bj-li-luoneng", note: "Hebei."}
+  - {teacher: "li-luoneng", student: "liu-xiaolan", kind: "student", source: "bj-li-luoneng", note: "Hebei."}
+  - {teacher: "li-luoneng", student: "li-jingzhai", kind: "student", source: "bj-li-luoneng", note: "Hebei."}
+  - {teacher: "li-luoneng", student: "liu-yuanheng", kind: "student", source: "bj-li-luoneng", note: "Hebei."}
+  - {teacher: "li-luoneng", student: "meng-laorong", kind: "student", source: "bj-li-luoneng", note: "Yunnan."}
+  - {teacher: "song-huchen", student: "che-runtian", kind: "disciple", source: "bj-li-xuzhou", note: "Brought Song style xingyi to Tianjin together with Li Xuzhou."}
