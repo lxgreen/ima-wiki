@@ -658,7 +658,7 @@ people:
   - {id: "hu-xiuqun", generation: 6}
   - {id: "shi-xiaowu", generation: 6}
   - {id: "yang-yantao", generation: 6}
-  - {id: "george-xu", generation: 6}
+  - {id: "george-xu", generation: 6, note: "Named Xu Guming among Yu Hualong's students and called the one who brought Xinyi Liuhe to the United States [mn-yu-hualong]."}
   # Seventh Generation
   - {id: "kama-guluma", generation: 7}
   - {id: "michael-warren", generation: 7}
@@ -786,7 +786,6 @@ people:
   - {id: "liu-rushi"}
   - {id: "gu-jian"}
   - {id: "ma-shengli"}
-  - {id: "xu-guming", note: "Called the one who brought Xinyi Liuhe to the United States [mn-yu-hualong]."}
   - {id: "xu-ji", note: "Head of a martial arts hall in San Francisco [mn-yu-hualong]."}
   - {id: "tao-guangwen", note: "From Shanghai, called the strongman of Jiangnan [mn-yu-hualong]."}
   - {id: "zhang-dingrong"}
@@ -1355,7 +1354,7 @@ links:
   - {teacher: "yu-hualong", student: "liu-rushi", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "gu-jian", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "ma-shengli", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
-  - {teacher: "yu-hualong", student: "xu-guming", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "yu-hualong", student: "george-xu", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999, as Xu Guming."}
   - {teacher: "yu-hualong", student: "xu-ji", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "tao-guangwen", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "zhang-dingrong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
