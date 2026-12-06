@@ -54,7 +54,37 @@ sources:
     creators: [Jonathan Bluestein]
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 11 August 2017, guest post"
     foundAt: "http://cookdingskitchen.blogspot.com/2017/08/the-internal-path-of-wing-chun.html"
-    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+    changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site."
+  - id: "cdk-first-wc-school"
+    title: "The First Wing Chun School"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 14 January 2022; an excerpt of a Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2022/01/the-first-wing-chun-school.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-wc-history"
+    title: "The History and Global Transmission of Wing Chun"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 4 May 2020; an excerpt of a Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2020/05/the-history-and-global-transmission-of.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-wc-theory"
+    title: "Theory and Observation in Wing Chun"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 1 October 2017; an excerpt of a Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2017/10/theory-and-observation-in-wing-chun.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-hawkins-cheung"
+    title: "The Passing of Hawkins Cheung"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 13 February 2019; an excerpt of a Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2019/02/the-passing-of-hawkings-cheung.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-james-cama"
+    title: "The Passing of Sifu James Cama"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 17 August 2014"
+    foundAt: "https://cookdingskitchen.blogspot.com/2014/08/the-passing-of-sifu-james-cama.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -129,6 +159,11 @@ people:
   - {id: "joseph-cheng"}
   - {id: "jesse-glover", note: "Called one of Bruce Lee's closest students [cdk-wing-chun]."}
   - {id: "filippo-cuciuffo", note: "Kernspecht's Italian student and representative [cdk-wing-chun]."}
+  - {id: "li-hua", note: "Called \"Wooden Man Hua\" [cdk-first-wc-school]."}
+  - {id: "phillip-romero"}
+  - {id: "phil-morris"}
+  - {id: "robert-lee"}
+  - {id: "james-cama", died: 2014, note: "Buddha Hand Wing Chun; died 2014 [cdk-james-cama]."}
 
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
@@ -137,16 +172,16 @@ links:
   - {teacher: "leung-lan-kwai", student: "wong-wah-bo", kind: "legendary", source: "s2", note: "Also: S3, S6."}
   - {teacher: "wong-wah-bo", student: "leung-jan", kind: "student", source: "s2", note: "Also: S4, S6. Judkins: 'reasonable to assume' / plausible but not independently documented [S2][S4]. zh.wikipedia: Leung Jan learned Wing Chun secretly from Wong Wah-bo [S6]."}
   - {teacher: "leung-yee-tai", student: "leung-jan", kind: "student", source: "s2", note: "Also: S4, S6. zh.wikipedia: Leung Jan first learned Qinzhou snake-style hung kuen 欽州蛇形洪拳 from Leung Yee-tai [S6]; Judkins: plausible but not independently documented [S2][S4]."}
-  - {teacher: "leung-jan", student: "chan-wah-shun", kind: "student", source: "s2", note: "Also: S6."}
+  - {teacher: "leung-jan", student: "chan-wah-shun", kind: "student", source: "s2", note: "Also: S6. Also: cdk-first-wc-school, cdk-wc-history."}
   - {teacher: "leung-jan", student: "leung-bik", kind: "student", source: "s7", note: "Family. Son."}
   - {teacher: "chan-wah-shun", student: "ng-chung-so", kind: "student", source: "s5", note: "Senior student."}
   - {teacher: "chan-wah-shun", student: "chan-yiu-min", kind: "student", source: "s6", note: "Family. Son."}
-  - {teacher: "chan-wah-shun", student: "ip-man", kind: "student", source: "s2", note: "Also: S5. Started about age 9 or 13 [S5]."}
+  - {teacher: "chan-wah-shun", student: "ip-man", kind: "student", source: "s2", note: "Also: S5. Started about age 9 or 13 [S5]. Also: cdk-wc-history (his final disciple)."}
   - {teacher: "ng-chung-so", student: "ip-man", kind: "student", source: "s5", note: "Ip Man learned most of his skill from him per en.wikipedia."}
   - {teacher: "leung-bik", student: "ip-man", kind: "student", source: "s5", note: "Also: S7. In Hong Kong."}
   - {teacher: "ip-man", student: "leung-sheung", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "lok-yiu", kind: "student", source: "s3", note: "Also: S5."}
-  - {teacher: "ip-man", student: "chu-shong-tin", kind: "student", source: "s3", note: "Also: S5."}
+  - {teacher: "ip-man", student: "chu-shong-tin", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wc-theory (a formal student from 1 January 1951)."}
   - {teacher: "ip-man", student: "ho-kam-ming", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "lo-man-kam", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "wong-shun-leung", kind: "student", source: "s3", note: "Also: S5."}
@@ -154,7 +189,7 @@ links:
   - {teacher: "ip-man", student: "bruce-lee", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun (taught for less than three years, as a teenager)."}
   - {teacher: "wong-shun-leung", student: "bruce-lee", kind: "student", source: "s1", note: "Bruce Lee was taught mainly by Wong Shun-leung."}
   - {teacher: "ip-man", student: "victor-kan", kind: "student", source: "s3", note: "Also: S5."}
-  - {teacher: "ip-man", student: "hawkins-cheung", kind: "student", source: "s3", note: "Also: S5."}
+  - {teacher: "ip-man", student: "hawkins-cheung", kind: "student", source: "s3", note: "Also: S5. Also: cdk-hawkins-cheung (about 1954-1959 and 1962-1972)."}
   - {teacher: "ip-man", student: "moy-yat", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "leung-ting", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun."}
   - {teacher: "ip-man", student: "jiu-wan", kind: "student", source: "s3", note: "Also: S5."}
@@ -182,3 +217,8 @@ links:
   - {teacher: "leung-ting", student: "keith-r-kernspecht", kind: "student", source: "cdk-wing-chun", note: "From 1976, for decades."}
   - {teacher: "bruce-lee", student: "jesse-glover", kind: "student", source: "cdk-wing-chun"}
   - {teacher: "keith-r-kernspecht", student: "filippo-cuciuffo", kind: "student", source: "cdk-wing-chun"}
+  - {teacher: "leung-jan", student: "li-hua", kind: "student", source: "cdk-first-wc-school", note: "As Huang Xiao Hui and Huang Hong tell it."}
+  - {teacher: "li-hua", student: "chan-wah-shun", kind: "student", source: "cdk-first-wc-school", note: "His first teacher, before Leung Jan, as Huang Xiao Hui and Huang Hong tell it."}
+  - {teacher: "hawkins-cheung", student: "phillip-romero", kind: "student", source: "cdk-hawkins-cheung"}
+  - {teacher: "hawkins-cheung", student: "phil-morris", kind: "student", source: "cdk-hawkins-cheung"}
+  - {teacher: "robert-lee", student: "james-cama", kind: "student", source: "cdk-james-cama", note: "Buddha Hand Wing Chun."}
