@@ -303,6 +303,26 @@ sources:
     published: "KaiMen, the Plum Publications blog (plumpub.com/kaimen), 30 March 2019"
     foundAt: "https://www.plumpub.com/kaimen/2019/two-passings/"
     changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Vince Black died on 26 February (2019) aged 68; among his teachers the post names Li Zi Ming; he compiled Li Zi Ming's writings in English (Liang Zhen Pu)."
+  - id: "stma-liu-dekuan"
+    title: "Liu Dekuan (1826-1911): Liu Dekuan's Biography"
+    published: "Smiling Tiger Martial Arts (smilingtiger.net), Joseph Crandall's school site; the page credits the blog advanceddantiansanddragons.blogspot.com"
+    foundAt: "https://www.smilingtiger.net/liu_dekuan%20BIO.htm"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from the Kung Fu Tea / Plum link network). Facts only; the text stays on the site. Used: Liu Dekuan 1826-1911 (page heading); learned baguazhang from Dong Haichuan and taijiquan via Xia Guoxun; learned Yue family free fighting (today Eagle Claw Fanzi) from Liu Shijun; taught his taijiquan (bagua taijiquan) to Cheng Youlong, Guo Gumin and Wu Junshan (Shi Jidong's disciple); Cheng Youlong, Cheng Tinghua's eldest son, taught Guo Zhushan in his father's name; Wu Junshan taught Zhang Xiangwu, Fu Shuyun, He Fusheng and Zhang Wenguang."
+  - id: "stma-liu-baozhen"
+    title: "Liu Baozhen Biography"
+    published: "Smiling Tiger Martial Arts (smilingtiger.net), Joseph Crandall's school site; the page translates Lin Guohua, Explaining the Secrets of Liu Style Baguazhang"
+    foundAt: "https://www.smilingtiger.net/liu_baozhen_biography.htm"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from the Kung Fu Tea / Plum link network). Facts only; the text stays on the site. Used: gives Liu Baozhen's years as 1861-1922 (other sources here: 1870-1944); says Dong Haichuan took him as a student. Not entered as years: the sources disagree."
+  - id: "stma-yang-kun"
+    title: "Yang Kun"
+    published: "Smiling Tiger Martial Arts (smilingtiger.net), Joseph Crandall's school site"
+    foundAt: "https://www.smilingtiger.net/yang_kun.htm"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from the Kung Fu Tea / Plum link network). Facts only; the text stays on the site. Used: Yang Kun (1912-2004) studied baguazhang from age 14 with Zhang Shouhong, a disciple of Yin Fu; died in Beijing in 2004; Xu Xiaodong is named as his student."
+  - id: "stma-cheng-youlong"
+    title: "Cheng Youlong (Haiting)"
+    published: "Smiling Tiger Martial Arts (smilingtiger.net), Joseph Crandall's school site"
+    foundAt: "https://www.smilingtiger.net/cheng_youlong.htm"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from the Kung Fu Tea / Plum link network). Facts only; the text stays on the site. Used: the page names Cheng Youlong also as Haiting and lists his students Sun Xikun, Lu Hongbin, Ma Dehan and Chen Panling."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -343,8 +363,8 @@ people:
   - {id: "ma-gui", note: "Teacher disputed: Dong [S1][S3] or Yin Fu [S16]."}
   - {id: "song-changrong", note: "Plum-flower palm; Song style with Song Yongxiang 宋永祥 [S1]."}
   - {id: "liu-fengchun", note: "Liu style [S1]."}
-  - {id: "liu-baozhen", note: "Liu style [S1]; Kang Gewu reportedly traced Yin-Yang Bapanzhang to Dong via Liu Baozhen of Wen'an (forum claim, unsourced) [S20]."}
-  - {id: "liu-dekuan", note: "His \"64 linear palms\" are in Liang style [S28]."}
+  - {id: "liu-baozhen", note: "Liu style [S1]; Smiling Tiger, translating Lin Guohua, gives 1861–1922 [stma-liu-baozhen]; Kang Gewu reportedly traced Yin-Yang Bapanzhang to Dong via Liu Baozhen of Wen'an (forum claim, unsourced) [S20]."}
+  - {id: "liu-dekuan", note: "His \"64 linear palms\" are in Liang style [S28]. Also learned Yue family free fighting (Eagle Claw Fanzi) from Liu Shijun [stma-liu-dekuan]; the Eagle Claw file keeps a Liu Dekuan under Liu Shijun as a separate id."}
   - {id: "fan-zhiyong", note: "Fan style [S1]."}
   - {id: "jia-qishan", note: "Dong's student and Fu Zhensong's teacher per Kung Fu Tea [S16]."}
   - {id: "fu-zhensong", years: "1872–1953, birth year disputed [S16]", note: "Fu style [S1]."}
@@ -355,7 +375,7 @@ people:
   - {id: "gu-buyun"}
   - {id: "si-yuangong"}
   - {id: "quan-kaiting"}
-  - {id: "cheng-youlong", note: "Son of Cheng Tinghua [S2]."}
+  - {id: "cheng-youlong", note: "Son of Cheng Tinghua [S2]. Smiling Tiger calls him Cheng Youlong (Haiting) and Cheng Tinghua's eldest son [stma-cheng-youlong][stma-liu-dekuan], which suggests he is the same person as cheng-haiting; kept apart until checked."}
   - {id: "cheng-youxin", note: "Son of Cheng Tinghua [S2]."}
   - {id: "li-wenbiao"}
   - {id: "zhou-yuxiang"}
@@ -475,6 +495,18 @@ people:
   - {id: "bernard-kwan"}
   - {id: "liang-qiangya"}
   - {id: "vince-black", note: "Xingyi, bagua and Chinese medicine; compiled Li Ziming's writings in English [plum-two-passings]."}
+  - {id: "zhang-shouhong"}
+  - {id: "yang-kun"}
+  - {id: "xu-xiaodong"}
+  - {id: "wu-junshan"}
+  - {id: "zhang-xiangwu"}
+  - {id: "fu-shuyun"}
+  - {id: "he-fusheng"}
+  - {id: "zhang-wenguang"}
+  - {id: "sun-xikun"}
+  - {id: "lu-hongbin"}
+  - {id: "ma-dehan"}
+  - {id: "chen-panling"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -650,3 +682,18 @@ links:
   - {teacher: "cs-tang", student: "bernard-kwan", kind: "disciple", source: "cdk-cultural-differences", note: "Baguazhang and Yiquan, in Hong Kong; a formal disciple in 2011."}
   - {teacher: "fu-zhensong", student: "liang-qiangya", kind: "disciple", source: "rsf-liang-qiangya", note: "Called his last known surviving disciple."}
   - {teacher: "li-ziming", student: "vince-black", kind: "student", source: "plum-two-passings", note: "Named first among the teachers he studied with."}
+  - {teacher: "liu-dekuan", student: "cheng-youlong", kind: "student", source: "stma-liu-dekuan", note: "His taijiquan (bagua taijiquan) and baguazhang methods."}
+  - {teacher: "liu-dekuan", student: "wu-junshan", kind: "student", source: "stma-liu-dekuan", note: "Taijiquan (bagua taijiquan)."}
+  - {teacher: "shi-jidong", student: "wu-junshan", kind: "disciple", source: "stma-liu-dekuan"}
+  - {teacher: "cheng-youlong", student: "guo-zhushan", kind: "student", source: "stma-liu-dekuan", note: "Taught in his father Cheng Tinghua's name."}
+  - {teacher: "wu-junshan", student: "zhang-xiangwu", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
+  - {teacher: "wu-junshan", student: "fu-shuyun", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
+  - {teacher: "wu-junshan", student: "he-fusheng", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
+  - {teacher: "wu-junshan", student: "zhang-wenguang", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
+  - {teacher: "yin-fu", student: "zhang-shouhong", kind: "disciple", source: "stma-yang-kun", note: "Also worked in Yin Fu's bodyguard business for nine years."}
+  - {teacher: "zhang-shouhong", student: "yang-kun", kind: "student", source: "stma-yang-kun", note: "From age 14."}
+  - {teacher: "yang-kun", student: "xu-xiaodong", kind: "student", source: "stma-yang-kun"}
+  - {teacher: "cheng-youlong", student: "sun-xikun", kind: "student", source: "stma-cheng-youlong"}
+  - {teacher: "cheng-youlong", student: "lu-hongbin", kind: "student", source: "stma-cheng-youlong"}
+  - {teacher: "cheng-youlong", student: "ma-dehan", kind: "student", source: "stma-cheng-youlong"}
+  - {teacher: "cheng-youlong", student: "chen-panling", kind: "student", source: "stma-cheng-youlong"}

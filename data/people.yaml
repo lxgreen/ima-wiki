@@ -988,7 +988,7 @@ people:
   - {id: "liu-baozhen", name: "Liu Baozhen", alsoKnownAs: ["劉寶珍"], born: 1870, died: 1944, yearsSource: "baguazhang/cfi-bapanzhang"}
   - {id: "liu-beiqing", name: "Liu Beiqing"}
   - {id: "liu-chengyou", name: "Liu Chengyou", alsoKnownAs: ["劉成有"]}
-  - {id: "liu-dekuan", name: "Liu Dekuan", alsoKnownAs: ["劉德寬"]}
+  - {id: "liu-dekuan", name: "Liu Dekuan", alsoKnownAs: ["劉德寬"], born: 1826, died: 1911, yearsSource: "baguazhang/stma-liu-dekuan"}
   - {id: "liu-dekuan-eagle-claw", name: "Liu Dekuan"}
   - {id: "liu-dianchen", name: "Liu Dianchen"}
   - {id: "liu-erbiao", name: "Liu Erbiao", alsoKnownAs: ["Liu Er Biao", "劉二彪"]}
@@ -1041,6 +1041,7 @@ people:
   - {id: "lok-yiu", name: "Lok Yiu", alsoKnownAs: ["駱耀"]}
   - {id: "lu-haigen", name: "Lü Haigen", alsoKnownAs: [Lu Haigen, Lü Haigeng], born: 1812, died: 1904, yearsSource: "xingyi-xinyi/cfi-guo-weihan"}
   - {id: "lu-hanguang", name: "Lu Hanguang"}
+  - {id: "lu-hongbin", name: "Lu Hongbin"}
   - {id: "lu-hui", name: "Lü Hui", alsoKnownAs: [Lu Hui, Lü Shuangniu]}
   - {id: "lu-jinliang", name: "Lu Jinliang"}
   - {id: "lu-qingkui", name: "Lu Qingkui"}
@@ -1067,6 +1068,7 @@ people:
   - {id: "ma-chengxin", name: "Ma Chengxin"}
   - {id: "ma-chuanxu", name: "Ma Chuanxu", died: 2020, yearsSource: "baguazhang/rsf-ma-chuanxu"}
   - {id: "ma-dayi", name: "Ma Dayi"}
+  - {id: "ma-dehan", name: "Ma Dehan"}
   - {id: "ma-erniu", name: "Ma Erniu"}
   - {id: "ma-fengtu", name: "Ma Fengtu", alsoKnownAs: ["馬鳳圖", "Ma Feng Tu"]}
   - {id: "ma-gui", name: "Ma Gui", alsoKnownAs: ["馬貴"]}
@@ -1261,6 +1263,7 @@ people:
   - {id: "sun-ruwen", name: "Sun Ruwen"}
   - {id: "sun-shaofu", name: "Sun Shaofu", alsoKnownAs: ["孫少甫"], born: 1914, died: 1980, yearsSource: "xingyi-xinyi/tl-sun-shaofu"}
   - {id: "sun-shaopu", name: "Sun Shaopu"}
+  - {id: "sun-xikun", name: "Sun Xikun"}
   - {id: "sun-ximin", name: "Sun Ximin", alsoKnownAs: ["孙希民"]}
   - {id: "sun-yongtian", name: "Sun Yongtian"}
   - {id: "sun-yuanchang", name: "Sun Yuanchang"}
@@ -1422,6 +1425,7 @@ people:
       - {text: "Chinese teacher and founder of Wu-style tai chi, taught by his father Wu Quanyou.", sources: [wp-wu-jianquan]}
       - {text: "From 1914 taught at the Beijing Physical Culture Research Institute, the first school to offer tai chi to the general public.", sources: [wp-wu-jianquan]}
       - {text: "Moved to Shanghai in 1928 and founded the Jianquan Taijiquan Association in 1935.", sources: [wp-wu-jianquan]}
+  - {id: "wu-junshan", name: "Wu Junshan", alsoKnownAs: ["吳俊山"]}
   - {id: "wu-kam-chuen", name: "Wu Kam Chuen", alsoKnownAs: ["Wu Kam Chun"]}
   - {id: "wu-kam-sing", name: "Wu Kam-sing"}
   - {id: "wu-lianfu", name: "Wu Lianfu"}
@@ -1474,6 +1478,7 @@ people:
   - {id: "xu-ji", name: "Xu Ji", alsoKnownAs: ["Adam Hsu", "徐紀", "徐纪", "Hsu Chi"], facts: [{text: "Known in English as Adam Hsu: a forum post writes \"Master Xu Ji (Adam Hsu)\". English Wikipedia gives his Chinese name as 徐紀, Liu Yunqiao his principal teacher, teaching in San Francisco from 1978. Taken as the Xu Ji of San Francisco whom the 1999 article names among Yu Hualong's students; this joining is the wiki's reading of name and city, not a source's statement.", sources: [taijiquan/rsf-taiwan-chen, wp-adam-hsu, xingyi-xinyi/mn-yu-hualong]}]}
   - {id: "xu-jianchi", name: "Xu Jianchi", alsoKnownAs: ["Xiu Jianchi", "Xiujianchi"]}
   - {id: "xu-wenzhong", name: "Xu Wenzhong"}
+  - {id: "xu-xiaodong", name: "Xu Xiaodong"}
   - {id: "xu-zhenwang", name: "Xu Zhenwang"}
   - {id: "xu-zhiyi", name: "Xu Zhiyi"}
   - {id: "xue-dian", name: "Xue Dian"}
@@ -1507,6 +1512,7 @@ people:
   - {id: "yang-jieyu", name: "Yang Jieyu", alsoKnownAs: ["杨捷玉"]}
   - {id: "yang-jun", name: "Yang Jun"}
   - {id: "yang-jwing-ming", name: "Yang Jwing-Ming"}
+  - {id: "yang-kun", name: "Yang Kun", born: 1912, died: 2004, yearsSource: "baguazhang/stma-yang-kun"}
   - {id: "yang-liren", name: "Yang Liren"}
   - id: yang-luchan
     name: "Yang Luchan"
@@ -1622,9 +1628,11 @@ people:
   - {id: "zhang-qingling", name: "Zhang Qingling"}
   - {id: "zhang-sanfeng", name: "Zhang Sanfeng", alsoKnownAs: ["张三丰"]}
   - {id: "zhang-shijie", name: "Zhang Shijie", alsoKnownAs: ["张世杰"]}
+  - {id: "zhang-shouhong", name: "Zhang Shouhong", alsoKnownAs: ["Zhang Shouhung"]}
   - {id: "zhang-songlin", name: "Zhang Songlin", alsoKnownAs: ["张松林"]}
   - {id: "zhang-wanying", name: "Zhang Wanying"}
   - {id: "zhang-wencheng", name: "Zhang Wencheng"}
+  - {id: "zhang-wenguang", name: "Zhang Wenguang", alsoKnownAs: ["張文廣"]}
   - {id: "zhang-xiangwu", name: "Zhang Xiangwu"}
   - {id: "zhang-yan", name: "Zhang Yan", alsoKnownAs: ["张彦"]}
   - {id: "zhang-yaoting", name: "Zhang Yaoting"}
