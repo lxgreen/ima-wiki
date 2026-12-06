@@ -122,6 +122,10 @@ sources:
     title: "\"Li Shuwen\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Li_Shuwen"
     changes: "Read for the teacher profiles on 2026-12-02: the lead and the infobox."
+  - id: wp-adam-hsu
+    title: "\"Adam Hsu\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Adam_Hsu"
+    changes: "Read on 2026-12-06 (stored copy, through a page summary): Chinese name, birth year, teachers, San Francisco schools. Facts only."
   - id: wp-liu-yunqiao
     title: "\"Liu Yunqiao\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Liu_Yunqiao"
@@ -181,7 +185,6 @@ sources:
 
 people:
   - {id: "abi-moriya", name: "Abi Moriya"}
-  - {id: "adam-hsu", name: "Adam Hsu", alsoKnownAs: ["Xu Ji"]}
   - {id: "ai-bao", name: "Ai Bao"}
   - {id: "alan-carrol", name: "Alan Carrol"}
   - {id: "alan-pittman", name: "Alan Pittman"}
@@ -1339,7 +1342,7 @@ people:
   - {id: "xu-guoqiao", name: "Xu Guoqiao", alsoKnownAs: ["徐国桥"]}
   - {id: "xu-hai", name: "Xu Hai", alsoKnownAs: ["許海"]}
   - {id: "xu-hongji", name: "Xu Hongji"}
-  - {id: "xu-ji", name: "Xu Ji"}
+  - {id: "xu-ji", name: "Xu Ji", alsoKnownAs: ["Adam Hsu", "徐紀", "Hsu Chi"], facts: [{text: "Known in English as Adam Hsu: a forum post writes \"Master Xu Ji (Adam Hsu)\". English Wikipedia gives his Chinese name as 徐紀, Liu Yunqiao his principal teacher, teaching in San Francisco from 1978. Taken as the Xu Ji of San Francisco whom the 1999 article names among Yu Hualong's students; this joining is the wiki's reading of name and city, not a source's statement.", sources: [taijiquan/rsf-taiwan-chen, wp-adam-hsu, xingyi-xinyi/mn-yu-hualong]}]}
   - {id: "xu-jianchi", name: "Xu Jianchi", alsoKnownAs: ["Xiu Jianchi", "Xiujianchi"]}
   - {id: "xu-wenzhong", name: "Xu Wenzhong"}
   - {id: "xu-zhenwang", name: "Xu Zhenwang"}

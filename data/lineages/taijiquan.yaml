@@ -443,7 +443,7 @@ people:
   - {id: "gong-dapeng", note: "Living. Disciple of Ma Hong, in Zhengzhou [rsf-ma-hong]."}
   - {id: "shen-chaoqin", note: "Living. Disciple of Ma Hong, in Zhengzhou; Gong Dapeng's wife [rsf-ma-hong]."}
   - {id: "du-yuze", note: "Taught Chen style in Taiwan [rsf-taiwan-chen]."}
-  - {id: "adam-hsu", note: "Learned Chen style from Du Yuze [rsf-taiwan-chen]. Not merged with xu-ji (a student of Yu Hualong of the same Chinese name in the Xingyi lineage): no source says they are one man."}
+  - {id: "xu-ji", note: "Adam Hsu; learned Chen style from Du Yuze [rsf-taiwan-chen]. See the Xingyi lineage."}
   - {id: "wang-jiaxiang", note: "Learned from Du Yuze; taught sword, spear and staff [rsf-taiwan-chen]."}
   - {id: "rock-ng", note: "Student of Wu Gongyi; died 6 February 2019 in China [rsf-rock-ng]."}
   - {id: "harn-ching-tang", note: "Northern Shaolin teacher in Taiwan; a student of Yang Chengfu [rsf-kai-chi-leung]. See bajiquan.yaml for his son-in-law Kai Chi Leung."}
@@ -620,7 +620,7 @@ links:
   - {teacher: "chen-fake", student: "ma-hong", kind: "uncertain", source: "rsf-feng-zhiqiang", note: "Disputed. jonathan.bluestein (p278966) calls Ma Hong a student of Chen Fake; longarm (p278980) answers that he was a student of Chen Zhaokui."}
   - {teacher: "ma-hong", student: "gong-dapeng", kind: "disciple", source: "rsf-ma-hong"}
   - {teacher: "ma-hong", student: "shen-chaoqin", kind: "disciple", source: "rsf-ma-hong"}
-  - {teacher: "du-yuze", student: "adam-hsu", kind: "student", source: "rsf-taiwan-chen", note: "Chen style: a short form, yi lu and er lu."}
+  - {teacher: "du-yuze", student: "xu-ji", kind: "student", source: "rsf-taiwan-chen", note: "Chen style: a short form, yi lu and er lu."}
   - {teacher: "du-yuze", student: "wang-jiaxiang", kind: "student", source: "rsf-taiwan-chen"}
   - {teacher: "wu-gongyi", student: "rock-ng", kind: "student", source: "rsf-rock-ng"}
   - {teacher: "yang-chengfu", student: "harn-ching-tang", kind: "student", source: "rsf-kai-chi-leung"}
