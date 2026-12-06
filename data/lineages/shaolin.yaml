@@ -80,6 +80,18 @@ sources:
     foundAt: "http://cookdingskitchen.blogspot.com/2021/01/chinese-internal-martial-arts-master-bp.html"
     changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site."
 
+  - id: "kft-gu-ruzhang"
+    title: "Lives of Chinese Martial Artists (8): Gu Ruzhang - Northern Shaolin Master and Southward Bound Tiger"
+    creators: [Benjamin Judkins]
+    published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 1 October 2017"
+    foundAt: "https://chinesemartialstudies.com/2017/10/01/lives-of-chinese-martial-artists-8-gu-ruzhang-northern-shaolin-master-and-southward-bound-tiger/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: Gu Ruzhang (Ku Yu Cheung) born 1894 in Funing County, Jiangsu; taught first by his father, then by Yan Jiwen in Shandong (at least eleven years in residence); died 1952 aged 58."
+  - id: "kft-cheng-zongyou"
+    title: "Lives of Chinese Martial Artists (19): Cheng Zongyou, Shaolin's Martial Missionary"
+    creators: [Benjamin Judkins]
+    published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 8 May 2017"
+    foundAt: "https://chinesemartialstudies.com/2017/05/08/lives-of-chinese-martial-artists-19-cheng-zongyou-shaolins-martial-missionary/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: citing Peter Lorge (2012): Cheng studied his dandao (long sabre) with Liu Yunfeng, who had learned Japanese fencing. Birth 'probably 1561' (Henning) not entered: uncertain."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -118,6 +130,10 @@ people:
   - {id: "lian-dak-fung"}
   - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
 
+  - {id: "yan-jiwen"}
+  - {id: "gu-ruzhang"}
+  - {id: "liu-yunfeng"}
+  - {id: "cheng-zongyou"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -130,3 +146,5 @@ links:
   - {teacher: "li-family", student: "brian-r-hall", kind: "student", source: "bj"}
   - {teacher: "brian-r-hall", student: "jonathan-bluestein", kind: "student", source: "bj"}
   - {teacher: "lian-dak-fung", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Northern Shaolin boxing, from age 11."}
+  - {teacher: "yan-jiwen", student: "gu-ruzhang", kind: "student", source: "kft-gu-ruzhang", note: "Gu's own account: his father sent him to Yan Jiwen in Shandong; he stayed at least eleven years [kft-gu-ruzhang]."}
+  - {teacher: "liu-yunfeng", student: "cheng-zongyou", kind: "other-art", source: "kft-cheng-zongyou", note: "Dandao (sabre), per Peter Lorge as cited [kft-cheng-zongyou]."}

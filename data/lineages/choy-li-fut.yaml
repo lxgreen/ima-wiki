@@ -48,6 +48,12 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), February 2013"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=18749"
     changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p314222 (Bob, quoting Plum Publications' Kaimen: died 18 December 2012; studied under Jew Long for ten years). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "kft-leung-kai"
+    title: "Leung Kai's Ghost Story: Remembering a Modern Choy Li Fut Master"
+    creators: [Benjamin Judkins]
+    published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 12 August 2013 (reposted 31 October 2014)"
+    foundAt: "https://chinesemartialstudies.com/2013/08/12/leung-kais-ghost-story-remembering-a-modern-choy-li-fut-master/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: translated Chinese obituary texts quoted in the post: Leung Kai Wan, born in Taishan County, Guangdong; studied taijiquan under Wu Kam Chuen and Choi Li Fut in Guangzhou under Fong Yuk Su and Tam Lap; founded Choy Li Fut Tung Ping; moved to Montreal in 1977; died 31 May 1992 aged 76."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -85,6 +91,10 @@ people:
   - {id: "larry-johnson"}
 
   - {id: "fred-spencer"}
+  - {id: "fong-yuk-su"}
+  - {id: "leung-kai"}
+  - {id: "tam-lap"}
+  - {id: "wu-kam-chuen"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar."}
@@ -108,3 +118,6 @@ links:
   - {teacher: "lau-bun", student: "jew-long", kind: "student", source: "cdk-lau-bun-pioneer", note: "Called his actual successor."}
   - {teacher: "jew-long", student: "larry-johnson", kind: "student", source: "cdk-lau-bun-pioneer"}
   - {teacher: "jew-long", student: "fred-spencer", kind: "student", source: "rsf-fred-spencer", note: "Hung Sing Choy Lai Fut, ten years; he also studied Yang taijiquan."}
+  - {teacher: "fong-yuk-su", student: "leung-kai", kind: "student", source: "kft-leung-kai"}
+  - {teacher: "tam-lap", student: "leung-kai", kind: "student", source: "kft-leung-kai"}
+  - {teacher: "wu-kam-chuen", student: "leung-kai", kind: "other-art", source: "kft-leung-kai", note: "Taijiquan [kft-leung-kai]."}

@@ -74,6 +74,12 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2015"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=22866"
     changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p383991 (Bob, quoting an obituary from Plum Publications' Kaimen: died 8 January 2015; a life timeline). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "kft-peng-hanping"
+    title: "Remembering Peng Hanping: Images of a Teacher"
+    creators: [Abi Moriya]
+    published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 15 March 2018 (guest post)"
+    foundAt: "https://chinesemartialstudies.com/2018/03/15/remembering-peng-hanping-%e5%bd%ad%e9%9f%a9%e8%90%8d-images-of-a-teacher/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: Peng Hanping's teachers: Liu Yunqiao (Bajiquan basics), Wei Xiaotang (1901-1985; Eight Step Mantis, 1980-1985), Han Dexian (Ditangquan), Zhang Kezhi (southern fist, Eight Drunken Immortals; Zhang's teacher Lin Jiakun brought Five Animals Southern Shaolin to Taiwan in 1946), Zhong Fusheng (Northern Eagle Claw, last and informal student). No death date stated: Peng treated as possibly living (name and links only)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -151,6 +157,12 @@ people:
   - {id: "chin-king-woon"}
   - {id: "wong-moon-toy"}
   - {id: "wong-jack-man"}
+  - {id: "peng-hanping"}
+  - {id: "liu-yunqiao"}
+  - {id: "han-dexian"}
+  - {id: "zhang-kezhi"}
+  - {id: "lin-jiakun"}
+  - {id: "zhong-fusheng"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]."}
@@ -196,3 +208,9 @@ links:
   - {teacher: "chin-king-woon", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Choy Lee Fut and Fut styles, Hong Kong, 1947."}
   - {teacher: "wong-moon-toy", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Fu Jow Pai, New York; Eng became its chief instructor after Wong's death in 1959."}
   - {teacher: "wong-jack-man", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "San Jose, from 1965."}
+  - {teacher: "wei-xiaotang", student: "peng-hanping", kind: "student", source: "kft-peng-hanping", note: "Eight Step Mantis, 1980-1985 [kft-peng-hanping]."}
+  - {teacher: "liu-yunqiao", student: "peng-hanping", kind: "other-art", source: "kft-peng-hanping", note: "His first teacher, Bajiquan [kft-peng-hanping]."}
+  - {teacher: "han-dexian", student: "peng-hanping", kind: "other-art", source: "kft-peng-hanping", note: "Ditangquan [kft-peng-hanping]."}
+  - {teacher: "zhang-kezhi", student: "peng-hanping", kind: "other-art", source: "kft-peng-hanping", note: "Southern fist and Eight Drunken Immortals [kft-peng-hanping]."}
+  - {teacher: "lin-jiakun", student: "zhang-kezhi", kind: "other-art", source: "kft-peng-hanping", note: "Five Animals Southern Shaolin, brought to Taiwan in 1946 [kft-peng-hanping]."}
+  - {teacher: "zhong-fusheng", student: "peng-hanping", kind: "other-art", source: "kft-peng-hanping", note: "Northern Eagle Claw; called his last and informal student [kft-peng-hanping]."}
