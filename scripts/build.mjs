@@ -308,6 +308,12 @@ const search = [
   ...lineages.map((l) => ({ n: l.title, a: "", u: `/lineages/${l.id}/`, k: "lineage" })),
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
 ];
+const SITE = "https://neijia-wiki.org";
+const urls = ["/", "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/",
+  ...lineages.map((l) => `/lineages/${l.id}/`), ...d.people.map((p) => personUrl(p.id)),
+  ...d.curricula.map((c) => `/curricula/${c.doc.id}/`)];
+writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
+writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(join(OUT, "search.json"), JSON.stringify(search));
 writeFileSync(join(OUT, "stats.json"), JSON.stringify({ pages: pageCount, people: d.people.length, links, lineages: lineages.length, curricula: d.curricula.length }, null, 2));
 console.log(`Built ${pageCount} pages into dist/.`);
