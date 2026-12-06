@@ -1,5 +1,7 @@
 # IMA Wiki
 
+Live: https://ima-wiki.alxgreen.workers.dev/
+
 Open, sourced records of the internal martial arts: who taught whom, what each art teaches, and the
 classic texts behind them. Every claim names its source. Data is CC0, articles are CC BY-SA 4.0.
 
@@ -21,5 +23,6 @@ Agent instructions: [CLAUDE.md](CLAUDE.md).
 
 ## Hosting
 
-Cloudflare Pages, built from `main`: build command `npm run build`, output directory `dist`,
-environment variable `NODE_VERSION=22`. Pull requests get preview builds.
+Cloudflare (Workers static assets), built from `main` at https://ima-wiki.alxgreen.workers.dev/:
+build command `npm run build`, output directory `dist`, environment variable `NODE_VERSION=22`.
+Note: `ima-wiki.pages.dev` belongs to someone else and is not this wiki.
