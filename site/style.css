@@ -131,3 +131,78 @@ footer { max-width: 1080px; margin: 0 auto; padding: 16px 24px 40px; font-size: 
   h1.title { font-size: 32px; }
   h1.home { font-size: 42px; }
 }
+
+/* ---- Lineage chart: left to right, branches fold ------------------------------------------- */
+
+.chart-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 4px 0 14px; }
+.chart-tools button {
+  border: 0; background: transparent; color: var(--ink); font: inherit; font-family: var(--medium);
+  padding: 2px 0; cursor: pointer; border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 var(--relief-hi);
+}
+.chart-tools button:hover { color: var(--red-text); border-bottom-color: currentColor; }
+.chart-tools .find {
+  border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--ink);
+  font: inherit; padding: 4px 2px; width: 220px; outline: none; box-shadow: 0 1px 0 var(--relief-hi);
+}
+.chart-tools .find:focus { border-bottom-color: var(--red); }
+.legend { color: var(--sub); font-size: 13px; display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.legend i { display: inline-block; width: 22px; border-top: 1.5px solid var(--ink); margin-left: 8px; }
+.legend i.l-student { border-top-style: dashed; }
+.legend i.l-legendary { border-top: 1.5px dotted var(--red); }
+
+.chart-wrap {
+  overflow-x: auto; padding: 8px 24px 24px; scrollbar-width: thin;
+  width: 100vw; margin-left: calc(50% - 50vw); padding-left: max(24px, calc(50vw - 516px));
+}
+.chart { --mid: 24px; --gap: 26px; }
+.chart, .chart ul { list-style: none; margin: 0; padding: 0; }
+.chart { display: inline-block; min-width: 100%; }
+/* a person's card first, their students in a column to its right, all hung from the top */
+.chart li { display: flex; align-items: flex-start; position: relative; padding: 0 0 0 var(--gap); }
+.chart > li { padding-left: 0; }
+.chart ul { position: relative; padding-left: var(--gap); }
+.chart ul::before { content: ""; position: absolute; left: 0; top: var(--mid); width: var(--gap); border-top: 1.5px solid var(--ink); opacity: 0.55; }
+.chart ul > li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1.5px solid var(--ink); opacity: 0.55; }
+.chart ul > li:first-child::before { top: var(--mid); }
+.chart ul > li:last-child::before { bottom: auto; height: var(--mid); }
+.chart ul > li:only-child::before { display: none; }
+.chart ul > li::after { content: ""; position: absolute; left: 0; top: var(--mid); width: var(--gap); border-top: 1.5px solid var(--ink); opacity: 0.55; }
+.chart ul > li.link-student::after { border-top-style: dashed; }
+.chart ul > li.link-legendary::after, .chart ul > li.link-uncertain::after { border-top: 1.5px dotted var(--red); opacity: 1; }
+.chart li.folded > ul { display: none; }
+
+.node {
+  position: relative; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; flex: none;
+  box-sizing: border-box; min-height: 38px; margin: 5px 0; padding: 4px 10px; border-radius: 3px; text-decoration: none;
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+  box-shadow: inset 0 0 0 1px var(--line), 0 1px 0 var(--relief-hi);
+}
+.node .who a { text-decoration: none; font-family: var(--medium); }
+.node .meta { display: inline-flex; gap: 6px; align-items: center; }
+.node.ghost { color: var(--sub); box-shadow: inset 0 0 0 1px var(--line); border: 0; background: transparent; font-size: 14px; border-style: dashed; outline: 1px dashed var(--line); outline-offset: -1px; }
+.node.hit { box-shadow: inset 0 0 0 2px var(--red); }
+.node.flash { animation: flash 1.6s ease-out; }
+@keyframes flash { 0% { background: var(--red-soft); box-shadow: inset 0 0 0 2px var(--red); } 100% { } }
+.fold {
+  border: 0; cursor: pointer; font: inherit; font-size: 12px; font-family: var(--medium); line-height: 1;
+  min-width: 26px; height: 22px; padding: 0 6px; border-radius: 11px;
+  color: var(--ink); background: var(--red-soft); box-shadow: 0 1px 0 var(--relief-hi), 0 -1px 0 rgba(0, 0, 0, 0.08);
+}
+.fold[aria-expanded="false"] { background: var(--red); color: #fff; }
+:root[data-theme="yin"] .fold[aria-expanded="false"] { color: #120d0c; }
+
+/* Phones: the same tree as an outline that folds, read top to bottom */
+@media (max-width: 700px) {
+  .chart-wrap { width: auto; margin: 0; padding: 0; overflow: visible; }
+  .chart { display: block; --gap: 12px; --mid: 20px; }
+  .chart li { display: block; padding-left: var(--gap); }
+  .chart > li { padding-left: 0; }
+  .chart ul { padding-left: 6px; }
+  .node .who { display: flex; flex-direction: column; line-height: 1.25; }
+  .node .who .years { font-size: 13px; }
+  .fold { margin-left: auto; }
+  .chart ul::before { display: none; }
+  .chart ul > li:first-child::before { top: 0; }
+  .node { display: flex; white-space: normal; min-height: 36px; margin: 3px 0; padding: 4px 8px; }
+  .chart-tools .find { width: 100%; }
+}
