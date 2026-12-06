@@ -17,7 +17,7 @@ request that the maintainer reads against its sources before it is merged.
 |---|---|
 | Every claim has a source | A book, an article, a teacher's own published page. No source, no merge. |
 | Lineage claims are attributed | "According to the chart by N. Oren and J. Bluestein, X studied with Y", never "X is the true heir of Y". Disputed links keep both readings. |
-| Living people, conservatively | Name, other names and sourced links only. No years, photos or private details. Removal requests are honoured quickly. |
+| Living people, conservatively | Name, other names and sourced links only. No years, photos or private details. A living teacher may add a bio and photo of themselves, or ask for one, in their own pull request. Removal requests are honoured quickly. |
 | Your own words | Facts are free to use; text is not. Summarise and link; quote briefly with credit. Do not paste blog posts, forum posts, book chapters or modern translations. |
 | No promotion | Schools may be named with a link; no prices or "best school" claims. |
 | Conflict of interest is declared | Teachers may edit their own lineage, and say so. |

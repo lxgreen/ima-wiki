@@ -17,6 +17,7 @@ mkdirSync(OUT, { recursive: true });
 cpSync(join(ROOT, "site/assets"), join(OUT, "assets"), { recursive: true });
 cpSync(join(ROOT, "site/style.css"), join(OUT, "assets/style.css"));
 cpSync(join(ROOT, "site/app.js"), join(OUT, "assets/app.js"));
+if (existsSync(join(ROOT, "data/photos"))) cpSync(join(ROOT, "data/photos"), join(OUT, "photos"), { recursive: true, filter: (f) => !f.endsWith(".md") });
 const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="yin")document.documentElement.dataset.theme="yin"}catch(e){}`;
 const ver = (f) => createHash("sha256").update(readFileSync(join(ROOT, f))).digest("hex").slice(0, 10);
 const CSS_V = ver("site/style.css");
@@ -51,6 +52,8 @@ const sourceOf = (key) => {
   const [lin, sid] = key.split("/");
   return lineages.find((l) => l.id === lin)?.sources?.find((s) => s.id === sid);
 };
+
+const bios = new Map(d.bios.map((b) => [b.doc.id, b]));
 
 const licenceOf = (l) => l.license ?? "CC0-1.0";
 const LICENCE = {
@@ -275,7 +278,32 @@ ${students.length ? `<h3>Students</h3><ul>${students.map((k) => row(k.student, k
 </section>`;
     })
     .join("");
-  const facts = (p.facts ?? [])
+  const bioFile = bios.get(p.id);
+  const bio = bioFile?.doc;
+  let lifeHtml = "";
+  if (bio) {
+    const local = new Map((bio.sources ?? []).map((s) => [s.id, { ...s, foundAt: s.url }]));
+    const order = [];
+    const num = (sid) => {
+      if (!order.includes(sid)) order.push(sid);
+      return order.indexOf(sid) + 1;
+    };
+    const text = (bio.bio ?? [])
+      .map((b) => `${esc(b.text)}<sup class="fn">${b.sources.map((sid) => `<a href="#bio-${num(sid)}">${num(sid)}</a>`).join(",")}</sup>`)
+      .join(" ");
+    if (bio.deceased && !order.includes(bio.deceased.source)) num(bio.deceased.source);
+    const ph = bio.photo;
+    const photo = ph
+      ? `<figure class="portrait"><img src="/photos/${esc(ph.file)}" alt="${esc(ph.alt ?? p.name)}" width="${esc(ph.width)}" height="${esc(ph.height)}" decoding="async">
+<figcaption>${esc(ph.caption)}<br><span class="credit">${esc(ph.author)}, ${ph.licenseUrl ? `<a href="${esc(ph.licenseUrl)}" rel="license nofollow">${esc(ph.license)}</a>` : esc(ph.license)}, via <a href="${esc(ph.source)}" rel="nofollow">Wikimedia Commons</a></span></figcaption></figure>`
+      : "";
+    lifeHtml = `<section class="life">${photo}
+${text ? `<h2>Life</h2><p class="bio">${text}</p>
+<ol class="sources bio-sources">${order.map((sid, i) => `<li id="bio-${i + 1}">${sourceCite(local.get(sid) ?? sourceOf(sid))}</li>`).join("")}</ol>
+<p class="sub">Written in the wiki's own words from the sources above. <a href="${REPO}/edit/main/${bioFile.file}">Suggest an edit to this bio</a>.</p>` : ""}
+</section>`;
+  }
+  const facts = (bio?.bio?.length ? [] : p.facts ?? [])
     .map((f) => `<li>${esc(f.text)} ${(f.sources ?? []).map((s) => `<span class="cite">[${sourceCite(sourceOf(s))}]</span>`).join(" ")}</li>`)
     .join("");
   const curr = curriculaUnder.get(p.id) ?? [];
@@ -285,6 +313,7 @@ ${students.length ? `<h3>Students</h3><ul>${students.map((k) => row(k.student, k
 ${p.alsoKnownAs?.length ? `<p class="aka">${p.alsoKnownAs.map(esc).join(" · ")}</p>` : ""}
 ${yrs ? `<p>${yrs} <span class="cite">[${sourceCite(sourceOf(p.yearsSource))}]</span></p>` : ""}
 ${facts ? `<ul class="facts">${facts}</ul>` : ""}
+${lifeHtml}
 ${curr.length ? `<p>Curricula placed under ${esc(p.name)}: ${curr.map((c) => `<a href="/curricula/${c.id}/">${esc(c.name)}</a>`).join(", ")}</p>` : ""}
 ${blocks}`;
   const teacherIds = [...new Set(ms.flatMap(({ lineage: l }) => (l.links ?? []).filter((k) => k.student === p.id).map((k) => k.teacher)))];

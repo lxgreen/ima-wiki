@@ -233,7 +233,6 @@ footer { max-width: 1080px; margin: 0 auto; padding: 16px 24px 40px; font-size: 
   .steps .ghost { color: var(--sub); }
   .steps li.hit button { box-shadow: inset 3px 0 0 var(--red); padding-left: 8px; }
 }
-
 /* Classic texts */
 .crumb { font-size: 14px; margin: 0; color: var(--sub); }
 .byline { font-family: var(--medium); margin-top: -6px; }
@@ -262,6 +261,18 @@ h3 { font-family: var(--medium); font-size: 16px; margin: 18px 0 4px; }
   .books::before { left: 72px; }
 }
 
+/* A person's life: a short sourced bio and, for people long dead, an openly licensed photo. */
+.life { overflow: hidden; }
+.portrait { float: right; margin: 4px 0 12px 20px; max-width: 200px; }
+.portrait img { display: block; width: 100%; height: auto; border: 1px solid var(--line); filter: sepia(0.15); }
+.portrait figcaption { font-size: 12px; color: var(--sub); margin-top: 6px; line-height: 1.4; }
+.bio { max-width: 680px; }
+.fn { font-size: 11px; margin-left: 1px; }
+.fn a { text-decoration: none; }
+.bio-sources { font-size: 14px; }
+@media (max-width: 700px) {
+  .portrait { float: none; margin: 8px 0 12px; max-width: 160px; }
+}
 /* Less motion for those who ask for it. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
