@@ -338,6 +338,21 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 29 November 2010"
     foundAt: "https://forum.kungfumagazine.com/t/rip-zhang-wenguang/49789"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: Gene Ching (29 November 2010): he died on 27 November in Beijing, a 9th duan master and teacher of Wu Bin; the printed obituary (1 February 2011 post) is titled 'Grandmaster Zhang Wenguang 1915-2010'."
+  - id: "daoi-hai-yang"
+    title: "DAOI Talks (59): Xing Yi Special w/ @HaiYangChannel 🇨🇦"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 26 November 2024"
+    foundAt: "https://www.youtube.com/watch?v=zCmLwQohIqQ"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Cheng style Bagua and Xingyi-Bagua palm from his grandfather Yang Qinglin."
+  - id: "daoi-meikle"
+    title: "DAOI Talks (39): Cheng style Ba Gua w/ Dave Meikle @chengbaguadude 🇨🇦"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 30 April 2024"
+    foundAt: "https://www.youtube.com/watch?v=KUIBi4yXTOE"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Dave Meikle met Bagua Master Yang Guotai in the mid-1990s, was given the title Shifu by him in 2000."
+  - id: "daoi-arnold"
+    title: "DAOI Talks (20) - Ba Gua Zhang and Self-Realization w/ Robert Jay Arnold aka Warfox (@warfox777)"
+    published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 17 October 2023"
+    foundAt: "https://www.youtube.com/watch?v=nb4lo72iC4k"
+    changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Robert Jay Arnold trained in bagua under Wu Guo Zheng in Taiwan for over ten years and is called the 6th generation successor of the lineage."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -522,6 +537,11 @@ people:
   - {id: "lu-hongbin"}
   - {id: "ma-dehan"}
   - {id: "chen-panling"}
+  - {id: "yang-qinglin"}
+  - {id: "yang-guotai"}
+  - {id: "dave-meikle"}
+  - {id: "wu-guo-zheng"}
+  - {id: "robert-jay-arnold"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -712,3 +732,6 @@ links:
   - {teacher: "cheng-youlong", student: "lu-hongbin", kind: "student", source: "stma-cheng-youlong"}
   - {teacher: "cheng-youlong", student: "ma-dehan", kind: "student", source: "stma-cheng-youlong"}
   - {teacher: "cheng-youlong", student: "chen-panling", kind: "student", source: "stma-cheng-youlong"}
+  - {teacher: "yang-qinglin", student: "yang-hai", kind: "student", source: "daoi-hai-yang", note: "Cheng style Bagua and Xingyi-Bagua palm; his grandfather."}
+  - {teacher: "yang-guotai", student: "dave-meikle", kind: "student", source: "daoi-meikle", note: "From the mid-1990s; named Shifu in 2000."}
+  - {teacher: "wu-guo-zheng", student: "robert-jay-arnold", kind: "disciple", source: "daoi-arnold", note: "In Taiwan, over ten years; called the 6th generation successor."}
