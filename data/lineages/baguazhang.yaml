@@ -293,6 +293,16 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2013"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=19711"
     changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p328403 (ngokfei: Liang Qiang Ya of Oakland, the last known surviving disciple of Fu Zhensong). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "plum-robert-smith"
+    title: "The Passing of Robert Smith"
+    published: "KaiMen, the Plum Publications blog (plumpub.com/kaimen), 4 July 2011"
+    foundAt: "https://www.plumpub.com/kaimen/2011/the-passing-of-robert-smith/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: the post, dated 4 July 2011, says Robert Smith passed away on 1 July."
+  - id: "plum-two-passings"
+    title: "Two Passings"
+    published: "KaiMen, the Plum Publications blog (plumpub.com/kaimen), 30 March 2019"
+    foundAt: "https://www.plumpub.com/kaimen/2019/two-passings/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Vince Black died on 26 February (2019) aged 68; among his teachers the post names Li Zi Ming; he compiled Li Zi Ming's writings in English (Liang Zhen Pu)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -464,6 +474,7 @@ people:
   - {id: "cs-tang"}
   - {id: "bernard-kwan"}
   - {id: "liang-qiangya"}
+  - {id: "vince-black", note: "Xingyi, bagua and Chinese medicine; compiled Li Ziming's writings in English [plum-two-passings]."}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -638,3 +649,4 @@ links:
   - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student. Also: iaw-li-zhongxuan-1."}
   - {teacher: "cs-tang", student: "bernard-kwan", kind: "disciple", source: "cdk-cultural-differences", note: "Baguazhang and Yiquan, in Hong Kong; a formal disciple in 2011."}
   - {teacher: "fu-zhensong", student: "liang-qiangya", kind: "disciple", source: "rsf-liang-qiangya", note: "Called his last known surviving disciple."}
+  - {teacher: "li-ziming", student: "vince-black", kind: "student", source: "plum-two-passings", note: "Named first among the teachers he studied with."}

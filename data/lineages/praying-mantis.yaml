@@ -80,6 +80,11 @@ sources:
     published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 15 March 2018 (guest post)"
     foundAt: "https://chinesemartialstudies.com/2018/03/15/remembering-peng-hanping-%e5%bd%ad%e9%9f%a9%e8%90%8d-images-of-a-teacher/"
     changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: Peng Hanping's teachers: Liu Yunqiao (Bajiquan basics), Wei Xiaotang (1901-1985; Eight Step Mantis, 1980-1985), Han Dexian (Ditangquan), Zhang Kezhi (southern fist, Eight Drunken Immortals; Zhang's teacher Lin Jiakun brought Five Animals Southern Shaolin to Taiwan in 1946), Zhong Fusheng (Northern Eagle Claw, last and informal student). No death date stated: Peng treated as possibly living (name and links only)."
+  - id: "plum-ma-hanqing"
+    title: "Review: Praying Mantis DVD (Gao Jian's Six Harmonies Praying Mantis DVD)"
+    published: "KaiMen, the Plum Publications blog (plumpub.com/kaimen), 12 August 2007"
+    foundAt: "https://www.plumpub.com/kaimen/2007/review-praying-mantis-dvd/"
+    changes: "Read in full on 2026-12-06 in a browser (link-following scan). Facts only; the text stays on the site. Used: Ma Han Qin (1920-1997) was Gao Jian's teacher; Gao Jian was his 8th-generation disciple in Liuhe (Six Harmonies) mantis and lives in Australia."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -163,6 +168,7 @@ people:
   - {id: "zhang-kezhi"}
   - {id: "lin-jiakun"}
   - {id: "zhong-fusheng"}
+  - {id: "gao-jian", note: "Liuhe (Six Harmonies) praying mantis, Australia [plum-ma-hanqing]."}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]."}
@@ -214,3 +220,4 @@ links:
   - {teacher: "zhang-kezhi", student: "peng-hanping", kind: "other-art", source: "kft-peng-hanping", note: "Southern fist and Eight Drunken Immortals [kft-peng-hanping]."}
   - {teacher: "lin-jiakun", student: "zhang-kezhi", kind: "other-art", source: "kft-peng-hanping", note: "Five Animals Southern Shaolin, brought to Taiwan in 1946 [kft-peng-hanping]."}
   - {teacher: "zhong-fusheng", student: "peng-hanping", kind: "other-art", source: "kft-peng-hanping", note: "Northern Eagle Claw; called his last and informal student [kft-peng-hanping]."}
+  - {teacher: "ma-hanqing", student: "gao-jian", kind: "disciple", source: "plum-ma-hanqing", note: "Liuhe tanglang; called an 8th-generation disciple."}
