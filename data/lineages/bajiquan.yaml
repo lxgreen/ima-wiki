@@ -53,6 +53,12 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 30 December 2012, guest post"
     foundAt: "https://cookdingskitchen.blogspot.com/2012/12/master-zhou-man-artist-teacher.html"
     changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
+  - id: "rsf-kai-chi-leung"
+    title: "Passing of Liu Yunqiao's 1st disciple (forum thread)"
+    creators: ["Bob"]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), August 2022"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=29756"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p512693 (Bob, 20 Aug 2022, quoting the published obituary: Kai Chi Leung of Cambridge, Massachusetts died on 10 July 2022 aged 85; first taught Northern Shaolin by Harn Ch'ing T'ang, whose daughter Lin Lin Harn he married; became Liu Yunqiao's top student and the inheritor of his Wutang system, which includes Bajiquan and Piguazhang), p512694 (Bob: his wife is Han Qingtan's daughter). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "cdk-versatile-whip"
     title: "The Versatile Whip"
     creators: [Jonathan Bluestein]
@@ -131,6 +137,7 @@ people:
   - {id: "shen-jiarui"}
   - {id: "sun-zhenyao"}
   - {id: "nitzan-oren"}
+  - {id: "kai-chi-leung", note: "Died 10 July 2022 in Cambridge, Massachusetts, aged 85. Liu Yunqiao's top student and, by the obituary, inheritor of the Wutang system [rsf-kai-chi-leung]. The thread title calls him Liu Yunqiao's first disciple. First teacher Harn Ch'ing T'ang (Northern Shaolin), his father-in-law; see taijiquan.yaml."}
   - {id: "ren-xiangrong", born: 1852, died: 1930, note: "任向荣, 1852-1930 [cdk-versatile-whip]."}
   - {id: "liu-yuchun", note: "刘玉春 [cdk-versatile-whip]. The post names him where the Blue Jade chain has Liu Yushun; kept apart until a source joins them."}
   - {id: "liu-shikui", note: "刘士奎 [cdk-versatile-whip]."}
@@ -170,6 +177,7 @@ links:
   - {teacher: "tian-jinzhong", student: "zhou-jingxuan", kind: "informal", source: "cdk-lost-art", note: "Corrected and taught at times by Tian himself. cdk-master-zhou calls Tian his grand-teacher."}
   - {teacher: "zhao-fujiang", student: "zhou-jingxuan", kind: "student", source: "cdk-lost-art", note: "A long-term student. cdk-master-zhou calls Zhao one of his grand-teachers."}
   - {teacher: "zhou-jingxuan", student: "nitzan-oren", kind: "disciple", source: "cdk-lost-art", note: "His top disciple. Also: iaw-about (Jingang Bashi, and the basics of Bajiquan and Piguazhang)."}
+  - {teacher: "liu-yunqiao", student: "kai-chi-leung", kind: "student", source: "rsf-kai-chi-leung", note: "Top student; the obituary calls him the inheritor of the Wutang system, the thread title Liu's first disciple."}
   - {teacher: "li-dengshan", student: "ren-xiangrong", kind: "student", source: "cdk-versatile-whip", note: "Studied under him early."}
   - {teacher: "li-dengshan", student: "liu-yuchun", kind: "student", source: "cdk-versatile-whip", note: "Studied under him early."}
   - {teacher: "xie-yutang", student: "ren-xiangrong", kind: "informal", source: "cdk-versatile-whip", note: "Met in 1891 and exchanged skills (miao dao, Taizu)."}

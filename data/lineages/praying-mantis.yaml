@@ -49,6 +49,18 @@ sources:
     title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+  - id: "cdk-wing-chun"
+    title: "The Internal Path of Wing Chun"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 11 August 2017, guest post"
+    foundAt: "http://cookdingskitchen.blogspot.com/2017/08/the-internal-path-of-wing-chun.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+  - id: "rsf-ma-lei"
+    title: "Passing of Ma Lei (forum thread)"
+    creators: ["JAB"]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2009"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=5617"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p94694 (JAB, 28 Jul 2009, with a memorial by Gao Jian: Ma Lei, younger son of Ma Hanqing, chairman of the Beijing Tanglang Quan Association, died in Beijing on 19 July 2009, aged 50). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "cdk-taiji-mantis"
     title: "Taiji Mantis Kung Fu"
     creators: [Rick Matz]
@@ -124,6 +136,8 @@ people:
   - {id: "yu-guanpu", born: 1939, died: 2018}
   - {id: "sapir-tal", note: "Living; name and role only [BJ]."}
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
+  - {id: "ma-hanqing", note: "Beijing Ma style (Ma Pai) praying mantis; father of Ma Lei [rsf-ma-lei]."}
+  - {id: "ma-lei", note: "Younger son of Ma Hanqing; led the Beijing Tanglang Quan Association; died in Beijing on 19 July 2009, aged 50 [rsf-ma-lei]."}
   - {id: "zhao-zhu", note: "赵珠 [cdk-taiji-mantis]."}
 
 links:
@@ -163,6 +177,7 @@ links:
   - {teacher: "lee-siem-see", student: "cheung-yiu-chung", kind: "student", source: "s28"}
   - {teacher: "lee-siem-see", student: "lum-sang", kind: "student", source: "s28"}
   - {teacher: "lum-sang", student: "yu-guanpu", kind: "student", source: "bj"}
-  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj"}
-  - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj"}
+  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Jook Lum Southern Mantis as Henry Poo Yee passed it on)."}
+  - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Sapir Tal is called Henry Poo Yee's disciple)."}
+  - {teacher: "ma-hanqing", student: "ma-lei", kind: "student", source: "rsf-ma-lei", note: "Family. Father and son; that the son learned from his father is implied by the memorial, not stated."}
   - {teacher: "li-bingxiao", student: "zhao-zhu", kind: "disciple", source: "cdk-taiji-mantis", note: "Called his best disciple."}
