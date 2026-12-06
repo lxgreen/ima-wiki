@@ -156,6 +156,30 @@ sources:
     published: "Blitz Martial Arts Magazine (Australia), December 2014, p. 40; an interview taken from Jonathan Bluestein's book Research of Martial Arts"
     foundAt: "https://www.fitmultimedia.com.au/text-articles/blitz-28-12-40-power-internal"
     changes: "Read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Hai Yang speaks of his own teachers; the Ma Hong and Chen Zhaokui link is stated in the interviewer's question. Facts only; living people get no years or private details."
+  - id: "cdk-xingyi-yiquan"
+    title: "The History of Xingyiquan and Yiquan (guest article \"Xing Yi and Yi Quan: The Real Story\")"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, October 2015, guest post"
+    foundAt: "http://cookdingskitchen.blogspot.com/2015/10/the-history-of-xingyiquan-and-yiquan.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. The author argues for his readings; they are his, attributed, not asserted."
+  - id: "cdk-master-zhou"
+    title: "Master Zhou: The Man, The Artist, The Teacher"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 30 December 2012, guest post"
+    foundAt: "https://cookdingskitchen.blogspot.com/2012/12/master-zhou-man-artist-teacher.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
+  - id: "cdk-lost-art"
+    title: "A Lost Martial Art (guest article \"The Lost Art of Buddah's Guardian\")"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, September 2015, guest post"
+    foundAt: "http://cookdingskitchen.blogspot.com/2015/09/a-lost-martial-art.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
+  - id: "cdk-bp-chan"
+    title: "Chinese Internal Martial Arts Master B.P. Chan"
+    creators: [Kenneth Cohen]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 7 January 2021; an excerpt of Cohen's memoir of his teacher on qigonghealing.com"
+    foundAt: "http://cookdingskitchen.blogspot.com/2021/01/chinese-internal-martial-arts-master-bp.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -180,7 +204,7 @@ people:
   # Before the generation rows
   - {id: "yue-fei", note: "Legendary founder; the chart joins him to Ji Longfeng with a striped line."}
   - {id: "the-shaolin-temple", note: "Drawn as a green box, joined to Ji Longfeng by a two-way arrow marked \"Knowledge exchange\"."}
-  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662"}
+  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662", note: "cdk-xingyi-yiquan, read through a summary, gives 1602-1683 or 1588-1682."}
   - {id: "cao-jiwu"}
   - {id: "li-shiming"}
   - {id: "dai-lingbang"}
@@ -226,7 +250,7 @@ people:
   - {id: "li-cunyi", generation: 2}
   - {id: "li-zhengbeng", generation: 2}
   - {id: "zhang-zhankui", generation: 2}
-  - {id: "wang-xiangzhai", generation: 2, note: "The chart sets his name beside the title \"Da Cheng Quan\"."}
+  - {id: "wang-xiangzhai", generation: 2, note: "The chart sets his name beside the title \"Da Cheng Quan\". Born 1885; Wang Xuanjie's book says 1890 [cdk-xingyi-yiquan]."}
   - {id: "li-bao", generation: 2}
   - {id: "huang-gin-yi", generation: 2}
   - {id: "liu-dianchen", generation: 2}
@@ -323,7 +347,7 @@ people:
   - {id: "zheng-huixiang", generation: 4}
   - {id: "lee-wingwah", generation: 4}
   - {id: "sun-jianyun", generation: 4}
-  - {id: "zheng-huaixian", generation: 4}
+  - {id: "zheng-huaixian", born: 1897, died: 1981, generation: 4, note: "Years and characters 鄭懷賢 from cdk-bp-chan."}
   - {id: "sun-zhendai", generation: 4}
   - {id: "sun-cunzhou", generation: 4}
   - {id: "chen-weiming", generation: 4}
@@ -352,7 +376,7 @@ people:
   - {id: "wu-ahn-ming", generation: 4}
   - {id: "deng-fuxin", generation: 4}
   - {id: "zhao-fujiang", born: 1929, died: 2007, generation: 4}
-  - {id: "zhou-jingxuan", born: 1964, died: 2014, generation: 4, note: "Years from the Blue Jade lineages page."}
+  - {id: "zhou-jingxuan", born: 1964, died: 2014, generation: 4, note: "Years from the Blue Jade lineages page. cdk-master-zhou gives his death as January 2015, aged 50. He became an indoor disciple of seven teachers [cdk-master-zhou]."}
   - {id: "wu-bingwen", generation: 4}
   - {id: "liang-kequan", generation: 4}
   - {id: "li-guichang", generation: 4, note: "Possibly the same person as Li Guicheng; see there."}
@@ -632,6 +656,15 @@ people:
   - {id: "hu-jingling", note: "A student of one of Li Cunyi's students, not named [blitz-yang-hai]."}
   - {id: "liu-zhihe", note: "Taught the Xue Dian branch [blitz-yang-hai]."}
   - {id: "fu-shoubo", note: "A student of Li Cunyi [blitz-yang-hai]."}
+  - {id: "xie-tie-fu", note: "Called \"the madman\", a practitioner of Xin Yi Chuan 心意拳; the article places their meeting in Hubei and also calls him Hunan's Xie Tie Fu [cdk-xingyi-yiquan]."}
+  - {id: "zhao-fengyao", note: "One of ten students Zhang Zhaodong sent to Wang Xiangzhai, and one of the three who stayed, with Zhao Daoxin and Zhang Entong [cdk-xingyi-yiquan]. The others named: Gu Xiaochi, Ma Qichang, Deng Zhisong, Miao Chunyu, Zhang Zonghui, Qiu Zhihe and Zhao Zuoyao [cdk-xingyi-yiquan]."}
+  - {id: "wang-xuanjie", note: "His book gives Wang Xiangzhai's birth as 1890 and has him begin with Guo Yunshen in 1904 [cdk-xingyi-yiquan]."}
+  - {id: "yu-pengshi", note: "Introduced yiquan to the San Francisco Bay Area in the early 1980s (Adam D. Frank, as quoted) [cdk-xingyi-yiquan]."}
+  - {id: "li-jianyu"}
+  - {id: "yu-yongnian", note: "A doctor who studied zhan zhuang medically [cdk-xingyi-yiquan]."}
+  - {id: "cui-fushan"}
+  - {id: "bp-chan", born: 1922, died: 2002, note: "Born 30 May 1922 in Fujian; died 17 March 2002 [cdk-bp-chan]. Taught taiji, bagua, xingyi, Yunnan boxing and Daoist meditation in New York in the 1970s [cdk-bp-chan]."}
+  - {id: "chow-chang-hoon"}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -834,7 +867,7 @@ links:
   - {teacher: gong-kuifeng, student: zhou-jingxuan, kind: disciple}
   - {teacher: qian-yusheng, student: zhao-fujiang, kind: disciple}
   - {teacher: zhao-huazhang, student: zhao-fujiang, kind: disciple}
-  - {teacher: zhao-fujiang, student: zhou-jingxuan, kind: student, note: Dashed line with arrows.}
+  - {teacher: zhao-fujiang, student: zhou-jingxuan, kind: student, note: "Dashed line with arrows. Also: cdk-lost-art (a long-term student). cdk-master-zhou calls Zhao one of Zhou's grand-teachers, from whom he learned most."}
   - {teacher: liu-fengchun, student: zhou-luquan, kind: disciple}
   - {teacher: zhou-luquan, student: liang-kequan, kind: disciple, confidence: medium, note: "One line runs from Liu Fengchun through Zhou Luquan to Liang Kequan; read here as a chain."}
   - {teacher: liang-kequan, student: tim-cartmell, kind: informal, note: A long arrow across the chart.}
@@ -843,9 +876,9 @@ links:
   - {teacher: guo-yunshen, student: huang-gin-yi, kind: disciple}
   - {teacher: guo-yunshen, student: sun-lutang, kind: student, note: Dotted line.}
   - {teacher: guo-yunshen, student: shang-yunxiang, kind: student, note: "Dotted line. Also: cfi-di-guoyong-1 (Guo passed many methods to Shang)."}
-  - {teacher: guo-yunshen, student: wang-xiangzhai, kind: student, note: Dotted line.}
+  - {teacher: guo-yunshen, student: wang-xiangzhai, kind: student, note: "Dotted line. cdk-xingyi-yiquan doubts it: Wang Xuanjie's book has Wang begin with Guo in 1904, aged 14, but Guo died in 1898 or 1901; Wang later went through the bai shi ceremony before Guo's grave."}
   - {teacher: li-kuiyuan, student: sun-lutang, kind: disciple}
-  - {teacher: li-bao, student: wang-xiangzhai, kind: informal, note: Thick arrow.}
+  - {teacher: li-bao, student: wang-xiangzhai, kind: informal, note: "Thick arrow. cdk-xingyi-yiquan reads it as a teacher link: Li Bao (Li Zhenshan), a disciple of Guo Yunshen, was Wang's real teacher."}
   - {teacher: huang-gin-yi, student: kuo-lien-ying, kind: disciple}
   - {teacher: sun-lutang, student: fu-zhensong, kind: exchange, note: Arrows in both directions.}
   - {teacher: sun-lutang, student: li-yulin, kind: disciple}
@@ -940,15 +973,15 @@ links:
   - {teacher: wei-meiru, student: zhang-entong, kind: informal}
   - {teacher: zhang-entong, student: zhao-fujiang, kind: disciple}
   - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple}
-  - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple}
+  - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed)."}
   - {teacher: wang-xiangzhai, student: han-xingqiao, kind: disciple}
   - {teacher: wang-xiangzhai, student: bu-enfu, kind: disciple}
   - {teacher: wang-xiangzhai, student: kuo-lien-ying, kind: disciple}
   - {teacher: wang-xiangzhai, student: yao-zongxun, kind: disciple}
-  - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple}
+  - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple, note: "cdk-xingyi-yiquan: accepted as his student, but taught mostly by Yao Zongxun."}
   - {teacher: wang-xiangzhai, student: han-xingyuan, kind: disciple}
   - {teacher: wang-xiangzhai, student: lee-ying-arng, kind: disciple}
-  - {teacher: wang-xiangzhai, student: zhang-entong, kind: disciple}
+  - {teacher: wang-xiangzhai, student: zhang-entong, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed)."}
   - {teacher: kuo-lien-ying, student: david-chin, kind: disciple}
   - {teacher: kuo-lien-ying, student: yc-chiang, kind: disciple}
   - {teacher: han-xingqiao, student: chen-yik-yan, kind: disciple}
@@ -970,11 +1003,11 @@ links:
   - {teacher: li-xuzhou, student: lu-zhongren, kind: disciple}
   - {teacher: li-xuzhou, student: zhang-guiliang, kind: disciple}
   - {teacher: lu-zhongren, student: li-guoliang, kind: informal, note: "Marked \"(taught as a friend)\"."}
-  - {teacher: li-guoliang, student: zhou-jingxuan, kind: disciple}
+  - {teacher: li-guoliang, student: zhou-jingxuan, kind: disciple, note: "Also: cdk-master-zhou (much of his Xing Yi Quan)."}
   - {teacher: zhang-guiliang, student: wu-bingwen, kind: disciple}
-  - {teacher: wu-bingwen, student: nitzan-oren, kind: disciple}
-  - {teacher: zhou-jingxuan, student: nitzan-oren, kind: disciple}
-  - {teacher: nitzan-oren, student: jonathan-bluestein, kind: disciple}
+  - {teacher: wu-bingwen, student: nitzan-oren, kind: disciple, note: "Also: cdk-lost-art (Song style Xing Yi Quan)."}
+  - {teacher: zhou-jingxuan, student: nitzan-oren, kind: disciple, note: "Also: cdk-master-zhou (by his side daily for seven years), cdk-lost-art (his top disciple)."}
+  - {teacher: nitzan-oren, student: jonathan-bluestein, kind: disciple, note: "Also: cdk-master-zhou."}
   - {teacher: jonathan-bluestein, student: yaniv-cohen, kind: disciple}
   - {teacher: jonathan-bluestein, student: noam-klement, kind: disciple}
   - {teacher: song-huchen, student: dong-xiusheng, kind: disciple}
@@ -1166,3 +1199,15 @@ links:
   - {teacher: "hu-jingling", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "About a year and a half, summers at Hu's home; sent by his grandfather to learn Xingyi fa jin. Also Bagua."}
   - {teacher: "fu-shoubo", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "A little Xingyi, mostly Bagua; taught him the Quan Pu in depth."}
   - {teacher: "liu-zhihe", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Xue Dian branch."}
+  - {teacher: "xie-tie-fu", student: "wang-xiangzhai", kind: "student", source: "cdk-xingyi-yiquan", note: "Wang stayed and learned from him for over a year."}
+  - {teacher: "zhang-zhankui", student: "zhao-fengyao", kind: "student", source: "cdk-xingyi-yiquan", note: "Named as Zhang Zhaodong's student, sent by him to Wang Xiangzhai."}
+  - {teacher: "wang-xiangzhai", student: "zhao-fengyao", kind: "student", source: "cdk-xingyi-yiquan"}
+  - {teacher: "wang-xiangzhai", student: "wang-xuanjie", kind: "disciple", source: "cdk-xingyi-yiquan", note: "One of his last disciples."}
+  - {teacher: "wang-xiangzhai", student: "yu-pengshi", kind: "disciple", source: "cdk-xingyi-yiquan", note: "Adam D. Frank, as quoted in the article."}
+  - {teacher: "wang-xiangzhai", student: "li-jianyu", kind: "disciple", source: "cdk-xingyi-yiquan", note: "A photo caption."}
+  - {teacher: "wang-xiangzhai", student: "yu-yongnian", kind: "uncertain", source: "cdk-xingyi-yiquan", note: "Disputed. The article's text calls him Wang's grand-student, a caption calls him one of Wang's notable students."}
+  - {teacher: "bu-enfu", student: "cui-fushan", kind: "student", source: "cdk-xingyi-yiquan", note: "Called Wang Xiangzhai's grand-student."}
+  - {teacher: "yao-zongxun", student: "kenichi-sawai", kind: "student", source: "cdk-xingyi-yiquan", note: "Wang did not care to teach Sawai himself; Sawai learned mostly from Yao."}
+  - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "cdk-lost-art", note: "Zhou was his grand-teacher, but he learned most of his Pigua and some of his Xingyi from him directly. Also: cdk-master-zhou (studied under him on two occasions)."}
+  - {teacher: "zheng-huaixian", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Training in various arts, the author thinks most likely xingyi."}
+  - {teacher: "chow-chang-hoon", student: "bp-chan", kind: "uncertain", source: "cdk-bp-chan", note: "Disputed. Chan may have learned xingyi from him; the author could not confirm it."}

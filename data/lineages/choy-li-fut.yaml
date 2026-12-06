@@ -29,6 +29,12 @@ sources:
     title: "Kung Fu Magazine forum thread titles (not opened): 'Cheung Hung Sing and the intentional spread of misinformation by bitter rivals'; 'Choy Lee Fut does not own the Hung Sing name'"
     foundAt: "https://forum.kungfumagazine.com/t/cheung-hung-sing-and-the-intentiol-spread-of-misinformation-by-bitter-rivals/59990"
     changes: "Read for the lineage research (forum, summary-only). Only the titles were seen. Second thread: https://forum.kungfumagazine.com/t/choy-lee-fut-does-not-own-the-hung-sing-name/56686"
+  - id: "cdk-lau-bun"
+    title: "Lau Bun, One of the Kung Fu Pioneers"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 3 May 2013; an excerpt of the Kung Fu Tea essay (S20)"
+    foundAt: "http://cookdingskitchen.blogspot.com/2013/05/lau-bun-one-of-kung-fu-pioneers.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -61,6 +67,7 @@ people:
   - {id: "yuen-hai", note: "Hung Sing successor. Characters 阮系 appear in the research file but are marked ⚠ not in S18 or S19."}
   - {id: "lui-charn"}
   - {id: "tam-sam", note: "Founder of Buk Sing 北勝 [S18]. Dates 1873–1942 in the research file are marked ⚠ not in S18 or S19, so they are left out here."}
+  - {id: "lau-bun", born: 1891, note: "Born 1891 in Taishan, Guangdong [cdk-lau-bun]. His early teachers may have shown him Hung Gar and Mok Gar; he also learned a Shaolin Five Animals form from his teacher's wife, who is not named [cdk-lau-bun]."}
 
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar."}
@@ -80,3 +87,4 @@ links:
   - {teacher: "jeong-yim", student: "yuen-hai", kind: "student", source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
   - {teacher: "jeong-yim", student: "lui-charn", kind: "student", source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
   - {teacher: "lui-charn", student: "tam-sam", kind: "student", source: "s18", note: "en.wikipedia warns that accounts of Tam Sam's training and split from Lui Charn vary and should be treated with caution [S18]."}
+  - {teacher: "yuen-hai", student: "lau-bun", kind: "student", source: "cdk-lau-bun", note: "Became his teacher's successor."}

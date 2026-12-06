@@ -167,6 +167,23 @@ sources:
     published: "Blitz Martial Arts Magazine (Australia), December 2014, p. 40; an interview taken from Jonathan Bluestein's book Research of Martial Arts"
     foundAt: "https://www.fitmultimedia.com.au/text-articles/blitz-28-12-40-power-internal"
     changes: "Read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Hai Yang speaks of his own teachers; the Ma Hong and Chen Zhaokui link is stated in the interviewer's question. Facts only; living people get no years or private details."
+  - id: "cdk-bp-chan"
+    title: "Chinese Internal Martial Arts Master B.P. Chan"
+    creators: [Kenneth Cohen]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 7 January 2021; an excerpt of Cohen's memoir of his teacher on qigonghealing.com"
+    foundAt: "http://cookdingskitchen.blogspot.com/2021/01/chinese-internal-martial-arts-master-bp.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+  - id: "cdk-bagua"
+    title: "Ba Gua Zhang, Eight Diagram Palms Boxing"
+    creators: [Cardinal]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 6 September 2005, used by permission of the author"
+    foundAt: "https://cookdingskitchen.blogspot.com/2005/09/ba-gua-zhang-eight-diagram-palms.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+  - id: "qialance-matz"
+    title: "Interview with Rick Matz, blogger at \"Cook Ding's Kitchen\""
+    published: "Qialance (qialance.com)"
+    foundAt: "https://qialance.com/interview-rick-matz-cook-dings-kitchen/"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. The blog's author on his own teachers."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -296,6 +313,10 @@ people:
   - {id: "an-woestenborghs"}
   - {id: "angela-verkade"}
   - {id: "hu-jingling", note: "A student of one of Li Cunyi's students, not named [blitz-yang-hai]."}
+  - {id: "liang-jici"}
+  - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
+  - {id: "victor-chao", note: "A Gao style Ba Gua Zhang teacher [qialance-matz]."}
+  - {id: "rick-matz", note: "See taijiquan."}
 
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
@@ -347,7 +368,7 @@ links:
   - {teacher: "zhang-zhankui", student: "han-muxia", kind: "student", source: "s21"}
   - {teacher: "li-cunyi", student: "shang-yunxiang", kind: "student", source: "s21"}
   - {teacher: "li-cunyi", student: "huang-bonian", kind: "student", source: "s21"}
-  - {teacher: "liang-zhenpu", student: "li-ziming", kind: "student", source: "s7", note: "Also: S28. Also: cfi-ma-chuanxu (from 1921). Also: tl-li-ziming (early 1920s), tl-liang-zhenpu, tl-tradition."}
+  - {teacher: "liang-zhenpu", student: "li-ziming", kind: "student", source: "s7", note: "Also: S28. Also: cfi-ma-chuanxu (from 1921). Also: tl-li-ziming (early 1920s), tl-liang-zhenpu, tl-tradition. Also: cdk-bagua."}
   - {teacher: "cheng-tinghua", student: "fu-shoubo", kind: "student", source: "bj"}
   - {teacher: "fu-shoubo", student: "yang-hai", kind: "student", source: "bj", note: "Also: blitz-yang-hai (mostly Bagua)."}
   - {teacher: "yang-hai", student: "jonathan-bluestein", kind: "student", source: "bj"}
@@ -423,3 +444,5 @@ links:
   - {teacher: "fu-qinglong", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Cheng style. Also: tl-fu-qinglong."}
   - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade"}
   - {teacher: "hu-jingling", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Bagua, alongside Xingyi."}
+  - {teacher: "liang-jici", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Bagua Zhang and Xingyi Quan, in the Philippines."}
+  - {teacher: "victor-chao", student: "rick-matz", kind: "student", source: "qialance-matz", note: "Zhan zhuang, about 1999."}

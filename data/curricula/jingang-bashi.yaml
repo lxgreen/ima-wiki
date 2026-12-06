@@ -1,0 +1,23 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: jingang-bashi
+name: Shaolin Jingang Bashi
+hanzi: 少林金剛八势
+alsoKnownAs: [Jin Gang Ba Shi]
+family: Northern arts
+summary: A rare Shaolin art kept alive by Shi Yushan and passed on through Tian Jinzhong, as Jonathan Bluestein's guest article on Cook Ding's Kitchen outlines it. Read through a page summary; the page does not make clear how the later forms are grouped.
+taughtIn:
+  - {lineage: bajiquan, person: tian-jinzhong}
+sources:
+  - {title: "A Lost Martial Art (guest article \"The Lost Art of Buddah's Guardian\")", by: Jonathan Bluestein, url: "http://cookdingskitchen.blogspot.com/2015/09/a-lost-martial-art.html", year: 2015}
+sections:
+  - name: Firm Hands
+    note: "Printed as 六十四硬手."
+    items: ["Liu He Ba Shi | 六合八式", "Jin Gang Ba Shi | 金刚八式", "Wen Gong Ba Shi | 文功八式", "Wu Gong Ba Shi | 武功八式", "Xing Gong Ba Shi | 行功八式", "Zhuan Gong Ba Shi | 转功八式", "Qun Zhang Ba Shi | 群战八式", "Gong Fa Ba Shi | 功法八式", "Zhan Zhuang | 站桩"]
+  - name: Soft Hands
+    note: "Printed as 六十四柔手. The page also has Hard Hands (六十四刚手) without naming their parts."
+    items: [Xun Huan Zhang, Fan Zi Shou, Zhi Chuo Zhuan Huan, Kun Shou Shi, Shun Feng Sao Ye, Shan Men Zi, Zhai Shen Huan Ying, Ning Bu Bo Lan]
+  - name: Hand forms
+    items: [Mian Zhang, Lian Shou Quan, Qing Long Quan, Hei Hu Quan, Luohan Gong]
+  - name: Weapons
+    items: [Wu Hu Duan Men Qiang, Wu Hu Duan Men Dao, Jingang Dao, Jingang Guan Dao, Qing Long Jian]

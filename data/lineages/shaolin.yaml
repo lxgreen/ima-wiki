@@ -73,6 +73,12 @@ sources:
     title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+  - id: "cdk-bp-chan"
+    title: "Chinese Internal Martial Arts Master B.P. Chan"
+    creators: [Kenneth Cohen]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 7 January 2021; an excerpt of Cohen's memoir of his teacher on qigonghealing.com"
+    foundAt: "http://cookdingskitchen.blogspot.com/2021/01/chinese-internal-martial-arts-master-bp.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -109,6 +115,8 @@ people:
   - {id: "li-family", note: "The family as a whole, as [BJ] prints it; no names given."}
   - {id: "brian-r-hall", note: "Living; name and role only [BJ]."}
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
+  - {id: "lian-dak-fung"}
+  - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
 
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
@@ -121,3 +129,4 @@ links:
   - {teacher: "li-sao", student: "li-family", kind: "student", source: "bj", note: "Family."}
   - {teacher: "li-family", student: "brian-r-hall", kind: "student", source: "bj"}
   - {teacher: "brian-r-hall", student: "jonathan-bluestein", kind: "student", source: "bj"}
+  - {teacher: "lian-dak-fung", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Northern Shaolin boxing, from age 11."}

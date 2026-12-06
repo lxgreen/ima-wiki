@@ -49,6 +49,12 @@ sources:
     title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+  - id: "cdk-wing-chun"
+    title: "The Internal Path of Wing Chun"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 11 August 2017, guest post"
+    foundAt: "http://cookdingskitchen.blogspot.com/2017/08/the-internal-path-of-wing-chun.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -117,9 +123,12 @@ people:
   - {id: "painted-face-kam", note: "In both the Jee Shim Weng Chun and Cho family chains."}
   - {id: "cho-duk-sang"}
   - {id: "cao-dean", years: "died 1980s"}
-  - {id: "keith-r-kernspecht", note: "Living; Wing Tsun, founder of the EWTO [BJ]. His teacher is not given by [BJ]; a link to Leung Ting needs a source."}
+  - {id: "keith-r-kernspecht", note: "Living; Wing Tsun, founder of the EWTO [BJ]. His teachers are given by cdk-wing-chun; his internal-arts teacher is kept unnamed there."}
   - {id: "igor-zakashenski", note: "Living; Vietnamese Wing Chun [BJ]; his teachers not given."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade; name and role only [BJ]."}
+  - {id: "joseph-cheng"}
+  - {id: "jesse-glover", note: "Called one of Bruce Lee's closest students [cdk-wing-chun]."}
+  - {id: "filippo-cuciuffo", note: "Kernspecht's Italian student and representative [cdk-wing-chun]."}
 
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
@@ -142,12 +151,12 @@ links:
   - {teacher: "ip-man", student: "lo-man-kam", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "wong-shun-leung", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "william-cheung", kind: "student", source: "s3", note: "Also: S5."}
-  - {teacher: "ip-man", student: "bruce-lee", kind: "student", source: "s3", note: "Also: S5."}
+  - {teacher: "ip-man", student: "bruce-lee", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun (taught for less than three years, as a teenager)."}
   - {teacher: "wong-shun-leung", student: "bruce-lee", kind: "student", source: "s1", note: "Bruce Lee was taught mainly by Wong Shun-leung."}
   - {teacher: "ip-man", student: "victor-kan", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "hawkins-cheung", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "moy-yat", kind: "student", source: "s3", note: "Also: S5."}
-  - {teacher: "ip-man", student: "leung-ting", kind: "student", source: "s3", note: "Also: S5."}
+  - {teacher: "ip-man", student: "leung-ting", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun."}
   - {teacher: "ip-man", student: "jiu-wan", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "ip-chun", kind: "student", source: "s2", note: "Family. Also: S3, S5. Eldest son; joined him in Hong Kong in 1962 [S2][S5]."}
   - {teacher: "ip-man", student: "ip-ching", kind: "student", source: "s2", note: "Family. Also: S3, S5. Son; joined him in Hong Kong in 1962 [S2][S5]."}
@@ -168,3 +177,8 @@ links:
   - {teacher: "cho-duk-sang", student: "cao-dean", kind: "student", source: "s3"}
   - {teacher: "keith-r-kernspecht", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "igor-zakashenski", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
+  - {teacher: "joseph-cheng", student: "keith-r-kernspecht", kind: "student", source: "cdk-wing-chun", note: "From 1970, his first Wing Chun teacher."}
+  - {teacher: "jesse-glover", student: "keith-r-kernspecht", kind: "student", source: "cdk-wing-chun"}
+  - {teacher: "leung-ting", student: "keith-r-kernspecht", kind: "student", source: "cdk-wing-chun", note: "From 1976, for decades."}
+  - {teacher: "bruce-lee", student: "jesse-glover", kind: "student", source: "cdk-wing-chun"}
+  - {teacher: "keith-r-kernspecht", student: "filippo-cuciuffo", kind: "student", source: "cdk-wing-chun"}
