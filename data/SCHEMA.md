@@ -21,12 +21,15 @@ source as `<lineage id>/<source id>`.
 
 One file per person, named by the person's id, kept apart from `people.yaml` so that a bio can be
 edited on its own. Only for people known to be dead: either `people.yaml` gives a year of death, or
-the file says `deceased: {source}`. Someone who may be alive gets no bio and no photo.
+the file says `deceased: {source}`. Someone who may be alive gets no bio and no photo, unless they
+opt in themselves: `consent: {by, via}` names the teacher and links where they gave it (their own
+pull request, or a written request kept with the maintainer).
 
 | Field | Meaning |
 |---|---|
 | `id` | the person's id in `people.yaml` |
 | `deceased` | `{source}`, when `people.yaml` has no year of death |
+| `consent` | `{by, via}`, a living teacher's own opt-in: who gave it and a link to where |
 | `bio` | `[{text, sources: [ids]}]`, a few sentences in our own words, each with its sources |
 | `sources` | `[{id, title, url, read?}]`, sources used only here; `people.yaml` and lineage sources may be cited too |
 | `photo` | `{file, width, height, caption, author, license, licenseTag?, licenseUrl?, source, alt?}`; the image is `data/photos/<file>`, `source` its page on Wikimedia Commons |

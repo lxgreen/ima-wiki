@@ -29,7 +29,9 @@ recommendations" (2026-12-06); this file is its working summary.
    its source, and mark none right (`uncertain`, `exchange`, a note).
 3. **Living people are handled conservatively.** Someone who may be alive (no year of death, born after
    1920) gets name, other names and attributed links only: no years, no photo, no private details. A
-   removal or correction request from the person is honoured quickly.
+   removal or correction request from the person is honoured quickly. A living teacher gets a bio or
+   photo only by their own opt-in (decided 2026-12-06): `consent:` in `data/bios/<id>.yaml` names the
+   teacher and links where they gave it (their own pull request or a written message). Never infer it.
 4. **Facts, not copied text.** Take facts from any source; write the wording yourself; quote only
    short passages with attribution. Never copy a blog post, forum post, book chapter or a modern
    translation (for example Paul Brennan's) into the wiki: link to it. Wikipedia text may be adapted

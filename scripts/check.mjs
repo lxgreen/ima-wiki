@@ -96,8 +96,9 @@ for (const { file, doc } of d.books) {
   if (doc.compareWith && !d.lineages.some((l) => l.doc.id === doc.compareWith)) err(file, `compareWith: unknown lineage "${doc.compareWith}"`);
 }
 
-// Bios and photos: one file per person in data/bios/. Only for people known to be dead: a year of
-// death in people.yaml, or `deceased` naming a source that says so. Photos only from open sources.
+// Bios and photos: one file per person in data/bios/. Only for people known to be dead (a year of
+// death in people.yaml, or `deceased` naming a source that says so), or a living teacher's own opt-in
+// recorded as `consent`. Photos only from open sources.
 const PHOTO_LICENCES = new Set(["Public domain", "CC0 1.0", "CC BY 4.0", "CC BY-SA 4.0", "CC BY 3.0", "CC BY-SA 3.0", "CC BY 2.0", "CC BY-SA 2.0"]);
 for (const { file, slug, doc } of d.bios) {
   const p = people.get(doc.id);
@@ -106,8 +107,10 @@ for (const { file, slug, doc } of d.bios) {
   const local = new Set((doc.sources ?? []).map((s) => s.id));
   for (const s of doc.sources ?? []) if (!s.id || !s.title || !s.url) err(file, `a source needs id, title and url: ${JSON.stringify(s)}`);
   const known = (s) => local.has(s) || sourceKeys.has(s);
-  if (!p.died) {
-    if (!doc.deceased?.source) err(file, `${doc.id} has no year of death: a bio or photo needs deceased: {source} (living people get none)`);
+  if (!p.died && doc.consent) {
+    if (!doc.consent.by || !doc.consent.via) err(file, "consent needs by (who agreed) and via (a link to where)");
+  } else if (!p.died) {
+    if (!doc.deceased?.source) err(file, `${doc.id} has no year of death: a bio or photo needs deceased: {source}, or the teacher's own consent: {by, via}`);
     else if (!known(doc.deceased.source)) err(file, `deceased: unknown source ${doc.deceased.source}`);
   }
   if (!doc.bio?.length && !doc.photo) err(file, "neither bio nor photo");
