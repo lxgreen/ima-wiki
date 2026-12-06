@@ -70,6 +70,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 4 August 2023"
     foundAt: "https://forum.kungfumagazine.com/t/rip-gm-mai-yu-qiang/60735"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: Gene Ching (8 August 2023) gives the memoriam title 'Grandmaster Mai Yu Qiang 1938-2023'; condolences go to the Luo family (his son Zhong Luo)."
+  - id: "kfm-chow-fook"
+    title: "Lineage"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Mantis1959, 27 January 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/lineage/30940"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: mantis108 (27 January 2005): his sifu, the late Chow Fook, learned Lung Ying from Lam Yui Kwai and Bak Mei from Cheung Lai Chun."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -132,6 +137,7 @@ people:
   - {id: "jun-gen"}
   - {id: "lao-siu-leung"}
 
+  - {id: "chow-fook"}
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
   - {teacher: "gwong-wai", student: "juk-faat-wan", kind: "legendary", source: "s17", note: "Claimed chain; not supported by contemporary sources [S17]."}
@@ -179,3 +185,5 @@ links:
   - {teacher: "jie-kon-sieuw", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Bak Mei and other southern arts."}
   - {teacher: "jun-gen", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Long Ying (Dragon), from 1957."}
   - {teacher: "lao-siu-leung", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Bak Mei, from 1960."}
+  - {teacher: "lam-yiu-gwai", student: "chow-fook", kind: "student", source: "kfm-chow-fook", note: "Lung Ying."}
+  - {teacher: "cheung-lai-chuen", student: "chow-fook", kind: "student", source: "kfm-chow-fook", note: "Bak Mei."}

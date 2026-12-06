@@ -122,6 +122,21 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Sow_Choy, 21 July 2004"
     foundAt: "https://forum.kungfumagazine.com/t/r-i-p-bruce-lee-july-20-1973/27932"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: thread title by Sow_Choy: 'R.I.P. Bruce Lee July 20, 1973'."
+  - id: "kfm-cheung-bo"
+    title: "cheung bo lineage"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by bennyvt, 14 April 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/cheung-bo-lineage/45704"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: reneritchie (14 April 2009): Cheung Bo, a Hung Ga fighter, taught Sum Nung, who then learned from Yuen Kay-San."
+  - id: "kfm-wc-lineage"
+    title: "What is your wing chun lineage?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by R0NiN, 3 December 2012"
+    foundAt: "https://forum.kungfumagazine.com/t/what-is-your-wing-chun-lineage/54376"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: Ali_R (9 December 2012): Woo Fai Ching studied with Yip Man for two years, then with Leung Sheung for over ten years."
+  - id: "kfm-yiu-choi"
+    title: "Yiu Choi Lineage"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by kup_choi, 24 April 2008"
+    foundAt: "https://forum.kungfumagazine.com/t/yiu-choi-lineage/43267"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: zuti_car (24 April 2008): Yiu Choi's first Wing Chun teacher was Yuen Chai Wan, elder brother of Yuen Kay Shan, until Yuen moved to Vietnam; then Ng Chung So for a decade; Yiu Choi taught his son Yiu Kay, Go Bing and Fok Joy. Some accounts add Chan Wah Shun (not used)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -204,6 +219,12 @@ people:
   - {id: "chow-tze-chuen"}
   - {id: "donald-mak"}
   - {id: "wen-shengcai", note: "Studied a branch of Wing Chun in Qinzhou; teacher not named [kft-wen-shengcai]."}
+  - {id: "cheung-bo"}
+  - {id: "woo-fai-ching"}
+  - {id: "yuen-chai-wan", note: "Elder brother of Yuen Kay-San [kfm-yiu-choi]."}
+  - {id: "yiu-kay"}
+  - {id: "go-bing"}
+  - {id: "fok-joy"}
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
   - {teacher: "yim-wing-chun", student: "leung-bok-chao", kind: "legendary", source: "s2", note: "Also: S3, S6. Taught her husband."}
@@ -234,7 +255,7 @@ links:
   - {teacher: "ip-man", student: "jiu-wan", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "ip-chun", kind: "student", source: "s2", note: "Family. Also: S3, S5. Eldest son; joined him in Hong Kong in 1962 [S2][S5]."}
   - {teacher: "ip-man", student: "ip-ching", kind: "student", source: "s2", note: "Family. Also: S3, S5. Son; joined him in Hong Kong in 1962 [S2][S5]."}
-  - {teacher: "ng-chung-so", student: "yiu-choi", kind: "student", source: "s6"}
+  - {teacher: "ng-chung-so", student: "yiu-choi", kind: "student", source: "s6", note: "Also: kfm-yiu-choi (for a decade)."}
   - {teacher: "ng-chung-so", student: "yuen-kay-san", kind: "uncertain", source: "s6", note: "Disputed. DISPUTED / differing accounts: zh.wikipedia lists him as a student of Ng Chung-so [S6]; en.wikipedia names Fok Bo-chuen and Fung Siu-ching as his teachers [S3]."}
   - {teacher: "fok-bo-chuen", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]; zh.wikipedia gives Ng Chung-so instead [S6]."}
   - {teacher: "fung-siu-ching", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]; zh.wikipedia gives Ng Chung-so instead [S6]."}
@@ -262,3 +283,11 @@ links:
   - {teacher: "hawkins-cheung", student: "phil-morris", kind: "student", source: "cdk-hawkins-cheung"}
   - {teacher: "robert-lee", student: "james-cama", kind: "student", source: "cdk-james-cama", note: "Buddha Hand Wing Chun."}
   - {teacher: "chow-tze-chuen", student: "donald-mak", kind: "student", source: "cdk-wc-documentary"}
+  - {teacher: "cheung-bo", student: "sum-nung", kind: "student", source: "kfm-cheung-bo", note: "Before Sum Nung learned from Yuen Kay-San."}
+  - {teacher: "yuen-kay-san", student: "sum-nung", kind: "student", source: "kfm-cheung-bo"}
+  - {teacher: "ip-man", student: "woo-fai-ching", kind: "student", source: "kfm-wc-lineage", note: "Two years."}
+  - {teacher: "leung-sheung", student: "woo-fai-ching", kind: "student", source: "kfm-wc-lineage", note: "Over ten years, after Yip Man."}
+  - {teacher: "yuen-chai-wan", student: "yiu-choi", kind: "student", source: "kfm-yiu-choi", note: "His first Wing Chun teacher, until Yuen left for Vietnam."}
+  - {teacher: "yiu-choi", student: "yiu-kay", kind: "student", source: "kfm-yiu-choi", note: "His son."}
+  - {teacher: "yiu-choi", student: "go-bing", kind: "student", source: "kfm-yiu-choi"}
+  - {teacher: "yiu-choi", student: "fok-joy", kind: "student", source: "kfm-yiu-choi"}

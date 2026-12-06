@@ -592,6 +592,11 @@ sources:
     published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 22 August 2023"
     foundAt: "https://www.youtube.com/watch?v=UXw52nm05O4"
     changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Kathy K. Yang trained taijiquan and Chinese martial arts from age six under Dr. Yang, Jwing-Ming."
+  - id: "kfm-fong-ha"
+    title: "RIP Fong Ha"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 2 October 2019"
+    foundAt: "https://forum.kungfumagazine.com/t/rip-fong-ha/59792"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: Gene Ching (2 October 2019) quotes a Slanted Flying news post: Fong Ha learned Yang style taiji in Hong Kong from Tung Ying Chieh from 1953 to 1958, and after Tung's death continued with Yang Sau Chung."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -862,6 +867,7 @@ people:
   - {id: "jim-russo"}
   - {id: "kathy-yang"}
   - {id: "bp-chan"}
+  - {id: "fong-ha"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -1126,3 +1132,5 @@ links:
   - {teacher: "william-cc-chen", student: "jim-russo", kind: "student", source: "daoi-russo"}
   - {teacher: "bp-chan", student: "jim-russo", kind: "student", source: "daoi-russo"}
   - {teacher: "yang-jwing-ming", student: "kathy-yang", kind: "student", source: "daoi-kathy-yang", note: "From age six; her father."}
+  - {teacher: "dong-yingjie", student: "fong-ha", kind: "student", source: "kfm-fong-ha", note: "Hong Kong, 1953-1958."}
+  - {teacher: "yang-shouzhong", student: "fong-ha", kind: "student", source: "kfm-fong-ha", note: "After Dong Yingjie died."}

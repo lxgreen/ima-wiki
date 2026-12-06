@@ -62,6 +62,16 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by PM1, 29 March 2012"
     foundAt: "https://forum.kungfumagazine.com/t/sad-news-from-hong-kong-legendary-grandmaster-lam-cho-has-passed-away/53191"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: PM1 (29 March 2012) and later posts report that he had just died."
+  - id: "kfm-hung-gar-lineage"
+    title: "Hung Gar Lineage...."
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by RAYNYSC, 22 October 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/hung-gar-lineage/15840"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: cha_kuen (28 October 2002): Wong Moon Toy learned from Wong Bil Hong, who learned from Wong Fei Hong."
+  - id: "kfm-chau-wing-tak"
+    title: "R.I.P. Chao Wing-Tak"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by TenTigers, 20 August 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/r-i-p-chao-wing-tak/46495"
+    changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: TenTigers (20 August 2009): Chau Wing Tak, called the last student of Tang Fung, died the day before at 78."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -107,6 +117,9 @@ people:
 
   - {id: "mok-kwai-lan", note: "Wife (concubine) of Wong Fei Hung; after his death headed Hung Gar schools in Hong Kong [kft-mok-kwai-lan]."}
   - {id: "lee-chan-wor"}
+  - {id: "wong-bil-hong"}
+  - {id: "wong-moon-toy"}
+  - {id: "chau-wing-tak"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -134,3 +147,6 @@ links:
   - {teacher: "chiu-kow", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His father, from age seven."}
   - {teacher: "siu-ying", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His mother, from age seven."}
   - {teacher: "mok-kwai-lan", student: "lee-chan-wor", kind: "student", source: "kft-mok-kwai-lan", note: "Called her best-known student [kft-mok-kwai-lan]."}
+  - {teacher: "wong-fei-hung", student: "wong-bil-hong", kind: "student", source: "kfm-hung-gar-lineage"}
+  - {teacher: "wong-bil-hong", student: "wong-moon-toy", kind: "student", source: "kfm-hung-gar-lineage"}
+  - {teacher: "dang-fong", student: "chau-wing-tak", kind: "student", source: "kfm-chau-wing-tak", note: "Called his last student."}
