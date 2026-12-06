@@ -1,0 +1,58 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: guo-weihan-xinyiquan
+name: Guo Weihan's Xinyiquan
+alsoKnownAs: [Guo Weihan Xinyiquan]
+family: Internal arts
+summary: The Xinyiquan of Guo Weihan's line in Qixian, Shanxi (through Lü Haigen, Guo He and Fan Jiayuan), as Jarek Szymanski described it from the line's practitioners. Dantian work and stances first, then the five fists, the animal shapes, the cannons, routines and many weapons.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: guo-weihan}
+sources:
+  - {title: "Guo Weihan's Xinyiquan", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/guoweihanbis.html"}
+  - {title: "Guo Weihan: The Missing Link in the History of Xingyiquan Found?", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/guoweihan.html"}
+sections:
+  - name: Dantian methods
+    items:
+      - {name: Zhan Dantian, note: "Squatting Monkey; two versions."}
+      - Za Dantian (Pounding Dantian)
+      - She Dantian (Discharging Dantian)
+      - Zuo Dantian (Sitting Dantian)
+      - Ban Dantian (Removing Dantian)
+      - Shui Dantian (Sleeping Dantian)
+  - name: Stances and footwork
+    items:
+      - {name: Zhan Hu Bu (Standing in Tiger Stance), note: "Also Tiger Step, San Qi Bu."}
+      - Bow Stance
+      - Zou Ji Tui (Walking with Chicken Leg)
+  - name: Five Elements Fists (Wu Xing Quan)
+    items: [Pi Quan (Chopping), Beng Quan (Crushing), Zuan Quan (Drilling), Pao Quan (Cannon), Heng Quan (Horizontal)]
+  - name: Twelve Shapes (Shi Er Xing)
+    note: "Jia Dajun's branch has Crane and Cat in place of Tuo and Bear. The article doubts the claim that Guo Weihan made the shapes twelve."
+    items: [Dragon (Long), Tiger (Hu), Monkey (Hou), Horse (Ma), Bear (Xiong), Eagle (Ying), Sparrow Hawk (Yao), Swallow (Yan), Tai Bird (Tai), Tuo, Chicken (Ji), Snake (She)]
+  - name: Seven Cannons (Qi Pao)
+    items: [Tong Tian Pao, Wa Di Pao, Zhua Bian Pao, Mo Bian Pao, Ca Di Pao, Zhan Shou Pao, Lian Zhu Pao]
+  - name: Three Fists, Three Sticks (San Quan San Gun)
+    items:
+      - {name: Three Fists, items: [Zuan (Drilling), Guo (Wrapping), Jian (Scissors)]}
+      - {name: Three Sticks, items: [Pao (Pounding), Peng (Carrying), Fan Bei (Through-the-Back)]}
+  - name: Other methods
+    items: [Shoulder Methods (Bang Fa)]
+  - name: Empty-hand routines
+    items:
+      - {name: Si Ba (Four Seizes), note: "Also called General Formula of Six Gates (Liu Men Zong Jue)."}
+      - Wu Tang Za Shi Chui (Five Sets of Breaking Postures Hammers)
+      - {name: Shi Er Lian Chui (Twelve Linked Hammers), note: "Called the system's trademark."}
+      - {name: Jing Tui Lianhuan Quan (Kicking Mastering Linked Fists), note: "Almost lost."}
+  - name: Weapons
+    items:
+      - {name: Broadsword (Dao), items: [Liu He Dao, Long Wei Dao, Shi San Dao]}
+      - {name: Stick (Gun), items: [Shi San Ba Gun (Thirteen Seizes Stick), Liu He Gun]}
+      - Tie Kuaizi (Steel Chopsticks)
+      - Emei Ci (Emei Daggers)
+      - Shi Er Xing Xiang Jian (Twelve Shapes Sword)
+      - Hu Tou Gou (Tiger-head Hook)
+      - {name: Matched weapons, items: [Qi Mei Gun (Eyebrow-level Stick), San Jie Bian (Three-sectional Whip), Shaozi Gun (Two-sectional Staff), Qiang (Spear)]}
+  - name: Powers by season
+    items: [Ling Jin (Agile Power), Rou Jin (Soft Power), Qing Jin (Light Power), Gang Jin (Hard Power)]
+  - name: Conditioning
+    items: [Ying Gong (Hard Skill), Xiezi Yan Wei (Scorpio Covers Its Tail), Tong Zi Gong, Stretching]

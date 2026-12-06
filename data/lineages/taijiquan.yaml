@@ -105,6 +105,18 @@ sources:
     title: "Class of 2004 (1), Chen Zhonghua Taiji (practicalmethod.com)"
     foundAt: "https://practicalmethod.com/2010/03/class-of-2004-1/"
     changes: "Read for the lineage research (lineage site, full-text)."
+  - id: "cfi-small-frame"
+    title: "Small Frame of Chen Style Taijiquan"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/taiji/xiaojia.html"
+    changes: "Read on 2026-12-06 for the Small Frame transmission chart and the disputes it notes. Facts only; the article's text and translations stay on the site."
+  - id: "cfi-feng-zhiqiang"
+    title: "Interview with Mr. Feng Zhiqiang, Chen Style Taijiquan expert from Beijing"
+    creators: [Jarek Szymanski]
+    published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
+    foundAt: "http://www.chinafrominside.com/ma/taiji/FZQinterview.html"
+    changes: "Read on 2026-12-06 for Chen Fake's students. Facts only; the article's text and translations stay on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -190,6 +202,36 @@ people:
   - {id: "chen-zhonghua", note: "Living; Chen taijiquan, Practical Method lineage [BJ]; also Neil Ripski's teacher (drunken-boxing tree)."}
   - {id: "neil-ripsky", note: "Living; head of Red Jade Martial Arts. Full-time Practical Method course with Chen Zhonghua, Jan–Apr 2004, Edmonton [RJ24]. See drunken-boxing.yaml."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade; name and role only [BJ]."}
+  - {id: "chen-suole"}
+  - {id: "chen-zhengru"}
+  - {id: "chen-jie"}
+  - {id: "chen-gongzhao"}
+  - {id: "chen-youlun"}
+  - {id: "chen-zhongshen"}
+  - {id: "chen-jishen"}
+  - {id: "chen-gengyun"}
+  - {id: "li-jingyan"}
+  - {id: "chen-chunyuan"}
+  - {id: "chen-honglie"}
+  - {id: "chen-kedi"}
+  - {id: "chen-kezhong"}
+  - {id: "chen-liqing"}
+  - {id: "chen-lixian"}
+  - {id: "chen-boxiang"}
+  - {id: "chen-boxian"}
+  - {id: "shi-lei"}
+  - {id: "chen-peilin"}
+  - {id: "chen-peishan"}
+  - {id: "chen-peiju"}
+  - {id: "chen-yongfu"}
+  - {id: "chen-ruihua"}
+  - {id: "lei-muni"}
+  - {id: "tian-xiuchen"}
+  - {id: "feng-zhiqiang"}
+  - {id: "hong-junsheng"}
+  - {id: "li-jingwu"}
+  - {id: "shen-jiazhen"}
+  - {id: "gu-liuxin"}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -198,9 +240,9 @@ links:
   - {teacher: "jiang-fa", student: "chen-changxing", kind: "uncertain", source: "s2", note: "Disputed. Also: S11, S22. Asserted in Wu Yuxiang's version (per zh.wiki) [S2], Yang Chengfu's account and Jin Enzhong's genealogy (per Wile) [S11]. Chen Ziming (1932): Jiang Fa was Chen Wangting's contemporary, and the claim that he taught Changxing \"is actually a mistake\" [S22] ✔. The mark is on Chen Ziming's rebuttal; the assertions are unchecked."}
   - {teacher: "chen-bingwang", student: "chen-changxing", kind: "uncertain", source: "s22", note: "Disputed. Per the Chen genealogy, Changxing's skill came from his father Chen Bingwang [S22] ✔. Kind disputed only because rival teachers (Wang Zongyue, Jiang Fa) are claimed for Changxing; this is the Chen-side and historians' account."}
   - {teacher: "chen-changxing", student: "li-baikui", kind: "student", source: "s20", note: "Yang Chengfu's 1931 chart lists Chen Changxing's students as Yang Luchan, Li Baikui, and his sons and nephews (unnamed) [S20] ✔ ✎ (was: their sons and nephews)."}
-  - {teacher: "chen-youben", student: "chen-qingping", kind: "uncertain", source: "s22", note: "Disputed. Chen Ziming: Chen Qingping was Chen Youben's most talented student [S22] ✔, so Qingping's taiji would be Chen-derived. Rival version: Zhang Yan, on Zhaobao's own chain [S9]."}
-  - {teacher: "chen-xin", student: "chen-ziming", kind: "student", source: "s22", note: "Chen Ziming calls Chen Xin \"my teacher\" [S22] ✔."}
-  - {teacher: "chen-fake", student: "chen-zhaokui", kind: "student", source: "s3", note: "Family. Zhaokui is Fake's son and brought Fake's Beijing method to the village, where it became New Frame [S3]."}
+  - {teacher: "chen-youben", student: "chen-qingping", kind: "uncertain", source: "s22", note: "Disputed. Chen Ziming: Chen Qingping was Chen Youben's most talented student [S22] ✔, so Qingping's taiji would be Chen-derived. Rival version: Zhang Yan, on Zhaobao's own chain [S9]. Also: cfi-small-frame (the chart and Chen Ziming: Youben's disciple; Ziming also names Zhang Yan)."}
+  - {teacher: "chen-xin", student: "chen-ziming", kind: "student", source: "s22", note: "Chen Ziming calls Chen Xin \"my teacher\" [S22] ✔. Also: cfi-small-frame."}
+  - {teacher: "chen-fake", student: "chen-zhaokui", kind: "student", source: "s3", note: "Family. Zhaokui is Fake's son and brought Fake's Beijing method to the village, where it became New Frame [S3]. Also: cfi-feng-zhiqiang."}
   - {teacher: "chen-zhaopi", student: "chen-xiaowang", kind: "student", source: "s3", note: "The \"Four Buddha's Warrior Attendants\" (Four Jingang / Four Tigers) are named as students of Zhaopi and Zhaokui as a group; promoted the style overseas from 1983 [S3]."}
   - {teacher: "chen-zhaokui", student: "chen-xiaowang", kind: "student", source: "s3", note: "See the Chen Zhaopi link: the page names the four as students of both, without splitting [S3]."}
   - {teacher: "jiang-fa", student: "xing-xihuai", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage, cited to lineage-side books and sites [S9]."}
@@ -209,8 +251,8 @@ links:
   - {teacher: "chen-jingbo", student: "zhang-zongyu", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
   - {teacher: "zhang-zongyu", student: "zhang-yan", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
   - {teacher: "zhang-yan", student: "chen-qingping", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage makes Chen Qingping 7th generation [S9]; another version makes him 5th, with Jiang Fa teaching in Zhaobao about 1644–1651 [S13] ✔. Rival version: Chen Youben as his teacher [S22] ✔."}
-  - {teacher: "chen-qingping", student: "he-zhaoyuan", kind: "student", source: "s9", note: "Stated only in Zhaobao's own lineage list [S9]."}
-  - {teacher: "chen-changxing", student: "yang-luchan", kind: "student", source: "s1", note: "Also: S2, S3, S4, S11, S16, S20. From 1820 [S4]. DISPUTED length of study: 18 years [S1]; \"more than ten years\" (Li Yiyu 1881) [S16] ✔; about ten years (Wile's reading of Li) [S11]. DISPUTED circumstances: bondservant thesis [S11]; Wu Yuxiang helped him go (zh.wiki) [S2]. Also in Yang Chengfu's 1931 chart [S20] ✔."}
+  - {teacher: "chen-qingping", student: "he-zhaoyuan", kind: "student", source: "s9", note: "Stated only in Zhaobao's own lineage list [S9]. Also: cfi-small-frame."}
+  - {teacher: "chen-changxing", student: "yang-luchan", kind: "student", source: "s1", note: "Also: S2, S3, S4, S11, S16, S20. From 1820 [S4]. DISPUTED length of study: 18 years [S1]; \"more than ten years\" (Li Yiyu 1881) [S16] ✔; about ten years (Wile's reading of Li) [S11]. DISPUTED circumstances: bondservant thesis [S11]; Wu Yuxiang helped him go (zh.wiki) [S2]. Also in Yang Chengfu's 1931 chart [S20] ✔. Also: cfi-small-frame (which suggests it was probably the Small Frame)."}
   - {teacher: "yang-luchan", student: "yang-fenghou", kind: "student", source: "s4", note: "Family. Also: S20. Listed as Yang Luchan's son in the documented lineage [S4]; the research file does not separately state that Luchan taught him."}
   - {teacher: "yang-luchan", student: "yang-banhou", kind: "student", source: "s4", note: "Family. Also: S20. Second son [S4]; the research file does not separately state that Luchan taught him."}
   - {teacher: "yang-luchan", student: "yang-jianhou", kind: "student", source: "s4", note: "Family. Also: S20. Third son [S4]; the research file does not separately state that Luchan taught him."}
@@ -230,7 +272,7 @@ links:
   - {teacher: "fu-zhongwen", student: "fu-sheng-yuan", kind: "student", source: "s4"}
   - {teacher: "zhao-bin", student: "zhao-youbin", kind: "student", source: "s4"}
   - {teacher: "yang-luchan", student: "wu-yuxiang", kind: "student", source: "s5", note: "Also: S16. About ten years from the early 1840s, in the Wu family's pharmacy premises [S5]. Li Yiyu: Wu got only the \"general idea\", because Yang was \"not willing to teach just anyone\" [S16] ✔."}
-  - {teacher: "chen-qingping", student: "wu-yuxiang", kind: "student", source: "s5", note: "Also: S16, S17. At Zhaobao, Huaiqing prefecture, Henan. DISPUTED duration: \"over a month\" (Li Yiyu 1881 [S16] ✔; en.wiki [S5]) versus \"several months\" (Sun Lutang 1919/1921 [S17] ✔)."}
+  - {teacher: "chen-qingping", student: "wu-yuxiang", kind: "student", source: "s5", note: "Also: S16, S17. At Zhaobao, Huaiqing prefecture, Henan. DISPUTED duration: \"over a month\" (Li Yiyu 1881 [S16] ✔; en.wiki [S5]) versus \"several months\" (Sun Lutang 1919/1921 [S17] ✔). Also: cfi-small-frame (on the chart)."}
   - {teacher: "wu-yuxiang", student: "li-yiyu", kind: "disciple", source: "s5", note: "Also: S16. Nephew; Wu's nephews were his only disciples [S5]. Began learning in 1853 [S16] ✔."}
   - {teacher: "wu-yuxiang", student: "li-qixuan", kind: "disciple", source: "s5", note: "Nephew; Wu's nephews were his only disciples [S5]."}
   - {teacher: "li-yiyu", student: "hao-weizhen", kind: "disciple", source: "s5", note: "Also: S16. Li Yiyu's disciple [S5]; received Li's handwritten manual in 1881 [S16] (left unmarked in the verification log)."}
@@ -253,3 +295,39 @@ links:
   - {teacher: "avior-cohen", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-zhonghua", student: "neil-ripsky", kind: "student", source: "rj15", note: "Also: RJ24. Chen taijiquan; full-time course Jan–Apr 2004, Edmonton [RJ24]."}
   - {teacher: "chen-zhonghua", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
+  - {teacher: "chen-wangting", student: "chen-suole", kind: "student", source: "cfi-small-frame", note: "On the article's Small Frame chart."}
+  - {teacher: "chen-suole", student: "chen-zhengru", kind: "student", source: "cfi-small-frame", note: "On the article's Small Frame chart."}
+  - {teacher: "chen-zhengru", student: "chen-jie", kind: "student", source: "cfi-small-frame", note: "On the article's Small Frame chart."}
+  - {teacher: "chen-jie", student: "chen-gongzhao", kind: "student", source: "cfi-small-frame", note: "On the article's Small Frame chart."}
+  - {teacher: "chen-gongzhao", student: "chen-youben", kind: "student", source: "cfi-small-frame", note: "On the article's Small Frame chart."}
+  - {teacher: "chen-youben", student: "chen-youlun", kind: "disciple", source: "cfi-small-frame", note: "On the chart, seventh generation."}
+  - {teacher: "chen-youben", student: "chen-zhongshen", kind: "disciple", source: "cfi-small-frame", note: "On the chart, seventh generation."}
+  - {teacher: "chen-youben", student: "chen-jishen", kind: "disciple", source: "cfi-small-frame", note: "On the chart, seventh generation."}
+  - {teacher: "chen-youben", student: "chen-gengyun", kind: "student", source: "cfi-small-frame", note: "Family. His uncle coached him for over a year."}
+  - {teacher: "chen-gengyun", student: "chen-fake", kind: "student", source: "cfi-small-frame", note: "Family. The frame was also taught to Chen Fake, his grandson."}
+  - {teacher: "chen-youlun", student: "li-jingyan", kind: "student", source: "cfi-small-frame", note: "Chen Xin names Chen Youlun and Chen Zhongshen; Chen Ziming names Chen Qingping. The article: generally agreed he learned first in Chenjiagou, then from Chen Qingping."}
+  - {teacher: "chen-zhongshen", student: "li-jingyan", kind: "uncertain", source: "cfi-small-frame", note: "Disputed. Chen Xin's version."}
+  - {teacher: "chen-qingping", student: "li-jingyan", kind: "student", source: "cfi-small-frame", note: "Chen Ziming's version; the article calls it generally agreed that he went on to Qingping in Zhaobao."}
+  - {teacher: "chen-zhongshen", student: "chen-xin", kind: "student", source: "cfi-small-frame"}
+  - {teacher: "chen-xin", student: "chen-chunyuan", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-chunyuan", student: "chen-honglie", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-chunyuan", student: "chen-kedi", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-chunyuan", student: "chen-kezhong", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-honglie", student: "chen-liqing", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-honglie", student: "chen-lixian", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-kezhong", student: "chen-boxiang", kind: "disciple", source: "cfi-small-frame"}
+  - {teacher: "chen-kezhong", student: "chen-boxian", kind: "disciple", source: "cfi-small-frame"}
+  - {teacher: "chen-kedi", student: "shi-lei", kind: "disciple", source: "cfi-small-frame"}
+  - {teacher: "chen-lixian", student: "chen-peilin", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-lixian", student: "chen-peishan", kind: "student", source: "cfi-small-frame", note: "On the chart."}
+  - {teacher: "chen-lixian", student: "chen-peiju", kind: "student", source: "cfi-small-frame", note: "Family. Her father."}
+  - {teacher: "chen-liqing", student: "chen-peiju", kind: "student", source: "cfi-small-frame", note: "Family. Her aunt."}
+  - {teacher: "chen-liqing", student: "chen-yongfu", kind: "disciple", source: "cfi-small-frame"}
+  - {teacher: "chen-boxiang", student: "chen-ruihua", kind: "disciple", source: "cfi-small-frame"}
+  - {teacher: "chen-fake", student: "lei-muni", kind: "student", source: "cfi-feng-zhiqiang"}
+  - {teacher: "chen-fake", student: "tian-xiuchen", kind: "student", source: "cfi-feng-zhiqiang"}
+  - {teacher: "chen-fake", student: "feng-zhiqiang", kind: "student", source: "cfi-feng-zhiqiang", note: "Chen corrected Feng's routine from 1950 to 1957."}
+  - {teacher: "chen-fake", student: "hong-junsheng", kind: "student", source: "cfi-feng-zhiqiang"}
+  - {teacher: "chen-fake", student: "li-jingwu", kind: "student", source: "cfi-feng-zhiqiang"}
+  - {teacher: "chen-fake", student: "shen-jiazhen", kind: "student", source: "cfi-feng-zhiqiang"}
+  - {teacher: "chen-fake", student: "gu-liuxin", kind: "student", source: "cfi-feng-zhiqiang"}

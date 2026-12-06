@@ -61,6 +61,10 @@ recommendations" (2026-12-06); this file is its working summary.
 - The look follows Gong (rice paper, ink, one red, Yuji Syuku / Ma Shan Zheng / Noto Sans, Yin and
   Yang themes, a faint public-domain painting on the paper). Keep it simple: plain HTML from
   `scripts/build.mjs`, one stylesheet, one small script, no framework.
+- SEO and accessibility live in `page()` in `scripts/build.mjs`: give every page a `description`
+  (canonical, Open Graph and schema.org data follow from it); Chinese text gets `lang="zh"` by
+  itself. Every image needs a real `alt` (a person's photo: their name) and width and height;
+  every control is a `<button>` or link reachable by keyboard, with a name a screen reader can say.
 - Branch from `main`, open a pull request to `main`, describe the sources you used.
 
 ## Scope today

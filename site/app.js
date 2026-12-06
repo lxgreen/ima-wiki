@@ -1,4 +1,6 @@
 // Theme switch, the day's art, and the name search. No libraries.
+const calm = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const glide = () => (calm() ? "auto" : "smooth");
 (() => {
   const root = document.documentElement;
   const art = document.querySelector(".day-art");
@@ -14,16 +16,22 @@
   }
   drawArt();
 
-  document.querySelector(".theme-toggle")?.addEventListener("click", () => {
+  const toggle = document.querySelector(".theme-toggle");
+  const syncToggle = () => toggle?.setAttribute("aria-pressed", String(root.dataset.theme === "yin"));
+  syncToggle();
+  toggle?.addEventListener("click", () => {
     const next = root.dataset.theme === "yin" ? "yang" : "yin";
     root.dataset.theme = next;
     try { localStorage.setItem("theme", next); } catch (e) {}
+    syncToggle();
     drawArt();
   });
 
   const input = document.querySelector(".search input");
   const out = document.querySelector(".search .results");
+  const status = document.querySelector(".search [role=status]");
   if (!input || !out) return;
+  const showList = (on) => { out.hidden = !on; };
   let index = null;
   const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[\s'’-]/g, "");
   async function load() {
@@ -35,18 +43,30 @@
   input.addEventListener("focus", load, { once: true });
   input.addEventListener("input", async () => {
     const q = norm(input.value);
-    if (!q) { out.hidden = true; return; }
+    if (!q) { showList(false); if (status) status.textContent = ""; return; }
     const rows = (await load()).filter((r) => r.key.includes(q)).slice(0, 30);
     out.innerHTML = rows.length
-      ? rows.map((r) => `<li><a href="${r.u}">${r.n.replace(/[<>&]/g, "")}<span class="k">${r.k}</span></a></li>`).join("")
-      : `<li class="sub" style="padding:6px 14px">Nothing found</li>`;
-    out.hidden = false;
+      ? rows.map((r) => `<li><a href="${r.u}">${r.n.replace(/[<>&]/g, "")}<span class="k">, ${r.k}</span></a></li>`).join("")
+      : `<li class="sub none">Nothing found</li>`;
+    showList(true);
+    if (status) status.textContent = rows.length ? `${rows.length}${rows.length === 30 ? " or more" : ""} found, arrow down to pick` : "Nothing found";
   });
+  // Arrow keys walk from the box into the results and back; Escape closes them.
+  const links = () => [...out.querySelectorAll("a")];
   input.addEventListener("keydown", (e) => {
     if (e.key === "Enter") out.querySelector("a")?.click();
-    if (e.key === "Escape") { out.hidden = true; input.blur(); }
+    if (e.key === "ArrowDown" && !out.hidden && links()[0]) { e.preventDefault(); links()[0].focus(); }
+    if (e.key === "Escape") { showList(false); }
   });
-  document.addEventListener("click", (e) => { if (!e.target.closest(".search")) out.hidden = true; });
+  out.addEventListener("keydown", (e) => {
+    const all = links();
+    const i = all.indexOf(document.activeElement);
+    if (e.key === "ArrowDown") { e.preventDefault(); all[Math.min(i + 1, all.length - 1)]?.focus(); }
+    if (e.key === "ArrowUp") { e.preventDefault(); (i > 0 ? all[i - 1] : input).focus(); }
+    if (e.key === "Escape") { showList(false); input.focus(); }
+  });
+  document.addEventListener("click", (e) => { if (!e.target.closest(".search")) showList(false); });
+  document.addEventListener("focusin", (e) => { if (!e.target.closest(".search")) showList(false); });
 })();
 
 // Lineage chart: fold and unfold branches, jump to a person drawn under another teacher, find a name.
@@ -66,8 +86,9 @@
   };
   const show = (node) => {
     openPath(node);
-    node.scrollIntoView({ behavior: "smooth", block: "center", inline: "center" });
+    node.scrollIntoView({ behavior: glide(), block: "center", inline: "center" });
     node.classList.remove("flash"); void node.offsetWidth; node.classList.add("flash");
+    node.querySelector(".who a")?.focus({ preventScroll: true });
   };
   chart.addEventListener("click", (e) => {
     const fold = e.target.closest(".fold");
@@ -84,13 +105,16 @@
   );
   const find = document.querySelector(".chart-tools .find");
   const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const findStatus = document.querySelector(".chart-tools .find-status");
   find?.addEventListener("input", () => {
     chart.querySelectorAll(".hit").forEach((n) => n.classList.remove("hit"));
     const q = norm(find.value.trim());
+    if (findStatus) findStatus.textContent = "";
     if (q.length < 2) return;
     const hits = [...chart.querySelectorAll(".node:not(.ghost)")].filter((n) => norm(n.querySelector(".who")?.textContent ?? "").includes(q));
     hits.forEach((n) => { openPath(n); n.classList.add("hit"); });
-    if (hits[0]) hits[0].scrollIntoView({ behavior: "smooth", block: "center", inline: "center" });
+    if (hits[0]) hits[0].scrollIntoView({ behavior: glide(), block: "center", inline: "center" });
+    if (findStatus && chart.offsetParent) findStatus.textContent = hits.length ? `${hits.length} found, marked in the chart` : "Nothing found";
   });
   if (location.hash.startsWith("#p-")) { const t = document.getElementById(location.hash.slice(1)); if (t) show(t); }
 })();
@@ -115,7 +139,7 @@
     const k = kindOf(li);
     const c = ghost ? 0 : countOf(li);
     const meta = [yearsOf(li), k !== "disciple" && k !== "root" ? k : ""].filter(Boolean).join(" · ");
-    return `<li class="${li === hit ? "hit" : ""}"><button type="button" data-i="${i}"><span class="line l-${k}"></span><span class="who">${esc(nameOf(li))}${meta ? `<small>${esc(meta)}</small>` : ""}</span>${ghost ? `<span class="more" aria-label="Go to where this teacher is drawn">↗</span>` : c ? `<span class="more">${c} ›</span>` : ""}</button></li>`;
+    return `<li class="${li === hit ? "hit" : ""}"><button type="button" data-i="${i}"><span class="line l-${k}"></span><span class="who">${esc(nameOf(li))}${meta ? `<small>${esc(meta)}</small>` : ""}</span>${ghost ? `<span class="more" aria-hidden="true">↗</span><span class="sr">, drawn under another teacher: go there</span>` : c ? `<span class="more" aria-hidden="true">${c} ›</span><span class="sr">, ${c} below</span>` : ""}</button></li>`;
   };
   let rows = [];
   function render() {
@@ -125,14 +149,14 @@
       ? `<nav class="crumbs"><button type="button" data-up="0">Start</button>${path.slice(0, -1).map((li, i) => `<span class="sep">›</span><button type="button" data-up="${i + 1}">${esc(nameOf(li))}</button>`).join("")}</nav>`
       : "";
     const here = cur
-      ? `<div class="here"><div class="name">${nodeOf(cur).querySelector(".who a")?.outerHTML ?? esc(nameOf(cur))}</div><div class="info">${esc(yearsOf(cur))} ${nodeOf(cur).querySelector(".meta")?.innerHTML ?? ""}</div></div>`
+      ? `<div class="here"><div class="name" tabindex="-1">${nodeOf(cur).querySelector(".who a")?.outerHTML ?? esc(nameOf(cur))}</div><div class="info">${esc(yearsOf(cur))} ${nodeOf(cur).querySelector(".meta")?.innerHTML ?? ""}</div></div>`
       : "";
-    box.innerHTML = `${crumbs}${here}<div class="steps-title">${cur ? (rows.length ? `Students (${rows.length})` : "No students recorded") : "Where it starts"}</div><ul class="steps">${rows.map(row).join("")}</ul>`;
+    box.innerHTML = `${crumbs}${here}<div class="steps-title" tabindex="-1">${cur ? (rows.length ? `Students (${rows.length})` : "No students recorded") : "Where it starts"}</div><ul class="steps">${rows.map(row).join("")}</ul>`;
   }
   const pathTo = (li) => { const p = []; for (let x = li; x; x = x.parentElement.closest("li")) p.unshift(x); return p; };
   box.addEventListener("click", (e) => {
     const up = e.target.closest("[data-up]");
-    if (up) { path = path.slice(0, +up.dataset.up); hit = null; render(); return; }
+    if (up) { path = path.slice(0, +up.dataset.up); hit = null; render(); focusHere(); return; }
     const b = e.target.closest("[data-i]");
     if (!b) return;
     const li = rows[+b.dataset.i];
@@ -142,9 +166,13 @@
       if (t) { hit = t; path = pathTo(t).slice(0, -1); render(); }
     } else if (countOf(li) || li.querySelector(":scope > ul")) { path = [...path, li]; hit = null; render(); }
     else location.href = nodeOf(li).querySelector(".who a").href;
-    box.scrollIntoView({ block: "start", behavior: "smooth" });
+    box.scrollIntoView({ block: "start", behavior: glide() });
+    focusHere();
   });
+  // After a step, keyboard and screen reader users land on the new person, not on a vanished button.
+  const focusHere = () => (box.querySelector(".here .name") ?? box.querySelector(".steps-title"))?.focus({ preventScroll: true });
   const find = document.querySelector(".chart-tools .find");
+  const findStatus = document.querySelector(".chart-tools .find-status");
   const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   find?.addEventListener("input", () => {
     const q = norm(find.value.trim());
@@ -152,6 +180,7 @@
     const n = [...chart.querySelectorAll(".node:not(.ghost)")].find((x) => norm(x.querySelector(".who")?.textContent ?? "").includes(q));
     if (!n) return;
     hit = n.closest("li"); path = pathTo(hit).slice(0, -1); render();
+    if (findStatus && box.offsetParent) findStatus.textContent = `Found ${nameOf(hit)}, shown below`;
   });
   render();
 })();
