@@ -135,6 +135,11 @@ sources:
     published: "Shaolin and Taiji (a Chinese martial arts journal), 1999, no. 10; read as an English machine-translated repost on iMedia (min.news), 2026-12-04"
     foundAt: "https://min.news/en/culture/3b9ae048dc413b91680502a9d47237a8.html"
     changes: "Both pages read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Written in 1999 while Yu Hualong was alive; it does not give his years. The author is a student of Lv Ruifang. The translation is rough: names are read through it and need a check against the Chinese original. Facts only."
+  - id: "xyq-yu-hualong"
+    title: "The Grand Master of Shanghai's House of XinYiLiuHe | Dragon of ShangHai"
+    published: "xinyiquan.ca, a site of the House of XinYiLiuHe (Yu family branches)"
+    foundAt: "https://xinyiquan.ca/XinYiLiuHe/Yu_HuaLong"
+    changes: "Read on 2026-12-06 through a page summary, not the full text. A school's own account of its grand master: attributed, not asserted. Gives no years and no death."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -645,7 +650,7 @@ links:
   - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple}
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple}
-  - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao."}
+  - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong."}
   - {teacher: lu-songgao, student: qian-zhahong, kind: disciple}
   - {teacher: lu-songgao, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
