@@ -134,22 +134,22 @@ sources:
     creators: [Zhang Binghai]
     published: "Shaolin and Taiji (a Chinese martial arts journal), 1999, no. 10; read as an English machine-translated repost on iMedia (min.news), 2026-12-04"
     foundAt: "https://min.news/en/culture/3b9ae048dc413b91680502a9d47237a8.html"
-    changes: "Both pages read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Written in 1999 while Yu Hualong was alive; it does not give his years. The author is a student of Lv Ruifang. Where it differs from xinyiquan.ca (xyq-*), the wiki follows xinyiquan.ca (maintainer's choice, 2026-12-06). The translation is rough: names are read through it and need a check against the Chinese original. Facts only."
+    changes: "Read on 2026-12-06 first as English machine translation supplied by the maintainer, then in full in the site's Chinese version (min.news/zh-hans, two pages) in a browser; names and characters checked against the Chinese. Written in 1999 while Yu Hualong was alive; it does not give his years. The author is a student of Lv Ruifang 吕瑞芳 (1908-1999). Where it differs from xinyiquan.ca (xyq-*), the wiki follows xinyiquan.ca (maintainer's choice, 2026-12-06). Facts only."
   - id: "xyq-yu-hualong"
     title: "The Grand Master of Shanghai's House of XinYiLiuHe | Dragon of ShangHai"
     published: "xinyiquan.ca, a site of the House of XinYiLiuHe (Yu family branches)"
     foundAt: "https://xinyiquan.ca/XinYiLiuHe/Yu_HuaLong"
-    changes: "Read on 2026-12-06 through a page summary, not the full text. A school's own account of its grand master: attributed, not asserted. Gives no years and no death."
+    changes: "Read on 2026-12-06 through a page summary, then in full in a browser the same day. A school's own account of its grand master: attributed, not asserted. Gives no years and no death."
   - id: "xyq-lineage"
     title: "Lu Family XinYiLiuHeQuan: Second Generation Students"
     published: "xinyiquan.ca, the Canadian site of the Yu HuaLong XinYiLiuHeQuan Association; list recorded by Mu LiQing, approved by Lu ShaoJun on 2007-12-09"
     foundAt: "https://xinyiquan.ca/Lineage"
-    changes: "Read on 2026-12-06 through a page summary. Names as printed (capitals evened out), no characters given. The list groups Lu Songgao's students (internal students; family and indoor students; friends who trained with him) and draws no further links."
+    changes: "Read on 2026-12-06 through a page summary, then in full in a browser the same day; every name matches the data. Names as printed (capitals evened out), no characters given. The list groups Lu Songgao's students (internal students; family and indoor students; friends who trained with him) and draws no further links."
   - id: "xyq-lu-songgao"
     title: "Master Lu SongGao"
     published: "xinyiquan.ca, the Canadian site of the Yu HuaLong XinYiLiuHeQuan Association"
     foundAt: "https://xinyiquan.ca/XinYiLiuHe/Master_Lu_SongGao"
-    changes: "Read on 2026-12-06 through a page summary. Gives 1962 for Lu Songgao's death."
+    changes: "Read on 2026-12-06 through a page summary, then in full in a browser the same day. Gives 1962 for Lu Songgao's death."
   - id: "blitz-yang-hai"
     title: "Power Internal: Master Hai Yang offers rich insights into the workings of tai chi, bagua and Xing Yi kung fu (part one)"
     creators: [Jonathan Bluestein]
@@ -651,9 +651,9 @@ people:
   - {id: "liu-rushi"}
   - {id: "gu-jian"}
   - {id: "ma-shengli"}
-  - {id: "xu-guming", note: "In San Francisco [mn-yu-hualong]."}
-  - {id: "xu-ji"}
-  - {id: "tao-guangwen", note: "From Shanghai [mn-yu-hualong]."}
+  - {id: "xu-guming", note: "Called the one who brought Xinyi Liuhe to the United States [mn-yu-hualong]."}
+  - {id: "xu-ji", note: "Head of a martial arts hall in San Francisco [mn-yu-hualong]."}
+  - {id: "tao-guangwen", note: "From Shanghai, called the strongman of Jiangnan [mn-yu-hualong]."}
   - {id: "zhang-dingrong"}
   - {id: "gu-dandong"}
   - {id: "li-zunxian", note: "Possibly Li Zunsi (li-zunsi); kept apart."}
