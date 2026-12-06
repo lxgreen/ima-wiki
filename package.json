@@ -2,7 +2,7 @@
   "name": "ima-wiki",
   "private": true,
   "type": "module",
-  "description": "IMA Wiki: open, sourced data on the lineages, classic texts and curricula of the internal martial arts",
+  "description": "Neijia Wiki: open, sourced data on the lineages, classic texts and curricula of the internal martial arts",
   "scripts": {
     "check": "node scripts/check.mjs",
     "build": "node scripts/check.mjs && node scripts/build.mjs",

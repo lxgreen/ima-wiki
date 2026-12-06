@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping. The IMA Wiki is a reviewed project, not an open wiki: every change is a pull
+Thank you for helping. The Neijia Wiki is a reviewed project, not an open wiki: every change is a pull
 request that the maintainer reads against its sources before it is merged.
 
 ## How to suggest a change

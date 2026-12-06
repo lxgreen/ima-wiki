@@ -1,6 +1,6 @@
-# IMA Wiki
+# Neijia Wiki
 
-Live: https://ima-wiki.alxgreen.workers.dev/
+Live: https://neijia-wiki.org/ (until the domain is attached: https://ima-wiki.alxgreen.workers.dev/)
 
 Open, sourced records of the internal martial arts: who taught whom, what each art teaches, and the
 classic texts behind them. Every claim names its source. Data is CC0, articles are CC BY-SA 4.0.
