@@ -115,7 +115,7 @@
     const k = kindOf(li);
     const c = ghost ? 0 : countOf(li);
     const meta = [yearsOf(li), k !== "disciple" && k !== "root" ? k : ""].filter(Boolean).join(" · ");
-    return `<li class="${li === hit ? "hit" : ""}"><button type="button" data-i="${i}"><span class="line l-${k}"></span><span class="who ${ghost ? "ghost" : ""}">${esc(nameOf(li))}${ghost ? " ↗" : ""}${meta ? `<small>${esc(meta)}</small>` : ""}</span>${ghost ? `<span class="more">drawn elsewhere</span>` : c ? `<span class="more">${c} ›</span>` : ""}</button></li>`;
+    return `<li class="${li === hit ? "hit" : ""}"><button type="button" data-i="${i}"><span class="line l-${k}"></span><span class="who">${esc(nameOf(li))}${meta ? `<small>${esc(meta)}</small>` : ""}</span>${ghost ? `<span class="more" aria-label="Go to where this person is drawn">↗</span>` : c ? `<span class="more">${c} ›</span>` : ""}</button></li>`;
   };
   let rows = [];
   function render() {
