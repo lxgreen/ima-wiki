@@ -185,6 +185,7 @@ sources:
 
 people:
   - {id: "abi-moriya", name: "Abi Moriya"}
+  - {id: "abraham-chu", name: "Abraham Chu", alsoKnownAs: ["Abe Chu"]}
   - {id: "ai-bao", name: "Ai Bao"}
   - {id: "alan-carrol", name: "Alan Carrol"}
   - {id: "alan-pittman", name: "Alan Pittman"}
@@ -192,6 +193,7 @@ people:
   - {id: "alex-co", name: "Alex Co"}
   - {id: "alex-dong", name: "Alex Dong", alsoKnownAs: ["董大德"]}
   - {id: "alex-shpigel", name: "Alex Shpigel"}
+  - {id: "alfonso-sailinas", name: "Alfonso Sailinas"}
   - {id: "alfonzo-ang-hua-kun", name: "Alfonzo Ang Hua Kun", alsoKnownAs: ["洪樺群"]}
   - {id: "alvin-chew", name: "Alvin Chew"}
   - {id: "an-daqing", name: "An Daqing"}
@@ -270,6 +272,7 @@ people:
   - {id: "chan-yiu-chi", name: "Chan Yiu-chi", alsoKnownAs: ["陳耀墀"]}
   - {id: "chan-yiu-min", name: "Chan Yiu-min", alsoKnownAs: ["陳汝棉"]}
   - {id: "chan-yuen-wu", name: "Chan Yuen-wu", alsoKnownAs: ["陳遠護"]}
+  - {id: "chang-peng", name: "Chang Peng"}
   - {id: "chang-tung-sheng", name: "Chang Tung Sheng"}
   - {id: "chang-yiu-chun", name: "Chang Yiu-Chun"}
   - {id: "chao-piaosheng", name: "Chao Piaosheng"}
@@ -477,6 +480,7 @@ people:
   - {id: "du-yuze", name: "Du Yuze"}
   - {id: "duan-xifu", name: "Duan Xifu"}
   - {id: "e-marie-koepsell", name: "E. Marie Koepsell"}
+  - {id: "eddie-urbistondo", name: "Eddie Urbistondo"}
   - {id: "eddie-wu", name: "Eddie Wu Kwong Yu"}
   - {id: "effi-dinar", name: "Effi Dinar"}
   - {id: "eliyahu-ovadia", name: "Eliyahu Ovadia", alsoKnownAs: ["אליהו עובדיה"]}
@@ -1055,7 +1059,7 @@ people:
   - {id: "lu-zhongren", name: "Lu Zhongren", born: 1930, died: 2014, yearsSource: "baguazhang/rsf-lu-zhongren"}
   - {id: "lui-charn", name: "Lui Charn", alsoKnownAs: ["雷粲"]}
   - {id: "luk-ah-choi", name: "Luk Ah-choi", alsoKnownAs: ["陸阿采"]}
-  - {id: "lum-sang", name: "Lum Sang", alsoKnownAs: ["Lin Sheng", "Li Ronghui"]}
+  - {id: "lum-sang", name: "Lum Sang", alsoKnownAs: ["Lin Sheng", "Li Ronghui", "Lam Sang", "Lam Wing Fay"]}
   - {id: "luo-dacheng", name: "Luo Dacheng"}
   - {id: "luo-dexiu", name: "Luo Dexiu"}
   - {id: "luo-guangyu", name: "Luo Guangyu", alsoKnownAs: ["羅光玉"]}
@@ -1142,6 +1146,7 @@ people:
   - {id: "pan-xian", name: "Pan Xian", alsoKnownAs: ["潘賢"]}
   - {id: "pan-yuba", name: "Pan Yuba", alsoKnownAs: ["潘嶼八"]}
   - {id: "pang-tujun", name: "Pang Tujun"}
+  - {id: "paul-dermody", name: "Paul Dermody"}
   - {id: "paul-eng", name: "Paul Eng", born: 1941, died: 2015, yearsSource: "praying-mantis/rsf-paul-eng"}
   - {id: "pei-wujun", name: "Pei Wujun"}
   - {id: "pei-xirong", name: "Pei Xirong"}
@@ -1149,6 +1154,8 @@ people:
   - {id: "peng-tingjun", name: "Peng Tingjun", alsoKnownAs: ["Peng Tingjuan"]}
   - {id: "peng-zhiqi", name: "Peng Zhiqi"}
   - {id: "per-nyfelt", name: "Per Nyfelt"}
+  - {id: "pete-scheers", name: "Pete Scheers"}
+  - {id: "peter-goulbourne", name: "Peter Goulbourne"}
   - {id: "peter-wu", name: "Peter Shizeng Wu", alsoKnownAs: ["Peter Wu", "Wu Shizeng"]}
   - {id: "phil-morris", name: "Phil Morris"}
   - {id: "phillip-romero", name: "Phillip Romero"}
@@ -1292,6 +1299,7 @@ people:
   - {id: "tit-kiu-saam", name: "Tit Kiu Saam", alsoKnownAs: ["鐵橋三", "Leung Kwan (梁坤)"]}
   - {id: "tom-bisio", name: "Tom Bisio"}
   - {id: "tom-morissey", name: "Tom Morissey"}
+  - {id: "tommy-quan", name: "Tommy Quan"}
   - {id: "tong-xudong", name: "Tong Xudong"}
   - {id: "tony-franklin", name: "Tony Franklin"}
   - {id: "troy-schott", name: "Troy Schott"}
@@ -1575,7 +1583,7 @@ people:
   - {id: "you-zhixue", name: "You Zhixue"}
   - {id: "yu-chiok-sam", name: "Yu Chiok Sam", alsoKnownAs: ["尤祝三", "尤凤标 (Weng's reference list)"]}
   - {id: "yu-dayou", name: "Yu Dayou"}
-  - {id: "yu-guanpu", name: "Yu Guanpu", alsoKnownAs: ["Henry Poo Yee"]}
+  - {id: "yu-guanpu", name: "Yu Guanpu", alsoKnownAs: ["Henry Poo Yee"], born: 1939, died: 2018, yearsSource: "praying-mantis/kfil-poo-yee"}
   - {id: "yu-hualong", name: "Yu Hualong", alsoKnownAs: ["于化龍"], born: 1919, died: 2011, yearsSource: "xingyi-xinyi/xyq-lu-songgao", facts: [{text: "Died in 2011, as Jarek Szymanski posted in 2014 (the source of the death year; the birth year is from xyq-lu-songgao).", sources: [xingyi-xinyi/rsf-li-zunsi]}]}
   - {id: "yu-jun", name: "Yu Jun", alsoKnownAs: ["俞军"]}
   - {id: "yu-pengshi", name: "Yu Pengshi"}
