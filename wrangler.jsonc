@@ -1,0 +1,12 @@
+// Cloudflare Workers static assets: the site is plain files from `npm run build` in dist/.
+// Explicit config so production deploys (`wrangler deploy`) and pull-request previews
+// (`wrangler versions upload`) both know what to upload.
+{
+  "name": "ima-wiki",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

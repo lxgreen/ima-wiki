@@ -1,6 +1,6 @@
-# About the IMA Wiki
+# About the Neijia Wiki
 
-The IMA Wiki gathers sourced records of the internal martial arts in one neutral place: the
+The Neijia Wiki gathers sourced records of the internal martial arts in one neutral place: the
 lineages (who taught whom), the curricula (what each art teaches), and the classic texts behind them.
 
 ## Principles

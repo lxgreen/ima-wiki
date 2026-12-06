@@ -86,7 +86,7 @@ function page(path, { title, body, editFile, description }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)} · IMA Wiki</title>
+<title>${esc(title)} · Neijia Wiki</title>
 ${description ? `<meta name="description" content="${esc(description)}">` : ""}
 <script>${THEME_SCRIPT}</script>
 <link rel="stylesheet" href="/assets/style.css">
@@ -96,7 +96,7 @@ ${description ? `<meta name="description" content="${esc(description)}">` : ""}
 ${PRESS}
 <div class="day-art" aria-hidden="true" data-paintings="${paintings.join(",")}" data-moons="${moons.join(",")}"></div>
 <header class="top">
-  <a class="wordmark" href="/">IMA Wiki</a>
+  <a class="wordmark" href="/">Neijia Wiki</a>
   <nav class="nav">
     <a href="/lineages/">Lineages</a>
     <a href="/curricula/">Curricula</a>
@@ -293,7 +293,7 @@ page("", {
   title: "Home",
   description: "Open, sourced data on the lineages, classic texts and curricula of the internal martial arts.",
   body: `
-<h1 class="title home">IMA Wiki</h1>
+<h1 class="title home">Neijia Wiki <span class="hanzi">內家</span></h1>
 <p class="lead">Open, sourced records of the internal martial arts: who taught whom, what each art teaches, and the classic texts behind them. Every claim names its source. Free to reuse.</p>
 <p class="stats">${d.people.length} people · ${links} teacher and student links · ${lineages.length} lineages · ${d.curricula.length} curricula</p>
 <h2>Lineages</h2>${lineageList}
@@ -308,6 +308,12 @@ const search = [
   ...lineages.map((l) => ({ n: l.title, a: "", u: `/lineages/${l.id}/`, k: "lineage" })),
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
 ];
+const SITE = "https://neijia-wiki.org";
+const urls = ["/", "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/",
+  ...lineages.map((l) => `/lineages/${l.id}/`), ...d.people.map((p) => personUrl(p.id)),
+  ...d.curricula.map((c) => `/curricula/${c.doc.id}/`)];
+writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
+writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(join(OUT, "search.json"), JSON.stringify(search));
 writeFileSync(join(OUT, "stats.json"), JSON.stringify({ pages: pageCount, people: d.people.length, links, lineages: lineages.length, curricula: d.curricula.length }, null, 2));
 console.log(`Built ${pageCount} pages into dist/.`);

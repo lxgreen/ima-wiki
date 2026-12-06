@@ -1,6 +1,9 @@
-# IMA Wiki: instructions for agents
+# Neijia Wiki: instructions for agents
 
-You are working on the IMA Wiki: open, sourced records of the internal martial arts. Read this file
+The wiki was first called "IMA Wiki" (Internal Martial Arts); renamed to Neijia Wiki (內家, "the internal
+family") on 2026-12-06. The repository is still `lxgreen/ima-wiki` unless renamed.
+
+You are working on the Neijia Wiki: open, sourced records of the internal martial arts. Read this file
 and CONTRIBUTING.md before any change. The founding brief is the report "IMA Wiki: research and
 recommendations" (2026-12-06); this file is its working summary.
 
@@ -10,7 +13,7 @@ recommendations" (2026-12-06); this file is its working summary.
   teaches). Not an open encyclopedia of everything. Articles exist only where data cannot carry it.
 - **A Git repository of YAML and Markdown, built into a static site.** No server, no database.
   `data/` holds the records, `articles/` the prose, `scripts/` the check and the build, `site/` the
-  look. Hosted on Cloudflare Pages from `main`.
+  look. Hosted on Cloudflare from `main` at https://neijia-wiki.org/ (also https://ima-wiki.alxgreen.workers.dev/) (not ima-wiki.pages.dev, which is someone else's).
 - **Edits come as pull requests the maintainer (Alex, @lxgreen) reviews.** Nobody publishes directly.
 - **Same shape as Gong's lineage data** (people stored once, lineages hold links between ids), so
   records can move between the two without conversion. Gong uses this data exactly as anyone may; it

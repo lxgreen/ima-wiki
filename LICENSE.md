@@ -1,6 +1,6 @@
 # Licence
 
-The IMA Wiki uses two licences, fixed from the first day so that anyone can reuse its work,
+The Neijia Wiki uses two licences, fixed from the first day so that anyone can reuse its work,
 commercially or not.
 
 | What | Licence |
