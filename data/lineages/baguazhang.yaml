@@ -287,6 +287,12 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 27 November 2011, guest post"
     foundAt: "https://cookdingskitchen.blogspot.com/2011/11/comparison-of-cultural-differences-in.html"
     changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. The author on his own teachers."
+  - id: "rsf-liang-qiangya"
+    title: "R.I.P Liang Qiang Ya (forum thread)"
+    creators: [ngokfei]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2013"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=19711"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p328403 (ngokfei: Liang Qiang Ya of Oakland, the last known surviving disciple of Fu Zhensong). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -457,6 +463,7 @@ people:
 
   - {id: "cs-tang"}
   - {id: "bernard-kwan"}
+  - {id: "liang-qiangya"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -630,3 +637,4 @@ links:
   - {teacher: "dong-menglin", student: "dong-haichuan", kind: "uncertain", source: "cdk-bagua-history", note: "Disputed. One of several origin theories the article sets out; Dong Haichuan's own account is another. Also: cdk-dong-haichuan."}
   - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student. Also: iaw-li-zhongxuan-1."}
   - {teacher: "cs-tang", student: "bernard-kwan", kind: "disciple", source: "cdk-cultural-differences", note: "Baguazhang and Yiquan, in Hong Kong; a formal disciple in 2011."}
+  - {teacher: "fu-zhensong", student: "liang-qiangya", kind: "disciple", source: "rsf-liang-qiangya", note: "Called his last known surviving disciple."}

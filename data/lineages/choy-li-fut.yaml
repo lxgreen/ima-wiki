@@ -42,6 +42,12 @@ sources:
     foundAt: "https://cookdingskitchen.blogspot.com/2018/06/kung-fu-pioneer-lau-bun.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
+  - id: "rsf-fred-spencer"
+    title: "The Passing of Fred Spencer (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), February 2013"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=18749"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p314222 (Bob, quoting Plum Publications' Kaimen: died 18 December 2012; studied under Jew Long for ten years). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -78,6 +84,7 @@ people:
   - {id: "jew-long"}
   - {id: "larry-johnson"}
 
+  - {id: "fred-spencer"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar."}
@@ -100,3 +107,4 @@ links:
   - {teacher: "lau-bun", student: "bing-chan", kind: "student", source: "cdk-lau-bun-pioneer", note: "An instructor he trained in San Francisco."}
   - {teacher: "lau-bun", student: "jew-long", kind: "student", source: "cdk-lau-bun-pioneer", note: "Called his actual successor."}
   - {teacher: "jew-long", student: "larry-johnson", kind: "student", source: "cdk-lau-bun-pioneer"}
+  - {teacher: "jew-long", student: "fred-spencer", kind: "student", source: "rsf-fred-spencer", note: "Hung Sing Choy Lai Fut, ten years; he also studied Yang taijiquan."}

@@ -68,6 +68,12 @@ sources:
     foundAt: "https://cookdingskitchen.blogspot.com/2020/01/taiji-mantis-kung-fu.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
+  - id: "rsf-paul-eng"
+    title: "The Passing of Master Paul Eng (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2015"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=22866"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p383991 (Bob, quoting an obituary from Plum Publications' Kaimen: died 8 January 2015; a life timeline). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -140,6 +146,11 @@ people:
   - {id: "ma-lei", note: "Younger son of Ma Hanqing; led the Beijing Tanglang Quan Association; died in Beijing on 19 July 2009, aged 50 [rsf-ma-lei]."}
   - {id: "zhao-zhu", note: "赵珠 [cdk-taiji-mantis]."}
 
+  - {id: "chiu-chuk-kai"}
+  - {id: "paul-eng"}
+  - {id: "chin-king-woon"}
+  - {id: "wong-moon-toy"}
+  - {id: "wong-jack-man"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]."}
@@ -181,3 +192,7 @@ links:
   - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Sapir Tal is called Henry Poo Yee's disciple)."}
   - {teacher: "ma-hanqing", student: "ma-lei", kind: "student", source: "rsf-ma-lei", note: "Family. Father and son; that the son learned from his father is implied by the memorial, not stated."}
   - {teacher: "li-bingxiao", student: "zhao-zhu", kind: "disciple", source: "cdk-taiji-mantis", note: "Called his best disciple."}
+  - {teacher: "chiu-chuk-kai", student: "paul-eng", kind: "disciple", source: "rsf-paul-eng", note: "In Saigon during the Vietnam war; Eng later co-founded the Tai Mantis Kung Fu Association."}
+  - {teacher: "chin-king-woon", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Choy Lee Fut and Fut styles, Hong Kong, 1947."}
+  - {teacher: "wong-moon-toy", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Fu Jow Pai, New York; Eng became its chief instructor after Wong's death in 1959."}
+  - {teacher: "wong-jack-man", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "San Jose, from 1965."}
