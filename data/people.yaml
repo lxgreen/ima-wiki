@@ -459,7 +459,7 @@ people:
   - {id: "fu-jianqiu", name: "Fu Jianqiu"}
   - {id: "fu-qinglong", name: "Fu Qinglong", alsoKnownAs: ["傅青龍"]}
   - {id: "fu-sheng-yuan", name: "Fu Sheng Yuan"}
-  - {id: "fu-shoubo", name: "Fu Shoubo"}
+  - {id: "fu-shoubo", name: "Fu Shoubo", alsoKnownAs: ["傅寿伯"]}
   - {id: "fu-shuyun", name: "Fu Shuyun"}
   - id: fu-zhensong
     name: "Fu Zhensong"
@@ -576,6 +576,7 @@ people:
   - {id: "hou-changqing", name: "Hou Changqing"}
   - {id: "hou-lijie", name: "Hou Lijie", alsoKnownAs: ["侯立杰"]}
   - {id: "hu-bo", name: "Hu Bo", alsoKnownAs: ["胡博"]}
+  - {id: "hu-jingling", name: "Hu Jingling", alsoKnownAs: ["胡金岭"]}
   - {id: "hu-xiuqun", name: "Hu Xiuqun"}
   - {id: "hu-yaozhen", name: "Hu Yaozhen", born: 1879, died: 1973, yearsSource: "xingyi-xinyi/cfi-feng-zhiqiang"}
   - {id: "hu-yibing", name: "Hu Yibing"}
@@ -760,7 +761,7 @@ people:
   - {id: "li-bintang", name: "Li Bintang"}
   - {id: "li-caiting", name: "Li Caiting"}
   - {id: "li-chenwu", name: "Li Chenwu"}
-  - {id: "li-cunyi", name: "Li Cunyi"}
+  - {id: "li-cunyi", name: "Li Cunyi", alsoKnownAs: ["李存义"]}
   - {id: "li-dengshan", name: "Li Dengshan"}
   - {id: "li-etang", name: "Li Etang"}
   - {id: "li-family", name: "Li Family", kind: "institution"}
@@ -891,6 +892,7 @@ people:
   - {id: "liu-yushun", name: "Liu Yushun"}
   - {id: "liu-zhangyi", name: "Liu Zhangyi", alsoKnownAs: ["劉長益"]}
   - {id: "liu-zhenlan", name: "Liu Zhenlan", alsoKnownAs: ["刘贞兰"]}
+  - {id: "liu-zhihe", name: "Liu Zhihe", alsoKnownAs: ["刘志和"]}
   - {id: "lo-man-kam", name: "Lo Man-kam"}
   - {id: "lok-yiu", name: "Lok Yiu", alsoKnownAs: ["駱耀"]}
   - {id: "lu-haigen", name: "Lü Haigen", alsoKnownAs: [Lu Haigen, Lü Haigeng], born: 1812, died: 1904, yearsSource: "xingyi-xinyi/cfi-guo-weihan"}
@@ -922,6 +924,7 @@ people:
   - {id: "ma-dayi", name: "Ma Dayi"}
   - {id: "ma-erniu", name: "Ma Erniu"}
   - {id: "ma-gui", name: "Ma Gui", alsoKnownAs: ["馬貴"]}
+  - {id: "ma-hong", name: "Ma Hong"}
   - {id: "ma-jinbiao", name: "Ma Jinbiao", alsoKnownAs: ["马金镖"]}
   - {id: "ma-ling", name: "Ma Ling"}
   - {id: "ma-mengle", name: "Ma Mengle", alsoKnownAs: ["Ma Mengluo"]}
@@ -1291,7 +1294,7 @@ people:
       - {text: "Chinese teacher of internal-style tai chi, credited as the founder of Yang-style tai chi.", sources: [wp-yang-luchan]}
       - {text: "Came from a poor farming and working-class family in Yongnian County, Hebei.", sources: [wp-yang-luchan]}
       - {text: "Studied under Chen Changxing, a 14th-generation member of the Chen family.", sources: [wp-yang-luchan]}
-  - {id: "yang-qinglin", name: "Yang Qinglin"}
+  - {id: "yang-qinglin", name: "Yang Qinglin", alsoKnownAs: ["杨青林"]}
   - {id: "yang-runsheng", name: "Yang Runsheng", born: 1924, died: 1996, yearsSource: "xingyi-xinyi/cfi-guo-weihan"}
   - {id: "yang-shaohou", name: "Yang Shaohou", alsoKnownAs: ["楊少侯"]}
   - {id: "yang-shen", name: "Yang Shen", alsoKnownAs: ["杨沈"]}
@@ -1375,7 +1378,7 @@ people:
   - {id: "zhang-lijian", name: "Zhang Lijian", alsoKnownAs: ["张利剑"]}
   - {id: "zhang-sanfeng", name: "Zhang Sanfeng", alsoKnownAs: ["张三丰"]}
   - {id: "zhang-shijie", name: "Zhang Shijie", alsoKnownAs: ["张世杰"]}
-  - {id: "zhang-songlin", name: "Zhang Songlin"}
+  - {id: "zhang-songlin", name: "Zhang Songlin", alsoKnownAs: ["张松林"]}
   - {id: "zhang-wanying", name: "Zhang Wanying"}
   - {id: "zhang-wencheng", name: "Zhang Wencheng"}
   - {id: "zhang-xiangwu", name: "Zhang Xiangwu"}
@@ -1386,7 +1389,7 @@ people:
   - {id: "zhang-yun", name: "Zhang Yun"}
   - {id: "zhang-yunzhang", name: "Zhang Yunzhang", alsoKnownAs: ["张云章"]}
   - {id: "zhang-zenghui", name: "Zhang Zenghui", alsoKnownAs: ["张增辉"]}
-  - {id: "zhang-zhankui", name: "Zhang Zhankui", alsoKnownAs: ["张占魁", "Zhang Zhaodong"]}
+  - {id: "zhang-zhankui", name: "Zhang Zhankui", alsoKnownAs: ["张占魁", "Zhang Zhaodong", "张兆东"]}
   - {id: "zhang-zhaoyuan", name: "Zhang Zhaoyuan"}
   - {id: "zhang-zhengbai", name: "Zhang Zhengbai", alsoKnownAs: ["张正柏"]}
   - {id: "zhang-zhicheng", name: "Zhang Zhicheng"}

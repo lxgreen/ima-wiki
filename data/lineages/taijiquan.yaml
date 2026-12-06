@@ -162,6 +162,12 @@ sources:
     published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
     foundAt: "https://www.taoist-lifestyle.com/angela-verkade"
     changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "blitz-yang-hai"
+    title: "Power Internal: Master Hai Yang offers rich insights into the workings of tai chi, bagua and Xing Yi kung fu (part one)"
+    creators: [Jonathan Bluestein]
+    published: "Blitz Martial Arts Magazine (Australia), December 2014, p. 40; an interview taken from Jonathan Bluestein's book Research of Martial Arts"
+    foundAt: "https://www.fitmultimedia.com.au/text-articles/blitz-28-12-40-power-internal"
+    changes: "Read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Hai Yang speaks of his own teachers; the Ma Hong and Chen Zhaokui link is stated in the interviewer's question. Facts only; living people get no years or private details."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -296,6 +302,8 @@ people:
   - {id: "dan-vercammen", note: "Studied at Fudan University in 1985–1986 [tl-shen-hongxun]."}
   - {id: "an-woestenborghs", born: 1955, died: 2019, note: "Began Yang style in Belgium about 1980 in the Zheng Manqing tradition, teacher not named [tl-woestenborghs]."}
   - {id: "angela-verkade"}
+  - {id: "ma-hong", note: "A student of Chen Zhaokui; taught the Chen form with attention to structure [blitz-yang-hai]."}
+  - {id: "yang-hai", note: "Living. Also learned Xingyi and Bagua (see those lineages)."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -391,7 +399,7 @@ links:
   - {teacher: "chen-fake", student: "lei-muni", kind: "student", source: "cfi-feng-zhiqiang"}
   - {teacher: "chen-fake", student: "tian-xiuchen", kind: "student", source: "cfi-feng-zhiqiang"}
   - {teacher: "chen-fake", student: "feng-zhiqiang", kind: "student", source: "cfi-feng-zhiqiang", note: "Chen corrected Feng's routine from 1950 to 1957."}
-  - {teacher: "chen-fake", student: "hong-junsheng", kind: "student", source: "cfi-feng-zhiqiang"}
+  - {teacher: "chen-fake", student: "hong-junsheng", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: blitz-yang-hai (learned directly from Chen Fake)."}
   - {teacher: "chen-fake", student: "li-jingwu", kind: "student", source: "cfi-feng-zhiqiang"}
   - {teacher: "chen-fake", student: "shen-jiazhen", kind: "student", source: "cfi-feng-zhiqiang"}
   - {teacher: "chen-fake", student: "gu-liuxin", kind: "student", source: "cfi-feng-zhiqiang"}
@@ -422,3 +430,5 @@ links:
   - {teacher: "fu-qinglong", student: "an-woestenborghs", kind: "student", source: "tl-woestenborghs", note: "Also: tl-tradition."}
   - {teacher: "shen-hongxun", student: "an-woestenborghs", kind: "student", source: "tl-woestenborghs", note: "Taijiquan and Taiji Wuxigong. Also: tl-tradition."}
   - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade", note: "Dong and Yue style taijiquan, from 2020."}
+  - {teacher: "chen-zhaokui", student: "ma-hong", kind: "student", source: "blitz-yang-hai", note: "Stated in the interviewer's question."}
+  - {teacher: "ma-hong", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Chen style; detailed instruction on postures and movements."}

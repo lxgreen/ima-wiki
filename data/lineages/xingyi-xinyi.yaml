@@ -150,6 +150,12 @@ sources:
     published: "xinyiquan.ca, the Canadian site of the Yu HuaLong XinYiLiuHeQuan Association"
     foundAt: "https://xinyiquan.ca/XinYiLiuHe/Master_Lu_SongGao"
     changes: "Read on 2026-12-06 through a page summary. Gives 1962 for Lu Songgao's death."
+  - id: "blitz-yang-hai"
+    title: "Power Internal: Master Hai Yang offers rich insights into the workings of tai chi, bagua and Xing Yi kung fu (part one)"
+    creators: [Jonathan Bluestein]
+    published: "Blitz Martial Arts Magazine (Australia), December 2014, p. 40; an interview taken from Jonathan Bluestein's book Research of Martial Arts"
+    foundAt: "https://www.fitmultimedia.com.au/text-articles/blitz-28-12-40-power-internal"
+    changes: "Read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Hai Yang speaks of his own teachers; the Ma Hong and Chen Zhaokui link is stated in the interviewer's question. Facts only; living people get no years or private details."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -623,6 +629,9 @@ people:
   - {id: "hou-changqing"}
   - {id: "lu-shaojun", note: "Lu Songgao's son; approved the list in 2007 [xyq-lineage]."}
   - {id: "hao-zhanru"}
+  - {id: "hu-jingling", note: "A student of one of Li Cunyi's students, not named [blitz-yang-hai]."}
+  - {id: "liu-zhihe", note: "Taught the Xue Dian branch [blitz-yang-hai]."}
+  - {id: "fu-shoubo", note: "A student of Li Cunyi [blitz-yang-hai]."}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -807,8 +816,8 @@ links:
   - {teacher: li-guicheng, student: song-zhiyong, kind: disciple}
   - {teacher: geng-xiaguang, student: chen-xiangyi, kind: disciple}
   - {teacher: deng-yunfeng, student: wu-zizhen, kind: disciple}
-  - {teacher: xue-dian, student: zhang-songlin, kind: disciple}
-  - {teacher: zhang-songlin, student: yang-hai, kind: informal}
+  - {teacher: xue-dian, student: zhang-songlin, kind: disciple, note: "Also: blitz-yang-hai (Xue Dian taught him Xiang Xing Shu himself)."}
+  - {teacher: zhang-songlin, student: yang-hai, kind: informal, note: "Also: blitz-yang-hai: a friend of his grandfather, who taught him most of what he knows of the Xue Dian style."}
   - {teacher: li-bintang, student: zhang-junfeng, kind: informal}
   - {teacher: fu-jianqiu, student: pei-xirong, kind: disciple}
   - {teacher: liu-dianchen, student: dong-ziying, kind: disciple}
@@ -905,7 +914,7 @@ links:
   - {teacher: sha-guozheng, student: sha-junjie, kind: disciple}
   - {teacher: zhang-zhankui, student: jiang-rongqiao, kind: disciple}
   - {teacher: zhang-zhankui, student: han-muxia, kind: disciple}
-  - {teacher: zhang-zhankui, student: yang-qinglin, kind: disciple}
+  - {teacher: zhang-zhankui, student: yang-qinglin, kind: disciple, note: "Also: blitz-yang-hai, as Zhang Zhaodong."}
   - {teacher: zhang-zhankui, student: zhao-daoxin, kind: disciple}
   - {teacher: zhang-zhankui, student: zhang-entong, kind: disciple}
   - {teacher: zhang-zhankui, student: wei-meiru, kind: disciple}
@@ -918,7 +927,7 @@ links:
   - {teacher: wang-peisheng, student: lu-shengli, kind: disciple}
   - {teacher: zhang-yun, student: strider-clark, kind: disciple, confidence: medium, note: The line to Strider Clark leaves a frame drawn around Zhang Yun and Lu Shengli together.}
   - {teacher: lu-shengli, student: strider-clark, kind: disciple, confidence: medium}
-  - {teacher: yang-qinglin, student: yang-hai, kind: disciple}
+  - {teacher: yang-qinglin, student: yang-hai, kind: disciple, note: "Also: blitz-yang-hai (his grandfather and first teacher, from about the age of seven)."}
   - {teacher: yang-hai, student: robert-coons, kind: disciple}
   - {teacher: wang-shujin, student: robert-smith, kind: disciple}
   - {teacher: wang-shujin, student: wang-fulai, kind: disciple}
@@ -1152,3 +1161,8 @@ links:
   - {teacher: "lu-songgao", student: "lu-shaojun", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students; his son."}
   - {teacher: "lu-songgao", student: "xu-wenzhong", kind: "exchange", source: "xyq-lineage", note: "Listed as a friend who trained with him."}
   - {teacher: "lu-songgao", student: "hao-zhanru", kind: "exchange", source: "xyq-lineage", note: "Listed as a friend who trained with him."}
+  - {teacher: "li-cunyi", student: "yang-qinglin", kind: "student", source: "blitz-yang-hai", note: "Hai Yang says Li Cunyi was counted as his grandfather's teacher but taught him little; Yang Qinglin learned from a friend of Li and worked for Li's escort company."}
+  - {teacher: "li-cunyi", student: "fu-shoubo", kind: "student", source: "blitz-yang-hai"}
+  - {teacher: "hu-jingling", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "About a year and a half, summers at Hu's home; sent by his grandfather to learn Xingyi fa jin. Also Bagua."}
+  - {teacher: "fu-shoubo", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "A little Xingyi, mostly Bagua; taught him the Quan Pu in depth."}
+  - {teacher: "liu-zhihe", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Xue Dian branch."}

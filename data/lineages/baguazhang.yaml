@@ -161,6 +161,12 @@ sources:
     published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
     foundAt: "https://www.taoist-lifestyle.com/angela-verkade"
     changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "blitz-yang-hai"
+    title: "Power Internal: Master Hai Yang offers rich insights into the workings of tai chi, bagua and Xing Yi kung fu (part one)"
+    creators: [Jonathan Bluestein]
+    published: "Blitz Martial Arts Magazine (Australia), December 2014, p. 40; an interview taken from Jonathan Bluestein's book Research of Martial Arts"
+    foundAt: "https://www.fitmultimedia.com.au/text-articles/blitz-28-12-40-power-internal"
+    changes: "Read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Hai Yang speaks of his own teachers; the Ma Hong and Chen Zhaokui link is stated in the interviewer's question. Facts only; living people get no years or private details."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -231,7 +237,7 @@ people:
   - {id: "shang-yunxiang"}
   - {id: "huang-bonian"}
   - {id: "li-ziming", note: "Moved Dong's tomb in 1981 and added 9 names to the stele [S4]; 1993 book on Dong, source of the Taiping assassin story [S8]. Born 1902 (a caption gives 1900), died 23 January 1993; founded a Baguazhang research institute [tl-li-ziming]."}
-  - {id: "fu-shoubo", note: "Student of Cheng Tinghua per [BJ] only; not in the research file."}
+  - {id: "fu-shoubo", note: "Student of Cheng Tinghua per [BJ]; [blitz-yang-hai] calls him a student of Li Cunyi (see the Xingyi lineage)."}
   - {id: "yang-hai", note: "Living; Shifu Yang Hai, written Hai Yang by [BJ] and his channel (confirmed by Alex 2026-11-23). His Xingyi line is in the Xingyi chart (grandfather Yang Qinglin)."}
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
   - {id: "ju-qingyuan"}
@@ -289,6 +295,7 @@ people:
   - {id: "dan-vercammen", note: "Wrote a PhD thesis that used research Li Ziming encouraged [tl-li-ziming]."}
   - {id: "an-woestenborghs"}
   - {id: "angela-verkade"}
+  - {id: "hu-jingling", note: "A student of one of Li Cunyi's students, not named [blitz-yang-hai]."}
 
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
@@ -342,7 +349,7 @@ links:
   - {teacher: "li-cunyi", student: "huang-bonian", kind: "student", source: "s21"}
   - {teacher: "liang-zhenpu", student: "li-ziming", kind: "student", source: "s7", note: "Also: S28. Also: cfi-ma-chuanxu (from 1921). Also: tl-li-ziming (early 1920s), tl-liang-zhenpu, tl-tradition."}
   - {teacher: "cheng-tinghua", student: "fu-shoubo", kind: "student", source: "bj"}
-  - {teacher: "fu-shoubo", student: "yang-hai", kind: "student", source: "bj"}
+  - {teacher: "fu-shoubo", student: "yang-hai", kind: "student", source: "bj", note: "Also: blitz-yang-hai (mostly Bagua)."}
   - {teacher: "yang-hai", student: "jonathan-bluestein", kind: "student", source: "bj"}
   - {teacher: "shang-yunxiang", student: "li-ziming", kind: "student", source: "cfi-ma-chuanxu", note: "Named in Li Ziming's biography as another teacher."}
   - {teacher: "zhang-zhankui", student: "li-ziming", kind: "student", source: "cfi-ma-chuanxu", note: "Named in Li Ziming's biography as another teacher."}
@@ -415,3 +422,4 @@ links:
   - {teacher: "li-ziming", student: "an-woestenborghs", kind: "informal", source: "tl-woestenborghs", note: "Seminars and meetings; the tradition page calls it an encounter, not formal training [tl-tradition]."}
   - {teacher: "fu-qinglong", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Cheng style. Also: tl-fu-qinglong."}
   - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade"}
+  - {teacher: "hu-jingling", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Bagua, alongside Xingyi."}
