@@ -220,6 +220,12 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 13 February 2010; quotes the Smiling Tiger site"
     foundAt: "https://cookdingskitchen.blogspot.com/2010/02/dong-hai-chuan-founder-of-ba-gua-zhang.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "won-li-zhongxuan-1"
+    title: "The World of Martial Arts That Has Passed, part 1 (in Hebrew)"
+    creators: [Nitzan Oren]
+    published: "Way of the Needle (way-of-needle.blogspot.com), Nitzan Oren's Hebrew blog, 29 October 2016; his translation of excerpts of Li Zhongxuan's memoir, with his notes on Li Cunyi and Li Zhongxuan"
+    foundAt: "https://way-of-needle.blogspot.com/2016/10/blog-post_29.html"
+    changes: "Read in full on 2026-12-06 in a browser (Hebrew). Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -494,3 +500,4 @@ links:
   - {teacher: "gong-baotian", student: "wang-zhuangfei", kind: "student", source: "cdk-authentic-xingyi"}
   - {teacher: "wang-zhuangfei", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi"}
   - {teacher: "dong-menglin", student: "dong-haichuan", kind: "uncertain", source: "cdk-bagua-history", note: "Disputed. One of several origin theories the article sets out; Dong Haichuan's own account is another. Also: cdk-dong-haichuan."}
+  - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student."}

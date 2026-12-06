@@ -222,6 +222,24 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 1 October 2014, guest post"
     foundAt: "https://cookdingskitchen.blogspot.com/2014/10/the-brilliance-of-chinese-longsword.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "won-li-zhongxuan-1"
+    title: "The World of Martial Arts That Has Passed, part 1 (in Hebrew)"
+    creators: [Nitzan Oren]
+    published: "Way of the Needle (way-of-needle.blogspot.com), Nitzan Oren's Hebrew blog, 29 October 2016; his translation of excerpts of Li Zhongxuan's memoir, with his notes on Li Cunyi and Li Zhongxuan"
+    foundAt: "https://way-of-needle.blogspot.com/2016/10/blog-post_29.html"
+    changes: "Read in full on 2026-12-06 in a browser (Hebrew). Facts only; the text stays on the site."
+  - id: "won-li-zhongxuan-2"
+    title: "The World of Martial Arts That Has Passed, part 2 (in Hebrew)"
+    creators: [Nitzan Oren]
+    published: "Way of the Needle (way-of-needle.blogspot.com), Nitzan Oren's Hebrew blog, 29 April 2017; his translation of excerpts of Li Zhongxuan's memoir"
+    foundAt: "https://way-of-needle.blogspot.com/2017/04/blog-post.html"
+    changes: "Read in full on 2026-12-06 in a browser (Hebrew). Facts only; the text stays on the site."
+  - id: "won-retrospective"
+    title: "Retrospective (in Hebrew)"
+    creators: [Nitzan Oren]
+    published: "Way of the Needle (way-of-needle.blogspot.com), Nitzan Oren's Hebrew blog, 13 January 2019; the author's own account of meeting Li Guoliang with his teacher Zhou"
+    foundAt: "https://way-of-needle.blogspot.com/2019/01/blog-post.html"
+    changes: "Read in full on 2026-12-06 in a browser (Hebrew). Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -854,7 +872,7 @@ links:
   - {teacher: wang-jiwu, student: wang-lianyi, kind: disciple}
   - {teacher: zhang-baoyang, student: du-fu-kun, kind: disciple}
   - {teacher: liu-qilan, student: wang-fuyuan, kind: disciple, note: "Also: cfi-feng-zhiqiang."}
-  - {teacher: liu-qilan, student: li-cunyi, kind: disciple}
+  - {teacher: liu-qilan, student: li-cunyi, kind: disciple, note: "Also: won-li-zhongxuan-1."}
   - {teacher: liu-qilan, student: liu-wenhua, kind: disciple}
   - {teacher: liu-qilan, student: geng-jishan, kind: disciple}
   - {teacher: liu-qilan, student: zhang-zhankui, kind: disciple}
@@ -1055,11 +1073,11 @@ links:
   - {teacher: song-shirong, student: song-tielin, kind: disciple}
   - {teacher: li-xuzhou, student: lu-zhongren, kind: disciple}
   - {teacher: li-xuzhou, student: zhang-guiliang, kind: disciple}
-  - {teacher: lu-zhongren, student: li-guoliang, kind: informal, note: "Marked \"(taught as a friend)\"."}
-  - {teacher: li-guoliang, student: zhou-jingxuan, kind: disciple, note: "Also: cdk-master-zhou (much of his Xing Yi Quan)."}
+  - {teacher: lu-zhongren, student: li-guoliang, kind: informal, note: "Marked \"(taught as a friend)\". won-retrospective, by a student of this line, calls Li Guoliang the first personal disciple of Lu Zhongren, the developer of structure theory, only 12 years his junior."}
+  - {teacher: li-guoliang, student: zhou-jingxuan, kind: disciple, note: "Also: cdk-master-zhou (much of his Xing Yi Quan). Also: won-retrospective (took Zhou as a personal disciple and taught him xingyiquan and structure theory)."}
   - {teacher: zhang-guiliang, student: wu-bingwen, kind: disciple}
   - {teacher: wu-bingwen, student: nitzan-oren, kind: disciple, note: "Also: cdk-lost-art (Song style Xing Yi Quan)."}
-  - {teacher: zhou-jingxuan, student: nitzan-oren, kind: disciple, note: "Also: cdk-master-zhou (by his side daily for seven years), cdk-lost-art (his top disciple)."}
+  - {teacher: zhou-jingxuan, student: nitzan-oren, kind: disciple, note: "Also: cdk-master-zhou (by his side daily for seven years), cdk-lost-art (his top disciple). Also: won-retrospective (the author calls him \"my teacher Zhou\")."}
   - {teacher: nitzan-oren, student: jonathan-bluestein, kind: disciple, note: "Also: cdk-master-zhou."}
   - {teacher: jonathan-bluestein, student: yaniv-cohen, kind: disciple}
   - {teacher: jonathan-bluestein, student: noam-klement, kind: disciple}
@@ -1264,12 +1282,12 @@ links:
   - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "cdk-lost-art", note: "Zhou was his grand-teacher, but he learned most of his Pigua and some of his Xingyi from him directly. Also: cdk-master-zhou (studied under him on two occasions)."}
   - {teacher: "zheng-huaixian", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Training in various arts, the author thinks most likely xingyi."}
   - {teacher: "chow-chang-hoon", student: "bp-chan", kind: "uncertain", source: "cdk-bp-chan", note: "Disputed. Chan may have learned xingyi from him; the author could not confirm it."}
-  - {teacher: "li-cunyi", student: "tang-weilu", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe."}
-  - {teacher: "li-cunyi", student: "guo-zizhang", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe."}
-  - {teacher: "tang-weilu", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan"}
-  - {teacher: "shang-yunxiang", student: "li-zhongxuan", kind: "disciple", source: "cdk-li-zhongxuan", note: "Accepted him as a disciple."}
-  - {teacher: "xue-dian", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan"}
-  - {teacher: "tang-weilu", student: "ding-zhitao", kind: "student", source: "cdk-li-zhongxuan"}
+  - {teacher: "li-cunyi", student: "tang-weilu", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe. Also: won-li-zhongxuan-2."}
+  - {teacher: "li-cunyi", student: "guo-zizhang", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe. Also: won-li-zhongxuan-2."}
+  - {teacher: "tang-weilu", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1."}
+  - {teacher: "shang-yunxiang", student: "li-zhongxuan", kind: "disciple", source: "cdk-li-zhongxuan", note: "Accepted him as a disciple. Also: won-li-zhongxuan-1."}
+  - {teacher: "xue-dian", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1."}
+  - {teacher: "tang-weilu", student: "ding-zhitao", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1."}
   - {teacher: "zhang-junfeng", student: "hong-yimian", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with her siblings."}
   - {teacher: "zhang-junfeng", student: "hong-yiwen", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with his siblings."}
   - {teacher: "chu-guiting", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi", note: "Taiji, xingyi and weapons."}

@@ -802,7 +802,7 @@ people:
   - {id: "li-bintang", name: "Li Bintang"}
   - {id: "li-caiting", name: "Li Caiting"}
   - {id: "li-chenwu", name: "Li Chenwu"}
-  - {id: "li-cunyi", name: "Li Cunyi", alsoKnownAs: ["李存义"]}
+  - {id: "li-cunyi", name: "Li Cunyi", alsoKnownAs: ["李存义"], born: 1847, died: 1922, yearsSource: "xingyi-xinyi/won-li-zhongxuan-1"}
   - {id: "li-dengshan", name: "Li Dengshan"}
   - {id: "li-etang", name: "Li Etang"}
   - {id: "li-family", name: "Li Family", kind: "institution"}
@@ -866,7 +866,7 @@ people:
   - {id: "li-zheng", name: "Li Zheng"}
   - {id: "li-zhengbeng", name: "Li Zhengbeng"}
   - {id: "li-zhenqing", name: "Li Zhenqing"}
-  - {id: "li-zhongxuan", name: "Li Zhongxuan"}
+  - {id: "li-zhongxuan", name: "Li Zhongxuan", born: 1915, died: 2004, yearsSource: "xingyi-xinyi/won-li-zhongxuan-1"}
   - {id: "li-zhunshi", name: "Li Zhunshi"}
   - {id: "li-ziming", name: "Li Ziming", alsoKnownAs: ["Li Zhiming", "李子鳴", "李子鸣"], born: 1904, died: 1993, yearsSource: "baguazhang/cfi-ma-chuanxu"}
   - {id: "li-ziqin", name: "Li Ziqin"}
