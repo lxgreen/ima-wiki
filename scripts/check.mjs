@@ -63,20 +63,28 @@ for (const { file, slug, doc } of d.curricula) {
     const lin = d.lineages.find((l) => l.doc.id === t.lineage)?.doc;
     if (t.line && lin && !(lin.lines ?? []).some((x) => x.id === t.line)) err(file, `taughtIn: unknown line ${t.line}`);
   }
+  // Practices once each; sections and groups once each too (one set of names for both, as Gong reads them).
   const seen = new Set();
+  const groups = new Set();
+  const once = (set, name) => {
+    const n = String(name).toLowerCase();
+    if (set.has(n)) err(file, `"${name}" is written twice`);
+    set.add(n);
+  };
   const walk = (items) => {
     for (const it of items ?? []) {
       const { name, items: sub } = splitItem(it);
       if (!name) err(file, `an item without a name: ${JSON.stringify(it)}`);
-      if (sub) walk(sub);
-      else {
-        const n = String(name).toLowerCase();
-        if (seen.has(n)) err(file, `"${name}" is written twice`);
-        seen.add(n);
-      }
+      if (sub) {
+        once(groups, name);
+        walk(sub);
+      } else once(seen, name);
     }
   };
-  for (const s of doc.sections ?? []) walk(s.items);
+  for (const s of doc.sections ?? []) {
+    once(groups, s.name);
+    walk(s.items);
+  }
 }
 
 for (const { file, doc } of d.books) {
