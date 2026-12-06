@@ -372,6 +372,121 @@ sources:
     foundAt: "http://internalarts.weebly.com/14881493149114931514.html"
     changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Nitzan Oren on his own training and teachers, and on Jonathan Bluestein's, as the head of the school they belong to."
 
+  - id: "cdk-wu-saber"
+    title: "Wu Style Taijiquan Training"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 25 November 2008"
+    foundAt: "https://cookdingskitchen.blogspot.com/2008/11/wu-style-taijiquan-training.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site."
+  - id: "cdk-deep"
+    title: "Deep"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 21 June 2011; quotes a post from the Classical Tai Chi blog"
+    foundAt: "https://cookdingskitchen.blogspot.com/2011/06/deep.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. The quoted post corrects itself: Young Wabu died on 18 April 2005, aged 101, in Rochester, NY."
+  - id: "cdk-cultural-differences"
+    title: "A Comparison of the Cultural Differences in Japanese and Chinese Martial Arts"
+    creators: [Bernard Kwan]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 27 November 2011, guest post"
+    foundAt: "https://cookdingskitchen.blogspot.com/2011/11/comparison-of-cultural-differences-in.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. The author on his own teachers."
+  - id: "cdk-kauz"
+    title: "Reaction Without Thought"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 15 March 2019; excerpt of an interview posted by the Pacific College of Oriental Medicine"
+    foundAt: "https://cookdingskitchen.blogspot.com/2019/03/reaction-without-thought.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site."
+  - id: "cdk-zhengzi"
+    title: "Internal Strength Training"
+    creators: [Nigel Sutton]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 12 March 2019; excerpt of a guest post on Ellis Amdur's Kogen Budo blog"
+    foundAt: "https://cookdingskitchen.blogspot.com/2019/03/internal-strength-training.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. The author on his own entry as a disciple and on the Malaysian Zhengzi line's account of its neigong."
+  - id: "cdk-geddes"
+    title: "Gerta Geddes and the Dawn of Taijiquan in the UK"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 26 April 2019; excerpt of an interview with Gerda Geddes at TaijiForum"
+    foundAt: "https://cookdingskitchen.blogspot.com/2019/04/gerta-geddes-and-dawn-of-taijiquan-in-uk.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. The interview introduction gives her death on 4 March 2006, aged 89."
+  - id: "cdk-taiji-wrestling"
+    title: "Taijiquan and Wrestling"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 10 April 2021"
+    foundAt: "https://cookdingskitchen.blogspot.com/2021/04/taijiquan-and-wrestling.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site."
+  - id: "cdk-boundless-road"
+    title: "The Boundless Road Is Narrow and Far: Memories of Zhang Yefei, Disciple of Zhang San Feng Taijiquan"
+    creators: [Feng Wu]
+    withHelpOf: [Chen Bi (translator)]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 28 March 2006, reposting the translated article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2006/03/boundless-road-is-narrow-and-far.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. A friend's memoir of Zhang Yefei."
+  - id: "cdk-internal-dynamics"
+    title: "Learning the Internal Dynamics of Tai Chi"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 6 May 2009; quotes E. Marie Koepsell's article in Tai Chi Magazine, August 1998"
+    foundAt: "https://cookdingskitchen.blogspot.com/2009/05/learning-internal-dynamics-of-tai-chi.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site."
+  - id: "rsf-fu-shengyuan"
+    title: "Grand Master Fu Shengyuan passed away (forum thread)"
+    creators: [Rhen]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), 31 March 2017"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=25858"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p439228 (Rhen: Fu Shengyuan, son of Fu Zhongwen, died that week aged 86). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-ma-jiangbao"
+    title: "Ma Jiangbao passed away (forum thread)"
+    creators: [Martin2]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), October 2016"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=25350"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p429200 (Martin2: he died the day before), p430098 (Martin2 quoting the obituary by his brother Ma Hailong, headed 1941-2016). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-yan-chengde"
+    title: "RIP Yan Cheng De (forum thread)"
+    creators: [LaoDan, nicklinjm]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2019"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=27977"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p480323 (LaoDan: died that week aged 85; born 1935; a senior student of Zhu Guiting), p480330 (nicklinjm: a standard bearer of Chu Guiting's teaching in Shanghai). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-gao-zhuangfei"
+    title: "Master Gao Zhaung Fei (forum thread)"
+    creators: [windwalker]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), April 2023"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=30179"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p518670 (windwalker quoting a WeChat group: 8 April 1932 - 19 April 2023; a disciple of Wang Peisheng, whom Yang Yuting taught for many years). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-kao-tao"
+    title: "YMAA Taiji Grandmaster Kao Tao (高濤) 1932 - 2024 (forum thread)"
+    creators: [YMAA Cape Cod]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), 2024"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=30651"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p526741 (YMAA Cape Cod: Kao Tao died in January 2024; Yang Jwing-Ming's first taijiquan teacher, at 16 in Taiwan; Kao was a student of Yue Huanzhi). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum. Title gives 1932-2024."
+  - id: "rsf-ck-chu"
+    title: "R.I.P. C.K. Chu (forum thread)"
+    creators: [Steve James, dragonprawn]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), 12 October 2013"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=20320"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p338174 (Steve James: he died the day before), p338255 (dragonprawn: Chu was his teacher), and a post quoting Chu's biography: in New York he studied with William C.C. Chen. Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-jin-leiming"
+    title: "What Da Cheng Quan lineage is this guy from? (forum thread)"
+    creators: [dacheng]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2011"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=12278"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p213030 (dacheng quoting a Chinese biography with an English rendering: Jin Leiming, a disciple of Wang Xuanjie from 1993, second-generation heir of the Jin family taijiquan of his father Jin Guanglin, learned Hunyuan taijiquan from Feng Zhiqiang in 1992). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-peter-wu"
+    title: "Master Peter Wu, anyone know him? (forum thread)"
+    creators: [enricos, Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=10931"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p188923, p188930 (a student of Hong Junsheng, the most famous of his teachers). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-chen-weiming-students"
+    title: "Students of Chen Wei Ming (forum thread)"
+    creators: [doug, Ba-men]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), April 2013"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=19155"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p320318 (doug: Leung King Yu was Chen Weiming's senior disciple). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-paul-eng"
+    title: "The Passing of Master Paul Eng (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2015"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=22866"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p383991 (Bob, quoting an obituary from Plum Publications' Kaimen: died 8 January 2015; a life timeline). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -580,6 +695,37 @@ people:
   - {id: "nitzan-oren", note: "Living; name and links only. Also practised Li Ruidong's line of taijiquan [iaw-about]."}
   - {id: "eliyahu-ovadia", note: "Living; name and links only."}
 
+  - {id: "wu-tai-sin"}
+  - {id: "kevin-steele"}
+  - {id: "zhu-tiancai"}
+  - {id: "kk-chan"}
+  - {id: "bernard-kwan"}
+  - {id: "chen-hanbing"}
+  - {id: "herman-kauz"}
+  - {id: "huang-sheng-shyan"}
+  - {id: "lee-bei-lei"}
+  - {id: "nigel-sutton"}
+  - {id: "zuo-laifeng"}
+  - {id: "zhang-qingling"}
+  - {id: "choy-hok-peng"}
+  - {id: "gerda-geddes"}
+  - {id: "choy-kam-man"}
+  - {id: "zhao-zhenjiang"}
+  - {id: "zhang-yefei"}
+  - {id: "wan-laisheng"}
+  - {id: "e-marie-koepsell"}
+  - {id: "yan-chengde"}
+  - {id: "yang-yuting"}
+  - {id: "wang-peisheng"}
+  - {id: "gao-zhuangfei"}
+  - {id: "yang-jwing-ming"}
+  - {id: "ck-chu"}
+  - {id: "jin-guanglin"}
+  - {id: "jin-leiming"}
+  - {id: "peter-wu"}
+  - {id: "leung-king-yu"}
+  - {id: "leung-hung"}
+  - {id: "paul-eng"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -788,3 +934,26 @@ links:
   - {teacher: "chen-yanxi", student: "fu-zhensong", kind: "student", source: "cdk-fu-biography", note: "Chen style, at Mape. Also: cdk-fu-progression."}
   - {teacher: "yang-chengfu", student: "chu-guiting", kind: "disciple", source: "cdk-authentic-xingyi", note: "Called one of his top disciples."}
   - {teacher: "eliyahu-ovadia", student: "nitzan-oren", kind: "student", source: "iaw-about", note: "Taijiquan alongside Goju-ryu karate; the style of taiji is not named."}
+  - {teacher: "wu-tai-sin", student: "kevin-steele", kind: "disciple", source: "cdk-wu-saber", note: "Wu Tai Sin called the 4th-generation head of the Wu family."}
+  - {teacher: "zhu-tiancai", student: "kk-chan", kind: "disciple", source: "cdk-cultural-differences", note: "Chen style."}
+  - {teacher: "kk-chan", student: "bernard-kwan", kind: "student", source: "cdk-cultural-differences", note: "Chen style."}
+  - {teacher: "chen-hanbing", student: "bernard-kwan", kind: "student", source: "cdk-cultural-differences", note: "Yang style, in Taiwan; Chen Han Bing called a wushu instructor."}
+  - {teacher: "zheng-manqing", student: "herman-kauz", kind: "student", source: "cdk-kauz", note: "A senior student from the New York days."}
+  - {teacher: "zheng-manqing", student: "huang-sheng-shyan", kind: "student", source: "cdk-taiji-wrestling"}
+  - {teacher: "lee-bei-lei", student: "nigel-sutton", kind: "disciple", source: "cdk-zhengzi", note: "Entering-the-door ceremony in Johor Bahru, Malaysia. Lee Bei Lei died aged 86 while the piece was being written."}
+  - {teacher: "zuo-laifeng", student: "zhang-qingling", kind: "other-art", source: "cdk-zhengzi", note: "A Daoist line of internal arts, called the Zuo method in Zhengzi taijiquan; the source also calls Zhang Qingling a Yang family disciple and traces the Malaysian Zhengzi neigong to him."}
+  - {teacher: "choy-hok-peng", student: "gerda-geddes", kind: "student", source: "cdk-geddes", note: "Long Yang form, in Shanghai."}
+  - {teacher: "choy-kam-man", student: "gerda-geddes", kind: "student", source: "cdk-geddes", note: "Choy Hok Peng's son, who went on teaching her after his father died."}
+  - {teacher: "zhao-zhenjiang", student: "zhang-yefei", kind: "student", source: "cdk-boundless-road", note: "Zhang San Feng Taijiquan, a Zhao family art; Zhao allowed him and his wife to teach it."}
+  - {teacher: "wan-laisheng", student: "zhang-yefei", kind: "other-art", source: "cdk-boundless-road", note: "Ziranmen; he took vows as Wan's disciple, then had to return home."}
+  - {teacher: "stephen-hwa", student: "e-marie-koepsell", kind: "student", source: "cdk-internal-dynamics", note: "Classical Tai Chi (Wu style)."}
+  - {teacher: "chu-guiting", student: "yan-chengde", kind: "student", source: "rsf-yan-chengde", note: "A senior student; Yang style."}
+  - {teacher: "yang-yuting", student: "wang-peisheng", kind: "student", source: "rsf-gao-zhuangfei", note: "Taught him for many years."}
+  - {teacher: "wang-peisheng", student: "gao-zhuangfei", kind: "disciple", source: "rsf-gao-zhuangfei"}
+  - {teacher: "kao-tao", student: "yang-jwing-ming", kind: "student", source: "rsf-kao-tao", note: "His first taijiquan teacher, at 16 in Taiwan."}
+  - {teacher: "william-cc-chen", student: "ck-chu", kind: "student", source: "rsf-ck-chu", note: "In New York."}
+  - {teacher: "jin-guanglin", student: "jin-leiming", kind: "student", source: "rsf-jin-leiming", note: "His father; Jin family taijiquan, from age five."}
+  - {teacher: "feng-zhiqiang", student: "jin-leiming", kind: "student", source: "rsf-jin-leiming", note: "Hunyuan taijiquan, 1992."}
+  - {teacher: "hong-junsheng", student: "peter-wu", kind: "student", source: "rsf-peter-wu"}
+  - {teacher: "chen-weiming", student: "leung-king-yu", kind: "disciple", source: "rsf-chen-weiming-students", note: "His senior disciple, by a forum member whose teacher is Leung's son."}
+  - {teacher: "leung-hung", student: "paul-eng", kind: "student", source: "rsf-paul-eng", note: "Yang style, in New York."}

@@ -358,6 +358,47 @@ sources:
     foundAt: "http://internalarts.weebly.com/3/post/2009/06/39.html"
     changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Blog post of 16 June 2009, a translation; the page does not name the original. Its Hebrew spelling would also read Li Shuzhou; taken here as the chart's Li Xuzhou, who has the same teacher and students."
 
+  - id: "cdk-yiquan-ebook"
+    title: "Free Yiquan eBook"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 13 February 2008"
+    foundAt: "https://cookdingskitchen.blogspot.com/2008/02/free-yiquan-ebook.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site."
+  - id: "cdk-martial-acupuncturist"
+    title: "A Martial Acupuncturist's Perspective"
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 23 June 2014, guest post"
+    foundAt: "https://cookdingskitchen.blogspot.com/2014/06/a-martial-acupuncturists-perspective.html"
+    changes: "Read in full in a browser on 2026-12-06 (link-following scan). Facts only; the text stays on the site. The author on people he met in his teacher's house."
+  - id: "rsf-wang-yufang"
+    title: "Wang Yufang passed away (forum thread)"
+    creators: [dacheng, kwanb]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2012"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=15993"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p270706 (dacheng: she died on 14 March 2012), p270859 (kwanb: an obituary headed 1921-2012; Guo Yuan, son of Guo Yunshen, taught her xingyi from age seven; her father Wang Xiangzhai taught her Yiquan; she learned shuaijiao and western boxing from Bu Enfu). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-yu-yongnian"
+    title: "RIP Yu Yongnian (forum thread)"
+    creators: [GrahamB]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), October 2013"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=20419"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p339666 (GrahamB quoting a friend: Yu Yongnian died on Monday 7 October 2013; a senior student of Wang Xiangzhai). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-gong-zhongxiang"
+    title: "RIP Master Gong ZhongXiang (forum thread)"
+    creators: [Franklin]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), 20 June 2014"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=21831"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p365563 (Franklin: news that day that his teacher had died; his taiji and xingyi from Chu Guiting). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-jin-leiming"
+    title: "What Da Cheng Quan lineage is this guy from? (forum thread)"
+    creators: [dacheng]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2011"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=12278"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p213030 (dacheng quoting a Chinese biography with an English rendering: Jin Leiming, a disciple of Wang Xuanjie from 1993, second-generation heir of the Jin family taijiquan of his father Jin Guanglin, learned Hunyuan taijiquan from Feng Zhiqiang in 1992). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-lloyd-day"
+    title: "RIP Sifu Lloyd Day (forum thread)"
+    creators: [greytowhite]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), 2022"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=29807"
+    changes: "Read on 2026-12-06 in full through the maintainer's browser (link-following scan). Posts used: p513430 (greytowhite: Lloyd Day had died; Hebei xingyi and Jiang baguazhang, learned from Kenny Gong and Tom Morissey). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -871,6 +912,14 @@ people:
   - {id: "yang-yuebo", note: "Name romanised from the Hebrew of iaw-li-xuzhou (יאנג יואה בו); not checked against Chinese. Dead by 2009 [iaw-li-xuzhou]."}
   - {id: "zhang-kefa", note: "Name romanised from the Hebrew of iaw-li-xuzhou (ג'אנג קי פה); not checked against Chinese. Living in 2009 [iaw-li-xuzhou]; name and links only."}
 
+  - {id: "jp-lau"}
+  - {id: "yang-shaogen"}
+  - {id: "guo-yuan"}
+  - {id: "wang-yufang"}
+  - {id: "jin-leiming"}
+  - {id: "kenny-gong"}
+  - {id: "lloyd-day"}
+  - {id: "tom-morissey"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1454,3 +1503,11 @@ links:
   - {teacher: "li-xuzhou", student: "zhang-changtai", kind: "student", source: "iaw-li-xuzhou"}
   - {teacher: "li-xuzhou", student: "yang-yuebo", kind: "student", source: "iaw-li-xuzhou"}
   - {teacher: "li-xuzhou", student: "zhang-kefa", kind: "student", source: "iaw-li-xuzhou"}
+  - {teacher: "yao-chengrong", student: "jp-lau", kind: "student", source: "cdk-yiquan-ebook", note: "Author of a free Yiquan eBook (J.P. Lau's YiQuan Research)."}
+  - {teacher: "wang-xiangzhai", student: "yang-shaogen", kind: "student", source: "cdk-martial-acupuncturist", note: "\"The late Yang Shaogen, a student of Wang Xiangzhai\"."}
+  - {teacher: "guo-yuan", student: "wang-yufang", kind: "student", source: "rsf-wang-yufang", note: "Xingyi five fists, from age seven; Guo Yuan called a son of Guo Yunshen."}
+  - {teacher: "wang-xiangzhai", student: "wang-yufang", kind: "student", source: "rsf-wang-yufang", note: "Her father: Yiquan standing, footwork and theory."}
+  - {teacher: "bu-enfu", student: "wang-yufang", kind: "other-art", source: "rsf-wang-yufang", note: "Shuaijiao and western boxing."}
+  - {teacher: "wang-xuanjie", student: "jin-leiming", kind: "disciple", source: "rsf-jin-leiming", note: "Dachengquan, formal bai shi in 1993."}
+  - {teacher: "kenny-gong", student: "lloyd-day", kind: "student", source: "rsf-lloyd-day", note: "Hebei xingyi and Jiang baguazhang; also from Gong's senior students."}
+  - {teacher: "tom-morissey", student: "lloyd-day", kind: "student", source: "rsf-lloyd-day"}

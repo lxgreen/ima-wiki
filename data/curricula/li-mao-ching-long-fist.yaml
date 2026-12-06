@@ -1,0 +1,39 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: li-mao-ching-long-fist
+name: Li Mao-Ching's long fist teaching
+alsoKnownAs: [Li Mao-ching's curriculum]
+family: Northern arts
+summary: The forms Li Mao-Ching taught, as a former student remembered them in 2024. A remembered list, not a syllabus the school published.
+taughtIn:
+  - {lineage: chaquan-huaquan-jingwu, person: li-mao-ching}
+sources:
+  - {title: "In Memoriam: Grandmaster Li Mao-Ching (1927 – 2024) (forum thread, post p532726)", by: "johnwang on the rum soaked fist forum", year: 2024, url: "https://rumsoakedfist.org/viewtopic.php?t=30921"}
+sections:
+  - name: Open hand forms
+    note: "The student's own spellings and notes on where some forms come from."
+    items:
+      - Tan Tui
+      - {name: Lien Bu Chuan, note: Shaolin dragon form}
+      - {name: Gong Li Chuan, note: from the Gong Li system}
+      - Mai Fu, first road
+      - Mai Fu, second road
+      - {name: Xi Zi Tan, note: a left-handed form}
+      - Pao Chuan, third road
+      - {name: Si Lou Ben Da, note: from praying mantis}
+      - {name: Shao Hu Yen, note: from praying mantis}
+      - Za Chuan, fourth road
+      - Emperor long fist
+      - Yang Taiji long form
+  - name: Weapon forms
+    items:
+      - Kung Wu staff
+      - 7 stars knife
+      - Bagua knife
+      - San Cai sword
+      - Kung Wu sword
+      - Yang's family spear
+  - name: Weapon against weapon
+    items:
+      - Single knife against spear
+      - Guan Dao against spear
