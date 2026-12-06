@@ -1,0 +1,26 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yin-yang-bapanzhang
+name: Yin Yang Bapanzhang
+alsoKnownAs: [Yin Yang Ba Pan Zhang, Eight Basins Palm]
+family: Internal arts
+summary: The art of Li Zhenqing's line (Liu Baozhen, Xiao Haibo, Ren Zhicheng), named after its theory of the eight "basins" of the body. Eight Big Postures with their small postures, then training methods and two weapons.
+taughtIn:
+  - {lineage: baguazhang, line: bapanzhang}
+sources:
+  - {title: "Brief introduction to Yin Yang Bapanzhang", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/bagua/bapanzhangintro.html"}
+  - {title: "Practice Methods of Yin Yang Bapanzhang (excerpts from Ren Zhicheng's book)", by: "Ren Zhicheng, presented by Jarek Szymanski (China From Inside)", url: "http://chinafrominside.com/ma/bagua/bapanzhangbook.html"}
+sections:
+  - name: Standing and principles
+    items: [Wuji, Youji, Three Drills Returning to One (San Jiao Gui Yi), Three Basins (San Pan), Nine Palaces Become One (Jiu Gong Gui Yi), Horse Riding Stance (Jia Ma Shi)]
+  - name: Hand methods
+    items: [Yin Chu Yang Ru (Yin Exits, Yang Enters), Tuo Zhang (Supporting Palm), Li Zhang (Standing Palm), Luo Shou (Falling Hand)]
+  - name: Footwork
+    items: [Yin Yang Bai Kou, Xiao Cai Bu (Little Steps)]
+  - name: Eight Big Postures (Ba Da Shi)
+    note: "Each has its own small posture (Xiao Shi)."
+    items: [Horse Riding Posture (Jia Ma Shi), Overturning Eagle Posture (Ying Fan Shi), Piercing Palm Posture (Chuan Zhang Shi), Walking Posture (Zi Xing Shi), Earth Basin Posture (Di Pan Shi), Moving Like a Dragon Posture (Long Xing Shi), Jumping Monkey Posture (Hou Zong Shi), Passing Through Forest Posture (Chuan Lin Shi)]
+  - name: Training methods
+    items: [Pulling Power, Penetrating Posts, Hitting Bags]
+  - name: Weapons
+    items: [Bapan Dao (Eight Coils Broadsword), Shuang Tou She Qiang (Double Headed Snake Spear)]

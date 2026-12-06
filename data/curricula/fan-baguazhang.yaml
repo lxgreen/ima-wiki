@@ -1,0 +1,26 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: fan-baguazhang
+name: Fan Family Baguazhang
+alsoKnownAs: [Fan style Baguazhang, Inner Circle Baguazhang, Wu Ji Baguazhang]
+family: Internal arts
+summary: The Baguazhang of Fan Zhiyong's family line (Fan Fenglan, Wen Dasheng), as Jarek Szymanski described it. Standing and the Eight Big Palms Method, footwork patterns, fist routines and many weapons.
+taughtIn:
+  - {lineage: baguazhang, line: fan}
+sources:
+  - {title: "Origins and characteristics of Fan Family Baguazhang", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/bagua/fanbagua.html"}
+sections:
+  - name: Foundations
+    items: [Zhuang Gong (Standing Pole Method), Wu Ji Zhuang (Wu Ji Standing Pole), Dan Cao Zhang (Single Technique Palm)]
+  - name: Eight Big Palms Method (Ba Da Zhang Fa)
+    items: [Ta Zhang (Collapsing Palm), Zhuang Zhang (Knocking Palm), Pi Zhang (Chopping Palm), Chuan Zhang (Piercing Palm), Zhuan Zhang (Rotating Palm), Huang Zhang (Swaying Palm), Rao Shen Zhang (Body Coiling Palm), Lian Huan Zhang (Linked Palm)]
+  - name: Footwork
+    items: [San Jiao Bu (Triangle Step), Da Si Mian (Striking Four Sides), Cai Ba Fang (Stepping in Eight Directions), Chuan Jiu Gong (Piercing Nine Palaces)]
+  - name: Fist routines
+    items: [Ben Zi Quan, Wu Xing Baguaquan (Five Elements Eight Trigram Fist), Ba Fa Lianhuan Zhang (Eight Methods Linked Palms)]
+  - name: Weapons
+    items: [Xuan Huan Dao (Revolving Broadsword), Chuan Yun Jian (Cloud Piercing Sword), Bagua Dao (Bagua Broadsword), Zhong Zi Qiang, Duan Hun Qiang (Soul Breaking Spear), Chun Qiu Dao (Spring and Autumn Halberd), Zhuang Yuan Bi (First Scholar's Pen), Bagua Chui (Bagua Hammer), Ba Fa Xiaozigun (Eight Methods Flail), Lian Huan Shuang Dao (Linked Double Broadswords), Wu Ji Shuang Jian (Wu Ji Double Sword)]
+  - name: Practice methods (Gong Fa)
+    items: [Jin Gang Da Li Fa (Vajra Great Strength Method), Kao Zi (Shoulder Striking), Chuan Shou (Piercing Hands)]
+  - name: Supplementary exercises
+    items: [Dou Daqiang (Long Spear Shaking), Ning Bangzi (Cudgel Twisting), Da Shadai (Sandbag Striking)]
