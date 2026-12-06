@@ -104,7 +104,7 @@ ${PRESS}
     <a href="/lineages/">Lineages</a>
     <a href="/curricula/">Curricula</a>
     <a href="/books/">Texts</a>
-    <a href="/people/">People</a>
+    <a href="/people/">Teachers</a>
     <a href="/about/">About</a>
   </nav>
   <div class="search"><input type="search" placeholder="Search names" aria-label="Search names" autocomplete="off"><ul class="results" hidden></ul></div>
@@ -192,7 +192,7 @@ function lineagePage({ doc: l, file }) {
     .join("");
   const body = `
 <h1 class="title">${esc(l.title)}</h1>
-<p class="lead">${(l.people ?? []).length} people and ${(l.links ?? []).length} links, each link with the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p>
+<p class="lead">${(l.people ?? []).length} teachers and ${(l.links ?? []).length} links, each link with the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
 ${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
 <h2>Who taught whom</h2>
@@ -373,7 +373,7 @@ const curriculaList = famOrder
   .filter((f) => families.has(f))
   .map((f) => `<h2>${esc(f)}</h2><ul class="cols">${families.get(f).sort((a, b) => a.name.localeCompare(b.name)).map((c) => `<li><a href="/curricula/${c.id}/">${esc(c.name)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</li>`).join("")}</ul>`)
   .join("");
-const lineageList = `<ul class="cols">${[...lineages].sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} people</span></li>`).join("")}</ul>`;
+const lineageList = `<ul class="cols">${[...lineages].sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} teachers</span></li>`).join("")}</ul>`;
 
 page("lineages", { title: "Lineages", body: `<h1 class="title">Lineages</h1><p class="lead">Who taught whom, art by art. Every link names its source.</p>${lineageList}` });
 page("curricula", { title: "Curricula", body: `<h1 class="title">Curricula</h1><p class="lead">Outlines of what each art teaches: names of practices in groups, from named sources, without amounts.</p>${curriculaList}` });
@@ -384,8 +384,8 @@ for (const p of [...d.people].sort((a, b) => a.name.localeCompare(b.name))) {
   byLetter.set(k, [...(byLetter.get(k) ?? []), p]);
 }
 page("people", {
-  title: "People",
-  body: `<h1 class="title">People</h1><p class="lead">Everyone in the lineages, each stored once. ${d.people.length} people.</p>${[...byLetter].map(([k, ps]) => `<h2>${esc(k)}</h2><ul class="cols">${ps.map((p) => `<li>${personLink(p.id)}</li>`).join("")}</ul>`).join("")}`,
+  title: "Teachers",
+  body: `<h1 class="title">Teachers</h1><p class="lead">Everyone in the lineages, each stored once. ${d.people.length} teachers.</p>${[...byLetter].map(([k, ps]) => `<h2>${esc(k)}</h2><ul class="cols">${ps.map((p) => `<li>${personLink(p.id)}</li>`).join("")}</ul>`).join("")}`,
 });
 
 articlePage("about", "articles/about.md", "articles/about.md");
@@ -399,7 +399,7 @@ page("", {
   body: `
 <h1 class="title home">Neijia Wiki <span class="hanzi">內家</span></h1>
 <p class="lead">Open, sourced records of the internal martial arts: who taught whom, what each art teaches, and the classic texts behind them. Every claim names its source. Free to reuse.</p>
-<p class="stats">${d.people.length} people · ${links} teacher and student links · ${lineages.length} lineages · ${d.curricula.length} curricula</p>
+<p class="stats">${d.people.length} teachers · ${links} teacher and student links · ${lineages.length} lineages · ${d.curricula.length} curricula</p>
 <h2>Lineages</h2>${lineageList}
 <h2>Curricula</h2><p><a href="/curricula/">All ${d.curricula.length} curricula</a>, grouped by family.</p>
 <h2>Classic texts</h2>${bookList}`,
@@ -408,7 +408,7 @@ page("", {
 writeFileSync(join(OUT, "404.html"), readFileSync(join(OUT, "index.html"), "utf8").replace(/<main>[\s\S]*<\/main>/, '<main><h1 class="title">Not found</h1><p><a href="/">Back to the start</a></p></main>'));
 
 const search = [
-  ...d.people.map((p) => ({ n: p.name, a: (p.alsoKnownAs ?? []).join(" "), u: personUrl(p.id), k: "person" })),
+  ...d.people.map((p) => ({ n: p.name, a: (p.alsoKnownAs ?? []).join(" "), u: personUrl(p.id), k: "teacher" })),
   ...lineages.map((l) => ({ n: l.title, a: "", u: `/lineages/${l.id}/`, k: "lineage" })),
   ...books.map(({ doc: b }) => ({ n: b.title, a: [b.hanzi, b.author.name, b.year].filter(Boolean).join(" "), u: `/books/${b.id}/`, k: "text" })),
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
