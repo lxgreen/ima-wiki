@@ -5,3 +5,7 @@
 
 /assets/*
   Cache-Control: public, max-age=604800
+
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
