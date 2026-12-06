@@ -196,7 +196,9 @@ people:
   - {id: "angela-verkade", name: "Angela Verkade", alsoKnownAs: ["Angela J.H. Verkade", "傅安吉", "Fu Danrong", "傅丹融"]}
   - {id: "ao-qinghua", name: "Ao Qinghua"}
   - {id: "avior-cohen", name: "Avior Cohen"}
+  - {id: "bai-hengyang", name: "Bai Hengyang"}
   - {id: "bai-xiyuan", name: "Bai Xiyuan"}
+  - {id: "bai-yunfei", name: "Bai Yunfei"}
   - {id: "bai-zijing", name: "Bai Zijing"}
   - {id: "bak-mei-monk", name: "Bak Mei", alsoKnownAs: ["白眉", "Pak Mei", "White Eyebrow"]}
   - {id: "bao-ding", name: "Bao Ding", alsoKnownAs: ["Bao Xianting"], born: 1865, died: 1942, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
@@ -285,9 +287,11 @@ people:
   - {id: "chen-gengyun", name: "Chen Gengyun"}
   - {id: "chen-gongzhao", name: "Chen Gongzhao"}
   - {id: "chen-honglie", name: "Chen Honglie"}
+  - {id: "chen-hongmei", name: "Chen Hongmei"}
   - {id: "chen-jide", name: "Chen Jide"}
   - {id: "chen-jie", name: "Chen Jie"}
   - {id: "chen-jingbo", name: "Chen Jingbo", alsoKnownAs: ["陈敬伯"]}
+  - {id: "chen-jingyi", name: "Chen Jingyi"}
   - {id: "chen-jinpo", name: "Chen Jinpo"}
   - {id: "chen-jishen", name: "Chen Jishen"}
   - {id: "chen-kedi", name: "Chen Kedi"}
@@ -314,6 +318,7 @@ people:
       - {text: "Commanded the Wen County garrison and returned to his family settlement when the Qing dynasty began.", sources: [wp-chen-wangting]}
       - {text: "Credited with inventing the first push hands exercises.", sources: [wp-chen-wangting]}
   - {id: "chen-weiming", name: "Chen Weiming"}
+  - {id: "chen-weizhi", name: "Chen Weizhi"}
   - {id: "chen-xiangxian", name: "Chen Xiangxian"}
   - {id: "chen-xiangyi", name: "Chen Xiangyi"}
   - {id: "chen-xiaowang", name: "Chen Xiaowang"}
@@ -328,6 +333,7 @@ people:
   - {id: "chen-zhaokui", name: "Chen Zhaokui", alsoKnownAs: ["陈照奎"]}
   - {id: "chen-zhaopi", name: "Chen Zhaopi", alsoKnownAs: ["陈照丕"]}
   - {id: "chen-zhengru", name: "Chen Zhengru"}
+  - {id: "chen-zhiyi", name: "Chen Zhiyi"}
   - {id: "chen-zhonghua", name: "Chen Zhonghua"}
   - {id: "chen-zhongquan", name: "Chen Zhongquan"}
   - {id: "chen-zhongshen", name: "Chen Zhongshen", born: 1809, died: 1891, yearsSource: "taijiquan/cfi-small-frame"}
@@ -405,6 +411,7 @@ people:
   - {id: "deng-fuxin", name: "Deng Fuxin"}
   - {id: "deng-yunfeng", name: "Deng Yunfeng"}
   - {id: "di-guoyong", name: "Di Guoyong"}
+  - {id: "ding-changfu", name: "Ding Changfu"}
   - {id: "ding-ning", name: "Ding Ning", alsoKnownAs: ["丁宁"]}
   - {id: "ding-si", name: "Ding Si"}
   - {id: "ding-yushan", name: "Ding Yushan"}
@@ -429,6 +436,7 @@ people:
   - {id: "fa-cheng", name: "Fa Cheng"}
   - {id: "fan-fenglan", name: "Fan Fenglan", born: 1884, died: 1967, yearsSource: "baguazhang/cfi-fan-bagua"}
   - {id: "fan-jiayuan", name: "Fan Jiayuan", born: 1909, died: 1997, yearsSource: "xingyi-xinyi/cfi-guo-weihan"}
+  - {id: "fan-jingzhang", name: "Fan Jingzhang"}
   - {id: "fan-xudong", name: "Fan Xudong"}
   - {id: "fan-yongqing", name: "Fan Yongqing"}
   - {id: "fan-zhengming", name: "Fan Zhengming"}
@@ -541,6 +549,7 @@ people:
       - {text: "Passed the art to his son and grandson, which is why the style is sometimes called Wu (Hao)-style.", sources: [wp-hao-weizhen]}
       - {text: "One of his best-known students was Sun Lutang.", sources: [wp-hao-weizhen]}
   - {id: "hao-yueru", name: "Hao Yueru", alsoKnownAs: ["郝月如"]}
+  - {id: "hao-zhanru", name: "Hao Zhanru"}
   - {id: "hao-zhaoru", name: "Hao Zhaoru"}
   - {id: "harold-bellamy", name: "Harold Bellamy"}
   - {id: "hawkins-cheung", name: "Hawkins Cheung"}
@@ -564,6 +573,7 @@ people:
   - {id: "ho-lai", name: "Ho Lai", alsoKnownAs: ["何禮"]}
   - {id: "hong-junsheng", name: "Hong Junsheng"}
   - {id: "hong-yixiang", name: "Hong Yixiang"}
+  - {id: "hou-changqing", name: "Hou Changqing"}
   - {id: "hou-lijie", name: "Hou Lijie", alsoKnownAs: ["侯立杰"]}
   - {id: "hu-bo", name: "Hu Bo", alsoKnownAs: ["胡博"]}
   - {id: "hu-xiuqun", name: "Hu Xiuqun"}
@@ -640,7 +650,9 @@ people:
       - {text: "Developed his own Bagua system, known as Jiang Style Baguazhang.", sources: [wp-jiang-rongqiao]}
       - {text: "From 1926 taught kung fu in Nanjing, where he helped create forms combining Bagua, Xingyi and tai chi.", sources: [wp-jiang-rongqiao]}
   - {id: "jiang-xinshan", name: "Jiang Xinshan"}
+  - {id: "jiao-huanrong", name: "Jiao Huanrong"}
   - {id: "jie-kon-sieuw", name: "Jie Kon Sieuw", alsoKnownAs: ["余官秀"]}
+  - {id: "jie-xingbang", name: "Jie Xingbang"}
   - {id: "jin-shikui", name: "Jin Shikui"}
   - {id: "jin-yunting", name: "Jin Yunting"}
   - {id: "jing-dewai", name: "Jing Dewai"}
@@ -809,9 +821,11 @@ people:
   - {id: "li-zheng", name: "Li Zheng"}
   - {id: "li-zhengbeng", name: "Li Zhengbeng"}
   - {id: "li-zhenqing", name: "Li Zhenqing"}
+  - {id: "li-zhunshi", name: "Li Zhunshi"}
   - {id: "li-ziming", name: "Li Ziming", alsoKnownAs: ["Li Zhiming", "李子鳴", "李子鸣"], born: 1904, died: 1993, yearsSource: "baguazhang/cfi-ma-chuanxu"}
   - {id: "li-ziyan", name: "Li Ziyan"}
   - {id: "li-zunsi", name: "Li Zunsi"}
+  - {id: "li-zunxian", name: "Li Zunxian"}
   - {id: "liang-jingchuan", name: "Liang Jingchuan"}
   - {id: "liang-kequan", name: "Liang Kequan"}
   - {id: "liang-shuang", name: "Liang Shuang", alsoKnownAs: ["梁爽"]}
@@ -833,8 +847,11 @@ people:
   - {id: "lin-shichun", name: "Lin Shichun"}
   - {id: "lin-shixian", name: "Lin Shixian", alsoKnownAs: ["林世咸", "林世威 (zh.wikipedia)"]}
   - {id: "lin-shui-gang", name: "Lin Shui Gang", alsoKnownAs: ["林水港", "Liem Tjoei Kang"]}
+  - {id: "ling-hanqing", name: "Ling Hanqing"}
+  - {id: "ling-hanxing", name: "Ling Hanxing"}
   - {id: "ling-wan-kai", name: "Ling Wan-kai"}
   - {id: "liu-baozhen", name: "Liu Baozhen", alsoKnownAs: ["劉寶珍"], born: 1870, died: 1944, yearsSource: "baguazhang/cfi-bapanzhang"}
+  - {id: "liu-beiqing", name: "Liu Beiqing"}
   - {id: "liu-chengyou", name: "Liu Chengyou", alsoKnownAs: ["劉成有"]}
   - {id: "liu-dekuan", name: "Liu Dekuan", alsoKnownAs: ["劉德寬"]}
   - {id: "liu-dekuan-eagle-claw", name: "Liu Dekuan"}
@@ -877,10 +894,12 @@ people:
   - {id: "lo-man-kam", name: "Lo Man-kam"}
   - {id: "lok-yiu", name: "Lok Yiu", alsoKnownAs: ["駱耀"]}
   - {id: "lu-haigen", name: "Lü Haigen", alsoKnownAs: [Lu Haigen, Lü Haigeng], born: 1812, died: 1904, yearsSource: "xingyi-xinyi/cfi-guo-weihan"}
+  - {id: "lu-hanguang", name: "Lu Hanguang"}
   - {id: "lu-hui", name: "Lü Hui", alsoKnownAs: [Lu Hui, Lü Shuangniu]}
   - {id: "lu-jinliang", name: "Lu Jinliang"}
   - {id: "lu-qingkui", name: "Lu Qingkui"}
   - {id: "lu-ruifa", name: "Lu Ruifa"}
+  - {id: "lu-shaojun", name: "Lu Shaojun"}
   - {id: "lu-shengli", name: "Lu Shengli"}
   - {id: "lu-songgao", name: "Lu Songgao", alsoKnownAs: ["Lu Song'gao", "盧嵩高"], born: 1875, died: 1961, yearsSource: "xingyi-xinyi/tl-lu-songgao"}
   - {id: "lu-wanding", name: "Lu Wanding", alsoKnownAs: ["盧萬定", "Lo Ban Teng"]}
@@ -894,6 +913,8 @@ people:
   - {id: "luo-dexiu", name: "Luo Dexiu"}
   - {id: "luo-guangyu", name: "Luo Guangyu", alsoKnownAs: ["羅光玉"]}
   - {id: "luo-jinhua", name: "Luo Jinhua"}
+  - {id: "luo-shiguang", name: "Luo Shiguang"}
+  - {id: "luo-shimao", name: "Luo Shimao"}
   - {id: "luo-xingwu", name: "Luo Xingwu"}
   - {id: "ma-chai", name: "Ma Chai"}
   - {id: "ma-chengxin", name: "Ma Chengxin"}
@@ -908,10 +929,14 @@ people:
   - {id: "ma-sanyuan", name: "Ma Sanyuan"}
   - {id: "ma-shengli", name: "Ma Shengli"}
   - {id: "ma-weiqi", name: "Ma Weiqi", alsoKnownAs: ["馬維棋"]}
+  - {id: "ma-xiaohai", name: "Ma Xiaohai"}
   - {id: "ma-xiaohe", name: "Ma Xiaohe"}
   - {id: "ma-xiaoquan", name: "Ma Xiaoquan"}
+  - {id: "ma-xichang", name: "Ma Xichang"}
   - {id: "ma-xing", name: "Ma Xing"}
+  - {id: "ma-xueguang", name: "Ma Xueguang"}
   - {id: "ma-xueli", name: "Ma Xueli"}
+  - {id: "ma-yifang", name: "Ma Yifang"}
   - {id: "ma-yingtu", name: "Ma Yingtu", alsoKnownAs: ["馬英圖", "Ma Yintu"]}
   - {id: "mai-jinkui", name: "Mai Jinkui"}
   - {id: "mai-xueli", name: "Mai Xueli"}
@@ -929,6 +954,7 @@ people:
   - {id: "miyagi-chojun", name: "Miyagi Chojun"}
   - {id: "monica-esposito", name: "Monica Esposito", born: 1962, died: 2011, yearsSource: "taijiquan/tl-shen-hongxun"}
   - {id: "moy-yat", name: "Moy Yat"}
+  - {id: "mu-qinglan", name: "Mu Qinglan"}
   - {id: "mu-xiuyi", name: "Mu Xiuyi"}
   - {id: "na-kai", name: "Na Kai", alsoKnownAs: ["那凯"]}
   - {id: "neil-ripsky", name: "Neil Ripski", alsoKnownAs: ["Neil Ripsky"]}
@@ -942,12 +968,14 @@ people:
   - {id: "niu-chunming", name: "Niu Chunming"}
   - {id: "niu-xixian", name: "Niu Xixian"}
   - {id: "noam-klement", name: "Noam Klement"}
+  - {id: "ou-yang", name: "Ou Yang"}
   - {id: "painted-face-kam", name: "Painted-Face Kam"}
   - {id: "pan-duijin", name: "Pan Duijin", alsoKnownAs: ["潘堆金"]}
   - {id: "pan-jing", name: "Pan Jing", alsoKnownAs: ["潘静"]}
   - {id: "pan-nam", name: "Pan Nam", alsoKnownAs: ["彭南"]}
   - {id: "pan-xian", name: "Pan Xian", alsoKnownAs: ["潘賢"]}
   - {id: "pan-yuba", name: "Pan Yuba", alsoKnownAs: ["潘嶼八"]}
+  - {id: "pang-tujun", name: "Pang Tujun"}
   - {id: "pei-wujun", name: "Pei Wujun"}
   - {id: "pei-xirong", name: "Pei Xirong"}
   - {id: "peng-tingjun", name: "Peng Tingjun", alsoKnownAs: ["Peng Tingjuan"]}
@@ -971,6 +999,7 @@ people:
   - {id: "richard-clear", name: "Richard Clear"}
   - {id: "robert-coons", name: "Robert Coons"}
   - {id: "robert-smith", name: "Robert Smith"}
+  - {id: "sa-mingqi", name: "Sa Mingqi"}
   - {id: "sai-hehong", name: "Sai Hehong"}
   - {id: "sam-f-s-chin", name: "Sam F.S. Chin"}
   - {id: "sapir-tal", name: "Sapir Tal"}
@@ -1040,6 +1069,7 @@ people:
       - {text: "Born in Hebei as Sun Fuquan; his baguazhang teacher Cheng Tinghua gave him the name Sun Lutang.", sources: [wp-sun-lutang]}
       - {text: "Skilled in xingyiquan and baguazhang before learning Wu (Hao)-style tai chi from Hao Weizhen.", sources: [wp-sun-lutang]}
   - {id: "sun-shaofu", name: "Sun Shaofu", alsoKnownAs: ["孫少甫"], born: 1914, died: 1980, yearsSource: "xingyi-xinyi/tl-sun-shaofu"}
+  - {id: "sun-shaopu", name: "Sun Shaopu"}
   - {id: "sun-ximin", name: "Sun Ximin", alsoKnownAs: ["孙希民"]}
   - {id: "sun-yongtian", name: "Sun Yongtian"}
   - {id: "sun-yuanchang", name: "Sun Yuanchang"}
@@ -1048,9 +1078,10 @@ people:
   - {id: "tam-sam", name: "Tam Sam", alsoKnownAs: ["譚三"]}
   - {id: "tan-ka-hong", name: "Tan Ka Hong", alsoKnownAs: ["Hong Ho (pen name)"]}
   - {id: "tan-kiong-beng", name: "Tan Kiong Beng", alsoKnownAs: ["陈京铭"]}
+  - {id: "tang-zhaodi", name: "Tang Zhaodi"}
   - {id: "tao-guangwen", name: "Tao Guangwen"}
   - {id: "tao-yongfu", name: "Tao Yongfu"}
-  - {id: "tao-zihong", name: "Tao Zihong", alsoKnownAs: ["陶子鴻", "陶子宏"], born: 1897, died: 1984, yearsSource: "xingyi-xinyi/tl-tao-zihong"}
+  - {id: "tao-zihong", name: "Tao Zihong", alsoKnownAs: ["陶子鴻", "陶子宏", "Tao ZhiHong"], born: 1897, died: 1984, yearsSource: "xingyi-xinyi/tl-tao-zihong"}
   - {id: "the-shaolin-temple", name: "The Shaolin Temple", kind: "institution"}
   - {id: "thomas-snowden", name: "Thomas Snowden"}
   - {id: "tian-xiuchen", name: "Tian Xiuchen"}
@@ -1083,6 +1114,7 @@ people:
   - {id: "wang-hong", name: "Wang Hong"}
   - {id: "wang-jiwu", name: "Wang Jiwu"}
   - {id: "wang-lang", name: "Wang Lang", alsoKnownAs: ["王朗"]}
+  - {id: "wang-lantian", name: "Wang Lantian"}
   - {id: "wang-lianhe", name: "Wang Lianhe"}
   - {id: "wang-lianyi", name: "Wang Lianyi"}
   - {id: "wang-maozhai", name: "Wang Maozhai"}
@@ -1090,6 +1122,7 @@ people:
   - {id: "wang-qichang", name: "Wang Qichang"}
   - {id: "wang-shibo", name: "Wang Shibo", alsoKnownAs: ["王实博"]}
   - {id: "wang-shitong", name: "Wang Shitong"}
+  - {id: "wang-shouxian", name: "Wang Shouxian"}
   - id: wang-shujin
     name: "Wang Shujin"
     born: 1904
@@ -1099,6 +1132,7 @@ people:
       - {text: "Chinese martial artist, also known as Wang Heng Sun, who practised baguazhang, taijiquan and xingyiquan.", sources: [wp-wang-shujin]}
       - {text: "Promoted these arts outside China and was the first to teach them in Taiwan and Japan.", sources: [wp-wang-shujin]}
       - {text: "Was also a spiritual leader in the Yiguandao sect.", sources: [wp-wang-shujin]}
+  - {id: "wang-shuwen", name: "Wang Shuwen"}
   - {id: "wang-tong", name: "Wang Tong"}
   - {id: "wang-wei", name: "Wang Wei", alsoKnownAs: ["王伟"]}
   - id: wang-xiangzhai
@@ -1110,6 +1144,8 @@ people:
       - {text: "Chinese xingyiquan master who founded Yiquan, later renamed Dachengquan in the 1940s.", sources: [wp-wang-xiangzhai]}
       - {text: "Born in Hebei; as a sickly child he was sent to the xingyiquan master Guo Yunshen to improve his health.", sources: [wp-wang-xiangzhai]}
       - {text: "Late in life researched the healing uses of zhanzhuang (standing meditation) and worked with hospitals; he died in Tianjin in 1963.", sources: [wp-wang-xiangzhai]}
+  - {id: "wang-xiaorong", name: "Wang Xiaorong"}
+  - {id: "wang-xugen", name: "Wang Xugen"}
   - {id: "wang-yinghai", name: "Wang Yinghai"}
   - {id: "wang-yuan", name: "Wang Yuan"}
   - {id: "wang-yunsheng", name: "Wang Yunsheng", alsoKnownAs: ["Wang Rongsheng"]}
@@ -1264,6 +1300,7 @@ people:
   - {id: "yang-yantao", name: "Yang Yantao"}
   - {id: "yang-yongyu", name: "Yang Yongyu"}
   - {id: "yang-yusen", name: "Yang Yusen"}
+  - {id: "yang-zhaoji", name: "Yang Zhaoji"}
   - {id: "yang-zhaolin", name: "Yang Zhaolin"}
   - {id: "yang-zhenduo", name: "Yang Zhenduo"}
   - {id: "yaniv-cohen", name: "Yaniv Cohen"}
@@ -1350,6 +1387,7 @@ people:
   - {id: "zhang-yunzhang", name: "Zhang Yunzhang", alsoKnownAs: ["张云章"]}
   - {id: "zhang-zenghui", name: "Zhang Zenghui", alsoKnownAs: ["张增辉"]}
   - {id: "zhang-zhankui", name: "Zhang Zhankui", alsoKnownAs: ["张占魁", "Zhang Zhaodong"]}
+  - {id: "zhang-zhaoyuan", name: "Zhang Zhaoyuan"}
   - {id: "zhang-zhengbai", name: "Zhang Zhengbai", alsoKnownAs: ["张正柏"]}
   - {id: "zhang-zhicheng", name: "Zhang Zhicheng"}
   - {id: "zhang-zibin", name: "Zhang Zibin"}
@@ -1359,6 +1397,7 @@ people:
   - {id: "zhao-daoxin", name: "Zhao Daoxin"}
   - {id: "zhao-dayuan", name: "Zhao Dayuan"}
   - {id: "zhao-fujiang", name: "Zhao Fujiang"}
+  - {id: "zhao-huanzhang", name: "Zhao Huanzhang"}
   - {id: "zhao-huazhang", name: "Zhao Huazhang"}
   - {id: "zhao-lianhe", name: "Zhao Lianhe", alsoKnownAs: ["趙連和"]}
   - {id: "zhao-qilu", name: "Zhao Qilu", alsoKnownAs: ["趙起祿", "Zhao Zhu 趙珠"]}

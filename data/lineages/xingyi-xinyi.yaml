@@ -134,12 +134,22 @@ sources:
     creators: [Zhang Binghai]
     published: "Shaolin and Taiji (a Chinese martial arts journal), 1999, no. 10; read as an English machine-translated repost on iMedia (min.news), 2026-12-04"
     foundAt: "https://min.news/en/culture/3b9ae048dc413b91680502a9d47237a8.html"
-    changes: "Both pages read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Written in 1999 while Yu Hualong was alive; it does not give his years. The author is a student of Lv Ruifang. The translation is rough: names are read through it and need a check against the Chinese original. Facts only."
+    changes: "Both pages read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Written in 1999 while Yu Hualong was alive; it does not give his years. The author is a student of Lv Ruifang. Where it differs from xinyiquan.ca (xyq-*), the wiki follows xinyiquan.ca (maintainer's choice, 2026-12-06). The translation is rough: names are read through it and need a check against the Chinese original. Facts only."
   - id: "xyq-yu-hualong"
     title: "The Grand Master of Shanghai's House of XinYiLiuHe | Dragon of ShangHai"
     published: "xinyiquan.ca, a site of the House of XinYiLiuHe (Yu family branches)"
     foundAt: "https://xinyiquan.ca/XinYiLiuHe/Yu_HuaLong"
     changes: "Read on 2026-12-06 through a page summary, not the full text. A school's own account of its grand master: attributed, not asserted. Gives no years and no death."
+  - id: "xyq-lineage"
+    title: "Lu Family XinYiLiuHeQuan: Second Generation Students"
+    published: "xinyiquan.ca, the Canadian site of the Yu HuaLong XinYiLiuHeQuan Association; list recorded by Mu LiQing, approved by Lu ShaoJun on 2007-12-09"
+    foundAt: "https://xinyiquan.ca/Lineage"
+    changes: "Read on 2026-12-06 through a page summary. Names as printed (capitals evened out), no characters given. The list groups Lu Songgao's students (internal students; family and indoor students; friends who trained with him) and draws no further links."
+  - id: "xyq-lu-songgao"
+    title: "Master Lu SongGao"
+    published: "xinyiquan.ca, the Canadian site of the Yu HuaLong XinYiLiuHeQuan Association"
+    foundAt: "https://xinyiquan.ca/XinYiLiuHe/Master_Lu_SongGao"
+    changes: "Read on 2026-12-06 through a page summary. Gives 1962 for Lu Songgao's death."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -349,7 +359,7 @@ people:
   - {id: "shang-xueli", generation: 4}
   - {id: "lu-qingkui", generation: 4}
   - {id: "mai-jinkui", generation: 4}
-  - {id: "lu-songgao", died: 1961, generation: 4, note: "1875–1961, from Zhoukou, Henan; settled in Shanghai in the 1930s [tl-lu-songgao]."}
+  - {id: "lu-songgao", died: 1961, generation: 4, note: "1875–1961, from Zhoukou, Henan; settled in Shanghai in the 1930s [tl-lu-songgao]. The Yu HuaLong association site gives his death as 1962 [xyq-lu-songgao]."}
   - {id: "bao-ding", generation: 4}
   # Fifth Generation
   - {id: "liu-ximao", generation: 5}
@@ -414,7 +424,7 @@ people:
   - {id: "lu-ruifa", generation: 5}
   - {id: "zhang-zibin", generation: 5}
   - {id: "li-zunsi", generation: 5}
-  - {id: "yu-hualong", generation: 5, note: "From a Hui family of Zhoujiakou (Zhoukou), Henan; learned Chaquan as a child, Xinyi Liuhe at home, then went to Shanghai at 18 and studied with Lu Songgao there [mn-yu-hualong]."}
+  - {id: "yu-hualong", generation: 5, note: "Met Lu Songgao in Shanghai at 19 and became his student [xyq-lu-songgao]; the grand master of the Yu HuaLong XinYiLiuHeQuan Association [xyq-yu-hualong]. Earlier, Chaquan as a child and Xinyi Liuhe in Zhoukou, Henan [mn-yu-hualong]."}
   - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\"."}
   # Sixth Generation
   - {id: "hao-qingfu", generation: 6}
@@ -574,6 +584,45 @@ people:
   - {id: "tao-guangwen", note: "From Shanghai [mn-yu-hualong]."}
   - {id: "zhang-dingrong"}
   - {id: "gu-dandong"}
+  - {id: "li-zunxian", note: "Possibly Li Zunsi (li-zunsi); kept apart."}
+  - {id: "jie-xingbang", note: "The site's Yu Hualong page names a Xie XingBang among his peers; possibly the same man."}
+  - {id: "ma-yifang"}
+  - {id: "ma-xiaohai"}
+  - {id: "wang-shouxian"}
+  - {id: "mu-qinglan"}
+  - {id: "ma-xueguang"}
+  - {id: "pang-tujun"}
+  - {id: "wang-shuwen"}
+  - {id: "fan-jingzhang"}
+  - {id: "wang-lantian"}
+  - {id: "chen-jingyi"}
+  - {id: "yang-zhaoji"}
+  - {id: "zhang-zhaoyuan"}
+  - {id: "sa-mingqi"}
+  - {id: "chen-weizhi"}
+  - {id: "ou-yang", note: "Printed so; probably the surname Ouyang with the given name missing."}
+  - {id: "wang-xugen"}
+  - {id: "chen-zhiyi"}
+  - {id: "ling-hanxing"}
+  - {id: "ling-hanqing"}
+  - {id: "tang-zhaodi"}
+  - {id: "chen-hongmei"}
+  - {id: "zhao-huanzhang"}
+  - {id: "liu-beiqing"}
+  - {id: "luo-shimao"}
+  - {id: "luo-shiguang"}
+  - {id: "lu-hanguang"}
+  - {id: "jiao-huanrong"}
+  - {id: "ma-xichang"}
+  - {id: "bai-hengyang"}
+  - {id: "ding-changfu"}
+  - {id: "wang-xiaorong"}
+  - {id: "sun-shaopu", note: "Possibly Sun Shaofu (sun-shaofu); kept apart until a source joins them."}
+  - {id: "li-zhunshi", note: "Possibly Li Zunsi (li-zunsi), whom the site's Shanghai page spells Li ZunSi; kept apart."}
+  - {id: "bai-yunfei"}
+  - {id: "hou-changqing"}
+  - {id: "lu-shaojun", note: "Lu Songgao's son; approved the list in 2007 [xyq-lineage]."}
+  - {id: "hao-zhanru"}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -650,7 +699,7 @@ links:
   - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple}
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple}
-  - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong."}
+  - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong, xyq-lu-songgao (met him in Shanghai at 19), xyq-lineage."}
   - {teacher: lu-songgao, student: qian-zhahong, kind: disciple}
   - {teacher: lu-songgao, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
@@ -1042,7 +1091,7 @@ links:
   - {teacher: bu-xuekuan, student: che-caizao, kind: disciple, source: cfi-che-xingyi}
   - {teacher: che-caizao, student: che-xiangqian, kind: student, source: cfi-che-xingyi, note: from 1950}
   - {teacher: peng-tingjun, student: hu-yaozhen, kind: student, source: cfi-feng-zhiqiang, note: "The interview: Hu studied from Wang Fuyuan and his disciple Peng Tingjuan."}
-  - {teacher: "lu-songgao", student: "tao-zihong", kind: "student", source: "tl-tao-zihong", note: "From 1948. Also: tl-lu-songgao, tl-tradition."}
+  - {teacher: "lu-songgao", student: "tao-zihong", kind: "student", source: "tl-tao-zihong", note: "From 1948. Also: tl-lu-songgao, tl-tradition, xyq-lineage (as Tao ZhiHong, among family and indoor students)."}
   - {teacher: "shang-xueli", student: "sun-shaofu", kind: "student", source: "tl-sun-shaofu", note: "At the Zhoukou mosque, from 1922."}
   - {teacher: "tao-zihong", student: "fu-qinglong", kind: "student", source: "tl-tao-zihong", note: "Also: tl-fu-qinglong, tl-lu-songgao, tl-tradition."}
   - {teacher: "sun-shaofu", student: "fu-qinglong", kind: "student", source: "tl-sun-shaofu", note: "As the line remembers it. Also: tl-fu-qinglong, tl-tradition."}
@@ -1063,3 +1112,43 @@ links:
   - {teacher: "yu-hualong", student: "tao-guangwen", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "zhang-dingrong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "gu-dandong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
+  - {teacher: "lu-songgao", student: "li-zunxian", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "jie-xingbang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ma-yifang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ma-xiaohai", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "wang-shouxian", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "mu-qinglan", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ma-xueguang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "pang-tujun", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "wang-shuwen", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "fan-jingzhang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "wang-lantian", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "chen-jingyi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "yang-zhaoji", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "zhang-zhaoyuan", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "sa-mingqi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "chen-weizhi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ou-yang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "wang-xugen", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "chen-zhiyi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ling-hanxing", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ling-hanqing", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "tang-zhaodi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "chen-hongmei", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "zhao-huanzhang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "liu-beiqing", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "luo-shimao", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "luo-shiguang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "lu-hanguang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "jiao-huanrong", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ma-xichang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "bai-hengyang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "ding-changfu", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "wang-xiaorong", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
+  - {teacher: "lu-songgao", student: "sun-shaopu", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
+  - {teacher: "lu-songgao", student: "li-zhunshi", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
+  - {teacher: "lu-songgao", student: "bai-yunfei", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
+  - {teacher: "lu-songgao", student: "hou-changqing", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
+  - {teacher: "lu-songgao", student: "lu-shaojun", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students; his son."}
+  - {teacher: "lu-songgao", student: "xu-wenzhong", kind: "exchange", source: "xyq-lineage", note: "Listed as a friend who trained with him."}
+  - {teacher: "lu-songgao", student: "hao-zhanru", kind: "exchange", source: "xyq-lineage", note: "Listed as a friend who trained with him."}
