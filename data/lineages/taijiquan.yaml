@@ -168,6 +168,47 @@ sources:
     published: "Blitz Martial Arts Magazine (Australia), December 2014, p. 40; an interview taken from Jonathan Bluestein's book Research of Martial Arts"
     foundAt: "https://www.fitmultimedia.com.au/text-articles/blitz-28-12-40-power-internal"
     changes: "Read on 2026-12-06 as text supplied by the maintainer (the site is not reachable from the agent's network). Hai Yang speaks of his own teachers; the Ma Hong and Chen Zhaokui link is stated in the interviewer's question. Facts only; living people get no years or private details."
+  - id: "cdk-ma-yueh-liang"
+    title: "Interview with Wu Style Taijiquan Legend"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 27 February 2009; the biography is quoted from the English Wikipedia article on Ma Yueh-liang"
+    foundAt: "http://cookdingskitchen.blogspot.com/2009/02/interview-with-wu-style-taijiquan.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+  - id: "cdk-ben-lo"
+    title: "The Passing of Taijiquan Master Ben Lo"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 22 October 2018; quotes a tribute from the Taijiquan Journal blog"
+    foundAt: "https://cookdingskitchen.blogspot.com/2018/10/the-passing-of-taijiquan-master-ben-lo.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+  - id: "qialance-matz"
+    title: "Interview with Rick Matz, blogger at \"Cook Ding's Kitchen\""
+    published: "Qialance (qialance.com)"
+    foundAt: "https://qialance.com/interview-rick-matz-cook-dings-kitchen/"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. The blog's author on his own teachers."
+  - id: "cdk-wu-style"
+    title: "Wu Style Taiji Quan"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 6 July 2007"
+    foundAt: "https://cookdingskitchen.blogspot.com/2007/07/wu-style-taiji-quan.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. The blog's author on his own training."
+  - id: "cdk-lost-art"
+    title: "A Lost Martial Art (guest article \"The Lost Art of Buddah's Guardian\")"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, September 2015, guest post"
+    foundAt: "http://cookdingskitchen.blogspot.com/2015/09/a-lost-martial-art.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site. Written by a student of Zhou's line about his own teachers."
+  - id: "cdk-wing-chun"
+    title: "The Internal Path of Wing Chun"
+    creators: [Jonathan Bluestein]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 11 August 2017, guest post"
+    foundAt: "http://cookdingskitchen.blogspot.com/2017/08/the-internal-path-of-wing-chun.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+  - id: "cdk-rose-li"
+    title: "Rose Li and Her Martial Arts"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 14 April 2009; an excerpt of a biography on miss-li.org.uk, a site by one of her students"
+    foundAt: "https://cookdingskitchen.blogspot.com/2009/04/rose-li-and-her-martial-arts.html"
+    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -304,6 +345,21 @@ people:
   - {id: "angela-verkade"}
   - {id: "ma-hong", note: "A student of Chen Zhaokui; taught the Chen form with attention to structure [blitz-yang-hai]."}
   - {id: "yang-hai", note: "Living. Also learned Xingyi and Bagua (see those lineages)."}
+  - {id: "ma-yueh-liang", born: 1901, died: 1998, note: "Born 1 August 1901, died 13 March 1998 [cdk-ma-yueh-liang]. Studied Shaolinquan, Three Emperors Pao Chui, Baguazhang and Tongbeiquan before giving himself to Wu style; deputy director of the Jianquan Taijiquan Association; with Wu Ying-hua taught many students in Shanghai and abroad and made public methods once kept in the family [cdk-ma-yueh-liang]."}
+  - {id: "fei-gua-ching"}
+  - {id: "ben-lo", born: 1927, died: 2018, note: "Born in 1927 in mainland China; died on 12 October, as a post of 22 October 2018 reports, in his nineties [cdk-ben-lo]. Began taiji when his father sent him to Cheng Man-ch'ing to build up his health [cdk-ben-lo]."}
+  - {id: "carol-yamasaki", note: "Studied with Cheng Man-ch'ing in New York [qialance-matz]."}
+  - {id: "william-cc-chen", note: "Called the oldest of Cheng Man-ch'ing's direct students in the United States [qialance-matz]."}
+  - {id: "scott-meredith"}
+  - {id: "genie-parker", note: "Teaches Wu style in Ann Arbor, Michigan [cdk-wu-style]."}
+  - {id: "stephen-hwa", note: "Teaches a small frame style with a square form [qialance-matz]."}
+  - {id: "rick-matz", note: "Author of the blog Cook Ding's Kitchen [qialance-matz]. Also trained in taekwondo and Yoshinkai aikido, outside this wiki's scope [cdk-wu-style][qialance-matz]."}
+  - {id: "li-ziqin"}
+  - {id: "li-zhaoyin", note: "Accepted Zhou Jingxuan as an indoor disciple of the Li family's Li style taijiquan [cdk-lost-art][cdk-master-zhou]."}
+  - {id: "zhou-jingxuan", note: "See xingyi-xinyi and bajiquan for his years and other teachers."}
+  - {id: "jan-silberstorff"}
+  - {id: "rose-li", note: "Born around 1914 in Beijing [cdk-rose-li]. Through her teacher she knew Liu Feng-Shan (1852-1937), whom the article does not call her teacher; some of her students go on as the Rose Li School [cdk-rose-li]."}
+  - {id: "teng-yun-feng", born: 1873, died: 1941, note: "Studied with leading figures of taiji, xingyi and bagua, whom the article does not name [cdk-rose-li]."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -432,3 +488,17 @@ links:
   - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade", note: "Dong and Yue style taijiquan, from 2020."}
   - {teacher: "chen-zhaokui", student: "ma-hong", kind: "student", source: "blitz-yang-hai", note: "Stated in the interviewer's question."}
   - {teacher: "ma-hong", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Chen style; detailed instruction on postures and movements."}
+  - {teacher: "wu-jianquan", student: "ma-yueh-liang", kind: "disciple", source: "cdk-ma-yueh-liang", note: "His senior disciple; Wu took him only if he kept to Wu style, and he studied with him until Wu's death in 1942."}
+  - {teacher: "ma-yueh-liang", student: "fei-gua-ching", kind: "student", source: "cdk-ma-yueh-liang", note: "Named among his many high-level students."}
+  - {teacher: "zheng-manqing", student: "ben-lo", kind: "student", source: "cdk-ben-lo", note: "One of his earliest students in Taiwan. Also: qialance-matz (his first student in Taiwan)."}
+  - {teacher: "zheng-manqing", student: "carol-yamasaki", kind: "student", source: "qialance-matz", note: "A direct student in New York."}
+  - {teacher: "zheng-manqing", student: "william-cc-chen", kind: "student", source: "qialance-matz"}
+  - {teacher: "ben-lo", student: "scott-meredith", kind: "student", source: "qialance-matz", note: "A senior student."}
+  - {teacher: "carol-yamasaki", student: "rick-matz", kind: "student", source: "qialance-matz", note: "Cheng Man-ch'ing style, about 1980."}
+  - {teacher: "scott-meredith", student: "rick-matz", kind: "informal", source: "qialance-matz", note: "Follows his teaching at a distance, through books and videos."}
+  - {teacher: "genie-parker", student: "rick-matz", kind: "student", source: "qialance-matz", note: "Wu family style, for several years. Also: cdk-wu-style (his first class at her Ann Arbor school, 2007)."}
+  - {teacher: "stephen-hwa", student: "rick-matz", kind: "student", source: "qialance-matz", note: "Small frame style, the square form."}
+  - {teacher: "li-ziqin", student: "li-zhaoyin", kind: "student", source: "cdk-lost-art"}
+  - {teacher: "li-zhaoyin", student: "zhou-jingxuan", kind: "disciple", source: "cdk-lost-art", note: "Li style taijiquan [cdk-lost-art][cdk-master-zhou]."}
+  - {teacher: "chen-xiaowang", student: "jan-silberstorff", kind: "disciple", source: "cdk-wing-chun", note: "Called his top Western disciple."}
+  - {teacher: "teng-yun-feng", student: "rose-li", kind: "student", source: "cdk-rose-li", note: "Her main teacher; the article names taiji, xingyi and bagua without saying which of them she learned."}
