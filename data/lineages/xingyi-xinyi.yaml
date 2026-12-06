@@ -94,6 +94,42 @@ sources:
     changes: "Read on 2026-12-06 for Hu Yaozhen's teachers. Facts only; the article's text and translations stay on the site."
 
 # What a link can be. The first two come from the chart's legend; the rest are readings.
+  - id: "tl-tradition"
+    title: "Our Taoist Tradition: Neidan, Cultivation and Lineage"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/our-taoist-tradition"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-vercammen"
+    title: "Prof. dr. Dan K.J. Vercammen"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/dan-vercammen"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-fu-qinglong"
+    title: "Fu Qinglong (傅青龍)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-fu-qinglong"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-lu-songgao"
+    title: "Lu Songgao (盧嵩高)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lu-songgao"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-tao-zihong"
+    title: "Tao Zihong (陶子鴻)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/tao-zihong"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-sun-shaofu"
+    title: "Sun Shaofu (孫少甫): Xinyiliuhequan Lineage Entry"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/sun-shaofu"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-verkade"
+    title: "Angela J.H. Verkade (Fu Danrong)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/angela-verkade"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -302,7 +338,7 @@ people:
   - {id: "shang-xueli", generation: 4}
   - {id: "lu-qingkui", generation: 4}
   - {id: "mai-jinkui", generation: 4}
-  - {id: "lu-songgao", died: 1961, generation: 4}
+  - {id: "lu-songgao", died: 1961, generation: 4, note: "1875–1961, from Zhoukou, Henan; settled in Shanghai in the 1930s [tl-lu-songgao]."}
   - {id: "bao-ding", generation: 4}
   # Fifth Generation
   - {id: "liu-ximao", generation: 5}
@@ -508,6 +544,14 @@ people:
   - {id: "che-xiangqian"}
 
 # Every link states its kind. confidence is given only when it is not high.
+  - {id: "tao-zihong", born: 1897, died: 1984, note: "1897–1984 [tl-tao-zihong][tl-lu-songgao]; the Fu Qinglong page gives 1897–1959 [tl-fu-qinglong]. Hui; also learned Tantui, Chaquan and weapons; entered the Central Martial Arts Academy in 1933 [tl-tao-zihong]."}
+  - {id: "sun-shaofu", born: 1914, died: 1980, note: "Studied at the Zhoukou mosque 1922–1933; taught the big broadsword (dadao) in wartime [tl-sun-shaofu]."}
+  - {id: "fu-qinglong", note: "Also learned Hebei Xingyiquan from teachers the page does not name [tl-fu-qinglong]."}
+  - {id: "dan-vercammen", note: "First learned Xinyiliuhequan at the Shanghai Jingwu association, teacher not named [tl-sun-shaofu]."}
+  - {id: "cai-longyun"}
+  - {id: "zhou-minde"}
+  - {id: "angela-verkade"}
+
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -568,7 +612,7 @@ links:
   - {teacher: yuan-fengyi, student: song-guobin, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students)."}
   - {teacher: yuan-fengyi, student: shang-xueli, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students)."}
   - {teacher: yuan-fengyi, student: mai-jinkui, kind: disciple}
-  - {teacher: yuan-fengyi, student: lu-songgao, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students)."}
+  - {teacher: yuan-fengyi, student: lu-songgao, kind: disciple, note: "Also: cfi-xinyi-liuhe (one of his four best-known students). Also: tl-lu-songgao, tl-tradition."}
   - {teacher: yuan-changqing, student: yang-dianqing, kind: disciple, note: "Drawn in a second colour (turquoise) beside the orange."}
   - {teacher: yang-dianqing, student: yang-hongshen, kind: disciple}
   - {teacher: yang-dianqing, student: chen-zhongquan, kind: disciple}
@@ -583,7 +627,7 @@ links:
   - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple}
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple}
-  - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists."}
+  - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao."}
   - {teacher: lu-songgao, student: qian-zhahong, kind: disciple}
   - {teacher: lu-songgao, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
@@ -975,3 +1019,11 @@ links:
   - {teacher: bu-xuekuan, student: che-caizao, kind: disciple, source: cfi-che-xingyi}
   - {teacher: che-caizao, student: che-xiangqian, kind: student, source: cfi-che-xingyi, note: from 1950}
   - {teacher: peng-tingjun, student: hu-yaozhen, kind: student, source: cfi-feng-zhiqiang, note: "The interview: Hu studied from Wang Fuyuan and his disciple Peng Tingjuan."}
+  - {teacher: "lu-songgao", student: "tao-zihong", kind: "student", source: "tl-tao-zihong", note: "From 1948. Also: tl-lu-songgao, tl-tradition."}
+  - {teacher: "shang-xueli", student: "sun-shaofu", kind: "student", source: "tl-sun-shaofu", note: "At the Zhoukou mosque, from 1922."}
+  - {teacher: "tao-zihong", student: "fu-qinglong", kind: "student", source: "tl-tao-zihong", note: "Also: tl-fu-qinglong, tl-lu-songgao, tl-tradition."}
+  - {teacher: "sun-shaofu", student: "fu-qinglong", kind: "student", source: "tl-sun-shaofu", note: "As the line remembers it. Also: tl-fu-qinglong, tl-tradition."}
+  - {teacher: "fu-qinglong", student: "dan-vercammen", kind: "disciple", source: "tl-fu-qinglong", note: "Xinyiliuhequan and Shidaxing. Also: tl-lu-songgao."}
+  - {teacher: "cai-longyun", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Xingyiquan, at the Shanghai Sports University."}
+  - {teacher: "zhou-minde", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Xinyiliuhequan among other arts."}
+  - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade", note: "Xingyiquan and Shidaxing, as the page names them."}

@@ -53,6 +53,11 @@ sources:
     title: "Masters archive (Lung Ying master profile), City University of Hong Kong exhibition"
     foundAt: "https://www.cityu.edu.hk/bg/exhibitions/hakkakungfu/exhibits/masters_archive/index8803.html?id=7"
     changes: "Read for the lineage research (scholarship, summary-only). Institutional oral-history profile; could not be opened for verification."
+  - id: "tl-vercammen"
+    title: "Prof. dr. Dan K.J. Vercammen"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/dan-vercammen"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -110,6 +115,8 @@ people:
   - {id: "mao-yim", note: "Taught in Manhattan Chinatown from 1974."}
   - {id: "lee-fat"}
   - {id: "chan-dak"}
+  - {id: "jie-kon-sieuw"}
+  - {id: "dan-vercammen"}
 
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
@@ -155,3 +162,4 @@ links:
   - {teacher: "lam-yiu-gwai", student: "mao-yim", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "lee-fat", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "chan-dak", kind: "student", source: "s25"}
+  - {teacher: "jie-kon-sieuw", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Bak Mei and other southern arts."}

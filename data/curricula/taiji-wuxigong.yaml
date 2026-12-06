@@ -1,0 +1,19 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: taiji-wuxigong
+name: Taiji Wuxigong
+hanzi: 太極五息功
+alsoKnownAs: [Taijiwuxigong, Wuxigong]
+family: Qigong and conditioning
+summary: The healing system of Shen Hongxun, as the Taoist Lifestyle page on him describes it. Self-healing qigong that joins spontaneous movement with taiji principles, a therapeutic qigong, a taijiquan series and a breath meditation.
+taughtIn:
+  - {lineage: taijiquan, person: shen-hongxun}
+sources:
+  - {title: "Shen Hongxun (沈洪勳)", by: Taoist-Lifestyle.Com, url: "https://www.taoist-lifestyle.com/lineage-shen-hongxun"}
+sections:
+  - name: Qigong
+    items: ["Taiji Wuxigong | 太極五息功", "Buqi | 布氣"]
+  - name: Taijiquan
+    items: ["Taiji 37 | 太極三十七式"]
+  - name: Meditation
+    items: ["Wuxi Meditation | 五息禪修"]

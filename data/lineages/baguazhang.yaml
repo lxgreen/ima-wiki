@@ -121,6 +121,46 @@ sources:
     published: "China From Inside (chinafrominside.com), Jarek's Chinese Martial Arts Pages"
     foundAt: "http://www.chinafrominside.com/ma/xyxy/diguoyong.html"
     changes: "Read on 2026-12-06 for Li Ziming's first disciples. Facts only; the article's text and translations stay on the site."
+  - id: "tl-tradition"
+    title: "Our Taoist Tradition: Neidan, Cultivation and Lineage"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/our-taoist-tradition"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-vercammen"
+    title: "Prof. dr. Dan K.J. Vercammen"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/dan-vercammen"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-fu-qinglong"
+    title: "Fu Qinglong (傅青龍)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-fu-qinglong"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-li-ziming"
+    title: "Li Ziming (李子鸣): Liang-Style Baguazhang Lineage"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-li-ziming"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-liang-zhenpu"
+    title: "Liang Zhenpu (梁振蒲): Baguazhang Lineage and Transmission"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-liang-zhenpu"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-dong-haichuan"
+    title: "Dong Haichuan (董海川): Baguazhang Origins and Lineage"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/lineage-dong-haichuan"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-woestenborghs"
+    title: "An Woestenborghs"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/an-woestenborghs"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "tl-verkade"
+    title: "Angela J.H. Verkade (Fu Danrong)"
+    published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
+    foundAt: "https://www.taoist-lifestyle.com/angela-verkade"
+    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -148,7 +188,7 @@ lines:
   - {id: "bapanzhang", name: "Yin Yang Bapanzhang", startsAt: [li-zhenqing]}
 
 people:
-  - {id: "dong-haichuan", died: 1882, note: "Years: born 1797 [S2][S7][S21]; 1797 or 1813 [S3]; around 1813 per Kang Gewu as reported by Judkins [S17]; 1798 [S11]. Died 25 Oct 1882 in Beijing [S3][S21]; winter 1882 [S4]. Earliest historically attested figure of bagua; served as a eunuch in a prince's household (Prince Su's palace per the 1883 stele [S4]); began teaching 1874 per [S8]. His teacher is unknown/unverifiable [S13][S14][S8]. Sun Lutang (1916/17): Dong met \"a unique man\" in Anhui [S13]. Per Kang Gewu he studied Ba Fan Quan with a cousin [S9][S17]."}
+  - {id: "dong-haichuan", died: 1882, note: "Years: born 1797 [S2][S7][S21]; 1797 or 1813 [S3]; around 1813 per Kang Gewu as reported by Judkins [S17]; 1798 [S11]. Died 25 Oct 1882 in Beijing [S3][S21]; winter 1882 [S4]. Earliest historically attested figure of bagua; served as a eunuch in a prince's household (Prince Su's palace per the 1883 stele [S4]); began teaching 1874 per [S8]. His teacher is unknown/unverifiable [S13][S14][S8]. Sun Lutang (1916/17): Dong met \"a unique man\" in Anhui [S13]. Per Kang Gewu he studied Ba Fan Quan with a cousin [S9][S17]. About 1813 with 1815 in Vercammen's thesis; says early documents name no teacher [tl-dong-haichuan]."}
   - {id: "unnamed-daoist", note: "Legendary figure. The stele says \"a Taoist\" taught Dong a special art [S4]."}
   - {id: "unnamed-old-monk", note: "Legendary figure. Yin Yuzhang: a young monk circle-walking by a tree threw Dong; then an old monk taught him [S14]."}
   - {id: "bi-chengxia", note: "Legendary figure. On Mt. Jiuhua; account held by the Han Muxia and Gao Yisheng lines and rejected by other sources [S8]. YMAA names Dong Menglin (Huang Guan Daoren, a.k.a. Bi Dengxia / Bi Chengxia) [S21]."}
@@ -156,7 +196,7 @@ people:
   - {id: "quanzhen-longmen", note: "Kang Gewu's thesis: Dong may have joined it and combined its \"Zhuan Tian Zun\" circle-walking with Ba Fan Quan [S9][S17]."}
   - {id: "yin-fu", born: 1842, died: 1909, note: "Yin style; \"Ox-tongue palm\" 牛舌掌; palace guard instructor [S2]."}
   - {id: "cheng-tinghua", born: 1848, died: 1900, note: "Cheng style; from Shen County, Hebei; eyeglass-maker's apprentice in Beijing; shot by German soldiers in 1900 [S30]; \"Dragon-claw palm\" 龙爪掌 [S2]; took part in Boxer events [S1]."}
-  - {id: "liang-zhenpu", born: 1863, died: 1932, note: "Liang style; disciple of Dong from 1877 [S28]."}
+  - {id: "liang-zhenpu", born: 1863, died: 1932, note: "Liang style; disciple of Dong from 1877 [S28]. Died 1932; Chinese sources give 1948 [tl-liang-zhenpu]. Nicknamed Old Clothes Liang (估衣梁) [tl-liang-zhenpu]."}
   - {id: "ma-weiqi", note: "Ma style [S1]. Dates not found."}
   - {id: "shi-jidong", note: "Shi style [S1]. Dates not found."}
   - {id: "ma-gui", note: "Teacher disputed: Dong [S1][S3] or Yin Fu [S16]."}
@@ -190,7 +230,7 @@ people:
   - {id: "han-muxia", note: "His line holds the Bi Chengxia origin account [S8]."}
   - {id: "shang-yunxiang"}
   - {id: "huang-bonian"}
-  - {id: "li-ziming", note: "Moved Dong's tomb in 1981 and added 9 names to the stele [S4]; 1993 book on Dong, source of the Taiping assassin story [S8]."}
+  - {id: "li-ziming", note: "Moved Dong's tomb in 1981 and added 9 names to the stele [S4]; 1993 book on Dong, source of the Taiping assassin story [S8]. Born 1902 (a caption gives 1900), died 23 January 1993; founded a Baguazhang research institute [tl-li-ziming]."}
   - {id: "fu-shoubo", note: "Student of Cheng Tinghua per [BJ] only; not in the research file."}
   - {id: "yang-hai", note: "Living; Shifu Yang Hai, written Hai Yang by [BJ] and his channel (confirmed by Alex 2026-11-23). His Xingyi line is in the Xingyi chart (grandfather Yang Qinglin)."}
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
@@ -245,6 +285,10 @@ people:
   - {id: "ren-wenzhu"}
   - {id: "liu-hushan"}
   - {id: "guo-mengshen"}
+  - {id: "fu-qinglong"}
+  - {id: "dan-vercammen", note: "Wrote a PhD thesis that used research Li Ziming encouraged [tl-li-ziming]."}
+  - {id: "an-woestenborghs"}
+  - {id: "angela-verkade"}
 
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
@@ -254,7 +298,7 @@ links:
   - {teacher: "quanzhen-longmen", student: "dong-haichuan", kind: "uncertain", source: "s9", note: "Disputed. Also: S17. Kang Gewu's field research (1979–81 [S7] / 1980–82 [S9]): Dong may have joined the school; called the most widely accepted reconstruction [S17], \"not without gaps\" [S17]; Kang could not determine where Dong went [S9]."}
   - {teacher: "dong-haichuan", student: "yin-fu", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it)."}
   - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it)."}
-  - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]. Also: cfi-ma-chuanxu."}
+  - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]. Also: cfi-ma-chuanxu. Also: tl-liang-zhenpu, tl-tradition."}
   - {teacher: "dong-haichuan", student: "ma-weiqi", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it)."}
   - {teacher: "dong-haichuan", student: "shi-jidong", kind: "student", source: "s1", note: "Also: S8."}
   - {teacher: "dong-haichuan", student: "ma-gui", kind: "uncertain", source: "s1", note: "Disputed. Also: S3. ✔ on [S3]. Listed as Dong's student by en.wikipedia [S1][S3]; Kung Fu Tea calls Ma Gui a senior disciple of Yin Fu [S16]."}
@@ -272,8 +316,8 @@ links:
   - {teacher: "dong-haichuan", student: "gu-buyun", kind: "student", source: "s8"}
   - {teacher: "dong-haichuan", student: "si-yuangong", kind: "student", source: "s8"}
   - {teacher: "dong-haichuan", student: "quan-kaiting", kind: "student", source: "s8"}
-  - {teacher: "cheng-tinghua", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
-  - {teacher: "yin-fu", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
+  - {teacher: "cheng-tinghua", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]. Also: tl-liang-zhenpu."}
+  - {teacher: "yin-fu", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]. Also: tl-liang-zhenpu."}
   - {teacher: "shi-jidong", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
   - {teacher: "liu-fengchun", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
   - {teacher: "jia-qishan", student: "fu-zhensong", kind: "uncertain", source: "s16", note: "Disputed. Kung Fu Tea's version [S16]; en.wikipedia instead lists him as taught by Dong [S3]."}
@@ -296,7 +340,7 @@ links:
   - {teacher: "zhang-zhankui", student: "han-muxia", kind: "student", source: "s21"}
   - {teacher: "li-cunyi", student: "shang-yunxiang", kind: "student", source: "s21"}
   - {teacher: "li-cunyi", student: "huang-bonian", kind: "student", source: "s21"}
-  - {teacher: "liang-zhenpu", student: "li-ziming", kind: "student", source: "s7", note: "Also: S28. Also: cfi-ma-chuanxu (from 1921)."}
+  - {teacher: "liang-zhenpu", student: "li-ziming", kind: "student", source: "s7", note: "Also: S28. Also: cfi-ma-chuanxu (from 1921). Also: tl-li-ziming (early 1920s), tl-liang-zhenpu, tl-tradition."}
   - {teacher: "cheng-tinghua", student: "fu-shoubo", kind: "student", source: "bj"}
   - {teacher: "fu-shoubo", student: "yang-hai", kind: "student", source: "bj"}
   - {teacher: "yang-hai", student: "jonathan-bluestein", kind: "student", source: "bj"}
@@ -367,3 +411,7 @@ links:
   - {teacher: "gao-junkui", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Ren Wenzhu is called Ren Zhicheng's grand-disciple."}
   - {teacher: "liu-hushan", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang"}
   - {teacher: "liu-baozhen", student: "guo-mengshen", kind: "disciple", source: "cfi-bapanzhang"}
+  - {teacher: "li-ziming", student: "dan-vercammen", kind: "student", source: "tl-li-ziming", note: "In Li's last teaching years. Also: tl-vercammen, tl-tradition."}
+  - {teacher: "li-ziming", student: "an-woestenborghs", kind: "informal", source: "tl-woestenborghs", note: "Seminars and meetings; the tradition page calls it an encounter, not formal training [tl-tradition]."}
+  - {teacher: "fu-qinglong", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Cheng style. Also: tl-fu-qinglong."}
+  - {teacher: "dan-vercammen", student: "angela-verkade", kind: "student", source: "tl-verkade"}
