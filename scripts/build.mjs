@@ -82,6 +82,12 @@ const moons = readdirSync(join(ROOT, "site/assets/art/moon")).filter((f) => f.en
 let pageCount = 0;
 const SITE = "https://neijia-wiki.org";
 const SITE_NAME = "Neijia Wiki";
+// Cloudflare Web Analytics (no cookies, no cross-site tracking). The site token is public: it is
+// printed in every page. Without it, turning on "automatic setup" in Cloudflare injects the same beacon.
+const CF_ANALYTICS_TOKEN = process.env.CF_ANALYTICS_TOKEN ?? "";
+const BEACON = /^[a-f0-9]{32}$/.test(CF_ANALYTICS_TOKEN)
+  ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${CF_ANALYTICS_TOKEN}"}'></script>\n`
+  : "";
 const OG_IMAGE = `${SITE}/assets/og.jpg`;
 const NAV = [
   ["/lineages/", "Lineages"],
@@ -156,7 +162,7 @@ ${markChinese(body)}
   <p class="sub">Data CC0, articles CC BY-SA 4.0, except where a page says otherwise. Every claim names its source; lineage claims are the source's, not the wiki's.</p>
 </footer>
 <script src="/assets/app.js?v=${JS_V}" defer></script>
-</body>
+${noindex ? "" : BEACON}</body>
 </html>`;
   const dir = join(OUT, path);
   mkdirSync(dir, { recursive: true });
