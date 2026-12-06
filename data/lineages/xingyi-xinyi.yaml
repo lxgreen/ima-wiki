@@ -12,6 +12,9 @@
 # links from the Blue Jade lineages page, and further links from Jarek Szymanski's articles on China
 # From Inside (sources cfi-*); those links name their source. Where an article confirms a chart link,
 # the link's note says "Also: cfi-...".
+# Links from Nitzan Oren's older Hebrew site internalarts.weebly.com (sources iaw-*, read from a saved copy)
+# are his and his translators' accounts of his own line, attributed to them; names that the site
+# prints only in Hebrew are romanised and keep the Hebrew as another name.
 # People who may be alive (no year of death, born after 1920) carry no years.
 
 schema: 1
@@ -240,6 +243,42 @@ sources:
     published: "Way of the Needle (way-of-needle.blogspot.com), Nitzan Oren's Hebrew blog, 13 January 2019; the author's own account of meeting Li Guoliang with his teacher Zhou"
     foundAt: "https://way-of-needle.blogspot.com/2019/01/blog-post.html"
     changes: "Read in full on 2026-12-06 in a browser (Hebrew). Facts only; the text stays on the site."
+  - id: "iaw-about"
+    title: "About (אודות)"
+    creators: [Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/14881493149114931514.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Nitzan Oren on his own training and teachers, and on Jonathan Bluestein's, as the head of the school they belong to."
+  - id: "iaw-retrospect"
+    title: "Retrospect, a look back (רטרוספקטיבה - מבט לאחור)"
+    creators: [Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/mystory.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Nitzan Oren on meeting his teacher's teacher Li Guoliang in Tianjin."
+  - id: "iaw-xingyi-history"
+    title: "Xing Yi Quan: history (היסטוריה)"
+    creators: [Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/xingyiquan2.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text."
+  - id: "iaw-li-zhongxuan-1"
+    title: "The martial world that has passed, part 1 (עולם אמנויות הלחימה שחלף עבר)"
+    creators: [Li Zhongxuan, translated into Hebrew by Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/oldmasters1.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Li Zhongxuan's memories in Oren's translation, with Oren's note on Li Cunyi at the end; the page does not name the Chinese book."
+  - id: "iaw-li-zhongxuan-2"
+    title: "The martial world that has passed, part 2 (עולם אמנויות הלחימה שחלף עבר)"
+    creators: [Li Zhongxuan, translated into Hebrew by Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/oldmasters2.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Li Zhongxuan's memories in Oren's translation; the page does not name the Chinese book."
+  - id: "iaw-li-xuzhou"
+    title: "Grandmaster Li Xuzhou (גראנדמאסטר - לי שו ג'ואו)"
+    creators: [Jonathan Bluestein (Hebrew translation), on Nitzan Oren's blog]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/3/post/2009/06/39.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Blog post of 16 June 2009, a translation; the page does not name the original. Its Hebrew spelling would also read Li Shuzhou; taken here as the chart's Li Xuzhou, who has the same teacher and students."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -264,7 +303,7 @@ people:
   # Before the generation rows
   - {id: "yue-fei", note: "Legendary founder; the chart joins him to Ji Longfeng with a striped line."}
   - {id: "the-shaolin-temple", note: "Drawn as a green box, joined to Ji Longfeng by a two-way arrow marked \"Knowledge exchange\"."}
-  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662", note: "cdk-xingyi-yiquan gives 1602-1683 or 1588-1682."}
+  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662", note: "cdk-xingyi-yiquan gives 1602-1683 or 1588-1682. iaw-xingyi-history thinks he, not Yue Fei, most likely made the art, drawing on writings credited to Yue Fei."}
   - {id: "cao-jiwu"}
   - {id: "li-shiming"}
   - {id: "dai-lingbang"}
@@ -318,7 +357,7 @@ people:
   - {id: "su-mengchun", generation: 2}
   - {id: "zhang-yaoxi", generation: 2}
   - {id: "liu-fengchun", generation: 2}
-  - {id: "li-xuzhou", generation: 2}
+  - {id: "li-xuzhou", generation: 2, note: "Born 1903 in Rongcheng, Hebei, died 1962 [iaw-li-xuzhou]."}
   - {id: "song-huchen", generation: 2}
   - {id: "song-tielin", generation: 2}
   - {id: "zhang-gen", generation: 2}
@@ -736,6 +775,12 @@ people:
   - {id: "ellis-amdur"}
   - {id: "lam-kam-chuen"}
   - {id: "liu-fengming"}
+  - {id: "xu-fanzeng", note: "Name romanised from the Hebrew of iaw-li-xuzhou (שו פאן זנג); not checked against Chinese."}
+  - {id: "zhou-lianju", note: "Name romanised from the Hebrew of iaw-li-xuzhou (ג'ואו ליאן ג'ו); not checked against Chinese."}
+  - {id: "meng-hongfu", note: "Name romanised from the Hebrew of iaw-li-xuzhou (מנג הונג פו); not checked against Chinese. Dead by 2009 [iaw-li-xuzhou]."}
+  - {id: "zhang-changtai", note: "Name romanised from the Hebrew of iaw-li-xuzhou (ג'אנג צ'אנג טאי); not checked against Chinese. Living in 2009 [iaw-li-xuzhou]; name and links only."}
+  - {id: "yang-yuebo", note: "Name romanised from the Hebrew of iaw-li-xuzhou (יאנג יואה בו); not checked against Chinese. Dead by 2009 [iaw-li-xuzhou]."}
+  - {id: "zhang-kefa", note: "Name romanised from the Hebrew of iaw-li-xuzhou (ג'אנג קי פה); not checked against Chinese. Living in 2009 [iaw-li-xuzhou]; name and links only."}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -823,13 +868,13 @@ links:
   - {teacher: yu-hualong, student: george-xu, kind: disciple}
   - {teacher: george-xu, student: neil-ripsky, kind: disciple}
   - {teacher: george-xu, student: jason-argos, kind: disciple, confidence: medium, note: "Drawn in yellow, the lower part striped; the chart does not say what that means."}
-  - {teacher: li-luoneng, student: che-yizhai, kind: disciple, note: "Also: cfi-che-xingyi (from 1856)."}
+  - {teacher: li-luoneng, student: che-yizhai, kind: disciple, note: "Also: cfi-che-xingyi (from 1856), iaw-xingyi-history."}
   - {teacher: li-luoneng, student: li-taihe, kind: disciple}
-  - {teacher: li-luoneng, student: liu-qilan, kind: disciple}
-  - {teacher: li-luoneng, student: guo-yunshen, kind: disciple, note: "Also: cfi-di-guoyong-2."}
+  - {teacher: li-luoneng, student: liu-qilan, kind: disciple, note: "Also: iaw-xingyi-history."}
+  - {teacher: li-luoneng, student: guo-yunshen, kind: disciple, note: "Also: cfi-di-guoyong-2, iaw-xingyi-history."}
   - {teacher: li-luoneng, student: he-yunheng, kind: disciple}
   - {teacher: li-luoneng, student: bai-xiyuan, kind: disciple}
-  - {teacher: li-luoneng, student: song-shirong, kind: disciple}
+  - {teacher: li-luoneng, student: song-shirong, kind: disciple, note: "Also: iaw-xingyi-history."}
   - {teacher: che-yizhai, student: fan-yongqing, kind: disciple, note: "Also: cfi-che-xingyi."}
   - {teacher: che-yizhai, student: li-fuzhen, kind: disciple, note: "Also: cfi-che-xingyi."}
   - {teacher: che-yizhai, student: liu-jian, kind: disciple}
@@ -872,7 +917,7 @@ links:
   - {teacher: wang-jiwu, student: wang-lianyi, kind: disciple}
   - {teacher: zhang-baoyang, student: du-fu-kun, kind: disciple}
   - {teacher: liu-qilan, student: wang-fuyuan, kind: disciple, note: "Also: cfi-feng-zhiqiang."}
-  - {teacher: liu-qilan, student: li-cunyi, kind: disciple, note: "Also: won-li-zhongxuan-1."}
+  - {teacher: liu-qilan, student: li-cunyi, kind: disciple, note: "Also: won-li-zhongxuan-1, iaw-li-zhongxuan-1."}
   - {teacher: liu-qilan, student: liu-wenhua, kind: disciple}
   - {teacher: liu-qilan, student: geng-jishan, kind: disciple}
   - {teacher: liu-qilan, student: zhang-zhankui, kind: disciple}
@@ -887,11 +932,11 @@ links:
   - {teacher: li-cunyi, student: hao-enguang, kind: disciple}
   - {teacher: li-cunyi, student: liu-yunji, kind: disciple}
   - {teacher: li-cunyi, student: fu-jianqiu, kind: disciple}
-  - {teacher: li-cunyi, student: xue-dian, kind: disciple, note: "Also: cdk-li-zhongxuan."}
+  - {teacher: li-cunyi, student: xue-dian, kind: disciple, note: "Also: cdk-li-zhongxuan, iaw-li-zhongxuan-1."}
   - {teacher: li-cunyi, student: li-bintang, kind: disciple}
   - {teacher: li-cunyi, student: zhang-junfeng, kind: disciple, note: "Also: cdk-tang-shou-dao (Hebei xingyi, privately in Tianjin)."}
   - {teacher: li-cunyi, student: chu-guiting, kind: disciple, note: "Also: cdk-authentic-xingyi (a top disciple)."}
-  - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple, note: "Also: cfi-di-guoyong-1. Also: cdk-li-zhongxuan."}
+  - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple, note: "Also: cfi-di-guoyong-1. Also: cdk-li-zhongxuan, iaw-li-zhongxuan-1."}
   - {teacher: li-cunyi, student: jiang-rongqiao, kind: disciple}
   - {teacher: huang-bonian, student: fu-shuyun, kind: disciple}
   - {teacher: huang-bonian, student: he-fusheng, kind: disciple}
@@ -935,7 +980,7 @@ links:
   - {teacher: zhou-mingtai, student: zhang-yaoxi, kind: informal, note: "Marked \"(taught as friends)\"."}
   - {teacher: su-mengchun, student: gong-kuifeng, kind: disciple}
   - {teacher: zhang-yaoxi, student: gong-kuifeng, kind: disciple}
-  - {teacher: gong-kuifeng, student: zhou-jingxuan, kind: disciple}
+  - {teacher: gong-kuifeng, student: zhou-jingxuan, kind: disciple, note: "Also: iaw-about (Hebei line)."}
   - {teacher: qian-yusheng, student: zhao-fujiang, kind: disciple}
   - {teacher: zhao-huazhang, student: zhao-fujiang, kind: disciple}
   - {teacher: zhao-fujiang, student: zhou-jingxuan, kind: student, note: "Dashed line with arrows. Also: cdk-lost-art (a long-term student). cdk-master-zhou calls Zhao one of Zhou's grand-teachers, from whom he learned most."}
@@ -1068,17 +1113,17 @@ links:
   - {teacher: lee-ying-arng, student: wu-ahn-ming, kind: disciple}
   - {teacher: wu-ahn-ming, student: tyrone-jackson, kind: disciple}
   - {teacher: tyrone-jackson, student: richard-clear, kind: disciple}
-  - {teacher: song-shirong, student: li-xuzhou, kind: disciple}
+  - {teacher: song-shirong, student: li-xuzhou, kind: disciple, note: "iaw-li-xuzhou: taught by Song Shirong in person but accepted as a student by his son Song Huchen (see that link)."}
   - {teacher: song-shirong, student: song-huchen, kind: disciple}
   - {teacher: song-shirong, student: song-tielin, kind: disciple}
-  - {teacher: li-xuzhou, student: lu-zhongren, kind: disciple}
-  - {teacher: li-xuzhou, student: zhang-guiliang, kind: disciple}
-  - {teacher: lu-zhongren, student: li-guoliang, kind: informal, note: "Marked \"(taught as a friend)\". won-retrospective, by a student of this line, calls Li Guoliang the first personal disciple of Lu Zhongren, the developer of structure theory, only 12 years his junior."}
-  - {teacher: li-guoliang, student: zhou-jingxuan, kind: disciple, note: "Also: cdk-master-zhou (much of his Xing Yi Quan). Also: won-retrospective (took Zhou as a personal disciple and taught him xingyiquan and structure theory)."}
+  - {teacher: li-xuzhou, student: lu-zhongren, kind: disciple, note: "Also: iaw-li-xuzhou."}
+  - {teacher: li-xuzhou, student: zhang-guiliang, kind: disciple, note: "Also: iaw-li-xuzhou."}
+  - {teacher: lu-zhongren, student: li-guoliang, kind: informal, note: "Marked \"(taught as a friend)\". won-retrospective, by a student of this line, calls Li Guoliang the first personal disciple of Lu Zhongren, the developer of structure theory, only 12 years his junior. iaw-retrospect, an earlier version of the same account on Oren's older site, says the same."}
+  - {teacher: li-guoliang, student: zhou-jingxuan, kind: disciple, note: "Also: cdk-master-zhou (much of his Xing Yi Quan). Also: won-retrospective (took Zhou as a personal disciple and taught him xingyiquan and structure theory), iaw-retrospect, iaw-about."}
   - {teacher: zhang-guiliang, student: wu-bingwen, kind: disciple}
   - {teacher: wu-bingwen, student: nitzan-oren, kind: disciple, note: "Also: cdk-lost-art (Song style Xing Yi Quan)."}
-  - {teacher: zhou-jingxuan, student: nitzan-oren, kind: disciple, note: "Also: cdk-master-zhou (by his side daily for seven years), cdk-lost-art (his top disciple). Also: won-retrospective (the author calls him \"my teacher Zhou\")."}
-  - {teacher: nitzan-oren, student: jonathan-bluestein, kind: disciple, note: "Also: cdk-master-zhou."}
+  - {teacher: zhou-jingxuan, student: nitzan-oren, kind: disciple, note: "Also: cdk-master-zhou (by his side daily for seven years), cdk-lost-art (his top disciple). Also: won-retrospective (the author calls him \"my teacher Zhou\"), iaw-about (Xingyi and Jingang Bashi)."}
+  - {teacher: nitzan-oren, student: jonathan-bluestein, kind: disciple, note: "Also: cdk-master-zhou, iaw-about."}
   - {teacher: jonathan-bluestein, student: yaniv-cohen, kind: disciple}
   - {teacher: jonathan-bluestein, student: noam-klement, kind: disciple}
   - {teacher: song-huchen, student: dong-xiusheng, kind: disciple}
@@ -1279,15 +1324,15 @@ links:
   - {teacher: "wang-xiangzhai", student: "yu-yongnian", kind: "uncertain", source: "cdk-xingyi-yiquan", note: "Disputed. The article's text calls him Wang's grand-student, a caption calls him one of Wang's notable students. Also: cdk-yiquan-essentials (calls him Wang's student 于永年, died 2014)."}
   - {teacher: "bu-enfu", student: "cui-fushan", kind: "student", source: "cdk-xingyi-yiquan", note: "Called Wang Xiangzhai's grand-student."}
   - {teacher: "yao-zongxun", student: "kenichi-sawai", kind: "student", source: "cdk-xingyi-yiquan", note: "Wang did not care to teach Sawai himself; Sawai learned mostly from Yao."}
-  - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "cdk-lost-art", note: "Zhou was his grand-teacher, but he learned most of his Pigua and some of his Xingyi from him directly. Also: cdk-master-zhou (studied under him on two occasions)."}
+  - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "cdk-lost-art", note: "Zhou was his grand-teacher, but he learned most of his Pigua and some of his Xingyi from him directly. Also: cdk-master-zhou (studied under him on two occasions), iaw-about (a month of daily training at Zhou's workshop in Israel; later Xingyi and Pigua with Zhou in China)."}
   - {teacher: "zheng-huaixian", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Training in various arts, the author thinks most likely xingyi."}
   - {teacher: "chow-chang-hoon", student: "bp-chan", kind: "uncertain", source: "cdk-bp-chan", note: "Disputed. Chan may have learned xingyi from him; the author could not confirm it."}
-  - {teacher: "li-cunyi", student: "tang-weilu", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe. Also: won-li-zhongxuan-2."}
-  - {teacher: "li-cunyi", student: "guo-zizhang", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe. Also: won-li-zhongxuan-2."}
-  - {teacher: "tang-weilu", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1."}
-  - {teacher: "shang-yunxiang", student: "li-zhongxuan", kind: "disciple", source: "cdk-li-zhongxuan", note: "Accepted him as a disciple. Also: won-li-zhongxuan-1."}
-  - {teacher: "xue-dian", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1."}
-  - {teacher: "tang-weilu", student: "ding-zhitao", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1."}
+  - {teacher: "li-cunyi", student: "tang-weilu", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe. Also: won-li-zhongxuan-2, iaw-li-zhongxuan-2."}
+  - {teacher: "li-cunyi", student: "guo-zizhang", kind: "student", source: "cdk-li-zhongxuan", note: "In Ninghe. Also: won-li-zhongxuan-2, iaw-li-zhongxuan-2."}
+  - {teacher: "tang-weilu", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1, iaw-li-zhongxuan-1."}
+  - {teacher: "shang-yunxiang", student: "li-zhongxuan", kind: "disciple", source: "cdk-li-zhongxuan", note: "Accepted him as a disciple. Also: won-li-zhongxuan-1, iaw-li-zhongxuan-1."}
+  - {teacher: "xue-dian", student: "li-zhongxuan", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1, iaw-li-zhongxuan-1."}
+  - {teacher: "tang-weilu", student: "ding-zhitao", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1, iaw-li-zhongxuan-1, iaw-li-zhongxuan-2."}
   - {teacher: "zhang-junfeng", student: "hong-yimian", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with her siblings."}
   - {teacher: "zhang-junfeng", student: "hong-yiwen", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with his siblings."}
   - {teacher: "chu-guiting", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi", note: "Taiji, xingyi and weapons."}
@@ -1295,3 +1340,12 @@ links:
   - {teacher: "wang-shujin", student: "ellis-amdur", kind: "student", source: "cdk-reminiscing", note: "From 1977."}
   - {teacher: "yu-yongnian", student: "lam-kam-chuen", kind: "uncertain", source: "cdk-yiquan-essentials", note: "Disputed. The post calls him a student or a grand-student of Yu Yongnian."}
   - {teacher: "liu-fengming", student: "song-guobin", kind: "disciple", source: "cdk-longsword", note: "Xinyi Liuhe miao dao."}
+  - {teacher: "song-huchen", student: "li-xuzhou", kind: "student", source: "iaw-li-xuzhou", note: "Accepted him as a student; Li had also been taught by Song Shirong himself."}
+  - {teacher: "li-guoliang", student: "nitzan-oren", kind: "informal", source: "iaw-retrospect", note: "Checked and corrected his standing and short power on a visit to Tianjin; iaw-about says Oren had personal guidance from Zhou's teachers."}
+  - {teacher: "wu-bingwen", student: "nitzan-oren", kind: "student", source: "iaw-about", note: "Accepted him as a student and taught him the Song line's five phases. The chart draws a disciple line."}
+  - {teacher: "li-xuzhou", student: "xu-fanzeng", kind: "student", source: "iaw-li-xuzhou"}
+  - {teacher: "li-xuzhou", student: "zhou-lianju", kind: "student", source: "iaw-li-xuzhou"}
+  - {teacher: "li-xuzhou", student: "meng-hongfu", kind: "student", source: "iaw-li-xuzhou"}
+  - {teacher: "li-xuzhou", student: "zhang-changtai", kind: "student", source: "iaw-li-xuzhou"}
+  - {teacher: "li-xuzhou", student: "yang-yuebo", kind: "student", source: "iaw-li-xuzhou"}
+  - {teacher: "li-xuzhou", student: "zhang-kefa", kind: "student", source: "iaw-li-xuzhou"}

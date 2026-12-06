@@ -104,7 +104,10 @@ const NAV = [
 // Chinese characters inside English text get lang="zh", so screen readers and fonts pick them up
 // as Chinese. Only text between tags is touched, never attributes.
 const HAN = /[\p{Script=Han}][\p{Script=Han}\u3000-\u303f\uff00-\uffef·]*/gu;
-const markChinese = (html) => html.replace(/>([^<]+)</g, (m, t) => `>${t.replace(HAN, (x) => `<span lang="zh">${x}</span>`)}<`);
+// Hebrew (names and titles from Hebrew sources) gets lang="he" and dir="rtl" the same way.
+const HEB = /[\u05D0-\u05EA](?:[\u0590-\u05FF-]|&#39;|'|\s(?=[\u05D0-\u05EA]))*/gu;
+const markChinese = (html) =>
+  html.replace(/>([^<]+)</g, (m, t) => `>${t.replace(HAN, (x) => `<span lang="zh">${x}</span>`).replace(HEB, (x) => `<span lang="he" dir="rtl">${x}</span>`)}<`);
 const shorten = (s, n = 160) => (s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, "")}…`);
 const jsonLd = (o) => `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", ...o }).replace(/</g, "\\u003c")}</script>`;
 

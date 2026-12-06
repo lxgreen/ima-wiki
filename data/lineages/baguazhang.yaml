@@ -226,6 +226,12 @@ sources:
     published: "Way of the Needle (way-of-needle.blogspot.com), Nitzan Oren's Hebrew blog, 29 October 2016; his translation of excerpts of Li Zhongxuan's memoir, with his notes on Li Cunyi and Li Zhongxuan"
     foundAt: "https://way-of-needle.blogspot.com/2016/10/blog-post_29.html"
     changes: "Read in full on 2026-12-06 in a browser (Hebrew). Facts only; the text stays on the site."
+  - id: "iaw-li-zhongxuan-1"
+    title: "The martial world that has passed, part 1 (עולם אמנויות הלחימה שחלף עבר)"
+    creators: [Li Zhongxuan, translated into Hebrew by Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/oldmasters1.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Li Zhongxuan's memories in Oren's translation, with Oren's note on Li Cunyi at the end; the page does not name the Chinese book."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -500,4 +506,4 @@ links:
   - {teacher: "gong-baotian", student: "wang-zhuangfei", kind: "student", source: "cdk-authentic-xingyi"}
   - {teacher: "wang-zhuangfei", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi"}
   - {teacher: "dong-menglin", student: "dong-haichuan", kind: "uncertain", source: "cdk-bagua-history", note: "Disputed. One of several origin theories the article sets out; Dong Haichuan's own account is another. Also: cdk-dong-haichuan."}
-  - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student."}
+  - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student. Also: iaw-li-zhongxuan-1."}
