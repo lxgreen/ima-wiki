@@ -34,7 +34,13 @@ sources:
     creators: [Rick Matz]
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 3 May 2013; an excerpt of the Kung Fu Tea essay (S20)"
     foundAt: "http://cookdingskitchen.blogspot.com/2013/05/lau-bun-one-of-kung-fu-pioneers.html"
-    changes: "Read on 2026-12-06 through a page summary, not the full text (the site is not reachable from the agent's network); names and characters to be checked against the page. Facts only; the text stays on the site."
+    changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. Facts only; the text stays on the site."
+  - id: "cdk-lau-bun-pioneer"
+    title: "Kung Fu Pioneer, Lau Bun"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 1 June 2018; an excerpt of a Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2018/06/kung-fu-pioneer-lau-bun.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -68,6 +74,9 @@ people:
   - {id: "lui-charn"}
   - {id: "tam-sam", note: "Founder of Buk Sing 北勝 [S18]. Dates 1873–1942 in the research file are marked ⚠ not in S18 or S19, so they are left out here."}
   - {id: "lau-bun", born: 1891, note: "Born 1891 in Taishan, Guangdong [cdk-lau-bun]. His early teachers may have shown him Hung Gar and Mok Gar; he also learned a Shaolin Five Animals form from his teacher's wife, who is not named [cdk-lau-bun]."}
+  - {id: "bing-chan"}
+  - {id: "jew-long"}
+  - {id: "larry-johnson"}
 
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar."}
@@ -88,3 +97,6 @@ links:
   - {teacher: "jeong-yim", student: "lui-charn", kind: "student", source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
   - {teacher: "lui-charn", student: "tam-sam", kind: "student", source: "s18", note: "en.wikipedia warns that accounts of Tam Sam's training and split from Lui Charn vary and should be treated with caution [S18]."}
   - {teacher: "yuen-hai", student: "lau-bun", kind: "student", source: "cdk-lau-bun", note: "Became his teacher's successor."}
+  - {teacher: "lau-bun", student: "bing-chan", kind: "student", source: "cdk-lau-bun-pioneer", note: "An instructor he trained in San Francisco."}
+  - {teacher: "lau-bun", student: "jew-long", kind: "student", source: "cdk-lau-bun-pioneer", note: "Called his actual successor."}
+  - {teacher: "jew-long", student: "larry-johnson", kind: "student", source: "cdk-lau-bun-pioneer"}

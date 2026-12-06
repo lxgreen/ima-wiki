@@ -29,6 +29,12 @@ sources:
     title: "Zhou Kunmin, A study on the origins of Okinawa Karate and Southern Shaolin Boxing from Quanzhou, trans. Andreas Quast"
     foundAt: "https://ryukyu-bugei.com/?p=8479"
     changes: "Read for the lineage research (lineage site, summary-only). Translated essay in an Urasoe City report; the author is president of a Quanzhou Wuzuquan association (partisan). Not checked."
+  - id: "cdk-white-crane"
+    title: "Ding Number Seven and the Origins of White Crane Boxing"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 1 July 2022; an excerpt of a Kung Fu Tea article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2021/06/ding-number-seven-and-origins-of-white.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -75,7 +81,7 @@ people:
 links:
   - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公)."}
   - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
-  - {teacher: "fang-qiniang", student: "zheng-li", kind: "student", source: "s4", note: "Also: S3, S8. Chief of 24 disciples per the gazetteer as read by Judkins [S4]; Zhou Kunmin cites a Chuan Quan-pu giving 28 disciples [S8]."}
+  - {teacher: "fang-qiniang", student: "zheng-li", kind: "student", source: "s4", note: "Also: S3, S8. Chief of 24 disciples per the gazetteer as read by Judkins [S4]; Zhou Kunmin cites a Chuan Quan-pu giving 28 disciples [S8]. Also: cdk-white-crane."}
   - {teacher: "fang-qiniang", student: "zeng-si", kind: "student", source: "s1", note: "Pan family list 方掌光 → 方七娘 → 曾四 → 潘賢 → 潘堆金 → … (lineage-internal). In the gazetteer the two are husband and wife who taught together [S3]."}
   - {teacher: "zeng-si", student: "pan-xian", kind: "student", source: "s1", note: "Lineage-internal list."}
   - {teacher: "pan-xian", student: "pan-duijin", kind: "student", source: "s1", note: "Lineage-internal list."}

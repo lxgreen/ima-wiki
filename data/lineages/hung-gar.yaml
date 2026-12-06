@@ -33,6 +33,18 @@ sources:
     title: "Ling Nan Hung Kuen exhibition: community page, City University of Hong Kong"
     foundAt: "https://www.cityu.edu.hk/bg/exhibitions/ling-nan-hung-kuen/community.html"
     changes: "Read for the lineage research (scholarship, summary-only). University exhibition page; could not be opened for verification, so claims from it are unchecked."
+  - id: "cdk-wfh-legacy"
+    title: "The Legacy of Hung Gar's Wong Fei Hung"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 13 March 2023; an excerpt of a book review (Crane in the Tiger's Shadow)"
+    foundAt: "https://cookdingskitchen.blogspot.com/2023/03/the-legacy-of-hung-gars-wong-fei-hung.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "cdk-chiu-wai"
+    title: "Hung Gar Master Chiu Wai"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 18 September 2010; quotes Curtis Kautzman's Kung Fu Magazine article"
+    foundAt: "https://cookdingskitchen.blogspot.com/2010/09/hung-gar-master-chiu-wai.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -74,12 +86,14 @@ people:
   - {id: "lau-cham", years: "not found"}
   - {id: "lau-kar-leung", years: "not found"}
   - {id: "zhu-yuzhai", note: "Wrote the Wong Fei-hung biography 黃飛鴻別傳, a source of much later lore; co-author/publisher of Lam Sai-wing's manuals. No scholarly assessment of its reliability found."}
+  - {id: "chiu-kow", born: 1895, died: 1995, note: "1895-1995 [cdk-chiu-wai]."}
+  - {id: "siu-ying", born: 1904, died: 2002, note: "1904-2002 [cdk-chiu-wai]."}
 
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
   - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia; the research file treats Luk Ah-choi as semi-legendary (not marked LEGEND)."}
-  - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found')."}
+  - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found'). Also: cdk-wfh-legacy (the author's view)."}
   - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5."}
   - {teacher: "tit-kiu-saam", student: "lam-fuk-sing", kind: "student", source: "s12", note: "Also: S13."}
   - {teacher: "lam-fuk-sing", student: "wong-fei-hung", kind: "student", source: "s12", note: "Also: S13, S14. Iron Wire form at age 13 [S14]."}
@@ -96,3 +110,8 @@ links:
   - {teacher: "chiu-kau", student: "chiu-wai", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described."}
   - {teacher: "lau-cham", student: "lau-kar-leung", kind: "student", source: "s12", note: "Family. Also: S16. Lau family line."}
   - {teacher: "lam-sai-wing", student: "zhu-yuzhai", kind: "student", source: "s13", note: "Also: S16."}
+  - {teacher: "luk-ah-choi", student: "wong-kei-ying", kind: "student", source: "cdk-wfh-legacy", note: "The view of most historians, as the post says; its author himself favours Wong Tai as the teacher."}
+  - {teacher: "lam-sai-wing", student: "chiu-kow", kind: "disciple", source: "cdk-chiu-wai"}
+  - {teacher: "lam-sai-wing", student: "siu-ying", kind: "disciple", source: "cdk-chiu-wai"}
+  - {teacher: "chiu-kow", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His father, from age seven."}
+  - {teacher: "siu-ying", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His mother, from age seven."}

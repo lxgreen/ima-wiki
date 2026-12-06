@@ -57,7 +57,13 @@ sources:
     title: "Prof. dr. Dan K.J. Vercammen"
     published: "Taoist-Lifestyle.Com (taoist-lifestyle.com), the school site of Dan K.J. Vercammen and Angela Verkade"
     foundAt: "https://www.taoist-lifestyle.com/dan-vercammen"
-    changes: "Read on 2026-12-06 through a page summary, not the full text; names and characters to be checked against the page. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+    changes: "Read on 2026-12-06 through a page summary, then checked against the full text in a browser the same day. The school's own account of its teachers, written by their students: attributed, not asserted. Facts only; the text stays on the site."
+  - id: "cdk-white-eyebrow"
+    title: "The Legacy of the White Eyebrow Monk"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 27 November 2013"
+    foundAt: "https://cookdingskitchen.blogspot.com/2013/11/the-legacy-of-white-eyebrow-monk.html"
+    changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -117,6 +123,9 @@ people:
   - {id: "chan-dak"}
   - {id: "jie-kon-sieuw"}
   - {id: "dan-vercammen"}
+  - {id: "luo-rongqiang", note: "Also called Mai Yu Qiang [cdk-white-eyebrow]."}
+  - {id: "jun-gen"}
+  - {id: "lao-siu-leung"}
 
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
@@ -163,3 +172,5 @@ links:
   - {teacher: "lam-yiu-gwai", student: "lee-fat", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "chan-dak", kind: "student", source: "s25"}
   - {teacher: "jie-kon-sieuw", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Bak Mei and other southern arts."}
+  - {teacher: "jun-gen", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Long Ying (Dragon), from 1957."}
+  - {teacher: "lao-siu-leung", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Bak Mei, from 1960."}
