@@ -5,12 +5,20 @@ name: Shaolin Jingang Bashi
 hanzi: 少林金剛八势
 alsoKnownAs: [Jin Gang Ba Shi]
 family: Northern arts
-summary: A rare Shaolin art kept alive by Shi Yushan and passed on through Tian Jinzhong, as Jonathan Bluestein's guest article on Cook Ding's Kitchen outlines it. Read through a page summary; the page does not make clear how the later forms are grouped.
+summary: A rare Shaolin art kept alive by Shi Yushan and passed on through Tian Jinzhong, as Jonathan Bluestein's guest article on Cook Ding's Kitchen outlines it. Read through a page summary; the page does not make clear how the later forms are grouped. Nitzan Oren's Hebrew site for Zhou Jingxuan's school gives the order of training as Xiang Long standing and eight basic patterns, then the hard hands, the soft hands, the linked hands and Qing Long Quan.
 taughtIn:
   - {lineage: bajiquan, person: tian-jinzhong}
+  - {lineage: bajiquan, person: zhou-jingxuan}
 sources:
   - {title: "A Lost Martial Art (guest article \"The Lost Art of Buddah's Guardian\")", by: Jonathan Bluestein, url: "http://cookdingskitchen.blogspot.com/2015/09/a-lost-martial-art.html", year: 2015}
+  - {title: "Shaolin Jingang Bashi (שאולין - ג'ין גאנג בה שה), from a saved copy of the offline site", by: Nitzan Oren, url: "http://internalarts.weebly.com/151314881493150014971503---149014971503-1490148815041490-14891492-15131492.html"}
+  - {title: "Jingang Bashi standing (עמידות עמוד), from a saved copy of the offline site", by: Nitzan Oren, url: "http://internalarts.weebly.com/jingang-zhanzhuang.html"}
 sections:
+  - name: Foundations
+    note: "From Nitzan Oren's site: training starts with these."
+    items:
+      - {name: Xiang Long Zhuang, note: "Subduing the Dragon, called the most basic standing of the art."}
+      - {name: Eight basic patterns, note: "Each builds one of eight powers. The site then teaches the hard hands and the soft hands as their variations; its Hebrew does not show whether its hard hands are the Firm Hands or the Hard Hands below."}
   - name: Firm Hands
     note: "Printed as 六十四硬手."
     items: ["Liu He Ba Shi | 六合八式", "Jin Gang Ba Shi | 金刚八式", "Wen Gong Ba Shi | 文功八式", "Wu Gong Ba Shi | 武功八式", "Xing Gong Ba Shi | 行功八式", "Zhuan Gong Ba Shi | 转功八式", "Qun Zhang Ba Shi | 群战八式", "Gong Fa Ba Shi | 功法八式", "Zhan Zhuang | 站桩"]
@@ -18,6 +26,6 @@ sections:
     note: "Printed as 六十四柔手. The page also has Hard Hands (六十四刚手) without naming their parts."
     items: [Xun Huan Zhang, Fan Zi Shou, Zhi Chuo Zhuan Huan, Kun Shou Shi, Shun Feng Sao Ye, Shan Men Zi, Zhai Shen Huan Ying, Ning Bu Bo Lan]
   - name: Hand forms
-    items: [Mian Zhang, Lian Shou Quan, Qing Long Quan, Hei Hu Quan, Luohan Gong]
+    items: [Mian Zhang, {name: Lian Shou Quan, note: "The linked hands: short sets charged through in one breath, as Nitzan Oren's site describes them."}, {name: Qing Long Quan, note: "A long advanced set, also practised slowly [Nitzan Oren's site]."}, Hei Hu Quan, Luohan Gong]
   - name: Weapons
     items: [Wu Hu Duan Men Qiang, Wu Hu Duan Men Dao, Jingang Dao, Jingang Guan Dao, Qing Long Jian]

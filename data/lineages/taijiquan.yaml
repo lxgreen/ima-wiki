@@ -365,6 +365,12 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 27 March 2012; an interview with Franklin Fick"
     foundAt: "https://cookdingskitchen.blogspot.com/2012/03/authentic-xingyiquan.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "iaw-about"
+    title: "About (אודות)"
+    creators: [Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/14881493149114931514.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Nitzan Oren on his own training and teachers, and on Jonathan Bluestein's, as the head of the school they belong to."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -571,6 +577,8 @@ people:
   - {id: "chen-yanxi", note: "Father of Chen Fake [cdk-fu-biography][cdk-fu-progression]; taught at the Mape boxing ground in Henan [cdk-fu-biography]."}
   - {id: "fu-zhensong"}
   - {id: "chu-guiting"}
+  - {id: "nitzan-oren", note: "Living; name and links only. Also practised Li Ruidong's line of taijiquan [iaw-about]."}
+  - {id: "eliyahu-ovadia", note: "Living; name and links only."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -779,3 +787,4 @@ links:
   - {teacher: "chen-zhonghua", student: "yaron-seidman", kind: "disciple", source: "cdk-art-among-clouds", note: "A veteran disciple."}
   - {teacher: "chen-yanxi", student: "fu-zhensong", kind: "student", source: "cdk-fu-biography", note: "Chen style, at Mape. Also: cdk-fu-progression."}
   - {teacher: "yang-chengfu", student: "chu-guiting", kind: "disciple", source: "cdk-authentic-xingyi", note: "Called one of his top disciples."}
+  - {teacher: "eliyahu-ovadia", student: "nitzan-oren", kind: "student", source: "iaw-about", note: "Taijiquan alongside Goju-ryu karate; the style of taiji is not named."}

@@ -71,6 +71,18 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 1 October 2014, guest post"
     foundAt: "https://cookdingskitchen.blogspot.com/2014/10/the-brilliance-of-chinese-longsword.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "iaw-about"
+    title: "About (אודות)"
+    creators: [Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/14881493149114931514.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text. Nitzan Oren on his own training and teachers, and on Jonathan Bluestein's, as the head of the school they belong to."
+  - id: "iaw-jingang"
+    title: "Shaolin Jingang Bashi (שאולין - ג'ין גאנג בה שה)"
+    creators: [Nitzan Oren]
+    published: "Shang Wu Zhai Israel (internalarts.weebly.com), Nitzan Oren's Hebrew site"
+    foundAt: "http://internalarts.weebly.com/151314881493150014971503---149014971503-1490148815041490-14891492-15131492.html"
+    changes: "Read in full on 2026-12-06 from a saved copy of the site (internalarts.weebly.com is offline; the maintainer keeps a snapshot, files dated February 2023). Hebrew; where the site prints no Latin spelling, names are romanised from the Hebrew by the agent and the site gives no Chinese characters. Facts only; the site forbids copying its text."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -118,7 +130,7 @@ people:
   - {id: "wang-lianhe"}
   - {id: "zhou-jingxuan", born: 1964, died: 2014, note: "Also in the Xingyi chart [BJ]. cdk-master-zhou gives his death as January 2015, aged 50. Learned Pigua from two teachers and Baji and Jingang Bashi from two gongfu brothers [cdk-master-zhou]."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade Martial Arts International; name and role only [BJ]."}
-  - {id: "shi-yushan", note: "A contemporary of Li Ruidong (1851-1917), the only one who kept Shaolin Jingang Bashi alive; learned it from a monk whose name is lost [cdk-lost-art]."}
+  - {id: "shi-yushan", note: "A contemporary of Li Ruidong (1851-1917), the only one who kept Shaolin Jingang Bashi alive; learned it from a monk whose name is lost [cdk-lost-art]. iaw-jingang: taught by a monk who had left the temple; known in Tianjin as the Iron Monk for taking blows unharmed; put in charge of a Tianjin martial arts academy, number 11; named Tian Jinzhong his successor."}
   - {id: "wu-xiufeng", note: "Said by many to be the greatest teacher of Bajiquan [cdk-lost-art]."}
   - {id: "tian-jinzhong", died: 1990, note: "Died in 1990, aged 74 [cdk-lost-art]. Taught Shaolin Jingang Bashi as a child by Shi Yushan [cdk-lost-art]."}
   - {id: "zhao-fujiang", died: 2007, note: "Died 2007 [cdk-lost-art]. Called Tian Jinzhong's younger gongfu brother in their Baji line [cdk-master-zhou]."}
@@ -129,6 +141,7 @@ people:
   - {id: "ren-xiangrong", born: 1852, died: 1930, note: "任向荣, 1852-1930 [cdk-versatile-whip]."}
   - {id: "liu-yuchun", note: "刘玉春 [cdk-versatile-whip]. The post names him where the Blue Jade chain has Liu Yushun; kept apart until a source joins them."}
   - {id: "liu-shikui", note: "刘士奎 [cdk-versatile-whip]."}
+  - {id: "xue-qifu", note: "Name romanised from the Hebrew of iaw-about (שואה צ'י פו); not checked against Chinese."}
 
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
@@ -154,16 +167,16 @@ links:
   - {teacher: "peng-zhiqi", student: "zhou-jingxuan", kind: "student", source: "bj"}
   - {teacher: "wang-lianhe", student: "zhou-jingxuan", kind: "student", source: "bj"}
   - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-lost-art (most of his Pigua directly from Zhou, his grand-teacher)."}
-  - {teacher: "shi-yushan", student: "tian-jinzhong", kind: "student", source: "cdk-lost-art", note: "Shaolin Jingang Bashi, as a child."}
-  - {teacher: "wu-xiufeng", student: "tian-jinzhong", kind: "student", source: "cdk-lost-art", note: "Bajiquan."}
+  - {teacher: "shi-yushan", student: "tian-jinzhong", kind: "student", source: "cdk-lost-art", note: "Shaolin Jingang Bashi, as a child. Also: iaw-jingang (named him the successor of the line)."}
+  - {teacher: "wu-xiufeng", student: "tian-jinzhong", kind: "student", source: "cdk-lost-art", note: "Bajiquan. Also: iaw-jingang (Tian joined Baji power to Jingang Bashi)."}
   - {teacher: "wu-xiufeng", student: "zhao-fujiang", kind: "student", source: "cdk-lost-art", note: "Tian Jinzhong's gongfu brother under Wu Xiufeng."}
-  - {teacher: "tian-jinzhong", student: "shen-jiarui", kind: "student", source: "cdk-lost-art", note: "One of two who learned his complete arts."}
-  - {teacher: "tian-jinzhong", student: "sun-zhenyao", kind: "student", source: "cdk-lost-art", note: "One of two who learned his complete arts."}
-  - {teacher: "shen-jiarui", student: "zhou-jingxuan", kind: "disciple", source: "cdk-lost-art", note: "Their top disciple, the only one to receive the art in full."}
-  - {teacher: "sun-zhenyao", student: "zhou-jingxuan", kind: "disciple", source: "cdk-lost-art", note: "Their top disciple, the only one to receive the art in full."}
+  - {teacher: "tian-jinzhong", student: "shen-jiarui", kind: "student", source: "cdk-lost-art", note: "One of two who learned his complete arts. Also: iaw-jingang (among his best students)."}
+  - {teacher: "tian-jinzhong", student: "sun-zhenyao", kind: "student", source: "cdk-lost-art", note: "One of two who learned his complete arts. Also: iaw-jingang (among his best students)."}
+  - {teacher: "shen-jiarui", student: "zhou-jingxuan", kind: "disciple", source: "cdk-lost-art", note: "Their top disciple, the only one to receive the art in full. Also: iaw-about (Jingang Bashi and Bajiquan), iaw-jingang."}
+  - {teacher: "sun-zhenyao", student: "zhou-jingxuan", kind: "disciple", source: "cdk-lost-art", note: "Their top disciple, the only one to receive the art in full. Also: iaw-jingang."}
   - {teacher: "tian-jinzhong", student: "zhou-jingxuan", kind: "informal", source: "cdk-lost-art", note: "Corrected and taught at times by Tian himself. cdk-master-zhou calls Tian his grand-teacher."}
   - {teacher: "zhao-fujiang", student: "zhou-jingxuan", kind: "student", source: "cdk-lost-art", note: "A long-term student. cdk-master-zhou calls Zhao one of his grand-teachers."}
-  - {teacher: "zhou-jingxuan", student: "nitzan-oren", kind: "disciple", source: "cdk-lost-art", note: "His top disciple."}
+  - {teacher: "zhou-jingxuan", student: "nitzan-oren", kind: "disciple", source: "cdk-lost-art", note: "His top disciple. Also: iaw-about (Jingang Bashi, and the basics of Bajiquan and Piguazhang)."}
   - {teacher: "liu-yunqiao", student: "kai-chi-leung", kind: "student", source: "rsf-kai-chi-leung", note: "Top student; the obituary calls him the inheritor of the Wutang system, the thread title Liu's first disciple."}
   - {teacher: "li-dengshan", student: "ren-xiangrong", kind: "student", source: "cdk-versatile-whip", note: "Studied under him early."}
   - {teacher: "li-dengshan", student: "liu-yuchun", kind: "student", source: "cdk-versatile-whip", note: "Studied under him early."}
@@ -172,3 +185,5 @@ links:
   - {teacher: "liu-yuchun", student: "guo-changsheng", kind: "student", source: "cdk-versatile-whip", note: "Taught him all he knew."}
   - {teacher: "liu-yuchun", student: "liu-shikui", kind: "disciple", source: "cdk-versatile-whip"}
   - {teacher: "liu-shikui", student: "guo-changsheng", kind: "informal", source: "cdk-versatile-whip", note: "The post says he taught the Guo family Pigua."}
+  - {teacher: "xue-qifu", student: "zhou-jingxuan", kind: "student", source: "iaw-about", note: "Piguazhang. bj names Peng Zhiqi and Wang Lianhe as his Pigua teachers instead."}
+  - {teacher: "nitzan-oren", student: "jonathan-bluestein", kind: "student", source: "iaw-about", note: "Piguazhang."}
