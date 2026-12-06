@@ -143,19 +143,40 @@ function lineagePage({ doc: l, file }) {
     hasTeacher.add(k.student);
   }
   const roots = (l.people ?? []).map((m) => m.id).filter((id) => !hasTeacher.has(id) && children.has(id));
+  // The chart: each person once, under their first teacher; under any other teacher a small
+  // pointer node that jumps to them. Subtrees fold; deep levels start folded.
+  const OPEN_DEPTH = 3;
   const shown = new Set();
-  const node = (id, via) => {
+  const count = (id, seen = new Set()) => {
+    if (seen.has(id)) return 0;
+    seen.add(id);
+    let n = 0;
+    for (const k of children.get(id) ?? []) if (!seen.has(k.student)) n += 1 + count(k.student, seen);
+    return n;
+  };
+  const node = (id, via, depth) => {
     const m = memberOf.get(id) ?? {};
     const y = years(m);
-    const tag = via && via.kind !== "disciple" ? ` <span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
-    const conf = via?.confidence ? ` <span class="kind">${esc(via.confidence)} confidence</span>` : "";
-    const head = `${personLink(id)}${y ? ` <span class="years">${y}</span>` : ""}${tag}${conf}${via ? ` ${cite(via)}` : ""}`;
-    if (shown.has(id)) return `<li class="${via ? `link-${esc(via.kind)}` : ""}">${head} <span class="sub">(see above)</span></li>`;
+    const kind = via?.kind ?? "root";
+    const tag = via && via.kind !== "disciple" && via.kind !== "student" ? `<span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
+    const conf = via?.confidence ? `<span class="kind">${esc(via.confidence)} confidence</span>` : "";
+    if (shown.has(id))
+      return `<li class="link-${esc(kind)}"><a class="node ghost" href="#p-${esc(id)}" data-jump="${esc(id)}">${esc(people.get(id)?.name ?? id)} <span class="sub">↗</span></a></li>`;
     shown.add(id);
-    const kids = children.get(id) ?? [];
-    return `<li class="${via ? `link-${esc(via.kind)}` : ""}">${head}${kids.length ? `<ul>${kids.map((k) => node(k.student, k)).join("")}</ul>` : ""}</li>`;
+    const kids = (children.get(id) ?? []).filter((k) => k.student !== id);
+    const n = kids.length ? count(id) : 0;
+    const open = depth < OPEN_DEPTH;
+    const srcNo = (k) => {
+      const i = (l.sources ?? []).findIndex((x) => x.id === k.source);
+      return i > 0 ? `<a class="cite" href="#src-${esc(k.source)}" title="${esc(l.sources[i].title)}">[${i + 1}]</a>` : "";
+    };
+    const sc = via ? srcNo(via) : "";
+    const card = `<div class="node" id="p-${esc(id)}"><span class="who">${personLink(id)}${y ? ` <span class="years">${y}</span>` : ""}</span>${tag || conf || sc ? `<span class="meta">${tag}${conf}${sc}</span>` : ""}${kids.length ? `<button type="button" class="fold" aria-expanded="${open}" data-n="${n}" title="${open ? "Fold" : "Show"} ${n} below">${open ? "−" : `+${n}`}</button>` : ""}</div>`;
+    return `<li class="link-${esc(kind)}${kids.length && !open ? " folded" : ""}">${card}${kids.length ? `<ul>${kids.map((k) => node(k.student, k, depth + 1)).join("")}</ul>` : ""}</li>`;
   };
-  const tree = `<ul class="tree">${roots.map((r) => node(r)).join("")}</ul>`;
+  const tree = `<div class="chart-tools"><button type="button" data-all="open">Unfold all</button><button type="button" data-all="fold">Fold to ${OPEN_DEPTH} generations</button><input type="search" class="find" placeholder="Find in this lineage" aria-label="Find in this lineage"><span class="legend">Links come from source [1] unless marked. <i class="l-disciple"></i>disciple <i class="l-student"></i>student <i class="l-legendary"></i>legend or disputed</span></div>
+<div class="stepper" aria-live="polite"></div>
+<div class="chart-wrap"><ul class="chart">${roots.map((r) => node(r, null, 0)).join("")}</ul></div>`;
   const other = (l.links ?? []).filter((k) => !TREE_KINDS.has(k.kind));
   const lic = LICENCE[licenceOf(l)];
   const lines = (l.lines ?? [])
@@ -167,7 +188,7 @@ function lineagePage({ doc: l, file }) {
     .join("");
   const body = `
 <h1 class="title">${esc(l.title)}</h1>
-<p class="lead">${(l.people ?? []).length} people and ${(l.links ?? []).length} links, each link with the source that states it. A lineage is a graph, not a tree: someone with several teachers appears under the first and is marked "see above" under the others.</p>
+<p class="lead">${(l.people ?? []).length} people and ${(l.links ?? []).length} links, each link with the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
 ${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
 <h2>Who taught whom</h2>
