@@ -9,7 +9,7 @@ summary: "Sun Lutang's first book: Xingyi from its stance and five fists to the 
 read:
   - {title: "The Xingyi Manual of Sun Lutang (Brennan Translation, 2015)", url: "https://brennantranslation.wordpress.com/2015/05/01/the-xingyi-manual-of-sun-lutang/", kind: translation}
 claims:
-  - {teacher: {id: yueh-fei}, student: {id: ji-longfeng}, kind: legendary, note: "through Yue Fei's boxing manuals, found in the Zhongnan Mountains", source: brennan-sun-xingyi}
+  - {teacher: {id: yue-fei}, student: {id: ji-longfeng}, kind: legendary, note: "through Yue Fei's boxing manuals, found in the Zhongnan Mountains", source: brennan-sun-xingyi}
   - {teacher: {id: ji-longfeng}, student: {id: cao-jiwu}, kind: student, source: brennan-sun-xingyi}
   - {teacher: {id: cao-jiwu}, student: {id: dai-longbang}, kind: student, source: brennan-sun-xingyi}
   - {teacher: {id: dai-longbang}, student: {id: li-luoneng}, kind: student, source: brennan-sun-xingyi}
