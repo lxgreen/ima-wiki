@@ -18,7 +18,10 @@ Done once by the maintainer, by hand (all done 2026-12-07):
 3. **Turnstile widget.** Cloudflare dashboard → Turnstile → Add widget. Name "Neijia Wiki suggestions",
    hostnames `neijia-wiki.org` and `ima-wiki.alxgreen.workers.dev`, mode Managed. Copy the site key
    and the secret key.
-4. **Secrets on the Worker.** Either in the dashboard (Workers → ima-wiki → Settings → Variables and
+4. **Secrets on the Worker.** Choose type **Secret**, never Text: every deploy from git replaces the
+   Worker's plain-text variables with those in `wrangler.jsonc`, so a Text value disappears at the next
+   push (this happened on 2026-12-07).
+   Either in the dashboard (Workers → ima-wiki → Settings → Variables and
    Secrets → Add, type Secret) or from a terminal in the repository:
    ```
    npx wrangler secret put GITHUB_TOKEN       # paste the token
