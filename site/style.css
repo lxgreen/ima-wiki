@@ -11,6 +11,7 @@
 :root {
   --bg: #f5f1ea; --ink: #161412; --sub: #6a635b; --line: #dad3c8;
   --red: #b8162c; --red-text: #a3142a; --red-soft: rgba(184, 22, 44, 0.08);
+  --tag-bg: rgba(255, 255, 255, 0.62); --tag-line: #c9c0b3;
   --title: "Yuji", serif; --sign: "MaShan", "Yuji", serif;
   --body: "Noto", system-ui, sans-serif; --medium: "NotoMedium", "Noto", system-ui, sans-serif;
   --relief-hi: rgba(255, 255, 255, 0.95); --relief-shade: rgba(60, 45, 25, 0.55);
@@ -21,6 +22,7 @@
 :root[data-theme="yin"] {
   --bg: #121110; --ink: #eee9e1; --sub: #a59e95; --line: #34302c;
   --red: #e8574b; --red-text: #ee7b70; --red-soft: rgba(232, 87, 75, 0.14);
+  --tag-bg: rgba(255, 255, 255, 0.07); --tag-line: #4a4540;
   --relief-hi: rgba(255, 236, 210, 0.22); --relief-shade: rgba(0, 0, 0, 0.95);
   --paper: url("art/paper-dark.png");
   --field: #6e675f;
@@ -101,7 +103,13 @@ h3 { font-family: var(--medium); font-weight: 500; font-size: 15px; margin: 18px
 .hanzi { font-family: var(--sign), "PingFang SC", "Noto Sans CJK SC", serif; color: var(--sub); font-weight: 400; }
 h1 .hanzi { font-size: 0.7em; }
 .note { border-left: 3px solid var(--red); padding: 4px 12px; max-width: 760px; }
-.kind { font-size: 12px; color: var(--sub); border-bottom: 1px dotted var(--sub); white-space: nowrap; }
+/* The kind of a link (student, legendary, exchange...): a small bordered tag on a lighter ground, so it
+   reads as a label, not as article text or a link. Text stays at least 4.5:1 in both themes. */
+.kind, .kinds dt {
+  display: inline-block; font-family: var(--medium); font-size: 12px; line-height: 1.5; padding: 0 7px;
+  color: var(--sub); background: var(--tag-bg); border: 1px solid var(--tag-line); border-radius: 4px;
+  white-space: nowrap; vertical-align: 0.1em;
+}
 .kind-legendary, .kind-uncertain { color: var(--red-text); border-color: var(--red-text); }
 .cite { font-size: 12px; color: var(--sub); text-decoration: none; }
 a.cite { display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; text-align: center; }
@@ -123,7 +131,7 @@ a.cite { display: inline-block; min-width: 24px; min-height: 24px; line-height: 
 .sources { font-size: 14px; padding-left: 22px; }
 .sources li { margin: 6px 0; }
 .sid { font-family: var(--medium); color: var(--sub); margin-right: 4px; }
-.kinds dt { font-family: var(--medium); }
+.kinds dt { margin-bottom: 2px; }
 .kinds dd { margin: 0 0 8px 0; color: var(--sub); }
 .in-lineage { margin-top: 12px; }
 .facts li { margin: 4px 0; }
