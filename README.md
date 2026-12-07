@@ -10,7 +10,8 @@ classic texts behind them. Every claim names its source. Data is CC0, articles a
 - `data/curricula/*.yaml`: outlines of what an art teaches (names and grouping, no amounts).
 - `data/books/`: classic texts (planned).
 - `articles/`: prose pages (Markdown).
-- `scripts/check.mjs`: data checks. `scripts/build.mjs`: the static site.
+- `scripts/check.mjs`: data checks. `scripts/build.mjs`: the static site. `scripts/fonts.mjs`: cuts the
+  Chinese font to the characters in use. `scripts/og.mjs`: draws the link preview picture (run by hand).
 
 ```sh
 npm install
