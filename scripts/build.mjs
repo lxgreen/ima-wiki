@@ -73,47 +73,122 @@ const personLink = (id) => `<a href="${personUrl(id)}">${esc(people.get(id)?.nam
 const years = (x, text = esc) =>
   x.years ? text(x.years) : x.born || x.died ? `${x.born ?? "?"}–${x.died ?? ""}` : "";
 
-// Lineage notes cite sources inline: "[S11]", "[S10][S14]", "[S11, unchecked]", "[cdk-ben-lo]" or a
-// bare "Also: S14, S20". refText(l, base) escapes such a text and turns each ref that names one of the
-// lineage's sources into a small link to that entry of its source list (base: "" on the lineage page,
-// the lineage's URL elsewhere); a bracketed id that only another lineage lists links there. Brackets
-// become a superscript; a bare ref stays a word in the sentence. Anything else stays plain text.
-const REF = /(\s?)\[([^\]\s,]+)(,[^\]]*)?\]|\b([Ss]\d+[a-z]?)\b/g;
-const refLink = (s, label, href) =>
-  `<a class="ref" href="${href}#src-${esc(s.id)}" title="${esc(s.title)}" aria-label="source ${esc(label)}">${esc(label)}</a>`;
+// Lineage notes cite sources inline: "[S11]", "[S10][S14]", "[S11, unchecked]", "[cdk-ben-lo]", a bare
+// "S2 gives …", and lists of further sources: "Also: S14, S20." or "Also: xyq-lu-songgao (met him in
+// Shanghai at 19), xyq-lineage." Readers never see these ids. refs(l, base) gives:
+//   text(raw)          the text escaped, each ref a small link to its entry in the lineage's source
+//                      list, labelled with that entry's number (bracketed: superscript; bare: "source 2")
+//   note(raw, mainIds) the same, with every "Also:" list taken out: an annotated source keeps its words
+//                      ("Met him in Shanghai at 19¹"), the rest join the link's own sources in one
+//                      superscript at the end, without repeating a source the note already cites.
+// base is "" on the lineage page, the lineage's URL elsewhere. A bracketed id that only another lineage
+// lists links there. An id nobody lists stays plain text.
+const REF = /(\s?)\[([^\]\s,]+)(,[^\]]*)?\]|\b([Ss]\d+[a-z]?|[a-z][a-z0-9]*(?:-[a-z0-9]+)+)\b/g;
 const lineageSource = new Map();
 for (const l of lineages)
-  for (const s of l.sources ?? []) if (!lineageSource.has(s.id.toLowerCase())) lineageSource.set(s.id.toLowerCase(), { s, l });
-// True when a note already cites source sid inline, so the link's own source mark would repeat it.
-const citesInline = (note, sid) =>
-  !!note && !!sid && [...String(note).matchAll(REF)].some((m) => (m[2] ?? m[4]).toLowerCase() === String(sid).toLowerCase());
-function refText(l, base = "") {
-  const ids = new Map((l.sources ?? []).map((s) => [String(s.id).toLowerCase(), s]));
-  const find = (id, bracketed) => {
-    const k = id.toLowerCase();
-    if (ids.has(k)) return { s: ids.get(k), href: base };
-    const far = bracketed && !/^s\d/.test(k) ? lineageSource.get(k) : null;
-    return far ? { s: far.s, href: `/lineages/${far.l.id}/` } : null;
+  (l.sources ?? []).forEach((s, i) => {
+    const k = String(s.id).toLowerCase();
+    if (!lineageSource.has(k)) lineageSource.set(k, { s, n: i + 1, l });
+  });
+const refLink = (hit, label = String(hit.n)) =>
+  `<a class="ref" href="${hit.href}#src-${esc(hit.s.id)}" title="${esc(hit.s.title)}" aria-label="source ${hit.n}: ${esc(hit.s.title)}">${esc(label)}</a>`;
+const sup = (hits) => (hits.length ? `<sup class="refs">${hits.map((h) => refLink(h)).join(",")}</sup>` : "");
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+function refs(l, base = "") {
+  const ids = new Map((l.sources ?? []).map((s, i) => [String(s.id).toLowerCase(), { s, n: i + 1, href: base }]));
+  const find = (id, anyLineage) => {
+    const k = String(id).toLowerCase();
+    if (ids.has(k)) return ids.get(k);
+    const far = anyLineage && !/^s\d/.test(k) ? lineageSource.get(k) : null;
+    return far ? { ...far, href: `/lineages/${far.l.id}/` } : null;
   };
-  return (raw) => {
+  // Escapes text and links its refs; returns the html and the sources it cited.
+  const link = (raw) => {
     const text = String(raw);
+    const cited = [];
     let out = "";
     let at = 0;
     let lastSup = -1;
     for (const m of text.matchAll(REF)) {
-      const hit = find(m[2] ?? m[4], !!m[2]);
+      const hit = find(m[2] ?? m[4], !!m[2] || m[4].includes("-"));
       if (!hit) continue;
+      cited.push(hit);
       out += esc(text.slice(at, m.index));
       if (m[2] && m.index + m[1].length > 0) {
-        const link = refLink(hit.s, m[2], hit.href) + (m[3] ? `<span class="ref-note">${esc(m[3])}</span>` : "");
-        if (lastSup === m.index && out.endsWith("</sup>")) out = `${out.slice(0, -6)},${link}</sup>`;
-        else out += `<sup class="refs">${link}</sup>`;
+        const a = refLink(hit) + (m[3] ? `<span class="ref-note">${esc(m[3])}</span>` : "");
+        if (lastSup === m.index && out.endsWith("</sup>")) out = `${out.slice(0, -6)},${a}</sup>`;
+        else out += `<sup class="refs">${a}</sup>`;
         lastSup = m.index + m[0].length;
-      } else out += m[2] ? refLink(hit.s, m[2], hit.href) : refLink(hit.s, m[4], hit.href);
+      } else out += refLink(hit, `source ${hit.n}`);
       at = m.index + m[0].length;
     }
-    return out + esc(text.slice(at));
+    return { html: out + esc(text.slice(at)), cited };
   };
+  // One "Also: a, b (words), c." list starting at i (just after "Also: "), or null if it is not one.
+  const alsoList = (t, i) => {
+    const items = [];
+    for (;;) {
+      const id = /^[A-Za-z0-9][\w-]*/.exec(t.slice(i))?.[0];
+      const hit = id && find(id, true);
+      if (!hit) return null;
+      i += id.length;
+      let words = "";
+      if (/^\s*\(/.test(t.slice(i))) {
+        const open = t.indexOf("(", i);
+        let depth = 0;
+        let j = open;
+        for (; j < t.length; j++) {
+          if (t[j] === "(") depth++;
+          if (t[j] === ")" && --depth === 0) break;
+        }
+        if (j >= t.length) return null;
+        words = t.slice(open + 1, j).trim();
+        i = j + 1;
+      }
+      // "Also: id: what it says." or "Also: id, which says what."
+      // "Also: a and b, as X." gives the words to every source of the list.
+      const lead = !words && [": ", ", which says ", ", as "].find((x) => t.startsWith(x, i));
+      if (lead) {
+        const stop = t.slice(i).search(/\.(\s|$)/);
+        if (stop < 0) return null;
+        let said = t.slice(i + lead.length, i + stop).trim();
+        if (lead === ", as ") said = `as ${said}`;
+        return { items: [...items, { hit }].map((x) => ({ hit: x.hit, words: said })), end: i + stop + 1 };
+      }
+      items.push({ hit, words });
+      if (t.startsWith(", ", i)) { i += 2; continue; }
+      if (t.startsWith(" and ", i)) { i += 5; continue; }
+      if (t[i] === "." || t[i] === ";") i++;
+      else if (i < t.length && !/^\s/.test(t[i])) return null;
+      return { items, end: i };
+    }
+  };
+  const note = (raw, main = []) => {
+    let t = String(raw ?? "");
+    const also = [];
+    for (let at = t.indexOf("Also: "); at >= 0; at = t.indexOf("Also: ", at + 1)) {
+      const list = alsoList(t, at + 6);
+      if (!list) continue;
+      also.push(...list.items);
+      t = (t.slice(0, at) + t.slice(list.end)).replace(/\s{2,}/g, " ");
+      at -= 1;
+    }
+    const { html, cited } = link(t.trim());
+    const seen = new Set(cited.map((h) => h.href + h.s.id));
+    const byWords = new Map();
+    for (const x of also.filter((y) => y.words)) {
+      seen.add(x.hit.href + x.hit.s.id);
+      byWords.set(x.words, [...(byWords.get(x.words) ?? []), x.hit]);
+    }
+    const said = [...byWords].map(([w, hits]) => `${link(cap(w)).html}${sup(hits)}.`);
+    const rest = [...main.filter(Boolean), ...also.filter((x) => !x.words).map((x) => x.hit)].filter((h) => {
+      const k = h.href + h.s.id;
+      return seen.has(k) ? false : (seen.add(k), true);
+    });
+    return [html, ...said].filter(Boolean).join(" ") + sup(rest.sort((a, b) => a.n - b.n));
+  };
+  return { text: (raw) => link(raw).html, note, find };
 }
 
 function sourceCite(s) {
@@ -293,11 +368,9 @@ const TREE_KINDS = new Set(["disciple", "student", "legendary", "uncertain"]);
 function lineagePage({ doc: l, file }) {
   const srcIds = new Map((l.sources ?? []).map((s) => [s.id, s]));
   const firstSrc = l.sources?.[0]?.id;
-  const ref = refText(l);
-  const cite = (k) => {
-    const s = srcIds.get(k.source ?? firstSrc);
-    return s && !citesInline(k.note, s.id) ? `<sup class="refs">${refLink(s, s.id, "")}</sup>` : "";
-  };
+  const R = refs(l);
+  const ref = R.text;
+  const linkNote = (k) => R.note(k.note, [R.find(k.source ?? firstSrc)]);
   const memberOf = new Map((l.people ?? []).map((m) => [m.id, m]));
   const children = new Map();
   const hasTeacher = new Set();
@@ -358,11 +431,11 @@ ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under 
 ${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
 <h2>Who taught whom</h2>
 ${tree}
-${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span>${k.note ? ` ${ref(k.note)}` : ""}${cite(k)}</li>`).join("")}</ul>` : ""}
+${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span> ${linkNote(k)}</li>`).join("")}</ul>` : ""}
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
 <details class="kinds-box"><summary><h2>Kinds of link</h2></summary><dl class="kinds">${kinds}</dl></details>
 <h2>Sources</h2>
-<ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}"><span class="sid">${esc(s.id)}</span> ${sourceCite(s)}${s.changes ? `<br><span class="sub">${esc(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
+<ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${s.changes ? `<br><span class="sub">${esc(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
   page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg">Download the chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
@@ -388,20 +461,16 @@ function personPage(p) {
   const ms = memberships.get(p.id) ?? [];
   const blocks = ms
     .map(({ lineage: l, member: m }) => {
-      const ref = refText(l, `/lineages/${l.id}/`);
-      const c = (k) => {
-        const sid = k.source ?? l.sources?.[0]?.id;
-        const s = (l.sources ?? []).find((x) => x.id === sid);
-        return s && !citesInline(k.note, s.id) ? `<sup class="refs">${refLink(s, s.id, `/lineages/${l.id}/`)}</sup>` : "";
-      };
+      const R = refs(l, `/lineages/${l.id}/`);
+      const ref = R.text;
       const row = (other, k) =>
-        `<li>${personLink(other)} <span class="kind">${esc(k.kind)}</span>${k.note ? ` <span class="sub">${ref(k.note)}</span>` : ""}${c(k)}</li>`;
+        `<li>${personLink(other)} <span class="kind">${esc(k.kind)}</span> <span class="sub">${R.note(k.note, [R.find(k.source ?? l.sources?.[0]?.id)])}</span></li>`;
       const teachers = (l.links ?? []).filter((k) => k.student === p.id);
       const students = (l.links ?? []).filter((k) => k.teacher === p.id);
       const y = years(m, ref);
       return `<section class="in-lineage">
 <h2><a href="/lineages/${l.id}/">${esc(l.title)}</a></h2>
-${y || m.generation != null || m.note ? `<p>${y ? `Years in this lineage's sources: ${y}. ` : ""}${m.generation != null ? `Generation row ${esc(m.generation)}. ` : ""}${m.note ? ref(m.note) : ""}</p>` : ""}
+${y || m.generation != null || m.note ? `<p>${y ? `Years in this lineage's sources: ${y}. ` : ""}${m.generation != null ? `Generation row ${esc(m.generation)}. ` : ""}${m.note ? R.note(m.note) : ""}</p>` : ""}
 ${teachers.length ? `<h3>Teachers</h3><ul>${teachers.map((k) => row(k.teacher, k)).join("")}</ul>` : ""}
 ${students.length ? `<h3>Students</h3><ul>${students.map((k) => row(k.student, k)).join("")}</ul>` : ""}
 </section>`;
