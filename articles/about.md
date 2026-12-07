@@ -15,9 +15,12 @@ lineages (who taught whom), the curricula (what each art teaches), and the class
 ## Where the data came from
 
 The first records were seeded on 6 December 2026 from earlier sourced research on lineages and
-curriculum outlines. The Xing Yi and Xin Yi lineage is
+curriculum outlines, and have grown since from the sources below. Each record names the exact page,
+thread or book behind every claim; this list gathers them by site. The Xing Yi and Xin Yi lineage is
 read from the chart by Nitzan Oren and Jonathan Bluestein and stays under CC BY-SA 4.0 with their
-credit.
+credit. The classic texts themselves are on the [Texts](/books/) page, with books about the arts.
+
+<!-- sources -->
 
 ## Reuse the data
 

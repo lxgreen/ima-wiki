@@ -7,6 +7,7 @@ import { marked } from "marked";
 import { loadData, ROOT, splitItem } from "./data.mjs";
 import { writeBundle, BUNDLE_PATH } from "./bundle.mjs";
 import { readHistory } from "./history.mjs";
+import { groupSources } from "./sources.mjs";
 
 const REPO = "https://github.com/lxgreen/ima-wiki";
 const OUT = join(ROOT, "dist");
@@ -610,8 +611,8 @@ const freeReads = d.reading
 
 // ---- Articles (Markdown) -------------------------------------------------------------------
 
-function articlePage(path, mdFile, editFile, after = "") {
-  const md = readFileSync(join(ROOT, mdFile), "utf8");
+function articlePage(path, mdFile, editFile, after = "", fill = {}) {
+  const md = Object.entries(fill).reduce((m, [k, v]) => m.replace(`<!-- ${k} -->`, () => v), readFileSync(join(ROOT, mdFile), "utf8"));
   const title = md.match(/^#\s+(.+)$/m)?.[1] ?? path;
   const first = md.replace(/^#.*$/m, "").split(/\n\s*\n/).map((x) => x.trim()).find((x) => x && !x.startsWith("#"));
   const description = first?.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").replace(/\s+/g, " ");
@@ -650,7 +651,18 @@ page("people", {
   body: `<h1 class="title">Teachers</h1><p class="lead">Everyone in the lineages, each stored once. ${d.people.length} teachers.</p>${[...byLetter].map(([k, ps]) => `<h2>${esc(k)}</h2><ul class="cols">${ps.map((p) => `<li>${personLink(p.id)}</li>`).join("")}</ul>`).join("")}`,
 });
 
-articlePage("about", "articles/about.md", "articles/about.md");
+// "Where the data came from": every cited site, from the source records, so it never falls behind.
+const SRC = groupSources(d);
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const srcEntry = (e) => {
+  const name = e.url ? `<a href="${esc(e.url)}">${esc(e.name)}</a>` : esc(e.name);
+  if (e.by !== undefined) return `<li>${name}${e.by ? `, ${esc(e.by)}` : ""}${e.published ? ` <span class="sub">(${esc(e.published)})</span>` : ""}${e.chart ? ` <span class="sub">CC BY-SA 4.0; the lineage drawn from it keeps that licence and their credit</span>` : ""}</li>`;
+  return `<li>${name} <span class="sub">${plural(e.pages.size, "page", "pages")}</span></li>`;
+};
+const sourcesHtml = `<p class="sub">${plural(SRC.total, "source", "sources")} in all, from the data as it stands. The count is the number of pages, threads or books cited from each.</p>${SRC.kinds
+  .map((k) => `<h3>${esc(k.label)}</h3><ul class="${k.kind === "charts" || k.entries.length < 4 ? "sources" : "cols sources"}">${k.entries.map(srcEntry).join("")}</ul>`)
+  .join("")}`;
+articlePage("about", "articles/about.md", "articles/about.md", "", { sources: sourcesHtml });
 // Everyone whose work is merged, from the repository's history (authors and Co-authored-by lines), by
 // the name and GitHub account they chose. Never an email address.
 const contributorsHtml = H.contributors.length
