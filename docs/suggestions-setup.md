@@ -5,7 +5,7 @@ posts to the Worker (`worker/index.js`, deployed with the site by `wrangler depl
 Cloudflare Turnstile and opens a GitHub issue labelled `suggestion`. Until the two secrets below are
 set, the form answers "The form is not open yet".
 
-Done once by the maintainer, by hand:
+Done once by the maintainer, by hand (all done 2026-12-07):
 
 1. **Private repository for emails.** Create an empty private repository `lxgreen/neijia-wiki-contacts`.
    An email from the form goes there as a private issue (with a link to the public one), never into
