@@ -146,8 +146,12 @@ a.ref:not(sup a) { font-size: 0.85em; }
 }
 .kinds-box summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; min-height: 24px; }
 .kinds-box summary::-webkit-details-marker { display: none; }
-.kinds-box summary::before { content: "+"; font-family: var(--medium); color: var(--sub); width: 12px; text-align: center; }
-.kinds-box[open] summary::before { content: "−"; }
+.kinds-box summary::after {
+  content: ""; margin-left: auto; width: 8px; height: 8px; border: solid var(--sub); border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg); transition: transform 0.15s;
+}
+.kinds-box[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+@media (prefers-reduced-motion: reduce) { .kinds-box summary::after { transition: none; } }
 .kinds-box summary:hover h2 { color: var(--red-text); }
 .kinds-box h2 { display: inline; font-size: 18px; margin: 0; }
 .kinds-box[open] .kinds { margin-top: 8px; }
