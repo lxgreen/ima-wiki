@@ -162,6 +162,22 @@ const markChinese = (html) =>
 const shorten = (s, n = 160) => (s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, "")}…`);
 const jsonLd = (o) => `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", ...o }).replace(/</g, "\\u003c")}</script>`;
 
+// Section pages under the start page, for the breadcrumb trail search engines show above a result.
+const SECTION = Object.fromEntries(NAV.map(([href, label]) => [href.slice(1, -1), label]));
+SECTION.books = "Classic texts";
+const crumbs = (path, title) => {
+  const [sec, ...rest] = path.split("/");
+  if (!path || !rest.length || !SECTION[sec]) return "";
+  return jsonLd({
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: SITE_NAME, item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: SECTION[sec], item: `${SITE}/${sec}/` },
+      { "@type": "ListItem", position: 3, name: title, item: `${SITE}/${path}/` },
+    ],
+  });
+};
+
 /**
  * Writes one page. path is the URL path without slashes ("" for the start page); fullTitle
  * replaces the "<title> · Neijia Wiki" pattern; ld is schema.org data; noindex keeps it out of search.
@@ -187,7 +203,7 @@ ${desc ? `<meta property="og:description" content="${esc(desc)}">\n` : ""}<meta 
 <meta property="og:image:alt" content="Neijia Wiki 內家, ink brush lettering on rice paper">
 <meta property="og:locale" content="en">
 <meta name="twitter:card" content="summary_large_image">
-${path === "" ? VERIFY : ""}${ld ? jsonLd({ url, ...ld }) : ""}`;
+${path === "" ? VERIFY : ""}${ld ? jsonLd({ url, ...ld }) : ""}${crumbs(path, title)}`;
   const html = `<!doctype html>
 <html lang="en" data-theme="yang">
 <head>
@@ -305,11 +321,26 @@ ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => 
 <details class="kinds-box"><summary><h2>Kinds of link</h2></summary><dl class="kinds">${kinds}</dl></details>
 <h2>Sources</h2>
 <ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}"><span class="sid">${esc(s.id)}</span> ${sourceCite(s)}${s.changes ? `<br><span class="sub">${esc(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
-  page(`lineages/${l.id}`, { title: l.title, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
+  page(`lineages/${l.id}`, { title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
 // ---- Person pages --------------------------------------------------------------------------
+
+// The person's own English Wikipedia article, when their years, facts or bio cite it.
+function wikipediaOf(p, bio) {
+  const names = new Set([p.name, ...(p.alsoKnownAs ?? [])].map((n) => n.toLowerCase()));
+  const keys = [p.yearsSource, ...(p.facts ?? []).flatMap((f) => f.sources ?? []), ...(bio?.bio ?? []).flatMap((b) => b.sources ?? [])].filter(Boolean);
+  const local = new Map((bio?.sources ?? []).map((s) => [s.id, s]));
+  const out = new Set();
+  for (const k of keys) {
+    const s = local.get(k) ?? sourceOf(k);
+    const u = s?.foundAt ?? s?.url;
+    const m = /^https:\/\/en\.wikipedia\.org\/wiki\/([^#?]+)$/.exec(u ?? "");
+    if (m && names.has(decodeURIComponent(m[1]).replace(/_/g, " ").toLowerCase())) out.add(u);
+  }
+  return [...out];
+}
 
 function personPage(p) {
   const ms = memberships.get(p.id) ?? [];
@@ -372,8 +403,12 @@ ${facts ? `<ul class="facts">${facts}</ul>` : ""}
 ${lifeHtml}
 ${curr.length ? `<p>Curricula placed under ${esc(p.name)}: ${curr.map((c) => `<a href="/curricula/${c.id}/">${esc(c.name)}</a>`).join(", ")}</p>` : ""}
 ${blocks}`;
-  const teacherIds = [...new Set(ms.flatMap(({ lineage: l }) => (l.links ?? []).filter((k) => k.student === p.id).map((k) => k.teacher)))];
-  const studentIds = [...new Set(ms.flatMap(({ lineage: l }) => (l.links ?? []).filter((k) => k.teacher === p.id).map((k) => k.student)))];
+  // Teachers and students in the summary and structured data: only links that make a line
+  // (disciple, student). Legends, disputed links and other ties stay on the page, with their kind.
+  const LINE = new Set(["disciple", "student"]);
+  const allLinks = ms.flatMap(({ lineage: l }) => l.links ?? []);
+  const teacherIds = [...new Set(allLinks.filter((k) => k.student === p.id && LINE.has(k.kind)).map((k) => k.teacher))];
+  const studentIds = [...new Set(allLinks.filter((k) => k.teacher === p.id && LINE.has(k.kind)).map((k) => k.student))];
   const nameOf = (id) => people.get(id)?.name ?? id;
   const listed = (ids) => (ids.length > 4 ? `${ids.slice(0, 4).map(nameOf).join(", ")} and ${ids.length - 4} more` : ids.map(nameOf).join(", "));
   const hanziAka = (p.alsoKnownAs ?? []).find((a) => /\p{Script=Han}/u.test(a));
@@ -383,7 +418,11 @@ ${blocks}`;
     studentIds.length ? ` Students: ${listed(studentIds)}.` : "",
     ms.length ? ` Lineage${ms.length > 1 ? "s" : ""}: ${ms.map(({ lineage: l }) => l.title).join("; ")}.` : "",
   ].join("");
-  // Years only when the data carries them: someone who may be alive has none.
+  // Years only when the data carries them: someone who may be alive has none. Schema.org has no
+  // teacher or student property, so each tie is a Role on "knows", named by the role the other
+  // person plays. sameAs: the person's own Wikipedia article, only when one of their sources is it.
+  const tie = (roleName) => (id) => ({ "@type": "Role", roleName, knows: { "@type": "Person", name: nameOf(id), url: `${SITE}${personUrl(id)}` } });
+  const sameAs = wikipediaOf(p, bio);
   const ld = {
     "@type": "ProfilePage",
     mainEntity: {
@@ -392,10 +431,17 @@ ${blocks}`;
       ...(p.alsoKnownAs?.length ? { alternateName: p.alsoKnownAs } : {}),
       ...(p.born ? { birthDate: String(p.born) } : {}),
       ...(p.died ? { deathDate: String(p.died) } : {}),
+      description,
       url: `${SITE}${personUrl(p.id)}`,
+      ...(sameAs.length ? { sameAs } : {}),
+      ...(teacherIds.length || studentIds.length ? { knows: [...teacherIds.map(tie("teacher")), ...studentIds.filter((id) => !teacherIds.includes(id)).map(tie("student"))] } : {}),
     },
   };
-  page(`people/${p.id}`, { title: p.name, body, editFile: d.peopleFile, description, ld, ogType: "profile" });
+  const hanzi = hanziAka ? ` ${hanziAka}` : "";
+  const fullTitle = teacherIds.length || studentIds.length
+    ? `${p.name}${hanzi}: ${[teacherIds.length && "teachers", studentIds.length && "students"].filter(Boolean).join(" and ")} · ${SITE_NAME}`
+    : `${p.name}${hanzi} · ${SITE_NAME}`;
+  page(`people/${p.id}`, { title: p.name, fullTitle, body, editFile: d.peopleFile, description, ld, ogType: "profile" });
 }
 
 // ---- Curriculum pages ----------------------------------------------------------------------
