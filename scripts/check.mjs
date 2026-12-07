@@ -116,6 +116,22 @@ for (const [i, r] of d.reading.entries()) {
   }
 }
 
+// Book list: authors, title, a checked https page, and ISBNs whose check digit is right.
+const isbnOk = (raw) => {
+  const x = raw.replace(/-/g, "");
+  if (/^\d{9}[\dX]$/.test(x)) return [...x].reduce((a, c, i) => a + (10 - i) * (c === "X" ? 10 : +c), 0) % 11 === 0;
+  if (/^\d{13}$/.test(x)) return [...x].reduce((a, c, i) => a + +c * (i % 2 ? 3 : 1), 0) % 10 === 0;
+  return false;
+};
+for (const g of d.bibliography) {
+  for (const b of g.items ?? []) {
+    const at = `${d.bibliographyFile}: "${b.title}"`;
+    if (!b.title || !b.authors) err(at, "needs title and authors");
+    if (!/^https:\/\//.test(b.checked ?? "")) err(at, "needs `checked`, the https page where it was checked");
+    for (const i of b.isbn ?? []) if (!isbnOk(i)) err(at, `ISBN ${i} fails its check digit`);
+  }
+}
+
 // Bios and photos: one file per person in data/bios/. Only for people known to be dead (a year of
 // death in people.yaml, or `deceased` naming a source that says so), or a living teacher's own opt-in
 // recorded as `consent`. Photos only from open sources.

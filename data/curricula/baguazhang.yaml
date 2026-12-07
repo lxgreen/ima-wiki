@@ -16,6 +16,14 @@ sources:
   - {title: "八卦掌簡編 (A Concise Book of Bagua Palming)", by: "Yin Yuzhang, translated by Paul Brennan", year: 1932, url: "https://brennantranslation.wordpress.com/2017/04/27/the-bagua-manual-of-yin-yuzhang/"}
   - {title: "八卦劍學 (A Study of Bagua Sword)", by: "Sun Lutang, translated by Paul Brennan", year: 1927, url: "https://brennantranslation.wordpress.com/2015/04/26/bagua-sword/"}
 sections:
+  - name: Before the forms
+    note: "The first five chapters of Sun Lutang's 1917 book, read before any posture."
+    items:
+      - Names of the body's parts | 形體名稱
+      - Three harms for beginners | 初學入門三害
+      - Nine essentials | 入門九要
+      - Four virtues, eight abilities, four feelings | 四德八能四情
+      - Turning and threading palms, left and right | 左右旋轉與左右穿掌
   - name: Standing
     items:
       - Zhan zhuang
@@ -27,6 +35,7 @@ sections:
       - Turning the circle
       - Ding Shi | 定式
   - name: Mother palms
+    note: "Sun Lutang's 1917 book teaches the single change as the Two aspects 兩儀 and the double change as the Four images 四象."
     items:
       - Single Change Palm | 單換掌
       - Double Change Palm | 雙換掌
@@ -46,6 +55,13 @@ sections:
       - Bear form | 熊形
       - Phoenix form | 鳳形
       - Monkey form | 猴形
+  - name: Joining the trigrams
+    note: "The closing chapters of Sun Lutang's 1917 book."
+    items:
+      - Prenatal and postnatal joined in one | 八卦先後天合一式
+      - Yang fire and yin tally | 八卦陽火陰符
+      - Refining spirit, returning to emptiness | 八卦練神還虛
+      - Spirit transformation, borrowing the qi of heaven and earth | 八卦拳神化之功
   - name: Named palms
     note: "The palms that make up the eight techniques of Yin Yuzhang's 1932 book."
     items:
