@@ -72,6 +72,10 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by TenTigers, 20 August 2009"
     foundAt: "https://forum.kungfumagazine.com/t/r-i-p-chao-wing-tak/46495"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: TenTigers (20 August 2009): Chau Wing Tak, called the last student of Tang Fung, died the day before at 78."
+  - id: "wikidata"
+    title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
+    foundAt: "https://www.wikidata.org/wiki/Property:P1066"
+    changes: "Read on 2026-12-07 through the Wikidata Query Service (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -150,3 +154,5 @@ links:
   - {teacher: "wong-fei-hung", student: "wong-bil-hong", kind: "student", source: "kfm-hung-gar-lineage"}
   - {teacher: "wong-bil-hong", student: "wong-moon-toy", kind: "student", source: "kfm-hung-gar-lineage"}
   - {teacher: "dang-fong", student: "chau-wing-tak", kind: "student", source: "kfm-chau-wing-tak", note: "Called his last student."}
+  - {teacher: "jee-sin", student: "luk-ah-choi", kind: "legendary", source: "wikidata", note: "Wikidata: Q3264574 \"student of\" Q859691."}
+  - {teacher: "lam-sai-wing", student: "lau-cham", kind: "student", source: "wikidata", note: "Wikidata: Q9468604 \"student of\" Q717597; Q717597 \"student\" Q9468604."}

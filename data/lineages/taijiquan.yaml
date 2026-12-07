@@ -617,6 +617,10 @@ sources:
     published: "The Rum Soaked Fist forum (rumsoakedfist.org), thread started August 2010"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=9940"
     changes: "Read in full on 2026-12-06 in a browser (logged-in session). Member posts, not a published source: each claim is attributed to its poster and post id. Facts only. Used: GrahamB (p171054, 18 August 2010) quotes the Taichi Healthways about page on Li Tianji's grandfather Li Yulin: he learned Shaolin and xingyi from Li Cunyi and Hao Enguang, Sun style taiji and bagua from Sun Lutang, and Yang taiji and Wudang sword from Li Jinglin. GrahamB (p171074): Lung Chi Cheung was a student of Ku Yu Cheung (Gu Ruzhang)."
+  - id: "wikidata"
+    title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
+    foundAt: "https://www.wikidata.org/wiki/Property:P1066"
+    changes: "Read on 2026-12-07 through the Wikidata Query Service (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1165,3 +1169,10 @@ links:
   - {teacher: "yang-luchan", student: "li-rundong", kind: "student", source: "rsf-wu-tunan"}
   - {teacher: "li-cunyi", student: "li-yulin", kind: "student", source: "rsf-li-yingang", note: "Shaolin and xingyi, as quoted by GrahamB."}
   - {teacher: "hao-enguang", student: "li-yulin", kind: "student", source: "rsf-li-yingang", note: "Shaolin and xingyi, as quoted by GrahamB."}
+  - {teacher: "fu-zhongwen", student: "xie-bingcan", kind: "student", source: "wikidata", note: "Wikidata: Q96603172 \"student of\" Q3753899; Q3753899 \"student\" Q96603172."}
+  - {teacher: "ma-yueh-liang", student: "ma-jiangbao", kind: "student", source: "wikidata", note: "Wikidata: Q1882220 \"student of\" Q6720870; Q6720870 \"student\" Q1882220."}
+  - {teacher: "ma-yueh-liang", student: "xie-bingcan", kind: "student", source: "wikidata", note: "Wikidata: Q96603172 \"student of\" Q6720870; Q6720870 \"student\" Q96603172."}
+  - {teacher: "wang-maozhai", student: "yang-yuting", kind: "student", source: "wikidata", note: "Wikidata: Q8048524 \"student of\" Q7967553; Q7967553 \"student\" Q8048524."}
+  - {teacher: "wu-yinghua", student: "ma-jiangbao", kind: "student", source: "wikidata", note: "Wikidata: Q1882220 \"student of\" Q8039007; Q8039007 \"student\" Q1882220."}
+  - {teacher: "yang-banhou", student: "yang-shaohou", kind: "student", source: "wikidata", note: "Wikidata: Q2246578 \"student of\" Q2755043; Q2755043 \"student\" Q2246578."}
+  - {teacher: "yang-chengfu", student: "yang-zhenduo", kind: "student", source: "wikidata", note: "Wikidata: Q1053829 \"student of\" Q1765486; Q1765486 \"student\" Q1053829."}
