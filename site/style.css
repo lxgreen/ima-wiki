@@ -105,7 +105,7 @@ h1 .hanzi { font-size: 0.7em; }
 .note { border-left: 3px solid var(--red); padding: 4px 12px; max-width: 760px; }
 /* The kind of a link (student, legendary, exchange...): a small bordered tag on a lighter ground, so it
    reads as a label, not as article text or a link. Text stays at least 4.5:1 in both themes. */
-.kind, .kinds dt {
+.kind {
   display: inline-block; font-family: var(--medium); font-size: 12px; line-height: 1.5; padding: 0 7px;
   color: var(--sub); background: var(--tag-bg); border: 1px solid var(--tag-line); border-radius: 4px;
   white-space: nowrap; vertical-align: 0.1em;
@@ -131,8 +131,16 @@ a.cite { display: inline-block; min-width: 24px; min-height: 24px; line-height: 
 .sources { font-size: 14px; padding-left: 22px; }
 .sources li { margin: 6px 0; }
 .sid { font-family: var(--medium); color: var(--sub); margin-right: 4px; }
-.kinds dt { margin-bottom: 2px; }
-.kinds dd { margin: 0 0 8px 0; color: var(--sub); }
+/* "Kinds of link" on every lineage page: an explanation box, set apart from the article text. */
+.kinds-box {
+  max-width: 760px; margin: 36px 0 0; padding: 12px 16px; font-size: 14px; line-height: 1.5;
+  background: var(--tag-bg); border: 1px solid var(--tag-line); border-radius: 6px;
+}
+.kinds-box h2 { font-size: 18px; margin: 0 0 8px; }
+.kinds { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; }
+.kinds dt { font-family: var(--medium); }
+.kinds dd { margin: 0; color: var(--sub); }
+@media (max-width: 520px) { .kinds { grid-template-columns: 1fr; gap: 0; } .kinds dd { margin-bottom: 6px; } }
 .in-lineage { margin-top: 12px; }
 .facts li { margin: 4px 0; }
 .prose { max-width: 760px; }

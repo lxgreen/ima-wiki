@@ -250,7 +250,7 @@ ${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
 ${tree}
 ${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span>${k.note ? ` ${esc(k.note)}` : ""} ${cite(k)}</li>`).join("")}</ul>` : ""}
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
-<h2>Kinds of link</h2><dl class="kinds">${kinds}</dl>
+<aside class="kinds-box" aria-labelledby="kinds-h"><h2 id="kinds-h">Kinds of link</h2><dl class="kinds">${kinds}</dl></aside>
 <h2>Sources</h2>
 <ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}"><span class="sid">${esc(s.id)}</span> ${sourceCite(s)}${s.changes ? `<br><span class="sub">${esc(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
   page(`lineages/${l.id}`, { title: l.title, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
