@@ -1,0 +1,34 @@
+# Books about the arts: modern studies and translations that scholars and practitioners cite as
+# standard references. Data CC0 1.0. Each entry names the page where its ISBN, publisher and year were
+# checked (`checked`); a year is given only where that page shows it. Translations are listed, not
+# copied. Compiled 2026-12-07.
+books:
+  - group: Studies
+    items:
+      - {authors: "Peter A. Lorge", title: "Chinese Martial Arts: From Antiquity to the Twenty-First Century", publisher: "Cambridge University Press", year: "2012", isbn: ["978-0-521-87881-4", "978-1-316-63368-7"], checked: "https://assets.cambridge.org/97805218/78814/frontmatter/9780521878814_frontmatter.htm"}
+      - {authors: "Brian Kennedy, Elizabeth Guo", title: "Chinese Martial Arts Training Manuals: A Historical Survey", publisher: "Blue Snake Books", year: "2008", isbn: ["978-1-58394-194-2"], checked: "https://penguinrandomhouse.com/books/isbn/9781583941942"}
+      - {authors: "Brian Kennedy, Elizabeth Guo", title: "Jingwu: The School That Transformed Kung Fu", publisher: "Blue Snake Books", isbn: ["978-1-58394-242-0"], checked: "https://penguinrandomhouse.com/books/isbn/9781583942420"}
+      - {authors: "Meir Shahar", title: "The Shaolin Monastery: History, Religion, and the Chinese Martial Arts", publisher: "University of Hawai'i Press", year: "2008", isbn: ["978-0-8248-3349-7"], checked: "https://uhpress.hawaii.edu/title/the-shaolin-monastery-history-religion-and-the-chinese-martial-arts/"}
+      - {authors: "Douglas Wile", title: "Lost T'ai-chi Classics from the Late Ch'ing Dynasty", publisher: "SUNY Press", year: "1996", isbn: ["978-0-7914-2654-8", "978-0-7914-2653-1"], checked: "https://sunypress.edu/Books/L/Lost-T-ai-chi-Classics-from-the-Late-Ch-ing-Dynasty"}
+      - {authors: "Douglas Wile", title: "T'ai Chi Touchstones: Yang Family Secret Transmissions", publisher: "Sweet Ch'i Press", isbn: ["978-0-912059-01-3"], checked: "https://www.bookwire.com/book/USA/Tai-Chi-Touchstones-9780912059013-Douglas-Wile-1561572"}
+      - {authors: "Douglas Wile", title: "T'ai Chi's Ancestors: The Making of an Internal Martial Art", publisher: "Sweet Ch'i Press", year: "1999", isbn: ["978-0-912059-04-4"], checked: "https://openlibrary.org/books/OL8318904M"}
+      - {authors: "Marnix Wells", title: "Scholar Boxer: Chang Naizhou's Theory of Internal Martial Arts and the Evolution of Taijiquan", publisher: "North Atlantic Books", isbn: ["978-1-55643-482-2"], checked: "https://www.biggerbooks.com/scholar-boxer-chang-naizhous-theory/bk/9781556434822"}
+      - {authors: "Benjamin N. Judkins, Jon Nielson", title: "The Creation of Wing Chun: A Social History of the Southern Chinese Martial Arts", publisher: "SUNY Press", year: "2016", isbn: ["978-1-4384-5694-2"], checked: "https://readings.com.au/product/9781438456942/the-creation-of-wing-chun--benjamin-n-judkins-jon-nielson--2016--9781438456942"}
+      - {authors: "Andrew D. Morris", title: "Marrow of the Nation: A History of Sport and Physical Culture in Republican China", publisher: "University of California Press", year: "2004", isbn: ["978-0-520-24084-1"], checked: "https://www.cambridge.org/core/journals/china-quarterly/article/marrow-of-the-nation-a-history-of-sport-and-culture-in-republican-china-by-andrew-dmorris-berkeley-and-los-angeles-university-of-california-press-2004-xx368-pp-isbn-0520240847/519E0307D618A235AEA5E49EA7DEC64E"}
+      - {authors: "Research Institute of Martial Arts, China; translated and edited by Fuhua Huang and Fan Hong", title: "A History of Chinese Martial Arts", hanzi: "中国武术史", publisher: "Routledge", year: "2019", isbn: ["978-1-138-64558-5", "978-0-367-52029-8"], checked: "https://ci.nii.ac.jp/ncid/BB27347622"}
+      - {authors: "Thomas A. Green, Joseph R. Svinth (eds.)", title: "Martial Arts of the World: An Encyclopedia of History and Innovation", publisher: "ABC-CLIO", isbn: ["978-1-59884-243-2"], checked: "https://blackwells.co.uk/bookshop/product/Martial-Arts-of-the-World-by-Thomas-A-Green-Joseph-R-Svinth/9781598842432"}
+      - {authors: "Robert W. Smith", title: "Chinese Boxing: Masters and Methods", publisher: "Blue Snake Books", year: "1993", isbn: ["978-1-55643-085-5"], checked: "https://www.booksamillion.com/p/Chinese-Boxing/Robert-W-Smith/9781556430855"}
+  - group: Translations of the classics
+    items:
+      - {authors: "Barbara Davis", title: "The Taijiquan Classics: An Annotated Translation", publisher: "North Atlantic Books", year: "2004", isbn: ["978-1-55643-431-0"], checked: "https://readings.com.au/product/9781556434310/the-taijiquan-classics--barbara-davis--2004--9781556434310"}
+      - {authors: "Benjamin Pang Jeng Lo, Martin Inn, Robert Amacker, Susan Foe", title: "The Essence of T'ai Chi Ch'uan: The Literary Tradition", isbn: ["978-0-913028-63-6"], checked: "https://www.thenile.co.nz/books/9780913028636"}
+      - {authors: "Sun Lutang; translated by Albert Liu, edited by Dan Miller", title: "Xing Yi Quan Xue: The Study of Form-Mind Boxing", hanzi: "形意拳學", isbn: ["978-1-883175-03-0"], checked: "https://www.abebooks.com/9781883175030/Xing-Quan-Xue-Study-Form-Mind-1883175038/plp"}
+      - {authors: "Sun Lutang; translated by Tim Cartmell", title: "A Study of Taijiquan", hanzi: "太極拳學", publisher: "North Atlantic Books", isbn: ["978-1-55643-462-4"], checked: "https://www.penguin.com.au/books/a-study-of-taijiquan-9781556434624"}
+      - {authors: "Yang Chengfu; translated by Louis Swaim", title: "The Essence and Applications of Taijiquan", hanzi: "太極拳體用全書", publisher: "North Atlantic Books", year: "2005", isbn: ["978-1-55643-545-4"], checked: "https://penguinrandomhouse.com/books/26730/the-essence-and-applications-of-taijiquan-by-yang-chengfu-translated-by-louis-swaim"}
+      - {authors: "Chen Xin", title: "The Illustrated Canon of Chen Family Taijiquan", hanzi: "陳氏太極拳圖說", publisher: "INBI World", year: "2007", isbn: ["978-5-98687-008-3"], checked: "https://www.babelio.com/livres/Chen-The-Illustrated-Canon-of-Chen-Family-Taijiquan/1194576"}
+      - {authors: "Dan Miller, Tim Cartmell", title: "Xing Yi Nei Gong: Xing Yi Health Maintenance and Internal Strength Development", isbn: ["978-0-86568-174-3"], checked: "https://biblio.co.nz/9780865681743"}
+  - group: Studies in Japanese
+    items:
+      - {authors: "Lin Boyuan 林伯原", title: "中国武術史：先史時代から十九世紀中期まで", publisher: "技藝社", year: "2015", isbn: ["978-4-908489-00-6"], checked: "https://ci.nii.ac.jp/ncid/BB2087020X"}
+      - {authors: "Kasao Kyōji 笠尾恭二", title: "中国武術史大観", publisher: "福昌堂", year: "1994", isbn: ["4-89224-411-2"], checked: "https://www.netoff.co.jp/detail/0000256473/"}
+      - {authors: "Matsuda Ryūchi 松田隆智", title: "図説中国武術史", publisher: "壮神社 (reprint of the 1976 edition)", year: "2001", isbn: ["4-915906-56-6"], checked: "https://ci.nii.ac.jp/ncid/BA56117298"}
