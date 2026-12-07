@@ -104,6 +104,18 @@ for (const { file, doc } of d.books) {
   if (doc.compareWith && !d.lineages.some((l) => l.doc.id === doc.compareWith)) err(file, `compareWith: unknown lineage "${doc.compareWith}"`);
 }
 
+// Free reading list: a title, an author and https links of a known kind.
+const READ_KINDS = new Set(["original", "translation", "study"]);
+for (const [i, r] of d.reading.entries()) {
+  const at = `${d.readingFile}: reading[${i}]`;
+  if (!r.title || !(r.author?.name)) err(at, "needs title and author.name");
+  if (!(r.links ?? []).length) err(at, "no links");
+  for (const l of r.links ?? []) {
+    if (!/^https:\/\//.test(l.url ?? "")) err(at, `link "${l.title}" needs an https url`);
+    if (!READ_KINDS.has(l.kind)) err(at, `link "${l.title}": kind must be original, translation or study`);
+  }
+}
+
 // Bios and photos: one file per person in data/bios/. Only for people known to be dead (a year of
 // death in people.yaml, or `deceased` naming a source that says so), or a living teacher's own opt-in
 // recorded as `consent`. Photos only from open sources.
