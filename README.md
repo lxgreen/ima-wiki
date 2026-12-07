@@ -30,4 +30,7 @@ Agent instructions: [CLAUDE.md](CLAUDE.md).
 
 Cloudflare (Workers static assets), built from `main` at https://ima-wiki.alxgreen.workers.dev/:
 build command `npm run build`, output directory `dist`, environment variable `NODE_VERSION=22`.
+Optional build variables: `CF_ANALYTICS_TOKEN` (Cloudflare Web Analytics beacon),
+`GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` (the `content` value of each tool's
+verification meta tag, printed on the start page; not needed when the domain is verified through DNS).
 Note: `ima-wiki.pages.dev` belongs to someone else and is not this wiki.

@@ -135,6 +135,14 @@ const CF_ANALYTICS_TOKEN = process.env.CF_ANALYTICS_TOKEN ?? "";
 const BEACON = /^[a-f0-9]{32}$/.test(CF_ANALYTICS_TOKEN)
   ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${CF_ANALYTICS_TOKEN}"}'></script>\n`
   : "";
+// Search engine ownership checks (Google Search Console, Bing Webmaster Tools), printed on the
+// start page only. Each is the content value of the tag the tool shows; set them in the Cloudflare
+// build settings. Not needed when the site is verified through DNS.
+const token = (v) => (/^[A-Za-z0-9_-]{8,100}$/.test(v ?? "") ? v : "");
+const VERIFY = [
+  ["google-site-verification", token(process.env.GOOGLE_SITE_VERIFICATION)],
+  ["msvalidate.01", token(process.env.BING_SITE_VERIFICATION)],
+].filter(([, v]) => v).map(([n, v]) => `<meta name="${n}" content="${v}">\n`).join("");
 const OG_IMAGE = `${SITE}/assets/og.jpg`;
 const NAV = [
   ["/lineages/", "Lineages"],
@@ -179,7 +187,7 @@ ${desc ? `<meta property="og:description" content="${esc(desc)}">\n` : ""}<meta 
 <meta property="og:image:alt" content="Neijia Wiki 內家, ink brush lettering on rice paper">
 <meta property="og:locale" content="en">
 <meta name="twitter:card" content="summary_large_image">
-${ld ? jsonLd({ url, ...ld }) : ""}`;
+${path === "" ? VERIFY : ""}${ld ? jsonLd({ url, ...ld }) : ""}`;
   const html = `<!doctype html>
 <html lang="en" data-theme="yang">
 <head>
