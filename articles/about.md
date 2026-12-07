@@ -15,16 +15,26 @@ lineages (who taught whom), the curricula (what each art teaches), and the class
 ## Where the data came from
 
 The first records were seeded on 6 December 2026 from earlier sourced research on lineages and
-curriculum outlines. The Xing Yi and Xin Yi lineage is
+curriculum outlines, and have grown since from the sources below. Each record names the exact page,
+thread or book behind every claim; this list gathers them by site. The Xing Yi and Xin Yi lineage is
 read from the chart by Nitzan Oren and Jonathan Bluestein and stays under CC BY-SA 4.0 with their
-credit.
+credit. The classic texts themselves are on the [Texts](/books/) page, with books about the arts.
 
-## Reuse the data
+<!-- sources -->
 
-All the records are in one file, [/data/v1.json](/data/v1.json): people, lineages, curricula,
-classic texts and bios (with their photos' addresses and licences), rebuilt on every change. Its `version` changes exactly when the data changes, and
-each lineage states its licence. The same records are YAML files in the
-[repository](https://github.com/lxgreen/ima-wiki/tree/main/data).
+## How this data can be used
+
+- **Free to use.** The data is CC0: use it for anything, commercial or not, with no credit needed.
+  The articles are CC BY-SA 4.0, and the Xing Yi and Xin Yi lineage keeps its CC BY-SA 4.0 credit to
+  Nitzan Oren and Jonathan Bluestein. See [Licence](/license/).
+- **How to get it.** All the records are in one file, [/data/v1.json](/data/v1.json): people,
+  lineages, curricula, classic texts and bios (with their photos' addresses and licences), rebuilt on
+  every change. Its `version` changes exactly when the data changes, and each lineage states its
+  licence. The same records are YAML files in the
+  [repository](https://github.com/lxgreen/ima-wiki/tree/main/data), and [Recently added](/recent/)
+  has a feed of changes, [/recent.xml](/recent.xml).
+- **Who uses it.** [Gong](https://gong-fu.app), a practice tracker for students and teachers, builds
+  its lineage pages from this data.
 
 ## Help
 
