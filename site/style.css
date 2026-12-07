@@ -166,7 +166,13 @@ sup.refs.flash, a.ref.flash { animation: flash 1.6s ease-out; border-radius: 3px
 }
 .kinds-box[open] summary::after { transform: translateY(2px) rotate(-135deg); }
 @media (prefers-reduced-motion: reduce) { .kinds-box summary::after { transition: none; } }
-.kinds-box summary:hover h2, .kinds-box summary:focus h2 { color: var(--red-text); }
+.kinds-box summary:hover :is(h2, h3), .kinds-box summary:focus :is(h2, h3) { color: var(--red-text); }
+/* Source groups on /about/: a stack of folding boxes, closed by default. */
+.src-box { margin: 10px 0 0; }
+.src-box h3 { display: inline; font-size: 16px; margin: 0; color: inherit; }
+.src-box[open] ul { margin: 10px 0 2px; }
+.src-box .sources li { margin: 0 0 8px; }
+.src-box summary .sub { white-space: nowrap; }
 /* A folding box's title shows focus by turning red, not with the ring. */
 .kinds-box summary:focus-visible { outline: none; }
 .kinds-box h2 { display: inline; font-size: 18px; margin: 0; }
