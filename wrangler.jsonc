@@ -1,12 +1,23 @@
-// Cloudflare Workers static assets: the site is plain files from `npm run build` in dist/.
+// Cloudflare Workers: the site is plain files from `npm run build` in dist/ (static assets); only
+// /api/* runs worker/index.js (the suggestion form, which opens GitHub issues).
 // Explicit config so production deploys (`wrangler deploy`) and pull-request previews
 // (`wrangler versions upload`) both know what to upload.
+// Secrets, set once by the maintainer (see docs/suggestions-setup.md): GITHUB_TOKEN, TURNSTILE_SECRET.
 {
   "name": "ima-wiki",
   "compatibility_date": "2026-12-01",
+  "main": "./worker/index.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  "vars": {
+    "REPO": "lxgreen/ima-wiki",
+    // Private repository where emails from the form are kept, never in the public issue.
+    "CONTACT_REPO": "lxgreen/neijia-wiki-contacts"
+  },
+  "observability": { "enabled": true }
 }

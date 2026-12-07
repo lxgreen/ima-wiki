@@ -9,6 +9,7 @@ import { writeBundle, BUNDLE_PATH } from "./bundle.mjs";
 import { readHistory } from "./history.mjs";
 import { groupSources } from "./sources.mjs";
 import { writeHanFont } from "./fonts.mjs";
+import { KINDS, FIELDS, WHO, WHO_ME, ABOUT, MAX } from "../worker/suggest.js";
 
 const REPO = "https://github.com/lxgreen/ima-wiki";
 const OUT = join(ROOT, "dist");
@@ -28,7 +29,7 @@ const ver = (f) => createHash("sha256").update(readFileSync(join(ROOT, f))).dige
 const CSS_V = ver("site/style.css") + hanFont.v.slice(0, 4);
 const JS_V = ver("site/app.js");
 const themeHash = createHash("sha256").update(THEME_SCRIPT).digest("base64");
-writeFileSync(join(OUT, "_headers"), readFileSync(join(ROOT, "site/_headers"), "utf8").replace("sha256-INLINE", `sha256-${themeHash}`));
+writeFileSync(join(OUT, "_headers"), readFileSync(join(ROOT, "site/_headers"), "utf8").replaceAll("sha256-INLINE", `sha256-${themeHash}`));
 
 const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -257,6 +258,14 @@ const HEB = /[\u05D0-\u05EA](?:[\u0590-\u05FF-]|&#39;|'|\s(?=[\u05D0-\u05EA]))*/
 const markChinese = (html) =>
   html.replace(/>([^<]+)</g, (m, t) => `>${t.replace(HAN, (x) => `<span lang="zh">${x}</span>`).replace(HEB, (x) => `<span lang="he" dir="rtl">${x}</span>`)}<`);
 const shorten = (s, n = 160) => (s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, "")}…`);
+// "Suggest a change": the form knows the page it came from by its address, so a link from a
+// section opens it already pointed at that part (like a wiki's per-section edit link).
+const suggestUrl = (path, name, { kind, part } = {}) => {
+  const q = new URLSearchParams(Object.entries({ page: path, name: path ? name : "", part }).filter(([, v]) => v));
+  return `/suggest/${kind ? `${kind}/` : ""}${q.size ? `?${q}` : ""}`.replace(/&/g, "&amp;");
+};
+const sectionLink = (path, name, kind, part) =>
+  ` <a class="sec-suggest" href="${suggestUrl(path, name, { kind, part })}" aria-label="Suggest a change: ${esc(part)}">✎ Suggest</a>`;
 const jsonLd = (o) => `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", ...o }).replace(/</g, "\\u003c")}</script>`;
 
 // ---- Citing ------------------------------------------------------------------------------
@@ -309,15 +318,13 @@ const crumbs = (path, title) => {
  * replaces the "<title> · Neijia Wiki" pattern; ld is schema.org data; noindex keeps it out of search.
  */
 function page(path, { title, fullTitle, body, editFile, description, ld, ogType = "website", noindex, file = "index.html", cite, tools = "" }) {
-  const edit = editFile
-    ? `<a href="${REPO}/edit/main/${editFile}">Suggest an edit</a> · <a href="${REPO}/blob/main/${editFile}">Data</a> · `
-    : "";
+  const edit = editFile ? ` · <a href="${REPO}/blob/main/${editFile}">Data</a>` : "";
   const url = `${SITE}/${path ? `${path}/` : ""}`;
-  const report = `${REPO}/issues/new?${new URLSearchParams({ title: `Correction: ${title ?? SITE_NAME}`, body: `Page: ${url}\n\nWhat is wrong, and the source that shows it:\n` })}`;
+  const suggest = suggestUrl(path.startsWith("suggest") ? "" : path, title);
   // Record pages (a person, lineage, curriculum or text) get the tools row under the title and the
   // citation box at the end: stable address, data version, retrieval date.
   if (cite) {
-    const row = `<p class="page-tools"><a href="${REPO}/edit/main/${editFile}">Suggest an edit</a><a href="#cite" data-open="cite">Cite this page</a>${tools}</p>`;
+    const row = `<p class="page-tools"><a class="suggest" href="${suggestUrl(path, title)}">✎ Suggest a change</a><a href="#cite" data-open="cite">Cite this page</a>${tools}</p>`;
     body = body.replace(/(<h1 class="title"[\s\S]*?<\/h1>(?:\s*<p class="aka">[\s\S]*?<\/p>)?)/, `$1\n${row}`) + citeBox(path, title, editFile);
   }
   const here = `/${path.split("/")[0]}/`;
@@ -366,7 +373,7 @@ ${PRESS}
 ${markChinese(body)}
 </main>
 <footer>
-  <p>${edit}<a href="${report}">Report a problem</a> · <a href="/recent/">Recently added</a> · <a href="/contribute/">Contribute</a> · <a href="/license/">Licence</a></p>
+  <p><a href="${suggest}">Suggest a change</a>${edit} · <a href="/recent/">Recently added</a> · <a href="/contribute/">Contribute</a> · <a href="/license/">Licence</a></p>
   <p class="sub">Data CC0, articles CC BY-SA 4.0, except where a page says otherwise. Every claim names its source; lineage claims are the source's, not the wiki's.</p>
 </footer>
 <script src="/assets/app.js?v=${JS_V}" defer></script>
@@ -488,8 +495,8 @@ function personPage(p) {
       return `<section class="in-lineage">
 <h2><a href="/lineages/${l.id}/">${esc(l.title)}</a></h2>
 ${y || m.generation != null || m.note ? `<p>${y ? `Years in this lineage's sources: ${y}. ` : ""}${m.generation != null ? `Generation row ${esc(m.generation)}. ` : ""}${m.note ? R.note(m.note) : ""}</p>` : ""}
-${teachers.length ? `<h3>Teachers</h3><ul>${teachers.map((k) => row(k.teacher, k)).join("")}</ul>` : ""}
-${students.length ? `<h3>Students</h3><ul>${students.map((k) => row(k.student, k)).join("")}</ul>` : ""}
+${teachers.length ? `<h3>Teachers${sectionLink(`people/${p.id}`, p.name, "add", `Teachers in ${l.title}`)}</h3><ul>${teachers.map((k) => row(k.teacher, k)).join("")}</ul>` : ""}
+${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", `Students in ${l.title}`)}</h3><ul>${students.map((k) => row(k.student, k)).join("")}</ul>` : ""}
 </section>`;
     })
     .join("");
@@ -513,9 +520,9 @@ ${students.length ? `<h3>Students</h3><ul>${students.map((k) => row(k.student, k
 <figcaption>${esc(ph.caption)}<br><span class="credit">${esc(ph.author)}, ${ph.licenseUrl ? `<a href="${esc(ph.licenseUrl)}" rel="license nofollow">${esc(ph.license)}</a>` : esc(ph.license)}, via <a href="${esc(ph.source)}" rel="nofollow">Wikimedia Commons</a></span></figcaption></figure>`
       : "";
     lifeHtml = `<section class="life">${photo}
-${text ? `<h2>Life</h2><p class="bio">${text}</p>
+${text ? `<h2>Life${sectionLink(`people/${p.id}`, p.name, "life", "Life")}</h2><p class="bio">${text}</p>
 <ol class="sources bio-sources">${order.map((sid, i) => `<li id="bio-${i + 1}">${sourceCite(local.get(sid) ?? sourceOf(sid))}</li>`).join("")}</ol>
-<p class="sub">Written in the wiki's own words from the sources above. <a href="${REPO}/edit/main/${bioFile.file}">Suggest an edit to this bio</a>.</p>` : ""}
+<p class="sub">Written in the wiki's own words from the sources above. <a href="${suggestUrl(`people/${p.id}`, p.name, { kind: "life", part: "Life" })}">Suggest a change to this life story</a>.</p>` : ""}
 </section>`;
   }
   const facts = (bio?.bio?.length ? [] : p.facts ?? [])
@@ -761,6 +768,70 @@ const contributorsHtml = H.contributors.length
   : "";
 articlePage("contribute", "CONTRIBUTING.md", "CONTRIBUTING.md", contributorsHtml);
 articlePage("license", "LICENSE.md", "LICENSE.md");
+
+// ---- Suggest a change: a guided form, no account needed ---------------------------------------
+// /suggest/ asks what kind of change; /suggest/<kind>/ asks a few plain questions. The page the
+// form is about comes in the address (?page=…&name=…&part=…); the script fills it in. Sent forms go
+// to the Worker (worker/index.js), which opens a GitHub issue for a person to check.
+// The Turnstile site key is public; set TURNSTILE_SITE_KEY in the Cloudflare build settings. Without
+// it, Cloudflare's test key (always passes) stands in, which the live Worker refuses.
+const SITEKEY = /^[0-9A-Za-z_-]{10,60}$/.test(process.env.TURNSTILE_SITE_KEY ?? "") ? process.env.TURNSTILE_SITE_KEY : "1x00000000000000000000AA";
+const fillSpans = (s) => esc(s).replace(/\{name\}/g, '<span data-fill="name">this person</span>').replace(/\{person\}/g, '<span data-fill="person">They</span>');
+const optional = ' <span class="opt">(optional)</span>';
+function fieldHtml(x, kind) {
+  const id = `f-${x.id}`;
+  const on = x.on ? ` data-on="${x.on}"` : "";
+  const req = x.need ? " required" : "";
+  const hint = x.hint ? `<span class="hint" id="${id}-hint">${fillSpans(x.hint)}</span>` : "";
+  const desc = x.hint ? ` aria-describedby="${id}-hint"` : "";
+  if (x.type === "radio")
+    return `<fieldset class="field radios"${on} data-err="${esc(x.err ?? x.label)}"><legend>${fillSpans(x.label)}</legend>${x.options.map((o, i) => `<label><input type="radio" name="${x.id}" value="${esc(o)}"${req}${i === 0 && !x.need ? " checked" : ""}><span>${fillSpans(o)}</span></label>`).join("")}</fieldset>`;
+  if (x.type === "check")
+    return `<div class="field"${on}${kind === "me" ? ' data-when="want=add or correct my life story"' : ""}><label class="check"><input type="checkbox" name="${x.id}" id="${id}"> <span>${fillSpans(x.label)}</span></label></div>`;
+  const input = x.type === "area"
+    ? `<textarea id="${id}" name="${x.id}" maxlength="${MAX.area}" rows="${x.tall ? 7 : x.short ? 3 : 4}"${req}${desc}></textarea>`
+    : `<input type="${x.type === "email" ? "email" : "text"}" id="${id}" name="${x.id}" maxlength="${MAX[x.type] ?? MAX.text}"${x.type === "email" ? ' autocomplete="email"' : x.id === "by" ? ' autocomplete="name"' : ""}${req}${desc}>`;
+  return `<div class="field${x.id === "by" || x.id === "email" ? " half" : ""}"${on}${x.id === "about" ? " data-about" : ""}><label for="${id}">${fillSpans(x.label)}${x.need ? "" : optional}</label>${hint}${input}</div>`;
+}
+const backLink = `<p class="back" data-back hidden><a href="/">← Back to <span data-fill="name">the page</span></a></p>`;
+const aboutLine = `<p class="about-page" data-about-line hidden>About the page <a href="/" data-fill-link><span data-fill="name"></span></a><span data-fill="part" class="part"></span></p>`;
+const suggestHead = (h) => `<div class="suggest">${backLink}<h1 class="title">${h}</h1>${aboutLine}`;
+page("suggest", {
+  title: "Suggest a change",
+  noindex: true,
+  body: `${suggestHead("Suggest a change")}
+<p class="lead">No account needed. Pick what you want to do; a few plain questions follow. A person checks every suggestion before the page changes.</p>
+<ul class="choices">${KINDS.map((k) => `<li data-on="${k.on}"><a href="/suggest/${k.id}/" data-keep-query><b>${esc(k.label)}</b><span>${fillSpans(k.hint)}</span></a></li>`).join("")}</ul>
+<p class="sub">Comfortable with GitHub? You can also change the data yourself: see <a href="/contribute/">Contribute</a>.</p></div>`,
+});
+for (const k of KINDS) {
+  const fields = [ABOUT, ...FIELDS[k.id], ...(k.id === "me" ? WHO_ME : WHO)];
+  const lead = k.id === "me"
+    ? `<p class="lead">Living teachers get only their name and teacher links on the wiki, unless they ask for more themselves. Tell us what you would like.</p>`
+    : "";
+  page(`suggest/${k.id}`, {
+    title: k.label,
+    noindex: true,
+    body: `${suggestHead(esc(k.label))}${lead}
+<form class="form" method="post" action="/api/suggest" data-sitekey="${SITEKEY}" novalidate>
+<div class="form-errors" role="alert" tabindex="-1" hidden></div>
+<input type="hidden" name="kind" value="${k.id}"><input type="hidden" name="page"><input type="hidden" name="name"><input type="hidden" name="part">
+<div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+${fields.map((x) => fieldHtml(x, k.id)).join("\n")}
+<div class="send-row"><button type="submit" class="send">${k.id === "me" ? "Send" : "Send suggestion"}</button><div class="ts" aria-label="Check that you are a person"></div></div>
+<noscript><p class="note">This form needs JavaScript for the check that you are a person.</p></noscript>
+<p class="privacy">What you write (never your email) becomes a public note on the wiki's <a href="${REPO}/issues?q=label%3Asuggestion">GitHub page</a>, where others can see it. The facts you send may be used in the wiki, which is free for anyone to reuse (CC0).</p>
+</form></div>`,
+  });
+}
+page("suggest/thanks", {
+  title: "Thank you",
+  noindex: true,
+  body: `<div class="suggest done"><p class="seal" aria-hidden="true">謝</p><h1 class="title">Thank you</h1>
+<p>Your suggestion has arrived<span data-about-line hidden> for <a href="/" data-fill-link><span data-fill="name"></span></a></span>. A person will check it against your source; when it is right, the page changes and your name joins the <a href="/contribute/#contributors">contributors</a>.</p>
+<p data-issue hidden>You can follow it here: <a href="${REPO}/issues">suggestion <span data-fill="n"></span></a>. If you gave an email, we may write with a question.</p>
+${backLink.replace(" hidden", "")}</div>`,
+});
 
 const links = lineages.reduce((n, l) => n + (l.links ?? []).length, 0);
 page("", {
