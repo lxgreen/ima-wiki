@@ -6,11 +6,13 @@ import { createHash } from "node:crypto";
 import { marked } from "marked";
 import { loadData, ROOT, splitItem } from "./data.mjs";
 import { writeBundle, BUNDLE_PATH } from "./bundle.mjs";
+import { readHistory } from "./history.mjs";
 
 const REPO = "https://github.com/lxgreen/ima-wiki";
 const OUT = join(ROOT, "dist");
 const d = loadData();
 if (d.errors.length) throw new Error(d.errors.join("\n"));
+const H = readHistory();
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -162,6 +164,35 @@ const markChinese = (html) =>
 const shorten = (s, n = 160) => (s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, "")}…`);
 const jsonLd = (o) => `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", ...o }).replace(/</g, "\\u003c")}</script>`;
 
+// ---- Citing ------------------------------------------------------------------------------
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const longDate = (iso) => { const x = new Date(iso); return `${x.getUTCDate()} ${MONTHS[x.getUTCMonth()]} ${x.getUTCFullYear()}`; };
+const BUILT = new Date().toISOString();
+const SHORT = H.head?.slice(0, 7);
+/** "Cite this page": a plain citation and BibTeX, each with a Copy button. The address of a record never
+ * changes (ids are stable; a merged id redirects); the version pins the data exactly as it was read. */
+function citeBox(path, title, editFile) {
+  const url = `${SITE}/${path}/`;
+  const ver = H.head ? ` Data version ${SHORT}, ${longDate(H.headDate)}.` : "";
+  const key = `neijia-${path.replace(/[^a-z0-9]+/gi, "-")}`;
+  const bib = `@misc{${key},
+  title        = {${esc(title)}},
+  howpublished = {Neijia Wiki},
+  url          = {${url}},${H.head ? `\n  note         = {Data version ${SHORT}, ${H.headDate.slice(0, 10)}},` : ""}
+  urldate      = {<span data-today="iso">${BUILT.slice(0, 10)}</span>}
+}`;
+  const pinned = H.head && editFile ? ` <a href="${REPO}/blob/${H.head}/${editFile}">The data of this version</a> stays readable at its own address.` : "";
+  return `
+<details class="kinds-box cite-box" id="cite"><summary><h2>Cite this page</h2></summary>
+<p class="cite-text" id="cite-plain">“${esc(title)}.” <em>Neijia Wiki</em>. ${url}.${ver} Retrieved <span data-today="long">${longDate(BUILT)}</span>.</p>
+<p><button type="button" class="copy" data-copy="cite-plain">Copy citation</button></p>
+<pre class="cite-text" id="cite-bib">${bib}</pre>
+<p><button type="button" class="copy" data-copy="cite-bib">Copy BibTeX</button></p>
+<p class="sub">This address stays the same.${pinned} Free to reuse: data CC0, articles CC BY-SA 4.0, unless the page says otherwise.</p>
+</details>`;
+}
+
 // Section pages under the start page, for the breadcrumb trail search engines show above a result.
 const SECTION = Object.fromEntries(NAV.map(([href, label]) => [href.slice(1, -1), label]));
 SECTION.books = "Classic texts";
@@ -182,11 +213,18 @@ const crumbs = (path, title) => {
  * Writes one page. path is the URL path without slashes ("" for the start page); fullTitle
  * replaces the "<title> · Neijia Wiki" pattern; ld is schema.org data; noindex keeps it out of search.
  */
-function page(path, { title, fullTitle, body, editFile, description, ld, ogType = "website", noindex, file = "index.html" }) {
+function page(path, { title, fullTitle, body, editFile, description, ld, ogType = "website", noindex, file = "index.html", cite, tools = "" }) {
   const edit = editFile
     ? `<a href="${REPO}/edit/main/${editFile}">Suggest an edit</a> · <a href="${REPO}/blob/main/${editFile}">Data</a> · `
     : "";
   const url = `${SITE}/${path ? `${path}/` : ""}`;
+  const report = `${REPO}/issues/new?${new URLSearchParams({ title: `Correction: ${title ?? SITE_NAME}`, body: `Page: ${url}\n\nWhat is wrong, and the source that shows it:\n` })}`;
+  // Record pages (a person, lineage, curriculum or text) get the tools row under the title and the
+  // citation box at the end: stable address, data version, retrieval date.
+  if (cite) {
+    const row = `<p class="page-tools"><a href="${REPO}/edit/main/${editFile}">Suggest an edit</a><a href="#cite" data-open="cite">Cite this page</a>${tools}</p>`;
+    body = body.replace(/(<h1 class="title"[\s\S]*?<\/h1>(?:\s*<p class="aka">[\s\S]*?<\/p>)?)/, `$1\n${row}`) + citeBox(path, title, editFile);
+  }
   const here = `/${path.split("/")[0]}/`;
   const head = fullTitle ?? `${title} · ${SITE_NAME}`;
   const desc = description ? shorten(description) : "";
@@ -215,6 +253,7 @@ ${meta}
 <link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="sitemap" href="/sitemap.xml" type="application/xml">
+<link rel="alternate" type="application/atom+xml" href="/recent.xml" title="Neijia Wiki: recently added">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -232,7 +271,7 @@ ${PRESS}
 ${markChinese(body)}
 </main>
 <footer>
-  <p>${edit}<a href="${REPO}/issues/new">Report a problem</a> · <a href="/contribute/">Contribute</a> · <a href="/license/">Licence</a></p>
+  <p>${edit}<a href="${report}">Report a problem</a> · <a href="/recent/">Recently added</a> · <a href="/contribute/">Contribute</a> · <a href="/license/">Licence</a></p>
   <p class="sub">Data CC0, articles CC BY-SA 4.0, except where a page says otherwise. Every claim names its source; lineage claims are the source's, not the wiki's.</p>
 </footer>
 <script src="/assets/app.js?v=${JS_V}" defer></script>
@@ -321,7 +360,7 @@ ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => 
 <details class="kinds-box"><summary><h2>Kinds of link</h2></summary><dl class="kinds">${kinds}</dl></details>
 <h2>Sources</h2>
 <ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}"><span class="sid">${esc(s.id)}</span> ${sourceCite(s)}${s.changes ? `<br><span class="sub">${esc(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
-  page(`lineages/${l.id}`, { title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
+  page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg">Download the chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
@@ -441,7 +480,7 @@ ${blocks}`;
   const fullTitle = teacherIds.length || studentIds.length
     ? `${p.name}${hanzi}: ${[teacherIds.length && "teachers", studentIds.length && "students"].filter(Boolean).join(" and ")} · ${SITE_NAME}`
     : `${p.name}${hanzi} · ${SITE_NAME}`;
-  page(`people/${p.id}`, { title: p.name, fullTitle, body, editFile: d.peopleFile, description, ld, ogType: "profile" });
+  page(`people/${p.id}`, { cite: true, title: p.name, fullTitle, body, editFile: d.peopleFile, description, ld, ogType: "profile" });
 }
 
 // ---- Curriculum pages ----------------------------------------------------------------------
@@ -469,7 +508,7 @@ ${where ? `<p>Taught in: ${where}.</p>` : ""}
 ${(c.sections ?? []).map((s) => `<h2>${esc(s.name)}</h2>${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}<ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}
 <h2>Sources</h2>
 <ol class="sources">${(c.sources ?? []).map((s) => `<li>${sourceCite(s)}</li>`).join("")}</ol>`;
-  page(`curricula/${c.id}`, { title: c.name, body, editFile: file, description: `${c.name}${c.hanzi ? ` ${c.hanzi}` : ""}: ${c.summary ?? "outline of the curriculum."} Names and grouping from named sources.` });
+  page(`curricula/${c.id}`, { cite: true, title: c.name, body, editFile: file, description: `${c.name}${c.hanzi ? ` ${c.hanzi}` : ""}: ${c.summary ?? "outline of the curriculum."} Names and grouping from named sources.` });
 }
 
 
@@ -539,7 +578,7 @@ ${(b.claimNotes ?? []).length ? `<ul class="claim-notes">${b.claimNotes.map((n) 
 ${(b.contents ?? []).length ? `<h2>What it teaches</h2><p class="sub">Names and grouping only, as the text orders them.</p>${b.contents.map((s) => `<h3>${esc(s.name)} ${cite(s.source)}</h3><ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}` : ""}
 <h2>Sources</h2>
 <ol class="sources">${(b.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
-  page(`books/${b.id}`, { title: b.title, body, editFile: file, description: `${b.title}${b.hanzi ? ` ${b.hanzi}` : ""} (${b.year}): ${b.summary}`,
+  page(`books/${b.id}`, { cite: true, title: b.title, body, editFile: file, description: `${b.title}${b.hanzi ? ` ${b.hanzi}` : ""} (${b.year}): ${b.summary}`,
     ogType: "article",
     ld: {
       "@type": "WebPage",
@@ -571,13 +610,13 @@ const freeReads = d.reading
 
 // ---- Articles (Markdown) -------------------------------------------------------------------
 
-function articlePage(path, mdFile, editFile) {
+function articlePage(path, mdFile, editFile, after = "") {
   const md = readFileSync(join(ROOT, mdFile), "utf8");
   const title = md.match(/^#\s+(.+)$/m)?.[1] ?? path;
   const first = md.replace(/^#.*$/m, "").split(/\n\s*\n/).map((x) => x.trim()).find((x) => x && !x.startsWith("#"));
   const description = first?.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").replace(/\s+/g, " ");
   const html = marked.parse(md).replace(/<h1>/, '<h1 class="title">');
-  page(path, { title, body: `<article class="prose">${html}</article>`, editFile, description, ogType: "article" });
+  page(path, { title, body: `<article class="prose">${html}${after}</article>`, editFile, description, ogType: "article" });
 }
 
 // ---- Build ---------------------------------------------------------------------------------
@@ -612,7 +651,12 @@ page("people", {
 });
 
 articlePage("about", "articles/about.md", "articles/about.md");
-articlePage("contribute", "CONTRIBUTING.md", "CONTRIBUTING.md");
+// Everyone whose work is merged, from the repository's history (authors and Co-authored-by lines), by
+// the name and GitHub account they chose. Never an email address.
+const contributorsHtml = H.contributors.length
+  ? `<h2 id="contributors">Contributors</h2><p>Everyone whose changes are in the wiki, in the order they first contributed. Taken from the repository's history, so a merged change adds its author here by itself.</p><ul class="contributors">${H.contributors.map((c) => `<li>${c.login ? `<a href="https://github.com/${esc(c.login)}">${esc(c.name)}</a>` : esc(c.name)} <span class="sub">since ${esc(longDate(c.first))}</span></li>`).join("")}</ul>`
+  : "";
+articlePage("contribute", "CONTRIBUTING.md", "CONTRIBUTING.md", contributorsHtml);
 articlePage("license", "LICENSE.md", "LICENSE.md");
 
 const links = lineages.reduce((n, l) => n + (l.links ?? []).length, 0);
@@ -646,13 +690,148 @@ page("", {
 
 page("", { title: "Not found", noindex: true, file: "404.html", body: '<h1 class="title">Not found</h1><p>No page lives at this address. Try the search above, or go <a href="/">back to the start</a>.</p>' });
 
+// ---- Recently added and the Atom feed ------------------------------------------------------
+
+const KIND_PAGE = {
+  people: { one: "teacher", many: "teachers", url: personUrl, name: (id) => people.get(id)?.name },
+  lineages: { one: "lineage", many: "lineages", url: (id) => `/lineages/${id}/`, name: (id) => lineages.find((l) => l.id === id)?.title },
+  curricula: { one: "curriculum", many: "curricula", url: (id) => `/curricula/${id}/`, name: (id) => d.curricula.find((c) => c.doc.id === id)?.doc.name },
+  books: { one: "classic text", many: "classic texts", url: (id) => `/books/${id}/`, name: (id) => books.find((b) => b.doc.id === id)?.doc.title },
+  bios: { one: "life story", many: "life stories", url: personUrl, name: (id) => people.get(id)?.name },
+};
+const SHOW = 24;
+// Only what still exists today is linked; a teacher merged away since is left out.
+function entryParts(e, abs = "") {
+  const part = (verb, kind, ids) => {
+    const k = KIND_PAGE[kind];
+    const live = ids.filter((id) => k.name(id));
+    if (!live.length) return null;
+    const shown = live.slice(0, SHOW).map((id) => `<a href="${abs}${k.url(id)}">${esc(k.name(id))}</a>`).join(", ");
+    return { verb, label: live.length === 1 ? k.one : `${live.length} ${k.many}`, html: `${shown}${live.length > SHOW ? ` and ${live.length - SHOW} more` : ""}` };
+  };
+  return [
+    ...["lineages", "books", "curricula", "people", "bios"].map((k) => part("Added", k, e.added[k])),
+    ...["lineages", "books", "curricula"].map((k) => part("Changed", k, e.changed[k])),
+  ].filter(Boolean);
+}
+const recent = H.entries.filter((e) => entryParts(e).length || e.people);
+const RECENT_N = 60;
+const recentHtml = recent
+  .slice(0, RECENT_N)
+  .map((e) => {
+    const parts = entryParts(e);
+    return `<li class="change" id="c-${esc(e.hash.slice(0, 7))}"><p class="when"><time datetime="${esc(e.date)}">${esc(longDate(e.date))}</time> · <a href="${REPO}/commit/${esc(e.hash)}">${esc(e.title)}</a></p>${parts.length ? `<ul>${parts.map((x) => `<li><span class="chip">${x.verb} ${esc(x.label)}</span> ${x.html}</li>`).join("")}</ul>` : `<p class="sub">Corrections to teachers' records.</p>`}</li>`;
+  })
+  .join("");
+page("recent", {
+  title: "Recently added",
+  description: "What was added to the Neijia Wiki lately: new teachers, lineages, classic texts and curricula, and the pages each change touched.",
+  body: `<h1 class="title">Recently added</h1><p class="lead">Every change merged into the wiki, newest first: what it added and which pages it touched. Follow along with the <a href="/recent.xml">feed</a> in any feed reader.</p>${recent.length ? `<ol class="changes">${recentHtml}</ol>${recent.length > RECENT_N ? `<p class="sub">Older changes: <a href="${REPO}/commits/main/data">the full history</a>.</p>` : ""}` : `<p class="sub">The list of changes is not available in this build. See <a href="${REPO}/commits/main/data">the full history</a>.</p>`}`,
+});
+const xmlEsc = (x) => String(x ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" })[c]);
+writeFileSync(join(OUT, "recent.xml"), `<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Neijia Wiki: recently added</title>
+<subtitle>New teachers, lineages, classic texts and curricula of the internal martial arts, each with its sources.</subtitle>
+<link rel="alternate" type="text/html" href="${SITE}/recent/"/>
+<link rel="self" type="application/atom+xml" href="${SITE}/recent.xml"/>
+<id>${SITE}/recent/</id>
+<updated>${new Date(recent[0]?.date ?? BUILT).toISOString()}</updated>
+<rights>Data CC0 1.0, articles CC BY-SA 4.0</rights>
+<icon>${SITE}/assets/favicon.svg</icon>
+${recent.slice(0, 30).map((e) => {
+  const parts = entryParts(e, SITE);
+  const html = parts.length ? `<ul>${parts.map((x) => `<li>${x.verb} ${esc(x.label)}: ${x.html}</li>`).join("")}</ul>` : "<p>Corrections to teachers' records.</p>";
+  return `<entry>
+<title>${xmlEsc(e.title)}</title>
+<id>${REPO}/commit/${e.hash}</id>
+<link rel="alternate" type="text/html" href="${SITE}/recent/#c-${e.hash.slice(0, 7)}"/>
+<updated>${new Date(e.date).toISOString()}</updated>
+<author><name>Neijia Wiki contributors</name></author>
+<content type="html">${xmlEsc(html)}</content>
+</entry>`;
+}).join("\n")}
+</feed>
+`);
+
+// ---- Lineage charts to download (SVG) -------------------------------------------------------
+// One picture per lineage, drawn as an outline: each generation one step to the right, each person
+// once under their first teacher (as on the page), "see above" under any other. Printable, light
+// paper colours, the address and licence on it, so a shared copy still says where it came from.
+function chartSvg(l) {
+  const kids = new Map();
+  const hasT = new Set();
+  for (const k of l.links ?? []) {
+    if (!TREE_KINDS.has(k.kind) || k.teacher === k.student) continue;
+    kids.set(k.teacher, [...(kids.get(k.teacher) ?? []), k]);
+    hasT.add(k.student);
+  }
+  const memberOf = new Map((l.people ?? []).map((m) => [m.id, m]));
+  const roots = (l.people ?? []).map((m) => m.id).filter((id) => !hasT.has(id) && kids.has(id));
+  const rows = [];
+  const seen = new Set();
+  const walk = (id, depth, via, parentRow) => {
+    const again = seen.has(id);
+    seen.add(id);
+    const m = memberOf.get(id) ?? {};
+    const y = m.years ?? (m.born || m.died ? `${m.born ?? "?"}–${m.died ?? ""}` : "");
+    const row = { id, depth, kind: via?.kind ?? "root", again, parentRow, name: people.get(id)?.name ?? id, years: String(y ?? "") };
+    rows.push(row);
+    if (!again) for (const k of kids.get(id) ?? []) walk(k.student, depth + 1, k, row);
+  };
+  roots.forEach((r) => walk(r, 0, null, null));
+  const X = 22, Y = 22, TOP = 84, LEFT = 24;
+  const maxDepth = Math.max(0, ...rows.map((r) => r.depth));
+  const width = Math.max(720, LEFT * 2 + maxDepth * X + 340);
+  const height = TOP + rows.length * Y + 70;
+  rows.forEach((r, i) => (r.y = TOP + i * Y));
+  const RED = "#b8162c", INK = "#161412", SUB = "#6a635b", LINE = "#a89f93";
+  const lines = rows.filter((r) => r.parentRow).map((r) => {
+    const px = LEFT + r.parentRow.depth * X + 4, x = LEFT + r.depth * X;
+    const dash = r.kind === "legendary" || r.kind === "uncertain" ? ` stroke-dasharray="3 3" stroke="${RED}"` : "";
+    return `<path d="M${px} ${r.parentRow.y + 5}V${r.y - 4}H${x - 3}"${dash}/>`;
+  }).join("");
+  const texts = rows.map((r) => {
+    const x = LEFT + r.depth * X;
+    const tag = r.kind === "legendary" ? " (legend)" : r.kind === "uncertain" ? " (disputed)" : "";
+    return r.again
+      ? `<text x="${x}" y="${r.y}" fill="${SUB}" font-style="italic">${esc(r.name)} ↑ see above</text>`
+      : `<text x="${x}" y="${r.y}"><tspan fill="${INK}">${esc(r.name)}</tspan>${r.years ? `<tspan fill="${SUB}" font-size="11"> ${esc(r.years)}</tspan>` : ""}${tag ? `<tspan fill="${RED}" font-size="11">${tag}</tspan>` : ""}</text>`;
+  }).join("\n");
+  const lic = LICENCE[licenceOf(l)];
+  const credit = licenceOf(l) !== "CC0-1.0" ? ` Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map((s) => s.creators.join(", ")).join("")}.` : "";
+  return `<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="'Noto Sans', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" dominant-baseline="middle">
+<title>${esc(l.title)} lineage: who taught whom</title>
+<rect width="100%" height="100%" fill="#f5f1ea"/>
+<text x="${LEFT}" y="34" font-size="22" fill="${INK}">${esc(l.title)} lineage</text>
+<text x="${LEFT}" y="58" font-size="12" fill="${SUB}">Who taught whom, as the wiki's sources draw it. Each link's source: ${SITE}/lineages/${l.id}/</text>
+<g fill="none" stroke="${LINE}" stroke-width="1">${lines}</g>
+${texts}
+<text x="${LEFT}" y="${height - 36}" font-size="11" fill="${SUB}">Dashed red: legend or disputed. A name drawn twice appears once in full; "see above" marks a second teacher.</text>
+<text x="${LEFT}" y="${height - 18}" font-size="11" fill="${SUB}">Neijia Wiki, ${SITE}/lineages/${l.id}/${H.head ? `, data version ${SHORT}` : ""}. ${lic.name}.${esc(credit)}</text>
+</svg>
+`;
+}
+for (const l of lineages) writeFileSync(join(OUT, "lineages", l.id, "chart.svg"), chartSvg(l));
+
+// ---- Redirects: a teacher's old address when their record was merged into another -----------
+// Found by the old record's name, which the merged record keeps among its other names.
+const redirects = [];
+for (const [id, name] of H.gone) {
+  if (people.has(id)) continue;
+  const to = d.people.filter((p) => [p.name, ...(p.alsoKnownAs ?? [])].some((n) => n.toLowerCase() === String(name).toLowerCase()));
+  if (to.length === 1) redirects.push(`${personUrl(id)} ${personUrl(to[0].id)} 301`);
+}
+writeFileSync(join(OUT, "_redirects"), redirects.join("\n") + "\n");
+
 const search = [
   ...d.people.map((p) => ({ n: p.name, a: (p.alsoKnownAs ?? []).join(" "), u: personUrl(p.id), k: "teacher" })),
   ...lineages.map((l) => ({ n: l.title, a: "", u: `/lineages/${l.id}/`, k: "lineage" })),
   ...books.map(({ doc: b }) => ({ n: b.title, a: [b.hanzi, b.author.name, b.year].filter(Boolean).join(" "), u: `/books/${b.id}/`, k: "text" })),
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
 ];
-const urls = ["/", "/books/", ...books.map((b) => `/books/${b.doc.id}/`), "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/",
+const urls = ["/", "/books/", ...books.map((b) => `/books/${b.doc.id}/`), "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/", "/recent/",
   ...lineages.map((l) => `/lineages/${l.id}/`), ...d.people.map((p) => personUrl(p.id)),
   ...d.curricula.map((c) => `/curricula/${c.doc.id}/`)];
 writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
