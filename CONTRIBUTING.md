@@ -27,7 +27,8 @@ request that the maintainer reads against its sources before it is merged.
 
 Your change is credited to you: your commits keep your name, the pull request that merges it says
 "Contributed by" you, and if you are the source of a record (a teacher entering their own line),
-that record names you as its source. The wiki uses the name on your GitHub account and nothing
+that record names you as its source. The Contributors list at the end of this page adds you by
+itself once your change is merged. The wiki uses the name on your GitHub account and nothing
 else. If your change reached the wiki by message instead, say whether you want to be named.
 
 ## Licence of your contribution

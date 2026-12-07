@@ -261,3 +261,34 @@ const glide = () => (calm() ? "auto" : "smooth");
     sessionStorage.removeItem(KEY);
   } catch (err) {}
 })();
+
+// Cite this page: today's date as the retrieval date, Copy buttons, and "Cite this page" opens the box.
+(() => {
+  const box = document.getElementById("cite");
+  if (!box) return;
+  const now = new Date();
+  const long = now.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const iso = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  box.querySelectorAll("[data-today]").forEach((el) => { el.textContent = el.dataset.today === "iso" ? iso : long; });
+  const open = () => { box.open = true; box.scrollIntoView({ behavior: glide(), block: "start" }); box.querySelector("summary")?.focus(); };
+  document.querySelectorAll('[data-open="cite"]').forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); open(); history.replaceState(null, "", "#cite"); }));
+  if (location.hash === "#cite") open();
+  window.addEventListener("hashchange", () => { if (location.hash === "#cite") open(); });
+  box.querySelectorAll("button.copy").forEach((b) => {
+    const label = b.textContent;
+    b.addEventListener("click", async () => {
+      const text = document.getElementById(b.dataset.copy)?.textContent.trim() ?? "";
+      try {
+        await navigator.clipboard.writeText(text);
+        b.textContent = "Copied";
+      } catch (e) {
+        const r = document.createRange();
+        r.selectNodeContents(document.getElementById(b.dataset.copy));
+        getSelection().removeAllRanges();
+        getSelection().addRange(r);
+        b.textContent = "Selected: press Ctrl+C or ⌘C";
+      }
+      setTimeout(() => { b.textContent = label; }, 2500);
+    });
+  });
+})();

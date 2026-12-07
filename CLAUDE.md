@@ -88,6 +88,11 @@ someone's change (a pull request, an issue, a message passed on by the maintaine
   (canonical, Open Graph and schema.org data follow from it); Chinese text gets `lang="zh"` (Hebrew `lang="he" dir="rtl"`) by
   itself. Every image needs a real `alt` (a person's photo: their name) and width and height;
   every control is a `<button>` or link reachable by keyboard, with a name a screen reader can say.
+- Record pages (person, lineage, curriculum, text) get "Suggest an edit", "Cite this page" and, for a
+  lineage, a downloadable SVG chart. `scripts/history.mjs` reads git history for the data version in
+  citations, /recent/ and its Atom feed (/recent.xml), the contributors list on /contribute/ and
+  redirects for merged person ids (old name kept in `alsoKnownAs`). Builds need full history; the
+  build deepens a shallow clone itself. Never rename an id without keeping the old name that way.
 - Branch from `main`, open a pull request to `main`, describe the sources you used.
 
 ## Scope today

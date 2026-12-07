@@ -325,3 +325,25 @@ h3 { font-family: var(--medium); font-size: 16px; margin: 18px 0 4px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* ---- Record tools, citing, recently added, contributors ------------------------------------- */
+
+.page-tools { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -6px 0 18px; font-size: 14px; }
+.page-tools a { color: var(--sub); text-decoration: none; border-bottom: 1px solid var(--line); }
+.page-tools a:hover, .page-tools a:focus-visible { color: var(--red-text); border-bottom-color: currentColor; }
+.cite-box { margin-top: 40px; }
+.cite-box[open] summary { margin-bottom: 8px; }
+.cite-text { margin: 6px 0 4px; user-select: all; overflow-wrap: anywhere; }
+pre.cite-text { font-size: 12.5px; line-height: 1.45; padding: 8px 10px; white-space: pre-wrap; background: var(--red-soft); border-radius: 4px; color: var(--ink); }
+.cite-box .copy {
+  font: inherit; font-size: 13px; color: var(--ink); background: none; border: 1px solid var(--tag-line); border-radius: 4px;
+  padding: 3px 10px; min-height: 28px; cursor: pointer;
+}
+.cite-box .copy:hover, .cite-box .copy:focus-visible { color: var(--red-text); border-color: currentColor; }
+.changes { list-style: none; padding: 0; max-width: 820px; }
+.change { padding: 10px 0 12px; border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 var(--relief-hi); }
+.change .when { margin: 0 0 4px; font-family: var(--medium); }
+.change .when time { color: var(--sub); font-family: var(--body); }
+.change ul { margin: 0; padding-left: 0; list-style: none; font-size: 14px; }
+.change li { margin: 3px 0; }
+.contributors { columns: 2 260px; padding-left: 18px; }
