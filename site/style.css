@@ -120,6 +120,7 @@ a.ref { color: var(--sub); text-decoration: none; padding: 0 1px; }
 a.ref:hover, a.ref:focus-visible { color: var(--red-text); text-decoration: underline; }
 a.ref:not(sup a) { font-size: 0.85em; }
 .ref-note { color: var(--sub); }
+.sources li.flash { animation: flash 1.6s ease-out; }
 .sources li:target { background: var(--tag-bg); outline: 1px solid var(--tag-line); border-radius: 4px; scroll-margin-top: 80px; }
 .cols { columns: 3 260px; column-gap: 32px; padding-left: 18px; }
 .cols li { break-inside: avoid; margin: 2px 0; }

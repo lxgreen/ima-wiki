@@ -184,3 +184,31 @@ const glide = () => (calm() ? "auto" : "smooth");
   });
   render();
 })();
+
+// A source link (#src-…, #bio-…) lands on its entry and keeps it in view: the browser's own jump can
+// miss when the page grows after it (the phone stepper, web fonts, Firefox on Android), so jump again
+// once the page has settled, unless the reader has scrolled away since. Same-page links glide there.
+(() => {
+  const target = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    return id && !id.startsWith("p-") ? document.getElementById(id) : null;
+  };
+  const go = (how = "auto") => target()?.scrollIntoView({ behavior: how, block: "center" });
+  let moved = false;
+  const mark = () => { moved = true; };
+  if (target()) {
+    go();
+    target().classList.add("flash");
+    ["wheel", "touchmove", "keydown"].forEach((e) => window.addEventListener(e, mark, { once: true, passive: true }));
+    const again = () => { if (!moved) go(); };
+    window.addEventListener("load", again, { once: true });
+    document.fonts?.ready.then(again);
+    setTimeout(again, 600);
+  }
+  window.addEventListener("hashchange", () => {
+    const t = target();
+    if (!t) return;
+    go(glide());
+    t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash");
+  });
+})();
