@@ -463,6 +463,9 @@ const bookCard = ({ doc: b }) => {
   return `<li class="book-card"><a href="/books/${b.id}/"><span class="year">${esc(b.year)}</span><span class="bt">${b.hanzi ? `<span class="hanzi big">${esc(b.hanzi)}</span>` : ""}<span class="name">${esc(b.title)}</span><span class="sub">${esc(b.author.name ?? people.get(b.author.id)?.name)}</span></span><span class="chips">${n ? `<span class="chip">${n} lineage links</span>` : ""}${m ? `<span class="chip">${m} contents</span>` : ""}</span></a></li>`;
 };
 const bookList = `<ol class="books">${books.map(bookCard).join("")}</ol>`;
+const freeReads = d.reading
+  .map((r) => `<li><strong>${esc(r.title)}</strong>${r.hanzi ? ` <span class="hanzi">${esc(r.hanzi)}</span>` : ""} <span class="sub">${esc(r.author.name)}${hanziOf(r.author)}</span><ul>${r.links.map((l) => `<li><span class="chip">${esc(l.kind)}</span> <a href="${esc(l.url)}" rel="nofollow">${esc(l.title)}</a></li>`).join("")}</ul></li>`)
+  .join("");
 
 // ---- Articles (Markdown) -------------------------------------------------------------------
 
@@ -481,7 +484,7 @@ d.lineages.forEach(lineagePage);
 d.people.forEach(personPage);
 d.curricula.forEach(curriculumPage);
 books.forEach(bookPage);
-page("books", { title: "Classic texts", description: "Old books and inscriptions behind the internal martial arts: what each says about who taught whom and what was taught, checked against the text.", body: `<h1 class="title">Classic texts</h1><p class="lead">Old books and inscriptions behind the arts: what each one says about who taught whom and what was taught, checked against the text and linked, never copied.</p>${bookList}<p class="sub">Next: Huang Baijia's Internal School boxing method, each added once checked against the original.</p>` });
+page("books", { title: "Classic texts", description: "Old books and inscriptions behind the internal martial arts: what each says about who taught whom and what was taught, checked against the text.", body: `<h1 class="title">Classic texts</h1><p class="lead">Old books and inscriptions behind the arts: what each one says about who taught whom and what was taught, checked against the text and linked, never copied.</p>${bookList}<h2>More to read, free</h2><p class="sub">Old texts the wiki has no page for yet, free to read online: originals and translations, linked, never copied.</p><ul class="reads free-reads">${freeReads}</ul><p class="sub">Next: Huang Baijia's Internal School boxing method, each added once checked against the original.</p>` });
 
 const families = new Map();
 for (const { doc } of d.curricula) families.set(doc.family ?? "Other", [...(families.get(doc.family ?? "Other") ?? []), doc]);

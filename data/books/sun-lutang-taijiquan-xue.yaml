@@ -1,0 +1,54 @@
+# Classic text record. Data CC0 1.0. Facts only; translations are linked, never copied.
+id: sun-lutang-taijiquan-xue
+title: "A Study of Taiji Boxing"
+hanzi: "太極拳學"
+author: {id: sun-lutang, hanzi: "孫祿堂"}
+year: "1921"
+yearSource: brennan-sun-taiji
+summary: "Sun Lutang's third book: his taiji solo set posture by posture, then two-person pushing hands, with the line through which he learned taiji from Hao Weizhen."
+read:
+  - {title: "The Taiji Manual of Sun Lutang (Brennan Translation, 2015, with the Chinese text)", url: "https://brennantranslation.wordpress.com/2015/04/28/the-taiji-manual-of-sun-lutang/", kind: translation}
+claims:
+  - {teacher: {id: chen-qingping}, student: {id: wu-yuxiang}, kind: student, note: "Wu went to Zhaobao and studied with him for some months; the text prints 武禹讓", source: brennan-sun-taiji}
+  - {teacher: {id: wu-yuxiang}, student: {id: li-yiyu}, kind: student, source: brennan-sun-taiji}
+  - {teacher: {id: li-yiyu}, student: {id: hao-weizhen}, kind: student, source: brennan-sun-taiji}
+  - {teacher: {id: hao-weizhen}, student: {id: sun-lutang}, kind: student, source: brennan-sun-taiji}
+claimNotes:
+  - {text: "Sun's preface credits Zhang Sanfeng, a Daoist of Wudang, with making the art, and says Wang Zongyue of Shanxi set out its principles; after that it split into many styles.", source: brennan-sun-taiji}
+  - {text: "Li Yiyu is credited with the Five-Word Formula, which the book reprints at the end of the pushing hands part.", source: brennan-sun-taiji}
+  - {text: "Prefaces by Chen Weiming and Wu Xingu.", source: brennan-sun-taiji}
+compareWith: taijiquan
+contents:
+  - name: "Solo set"
+    source: brennan-sun-taiji
+    items:
+      - "Nonpolarity | 無極"
+      - "Grand polarity | 太極"
+      - "Lazily tying the coat | 懶扎衣"
+      - "Opening hands | 開手"
+      - "Closing hands | 合手"
+      - "Single whip | 單鞭"
+      - "Raising hands | 提手上式"
+      - "White crane spreads its wings | 白鶴亮翅"
+      - {name: "The rest of the set", note: "posture by posture in the linked translation"}
+      - "Double rushing punches | 雙撞捶"
+      - "Yin and yang merge into one | 陰陽混一"
+      - "Returning to nonpolarity | 無極還原"
+  - name: "Pushing hands"
+    source: brennan-sun-taiji
+    items:
+      - "Methods of pushing hands | 打手用法"
+      - "Stepping | 打手步法"
+      - "Starting position | 打手起點"
+      - "Joining hands | 甲乙打手合一"
+      - "Roll back | 捋手"
+      - "Press | 擠手"
+      - "Ward off | 掤手"
+      - "Push | 按手"
+      - "Changing sides | 二人打手換式"
+      - "Moving steps | 二人打手活步法"
+      - "Li Yiyu's Five-Word Formula, the secret of releasing, essentials of solo set and pushing hands | 亦畬氏五字訣、撒放密訣、走架打手行工要言"
+sources:
+  - id: brennan-sun-taiji
+    title: "Sun Lutang, 太極拳學 (1921), translated by Paul Brennan (2015), with the Chinese text"
+    foundAt: "https://brennantranslation.wordpress.com/2015/04/28/the-taiji-manual-of-sun-lutang/"

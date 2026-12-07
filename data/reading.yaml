@@ -1,0 +1,37 @@
+# Old texts free to read online, for which the wiki has no record of its own yet. Data CC0 1.0.
+# Links only: translations are never copied. Each link is a page that was opened (or, for
+# Wikisource, found by an exact-title search) when it was added. When a text gets its own record
+# in data/books/, move its links there and drop it from this list.
+reading:
+  - title: "Internal School boxing method"
+    hanzi: "內家拳法"
+    author: {name: "Huang Baijia", hanzi: "黃百家"}
+    links:
+      - {title: "Boxing Methods of the Internal School (Brennan Translation)", url: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/", kind: translation}
+  - title: "Taiji boxing classic"
+    hanzi: "太極拳經"
+    author: {name: "attributed to Wang Zongyue", hanzi: "王宗岳"}
+    links:
+      - {title: "Original text (Chinese Wikisource)", url: "https://zh.wikisource.org/wiki/%E5%A4%AA%E6%A5%B5%E6%8B%B3%E7%B6%93", kind: original}
+  - title: "The taiji classics, copied out for Hao Weizhen"
+    author: {name: "Li Yiyu", hanzi: "李亦畬"}
+    links:
+      - {title: "The Taiji Classics (Brennan Translation)", url: "https://brennantranslation.wordpress.com/2013/05/25/the-taiji-classics/", kind: translation}
+  - title: "Illustrated Explanations of Chen Family Taiji Boxing"
+    hanzi: "陳氏太極拳圖說"
+    author: {name: "Chen Xin", hanzi: "陳鑫"}
+    links:
+      - {title: "Section one (Brennan Translation)", url: "https://brennantranslation.wordpress.com/2025/03/26/chen-xin-section-one/", kind: translation}
+      - {title: "Section two", url: "https://brennantranslation.wordpress.com/2025/08/16/chen-xin-section-two/", kind: translation}
+      - {title: "Section three", url: "https://brennantranslation.wordpress.com/2026/01/12/chen-xin-section-three/", kind: translation}
+      - {title: "Section four", url: "https://brennantranslation.wordpress.com/2026/06/23/chen-xin-section-four/", kind: translation}
+      - {title: "Section five (translation still in progress)", url: "https://brennantranslation.wordpress.com/2026/11/29/chen-xin-section-five/", kind: translation}
+  - title: "Methods of Applying Taiji Boxing"
+    hanzi: "太極拳使用法"
+    author: {name: "Yang Chengfu", hanzi: "楊澄甫"}
+    links:
+      - {title: "Methods of Applying Taiji Boxing (Brennan Translation)", url: "https://brennantranslation.wordpress.com/2011/11/24/methods-of-applying-taiji-boxing-taiji-quan-shiyong-fa/", kind: translation}
+  - title: "Tang Hao's study of Wang Zongyue"
+    author: {name: "Tang Hao", hanzi: "唐豪"}
+    links:
+      - {title: "Tang Hao's Analysis of Wang Zongyue (Brennan Translation)", url: "https://brennantranslation.wordpress.com/2023/11/30/tang-haos-analysis-of-wang-zongyue/", kind: translation}
