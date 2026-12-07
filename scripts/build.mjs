@@ -660,7 +660,10 @@ const srcEntry = (e) => {
   return `<li>${name} <span class="sub">${plural(e.pages.size, "page", "pages")}</span></li>`;
 };
 const sourcesHtml = `<p class="sub">${plural(SRC.total, "source", "sources")} in all, from the data as it stands. The count is the number of pages, threads or books cited from each.</p>${SRC.kinds
-  .map((k) => `<h3>${esc(k.label)}</h3><ul class="${k.kind === "charts" || k.entries.length < 4 ? "sources" : "cols sources"}">${k.entries.map(srcEntry).join("")}</ul>`)
+  .map((k) => {
+    const n = new Set(k.entries.flatMap((e) => [...e.pages])).size;
+    return `<details class="kinds-box src-box"><summary><span><h3>${esc(k.label)}</h3> <span class="sub">${plural(n, "source", "sources")}${k.entries.length > 1 && k.kind !== "charts" ? `, ${plural(k.entries.length, "site", "sites")}` : ""}</span></span></summary><ul class="${k.kind === "charts" || k.entries.length < 4 ? "sources" : "cols sources"}">${k.entries.map(srcEntry).join("")}</ul></details>`;
+  })
   .join("")}`;
 articlePage("about", "articles/about.md", "articles/about.md", "", { sources: sourcesHtml });
 // Everyone whose work is merged, from the repository's history (authors and Co-authored-by lines), by
