@@ -621,6 +621,14 @@ sources:
     title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
     foundAt: "https://www.wikidata.org/wiki/Property:P1066"
     changes: "Read on 2026-12-07 through the Wikidata Query Service (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
+  - id: "zhwp-zhao-youbin"
+    title: "\"趙幼斌\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E8%B6%99%E5%B9%BC%E6%96%8C"
+    changes: "Read in full on 2026-12-07 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-zheng-huaixian"
+    title: "\"鄭懷賢\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%87%B7%E8%B3%A2"
+    changes: "Read in full on 2026-12-07 (plain text through the Wikipedia API, the revision of that day)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -896,6 +904,7 @@ people:
   - {id: "li-rundong", note: "Founder of Taiji Wuxing Chui [rsf-wu-tunan]."}
   - {id: "li-cunyi"}
   - {id: "hao-enguang"}
+  - {id: "zheng-huaixian"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -1176,3 +1185,5 @@ links:
   - {teacher: "wu-yinghua", student: "ma-jiangbao", kind: "student", source: "wikidata", note: "Wikidata: Q1882220 \"student of\" Q8039007; Q8039007 \"student\" Q1882220."}
   - {teacher: "yang-banhou", student: "yang-shaohou", kind: "student", source: "wikidata", note: "Wikidata: Q2246578 \"student of\" Q2755043; Q2755043 \"student\" Q2246578."}
   - {teacher: "yang-chengfu", student: "yang-zhenduo", kind: "student", source: "wikidata", note: "Wikidata: Q1053829 \"student of\" Q1765486; Q1765486 \"student\" Q1053829."}
+  - {teacher: "fu-zhongwen", student: "zhao-youbin", kind: "student", source: "zhwp-zhao-youbin", note: "Family. Trained from childhood with his father Zhao Bin and his uncle by marriage Fu Zhongwen."}
+  - {teacher: "li-jinglin", student: "zheng-huaixian", kind: "disciple", source: "zhwp-zheng-huaixian", note: "Indoor disciple of Sun Lutang and Li Jinglin; the article does not say which art he learned from Li Jinglin."}

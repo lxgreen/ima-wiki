@@ -146,6 +146,10 @@ sources:
     title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
     foundAt: "https://www.wikidata.org/wiki/Property:P1066"
     changes: "Read on 2026-12-07 through the Wikidata Query Service (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
+  - id: "zhwp-yuen-kay-san"
+    title: "\"阮奇山\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%98%AE%E5%A5%87%E5%B1%B1"
+    changes: "Read in full on 2026-12-07 (plain text through the Wikipedia API, the revision of that day)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -302,3 +306,4 @@ links:
   - {teacher: "yiu-choi", student: "fok-joy", kind: "student", source: "kfm-yiu-choi"}
   - {teacher: "chan-wah-shun", student: "yiu-choi", kind: "student", source: "wikidata", note: "Wikidata: Q10943329 \"student of\" Q700991; Q700991 \"student\" Q10943329."}
   - {teacher: "leung-sheung", student: "leung-ting", kind: "student", source: "wikidata", note: "Wikidata: Q206128 \"student of\" Q3237116; Q3237116 \"student\" Q206128."}
+  - {teacher: "yuen-kay-san", student: "ip-man", kind: "uncertain", source: "zhwp-yuen-kay-san", note: "Disputed. The article says Yuen Kay-san taught the young Ip Man chi sau at his father's request, and cites a 1970s family record placing Ip Man among those who trained under him; it also says this does not make Ip Man his student."}
