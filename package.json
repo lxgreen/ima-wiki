@@ -8,9 +8,13 @@
     "build": "node scripts/check.mjs && node scripts/build.mjs",
     "serve": "npx --yes serve dist"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
+    "@expo-google-fonts/lxgw-wenkai-tc": "^0.4.3",
     "marked": "^15.0.0",
+    "subset-font": "^2.10.0",
     "yaml": "^2.6.0"
   }
 }

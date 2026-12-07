@@ -81,8 +81,10 @@ someone's change (a pull request, an issue, a message passed on by the maintaine
 - Names stay as the source prints them; other spellings and Chinese characters go in `alsoKnownAs`.
 - Keep files small and readable; keep the existing order of entries; quote YAML strings that contain
   `: `, `?`, `#` or a leading special character.
-- The look follows Gong (rice paper, ink, one red, Yuji Syuku / Ma Shan Zheng / Noto Sans, Yin and
-  Yang themes, a faint public-domain painting on the paper). Keep it simple: plain HTML from
+- The look follows Gong (rice paper, ink, one red, Yuji Syuku / Noto Sans, Chinese in LXGW WenKai TC, Yin and
+  Yang themes, a faint public-domain painting on the paper). All Chinese text uses the one font, cut per build to the characters
+  in use (`scripts/fonts.mjs`), so no word mixes fonts; the brush fonts lack many traditional
+  characters (內 too). The link preview `site/assets/og.jpg` is drawn by `node scripts/og.mjs`. Keep it simple: plain HTML from
   `scripts/build.mjs`, one stylesheet, one small script, no framework.
 - SEO and accessibility live in `page()` in `scripts/build.mjs`: give every page a `description`
   (canonical, Open Graph and schema.org data follow from it); Chinese text gets `lang="zh"` (Hebrew `lang="he" dir="rtl"`) by

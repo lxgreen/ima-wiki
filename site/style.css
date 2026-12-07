@@ -4,7 +4,7 @@
  * fonts (SIL OFL); Chinese characters outside the trimmed set fall back to the system's fonts.
  */
 @font-face { font-family: "Yuji"; src: url("fonts/YujiSyuku_400Regular.woff2") format("woff2"); font-display: swap; }
-@font-face { font-family: "MaShan"; src: url("fonts/MaShanZheng_400Regular.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "WenKai"; src: url("fonts/WenKaiTC.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Noto"; src: url("fonts/NotoSans_400Regular.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "NotoMedium"; src: url("fonts/NotoSans_500Medium.woff2") format("woff2"); font-display: swap; }
 
@@ -12,7 +12,7 @@
   --bg: #f5f1ea; --ink: #161412; --sub: #6a635b; --line: #dad3c8;
   --red: #b8162c; --red-text: #a3142a; --red-soft: rgba(184, 22, 44, 0.08);
   --tag-bg: rgba(255, 255, 255, 0.62); --tag-line: #c9c0b3;
-  --title: "Yuji", serif; --sign: "MaShan", "Yuji", serif;
+  --title: "Yuji", serif; --sign: "WenKai", serif;
   --body: "Noto", system-ui, sans-serif; --medium: "NotoMedium", "Noto", system-ui, sans-serif;
   --relief-hi: rgba(255, 255, 255, 0.95); --relief-shade: rgba(60, 45, 25, 0.55);
   --paper: url("art/paper-light.png");
