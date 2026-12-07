@@ -49,6 +49,29 @@ recommendations" (2026-12-06); this file is its working summary.
 10. **AI help is allowed for drafting only.** Every claim an agent adds must come from a source the
     agent actually opened, and a person checks it in review. Say in the PR which sources you opened.
 
+## Merging a contribution: credit the contributor
+
+Anyone who adds or corrects something is credited, every time. When you merge, rework or redo
+someone's change (a pull request, an issue, a message passed on by the maintainer):
+
+- **Keep their authorship.** Merge their pull request with its commits, or squash with them as the
+  author. Never re-commit their work under your own name. If you redo or fix up their change, add a
+  `Co-authored-by: <name> <their GitHub noreply address>` line for each contributor, so GitHub counts
+  it as theirs. Git authorship is the wiki's credit record.
+- **Name them in the pull request.** "Contributed by @login in #N" (or "Reported by" for an issue
+  that led to the fix), with what was taken from their change and what was changed.
+- **Credit them in the data when they are the source.** A teacher who enters their own line is a
+  source: the source entry names them and links their pull request or the message the maintainer
+  keeps, like any other source. A contributor who only typed in a book's facts is credited by
+  authorship, not as a source; the book is the source.
+- **Thank them** in a short comment on their pull request or issue, with the link to the page that
+  now shows their change.
+- **Use the name they chose.** Their GitHub name or login, nothing more: never an email address, a
+  real name they did not give, or other private details. Someone who sent a change by message is
+  credited by name only if they agree; otherwise "a reader".
+- **A teacher's opt-in is separate.** Credit is not consent: a living teacher's bio still needs
+  `consent:` (rule 3).
+
 ## Working in the repository
 
 - `npm install`, then `npm run check` (data checks) and `npm run build` (check + site into `dist/`).

@@ -23,6 +23,13 @@ request that the maintainer reads against its sources before it is merged.
 | Conflict of interest is declared | Teachers may edit their own lineage, and say so. |
 | Curricula are outlines | Names and their grouping, no amounts. |
 
+## Credit
+
+Your change is credited to you: your commits keep your name, the pull request that merges it says
+"Contributed by" you, and if you are the source of a record (a teacher entering their own line),
+that record names you as its source. The wiki uses the name on your GitHub account and nothing
+else. If your change reached the wiki by message instead, say whether you want to be named.
+
 ## Licence of your contribution
 
 By submitting a change you release data (anything under `data/`) under
