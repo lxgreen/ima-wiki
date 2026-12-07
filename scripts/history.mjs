@@ -95,13 +95,19 @@ export function readHistory() {
     if (date < cur.first) cur.first = date;
     who.set(key, cur);
   };
-  for (const r of (tryGit("log", "--format=%an%x1f%ae%x1f%cI%x1f%(trailers:key=Co-authored-by,valueonly,separator=%x1d)%x1e", "HEAD") ?? "").split("\x1e")) {
-    const [name, email, date, co] = r.trim().split("\x1f");
+  // Suggested-by: someone who sent the change through the suggestion form, with no GitHub account:
+  // "Suggested-by: Wang Lei (#61)", by the name they gave and nothing else.
+  for (const r of (tryGit("log", "--format=%an%x1f%ae%x1f%cI%x1f%(trailers:key=Co-authored-by,valueonly,separator=%x1d)%x1f%(trailers:key=Suggested-by,valueonly,separator=%x1d)%x1e", "HEAD") ?? "").split("\x1e")) {
+    const [name, email, date, co, sug] = r.trim().split("\x1f");
     if (!name) continue;
     add(name, email, date);
     for (const t of (co ?? "").split("\x1d")) {
       const m = /^(.*?)\s*<([^>]+)>/.exec(t.trim());
       if (m) add(m[1], m[2], date);
+    }
+    for (const t of (sug ?? "").split("\x1d")) {
+      const n = t.replace(/\s*\(#\d+\)\s*$/, "").trim();
+      if (n && !/^a reader$/i.test(n)) add(n, "", date);
     }
   }
   const contributors = [...who.values()].sort((a, b) => a.first.localeCompare(b.first));

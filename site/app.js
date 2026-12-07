@@ -292,3 +292,94 @@ const glide = () => (calm() ? "auto" : "smooth");
     });
   });
 })();
+
+// Suggest a change: the form learns its page from the address, shows only the questions that fit
+// it, gets the Cloudflare check that a person is sending, and sends without leaving the page.
+(() => {
+  const box = document.querySelector(".suggest");
+  if (!box) return;
+  const q = new URLSearchParams(location.search);
+  const ctx = { page: (q.get("page") ?? "").replace(/[^a-z0-9/-]/g, ""), name: q.get("name") ?? "", part: q.get("part") ?? "", n: /^\d{1,7}$/.test(q.get("n") ?? "") ? q.get("n") : "" };
+  const sec = /^(people|lineages|curricula|books)\//.exec(ctx.page)?.[1] ?? "";
+  const fill = (key, text) => box.querySelectorAll(`[data-fill="${key}"]`).forEach((el) => { el.textContent = text; });
+  if (ctx.name) fill("name", ctx.name);
+  if (ctx.part) fill("part", ctx.part);
+  if (ctx.n) {
+    fill("n", ctx.n);
+    box.querySelectorAll("[data-issue]").forEach((el) => { el.hidden = false; const a = el.querySelector("a"); a.href = `${a.href.replace(/\/issues.*$/, "/issues")}/${ctx.n}`; });
+  }
+  if (ctx.page && ctx.name) {
+    box.querySelectorAll("[data-fill-link], [data-back] a").forEach((a) => { a.href = `/${ctx.page}/`; });
+    box.querySelectorAll("[data-about-line], [data-back]").forEach((el) => { el.hidden = false; });
+    box.querySelectorAll("[data-about]").forEach((el) => el.remove());
+  }
+  // Only what fits the page: a lineage gets "who taught them", a person "taught Sun Lutang".
+  box.querySelectorAll("[data-on]").forEach((el) => {
+    const on = el.dataset.on.split(" ");
+    const field = !el.matches(".choices li");
+    if (on.includes("any") || on.includes(sec || (field ? "people" : "")) || (!sec && !field)) return;
+    el.remove();
+  });
+  box.querySelectorAll("a[data-keep-query]").forEach((a) => { a.search = new URLSearchParams(Object.entries({ page: ctx.page, name: ctx.name, part: ctx.part }).filter(([, v]) => v)).toString(); });
+
+  const form = box.querySelector("form");
+  if (!form) return;
+  for (const k of ["page", "name", "part"]) form.elements[k].value = ctx[k];
+  const person = form.elements.person;
+  person?.addEventListener("input", () => fill("person", person.value.trim() || "They"));
+  // The consent box shows only for the choice it is about.
+  const when = [...form.querySelectorAll("[data-when]")];
+  const syncWhen = () => when.forEach((el) => {
+    const [name, value] = el.dataset.when.split("=");
+    el.hidden = form.elements[name]?.value !== value;
+  });
+  form.addEventListener("change", syncWhen);
+  syncWhen();
+
+  // Cloudflare Turnstile, drawn in the wiki's theme once its script has loaded.
+  const ts = form.querySelector(".ts");
+  let widget = null;
+  const s = document.createElement("script");
+  s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+  s.async = true;
+  s.onload = () => {
+    widget = window.turnstile.render(ts, { sitekey: form.dataset.sitekey, theme: document.documentElement.dataset.theme === "yin" ? "dark" : "light", size: "flexible" });
+  };
+  document.head.append(s);
+
+  const errors = form.querySelector(".form-errors");
+  const showErrors = (list) => {
+    errors.innerHTML = `<p>Not sent yet:</p><ul>${list.map((e) => `<li>${e.replace(/[<>&]/g, "")}</li>`).join("")}</ul>`;
+    errors.hidden = false;
+    errors.focus();
+    errors.scrollIntoView({ behavior: glide(), block: "center" });
+  };
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    // First the browser's own check of required fields, said in plain words.
+    const missing = [...form.querySelectorAll("[required]")].filter((el) => el.closest("[hidden]") === null && (el.type === "radio" ? !form.elements[el.name].value : !el.value.trim()));
+    form.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
+    const bad = [];
+    for (const el of missing) {
+      el.setAttribute("aria-invalid", "true");
+      const label = el.type === "radio" ? el.closest("fieldset").dataset.err : form.querySelector(`label[for="${el.id}"]`).textContent;
+      if (!bad.includes(label)) bad.push(label);
+    }
+    if (bad.length) return showErrors(bad.map((l) => `Please fill in “${l.trim()}”.`));
+    const button = form.querySelector(".send");
+    button.disabled = true;
+    try {
+      const res = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { accept: "application/json" } });
+      const data = await res.json().catch(() => ({ errors: ["The suggestion could not be sent. Please try again later."] }));
+      if (data.ok) {
+        location.href = `/suggest/thanks/?${new URLSearchParams(Object.entries({ n: data.number ?? "", page: ctx.page, name: ctx.name }).filter(([, v]) => v))}`;
+        return;
+      }
+      showErrors(data.errors ?? ["The suggestion could not be sent. Please try again later."]);
+    } catch (err) {
+      showErrors(["No connection to the wiki just now. What you wrote is still here; please try again."]);
+    }
+    button.disabled = false;
+    if (widget !== null) window.turnstile.reset(widget);
+  });
+})();
