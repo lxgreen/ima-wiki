@@ -1,0 +1,65 @@
+# Classic text record. Data CC0 1.0. Facts only; translations are linked, never copied.
+id: sun-lutang-baguaquan-xue
+title: "A Study of Bagua Boxing"
+hanzi: "八卦拳學"
+author: {id: sun-lutang, hanzi: "孫祿堂"}
+year: "1917"
+yearSource: brennan-sun-bagua
+summary: "Sun Lutang's second book: Bagua from its body names and beginner's rules, through nonpolarity to the four images, the eight trigram forms and their joining, with the line of Dong Haichuan's students as Sun knew it."
+read:
+  - {title: "The Bagua Manual of Sun Lutang (Brennan Translation, 2015, with the Chinese text)", url: "https://brennantranslation.wordpress.com/2015/04/30/the-bagua-manual-of-sun-lutang/", kind: translation}
+claims:
+  - {teacher: {name: "an unusual man", hanzi: "異人"}, student: {id: dong-haichuan}, kind: legendary, note: "met in his travels between Jiangsu and Anhui; not named", source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: cheng-tinghua}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: li-cunyi}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: yin-fu}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: ma-weiqi}, kind: student, note: "the text prints 馬維祺", source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {name: "Wei Ji", hanzi: "魏吉"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {name: "Song Yongxiang", hanzi: "宋永祥"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: song-changrong}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: liu-fengchun}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: liang-zhenpu}, kind: student, note: "the text prints 梁振普", source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: zhang-zhankui}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {name: "Shi Liu", hanzi: "史六"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {name: "Wang Lide", hanzi: "王立德"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: yin-fu}, student: {id: ma-gui}, kind: student, note: "the text prints 馬桂", source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {id: shang-yunxiang}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {name: "Li Wenbao", hanzi: "李文豹"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {name: "Zhao Yunlong", hanzi: "趙雲龍"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {id: hao-enguang}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {name: "Guo Yonglu", hanzi: "郭永錄"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {id: huang-bonian}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {name: "Li Haiting", hanzi: "李海亭"}, kind: student, note: "with his brother Yaoting", source: brennan-sun-bagua}
+  - {teacher: {id: li-cunyi}, student: {name: "Yaoting", hanzi: "耀亭"}, kind: student, note: "Li Haiting's brother", source: brennan-sun-bagua}
+  - {teacher: {id: zhang-zhankui}, student: {name: "Wang Junchen", hanzi: "王俊臣"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: zhang-zhankui}, student: {name: "Han Jinyong", hanzi: "韓金鏞"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {id: sun-lutang}, kind: student, note: "Sun came to Beijing and learned from him", source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {name: "Zhang Yukui", hanzi: "張玉魁"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {name: "Han Qiying", hanzi: "韓奇英"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {name: "Feng Junyi", hanzi: "馮俊義"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {name: "Kan Lingfeng", hanzi: "闞齡峯"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {name: "Zhou Xiang", hanzi: "周祥"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {name: "Li Hanzhang", hanzi: "李漢章"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {id: li-wenbiao}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {name: "Qin Cheng", hanzi: "秦成"}, kind: student, source: brennan-sun-bagua}
+claimNotes:
+  - {text: "Sun names the last group as those who, like him, learned in person from Cheng Tinghua; he adds that Cheng taught by word of mouth only and wrote nothing down.", source: brennan-sun-bagua}
+  - {text: "The translation dates the book April 1917; the preface by Sun's student Wu Xingu is dated July 1916.", source: brennan-sun-bagua}
+compareWith: baguazhang
+contents:
+  - name: "Before the forms"
+    source: brennan-sun-bagua
+    items: ["Names of the body's parts | 形體名稱", "Three harms for beginners | 初學入門三害", "Nine essentials | 入門九要", "Four virtues, eight abilities, four feelings | 四德八能四情", "Turning and threading palms, left and right | 左右旋轉與左右穿掌之分別"]
+  - name: "From nonpolarity to the four images"
+    source: brennan-sun-bagua
+    items: ["Nonpolarity | 無極", "Grand polarity | 太極", "The two aspects | 兩儀", "The four images | 四象"]
+  - name: "Eight trigram forms"
+    source: brennan-sun-bagua
+    items: ["Qian, lion form | 乾卦獅形", "Kun, unicorn form | 坤卦麟形", "Kan, snake form | 坎卦蛇形", "Li, sparrowhawk form | 離卦鷂形", "Zhen, dragon form | 震卦龍形", "Gen, bear form | 艮卦熊形", "Xun, phoenix form | 巽卦鳳形", "Dui, monkey form | 兌卦猴形"]
+  - name: "Joining and refining"
+    source: brennan-sun-bagua
+    items: ["Prenatal and postnatal joined in one | 八卦先後天合一", "Yang fire and yin tally | 八卦陽火陰符", "Refining spirit, returning to emptiness | 八卦練神還虛", "Spirit transformation, borrowing the qi of heaven and earth | 八卦拳神化之功"]
+sources:
+  - id: brennan-sun-bagua
+    title: "Sun Lutang, 八卦拳學 (1917), translated by Paul Brennan (2015), with the Chinese text"
+    foundAt: "https://brennantranslation.wordpress.com/2015/04/30/the-bagua-manual-of-sun-lutang/"
