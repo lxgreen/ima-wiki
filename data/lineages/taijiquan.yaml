@@ -629,6 +629,10 @@ sources:
     title: "\"鄭懷賢\", Chinese Wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%87%B7%E8%B3%A2"
     changes: "Read in full on 2026-12-07 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "mas-wile-2017"
+    title: "D. Wile, \"Fighting Words: Four New Document Finds Reignite Old Debates in Taijiquan Historiography\", Martial Arts Studies 4 (2017)"
+    foundAt: "https://doi.org/10.18573/j.2017.10184"
+    changes: "Read in full on 2026-12-07 (PDF, open access). A survey of positions in the Chinese debate: each claim below is attributed to the author Wile reports, not to Wile."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -905,10 +909,14 @@ people:
   - {id: "li-cunyi"}
   - {id: "hao-enguang"}
   - {id: "zheng-huaixian"}
+  - {id: "dong-bingqian"}
+  - {id: "li-helin"}
+  - {id: "chang-naizhou"}
+  - {id: "wang-qingyan"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
-  - {teacher: "wang-zongyue", student: "jiang-fa", kind: "uncertain", source: "s2", note: "Disputed. Also: S9, S15. Wu Yuxiang (per zh.wiki) has Wang pass the art to Jiang Fa [S2]; Zhaobao's chain likewise [S9]. Tang Hao says it is \"not clear where\" the claim that Wang taught Jiang Fa came from [S15] ✔ ✎ (was: finds \"no basis\")."}
+  - {teacher: "wang-zongyue", student: "jiang-fa", kind: "uncertain", source: "s2", note: "Disputed. Also: S9, S15. Wu Yuxiang (per zh.wiki) has Wang pass the art to Jiang Fa [S2]; Zhaobao's chain likewise [S9]. Tang Hao says it is \"not clear where\" the claim that Wang taught Jiang Fa came from [S15] ✔ ✎ (was: finds \"no basis\"). Also: mas-wile-2017 (Meng Yiding, People's Daily 2000, as Wile reports: Jiang Fa studied with Wang for seven years)."}
   - {teacher: "jiang-fa", student: "chen-changxing", kind: "uncertain", source: "s2", note: "Disputed. Also: S11, S22. Asserted in Wu Yuxiang's version (per zh.wiki) [S2], Yang Chengfu's account and Jin Enzhong's genealogy (per Wile) [S11]. Chen Ziming (1932): Jiang Fa was Chen Wangting's contemporary, and the claim that he taught Changxing \"is actually a mistake\" [S22] ✔. The mark is on Chen Ziming's rebuttal; the assertions are unchecked."}
   - {teacher: "chen-bingwang", student: "chen-changxing", kind: "uncertain", source: "s22", note: "Disputed. Per the Chen genealogy, Changxing's skill came from his father Chen Bingwang [S22] ✔. Kind disputed only because rival teachers (Wang Zongyue, Jiang Fa) are claimed for Changxing; this is the Chen-side and historians' account."}
   - {teacher: "chen-changxing", student: "li-baikui", kind: "student", source: "s20", note: "Yang Chengfu's 1931 chart lists Chen Changxing's students as Yang Luchan, Li Baikui, and his sons and nephews (unnamed) [S20] ✔ ✎ (was: their sons and nephews)."}
@@ -1187,3 +1195,6 @@ links:
   - {teacher: "yang-chengfu", student: "yang-zhenduo", kind: "student", source: "wikidata", note: "Wikidata: Q1053829 \"student of\" Q1765486; Q1765486 \"student\" Q1053829."}
   - {teacher: "fu-zhongwen", student: "zhao-youbin", kind: "student", source: "zhwp-zhao-youbin", note: "Family. Trained from childhood with his father Zhao Bin and his uncle by marriage Fu Zhongwen."}
   - {teacher: "li-jinglin", student: "zheng-huaixian", kind: "disciple", source: "zhwp-zheng-huaixian", note: "Indoor disciple of Sun Lutang and Li Jinglin; the article does not say which art he learned from Li Jinglin."}
+  - {teacher: "dong-bingqian", student: "chen-wangting", kind: "uncertain", source: "mas-wile-2017", note: "Disputed. Daoist priest of the Thousand Year Temple. Yan Ziyuan (2016) says Chen Wangting learned from him, and Yuan Fuquan credits him with teaching Chen Wangting the Thirteen Postures; both as Wile reports them. Against it, the Chen Village genesis view (Tang Hao and others)."}
+  - {teacher: "li-helin", student: "chang-naizhou", kind: "uncertain", source: "mas-wile-2017", note: "Disputed. At the Thousand Year Temple, per the Wang family spear manual tradition Wile reports; Kang Gewu denied that Chang Naizhou studied with Li Helin."}
+  - {teacher: "chen-qingping", student: "wang-qingyan", kind: "student", source: "mas-wile-2017", note: "Of the Wang family of Wangbao; Wile cites an anonymous 2012 source."}
