@@ -205,10 +205,59 @@ const glide = () => (calm() ? "auto" : "smooth");
     document.fonts?.ready.then(again);
     setTimeout(again, 600);
   }
+  // After a jump, a floating ↑ button leads back to the ref the reader clicked, while that ref is out
+  // of view. A ref on this page: scroll back to it. A ref on another page (a teacher page pointing
+  // at a lineage's sources): go back in history, which restores the place there.
+  const KEY = "neijia-ref-from";
+  let from = null;
+  let btn = null;
+  let watch = null;
+  const hide = () => { watch?.disconnect(); watch = null; btn?.remove(); btn = null; };
+  const offer = (back) => {
+    hide();
+    btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "back-to-ref";
+    btn.setAttribute("aria-label", "Back to where you were reading");
+    btn.title = "Back to where you were reading";
+    btn.innerHTML = `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    btn.addEventListener("click", back);
+    document.body.append(btn);
+  };
+  const offerLocal = (link) => {
+    offer(() => {
+      hide();
+      link.scrollIntoView({ behavior: glide(), block: "center" });
+      link.focus({ preventScroll: true });
+      const at = link.closest("sup") ?? link;
+      at.classList.remove("flash"); void at.offsetWidth; at.classList.add("flash");
+    });
+    // Shown only while the ref is out of view; gone once the reader is back there.
+    let seenAway = false;
+    watch = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) { seenAway = true; if (btn) btn.hidden = false; }
+      else if (seenAway) hide();
+      else if (btn) btn.hidden = true;
+    });
+    watch.observe(link);
+  };
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a.ref, .fn a");
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const url = new URL(a.href, location.href);
+    if (url.pathname === location.pathname) from = a;
+    else try { sessionStorage.setItem(KEY, JSON.stringify({ from: location.href, to: url.href })); } catch (err) {}
+  });
   window.addEventListener("hashchange", () => {
     const t = target();
     if (!t) return;
     go(glide());
     t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash");
+    if (from) { offerLocal(from); from = null; }
   });
+  try {
+    const came = JSON.parse(sessionStorage.getItem(KEY) ?? "null");
+    if (came && came.to === location.href && target()) offer(() => history.back());
+    sessionStorage.removeItem(KEY);
+  } catch (err) {}
 })();
