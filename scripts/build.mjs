@@ -83,7 +83,7 @@ const years = (x, text = esc) =>
 //                      superscript at the end, without repeating a source the note already cites.
 // base is "" on the lineage page, the lineage's URL elsewhere. A bracketed id that only another lineage
 // lists links there. An id nobody lists stays plain text.
-const REF = /(\s?)\[([^\]\s,]+)(,[^\]]*)?\]|\b([Ss]\d+[a-z]?|[a-z][a-z0-9]*(?:-[a-z0-9]+)+)\b/g;
+const REF = /(\s?)\[([^\]\s,]+)(,[^\]]*)?\]|\b([Ss]\d+[a-z]?|[a-z][a-z0-9]*(?:-[a-z0-9]+)+)(\.yaml)?\b/g;
 const lineageSource = new Map();
 for (const l of lineages)
   (l.sources ?? []).forEach((s, i) => {
@@ -104,15 +104,32 @@ function refs(l, base = "") {
     return far ? { ...far, href: `/lineages/${far.l.id}/` } : null;
   };
   // Escapes text and links its refs; returns the html and the sources it cited.
+  // A person or lineage id in a note ("Told as pan-yuba teaching xie-zhongxiang", "See
+  // drunken-boxing.yaml") reads as the person's name or the lineage's title, linked; "Li Zunsi
+  // (li-zunsi)" loses the id.
+  const named = (id, yaml) => {
+    const lin = lineages.find((x) => x.id === id);
+    if (lin && (yaml || !people.has(id))) return `<a href="/lineages/${lin.id}/">${esc(lin.title)}</a>`;
+    return !yaml && people.has(id) ? personLink(id) : null;
+  };
   const link = (raw) => {
-    const text = String(raw);
+    let text = String(raw);
+    for (const m of [...text.matchAll(/ \(([a-z][a-z0-9]*(?:-[a-z0-9]+)+)\)/g)].reverse()) {
+      const name = people.get(m[1])?.name;
+      if (name && text.slice(0, m.index).endsWith(name))
+        text = text.slice(0, m.index - name.length) + m[1] + text.slice(m.index + m[0].length);
+    }
     const cited = [];
     let out = "";
     let at = 0;
     let lastSup = -1;
     for (const m of text.matchAll(REF)) {
-      const hit = find(m[2] ?? m[4], !!m[2] || m[4].includes("-"));
-      if (!hit) continue;
+      const hit = !m[5] && find(m[2] ?? m[4], !!m[2] || m[4].includes("-"));
+      if (!hit) {
+        const name = m[4] && named(m[4], !!m[5]);
+        if (name) { out += esc(text.slice(at, m.index)) + name; at = m.index + m[0].length; }
+        continue;
+      }
       cited.push(hit);
       out += esc(text.slice(at, m.index));
       if (m[2] && m.index + m[1].length > 0) {
@@ -435,7 +452,7 @@ ${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
 <details class="kinds-box"><summary><h2>Kinds of link</h2></summary><dl class="kinds">${kinds}</dl></details>
 <h2>Sources</h2>
-<ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${s.changes ? `<br><span class="sub">${esc(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
+<ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${s.changes ? `<br><span class="sub">${ref(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
   page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg">Download the chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }

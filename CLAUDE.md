@@ -75,6 +75,9 @@ someone's change (a pull request, an issue, a message passed on by the maintaine
 ## Working in the repository
 
 - `npm install`, then `npm run check` (data checks) and `npm run build` (check + site into `dist/`).
+  The build ends with `scripts/check-text.mjs`, which fails if any page shows a data id as plain
+  text (a source id, "S11", a person or lineage id, a `.yaml` name). In notes, cite with `[s11]` or
+  `[source-id]` and name people by id only where the build turns it into their name.
   `npm run serve` previews `dist/`. CI runs the same on every pull request; keep it green.
 - Data layout and fields: `data/SCHEMA.md`. Ids are lowercase-hyphenated pinyin or the common
   romanisation; one person, one id, across every lineage. Two people of one name stay two ids.

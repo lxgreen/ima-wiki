@@ -6,7 +6,7 @@ commercially or not.
 | What | Licence |
 |---|---|
 | Data: everything in `data/` (people, lineages, links, curricula, books, bios) | [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), public domain dedication. Full text: `LICENSES/CC0-1.0.txt`. |
-| Exception: `data/lineages/xingyi-xinyi.yaml` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Most of it is read from the Xing Yi Quan lineage chart by Nitzan Oren and Jonathan Bluestein, with the help of Jon Nicklin, Per Nyfelt and C. Fritz Froehlich, published under CC BY-SA. Credit them wherever this data is shown. |
+| Exception: [the Xingyi and Xinyi lineage data](https://github.com/lxgreen/ima-wiki/blob/main/data/lineages/xingyi-xinyi.yaml) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Most of it is read from the Xing Yi Quan lineage chart by Nitzan Oren and Jonathan Bluestein, with the help of Jon Nicklin, Per Nyfelt and C. Fritz Froehlich, published under CC BY-SA. Credit them wherever this data is shown. |
 | Articles: everything in `articles/` and the text of these pages | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Full text: `LICENSES/CC-BY-SA-4.0.txt`. |
 | Code: `scripts/`, `site/*.css`, `site/*.js` | CC0 1.0 |
 | Fonts in `site/assets/fonts/` (Yuji Syuku, Noto Sans, trimmed) and LXGW WenKai TC (cut to the characters in use at each build) | [SIL Open Font License 1.1](https://openfontlicense.org), see `LICENSES/OFL-1.1.txt` |
