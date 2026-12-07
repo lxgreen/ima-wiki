@@ -166,7 +166,9 @@ sup.refs.flash, a.ref.flash { animation: flash 1.6s ease-out; border-radius: 3px
 }
 .kinds-box[open] summary::after { transform: translateY(2px) rotate(-135deg); }
 @media (prefers-reduced-motion: reduce) { .kinds-box summary::after { transition: none; } }
-.kinds-box summary:hover h2 { color: var(--red-text); }
+.kinds-box summary:hover h2, .kinds-box summary:focus h2 { color: var(--red-text); }
+/* A folding box's title shows focus by turning red, not with the ring. */
+.kinds-box summary:focus-visible { outline: none; }
 .kinds-box h2 { display: inline; font-size: 18px; margin: 0; }
 .kinds-box[open] .kinds { margin-top: 8px; }
 .kinds { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; }
