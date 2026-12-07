@@ -374,6 +374,10 @@ sources:
     title: "\"高義盛\", Chinese Wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/%E9%AB%98%E7%BE%A9%E7%9B%9B"
     changes: "Read in full on 2026-12-07 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "mas-moriya-2026"
+    title: "A. Moriya, \"Religion and Martial Arts in Modern China: Sun Xi-kun and Yi Guan Dao\", Martial Arts Studies 19 (2026), pp. 103–110"
+    foundAt: "https://doi.org/10.18573/mas.325"
+    changes: "Read in full on 2026-12-07 (PDF, open access)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -749,7 +753,7 @@ links:
   - {teacher: "yin-fu", student: "zhang-shouhong", kind: "disciple", source: "stma-yang-kun", note: "Also worked in Yin Fu's bodyguard business for nine years."}
   - {teacher: "zhang-shouhong", student: "yang-kun", kind: "student", source: "stma-yang-kun", note: "From age 14."}
   - {teacher: "yang-kun", student: "xu-xiaodong", kind: "student", source: "stma-yang-kun"}
-  - {teacher: "cheng-youlong", student: "sun-xikun", kind: "student", source: "stma-cheng-youlong"}
+  - {teacher: "cheng-youlong", student: "sun-xikun", kind: "student", source: "stma-cheng-youlong", note: "Also: mas-moriya-2026."}
   - {teacher: "cheng-youlong", student: "lu-hongbin", kind: "student", source: "stma-cheng-youlong"}
   - {teacher: "cheng-youlong", student: "ma-dehan", kind: "student", source: "stma-cheng-youlong"}
   - {teacher: "cheng-youlong", student: "chen-panling", kind: "student", source: "stma-cheng-youlong"}

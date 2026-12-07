@@ -770,6 +770,7 @@ people:
   - {id: "chan-yiu-chi", name: "Chan Yiu-chi", alsoKnownAs: ["陳耀墀"]}
   - {id: "chan-yiu-min", name: "Chan Yiu-min", alsoKnownAs: ["陳汝棉"]}
   - {id: "chan-yuen-wu", name: "Chan Yuen-wu", alsoKnownAs: ["陳遠護"]}
+  - {id: "chang-naizhou", name: "Chang Naizhou"}
   - {id: "chang-peng", name: "Chang Peng"}
   - {id: "chang-tung-sheng", name: "Chang Tung Sheng", alsoKnownAs: ["常東昇"], born: 1908, died: 1986, yearsSource: "wd-Q711819"}
   - {id: "chang-yiu-chun", name: "Chang Yiu-Chun"}
@@ -986,6 +987,7 @@ people:
       - {text: "Born in Zhu village in Wen'an County, Hebei.", sources: [wp-dong-haichuan]}
       - {text: "His students included Fu Zhensong, Yin Fu, Ma Gui, Cheng Tinghua and Liang Zhenpu.", sources: [wp-dong-haichuan]}
   - {id: "donald-mak", name: "Donald Mak"}
+  - {id: "dong-bingqian", name: "Dong Bingqian"}
   - {id: "dong-huling", name: "Tung Huling", alsoKnownAs: ["董虎嶺", "Dong Huling"], born: 1918, died: 1992, yearsSource: "wd-Q5295737"}
   - {id: "dong-menglin", name: "Dong Menglin"}
   - {id: "dong-runfang", name: "Dong Runfang"}
@@ -1429,6 +1431,7 @@ people:
   - {id: "li-guohong", name: "Li Guohong", alsoKnownAs: ["李国红"]}
   - {id: "li-guoliang", name: "Li Guoliang"}
   - {id: "li-haisen", name: "Li Haisen", alsoKnownAs: ["李海森"]}
+  - {id: "li-helin", name: "Li Helin"}
   - {id: "li-hua", name: "Li Hua", alsoKnownAs: ["Wooden Man Hua"]}
   - {id: "li-huoran", name: "Li Huoran", alsoKnownAs: ["李豁然"]}
   - {id: "li-jianyu", name: "Li Jianyu", alsoKnownAs: ["李见宇"]}
@@ -1829,7 +1832,7 @@ people:
   - {id: "sun-ruwen", name: "Sun Ruwen"}
   - {id: "sun-shaofu", name: "Sun Shaofu", alsoKnownAs: ["孫少甫"], born: 1914, died: 1980, yearsSource: "xingyi-xinyi/tl-sun-shaofu"}
   - {id: "sun-shaopu", name: "Sun Shaopu"}
-  - {id: "sun-xikun", name: "Sun Xikun"}
+  - {id: "sun-xikun", name: "Sun Xikun", alsoKnownAs: ["孫錫堃", "Sun Xi-kun"], born: 1883, died: 1952, yearsSource: "baguazhang/mas-moriya-2026"}
   - {id: "sun-ximin", name: "Sun Ximin", alsoKnownAs: ["孙希民"]}
   - {id: "sun-yongtian", name: "Sun Yongtian"}
   - {id: "sun-yu-fung", name: "Sun Yu Fung"}
@@ -1897,6 +1900,7 @@ people:
   - {id: "wang-maozhai", name: "Wang Maozhai", born: 1862, died: 1940, yearsSource: "wd-Q7967553"}
   - {id: "wang-peisheng", name: "Wang Peisheng", alsoKnownAs: ["王培生"], born: 1919, died: 2004, yearsSource: "taijiquan/cfi-store"}
   - {id: "wang-qichang", name: "Wang Qichang"}
+  - {id: "wang-qingyan", name: "Wang Qingyan"}
   - {id: "wang-shibo", name: "Wang Shibo", alsoKnownAs: ["王实博"]}
   - {id: "wang-shitong", name: "Wang Shitong"}
   - {id: "wang-shouxian", name: "Wang Shouxian"}
