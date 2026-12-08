@@ -62,6 +62,8 @@ const sourceOf = (key) => {
 const bios = new Map(d.bios.map((b) => [b.doc.id, b]));
 
 const licenceOf = (l) => l.license ?? "CC0-1.0";
+// The footer's copyright years: from the first record (2026) to the year of this build.
+const COPYRIGHT_YEARS = ((y) => (y > 2026 ? `2026–${y}` : "2026"))(new Date().getFullYear());
 const LICENCE = {
   "CC0-1.0": { name: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" },
   "CC-BY-SA-4.0": { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
@@ -378,7 +380,7 @@ ${markChinese(body)}
 </main>
 <footer>
   <p><a href="${suggest}">Suggest a change</a>${edit} · <a href="/recent/">Recently added</a> · <a href="/contribute/">Contribute</a> · <a href="/license/">Licence</a></p>
-  <p class="sub">Data CC0, articles CC BY-SA 4.0, except where a page says otherwise. Every claim names its source; lineage claims are the source's, not the wiki's.</p>
+  <p class="sub">© ${COPYRIGHT_YEARS} <a href="/contribute/#contributors">the Neijia Wiki contributors</a>. Data <a href="${LICENCE["CC0-1.0"].url}" rel="license">CC0</a>, articles <a href="${LICENCE["CC-BY-SA-4.0"].url}" rel="license">CC BY-SA 4.0</a>, except where a page says otherwise; photos keep the licence shown beside them. Every claim names its source; lineage claims are the source's, not the wiki's.</p>
 </footer>
 <script src="/assets/app.js?v=${JS_V}" defer></script>
 ${noindex ? "" : BEACON}</body>
@@ -775,7 +777,7 @@ articlePage("about", "articles/about.md", "articles/about.md", "", { sources: so
 // Everyone whose work is merged, from the repository's history (authors and Co-authored-by lines), by
 // the name and GitHub account they chose. Never an email address.
 const contributorsHtml = H.contributors.length
-  ? `<h2 id="contributors">Contributors</h2><p>Everyone whose changes are in the wiki, in the order they first contributed. Taken from the repository's history, so a merged change adds its author here by itself.</p><ul class="contributors">${H.contributors.map((c) => `<li>${c.login ? `<a href="https://github.com/${esc(c.login)}">${esc(c.name)}</a>` : esc(c.name)} <span class="sub">since ${esc(longDate(c.first))}</span></li>`).join("")}</ul>`
+  ? `<h2 id="contributors">Contributors</h2><p>Everyone whose changes are in the wiki, in the order they first contributed, by their GitHub name. Taken from the repository's history, so a merged change adds its author here by itself.</p><ul class="contributors">${H.contributors.map((c) => `<li>${c.login ? `<a href="https://github.com/${esc(c.login)}">${esc(c.login)}</a>` : esc(c.name)} <span class="sub">since ${esc(longDate(c.first))}</span></li>`).join("")}</ul>`
   : "";
 articlePage("contribute", "CONTRIBUTING.md", "CONTRIBUTING.md", contributorsHtml);
 articlePage("license", "LICENSE.md", "LICENSE.md");
@@ -831,7 +833,7 @@ for (const k of KINDS) {
 ${fields.map((x) => fieldHtml(x, k.id)).join("\n")}
 <div class="send-row"><button type="submit" class="send">${k.id === "me" ? "Send" : "Send suggestion"}</button><div class="ts" aria-label="Check that you are a person"></div></div>
 <noscript><p class="note">This form needs JavaScript for the check that you are a person.</p></noscript>
-<p class="privacy">What you write (never your email) becomes a public note on the wiki's <a href="${REPO}/issues?q=label%3Asuggestion">GitHub page</a>, where others can see it. The facts you send may be used in the wiki, which is free for anyone to reuse (CC0).</p>
+<p class="privacy">What you write (never your email) becomes a public note on the wiki's <a href="${REPO}/issues?q=label%3Asuggestion">GitHub page</a>, where others can see it. By sending, you agree that what you send may be used in the wiki under its open licences (data CC0, article text CC BY-SA 4.0), so anyone may reuse it, commercially or not, Gong included. You keep your copyright.</p>
 </form></div>`,
   });
 }
