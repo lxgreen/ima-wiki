@@ -234,6 +234,7 @@ footer { max-width: 1080px; margin: 0 auto; padding: 16px 24px 40px; font-size: 
 }
 .node .who a { text-decoration: none; font-family: var(--medium); }
 .node .meta { display: inline-flex; gap: 6px; align-items: center; }
+.node .meta sup.refs { align-self: flex-start; margin-top: -2px; }
 .node.ghost { color: var(--sub); box-shadow: inset 0 0 0 1px var(--line); border: 0; background: transparent; font-size: 14px; border-style: dashed; outline: 1px dashed var(--line); outline-offset: -1px; }
 .node.hit { box-shadow: inset 0 0 0 2px var(--red); }
 .node.flash { animation: flash 1.6s ease-out; }

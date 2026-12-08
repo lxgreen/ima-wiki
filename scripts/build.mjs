@@ -138,7 +138,11 @@ function refs(l, base = "") {
         if (lastSup === m.index && out.endsWith("</sup>")) out = `${out.slice(0, -6)},${a}</sup>`;
         else out += `<sup class="refs">${a}</sup>`;
         lastSup = m.index + m[0].length;
-      } else out += refLink(hit, `source ${hit.n}`);
+      } else {
+        // A bare ref is part of the sentence ("S10 lists him …"): the word stays, the number is a superscript.
+        const start = !out.trim() || /[.!?]["')]?\s*$/.test(out);
+        out += `${start ? "Source" : "source"}<sup class="refs">${refLink(hit)}</sup>`;
+      }
       at = m.index + m[0].length;
     }
     return { html: out + esc(text.slice(at)), cited };
@@ -430,13 +434,13 @@ function lineagePage({ doc: l, file }) {
     const open = depth < OPEN_DEPTH;
     const srcNo = (k) => {
       const i = (l.sources ?? []).findIndex((x) => x.id === k.source);
-      return i > 0 ? `<a class="cite" href="#src-${esc(k.source)}" title="${esc(l.sources[i].title)}">[${i + 1}]</a>` : "";
+      return i > 0 ? sup([{ s: l.sources[i], n: i + 1, href: "" }]) : "";
     };
     const sc = via ? srcNo(via) : "";
     const card = `<div class="node" id="p-${esc(id)}"><span class="who">${personLink(id)}${y ? ` <span class="years">${y}</span>` : ""}</span>${tag || conf || sc ? `<span class="meta">${tag}${conf}${sc}</span>` : ""}${kids.length ? `<button type="button" class="fold" aria-expanded="${open}" aria-controls="u-${esc(id)}" data-n="${n}" data-name="${esc(people.get(id)?.name ?? id)}" aria-label="${n} below ${esc(people.get(id)?.name ?? id)}" title="${open ? "Fold" : "Show"} ${n} below">${open ? "−" : `+${n}`}</button>` : ""}</div>`;
     return `<li class="link-${esc(kind)}${kids.length && !open ? " folded" : ""}">${card}${kids.length ? `<ul id="u-${esc(id)}">${kids.map((k) => node(k.student, k, depth + 1)).join("")}</ul>` : ""}</li>`;
   };
-  const tree = `<div class="chart-tools"><button type="button" data-all="open">Unfold all</button><button type="button" data-all="fold">Fold to ${OPEN_DEPTH} generations</button><input type="search" class="find" placeholder="Find in this lineage" aria-label="Find in this lineage"><span class="sr find-status" role="status" aria-live="polite"></span><span class="legend">Links come from source [1] unless marked. <i class="l-disciple"></i>disciple <i class="l-student"></i>student <i class="l-legendary"></i>legend or disputed</span></div>
+  const tree = `<div class="chart-tools"><button type="button" data-all="open">Unfold all</button><button type="button" data-all="fold">Fold to ${OPEN_DEPTH} generations</button><input type="search" class="find" placeholder="Find in this lineage" aria-label="Find in this lineage"><span class="sr find-status" role="status" aria-live="polite"></span><span class="legend">Links come from source<sup>1</sup> unless marked. <i class="l-disciple"></i>disciple <i class="l-student"></i>student <i class="l-legendary"></i>legend or disputed</span></div>
 <div class="stepper"></div>
 <div class="chart-wrap"><ul class="chart">${roots.map((r) => node(r, null, 0)).join("")}</ul></div>`;
   const other = (l.links ?? []).filter((k) => !TREE_KINDS.has(k.kind));
@@ -502,14 +506,24 @@ ${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", 
     .join("");
   const bioFile = bios.get(p.id);
   const bio = bioFile?.doc;
+  // The page's own sources (years, facts, life) are numbered in the order they are cited, each a
+  // superscript to one list: under the life story when there is one, else at the foot of the facts.
+  const local = new Map((bio?.sources ?? []).map((s) => [s.id, { ...s, foundAt: s.url }]));
+  const order = [];
+  const num = (sid) => {
+    if (!order.includes(sid)) order.push(sid);
+    return order.indexOf(sid) + 1;
+  };
+  const fn = (sids) => {
+    const list = sids.filter((sid) => sid && (local.has(sid) || sourceOf(sid)));
+    return list.length ? `<sup class="fn">${list.map((sid) => `<a href="#bio-${num(sid)}">${num(sid)}</a>`).join(",")}</sup>` : "";
+  };
+  const yrs = p.born || p.died ? `${p.born ?? "?"}–${p.died ?? ""}` : "";
+  const yrsHtml = yrs ? `<p>${yrs}${fn([p.yearsSource])}</p>` : "";
+  const facts = (bio?.bio?.length ? [] : p.facts ?? []).map((f) => `<li>${esc(f.text)}${fn(f.sources ?? [])}</li>`).join("");
+  const sourceList = () => `<ol class="sources bio-sources">${order.map((sid, i) => `<li id="bio-${i + 1}">${sourceCite(local.get(sid) ?? sourceOf(sid))}</li>`).join("")}</ol>`;
   let lifeHtml = "";
   if (bio) {
-    const local = new Map((bio.sources ?? []).map((s) => [s.id, { ...s, foundAt: s.url }]));
-    const order = [];
-    const num = (sid) => {
-      if (!order.includes(sid)) order.push(sid);
-      return order.indexOf(sid) + 1;
-    };
     const text = (bio.bio ?? [])
       .map((b) => `${esc(b.text)}<sup class="fn">${b.sources.map((sid) => `<a href="#bio-${num(sid)}">${num(sid)}</a>`).join(",")}</sup>`)
       .join(" ");
@@ -521,23 +535,20 @@ ${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", 
       : "";
     lifeHtml = `<section class="life">${photo}
 ${text ? `<h2>Life${sectionLink(`people/${p.id}`, p.name, "life", "Life")}</h2><p class="bio">${text}</p>
-<ol class="sources bio-sources">${order.map((sid, i) => `<li id="bio-${i + 1}">${sourceCite(local.get(sid) ?? sourceOf(sid))}</li>`).join("")}</ol>
+${sourceList()}
 <p class="sub">Written in the wiki's own words from the sources above. <a href="${suggestUrl(`people/${p.id}`, p.name, { kind: "life", part: "Life" })}">Suggest a change to this life story</a>.</p>` : ""}
 </section>`;
   }
-  const facts = (bio?.bio?.length ? [] : p.facts ?? [])
-    .map((f) => `<li>${esc(f.text)} ${(f.sources ?? []).map((s) => `<span class="cite">[${sourceCite(sourceOf(s))}]</span>`).join(" ")}</li>`)
-    .join("");
   const curr = curriculaUnder.get(p.id) ?? [];
-  const yrs = p.born || p.died ? `${p.born ?? "?"}–${p.died ?? ""}` : "";
   const body = `
 <h1 class="title">${esc(p.name)}</h1>
 ${p.alsoKnownAs?.length ? `<p class="aka">${p.alsoKnownAs.map(esc).join(" · ")}</p>` : ""}
-${yrs ? `<p>${yrs} <span class="cite">[${sourceCite(sourceOf(p.yearsSource))}]</span></p>` : ""}
+${yrsHtml}
 ${facts ? `<ul class="facts">${facts}</ul>` : ""}
 ${lifeHtml}
 ${curr.length ? `<p>Curricula placed under ${esc(p.name)}: ${curr.map((c) => `<a href="/curricula/${c.id}/">${esc(c.name)}</a>`).join(", ")}</p>` : ""}
-${blocks}`;
+${blocks}
+${order.length && !lifeHtml.includes("bio-sources") ? `<h2>Sources</h2>${sourceList()}` : ""}`;
   // Teachers and students in the summary and structured data: only links that make a line
   // (disciple, student). Legends, disputed links and other ties stay on the page, with their kind.
   const LINE = new Set(["disciple", "student"]);
@@ -631,7 +642,7 @@ function compare(book, k) {
 
 function bookPage({ doc: b, file }) {
   const srcNo = new Map((b.sources ?? []).map((s, i) => [s.id, i + 1]));
-  const cite = (sid) => (sid && srcNo.has(sid) ? `<a class="cite" href="#src-${esc(sid)}">[${srcNo.get(sid)}]</a>` : "");
+  const cite = (sid) => (sid && srcNo.has(sid) ? sup([{ s: b.sources[srcNo.get(sid) - 1], n: srcNo.get(sid), href: "" }]) : "");
   const claims = b.claims ?? [];
   const kids = new Map();
   const hasT = new Set();
@@ -646,7 +657,7 @@ function bookPage({ doc: b, file }) {
     const c = via ? compare(b, via) : null;
     if (c) tally[c.mark]++;
     const tag = via && via.kind !== "student" && via.kind !== "disciple" ? ` <span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
-    const head = `${who(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${via ? ` ${cite(via.source)}` : ""}${c && c.mark !== "same" ? `<div class="cmp cmp-${c.mark}">${c.mark === "diff" ? "Differs: " : ""}${c.text}</div>` : ""}`;
+    const head = `${who(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${via ? cite(via.source) : ""}${c && c.mark !== "same" ? `<div class="cmp cmp-${c.mark}">${c.mark === "diff" ? "Differs: " : ""}${c.text}</div>` : ""}`;
     const ks = kids.get(kKey(x)) ?? [];
     return `<li class="${via ? `link-${esc(via.kind)}` : ""}${c ? ` m-${c.mark}` : ""}">${head}${ks.length ? `<ul>${ks.map((k) => node(k.student, k)).join("")}</ul>` : ""}</li>`;
   };
@@ -663,15 +674,15 @@ function bookPage({ doc: b, file }) {
   const body = `
 <p class="crumb"><a href="/books/">Classic texts</a></p>
 <h1 class="title">${esc(b.title)}${b.hanzi ? ` <span class="hanzi">${esc(b.hanzi)}</span>` : ""}</h1>
-<p class="byline">${authorName(b.author)}${hanziOf(b.author)} · <span class="year">${esc(b.year)}</span> ${cite(b.yearSource)}</p>
-${b.partOf ? `<p class="sub">${esc(b.partOf)} ${cite(b.partOfSource)}</p>` : ""}
+<p class="byline">${authorName(b.author)}${hanziOf(b.author)} · <span class="year">${esc(b.year)}</span>${cite(b.yearSource)}</p>
+${b.partOf ? `<p class="sub">${esc(b.partOf)}${cite(b.partOfSource)}</p>` : ""}
 <p class="lead">${esc(b.summary)}</p>
 <h2>Read it</h2>
 <ul class="reads">${reads}</ul>
 <p class="sub">Translations are linked, never copied. The wiki records facts the text states, in its own words.</p>
 ${claims.length ? `<h2>Who taught whom, as this text tells it</h2>${summaryCmp}<ul class="tree book-tree">${tree}</ul>` : ""}
-${(b.claimNotes ?? []).length ? `<ul class="claim-notes">${b.claimNotes.map((n) => `<li>${esc(n.text)} ${cite(n.source)}</li>`).join("")}</ul>` : ""}
-${(b.contents ?? []).length ? `<h2>What it teaches</h2><p class="sub">Names and grouping only, as the text orders them.</p>${b.contents.map((s) => `<h3>${esc(s.name)} ${cite(s.source)}</h3><ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}` : ""}
+${(b.claimNotes ?? []).length ? `<ul class="claim-notes">${b.claimNotes.map((n) => `<li>${esc(n.text)}${cite(n.source)}</li>`).join("")}</ul>` : ""}
+${(b.contents ?? []).length ? `<h2>What it teaches</h2><p class="sub">Names and grouping only, as the text orders them.</p>${b.contents.map((s) => `<h3>${esc(s.name)}${cite(s.source)}</h3><ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}` : ""}
 <h2>Sources</h2>
 <ol class="sources">${(b.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
   page(`books/${b.id}`, { cite: true, title: b.title, body, editFile: file, description: `${b.title}${b.hanzi ? ` ${b.hanzi}` : ""} (${b.year}): ${b.summary}`,
