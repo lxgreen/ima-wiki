@@ -413,17 +413,6 @@ pre.cite-text { font-size: 12.5px; line-height: 1.45; padding: 8px 10px; white-s
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22), 0 1px 0 var(--relief-hi) inset;
   animation: rise 0.18s ease-out; font-size: 0.95rem;
 }
-.ref-card.sheet {
-  left: 0; right: 0; bottom: 0; transform: none; width: auto; border-radius: 14px 14px 0 0;
-  border-width: 3px 0 0; border-top-color: var(--red); padding-bottom: max(16px, env(safe-area-inset-bottom));
-}
-.ref-card.near { left: 0; bottom: auto; transform: none; width: min(420px, calc(100vw - 24px)); animation: none; }
-.ref-card.near::after {
-  content: ""; position: absolute; left: calc(var(--tip) - 7px); width: 12px; height: 12px; transform: rotate(45deg);
-  background: var(--bg); border: 1px solid var(--tag-line);
-}
-.ref-card.near[data-side="above"]::after { bottom: -7px; border-width: 0 1px 1px 0; }
-.ref-card.near[data-side="below"]::after { top: -7px; border-width: 1px 0 0 1px; }
 .ref-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
 .ref-n { font-family: var(--medium); font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--red-text); }
 .ref-x { border: 0; background: transparent; color: var(--sub); font-size: 1.5rem; line-height: 1; width: 40px; height: 40px; margin: -10px -12px -10px 0; cursor: pointer; border-radius: 50%; }
@@ -433,3 +422,16 @@ pre.cite-text { font-size: 12.5px; line-height: 1.45; padding: 8px 10px; white-s
 .ref-all { display: inline-block; margin-top: 8px; font-size: 0.88rem; color: var(--sub); }
 a.ref.ref-open, .fn a.ref-open { color: var(--red-text); background: var(--red-soft); border-radius: 3px; }
 @media (prefers-reduced-motion: reduce) { .ref-card { animation: none; } }
+/* Desktop: the card spans the screen's width and stays low; the list link sits in its top line. */
+@media (min-width: 701px) {
+  .ref-card {
+    left: 0; right: 0; bottom: 0; transform: none; width: auto; border-radius: 0; border-width: 1px 0 0;
+    padding: 8px max(24px, calc((100vw - 1080px) / 2 + 24px)) 12px;
+    display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "n all x" "body body body"; column-gap: 20px; align-items: center;
+  }
+  .ref-head { display: contents; }
+  .ref-n { grid-area: n; }
+  .ref-x { grid-area: x; margin: -6px -12px -6px 0; }
+  .ref-all { grid-area: all; margin: 0; }
+  .ref-body { grid-area: body; max-height: 26vh; }
+}
