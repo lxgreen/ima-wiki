@@ -383,3 +383,76 @@ const glide = () => (calm() ? "auto" : "smooth");
     if (widget !== null) window.turnstile.reset(widget);
   });
 })();
+
+// A ref opens its source in a small card at the bottom of the screen, as Wikipedia does, instead of
+// jumping away: the reader stays in the sentence. The card holds the source's own entry (its title
+// links out) and a link to the entry in the full list. Same-page entries are copied; an entry on
+// another page (a teacher page citing a lineage's sources) is fetched once and kept.
+(() => {
+  const pages = new Map();
+  const entryOf = async (url) => {
+    const id = decodeURIComponent(url.hash.slice(1));
+    if (url.pathname === location.pathname) return document.getElementById(id);
+    if (!pages.has(url.pathname)) pages.set(url.pathname, fetch(url.pathname).then((r) => (r.ok ? r.text() : "")).then((t) => new DOMParser().parseFromString(t, "text/html")).catch(() => null));
+    return (await pages.get(url.pathname))?.getElementById(id) ?? null;
+  };
+  let card = null;
+  let opener = null;
+  const close = (back = true) => {
+    if (!card) return;
+    card.remove(); card = null;
+    opener?.classList.remove("ref-open");
+    if (back) opener?.focus({ preventScroll: true });
+    opener = null;
+  };
+  const place = () => {
+    if (!card || !card.classList.contains("near")) return;
+    const r = opener.getBoundingClientRect();
+    const w = card.offsetWidth, h = card.offsetHeight;
+    const x = Math.min(Math.max(12, r.left + r.width / 2 - w / 2), innerWidth - w - 12);
+    const above = r.top - h - 10 > 8;
+    card.style.left = `${x}px`;
+    card.style.top = `${above ? r.top - h - 10 : r.bottom + 10}px`;
+    card.dataset.side = above ? "above" : "below";
+    card.style.setProperty("--tip", `${r.left + r.width / 2 - x}px`);
+  };
+  const open = async (a) => {
+    const url = new URL(a.href, location.href);
+    const entry = await entryOf(url);
+    if (!entry) return false;
+    close(false);
+    opener = a;
+    a.classList.add("ref-open");
+    const n = a.textContent.trim();
+    const far = url.pathname !== location.pathname;
+    const where = far ? (entry.ownerDocument.querySelector("h1")?.textContent.trim() ?? "") : "";
+    const style = document.documentElement.dataset.refpop ?? "card";
+    card = document.createElement("div");
+    card.className = `ref-card ${style === "sheet" && matchMedia("(min-width: 701px)").matches ? "near" : style}`;
+    card.setAttribute("role", "dialog");
+    card.setAttribute("aria-label", `Source ${n}`);
+    card.innerHTML = `<div class="ref-head"><span class="ref-n">Source ${n}</span><button type="button" class="ref-x" aria-label="Close">×</button></div><div class="ref-body"></div><a class="ref-all" href="${url.href}">${far ? `In the sources of ${where.replace(/[<>&]/g, "")}` : "In the list of sources"} <span aria-hidden="true">↓</span></a>`;
+    card.querySelector(".ref-body").innerHTML = entry.innerHTML;
+    card.querySelector(".ref-body").querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
+    card.querySelector(".ref-x").addEventListener("click", () => close());
+    card.querySelector(".ref-all").addEventListener("click", () => close(false));
+    document.body.append(card);
+    place();
+    card.querySelector(".ref-body a, .ref-x").focus({ preventScroll: true });
+    return true;
+  };
+  document.addEventListener("click", async (e) => {
+    const a = e.target.closest("a.ref, .fn a");
+    if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+      if (card && !e.target.closest(".ref-card")) close(false);
+      return;
+    }
+    if (a === opener) { e.preventDefault(); close(); return; }
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if (!(await open(a))) location.href = a.href;
+  }, true);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && card) close(); });
+  addEventListener("resize", place);
+  addEventListener("scroll", () => { if (card?.classList.contains("near")) place(); }, { passive: true });
+})();
