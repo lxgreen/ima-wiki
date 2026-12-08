@@ -185,83 +185,6 @@ const glide = () => (calm() ? "auto" : "smooth");
   render();
 })();
 
-// A source link (#src-…, #bio-…) lands on its entry and keeps it in view: the browser's own jump can
-// miss when the page grows after it (the phone stepper, web fonts, Firefox on Android), so jump again
-// once the page has settled, unless the reader has scrolled away since. Same-page links glide there.
-(() => {
-  const target = () => {
-    const id = decodeURIComponent(location.hash.slice(1));
-    return id && !id.startsWith("p-") ? document.getElementById(id) : null;
-  };
-  const go = (how = "auto") => target()?.scrollIntoView({ behavior: how, block: "center" });
-  let moved = false;
-  const mark = () => { moved = true; };
-  if (target()) {
-    go();
-    target().classList.add("flash");
-    ["wheel", "touchmove", "keydown"].forEach((e) => window.addEventListener(e, mark, { once: true, passive: true }));
-    const again = () => { if (!moved) go(); };
-    window.addEventListener("load", again, { once: true });
-    document.fonts?.ready.then(again);
-    setTimeout(again, 600);
-  }
-  // After a jump, a floating ↑ button leads back to the ref the reader clicked, while that ref is out
-  // of view. A ref on this page: scroll back to it. A ref on another page (a teacher page pointing
-  // at a lineage's sources): go back in history, which restores the place there.
-  const KEY = "neijia-ref-from";
-  let from = null;
-  let btn = null;
-  let watch = null;
-  const hide = () => { watch?.disconnect(); watch = null; btn?.remove(); btn = null; };
-  const offer = (back) => {
-    hide();
-    btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "back-to-ref";
-    btn.setAttribute("aria-label", "Back to where you were reading");
-    btn.title = "Back to where you were reading";
-    btn.innerHTML = `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-    btn.addEventListener("click", back);
-    document.body.append(btn);
-  };
-  const offerLocal = (link) => {
-    offer(() => {
-      hide();
-      link.scrollIntoView({ behavior: glide(), block: "center" });
-      link.focus({ preventScroll: true });
-      const at = link.closest("sup") ?? link;
-      at.classList.remove("flash"); void at.offsetWidth; at.classList.add("flash");
-    });
-    // Shown only while the ref is out of view; gone once the reader is back there.
-    let seenAway = false;
-    watch = new IntersectionObserver(([e]) => {
-      if (!e.isIntersecting) { seenAway = true; if (btn) btn.hidden = false; }
-      else if (seenAway) hide();
-      else if (btn) btn.hidden = true;
-    });
-    watch.observe(link);
-  };
-  document.addEventListener("click", (e) => {
-    const a = e.target.closest("a.ref, .fn a, a.ref-all");
-    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    const url = new URL(a.href, location.href);
-    if (url.pathname === location.pathname) from = a.refFrom ?? a;
-    else try { sessionStorage.setItem(KEY, JSON.stringify({ from: location.href, to: url.href })); } catch (err) {}
-  });
-  window.addEventListener("hashchange", () => {
-    const t = target();
-    if (!t) return;
-    go(glide());
-    t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash");
-    if (from) { offerLocal(from); from = null; }
-  });
-  try {
-    const came = JSON.parse(sessionStorage.getItem(KEY) ?? "null");
-    if (came && came.to === location.href && target()) offer(() => history.back());
-    sessionStorage.removeItem(KEY);
-  } catch (err) {}
-})();
-
 // Cite this page: today's date as the retrieval date, Copy buttons, and "Cite this page" opens the box.
 (() => {
   const box = document.getElementById("cite");
@@ -423,9 +346,7 @@ const glide = () => (calm() ? "auto" : "smooth");
     card.querySelector(".ref-body").innerHTML = entry.innerHTML;
     card.querySelector(".ref-body").querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
     card.querySelector(".ref-x").addEventListener("click", () => close());
-    const all = card.querySelector(".ref-all");
-    all.refFrom = a;
-    all.addEventListener("click", () => close(false));
+    card.querySelector(".ref-all").addEventListener("click", () => close(false));
     document.body.append(card);
     card.querySelector(".ref-body a, .ref-x").focus({ preventScroll: true });
     return true;
