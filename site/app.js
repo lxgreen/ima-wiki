@@ -242,10 +242,10 @@ const glide = () => (calm() ? "auto" : "smooth");
     watch.observe(link);
   };
   document.addEventListener("click", (e) => {
-    const a = e.target.closest("a.ref, .fn a");
+    const a = e.target.closest("a.ref, .fn a, a.ref-all");
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const url = new URL(a.href, location.href);
-    if (url.pathname === location.pathname) from = a;
+    if (url.pathname === location.pathname) from = a.refFrom ?? a;
     else try { sessionStorage.setItem(KEY, JSON.stringify({ from: location.href, to: url.href })); } catch (err) {}
   });
   window.addEventListener("hashchange", () => {
@@ -382,4 +382,64 @@ const glide = () => (calm() ? "auto" : "smooth");
     button.disabled = false;
     if (widget !== null) window.turnstile.reset(widget);
   });
+})();
+
+// A ref opens its source in a small card at the bottom of the screen, as Wikipedia does, instead of
+// jumping away: the reader stays in the sentence. The card holds the source's own entry (its title
+// links out) and a link to the entry in the full list. Same-page entries are copied; an entry on
+// another page (a teacher page citing a lineage's sources) is fetched once and kept.
+(() => {
+  const pages = new Map();
+  const entryOf = async (url) => {
+    const id = decodeURIComponent(url.hash.slice(1));
+    if (url.pathname === location.pathname) return document.getElementById(id);
+    if (!pages.has(url.pathname)) pages.set(url.pathname, fetch(url.pathname).then((r) => (r.ok ? r.text() : "")).then((t) => new DOMParser().parseFromString(t, "text/html")).catch(() => null));
+    return (await pages.get(url.pathname))?.getElementById(id) ?? null;
+  };
+  let card = null;
+  let opener = null;
+  const close = (back = true) => {
+    if (!card) return;
+    card.remove(); card = null;
+    opener?.classList.remove("ref-open");
+    if (back) opener?.focus({ preventScroll: true });
+    opener = null;
+  };
+  const open = async (a) => {
+    const url = new URL(a.href, location.href);
+    const entry = await entryOf(url);
+    if (!entry) return false;
+    close(false);
+    opener = a;
+    a.classList.add("ref-open");
+    const n = a.textContent.trim();
+    const far = url.pathname !== location.pathname;
+    const where = far ? (entry.ownerDocument.querySelector("h1")?.textContent.trim() ?? "") : "";
+    card = document.createElement("div");
+    card.className = "ref-card";
+    card.setAttribute("role", "dialog");
+    card.setAttribute("aria-label", `Source ${n}`);
+    card.innerHTML = `<div class="ref-head"><span class="ref-n">Source ${n}</span><button type="button" class="ref-x" aria-label="Close">×</button></div><div class="ref-body"></div><a class="ref-all" href="${url.href}">${far ? `In the sources of ${where.replace(/[<>&]/g, "")}` : "In the list of sources"} <span aria-hidden="true">↓</span></a>`;
+    card.querySelector(".ref-body").innerHTML = entry.innerHTML;
+    card.querySelector(".ref-body").querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
+    card.querySelector(".ref-x").addEventListener("click", () => close());
+    const all = card.querySelector(".ref-all");
+    all.refFrom = a;
+    all.addEventListener("click", () => close(false));
+    document.body.append(card);
+    card.querySelector(".ref-body a, .ref-x").focus({ preventScroll: true });
+    return true;
+  };
+  document.addEventListener("click", async (e) => {
+    const a = e.target.closest("a.ref, .fn a");
+    if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+      if (card && !e.target.closest(".ref-card")) close(false);
+      return;
+    }
+    if (a === opener) { e.preventDefault(); close(); return; }
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if (!(await open(a))) location.href = a.href;
+  }, true);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && card) close(); });
 })();
