@@ -38,7 +38,7 @@ credit. The classic texts themselves are on the [Texts](/books/) page, with book
 
 ## Who runs it
 
-The wiki is maintained by [lxgreen](https://github.com/lxgreen), who reviews every change
+The wiki is maintained by [lxgreen](https://github.com/lxgreen/ima-wiki), who reviews every change
 before it is published. Everyone whose change is merged is named under
 [Contributors](/contribute/#contributors), and every source is credited on the records it backs.
 The text is © the Neijia Wiki contributors, each of whom keeps their copyright and licenses their
