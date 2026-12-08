@@ -1,5 +1,8 @@
 # Licence
 
+© 2026 the Neijia Wiki contributors, maintained by [lxgreen](https://github.com/lxgreen/ima-wiki).
+The contributors are listed on [Contribute](https://neijia-wiki.org/contribute/#contributors).
+
 The Neijia Wiki uses two licences, fixed from the first day so that anyone can reuse its work,
 commercially or not.
 

@@ -82,7 +82,8 @@ export function readHistory() {
     prev = now;
   }
 
-  // Contributors: commit authors and Co-authored-by lines, people only, by GitHub login when known.
+  // Contributors: commit authors and Co-authored-by lines, people only, by GitHub login when known
+// (the page shows the login, not the git name, which may be a real name the person never gave).
   const who = new Map();
   const add = (name, email, date) => {
     name = name.trim();
