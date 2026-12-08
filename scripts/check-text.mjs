@@ -2,6 +2,8 @@
 // "[BJ]"), a person, lineage, curriculum or book id, or a data file name ("drunken-boxing.yaml").
 // Readers should see names, titles and numbered source links, never the ids the data uses.
 // Only visible text is read: tags, attributes, scripts, styles and JSON-LD are skipped.
+// It also fails when a link to a source (#src-…, #bio-…) is not a superscript number: every ref
+// reads the same, a small number that opens the source.
 // Run after the build: node scripts/check-text.mjs [dist]
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -38,7 +40,11 @@ const walk = (dir) => {
     const p = join(dir, f.name);
     if (f.isDirectory()) walk(p);
     else if (f.name.endsWith(".html")) {
-      const text = visible(readFileSync(p, "utf8"));
+      const html = readFileSync(p, "utf8");
+      const bare = html.replace(/<sup class="(?:refs|fn)">(?:<a [^>]*>\d+<\/a>(?:<span class="ref-note">[^<]*<\/span>)?,?)+<\/sup>/g, "");
+      for (const m of bare.matchAll(/<a [^>]*href="[^"]*#(?:src|bio)-[^"]*"[^>]*>([\s\S]*?)<\/a>/g))
+        if (!/class="ref-all"/.test(m[0])) hits.push(`${p.replace(DIST, "dist")}: source link not shown as a superscript number: "${m[1].replace(/<[^>]+>/g, "").slice(0, 60)}"`);
+      const text = visible(html);
       for (const m of text.matchAll(WORD)) {
         const word = (m[1] ?? m[2] ?? m[3]).replace(/\.yaml$/, "");
         const what = (m[1] ? ids.get(word) ?? ids.get(word.toLowerCase()) : ids.get(word)) ?? (m[2]?.endsWith(".yaml") ? "data file" : m[3] ? "source ref" : null);
@@ -51,9 +57,9 @@ const walk = (dir) => {
 };
 walk(DIST);
 if (hits.length) {
-  console.error(`${hits.length} data ids shown as plain text (show a name, title or numbered source link instead):`);
+  console.error(`${hits.length} problems: data ids shown as plain text (show a name, title or numbered source link instead), or source links that are not superscripts:`);
   for (const h of hits.slice(0, 200)) console.error(`  ${h}`);
   if (hits.length > 200) console.error(`  … and ${hits.length - 200} more`);
   process.exit(1);
 }
-console.log("Text OK: no data ids shown as plain text.");
+console.log("Text OK: no data ids shown as plain text, every source link a superscript.");
