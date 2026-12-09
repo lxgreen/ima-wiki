@@ -854,6 +854,7 @@ function chartPage({ doc: c, file }) {
 <h2>See the original</h2>
 <ul class="reads">${reads}</ul>
 <p class="sub">The chart is linked, never copied. The tree below is the wiki's own, drawn from the links the chart gives.</p>
+<p class="sub">This chart is not part of the wiki's data: it stays out of the downloadable data file, the name search and the lineages. Only links that another source confirms are in the data, each citing this chart beside that source.</p>
 <h2>Who taught whom, as the chart tells it</h2>
 <p class="cmp-sum">Against all lineages in the wiki: <strong>${tally.same}</strong> links drawn the same, <strong class="red">${tally.diff}</strong> differ, <strong>${tally.new}</strong> not drawn there, <strong>${tally.out}</strong> with a name the wiki has no page for. A link from this chart enters a lineage only when another source says the same.</p>
 ${trees}
@@ -882,7 +883,7 @@ d.curricula.forEach(curriculumPage);
 books.forEach(bookPage);
 charts.forEach(chartPage);
 const chartList = `<ul class="reads">${charts.map(({ doc: c }) => `<li><a href="/unverified/${c.id}/">${esc(c.title)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""} <span class="sub">${esc(c.author)}, ${esc(c.year)} · ${(c.claims ?? []).length} links</span></li>`).join("")}</ul>`;
-page("unverified", { title: "Unverified", description: "Charts of who taught whom that no second source has checked yet, kept whole with their history and set against the wiki's lineages.", body: `<h1 class="title">Unverified</h1><p class="lead">Charts of who taught whom that no second source has checked yet. Each is kept whole, with its history, and every link is set against the wiki's lineages. A link enters a lineage only when another source says the same.</p>${chartList}` });
+page("unverified", { title: "Unverified", description: "Charts of who taught whom that no second source has checked yet, kept whole with their history and set against the wiki's lineages.", body: `<h1 class="title">Unverified</h1><p class="lead">Charts of who taught whom that no second source has checked yet. Each is kept whole, with its history, and every link is set against the wiki's lineages. A link enters a lineage only when another source says the same.</p><p class="sub">Unverified charts are shown here only: they are not in the downloadable data file, the name search or the lineages.</p>${chartList}` });
 page("books", { title: "Classic texts", description: "Old books and inscriptions behind the internal martial arts: what each says about who taught whom and what was taught, checked against the text.", body: `<h1 class="title">Classic texts</h1><p class="lead">Old books and inscriptions behind the arts: what each one says about who taught whom and what was taught, checked against the text and linked, never copied.</p>${bookList}<h2>Books about the arts</h2><p class="sub">Modern studies and translations that historians and teachers cite as standard references. Each was checked at the linked page.</p>${bibList}<h2>More to read, free</h2><p class="sub">Old texts the wiki has no page for yet, free to read online: originals and translations, linked, never copied.</p><ul class="reads free-reads">${freeReads}</ul><p class="sub">Next: Huang Baijia's Internal School boxing method, each added once checked against the original.</p>` });
 
 const families = new Map();
@@ -1167,6 +1168,14 @@ writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE
 writeFileSync(join(OUT, "search.json"), JSON.stringify(search));
 writeFileSync(join(OUT, "stats.json"), JSON.stringify({ pages: pageCount, people: d.people.length, links, lineages: lineages.length, curricula: d.curricula.length }, null, 2));
 const bundle = writeBundle(d, OUT, SITE);
+// Unverified charts stay out of the data file (and so out of Gong and every reuser): only the site shows them.
+for (const f of [BUNDLE_PATH, "search.json"]) {
+  const out = readFileSync(join(OUT, f), "utf8");
+  for (const { doc: c } of charts) if (out.includes(JSON.stringify(c.summary)) || (c.history ?? []).some((h) => out.includes(JSON.stringify(h.text)))) {
+    console.error(`${f}: holds the unverified chart "${c.title}"; it must stay out of the data file.`);
+    process.exit(1);
+  }
+}
 console.log(`Chinese font cut to ${hanFont.chars} characters (${Math.round(hanFont.bytes / 1024)} KB).`);
 console.log(`Built ${pageCount} pages into dist/, and ${BUNDLE_PATH} (data version ${bundle.version}).`);
 if (!existsSync(join(OUT, "index.html"))) process.exit(1);

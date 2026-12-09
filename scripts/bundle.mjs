@@ -15,7 +15,7 @@ const LICENCES = {
   "CC-BY-SA-4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
 };
 
-/** The bundle object for loadData()'s result. */
+/** The bundle object for loadData()'s result. Unverified charts (data/unverified/) are left out on purpose. */
 export function makeBundle(d, site) {
   const data = {
     people: { schema: 1, sources: d.peopleSources, people: d.people },
