@@ -73,7 +73,7 @@ export function collectSources(d) {
   const out = [];
   const add = (s, where) => out.push({ url: s.url ?? s.foundAt, title: plain(s.title), by: names(s.creators ?? s.by), published: plain(s.published), id: s.id, file: s.file, where });
   d.peopleSources.forEach((s) => add(s, "people"));
-  for (const k of ["lineages", "bios", "curricula", "books"]) for (const f of d[k]) (f.doc.sources ?? []).forEach((s) => add(s, `${k}/${f.slug}`));
+  for (const k of ["lineages", "bios", "curricula", "books", "unverified"]) for (const f of d[k]) (f.doc.sources ?? []).forEach((s) => add(s, `${k}/${f.slug}`));
   for (const b of d.books) (b.doc.read ?? []).forEach((s) => add(s, `books/${b.slug}`));
   for (const r of d.reading) (r.links ?? []).forEach((s) => add(s, "reading"));
   return out;

@@ -79,3 +79,13 @@ No amounts: no counts, durations, sets or weights. A name appears once in a curr
 Title (with Chinese), author, year, where the original can be read (public domain scans or
 Wikisource), translations by link only, and the lineage and curriculum claims the book makes, each
 with the chapter it is read from.
+
+## `unverified/<id>.yaml`: a chart nobody has checked yet
+
+A whole chart kept as it draws its links, for charts with no author or sources (for example an
+anonymous web page). Fields: `id`, `title`, `hanzi`, `author`, `year` with `yearSource`, `summary`,
+`history` (`{text, source}`: where the chart appeared and when, in the wiki's own words), `read`
+(links to the original, never a copy), `sources`, and `claims` shaped like a book's
+(`{teacher, student, kind, note, source}`, a person by `id` or by `name` and `hanzi`). Shown at
+`/unverified/<id>/`, each link set against every lineage. A link moves into a lineage only when
+another source says the same; it then cites the chart with "Also:".

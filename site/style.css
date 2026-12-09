@@ -433,3 +433,4 @@ a.ref.ref-open, .fn a.ref-open { color: var(--red-text); background: var(--red-s
   .ref-all { grid-area: all; margin: 0; }
   .ref-body { grid-area: body; max-height: 26vh; }
 }
+.chip.unv { color: var(--red-text); border-color: var(--red); }
