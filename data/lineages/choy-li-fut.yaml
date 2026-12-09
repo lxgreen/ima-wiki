@@ -54,6 +54,26 @@ sources:
     published: "Kung Fu Tea (chinesemartialstudies.com), Benjamin Judkins's blog, 12 August 2013 (reposted 31 October 2014)"
     foundAt: "https://chinesemartialstudies.com/2013/08/12/leung-kais-ghost-story-remembering-a-modern-choy-li-fut-master/"
     changes: "Read in full on 2026-12-06 in a browser (link-following scan, reached from Cook Ding's Kitchen). Facts only; the text stays on the site. Used: translated Chinese obituary texts quoted in the post: Leung Kai Wan, born in Taishan County, Guangdong; studied taijiquan under Wu Kam Chuen and Choi Li Fut in Guangzhou under Fong Yuk Su and Tam Lap; founded Choy Li Fut Tung Ping; moved to Montreal in 1977; died 31 May 1992 aged 76."
+  - id: "zhwp-choy-li-fut"
+    title: "\"蔡李佛拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%9D%8E%E4%BD%9B%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-chan-heung"
+    title: "\"陈享\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%99%88%E4%BA%AB/6499098"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-chan-koon-pak"
+    title: "\"陈官伯\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%99%88%E5%AE%98%E4%BC%AF"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-chan-yiu-chi"
+    title: "\"陈耀墀\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%99%88%E8%80%80%E5%A2%80"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-tam-sam"
+    title: "\"谭三\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%B0%AD%E4%B8%89/60778232"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -69,13 +89,13 @@ lines:
   - {id: "buk-sing", name: "Buk Sing", startsAt: ["tam-sam"]}
 
 people:
-  - {id: "chan-heung", born: 1806, note: "Born 23 Aug 1806, King Mui 京梅, San Woi; formally founded the style 1836; sent out 18 disciples 1848; returned home 1867; died aged 69 [S18]. 'Recognised as founder internationally' is tagged [S19] but marked ⚠ not in source text."}
+  - {id: "chan-heung", yearsNote: "1806–1875 [zhwp-choy-li-fut][bdbk-chan-heung]", born: 1806, note: "Born 23 Aug 1806, King Mui 京梅, San Woi; formally founded the style 1836; sent out 18 disciples 1848; returned home 1867; died aged 69 [S18]. 'Recognised as founder internationally' is tagged [S19] but marked ⚠ not in source text. The order of his teachers differs: Chinese Wikipedia has Choy Fook at Luofu Mountain in 1827, then Li Yau-san, then the monk Ching Cho in Guangxi [zhwp-choy-li-fut]; Baidu Baike has Chan Yuen-wu from the age of seven, Li Yau-san in 1823 and Choy Fook in 1827, and does not name Ching Cho [bdbk-chan-heung]."}
   - {id: "chan-yuen-wu", note: "Chan Heung's uncle; taught him Fut Gar."}
   - {id: "li-yau-san", note: "Taught Chan Heung Li Gar [S18]."}
   - {id: "choy-fook", note: "Monk; taught Chan Heung Choy Gar [S18]. Earlier figures 獨杖禪師 and 至善禪師 are named above him as legendary-level, with no stated link."}
   - {id: "chan-on-pak", note: "Son of Chan Heung."}
-  - {id: "chan-koon-pak", note: "Son of Chan Heung."}
-  - {id: "chan-yiu-chi"}
+  - {id: "chan-koon-pak", years: "1857–1916", yearsNote: "1857–1916 [bdbk-chan-koon-pak]", note: "Son of Chan Heung. Second son of Chan Heung; ran the Hung Sing schools of Xinhui and Jiangmen from 1868 and taught in Guangzhou from 1906 [bdbk-chan-koon-pak]."}
+  - {id: "chan-yiu-chi", years: "1888–1965", yearsNote: "1888–1965 [bdbk-chan-yiu-chi]", note: "Chan Koon-pak's second son; taught in Singapore and Indonesia, then in schools and unions in Guangzhou and Hong Kong [bdbk-chan-yiu-chi]."}
   - {id: "chan-sun-chiu", years: "died 2013", yearsNote: "died 22 April 2013"}
   - {id: "hu-yuen-chou", note: "Teacher of Doc-Fai Wong."}
   - {id: "doc-fai-wong", note: "Called a 5th-generation King Mui successor [S18]; head of the Plum Blossom International Federation, the King Mui side of the Jeong Yim dispute [S21]."}
@@ -84,7 +104,7 @@ people:
   - {id: "chan-ngau-sing", note: "Hung Sing successor."}
   - {id: "yuen-hai", note: "Hung Sing successor."}
   - {id: "lui-charn"}
-  - {id: "tam-sam", note: "Founder of Buk Sing 北勝 [S18]."}
+  - {id: "tam-sam", note: "Founder of Buk Sing 北勝 [S18]. Born Tam Man, of Kaiping; trained in Hung Kuen, then under Lui Charn at the Foshan Hung Sing school; opened Buk Sing in Guangzhou in 1923 [bdbk-tam-sam]."}
   - {id: "lau-bun", born: 1891, note: "Born 1891 in Taishan, Guangdong [cdk-lau-bun]. His early teachers may have shown him Hung Gar and Mok Gar; he also learned a Shaolin Five Animals form from his teacher's wife, who is not named [cdk-lau-bun]."}
   - {id: "bing-chan"}
   - {id: "jew-long"}
@@ -95,24 +115,25 @@ people:
   - {id: "leung-kai"}
   - {id: "tam-lap"}
   - {id: "wu-kam-chuen"}
+  - {id: "lung-tze-choi", note: "Chan Heung's first student [bdbk-chan-koon-pak]."}
 links:
-  - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar."}
-  - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar."}
-  - {teacher: "choy-fook", student: "chan-heung", kind: "student", source: "s18", note: "Choy Gar."}
-  - {teacher: "chan-heung", student: "chan-on-pak", kind: "student", source: "s18", note: "Family. Son."}
-  - {teacher: "chan-heung", student: "chan-koon-pak", kind: "student", source: "s18", note: "Family. Son."}
+  - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
+  - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
+  - {teacher: "choy-fook", student: "chan-heung", kind: "student", source: "s18", note: "Choy Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
+  - {teacher: "chan-heung", student: "chan-on-pak", kind: "student", source: "s18", note: "Family. Son. Also: zhwp-choy-li-fut."}
+  - {teacher: "chan-heung", student: "chan-koon-pak", kind: "student", source: "s18", note: "Family. Son. Family. Also: zhwp-choy-li-fut, bdbk-chan-koon-pak."}
   - {teacher: "chan-on-pak", student: "chan-yiu-chi", kind: "student", source: "s18", note: "The source names sons Chan On-pak and Chan Koon-pak before Chan Yiu-chi without saying which son taught him; recorded from both."}
-  - {teacher: "chan-koon-pak", student: "chan-yiu-chi", kind: "student", source: "s18", note: "See the Chan On-pak link."}
+  - {teacher: "chan-koon-pak", student: "chan-yiu-chi", kind: "student", source: "s18", note: "See the Chan On-pak link. Family. Also: bdbk-chan-yiu-chi, bdbk-chan-koon-pak (his son)."}
   - {teacher: "chan-yiu-chi", student: "chan-sun-chiu", kind: "student", source: "s18"}
   - {teacher: "hu-yuen-chou", student: "doc-fai-wong", kind: "student", source: "s18"}
-  - {teacher: "chan-heung", student: "jeong-yim", kind: "student", source: "s19", note: "Also: S21. Both sides name Chan Heung as a teacher. King Mui side: Jeong Yim was Chan Heung's student, appointed by him in 1867 to head the Fut San Hung Sing studio (founded 1848 by Chan Din-yao and Chan Din-fune); the 'co-founder' story comes from a fictional storybook by 'Nim Fut San Yen' [S21]. Hung Sing side: he learned from Chan Heung from c.1836 [S19] (the date is ⚠ not in the current S19 text)."}
+  - {teacher: "chan-heung", student: "jeong-yim", kind: "student", source: "s19", note: "Also: S21. Both sides name Chan Heung as a teacher. King Mui side: Jeong Yim was Chan Heung's student, appointed by him in 1867 to head the Fut San Hung Sing studio (founded 1848 by Chan Din-yao and Chan Din-fune); the 'co-founder' story comes from a fictional storybook by 'Nim Fut San Yen' [S21]. Hung Sing side: he learned from Chan Heung from c.1836 [S19] (the date is ⚠ not in the current S19 text). Also: zhwp-choy-li-fut (named among his second generation)."}
   - {teacher: "ching-cho", student: "jeong-yim", kind: "uncertain", source: "s19", note: "Disputed. Hung Sing side: 1841–1849 with the monk Ching Cho, who sent him to Foshan and named him Hung-sing [S19]; S19 still names Ching Cho as a teacher, but the dates and narrative are ⚠ not in the current text. King Mui side treats him as Chan Heung's student only [S21]."}
   - {teacher: "li-yau-san", student: "jeong-yim", kind: "uncertain", source: "s19", note: "Disputed. Hung Sing side: learned from Li Yau-san as a child [S19]; S19 still names Li Yau-san as a teacher. Not part of the King Mui account [S21]."}
   - {teacher: "jeong-yim", student: "chan-heung", kind: "exchange", confidence: "low", source: "s19", note: "Told as jeong-yim teaching chan-heung. Disputed. Hung Sing side: Jeong Yim, as 'co-founder', shared Ching Cho's Fut Gar with Chan Heung in Hong Kong (1864–67) [S19] ⚠ not in source text. King Mui side calls the co-founder story fiction [S21]."}
   - {teacher: "jeong-yim", student: "chan-ngau-sing", kind: "student", source: "s18", note: "Also: S19. Named as a successor."}
   - {teacher: "jeong-yim", student: "yuen-hai", kind: "student", source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
   - {teacher: "jeong-yim", student: "lui-charn", kind: "student", source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
-  - {teacher: "lui-charn", student: "tam-sam", kind: "student", source: "s18", note: "en.wikipedia warns that accounts of Tam Sam's training and split from Lui Charn vary and should be treated with caution [S18]."}
+  - {teacher: "lui-charn", student: "tam-sam", kind: "student", source: "s18", note: "en.wikipedia warns that accounts of Tam Sam's training and split from Lui Charn vary and should be treated with caution [S18]. Also: bdbk-tam-sam."}
   - {teacher: "yuen-hai", student: "lau-bun", kind: "student", source: "cdk-lau-bun", note: "Became his teacher's successor."}
   - {teacher: "lau-bun", student: "bing-chan", kind: "student", source: "cdk-lau-bun-pioneer", note: "An instructor he trained in San Francisco."}
   - {teacher: "lau-bun", student: "jew-long", kind: "student", source: "cdk-lau-bun-pioneer", note: "Called his actual successor."}
@@ -121,3 +142,6 @@ links:
   - {teacher: "fong-yuk-su", student: "leung-kai", kind: "student", source: "kft-leung-kai"}
   - {teacher: "tam-lap", student: "leung-kai", kind: "student", source: "kft-leung-kai"}
   - {teacher: "wu-kam-chuen", student: "leung-kai", kind: "other-art", source: "kft-leung-kai", note: "Taijiquan [kft-leung-kai]."}
+  - {teacher: "chan-on-pak", student: "chan-koon-pak", kind: "student", source: "bdbk-chan-koon-pak", note: "Family. His elder brother, from childhood [bdbk-chan-koon-pak]."}
+  - {teacher: "ching-cho", student: "chan-heung", kind: "uncertain", source: "zhwp-choy-li-fut", note: "Disputed. Chinese Wikipedia names the monk Ching Cho as Chan Heung's teacher of Buddhist palm; the Hung Sing side names him as Jeong Yim's teacher instead [S19], and Baidu Baike does not name him."}
+  - {teacher: "chan-heung", student: "lung-tze-choi", kind: "student", source: "bdbk-chan-koon-pak", note: "Also: zhwp-choy-li-fut."}

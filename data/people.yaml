@@ -759,7 +759,7 @@ people:
       - {text: "Trained in Fut Gar with his uncle, Li Gar with Li Yau-San and Choy Gar with the monk Choy Fook.", sources: [wp-chan-heung]}
       - {text: "Formally established Choy Li Fut in 1836, naming it to honour his teachers and the Buddha.", sources: [wp-chan-heung]}
   - {id: "chan-hon-chung", name: "Chan Hon-chung", alsoKnownAs: ["陈汉宗"], born: 1909, died: 1991, yearsSource: "wd-Q3666094"}
-  - {id: "chan-koon-pak", name: "Chan Koon-pak", alsoKnownAs: ["陳官伯"]}
+  - {id: "chan-koon-pak", name: "Chan Koon-pak", alsoKnownAs: ["陳官伯"], born: 1857, died: 1916, yearsSource: "choy-li-fut/bdbk-chan-koon-pak"}
   - {id: "chan-ngau-sing", name: "Chan Ngau-sing"}
   - {id: "chan-on-pak", name: "Chan On-pak", alsoKnownAs: ["陳安伯"]}
   - {id: "chan-sun-chiu", name: "Chan Sun-chiu", alsoKnownAs: ["陳燊樵"]}
@@ -774,7 +774,7 @@ people:
       - {text: "Martial artist, also known as Money Changer Wah, who studied Wing Chun under Leung Jan.", sources: [wp-chan-wah-shun]}
       - {text: "Born in Shunde District, Foshan; ran a currency exchange near Leung Jan's herbal clinic.", sources: [wp-chan-wah-shun]}
       - {text: "Known for teaching Ip Man.", sources: [wp-chan-wah-shun]}
-  - {id: "chan-yiu-chi", name: "Chan Yiu-chi", alsoKnownAs: ["陳耀墀"]}
+  - {id: "chan-yiu-chi", name: "Chan Yiu-chi", alsoKnownAs: ["陳耀墀"], born: 1888, died: 1965, yearsSource: "choy-li-fut/bdbk-chan-yiu-chi"}
   - {id: "chan-yiu-min", name: "Chan Yiu-min", alsoKnownAs: ["陳汝棉"]}
   - {id: "chan-yuen-wu", name: "Chan Yuen-wu", alsoKnownAs: ["陳遠護"]}
   - {id: "chang-jie", name: "Chang Jie", alsoKnownAs: ["常杰", "Чанг Цзе"]}
@@ -1778,6 +1778,7 @@ people:
   - {id: "luk-ah-choi", name: "Luk Ah-choi", alsoKnownAs: ["陸阿采"]}
   - {id: "lum-sang", name: "Lum Sang", alsoKnownAs: ["Lin Sheng", "Li Ronghui", "Lam Sang", "Lam Wing Fay"]}
   - {id: "lung-chi-cheung", name: "Lung Chi Cheung"}
+  - {id: "lung-tze-choi", name: "Lung Tze-choi", alsoKnownAs: ["龙子才"]}
   - {id: "luo-dacheng", name: "Luo Dacheng"}
   - {id: "luo-dexiu", name: "Luo Dexiu"}
   - {id: "luo-guangyu", name: "Luo Guangyu", alsoKnownAs: ["羅光玉", "罗光玉"], born: 1888, died: 1944, yearsSource: "wd-Q3840765"}
@@ -2072,7 +2073,7 @@ people:
   - {id: "svetlana-kobiakova", name: "Svetlana Kobiakova", alsoKnownAs: ["Chen Yimei", "Светлана Кобякова"]}
   - {id: "tadzio-golgewicht", name: "Tadzio Golgewicht"}
   - {id: "tam-lap", name: "Tam Lap"}
-  - {id: "tam-sam", name: "Tam Sam", alsoKnownAs: ["譚三"]}
+  - {id: "tam-sam", name: "Tam Sam", alsoKnownAs: ["譚三", "谭三", "Tam Man"]}
   - {id: "tan-ka-hong", name: "Tan Ka Hong", alsoKnownAs: ["Hong Ho (pen name)"]}
   - {id: "tan-kiong-beng", name: "Tan Kiong Beng", alsoKnownAs: ["陈京铭"]}
   - {id: "tang-wanyi", name: "Tang Wanyi", alsoKnownAs: ["唐万义"]}
