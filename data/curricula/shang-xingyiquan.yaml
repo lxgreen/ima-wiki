@@ -10,6 +10,7 @@ taughtIn:
 sources:
   - {title: "Interview with Mr. Di Guoyong, Xingyiquan expert from Beijing (Part 1)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyong.html"}
   - {title: "Interview with Mr. Di Guoyong (Part 2)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
+  - {title: "尚派形意拳械抉微 (Shang School Xingyi Boxing and Weapons), volumes 1-3, tables of contents", by: "Li Wenbin, Shang Zhirong (vol. 1); Li Hong, Wu Gaohui (vols. 2-3); 大展, ISBN 978-957-468-586-8, 978-957-468-632-2, 978-957-468-651-3", year: 2008, url: "https://www.books.com.tw/products/0010394217"}
 sections:
   - name: Standing
     items: [San Ti Shi, Standing Methods (Zhuang Gong)]
@@ -18,6 +19,7 @@ sections:
       - {name: Eagle Seize (Ying Zhuo), note: "The \"mother fist\"."}
       - Five Elements Fists (Wu Xing Quan)
       - Twelve (Animal) Shapes (Shi Er Xing)
+      - {name: Eagle and bear together, hanzi: 鷹熊合演, note: "The last of the twelve shapes in 尚派形意拳械抉微 (2008)."}
       - Half-step Crushing Fist
   - name: Single empty-hand routines
     items: [Linked Fists (Lian Huan Quan), Six Harmonies (Liu He), Eight Postures (Ba Shi), Twelve Powerful Strikes (Shi Er Hong Chui), Mixed Strikes (Za Shi Chui)]
@@ -30,6 +32,26 @@ sections:
   - name: Weapons
     note: "Five Elements, linked and Six Harmonies routines for each of the common weapons."
     items: [Broadsword (Dao), Straight Sword (Jian), Stick (Gun), Spear (Qiang), Unicorn's Horn Broadsword (Lin Jiao Dao), Phoenix Wing Dang (Feng Chi Dang), Long pole (Da Ganzi)]
+  - name: Weapon routines
+    note: "The weapon chapters of the three volumes of 尚派形意拳械抉微 (2008). English names are ours."
+    items:
+      - Linked broadsword | 形意連環刀
+      - Linked sword | 形意連環劍
+      - Linked staff | 形意連環棍
+      - Linked spear | 形意連環槍
+      - Five elements broadsword | 五行刀
+      - Five elements spear | 五行槍
+      - Five elements sword | 五行劍
+      - Five elements staff | 五行棍
+      - Six harmonies broadsword | 形意六合刀
+      - Six harmonies sword | 形意六合劍
+      - Six harmonies staff | 形意六合棍
+      - Six harmonies spear | 形意六合槍
+      - Swinging and turning broadsword | 形意搖轉刀
+      - Thirteen spear | 形意十三槍
+      - Linked double broadswords | 形意連環雙刀
+      - Linked big broadsword | 形意連環大刀
+      - Scholar's staff | 形意文杖
   - name: Powers
     items: [Qi Zuan Luo Fan (Rising, Drilling, Falling, Overturning), Wave Overturning Power (Fan Lang Jin), Wading Power (Tang Jin), Stepping on Power (Cai Jin), Explosive Power (Bao Fa Jin), Shaking Power (Dou Lou Jin)]
   - name: Three Methods of Practice (San Zhong Lianfa)

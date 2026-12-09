@@ -13,10 +13,12 @@ sources:
   - {title: "陳氏太極拳圖說 (Chen Family Taijiquan Illustrated), table of contents", by: "Chen Xin; Beijing Science and Technology Press edition, ISBN 978-7-5304-8910-9", year: 1933, url: "https://www.books.com.tw/products/CN11440009"}
   - {title: "陳氏太極拳圖說 (Chen Style Taiji Boxing Illustrated), sections one to five", by: "Chen Xin, translated by Paul Brennan", year: 1933, url: "https://brennantranslation.wordpress.com/2026/11/29/chen-xin-section-five/"}
   - {title: "陳氏世傳太極拳術 (The Inherited Chen Family Taiji Boxing Art)", by: "Chen Ziming, translated by Paul Brennan", year: 1932, url: "https://brennantranslation.wordpress.com/2017/08/31/taiji-boxing-according-to-chen-ziming/"}
+  - {title: "陳式太極拳 (Chen Style Taijiquan), table of contents", by: "Shen Jiazhen, Gu Liuxin; 人民體育出版社, ISBN 978-7-5009-1102-9", url: "https://www.books.com.tw/products/CN10051385"}
 sections:
   - name: Foundation
     items: [Zhan zhuang, Silk reeling, Loosening exercises]
   - name: Forms
+    note: "Shen Jiazhen and Gu Liuxin's book teaches the first routine 第一路, the second routine 第二路 and push hands."
     items:
       - Laojia Yilu | 老架一路
       - Laojia Erlu | 老架二路
