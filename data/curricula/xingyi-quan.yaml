@@ -24,6 +24,8 @@ sources:
   - {title: Xing Yi Demonstration (video titles), by: Hai Yang, url: "https://www.youtube.com/playlist?list=PLFlSvqfCTaVTRPZgNE2XDTxT--huXqWsd"}
   - {title: "形意拳術講義 (Lectures on Xingyi Boxing), in 薛顛武學錄, table of contents", by: "Xue Dian; 大展, ISBN 978-986-346-084-8", url: "https://www.books.com.tw/products/0010688916"}
   - {title: "形意母拳 (Xingyi Mother Fist), table of contents", by: "Jiang Rongqiao"}
+  - {title: 宋世榮, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/宋世榮"}
+  - {title: 形意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/形意拳/44041"}
 sections:
   - name: Standing
     note: "Sun Lutang (1915) leads into San Ti through Nonpolarity, Emptiness holding one qi, Grand polarity and the Two aspects."
@@ -101,3 +103,10 @@ sections:
       - Fighting rooster
       - Monk's spade
       - Short stick
+  - name: Line sets
+    note: "Sets that one line keeps, as the sources name them."
+    items:
+      - {name: Yin-yang hand, hanzi: 阴阳把, note: "Song Shirong's line (Chinese Wikipedia)."}
+      - {name: Coiling roots, hanzi: 盘根, note: "Song Shirong's line (Chinese Wikipedia)."}
+      - {name: Unicorn's horn broadsword (Lin Jiao Dao), hanzi: 麟角刀, note: "Song Shirong's line (Chinese Wikipedia)."}
+      - {name: Sixteen hands, hanzi: 十六把, note: "Song Shirong's line (Chinese Wikipedia)."}
