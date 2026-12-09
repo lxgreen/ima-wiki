@@ -513,6 +513,7 @@ function lineagePage({ doc: l, file }) {
     .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`)
     .join("");
   const body = `
+<p class="page-kind">Lineage</p>
 <h1 class="title">${esc(l.title)}</h1>
 <p class="stats"><span class="chip">${plural((l.people ?? []).length, "teacher", "teachers")}</span><span class="chip">${plural((l.links ?? []).length, "link", "links")}</span></p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
@@ -545,6 +546,7 @@ function linePage({ doc: l, file }, x) {
   const trail = [`<a href="/lineages/${l.id}/">${esc(l.title)}</a>`, ...(parent ? [`<a href="${lineUrl(l, parent)}">${esc(parent.name)}</a>`] : [])];
   const body = `
 <nav class="page-crumbs" aria-label="Breadcrumb">${trail.join('<span class="sep" aria-hidden="true">›</span>')}</nav>
+<p class="page-kind">${parent ? "Branch of a line" : "Line of a lineage"}</p>
 <h1 class="title">${esc(x.name)}</h1>
 <p class="lead">${parent ? `A branch of the <a href="${lineUrl(l, parent)}">${esc(parent.name)}</a> line` : "A line"} of the <a href="/lineages/${l.id}/">${esc(l.title)}</a> lineage, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")}.</p>
 <p class="stats"><span class="chip">${plural(t.count, "teacher", "teachers")}</span></p>
