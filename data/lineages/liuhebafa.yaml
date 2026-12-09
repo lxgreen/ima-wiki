@@ -13,6 +13,12 @@ sources:
     title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+  - id: "sm-yun-yinsen"
+    title: "Master Yun Yin Sen from Shanghai, China teaches Liu He Ba Fa"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Yun_Yin_Sen_Videos.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -25,10 +31,22 @@ linkKinds:
 
 lines:
   - {id: "liuhebafa", name: "Liu He Ba Fa", startsAt: ["ben-bar"]}
+  - {id: "wu-yihui", name: "Wu Yihui's line", startsAt: ["wu-yihui"]}
 
 people:
   - {id: "ben-bar", note: "Living; Liu He Ba Fa, Shifu [BJ]."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade; name and role only [BJ]."}
+  - {id: "wu-yihui"}
+  - {id: "zhang-changxin"}
+  - {id: "yun-yinsen", note: "Living status unknown. Shanghai; president of the Anhui Liu He Ba Fa association [sm-yun-yinsen]."}
+  - {id: "han-qiao"}
+  - {id: "lu-guiyao"}
+  - {id: "liang-qizhong"}
 
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
+  - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "sm-yun-yinsen", note: "Called one of his top students."}
+  - {teacher: "zhang-changxin", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "From 1980; Liu He Ba Fa and Yi Quan standing."}
+  - {teacher: "han-qiao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
+  - {teacher: "lu-guiyao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
+  - {teacher: "liang-qizhong", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}

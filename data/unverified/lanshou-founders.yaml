@@ -1,0 +1,29 @@
+# Unverified links, kept as the accounts give them. Data CC0 1.0: facts only, in the wiki's own words;
+# the accounts are linked, never copied. A link from here enters a lineage only when another source says the same.
+id: lanshou-founders
+title: "Lan Shou Men: the founding stories"
+hanzi: "拦手门"
+author: "the heritage listing and KaiMen, from tradition"
+year: "2011"
+yearSource: ich-lanshoumen
+summary: "How Lan Shou began, as two accounts tell it. They name different founders and neither gives a date that can be checked."
+history:
+  - {text: "The heritage listing tells that Zheng Haining 郑海宁, said to be a Ming general stranded in Tianjin, taught a set called Lan Lu Quan at the Tianfei temple of Dazhigu; that Zheng Tianxing 郑天兴 of Henan taught Lian Shou Quan; and that Li Jingang 李金刚, learning with others who had it, composed Lan Shou Quan and Fan Quan.", source: ich-lanshoumen}
+  - {text: "KaiMen gives three origins people tell: the Shaolin Temple, Guangdong, or the Emei mountains of Sichuan. In its account Zheng Tian Xing, a rebel from Henan, fled the Manchus at the Ming-Qing change, taught Lan Shou Men in Tianjin, and his teaching split into an east river and a west river branch.", source: kaimen-lan-shou}
+read:
+  - {title: "拦手门, national intangible cultural heritage item VI-56", url: "https://www.ihchina.cn/project_details/13867/", kind: original}
+  - {title: "Lan Shou, the Barring Arm (KaiMen)", url: "https://www.plumpub.com/kaimen/2010/lan-shou-the-barring-arm/", kind: original}
+sources:
+  - id: "ich-lanshoumen"
+    title: "拦手门 (Lanshou Men), national intangible cultural heritage item VI-56 (2011), Hedong District, Tianjin"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/project_details/13867/"
+    changes: "Read on 2026-12-09."
+  - id: "kaimen-lan-shou"
+    title: "Lan Shou, the Barring Arm"
+    published: "KaiMen, plumpub.com, 2010"
+    foundAt: "https://www.plumpub.com/kaimen/2010/lan-shou-the-barring-arm/"
+    changes: "Read on 2026-12-09."
+claims:
+  - {teacher: {name: "Zheng Haining", hanzi: "郑海宁"}, student: {name: "Li Jingang", hanzi: "李金刚"}, kind: legendary, note: "the listing names both as early teachers but does not say one taught the other", source: ich-lanshoumen}
+  - {teacher: {name: "Zheng Tianxing", hanzi: "郑天兴"}, student: {name: "Li Jingang", hanzi: "李金刚"}, kind: legendary, note: "the listing names both as early teachers but does not say one taught the other", source: ich-lanshoumen}

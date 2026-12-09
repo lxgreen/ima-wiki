@@ -13,6 +13,7 @@ sources:
   - {title: "太極拳使用法 (Methods of Applying Taiji Boxing)", by: "Yang Chengfu, translated by Paul Brennan", year: 1931, url: "https://brennantranslation.wordpress.com/2011/11/24/methods-of-applying-taiji-boxing-taiji-quan-shiyong-fa/"}
   - {title: "太極拳刀劍桿散手合編 (Taiji Compiled: The Boxing, Saber, Sword, Pole, and Sparring)", by: "Chen Yanlin, translated by Paul Brennan", year: 1943, url: "https://brennantranslation.wordpress.com/2014/03/18/taiji-boxing-according-to-chen-yanlin/"}
   - {title: "太極拳體用全書 (The Essence and Applications of Taijiquan), table of contents", by: "Yang Chengfu; 大展 edition, ISBN 978-986-346-158-6", year: 1934, url: "https://www.books.com.tw/products/0010752858"}
+  - {title: "Chinese Martial Arts Secrets with George Xu", by: "Susan A. Matthews", url: "https://www.susanamatthews.com/taichi-secrets.htm"}
 sections:
   - name: Stance work
     note: "Part three of Chen Yanlin's 1943 book."
@@ -21,7 +22,13 @@ sections:
       - Three-Line Stance | 川字式站樁
       - Basic stamping kick, single posture | 單練式基本採腿法
   - name: Forms
-    items: [Long form, 24 form, 10 form, 16 form]
+    items:
+      - Long form
+      - 24 form
+      - 10 form
+      - 16 form
+      - {name: Yang Banhou form, note: "Taught by Yu Xiao Lin at George Xu's camp; called a form from Yang Luchan's son (Susan A. Matthews's site)."}
+      - {name: Yang Jianhou form, note: "Taught by Yu Xiao Lin at George Xu's camp; called a form from Yang Luchan's son (Susan A. Matthews's site)."}
   - name: Postures of the long form
     note: "The Thirteen Dynamics solo set 太極拳十三式 of Yang Chengfu's 1931 book, in its order, each posture once. English names are ours, after the translator's. The table of contents of his 1934 book lists the set again with some names written differently, for example 白鶴晾翅, 倒攆猴, 扇通背 and 打虎式, and follows it with push hands and the large rollback 大捋."
     items:

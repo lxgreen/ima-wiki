@@ -637,6 +637,31 @@ sources:
     published: "the Dai Xinyi blog (medium.com/@daixinyi_6810), Jon Dyer (Dai Zhiqiang), 5 December 2026"
     foundAt: "https://medium.com/@daixinyi_6810/new-blog-rip-daixinyi-blogspot-com-a7bff5c2c179"
     changes: "Read in full on 2026-12-09 in the maintainer's browser (Medium is not reachable from the agent's network). Used: Jon Dyer: disciple of Yan Longchang; his current teacher Liu Jingang, an inheritor of Hao Peiqin. Accounts of the people named: attributed, not asserted. Facts only; the text stays on the blog."
+  - id: "sm-xu-camp-2010"
+    title: "George Xu China Camp 2010: the masters' biographies"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-xingyi"
+    title: "Xing-Yi on Video: George Xu, Qian Zhao Hong"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Xing-Yi_Videos.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-about"
+    title: "About Susan A. Matthews"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/About_Susan_A_Matthews.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "wacima-george-xu"
+    title: "George Xu, International President"
+    creators: ["George Xu"]
+    published: "WACIMA USA (World Association for Chinese Internal Martial Arts) website, officers page"
+    foundAt: "https://wacimausa.wordpress.com/officers/george-xu-international-president/"
+    changes: "Read on 2026-12-09. George Xu's own account of his teachers, in the first person; the same text is on the WACIMA masters list of taichi-bensheim.de. Facts only."
+
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -913,7 +938,7 @@ people:
   - {id: "zhang-zibin", generation: 5}
   - {id: "li-zunsi", generation: 5}
   - {id: "yu-hualong", generation: 5, note: "Met Lu Songgao in Shanghai at 19 and became his student [xyq-lu-songgao]; the grand master of the Yu HuaLong XinYiLiuHeQuan Association [xyq-yu-hualong]. Earlier, Chaquan as a child and Xinyi Liuhe in Zhoukou, Henan [mn-yu-hualong]."}
-  - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\"."}
+  - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\". Called ninth generation of Xin Yi Liu He Quan (Ten Animal) and a vice chairman of the Shanghai Bagua institute [sm-xingyi]."}
   # Sixth Generation
   - {id: "hao-qingfu", generation: 6}
   - {id: "miroslav-bakos", generation: 6}
@@ -1228,6 +1253,13 @@ people:
   - {id: "liu-jingang"}
   - {id: "liu-dianjie"}
   - {id: "liu-linbao"}
+  - {id: "zhu-hongbao", note: "George Xu's first teacher, of Muslim styles [wacima-george-xu][sm-xu-camp-2010]."}
+  - {id: "susan-matthews", note: "Living."}
+  - {id: "yu-peikuan", note: "Living status unknown."}
+  - {id: "wang-nafa"}
+  - {id: "zhu-gangfa"}
+  - {id: "zhang-shuchen"}
+
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1711,7 +1743,7 @@ links:
   - {teacher: "yu-hualong", student: "liu-rushi", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "gu-jian", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "ma-shengli", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
-  - {teacher: "yu-hualong", student: "george-xu", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999, as Xu Guming."}
+  - {teacher: "yu-hualong", student: "george-xu", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999, as Xu Guming. Also: sm-xu-camp-2010, wacima-george-xu (Xing Yi Ten Animal Six Harmony)."}
   - {teacher: "yu-hualong", student: "xu-ji", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "tao-guangwen", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "zhang-dingrong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
@@ -1889,3 +1921,8 @@ links:
   - {teacher: "liu-jingang", student: "jon-dyer", kind: "student", source: "dxy-new-home", note: "From 2025. Also: dxy-liu-jingang-training. Also: dxy-finding-teacher."}
   - {teacher: "liu-dianjie", student: "liu-jingang", kind: "other-art", source: "dxy-liu-jingang", note: "Gongli Quan, from 15."}
   - {teacher: "liu-linbao", student: "liu-jingang", kind: "other-art", source: "dxy-liu-jingang", note: "Gongli Quan, from 15."}
+  - {teacher: "zhu-hongbao", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "From 1966: Xing Yi Six Harmony, Ten Animal Cha Fist and Chi Shu Seven Postures. Also: wacima-george-xu (Cha Fist, called a Muslim style of Xing Yi)."}
+  - {teacher: "qian-zhahong", student: "susan-matthews", kind: "student", source: "sm-about", note: "Xingyi."}
+  - {teacher: "wang-nafa", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "From the age of 13; xingyi and weapons."}
+  - {teacher: "zhu-gangfa", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "After 1980; xingyi, bagua, tongbei and taiji."}
+  - {teacher: "zhang-shuchen", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "After 1980; xingyi, bagua, tongbei and taiji."}

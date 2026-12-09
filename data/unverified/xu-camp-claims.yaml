@@ -1,0 +1,35 @@
+# Unverified links, kept as the accounts give them. Data CC0 1.0: facts only, in the wiki's own words;
+# the accounts are linked, never copied. A link from here enters a lineage only when another source says the same.
+id: xu-camp-claims
+title: "George Xu's camp teachers: claims with no second source"
+author: "Susan A. Matthews (the camp biographies)"
+year: "2010"
+yearSource: sm-xu-camp-2010
+summary: "Teacher ties from the biographies of the masters at George Xu's China camp of 2010 that are too vague, or spelled too uncertainly, to enter a lineage."
+history:
+  - {text: "Zhao Ya Jun's Tongbei teacher Lu Yong Che is said to stand in the direct line of a grandmaster Zhang Chu; the steps between them are not given.", source: sm-xu-camp-2010}
+  - {text: "Le style taiji is said to come from a Qing master Le Rei Dong, a brother of the emperor who taught the royal family. Yu Pei Kuan learned it from Zhang Wan Shen from 1975, and Zhou Hong is called an indoor student of Zhang Wang Shen, perhaps the same man spelled two ways.", source: sm-xu-camp-2010}
+  - {text: "Guo Shu Pu learned Daoist arts at the White Cloud Temple in Beijing from a Daoist master printed as Qu Kei Zhang Ke; Shi Shen Lin learned Wudang sword in 1984 from a Daoist grandmaster printed as Qu Ku Zhang. The two may be one man.", source: sm-xu-camp-2010}
+  - {text: "Wu Yi Hui is called the founder of Liu He Ba Fa; other accounts trace the art further back, so only his teaching of Zhang Chang Xin enters the lineage.", source: sm-yun-yinsen}
+  - {text: "George Xu also learned Cotton Fist from Yang Tian Gui, which his own account does not mention.", source: sm-xu-camp-2010}
+read:
+  - {title: "George Xu China Camp 2010: the masters' biographies", url: "https://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm", kind: original}
+  - {title: "Master Yun Yin Sen teaches Liu He Ba Fa", url: "https://www.susanamatthews.com/Yun_Yin_Sen_Videos.htm", kind: original}
+sources:
+  - id: "sm-xu-camp-2010"
+    title: "George Xu China Camp 2010: the masters' biographies"
+    published: "Shanti School of Taijiquan website (susanamatthews.com)"
+    foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
+    changes: "Read in full on 2026-12-09."
+  - id: "sm-yun-yinsen"
+    title: "Master Yun Yin Sen from Shanghai, China teaches Liu He Ba Fa"
+    published: "Shanti School of Taijiquan website (susanamatthews.com)"
+    foundAt: "https://www.susanamatthews.com/Yun_Yin_Sen_Videos.htm"
+    changes: "Read in full on 2026-12-09."
+claims:
+  - {teacher: {name: "Zhang Chu"}, student: {id: lu-yongche}, kind: uncertain, note: "said to be in his direct line; no steps given", source: sm-xu-camp-2010}
+  - {teacher: {name: "Zhang Wan Shen"}, student: {id: yu-peikuan}, kind: student, note: "Le style taiji, from 1975", source: sm-xu-camp-2010}
+  - {teacher: {name: "Zhang Wang Shen"}, student: {name: "Zhou Hong"}, kind: disciple, note: "indoor student; Le style taiji", source: sm-xu-camp-2010}
+  - {teacher: {name: "Qu Kei Zhang Ke"}, student: {id: guo-shupu}, kind: student, note: "Daoist arts, White Cloud Temple, Beijing", source: sm-xu-camp-2010}
+  - {teacher: {name: "Qu Ku Zhang"}, student: {id: shi-shenlin}, kind: student, note: "Wudang sword, 1984", source: sm-xu-camp-2010}
+  - {teacher: {name: "Yang Tian Gui"}, student: {id: george-xu}, kind: student, note: "Cotton Fist", source: sm-xu-camp-2010}

@@ -27,6 +27,18 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 26 January 2020; reposts Chad Eisner's Kung Fu Tea article"
     foundAt: "https://cookdingskitchen.blogspot.com/2020/01/ma-family-tong-bei-and-piqua.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
+  - id: "sm-xu-camp-2010"
+    title: "George Xu China Camp 2010: the masters' biographies"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-tong-bei"
+    title: "Tong Bei with Wu Mao Gui and Zhao Ya Jun"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Tong_Bei_DVD.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -55,6 +67,11 @@ people:
   - {id: "ma-yue"}
   - {id: "ma-mingda", note: "馬明達; youngest son of Ma Fengtu, a historian of Chinese martial arts [cdk-ma-family]."}
   - {id: "chad-eisner"}
+  - {id: "lu-yongche"}
+  - {id: "lu-baoxu"}
+  - {id: "zhao-yajun", note: "Living status unknown. Beijing; Wuxing Tongbei [sm-xu-camp-2010][sm-tong-bei]."}
+  - {id: "wu-maogui", note: "Shanghai; He Yi Tongbei [sm-tong-bei]."}
+  - {id: "michael-belliveau"}
 
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]."}
@@ -65,3 +82,6 @@ links:
   - {teacher: "ma-fengtu", student: "ma-yue", kind: "student", source: "cdk-ma-family", note: "Family. His son; teaching is not stated separately."}
   - {teacher: "ma-fengtu", student: "ma-mingda", kind: "student", source: "cdk-ma-family", note: "Family. His youngest son; teaching is not stated separately."}
   - {teacher: "ma-yue", student: "chad-eisner", kind: "student", source: "cdk-ma-family"}
+  - {teacher: "lu-yongche", student: "zhao-yajun", kind: "student", source: "sm-xu-camp-2010", note: "From youth; Wuxing Tongbei, Yang and Chen taiji."}
+  - {teacher: "lu-baoxu", student: "zhao-yajun", kind: "student", source: "sm-xu-camp-2010", note: "Tongbei usage, fighting and weapons."}
+  - {teacher: "wu-maogui", student: "michael-belliveau", kind: "disciple", source: "sm-tong-bei"}

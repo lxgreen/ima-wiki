@@ -1,0 +1,41 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lanshoumen
+name: Lan Shou Men
+hanzi: 拦手门
+alsoKnownAs: [Lan Shou, Lan Shou Quan, Lanshou Men, Barring Arm]
+family: Northern arts
+summary: The Tianjin art of intercepting hands. Four mother fists, the early sets, the Thirty-six Moves drawn from them for teaching, and the saber, spear and stick sets a later account adds.
+taughtIn:
+  - {lineage: lanshoumen, line: tianjin}
+  - {lineage: lanshoumen, line: shanghai}
+sources:
+  - {title: "拦手门 (Lanshou Men), national intangible cultural heritage item VI-56", by: "China Intangible Cultural Heritage Network", year: 2011, url: "https://www.ihchina.cn/project_details/13867/"}
+  - {title: "Lan Shou, the Barring Arm", by: "KaiMen (Plum Publications)", year: 2010, url: "https://www.plumpub.com/kaimen/2010/lan-shou-the-barring-arm/"}
+  - {title: "Chinese Martial Arts Secrets with George Xu", by: "Susan A. Matthews", url: "https://www.susanamatthews.com/taichi-secrets.htm"}
+  - {title: "The Lan Shou System: George Xu, Wu Ji, Ye Xiao Long", by: "Susan A. Matthews", url: "https://www.susanamatthews.com/Lan_Shou_Videos.htm"}
+sections:
+  - name: Mother fists
+    note: "The four named in the heritage listing."
+    items:
+      - {name: Cao Quan, hanzi: 操拳, note: "Also Si Da Cao Quan in KaiMen's list. George Xu's line calls it the Lan Shou form or first form."}
+      - Lan Shou Quan | 拦手拳
+      - {name: Fan Quan, hanzi: 翻拳}
+      - Pao Quan | 炮拳
+  - name: Early sets
+    note: "Named in the heritage listing as the sets the art began with."
+    items:
+      - Lan Lu Quan | 拦路拳
+      - Lian Shou Quan | 练手拳
+  - name: Teaching set
+    items:
+      - {name: Thirty-six Moves, hanzi: 三十六招, note: "Drawn from the art by Liu Wanfu as its teaching set (heritage listing)."}
+  - name: Other hand sets
+    note: "As KaiMen names them."
+    items: [Liu Lu Tan Tui, Wu Hua Pao, Yan Qing Jia, Lan Shou Road 1, Lan Shou Road 2, Lan Shou Road 3, Lan Shou Road 4, Six Harmony Sparring Fist]
+  - name: Weapons
+    note: "As KaiMen names them; the art puts much weight on the spear. Broadsword is also taught in George Xu's line."
+    items: [Lan Shou Spear, Six Harmony Saber, Uplifting Saber, 10000 Victories Double Saber, 36 Hands Double Saber, Double Sticks, Lan Shou Broadsword]
+  - name: Body work
+    note: "In Wu Ji's and George Xu's teaching (Susan A. Matthews's site)."
+    items: [Power stretching, Muscle-tendon stretching, Lan Shou qigong, Walking drills, Two-person applications, {name: Shin Jin Ba Gu, note: "Called a Lan Shou power stretching set (Susan A. Matthews's site)."}]

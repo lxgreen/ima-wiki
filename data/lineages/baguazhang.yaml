@@ -443,6 +443,19 @@ sources:
     title: "\"尹福\", Chinese Wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/%E5%B0%B9%E7%A6%8F"
     changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "sm-xu-camp-2010"
+    title: "George Xu China Camp 2010: the masters' biographies"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "wacima-george-xu"
+    title: "George Xu, International President"
+    creators: ["George Xu"]
+    published: "WACIMA USA (World Association for Chinese Internal Martial Arts) website, officers page"
+    foundAt: "https://wacimausa.wordpress.com/officers/george-xu-international-president/"
+    changes: "Read on 2026-12-09. George Xu's own account of his teachers, in the first person; the same text is on the WACIMA masters list of taichi-bensheim.de. Facts only."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -675,6 +688,14 @@ people:
   - {id: "song-yongxiang"}
   - {id: "he-kecai"}
   - {id: "lin-chaozhen"}
+  - {id: "george-xu", note: "Living."}
+  - {id: "zhang-qinglin"}
+  - {id: "liou-wanfu", note: "George Xu also names him a heavyweight full-contact champion [sm-xu-camp-2010]. Perhaps the Lan Shou heir Liu Wanfu; no source says so."}
+  - {id: "shi-shenlin", note: "Living status unknown."}
+  - {id: "gao-zhiying"}
+  - {id: "yu-peikuan", note: "Living status unknown."}
+  - {id: "gao-zhiyong"}
+
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -914,3 +935,7 @@ links:
   - {teacher: "gao-yisheng", student: "he-kecai", kind: "student", source: "zhwp-gao-yisheng", note: "Also: masters-chart."}
   - {teacher: "gao-yisheng", student: "wu-mengxia", kind: "student", source: "zhwp-gao-yisheng", note: "Also: masters-chart."}
   - {teacher: "fu-zhensong", student: "lin-chaozhen", kind: "student", source: "zhwp-fu-zhensong", note: "Also: masters-chart."}
+  - {teacher: "zhang-qinglin", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "Snake Bagua. Also: wacima-george-xu (as Zhang Qin Len)."}
+  - {teacher: "liou-wanfu", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Dragon Bagua and double broadsword."}
+  - {teacher: "gao-zhiying", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Dong Haichuan Bagua and its weapons, from 1986."}
+  - {teacher: "gao-zhiyong", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "From 1984."}
