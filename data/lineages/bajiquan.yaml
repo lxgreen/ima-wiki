@@ -152,6 +152,13 @@ sources:
     title: "\"宫宝田\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E5%AE%AB%E5%AE%9D%E7%94%B0"
     changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "sm-xu-camp-2010"
+    title: "George Xu China Camp 2010: the masters' biographies"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -227,6 +234,11 @@ people:
   - {id: "ma-fengtu"}
   - {id: "wu-huiqing"}
   - {id: "wu-lianzhi"}
+  - {id: "guo-jinwu"}
+  - {id: "guo-shupu", note: "Living status unknown. Tianjin; Pigua, Wudang arts [sm-xu-camp-2010]."}
+  - {id: "an-shubao", note: "President of China's Taijiquan Martial Arts Association before the revolution [sm-xu-camp-2010]."}
+  - {id: "shi-shenlin", note: "Living status unknown."}
+
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -294,3 +306,5 @@ links:
   - {teacher: "zhang-jingxing", student: "zhang-yuheng", kind: "student", source: "bdbk-zhang-jingxing"}
   - {teacher: "wu-huiqing", student: "wu-xiufeng", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His father, from the age of twelve [bdbk-wu-xiufeng]."}
   - {teacher: "wu-xiufeng", student: "wu-lianzhi", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His second son, to whom he passed the headship [bdbk-wu-xiufeng]."}
+  - {teacher: "guo-jinwu", student: "guo-shupu", kind: "student", source: "sm-xu-camp-2010", note: "Pigua, from a young age."}
+  - {teacher: "an-shubao", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Taiji and Baji; the page does not say which art he gave."}

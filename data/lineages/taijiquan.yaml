@@ -961,6 +961,55 @@ sources:
     title: "\"李瑞东\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E6%9D%8E%E7%91%9E%E4%B8%9C/9613195"
     changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "sm-wang-haoda"
+    title: "Grandmaster Wang Hao Da"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Wang_Hao_%20Da.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-qigong"
+    title: "Internal Secrets for Practicing Qigong"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/qigong-secrets.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-wang-mingbo"
+    title: "Tuina: Wang Ming Bo, Gordon Xu"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Wang-Ming-Bo-Tai-Chi-and-Tuina.html"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-about"
+    title: "About Susan A. Matthews"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/About_Susan_A_Matthews.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-xu-camp-2010"
+    title: "George Xu China Camp 2010: the masters' biographies"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-yun-yinsen"
+    title: "Master Yun Yin Sen from Shanghai, China teaches Liu He Ba Fa"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Yun_Yin_Sen_Videos.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-taichi-secrets"
+    title: "Chinese Martial Arts Secrets with George Xu"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/taichi-secrets.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "wacima-george-xu"
+    title: "George Xu, International President"
+    creators: ["George Xu"]
+    published: "WACIMA USA (World Association for Chinese Internal Martial Arts) website, officers page"
+    foundAt: "https://wacimausa.wordpress.com/officers/george-xu-international-president/"
+    changes: "Read on 2026-12-09. George Xu's own account of his teachers, in the first person; the same text is on the WACIMA masters list of taichi-bensheim.de. Facts only."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1342,6 +1391,21 @@ people:
   - {id: "yang-xiuting"}
   - {id: "geng-xiaoshan"}
   - {id: "han-xiaofeng"}
+  - {id: "wang-haoda", note: "Wu style, Shanghai; died 2003 [sm-wang-haoda]. Visiting teacher at George Xu's summer camps in the United States in the late 1990s and early 2000s [sm-wang-haoda]."}
+  - {id: "wang-zhixiang", note: "Living status unknown. Yang and Wu style, Shanghai [sm-wang-haoda][sm-yun-yinsen]."}
+  - {id: "zang-xiexing"}
+  - {id: "wang-mingbo", note: "Living status unknown. Taiji and Tuina, Shanghai [sm-wang-mingbo]."}
+  - {id: "dong-bin"}
+  - {id: "ren-gang"}
+  - {id: "yu-xiaolin", note: "Living status unknown. Taught Wu (Wu Yuxiang), Chen and Yang styles and the Yang Banhou and Yang Jianhou forms at George Xu's camp [sm-taichi-secrets]."}
+  - {id: "george-xu", note: "Living."}
+  - {id: "susan-matthews", note: "Living."}
+  - {id: "shuong-guangren"}
+  - {id: "shi-wende"}
+  - {id: "zhang-mingde"}
+  - {id: "zhou-yuanlong", note: "Vice president of the Shanghai Wushu Association [wacima-george-xu]."}
+  - {id: "yu-peikuan", note: "Living status unknown."}
+
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -1746,3 +1810,20 @@ links:
   - {teacher: "yang-yuting", student: "li-jingwu", kind: "student", source: "bdbk-li-jingwu", note: "Wu style."}
   - {teacher: "yang-xiuting", student: "lei-muni", kind: "other-art", source: "bdbk-lei-muni", note: "Da hongquan and Yang-style taiji, before Chen Fake."}
   - {teacher: "geng-xiaoshan", student: "lei-muni", kind: "other-art", source: "bdbk-lei-muni", note: "Before Chen Fake."}
+  - {teacher: "ma-yueh-liang", student: "wang-haoda", kind: "disciple", source: "sm-wang-haoda", note: "Indoor student. Also: sm-qigong (eighteen years)."}
+  - {teacher: "wang-haoda", student: "wang-zhixiang", kind: "student", source: "sm-wang-haoda", note: "Called one of his top students."}
+  - {teacher: "wang-haoda", student: "zang-xiexing", kind: "student", source: "sm-yun-yinsen"}
+  - {teacher: "wang-haoda", student: "wang-mingbo", kind: "student", source: "sm-wang-mingbo", note: "Trained with him for many years in Shanghai."}
+  - {teacher: "dong-bin", student: "ren-gang", kind: "disciple", source: "sm-wang-mingbo", note: "Yang style."}
+  - {teacher: "dong-bin", student: "wang-mingbo", kind: "student", source: "sm-wang-mingbo", note: "Yang style."}
+  - {teacher: "ren-gang", student: "wang-mingbo", kind: "student", source: "sm-wang-mingbo", note: "Yang style."}
+  - {teacher: "wang-haoda", student: "susan-matthews", kind: "student", source: "sm-about", note: "Wu style, 1997–2001."}
+  - {teacher: "wang-zhixiang", student: "susan-matthews", kind: "student", source: "sm-about", note: "Yang style."}
+  - {teacher: "yu-xiaolin", student: "susan-matthews", kind: "student", source: "sm-about", note: "Yang style."}
+  - {teacher: "george-xu", student: "susan-matthews", kind: "student", source: "sm-about", note: "Chen style."}
+  - {teacher: "chen-zhaokui", student: "shuong-guangren", kind: "student", source: "wacima-george-xu", note: "Called a student of Chen Zhaokui, son of Chen Fake. Also: sm-xu-camp-2010 (as \"Chen Xiao Quai\")."}
+  - {teacher: "shuong-guangren", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Chen style, from 1977. Also: sm-xu-camp-2010."}
+  - {teacher: "zhou-yuanlong", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Chen style."}
+  - {teacher: "shi-wende", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "Yang style. George Xu's own account names Zhang Ming De as his Yang-style teacher instead; neither is marked right."}
+  - {teacher: "zhang-mingde", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Yang style. The camp biography names Shi Wen Deu instead; neither is marked right."}
+  - {teacher: "wang-peisheng", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "Wu style, from 1984."}

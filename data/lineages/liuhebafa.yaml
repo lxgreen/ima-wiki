@@ -22,6 +22,13 @@ sources:
     title: "\"六合八法拳\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E5%85%AD%E5%90%88%E5%85%AB%E6%B3%95%E6%8B%B3"
     changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "sm-yun-yinsen"
+    title: "Master Yun Yin Sen from Shanghai, China teaches Liu He Ba Fa"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Yun_Yin_Sen_Videos.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -62,6 +69,10 @@ people:
   - {id: "li-yuhang"}
   - {id: "huai-yulong", note: "Of Bozhou, Chen Tuan's home, where a separate branch kept the art; Baidu Baike calls him the tenth generation of that branch [bdbk-liuhebafa]."}
   - {id: "huai-peiyuan"}
+  - {id: "yun-yinsen", note: "Living status unknown. Shanghai; president of the Anhui Liu He Ba Fa association [sm-yun-yinsen]."}
+  - {id: "han-qiao"}
+  - {id: "liang-qizhong"}
+
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -71,7 +82,7 @@ links:
   - {teacher: "yan-yuanxing", student: "wu-yihui", kind: "disciple", source: "bdbk-liuhebafa", note: "Indoor disciple [bdbk-liuhebafa]."}
   - {teacher: "wu-yihui", student: "li-daoli", kind: "student", source: "zhwp-liuhebafa"}
   - {teacher: "wu-yihui", student: "lu-guiyao", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa."}
-  - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "zhwp-liuhebafa"}
+  - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "zhwp-liuhebafa", note: "Also: sm-yun-yinsen (one of his top students)."}
   - {teacher: "wu-yihui", student: "chen-yiren", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa."}
   - {teacher: "wu-yihui", student: "liang-zipeng", kind: "student", source: "bdbk-liuhebafa"}
   - {teacher: "chen-yiren", student: "long-hua", kind: "student", source: "zhwp-liuhebafa"}
@@ -84,3 +95,7 @@ links:
   - {teacher: "zeng-kun", student: "li-yuhang", kind: "student", source: "bdbk-liuhebafa", note: "From 1970 [bdbk-liuhebafa]."}
   - {teacher: "li-daoli", student: "huai-yulong", kind: "disciple", source: "bdbk-liuhebafa", note: "In Shanghai, 1987 [bdbk-liuhebafa]."}
   - {teacher: "huai-yulong", student: "huai-peiyuan", kind: "student", source: "bdbk-liuhebafa", note: "Family. His son, who carries on the teaching [bdbk-liuhebafa]."}
+  - {teacher: "zhang-changxin", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "From 1980; Liu He Ba Fa and Yi Quan standing."}
+  - {teacher: "han-qiao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
+  - {teacher: "lu-guiyao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "As Lu Gui Yao."}
+  - {teacher: "liang-qizhong", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}

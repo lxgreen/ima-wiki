@@ -691,6 +691,7 @@ people:
   - {id: "alvin-chew", name: "Alvin Chew"}
   - {id: "an-daqing", name: "An Daqing"}
   - {id: "an-jihai", name: "An Jihai", alsoKnownAs: ["安继海"]}
+  - {id: "an-shubao", name: "An Shu Bao"}
   - {id: "an-tianrong", name: "An Tianrong"}
   - {id: "an-woestenborghs", name: "An Woestenborghs", alsoKnownAs: ["武安", "Wu An", "Wu Zhirou", "武致柔"], born: 1955, died: 2019, yearsSource: "taijiquan/tl-woestenborghs"}
   - {id: "andre-chow", name: "Andre Chow"}
@@ -749,6 +750,7 @@ people:
   - {id: "carol-yamasaki", name: "Carol Yamasaki"}
   - {id: "chad-eisner", name: "Chad Eisner"}
   - {id: "chai-yuzhu", name: "Chai Yuzhu", alsoKnownAs: ["柴玉柱"]}
+  - {id: "chai-zhurong", name: "Chai Zhu Rong"}
   - {id: "chan-cheung", name: "Chan Cheung", alsoKnownAs: ["Robert Chan"]}
   - {id: "chan-dak", name: "Chan Dak"}
   - id: chan-heung
@@ -847,6 +849,8 @@ people:
   - {id: "chen-kezhong", name: "Chen Kezhong", born: 1908, died: 1960, yearsSource: "taijiquan/cfi-small-frame"}
   - {id: "chen-kwan-tai", name: "Chen Kwan-tai", alsoKnownAs: ["陳觀泰", "Chen Guantai"]}
   - {id: "chen-lei", name: "Chen Lei", alsoKnownAs: ["陈磊"]}
+  - {id: "chen-lianfang", name: "Chen Lianfang", alsoKnownAs: ["陈连芳"]}
+  - {id: "chen-liangfang", name: "Chen Liang Fang"}
   - {id: "chen-liqing", name: "Chen Liqing", alsoKnownAs: ["陳立清"], died: 2008, yearsSource: "taijiquan/rsf-chen-liqing"}
   - {id: "chen-lixian", name: "Chen Lixian", born: 1922, died: 1983, yearsSource: "taijiquan/cfi-small-frame"}
   - {id: "chen-mingbiao", name: "Chen Mingbiao", alsoKnownAs: ["陈铭标"]}
@@ -1027,6 +1031,7 @@ people:
   - {id: "ding-zicheng", name: "Ding Zicheng", alsoKnownAs: ["丁子成"]}
   - {id: "dmitry-mishchenko", name: "Dmitry Mishchenko", alsoKnownAs: ["Дмитрий Николаевич Мищенко"]}
   - {id: "doc-fai-wong", name: "Doc-Fai Wong"}
+  - {id: "dong-bin", name: "Dong Bin"}
   - id: dong-haichuan
     name: "Dong Haichuan"
     alsoKnownAs: ["董海川"]
@@ -1130,6 +1135,8 @@ people:
       - {text: "Studied baguazhang under Song Changrong and then Zhou Yuxiang, and xingyiquan with Li Cunyi.", sources: [wp-gao-yisheng]}
       - {text: "Returned to his home village in 1911 and began teaching his own Gao-style system.", sources: [wp-gao-yisheng]}
   - {id: "gao-zhendong", name: "Gao Zhendong", alsoKnownAs: ["高振東", "高振东"]}
+  - {id: "gao-zhiying", name: "Gao Zhi Ying"}
+  - {id: "gao-zhiyong", name: "Gao Zhi Yong"}
   - {id: "gao-zhuangfei", name: "Gao Zhuangfei", born: 1932, died: 2023, yearsSource: "taijiquan/rsf-gao-zhuangfei"}
   - {id: "gao-ziying", name: "Gao Ziying", alsoKnownAs: ["高子英"]}
   - {id: "gary-stier", name: "Gary Stier"}
@@ -1175,11 +1182,13 @@ people:
   - {id: "guo-gumin", name: "Guo Gumin", alsoKnownAs: ["郭古民", "Guo Enpu", "郭恩普"], born: 1887, died: 1968, yearsSource: "baguazhang/cfi-ma-chuanxu"}
   - {id: "guo-he", name: "Guo He", born: 1872, died: 1959, yearsSource: "xingyi-xinyi/cfi-guo-weihan"}
   - {id: "guo-jialu", name: "Guo Jialu"}
+  - {id: "guo-jinwu", name: "Guo Jin Wu"}
   - {id: "guo-kun", name: "Guo Kun", alsoKnownAs: ["郭琨"]}
   - {id: "guo-lianzhou", name: "Guo Lianzhou", alsoKnownAs: ["郭連舟"]}
   - {id: "guo-mengshen", name: "Guo Mengshen"}
   - {id: "guo-saner", name: "Guo San'er"}
   - {id: "guo-shen", name: "Guo Shen", alsoKnownAs: ["郭深"]}
+  - {id: "guo-shupu", name: "Guo Shu Pu"}
   - {id: "guo-weihan", name: "Guo Weihan", alsoKnownAs: ["Guoweihan", "Guo Weihang"]}
   - {id: "guo-yingchang", name: "Guo Yingchang"}
   - {id: "guo-yingsheng", name: "Guo Yingsheng"}
@@ -1211,6 +1220,7 @@ people:
   - {id: "han-jingchen", name: "Han Jingchen"}
   - {id: "han-muxia", name: "Han Muxia", alsoKnownAs: ["韩慕侠"]}
   - {id: "han-pengyao", name: "Han Pengyao", alsoKnownAs: ["韩鹏尧"]}
+  - {id: "han-qiao", name: "Han Qiao", alsoKnownAs: ["Han Jiao"]}
   - {id: "han-qichang", name: "Han Qichang", alsoKnownAs: ["韩其昌"]}
   - {id: "han-wenshu", name: "Han Wenshu", alsoKnownAs: ["韩文书"]}
   - {id: "han-xiaofeng", name: "Han Xiaofeng", alsoKnownAs: ["韩晓峰"]}
@@ -1275,6 +1285,7 @@ people:
       - {text: "Studied Fujian White Crane kung fu in Fuzhou, China, under Ryū Ryū Ko before returning to Okinawa.", sources: [wp-higaonna-kanry]}
       - {text: "His student Chōjun Miyagi later founded Gōjū-ryū karate.", sources: [wp-higaonna-kanry]}
       - {text: "Wikidata gives 1853–1916.", sources: [wd-Q699236]}
+  - {id: "ho-bienquan", name: "Ho Bien Quan"}
   - {id: "ho-kam-ming", name: "Ho Kam-ming", alsoKnownAs: ["何金銘"], born: 1925, died: 2020, yearsSource: "wd-Q90121082"}
   - {id: "ho-lai", name: "Ho Lai", alsoKnownAs: ["何禮"]}
   - {id: "hong-ji", name: "Hongji", alsoKnownAs: ["洪紀"]}
@@ -1652,6 +1663,7 @@ people:
   - {id: "li-zhanyuan", name: "Li Zhanyuan", alsoKnownAs: ["李占元"]}
   - {id: "li-zhanzhi", name: "Li Zhanzhi", alsoKnownAs: ["李占志"]}
   - {id: "li-zhaoxiang", name: "Li Zhaoxiang", alsoKnownAs: ["李兆祥"]}
+  - {id: "li-zhaoxin", name: "Li Zhao Xin"}
   - {id: "li-zhaoyin", name: "Li Zhaoyin"}
   - {id: "li-zhenbang", name: "Li Zhenbang", alsoKnownAs: ["李振邦"]}
   - {id: "li-zheng", name: "Li Zheng"}
@@ -1672,6 +1684,7 @@ people:
   - {id: "liang-jingchuan", name: "Liang Jingchuan"}
   - {id: "liang-kequan", name: "Liang Kequan", born: 1918, died: 2003, yearsSource: "xingyi-xinyi/cfi-news"}
   - {id: "liang-qiangya", name: "Liang Qiang Ya", alsoKnownAs: ["Liang Ya Qiang"], died: 2013, yearsSource: "baguazhang/rsf-liang-qiangya"}
+  - {id: "liang-qizhong", name: "Liang Qi Zhong"}
   - {id: "liang-richu", name: "Liang Richu", alsoKnownAs: ["梁日初"]}
   - {id: "liang-shuang", name: "Liang Shuang", alsoKnownAs: ["梁爽"]}
   - {id: "liang-xuexiang", name: "Liang Xuexiang", alsoKnownAs: ["梁學香", "梁学香"], born: 1810, died: 1895, yearsSource: "wd-Q70134469"}
@@ -1700,10 +1713,12 @@ people:
   - {id: "ling-hanxing", name: "Ling Hanxing"}
   - {id: "ling-shan", name: "Ling Shan"}
   - {id: "ling-wan-kai", name: "Ling Wan-kai"}
+  - {id: "liou-wanfu", name: "Liou Wan Fu"}
   - {id: "liu-baochang", name: "Liu Baochang", alsoKnownAs: ["Лю Баочан", "Zi Xushei", "Цзы Сюйшей"]}
   - {id: "liu-baozhen", name: "Liu Baozhen", alsoKnownAs: ["劉寶珍"], born: 1870, died: 1944, yearsSource: "baguazhang/cfi-bapanzhang"}
   - {id: "liu-beiqing", name: "Liu Beiqing"}
   - {id: "liu-caichen", name: "Liu Caichen", alsoKnownAs: ["刘彩臣"]}
+  - {id: "liu-changhai", name: "Liu Changhai", alsoKnownAs: ["刘长海"]}
   - {id: "liu-chengyou", name: "Liu Chengyou", alsoKnownAs: ["劉成有", "刘成友", "劉成友"]}
   - {id: "liu-dekuan", name: "Liu Dekuan", alsoKnownAs: ["劉德寬", "刘德宽", "Big Spear Liu"], born: 1826, died: 1911, yearsSource: "baguazhang/stma-liu-dekuan"}
   - {id: "liu-dekuan-eagle-claw", name: "Liu Dekuan"}
@@ -1740,6 +1755,7 @@ people:
   - {id: "liu-shikui", name: "Liu Shikui", alsoKnownAs: ["刘士奎"]}
   - {id: "liu-shuchun", name: "Liu Shuchun"}
   - {id: "liu-wanchun", name: "Liu Wanchun"}
+  - {id: "liu-wanfu", name: "Liu Wanfu", alsoKnownAs: ["刘万福"]}
   - {id: "liu-wanyi", name: "Liu Wanyi"}
   - {id: "liu-weishan", name: "Liu Weishan", alsoKnownAs: ["刘维山"]}
   - {id: "liu-wenhua", name: "Liu Wenhua"}
@@ -1777,6 +1793,7 @@ people:
   - {id: "lo-man-kam", name: "Lo Man-kam", alsoKnownAs: ["盧文錦"]}
   - {id: "lok-yiu", name: "Lok Yiu", alsoKnownAs: ["駱耀"], born: 1922, died: 2006, yearsSource: "wd-Q3258710"}
   - {id: "long-hua", name: "Long Hua", alsoKnownAs: ["龙华"]}
+  - {id: "lu-baoxu", name: "Lu Bao Xu"}
   - {id: "lu-dongming", name: "Lu Dongming", alsoKnownAs: ["Lu Dong Ming"]}
   - {id: "lu-guiyao", name: "Lu Guiyao", alsoKnownAs: ["卢桂耀"]}
   - {id: "lu-haigen", name: "Lü Haigen", alsoKnownAs: [Lu Haigen, Lü Haigeng], born: 1812, died: 1904, yearsSource: "xingyi-xinyi/cfi-guo-weihan"}
@@ -1796,6 +1813,7 @@ people:
   - {id: "lu-wanding", name: "Lu Wanding", alsoKnownAs: ["盧萬定", "Lo Ban Teng"]}
   - {id: "lu-xuelong", name: "Lü Xuelong", alsoKnownAs: [Lu Xuelong]}
   - {id: "lu-yi", name: "Lü Yi", alsoKnownAs: ["吕义", "Lu Yi"]}
+  - {id: "lu-yongche", name: "Lu Yong Che"}
   - {id: "lu-yunqing", name: "Lu Yunqing", alsoKnownAs: ["鲁云清"]}
   - {id: "lu-zhongren", name: "Lu Zhongren", born: 1930, died: 2014, yearsSource: "baguazhang/rsf-lu-zhongren"}
   - {id: "lui-charn", name: "Lui Charn", alsoKnownAs: ["雷粲"]}
@@ -1878,6 +1896,7 @@ people:
   - {id: "meng-yan", name: "Meng Yan", alsoKnownAs: ["孟岩"]}
   - {id: "mi-guangting", name: "Mi Guangting", alsoKnownAs: ["米广亭"]}
   - {id: "miao-lian", name: "Miao Lian"}
+  - {id: "michael-belliveau", name: "Michael Belliveau"}
   - {id: "michael-warren", name: "Michael Warren"}
   - {id: "mike-calandra", name: "Mike Calandra"}
   - {id: "mikhail-andreev", name: "Mikhail Andreev", alsoKnownAs: ["Михаил Андреев", "Михаил Анатольевич Андреев"]}
@@ -1943,6 +1962,7 @@ people:
   - {id: "qiao-hongru", name: "Qiao Hongru"}
   - {id: "qiao-songmao", name: "Qiao Songmao"}
   - {id: "qin-fengyi", name: "Qin Fengyi", alsoKnownAs: ["秦凤仪"]}
+  - {id: "qin-zhongbao", name: "Qin Zhong Bao", alsoKnownAs: ["Qing Zhong Bao"]}
   - {id: "qiu-fengpei", name: "Qiu Fengpei", alsoKnownAs: ["邱凤培"]}
   - {id: "qiu-henghuang", name: "Qiu Henghuang", alsoKnownAs: ["邱衡煌"]}
   - {id: "qiu-jiangang", name: "Qiu Jiangang", alsoKnownAs: ["邱劍剛"]}
@@ -1963,6 +1983,7 @@ people:
   - {id: "ren-dingcai", name: "Ren Dingcai", alsoKnownAs: ["任定財", "任定财"]}
   - {id: "ren-erqi", name: "Ren Erqi", alsoKnownAs: ["任尔祺"]}
   - {id: "ren-fengrui", name: "Ren Fengrui"}
+  - {id: "ren-gang", name: "Ren Gang"}
   - {id: "ren-guodong", name: "Ren Guodong", alsoKnownAs: ["任國棟", "任国栋"]}
   - {id: "ren-rong", name: "Ren Rong", died: 1945, yearsSource: "xingyi-xinyi/dxy-baotou"}
   - {id: "ren-shi", name: "Ren Shi", alsoKnownAs: ["任十"]}
@@ -2026,7 +2047,9 @@ people:
   - {id: "shi-qingsheng", name: "Shi Qingsheng", alsoKnownAs: ["石庆生"]}
   - {id: "shi-ronghua", name: "Shi Ronghua", alsoKnownAs: ["Shi Rong Hua"]}
   - {id: "shi-shaonan", name: "Shi Shaonan"}
+  - {id: "shi-shenlin", name: "Shi Shen Lin"}
   - {id: "shi-suxi", name: "Shi Suxi", alsoKnownAs: ["释素喜", "Geng Jinzhu 耿金柱", "Geng Shuanzhu (Baidu Baike)"], born: 1926, died: 2006, yearsSource: "shaolin/kfm-shi-suxi", facts: [{text: "Wikidata gives 1924–2006.", sources: [wd-Q7495919]}]}
+  - {id: "shi-wende", name: "Shi Wen Deu"}
   - {id: "shi-xiaowu", name: "Shi Xiaowu"}
   - {id: "shi-xingxiao", name: "Shi Xingxiao", died: 2009, yearsSource: "shaolin/rsf-shi-xingxiao"}
   - {id: "shi-xingzheng", name: "Shi Xingzheng", alsoKnownAs: ["释行正", "释正行 (as English Wikipedia's Shaolin Monastery article writes it)", "Li Taibao", "李太寶"], born: 1914, died: 1987, yearsSource: "wd-Q16907620"}
@@ -2036,6 +2059,7 @@ people:
   - {id: "shi-yushan", name: "Shi Yushan"}
   - {id: "shi-zhenfa", name: "Shi Zhenfa", alsoKnownAs: ["石振发"]}
   - {id: "shi-zhixiong", name: "Shi Zhixiong", alsoKnownAs: ["施志雄"]}
+  - {id: "shuong-guangren", name: "Shuong Guang Ren", alsoKnownAs: ["Shong Guang Rn"]}
   - {id: "si-yuangong", name: "Si Yuangong"}
   - {id: "siu-ying", name: "Siu Ying", born: 1904, died: 2002, yearsSource: "hung-gar/cdk-chiu-wai"}
   - {id: "som-dot", name: "Som Dot", alsoKnownAs: ["San Da", "Da Bo"]}
@@ -2104,6 +2128,7 @@ people:
   - {id: "sun-zhenyao", name: "Sun Zhenyao"}
   - {id: "sun-zhi", name: "Sun Zhi", alsoKnownAs: ["孙秩"]}
   - {id: "sun-zhijun", name: "Sun Zhijun", alsoKnownAs: ["孙志君", "孙志均"], born: 1933, died: 2016, yearsSource: "baguazhang/bdbk-sun-zhijun"}
+  - {id: "susan-matthews", name: "Susan A. Matthews", alsoKnownAs: ["Susan Matthews"]}
   - {id: "svetlana-kobiakova", name: "Svetlana Kobiakova", alsoKnownAs: ["Chen Yimei", "Светлана Кобякова"]}
   - {id: "tadzio-golgewicht", name: "Tadzio Golgewicht"}
   - {id: "tam-lap", name: "Tam Lap"}
@@ -2162,6 +2187,7 @@ people:
   - {id: "wang-changdong", name: "Wang Changdong"}
   - {id: "wang-chengjie", name: "Wang Chengjie", alsoKnownAs: ["王成傑"]}
   - {id: "wang-chonglu", name: "Wang Chonglu", alsoKnownAs: ["汪崇禄"]}
+  - {id: "wang-chunhe", name: "Wang Chun He"}
   - {id: "wang-deli", name: "Wang Deli"}
   - {id: "wang-fenghui", name: "Wang Fenghui", alsoKnownAs: ["王凤翙"]}
   - {id: "wang-fulai", name: "Wang Fulai"}
@@ -2170,6 +2196,8 @@ people:
   - {id: "wang-guoan", name: "Wang Guoan"}
   - {id: "wang-guoliang", name: "Wang Guoliang", died: 2012, yearsSource: "xingyi-xinyi/rsf-wang-guoliang"}
   - {id: "wang-haijun", name: "Wang Haijun", alsoKnownAs: ["Wang Hai-Jun"]}
+  - {id: "wang-haishan", name: "Wang Hai Shan"}
+  - {id: "wang-haoda", name: "Wang Hao Da", died: 2003, yearsSource: "taijiquan/sm-wang-haoda"}
   - {id: "wang-hong", name: "Wang Hong"}
   - {id: "wang-jiaxiang", name: "Wang Jiaxiang"}
   - {id: "wang-jiwu", name: "Wang Jiwu"}
@@ -2180,7 +2208,9 @@ people:
   - {id: "wang-liankun", name: "Wang Liankun", alsoKnownAs: ["王連坤"]}
   - {id: "wang-lianyi", name: "Wang Lianyi"}
   - {id: "wang-maozhai", name: "Wang Maozhai", alsoKnownAs: ["王茂斋"], born: 1862, died: 1940, yearsSource: "wd-Q7967553"}
+  - {id: "wang-mingbo", name: "Wang Ming Bo"}
   - {id: "wang-mingqu", name: "Wang Mingqu", alsoKnownAs: ["王明渠"]}
+  - {id: "wang-nafa", name: "Wang Na Fa"}
   - {id: "wang-peisheng", name: "Wang Peisheng", alsoKnownAs: ["王培生"], born: 1919, died: 2004, yearsSource: "taijiquan/cfi-store"}
   - {id: "wang-qichang", name: "Wang Qichang", alsoKnownAs: ["王其昌"]}
   - {id: "wang-qihe", name: "Wang Qihe", alsoKnownAs: ["王其和"]}
@@ -2232,6 +2262,7 @@ people:
   - {id: "wang-zhaolin", name: "Wang Zhaolin", alsoKnownAs: ["王兆林"]}
   - {id: "wang-zhi", name: "Wang Zhi", alsoKnownAs: ["王志"]}
   - {id: "wang-zhihe", name: "Wang Zhihe", alsoKnownAs: ["王之和"]}
+  - {id: "wang-zhixiang", name: "Wang Zhi Xiang"}
   - {id: "wang-zhonglian", name: "Wang Zhonglian"}
   - {id: "wang-zhongquan", name: "Wang Zhongquan", alsoKnownAs: ["王中泉"]}
   - {id: "wang-zhuangfei", name: "Wang Zhuangfei", alsoKnownAs: ["王壮飞"]}
@@ -2298,6 +2329,7 @@ people:
   - {id: "wu-hua-tai", name: "Wu Hua-tai"}
   - {id: "wu-huichuan", name: "Wu Huichuan", alsoKnownAs: ["武汇川"], born: 1890, died: 1979, yearsSource: "taijiquan/zhwp-yang-chengfu"}
   - {id: "wu-huiqing", name: "Wu Huiqing", alsoKnownAs: ["吴会清"]}
+  - {id: "wu-ji", name: "Wu Ji"}
   - id: wu-jianquan
     name: "Wu Jianquan"
     alsoKnownAs: ["吴鉴泉", "吳鑑泉"]
@@ -2315,6 +2347,7 @@ people:
   - {id: "wu-lianfu", name: "Wu Lianfu"}
   - {id: "wu-liangfa", name: "Wu Liangfa", died: 2013, yearsSource: "baguazhang/rsf-wu-liangfa"}
   - {id: "wu-lianzhi", name: "Wu Lianzhi", alsoKnownAs: ["吴连枝"]}
+  - {id: "wu-maogui", name: "Wu Mao Gui"}
   - {id: "wu-mengxia", name: "Wu Mengxia"}
   - id: wu-quanyou
     name: "Wu Quanyou"
@@ -2484,6 +2517,7 @@ people:
   - {id: "ye-balian", name: "Ye Balian", alsoKnownAs: ["葉峇連"]}
   - {id: "ye-dade", name: "Ye Dade", alsoKnownAs: ["葉大德"]}
   - {id: "ye-dami", name: "Ye Dami", alsoKnownAs: ["葉大密", "葉伯林"]}
+  - {id: "ye-xiaolong", name: "Ye Xiao Long", alsoKnownAs: ["Ye Xia Long"]}
   - {id: "yi-shilin", name: "Yi Shilin"}
   - {id: "yim-shang-mo", name: "Yim Sheung Mo", alsoKnownAs: ["Yim Shang Mo"]}
   - {id: "yim-wing-chun", name: "Yim Wing-chun", alsoKnownAs: ["嚴詠春"]}
@@ -2509,10 +2543,12 @@ people:
   - {id: "yu-hualong", name: "Yu Hualong", alsoKnownAs: ["于化龍"], born: 1919, died: 2011, yearsSource: "xingyi-xinyi/xyq-lu-songgao", facts: [{text: "Died in 2011, as Jarek Szymanski posted in 2014 (the source of the death year; the birth year is from xyq-lu-songgao).", sources: [xingyi-xinyi/rsf-li-zunsi]}]}
   - {id: "yu-jun", name: "Yu Jun", alsoKnownAs: ["俞军"]}
   - {id: "yu-lixiao", name: "Yu Lixiao", alsoKnownAs: ["于立孝"]}
+  - {id: "yu-peikuan", name: "Yu Pei Kuan"}
   - {id: "yu-pengshi", name: "Yu Pengshi", alsoKnownAs: ["尤彭熙", "Pengsi Yu", "You Pengxi"]}
   - {id: "yu-ping", name: "Yu Ping", alsoKnownAs: ["俞平"]}
   - {id: "yu-qingjin", name: "Yu Qingjin", alsoKnownAs: ["于庆进"]}
   - {id: "yu-tianlu", name: "Yu Tianlu", died: 2013, yearsSource: "praying-mantis/kfm-yu-tianlu"}
+  - {id: "yu-xiaolin", name: "Yu Xiao Lin"}
   - {id: "yu-yongnian", name: "Yu Yongnian", alsoKnownAs: ["于永年"], died: 2013, yearsSource: "xingyi-xinyi/rsf-yu-yongnian"}
   - {id: "yu-zhensheng", name: "Yu Zhensheng", alsoKnownAs: ["于振声"]}
   - {id: "yuan-changqing", name: "Yuan Changqing", alsoKnownAs: ["袁长青"]}
@@ -2542,8 +2578,10 @@ people:
       - {text: "Wing Chun master, also called Yuen Lo-jia, born in Foshan.", sources: [wp-yuen-kay-shan]}
       - {text: "The youngest of five brothers, known as \"Foshan Yuen Lo-jia\" (Yuen the Fifth of Foshan).", sources: [wp-yuen-kay-shan]}
       - {text: "Son of Yuen Chong Ming, owner of a firework monopoly; he died in Foshan in 1956.", sources: [wp-yuen-kay-shan]}
+  - {id: "yun-yinsen", name: "Yun Yin Sen", alsoKnownAs: ["Yun Yen Sin"]}
   - {id: "za-lifen", name: "Za Lifen", alsoKnownAs: ["扎力芬"]}
   - {id: "zang-wai-bok", name: "Zang Wai Bok", alsoKnownAs: ["曾惠博"]}
+  - {id: "zang-xiexing", name: "Zang Xie Xing"}
   - {id: "zeev-fuchs", name: "Ze'ev Fuchs", alsoKnownAs: ["זאב פוקס"]}
   - {id: "zeng-gen", name: "Zeng Gen", alsoKnownAs: ["曾根"]}
   - {id: "zeng-kun", name: "Zeng Kun", alsoKnownAs: ["曾坤"]}
@@ -2585,14 +2623,17 @@ people:
   - {id: "zhang-kezhi", name: "Zhang Kezhi", alsoKnownAs: ["張克治"]}
   - {id: "zhang-kunlin", name: "Zhang Kunlin", alsoKnownAs: ["Zhang Kun Lin"]}
   - {id: "zhang-lijian", name: "Zhang Lijian", alsoKnownAs: ["张利剑"]}
+  - {id: "zhang-mingde", name: "Zhang Ming De"}
   - {id: "zhang-qian", name: "Zhang Qian", alsoKnownAs: ["张乾"]}
   - {id: "zhang-qinglian", name: "Zhang Qinglian"}
+  - {id: "zhang-qinglin", name: "Zhang Qing Lin", alsoKnownAs: ["Zhang Qin Len"]}
   - {id: "zhang-qingling", name: "Zhang Qingling"}
   - {id: "zhang-qiwei", name: "Zhang Qiwei", alsoKnownAs: ["张其维"], born: 1850, died: 1934, yearsSource: "chaquan-huaquan-jingwu/bdbk-zhang-qiwei"}
   - {id: "zhang-rizhang", name: "Zhang Rizhang", alsoKnownAs: ["張日章"]}
   - {id: "zhang-sanfeng", name: "Zhang Sanfeng", alsoKnownAs: ["张三丰", "張三丰"]}
   - {id: "zhang-shijie", name: "Zhang Shijie", alsoKnownAs: ["张世杰"]}
   - {id: "zhang-shouhong", name: "Zhang Shouhong", alsoKnownAs: ["Zhang Shouhung"]}
+  - {id: "zhang-shuchen", name: "Zhang Shu Chen"}
   - {id: "zhang-shude", name: "Zhang Shude"}
   - {id: "zhang-sicheng", name: "Zhang Sicheng", alsoKnownAs: ["张四成"]}
   - {id: "zhang-songlin", name: "Zhang Songlin", alsoKnownAs: ["张松林"]}
@@ -2601,6 +2642,7 @@ people:
   - {id: "zhang-wen", name: "Zhang Wen", alsoKnownAs: ["张汶"]}
   - {id: "zhang-wencheng", name: "Zhang Wencheng", alsoKnownAs: ["张文诚"]}
   - {id: "zhang-wenguang", name: "Zhang Wenguang", alsoKnownAs: ["張文廣"], born: 1915, died: 2010, yearsSource: "baguazhang/kfm-zhang-wenguang"}
+  - {id: "zhang-wenzhong", name: "Zhang Wenzhong", alsoKnownAs: ["张文仲"]}
   - {id: "zhang-xiangwu", name: "Zhang Xiangwu", alsoKnownAs: ["张骧伍", "Zhang Xian"], born: 1873, died: 1959, yearsSource: "bajiquan/bdbk-zhang-xiangwu"}
   - {id: "zhang-xiaocai", name: "Zhang Xiaocai", alsoKnownAs: ["张孝才"]}
   - {id: "zhang-xitai", name: "Zhang Xitai", alsoKnownAs: ["张锡太"]}
@@ -2648,6 +2690,7 @@ people:
   - {id: "zhao-shouyu", name: "Zhao Shouyu", alsoKnownAs: ["赵守钰"]}
   - {id: "zhao-tiean", name: "Zhao Tiean", alsoKnownAs: ["赵铁庵"]}
   - {id: "zhao-xinzhou", name: "Zhao Xinzhou", alsoKnownAs: ["赵鑫洲"]}
+  - {id: "zhao-yajun", name: "Zhao Ya Jun"}
   - {id: "zhao-yongchang", name: "Zhao Yongchang"}
   - {id: "zhao-youbin", name: "Zhao Youbin", alsoKnownAs: ["赵幼斌"]}
   - {id: "zhao-yu-xiang", name: "Zhao Yu Xiang"}
@@ -2682,9 +2725,12 @@ people:
   - {id: "zhou-luquan", name: "Zhou Luquan"}
   - {id: "zhou-minde", name: "Zhou Minde", alsoKnownAs: ["周敏德"]}
   - {id: "zhou-mingtai", name: "Zhou Mingtai"}
+  - {id: "zhou-yuanlong", name: "Zhou Yuan Long"}
   - {id: "zhou-yuxiang", name: "Zhou Yuxiang", alsoKnownAs: ["周玉祥"]}
   - {id: "zhou-zihe", name: "Zhou Zihe", alsoKnownAs: ["周子和"]}
   - {id: "zhu-chunfang", name: "Zhu Chunfang", alsoKnownAs: ["朱春芳"]}
+  - {id: "zhu-gangfa", name: "Zhu Gang Fa"}
+  - {id: "zhu-hongbao", name: "Zhu Hong Bao"}
   - {id: "zhu-lianbao", name: "Zhu Lianbao", alsoKnownAs: ["朱連寶"]}
   - {id: "zhu-tiancai", name: "Zhu Tian Cai"}
   - {id: "zhu-yuzhai", name: "Zhu Yuzhai", alsoKnownAs: ["朱愚齋"]}

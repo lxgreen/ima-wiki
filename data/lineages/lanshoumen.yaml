@@ -1,0 +1,88 @@
+# Lan Shou Men: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years. Founding stories are on /unverified/lanshou-founders/.
+
+schema: 1
+id: lanshoumen
+title: "Lan Shou Men"
+
+sources:
+  - id: "ich-lanshoumen"
+    title: "拦手门 (Lanshou Men), national intangible cultural heritage item VI-56 (2011), Hedong District, Tianjin"
+    creators: ["China Intangible Cultural Heritage Network (ihchina.cn)"]
+    published: "ihchina.cn, project page"
+    foundAt: "https://www.ihchina.cn/project_details/13867/"
+    changes: "Read on 2026-12-09. Gives founding stories, generations six and seven and a listed heir; names no teacher-student pairs below the founders. Facts only."
+  - id: "kaimen-lan-shou"
+    title: "Lan Shou, the Barring Arm"
+    creators: ["KaiMen (Plum Publications)"]
+    published: "KaiMen, plumpub.com, 2010"
+    foundAt: "https://www.plumpub.com/kaimen/2010/lan-shou-the-barring-arm/"
+    changes: "Read on 2026-12-09. A list of Lan Shou practitioners with one line each; gives no teacher ties except Ye Xiao Long as a teacher of George Xu. Facts only."
+  - id: "wacima-george-xu"
+    title: "George Xu, International President"
+    creators: ["George Xu"]
+    published: "WACIMA USA (World Association for Chinese Internal Martial Arts) website, officers page"
+    foundAt: "https://wacimausa.wordpress.com/officers/george-xu-international-president/"
+    changes: "Read on 2026-12-09. George Xu's own account of his teachers, in the first person; the same text is on the WACIMA masters list of taichi-bensheim.de. Facts only."
+  - id: "sm-lan-shou"
+    title: "The Lan Shou System: George Xu, Wu Ji, Ye Xiao Long"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/Lan_Shou_Videos.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-xu-camp-2010"
+    title: "George Xu China Camp 2010: the masters' biographies"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "sm-about"
+    title: "About Susan A. Matthews"
+    creators: ["Susan A. Matthews"]
+    published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
+    foundAt: "https://www.susanamatthews.com/About_Susan_A_Matthews.htm"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship."
+  informal: "Not used in this lineage."
+  legendary: "Not used in this lineage."
+  uncertain: "Not used in this lineage."
+  exchange: "Not used in this lineage."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "tianjin", name: "Tianjin", startsAt: ["wang-haishan"], kind: "line"}
+  - {id: "shanghai", name: "Shanghai", startsAt: ["qin-zhongbao", "chai-zhurong", "ye-xiaolong", "ho-bienquan"], kind: "line"}
+
+people:
+  - {id: "liu-changhai", generation: 6, note: "Named sixth-generation heir [ich-lanshoumen]."}
+  - {id: "chen-lianfang", generation: 6, note: "Named sixth-generation heir [ich-lanshoumen]."}
+  - {id: "liu-wanfu", generation: 7, note: "Named seventh-generation heir; taught at Tianjin Sport University and drew the Thirty-six Moves from the art as its teaching set [ich-lanshoumen]. Called a major practitioner in northern China [kaimen-lan-shou]."}
+  - {id: "zhang-wenzhong", note: "Living. A listed heir of the heritage item [ich-lanshoumen]; called a seventh-generation claimant [kaimen-lan-shou]."}
+  - {id: "wang-haishan", note: "An early Tianjin practitioner [kaimen-lan-shou]."}
+  - {id: "li-zhaoxin"}
+  - {id: "wang-chunhe"}
+  - {id: "chen-liangfang", note: "Perhaps the sixth-generation Chen Lianfang; no source says so."}
+  - {id: "qin-zhongbao", note: "Taught Wu Mai Lan Shou [wacima-george-xu]."}
+  - {id: "chai-zhurong", note: "Of the Jingwu Association; taught Yu family Lan Shou [wacima-george-xu]."}
+  - {id: "ye-xiaolong", note: "Lan Shou and Yang taiji teacher [sm-xu-camp-2010][kaimen-lan-shou]."}
+  - {id: "ho-bienquan", note: "Chief instructor of the Shanghai Wushu Association fighting team [wacima-george-xu]."}
+  - {id: "wu-ji", note: "Living status unknown. Shanghai; teaches Shi Chuan Wumei Mountain Lan Shou Shaolin [sm-lan-shou]."}
+  - {id: "george-xu", note: "Living. Called the teacher who brought Lan Shou to the West [kaimen-lan-shou]."}
+  - {id: "susan-matthews", note: "Living."}
+
+links:
+  - {teacher: "wang-haishan", student: "li-zhaoxin", kind: "student", source: "kaimen-lan-shou"}
+  - {teacher: "wang-haishan", student: "wang-chunhe", kind: "student", source: "kaimen-lan-shou"}
+  - {teacher: "wang-chunhe", student: "chen-liangfang", kind: "student", source: "kaimen-lan-shou"}
+  - {teacher: "qin-zhongbao", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Wu Mai Lan Shou. Also: sm-xu-camp-2010."}
+  - {teacher: "qin-zhongbao", student: "wu-ji", kind: "student", source: "sm-lan-shou"}
+  - {teacher: "chai-zhurong", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Yu family Lan Shou, broadsword and sword forms."}
+  - {teacher: "ye-xiaolong", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Lan Shou and Yang style. Also: kaimen-lan-shou."}
+  - {teacher: "ho-bienquan", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Lan Shou and push hands."}
+  - {teacher: "george-xu", student: "susan-matthews", kind: "student", source: "sm-about", note: "Lan Shou and Chen taiji."}
