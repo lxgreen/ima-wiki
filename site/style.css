@@ -334,6 +334,7 @@ h3 { font-family: var(--medium); font-size: 16px; margin: 18px 0 4px; }
 .page-tools { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -6px 0 18px; font-size: 14px; }
 .page-tools a { color: var(--sub); text-decoration: none; border-bottom: 1px solid var(--line); display: inline-flex; align-items: center; gap: 6px; }
 .page-tools .icon { flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.page-tools .icon .solid { fill: currentColor; stroke: none; }
 .page-tools a:hover, .page-tools a:focus-visible { color: var(--red-text); border-bottom-color: currentColor; }
 .cite-box { margin-top: 40px; }
 .cite-box[open] summary { margin-bottom: 8px; }

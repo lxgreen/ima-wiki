@@ -76,7 +76,8 @@ const LICENCE = {
 const icon = (d) => `<svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">${d}</svg>`;
 const ICON = {
   edit: icon(`<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>`),
-  cite: icon(`<path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h5V7zM10 12c0 3-1.5 4.5-4 5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h5V7zM19 12c0 3-1.5 4.5-4 5"/>`),
+  // Quotation marks drawn solid (outlined they read as "99").
+  cite: icon(`<path class="solid" d="M4 7.5A1.5 1.5 0 0 1 5.5 6h4A1.5 1.5 0 0 1 11 7.5V12c0 3.6-2 5.8-5.2 6.3l-.6-1.8c1.8-.5 2.8-1.9 2.9-4H5.5A1.5 1.5 0 0 1 4 11zM13 7.5A1.5 1.5 0 0 1 14.5 6h4A1.5 1.5 0 0 1 20 7.5V12c0 3.6-2 5.8-5.2 6.3l-.6-1.8c1.8-.5 2.8-1.9 2.9-4h-2.6A1.5 1.5 0 0 1 13 11z"/>`),
   download: icon(`<path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/>`),
 };
 
