@@ -390,6 +390,30 @@ sources:
     title: "Багуачжан (Zhongnanshan wushu school, Moscow)"
     foundAt: "http://wushu-msk.ru/wushu/paqua/"
     changes: "Read on 2026-12-09. Used: Chen Jiye's teacher Liu Baochang (Zi Xushei) of Nangong, Hebei, who learned from Li Cunyi and made Dingzi Baguazhang from Bagua and Xingyi."
+  - id: "cdm-lineage"
+    title: "Bagua Zhang (Cheng Dong Ming, Le Mans)"
+    foundAt: "https://www.chengdongming.fr/page-d-accueil/bagua-zhang/"
+    changes: "Read on 2026-12-09. Used: the school's lineage chart, from Wu Junshan (1871-1958) to Jian Xunpei (1901-1992), Zhang Kunlin, Lu Dongming (called \"my master\") and Cheng Dong Ming (Jean Pierre Cassonnet)."
+  - id: "fb-marigliano"
+    title: "Bagua Zhang (France Bagua, Saint-Brieuc)"
+    foundAt: "https://www.france-bagua.com/aikido-tai-chi-chuan-kung-fu-saint-brieuc/art-martial-formation,bagua,zhang,18.html"
+    changes: "Read on 2026-12-09. Used: Hervé Marigliano learned in Taiwan in the early 1990s from Luo Dexiu and Huang Po-Jui, and also from Su Dongchen."
+  - id: "qigong-il-luo"
+    title: "שיעור מיוחד עם לואו דה שיו (qigong.co.il)"
+    foundAt: "https://www.qigong.co.il/luo-lesson-2006/"
+    changes: "Read on 2026-12-09. Used: Luo Dexiu studied for many years with Hong Yixiang in Taipei; he comes to Israel each year invited by his student Ze'ev Fuchs."
+  - id: "xybgz-lineage"
+    title: "傳承譜序 (國際形意八卦掌研究會)"
+    foundAt: "https://www.xingyibaguazhang.org/2020/08/17/%E4%BC%A0%E6%89%BF%E8%B0%B1%E5%BA%8F/"
+    changes: "Read on 2026-12-09. Used: Ren Dingcai learned bagua from Zhang Zhankui from 1902 and took students from 1916; his inner-door disciples Su Lianman, Guo Lianzhou, Wang Liankun, then Zhu Lianbao and Lü Lianfeng; Xu Liansheng his last disciple. Ren died in 1959."
+  - id: "baidu-sui-yunjiang"
+    title: "隋云江 (Baidu Baike)"
+    foundAt: "https://baike.baidu.com/item/%E9%9A%8B%E4%BA%91%E6%B1%9F/3536870"
+    changes: "Read on 2026-12-09. Used: his teachers Li Ziming, Han Qichang and Zhao Shide; taught in Russia 1990 to 1993."
+  - id: "zhirou-ding-bagua"
+    title: "致柔內家拳社 (Taipei)"
+    foundAt: "https://taichi-taipei.com/"
+    changes: "Read on 2026-12-09. Used: Ding Qinsun learned Cheng-Gao bagua in Tianjin from 2004 under Li Xueyi, called a sixth-generation heir."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -587,6 +611,26 @@ people:
   - {id: "artem-marchenko", note: "Heads the U De wushu and qigong centre in Tolyatti [ru-ude-tolyatti]."}
   - {id: "liu-baochang", note: "Of Nangong, Hebei; made Dingzi Baguazhang from Bagua and Xingyi [ru-wushu-msk-bagua]."}
   - {id: "chen-jiye", note: "Teaches Dingzi Baguazhang [ru-wushu-msk-bagua]."}
+  # Schools in France, Israel, Taiwan and China (2026-12-09).
+  - {id: "su-dongchen"}
+  - {id: "jian-xunpei"}
+  - {id: "zhang-kunlin"}
+  - {id: "lu-dongming"}
+  - {id: "cheng-dongming", note: "Le Mans [cdm-lineage]."}
+  - {id: "herve-marigliano", note: "Saint-Brieuc [fb-marigliano]."}
+  - {id: "huang-pojui"}
+  - {id: "zeev-fuchs"}
+  - {id: "ren-dingcai", note: "Made Xingyi Bagua Zhang and its generation names; died in 1959 [xybgz-lineage]."}
+  - {id: "su-lianman"}
+  - {id: "guo-lianzhou"}
+  - {id: "wang-liankun"}
+  - {id: "zhu-lianbao"}
+  - {id: "lu-lianfeng"}
+  - {id: "xu-liansheng"}
+  - {id: "han-qichang"}
+  - {id: "zhao-shide"}
+  - {id: "li-xueyi", note: "Cheng-Gao bagua, Tianjin [zhirou-ding-bagua]."}
+  - {id: "ding-qinsun"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -791,3 +835,21 @@ links:
   - {teacher: "igor-gorbunov", student: "artem-marchenko", kind: "student", source: "ru-ude-tolyatti", note: "His first Bagua teacher."}
   - {teacher: "li-cunyi", student: "liu-baochang", kind: "student", source: "ru-wushu-msk-bagua"}
   - {teacher: "liu-baochang", student: "chen-jiye", kind: "student", source: "ru-wushu-msk-bagua"}
+  - {teacher: "wu-junshan", student: "jian-xunpei", kind: "student", source: "cdm-lineage", note: "On the school's chart."}
+  - {teacher: "jian-xunpei", student: "zhang-kunlin", kind: "student", source: "cdm-lineage", note: "On the school's chart."}
+  - {teacher: "zhang-kunlin", student: "lu-dongming", kind: "student", source: "cdm-lineage", note: "On the school's chart."}
+  - {teacher: "lu-dongming", student: "cheng-dongming", kind: "student", source: "cdm-lineage", note: "His teacher in qigong, meditation, bagua and taiji."}
+  - {teacher: "luo-dexiu", student: "herve-marigliano", kind: "student", source: "fb-marigliano", note: "Taiwan, early 1990s."}
+  - {teacher: "huang-pojui", student: "herve-marigliano", kind: "student", source: "fb-marigliano", note: "Taiwan, early 1990s."}
+  - {teacher: "su-dongchen", student: "herve-marigliano", kind: "student", source: "fb-marigliano"}
+  - {teacher: "luo-dexiu", student: "zeev-fuchs", kind: "student", source: "qigong-il-luo"}
+  - {teacher: "zhang-zhankui", student: "ren-dingcai", kind: "student", source: "xybgz-lineage", note: "From 1902, already trained in another art."}
+  - {teacher: "ren-dingcai", student: "su-lianman", kind: "disciple", source: "xybgz-lineage", note: "His senior disciple."}
+  - {teacher: "ren-dingcai", student: "guo-lianzhou", kind: "disciple", source: "xybgz-lineage"}
+  - {teacher: "ren-dingcai", student: "wang-liankun", kind: "disciple", source: "xybgz-lineage"}
+  - {teacher: "ren-dingcai", student: "zhu-lianbao", kind: "disciple", source: "xybgz-lineage"}
+  - {teacher: "ren-dingcai", student: "lu-lianfeng", kind: "disciple", source: "xybgz-lineage"}
+  - {teacher: "ren-dingcai", student: "xu-liansheng", kind: "disciple", source: "xybgz-lineage", note: "His last disciple."}
+  - {teacher: "han-qichang", student: "sui-yunjiang", kind: "student", source: "baidu-sui-yunjiang"}
+  - {teacher: "zhao-shide", student: "sui-yunjiang", kind: "student", source: "baidu-sui-yunjiang"}
+  - {teacher: "li-xueyi", student: "ding-qinsun", kind: "disciple", source: "zhirou-ding-bagua", note: "From 2004."}
