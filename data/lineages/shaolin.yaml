@@ -121,6 +121,50 @@ sources:
     title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
     foundAt: "https://www.wikidata.org/wiki/Property:P1066"
     changes: "Read on 2026-12-07 through the Wikidata Query Service (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
+  - id: "zhwp-cheng-zongyou"
+    title: "\"程宗猷\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E7%A8%8B%E5%AE%97%E7%8C%B7"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-cheng-zongyou"
+    title: "\"程冲斗\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%A8%8B%E5%86%B2%E6%96%97/7028445"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-shi-dechan"
+    title: "\"释德禅\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%87%8A%E5%BE%B7%E7%A6%85"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-shi-dechan"
+    title: "\"释德禅\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%87%8A%E5%BE%B7%E7%A6%85"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-shi-suxi"
+    title: "\"释素喜\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%87%8A%E7%B4%A0%E5%96%9C"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-shi-suxi"
+    title: "\"释素喜\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%87%8A%E7%B4%A0%E5%96%9C"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-shi-xingzheng"
+    title: "\"释行正\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%87%8A%E8%A1%8C%E6%AD%A3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-shi-xingzheng"
+    title: "\"释行正\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%87%8A%E8%A1%8C%E6%AD%A3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-gu-ruzhang"
+    title: "\"顾汝章\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%A1%BE%E6%B1%9D%E7%AB%A0"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-gu-ruzhang"
+    title: "\"顾汝章\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%A1%BE%E6%B1%9D%E7%AB%A0"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-xueting-fuyu"
+    title: "\"福裕法师\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%A6%8F%E8%A3%95%E6%B3%95%E5%B8%88/6050606"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -140,14 +184,14 @@ people:
   - {id: "bodhidharma", note: "Legendary figure. LEGEND, and scholarly CONSENSUS that it is false: founder of Shaolin boxing. The legend comes from the Yijin jing (1624), written by a Daoist under a pen name [S1][S11]; Shahar finds no evidence that Bodhidharma visited Shaolin [S6]. zh.wikipedia repeats the Damo Cave and 'nine years facing the wall' tradition without comment [S4]."}
   - {id: "li-jing", note: "General at the end of the lineage from Bodhidharma that the Yijin jing claims [S1]. Its prefaces were written in the names of 'great generals from China's distant past' [S11]."}
   - {id: "batuo", note: "First abbot, sponsored by Emperor Xiaowen [S18]."}
-  - {id: "xueting-fuyu", born: 1203, died: 1275, note: "Caodong abbot under the Yuan. Composed the 70-character generation poem [S20][S4] and founded the Xueting Caodong line [S4]. LEGEND / weakly sourced: three three-year symposia of martial artists to form one Shaolin style (en.wikipedia, citing only school sites) [S20]. The Mantis legend's Abbot 'Fu Ju 福居' is called a legendary figure based on him [S2]."}
+  - {id: "xueting-fuyu", yearsNote: "1203–1275 [bdbk-xueting-fuyu]", born: 1203, died: 1275, note: "Caodong abbot under the Yuan. Composed the 70-character generation poem [S20][S4] and founded the Xueting Caodong line [S4]. LEGEND / weakly sourced: three three-year symposia of martial artists to form one Shaolin style (en.wikipedia, citing only school sites) [S20]. The Mantis legend's Abbot 'Fu Ju 福居' is called a legendary figure based on him [S2]. Baidu Baike: 1203–1275, surname Zhang, of Wenshui near Taiyuan; ordained in 1225 under the monk Gufo, then studied Chan for ten years under Wansong Xingxiu; abbot of Shaolin from 1245, where he set the seventy-character generation poem [bdbk-xueting-fuyu]."}
   - {id: "yu-dayou", note: "c. 1560. Found the monks' staff technique disappointing and taught the monks Zongqing and Pucong; Tang Hao linked the staff set 'Five Tigers Interception' to his teaching [S1]."}
   - {id: "zongqing", note: "Shaolin monk taught the staff by Yu Dayou [S1]."}
   - {id: "pucong", note: "Shaolin monk taught the staff by Yu Dayou [S1]."}
-  - {id: "shi-xingzheng", note: "32nd generation [S4][S19][S20]. Abbot during the Cultural Revolution [S4]; abbot 1986–1987 in en.wikipedia's list [S18]; called the 29th abbot [S20]."}
-  - {id: "shi-dechan", note: "31st generation, former honorary abbot [S19]. One of about 12 monks left in the late Cultural Revolution [S4]. Named as a supporter of the monk Yongxiang 释永祥 [S15]."}
+  - {id: "shi-xingzheng", yearsNote: "1914–1987 [zhwp-shi-xingzheng][bdbk-shi-xingzheng]", note: "32nd generation [S4][S19][S20]. Abbot during the Cultural Revolution [S4]; abbot 1986–1987 in en.wikipedia's list [S18]; called the 29th abbot [S20]. Chinese Wikipedia and Baidu Baike: born Li Taibao in Dengfeng in August 1914, a monk from the age of six; abbot from late 1986, the first Shaolin abbot in some three hundred years per Baidu; died in summer 1987 (Chinese Wikipedia: August; Baidu: July) [zhwp-shi-xingzheng][bdbk-shi-xingzheng]. Baidu names his teacher Debao and his students Yongxin, Yonggan and Yongfu [bdbk-shi-xingzheng]."}
+  - {id: "shi-dechan", years: "1907–1993", yearsNote: "1907–1993 [zhwp-shi-dechan][bdbk-shi-dechan]", note: "31st generation, former honorary abbot [S19]. One of about 12 monks left in the late Cultural Revolution [S4]. Named as a supporter of the monk Yongxiang 释永祥 [S15]. Born Liu Erhe in Dengfeng; entered Shaolin in 1916 under Suguang; abbot from 1965, honorary abbot from December 1986, died January 1993 [zhwp-shi-dechan][bdbk-shi-dechan]. Baidu Baike: after the 1928 fire he, Zhenxu, the monk Jiqin and the layman Wu Shanlin trained some forty young monks, among them Degen, Suxi and Xingzhang; in 1942 he recopied the surviving boxing manuals; in 1982 he led the temple's team gathering its martial arts [bdbk-shi-dechan]."}
   - {id: "shi-chenxu", note: "Teacher of Shi Suxi [S13]."}
-  - {id: "shi-suxi", born: 1924, died: 2006, note: "30th generation. Abbot after Xingzheng (official) and Dechan (honorary); resigned in the 1990s [S13]. Born 24 Sept. 1924 (lunar) [S13]."}
+  - {id: "shi-suxi", born: 1924, died: 2006, note: "30th generation. Abbot after Xingzheng (official) and Dechan (honorary); resigned in the 1990s [S13]. Born 24 Sept. 1924 (lunar) [S13]. Chinese Wikipedia and Baidu Baike: born Geng Jinzhu (Baidu: Geng Shuanzhu) near Dengfeng, entered Shaolin in 1936 or 1937 when Zhenxu was abbot; Baidu has Zhenxu tonsure him in 1937 and pass him the Caodong line in 1955, and gives his death as 8 March 2006 [zhwp-shi-suxi][bdbk-shi-suxi]."}
   - {id: "shi-deyang", note: "Living; name and role only. 31st generation; called 'current master of the fighting monks' [S13][S14]."}
   - {id: "shi-dejian", note: "Living; name and role only. Called '18th generation master of the Yonghuatang' and heir to Shaolin Xinyiba; teaches Chan-Wu-Yi 禅武医 [S16]."}
   - {id: "shi-yongxin", note: "Living; name and role only. Abbot from 1999 [S12] until July 2025 [S12][S21]."}
@@ -160,9 +204,9 @@ people:
   - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
 
   - {id: "yan-jiwen"}
-  - {id: "gu-ruzhang"}
+  - {id: "gu-ruzhang", yearsNote: "1894–1952 [zhwp-gu-ruzhang][bdbk-gu-ruzhang]", note: "Chinese Wikipedia and Baidu Baike name his Shandong teacher Yan Yunqi 嚴蘊齊, for about eleven years (Baidu: from the age of eight) [zhwp-gu-ruzhang][bdbk-gu-ruzhang]. Baidu adds Li Jinglin (taiji, Taiyi sword), Yu Zhensheng (Chaquan) and Sun Lutang (xingyi) as later teachers, and has him and Tam Sam teach each other's students in Guangzhou [bdbk-gu-ruzhang]. Chinese Wikipedia names Ma Jianfeng 馬劍風, Yan Shangwu 嚴尚武 and Long Zixiang 龍子祥 as students who taught in Hong Kong, and Huang Zemin in the United States among the next generation [zhwp-gu-ruzhang]."}
   - {id: "liu-yunfeng"}
-  - {id: "cheng-zongyou"}
+  - {id: "cheng-zongyou", yearsNote: "born 1561 [zhwp-cheng-zongyou][bdbk-cheng-zongyou]", note: "Chinese Wikipedia and Baidu Baike: born 1561 in Xiuning, Anhui; studied the staff at Shaolin for over ten years, published the Shaolin staff book in 1616 and the collected Gengyu Shengji in 1621. Chinese Wikipedia names his Shaolin teachers Hongzhuan, Zongxiang, Zongdai and Guang'an; Baidu Baike names Hongji and Hongzhuan, with advice from Zongshu and Zongdai, and Guang'an, whose full art he received. Spear from Li Kefu (Baidu also Liu Guangdu) [zhwp-cheng-zongyou][bdbk-cheng-zongyou]."}
   - {id: "yuan-tong"}
   - {id: "sun-yu-fung"}
   - {id: "ma-kin-fung"}
@@ -171,20 +215,26 @@ people:
   - {id: "yim-shang-mo"}
   - {id: "shi-xingxiao"}
   - {id: "lung-chi-cheung"}
+  - {id: "hong-zhuan"}
+  - {id: "guang-an"}
+  - {id: "hong-ji"}
+  - {id: "li-kefu"}
+  - {id: "su-guang"}
+  - {id: "de-bao"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
   - {teacher: "yu-dayou", student: "zongqing", kind: "student", source: "s1"}
   - {teacher: "yu-dayou", student: "pucong", kind: "student", source: "s1"}
-  - {teacher: "shi-chenxu", student: "shi-suxi", kind: "student", source: "s13"}
+  - {teacher: "shi-chenxu", student: "shi-suxi", kind: "student", source: "s13", note: "Chinese Wikipedia and Baidu Baike write his teacher 贞绪 (Zhenxu) [zhwp-shi-suxi][bdbk-shi-suxi]."}
   - {teacher: "shi-suxi", student: "shi-deyang", kind: "disciple", source: "s13", note: "Also: S14. 'Close disciple' [S13][S14]."}
   - {teacher: "shi-suxi", student: "shi-dejian", kind: "student", source: "s16", note: "S16 names Suxi as his mentor."}
   - {teacher: "li-sao", student: "li-family", kind: "student", source: "bj", note: "Family."}
   - {teacher: "li-family", student: "brian-r-hall", kind: "student", source: "bj"}
   - {teacher: "brian-r-hall", student: "jonathan-bluestein", kind: "student", source: "bj"}
   - {teacher: "lian-dak-fung", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Northern Shaolin boxing, from age 11."}
-  - {teacher: "yan-jiwen", student: "gu-ruzhang", kind: "student", source: "kft-gu-ruzhang", note: "Gu's own account: his father sent him to Yan Jiwen in Shandong; he stayed at least eleven years [kft-gu-ruzhang]."}
-  - {teacher: "liu-yunfeng", student: "cheng-zongyou", kind: "other-art", source: "kft-cheng-zongyou", note: "Dandao (sabre), per Peter Lorge as cited [kft-cheng-zongyou]."}
+  - {teacher: "yan-jiwen", student: "gu-ruzhang", kind: "student", source: "kft-gu-ruzhang", note: "Gu's own account: his father sent him to Yan Jiwen in Shandong; he stayed at least eleven years [kft-gu-ruzhang]. Chinese Wikipedia and Baidu Baike call the teacher Yan Yunqi [zhwp-gu-ruzhang][bdbk-gu-ruzhang]."}
+  - {teacher: "liu-yunfeng", student: "cheng-zongyou", kind: "other-art", source: "kft-cheng-zongyou", note: "Dandao (sabre), per Peter Lorge as cited [kft-cheng-zongyou]. Also: zhwp-cheng-zongyou, bdbk-cheng-zongyou (a Zhejiang master of the Japanese sabre)."}
   - {teacher: "yuan-tong", student: "sun-yu-fung", kind: "student", source: "kfm-lohan", note: "Lohan."}
   - {teacher: "sun-yu-fung", student: "ma-kin-fung", kind: "student", source: "kfm-lohan", note: "At the Canton Ching Wu Association."}
   - {teacher: "ma-kin-fung", student: "wong-jack-man", kind: "student", source: "kfm-lohan"}
@@ -192,4 +242,10 @@ links:
   - {teacher: "gu-ruzhang", student: "yim-shang-mo", kind: "student", source: "kfm-yim-sheung-mo", note: "Called his top student."}
   - {teacher: "shi-dejian", student: "shi-xingxiao", kind: "disciple", source: "rsf-shi-xingxiao"}
   - {teacher: "gu-ruzhang", student: "lung-chi-cheung", kind: "student", source: "rsf-li-yingang"}
-  - {teacher: "shi-xingzheng", student: "shi-yongxin", kind: "student", source: "wikidata", note: "Wikidata: Q354544 \"student of\" Q16907620; Q16907620 \"student\" Q354544."}
+  - {teacher: "shi-xingzheng", student: "shi-yongxin", kind: "student", source: "wikidata", note: "Wikidata: Q354544 \"student of\" Q16907620; Q16907620 \"student\" Q354544. Also: bdbk-shi-xingzheng."}
+  - {teacher: "hong-zhuan", student: "cheng-zongyou", kind: "student", source: "zhwp-cheng-zongyou", note: "Staff. Also: bdbk-cheng-zongyou."}
+  - {teacher: "guang-an", student: "cheng-zongyou", kind: "student", source: "zhwp-cheng-zongyou", note: "Also: bdbk-cheng-zongyou."}
+  - {teacher: "hong-ji", student: "cheng-zongyou", kind: "student", source: "bdbk-cheng-zongyou", note: "Staff."}
+  - {teacher: "li-kefu", student: "cheng-zongyou", kind: "other-art", source: "zhwp-cheng-zongyou", note: "Spear. Also: bdbk-cheng-zongyou."}
+  - {teacher: "su-guang", student: "shi-dechan", kind: "disciple", source: "zhwp-shi-dechan", note: "Also: bdbk-shi-dechan."}
+  - {teacher: "de-bao", student: "shi-xingzheng", kind: "disciple", source: "bdbk-shi-xingzheng"}

@@ -925,7 +925,7 @@ people:
   - {id: "cheng-youlong", name: "Cheng Youlong", alsoKnownAs: ["程有龙", "Cheng Haiting"]}
   - {id: "cheng-yousheng", name: "Cheng Yousheng", alsoKnownAs: ["程有生"]}
   - {id: "cheng-youxin", name: "Cheng Youxin", alsoKnownAs: ["程有信", "Cheng Shouting", "程寿亭"], born: 1895, died: 1970, yearsSource: "baguazhang/bdbk-cheng-youxin"}
-  - {id: "cheng-zongyou", name: "Cheng Zongyou", alsoKnownAs: ["程宗猷"], born: 1561, died: 1636, yearsSource: "wd-Q3667123"}
+  - {id: "cheng-zongyou", name: "Cheng Zongyou", alsoKnownAs: ["程宗猷", "程沖斗", "Cheng Chongdou"], born: 1561, died: 1636, yearsSource: "wd-Q3667123"}
   - {id: "cheung-bing-fat", name: "Cheung Bing Fat", alsoKnownAs: ["張炳發"]}
   - {id: "cheung-bing-keung", name: "Cheung Bing Keung", alsoKnownAs: ["張炳祥"]}
   - {id: "cheung-bing-sum", name: "Cheung Bing Sum", alsoKnownAs: ["張炳森"]}
@@ -1008,6 +1008,7 @@ people:
   - {id: "dave-meikle", name: "Dave Meikle"}
   - {id: "david-chin", name: "David Chin", born: 1943, died: 2020, yearsSource: "xingyi-xinyi/kfm-david-chin"}
   - {id: "david-lenkovitzki", name: "David Lenkovitzki"}
+  - {id: "de-bao", name: "Debao", alsoKnownAs: ["德寶"]}
   - {id: "dea-bak-do", name: "Dea Bak Do"}
   - {id: "deng-fuxin", name: "Deng Fuxin"}
   - {id: "deng-fuxing", name: "Deng Fuxing"}
@@ -1166,6 +1167,7 @@ people:
   - {id: "gu-ruzhang", name: "Gu Ruzhang", alsoKnownAs: ["Ku Yu Cheung", "顾汝章", "顧汝章"], born: 1894, died: 1952, yearsSource: "shaolin/kft-gu-ruzhang"}
   - {id: "guan-jie", name: "Guan Jie", alsoKnownAs: ["关杰"]}
   - {id: "guan-xuezhi", name: "Guan Xuezhi", alsoKnownAs: ["关学智"]}
+  - {id: "guang-an", name: "Guang'an", alsoKnownAs: ["廣按"]}
   - {id: "guo-changsheng", name: "Guo Changsheng", born: 1896, died: 1967, yearsSource: "bajiquan/bj"}
   - {id: "guo-chengyao", name: "Guo Chengyao", alsoKnownAs: ["郭成尧"]}
   - {id: "guo-dafa", name: "Guo Dafa"}
@@ -1275,12 +1277,14 @@ people:
       - {text: "Wikidata gives 1853–1916.", sources: [wd-Q699236]}
   - {id: "ho-kam-ming", name: "Ho Kam-ming", alsoKnownAs: ["何金銘"], born: 1925, died: 2020, yearsSource: "wd-Q90121082"}
   - {id: "ho-lai", name: "Ho Lai", alsoKnownAs: ["何禮"]}
+  - {id: "hong-ji", name: "Hongji", alsoKnownAs: ["洪紀"]}
   - {id: "hong-junsheng", name: "Hong Junsheng", alsoKnownAs: ["洪均生"], born: 1907, died: 1996, yearsSource: "wd-Q15815870"}
   - {id: "hong-lianshun", name: "Hong Lianshun", alsoKnownAs: ["洪連順", "洪连顺"]}
   - {id: "hong-ming", name: "Hong Ming", alsoKnownAs: ["洪明"]}
   - {id: "hong-yimian", name: "Hong Yimian", alsoKnownAs: ["Hong Yimin"]}
   - {id: "hong-yiwen", name: "Hong Yiwen"}
   - {id: "hong-yixiang", name: "Hong Yixiang"}
+  - {id: "hong-zhuan", name: "Hongzhuan", alsoKnownAs: ["洪轉"]}
   - {id: "hou-changqing", name: "Hou Changqing"}
   - {id: "hou-chunxiu", name: "Hou Chunxiu", alsoKnownAs: ["侯春秀", "候春秀"]}
   - {id: "hou-erliang", name: "Hou Erliang", alsoKnownAs: ["侯尔良", "侯爾良"]}
@@ -1578,6 +1582,7 @@ people:
   - {id: "li-jingzhai", name: "Li Jingzhai"}
   - {id: "li-jinsheng", name: "Li Jinsheng"}
   - {id: "li-jiushi", name: "Li Jiushi", alsoKnownAs: ["李九史"]}
+  - {id: "li-kefu", name: "Li Kefu", alsoKnownAs: ["李克復"]}
   - {id: "li-kuiyin", name: "Li Kuiyin"}
   - {id: "li-kuiyuan", name: "Li Kuiyuan", alsoKnownAs: ["李魁元", "李奎垣"]}
   - {id: "li-lanxiu", name: "Li Lanxiu", alsoKnownAs: ["李兰秀"]}
@@ -2012,7 +2017,7 @@ people:
   - {id: "shen-yangde", name: "Shen Yangde", alsoKnownAs: ["沈扬徳", "Sim Yang Tek"]}
   - {id: "shi-chenxu", name: "Shi Chenxu"}
   - {id: "shi-danqiu", name: "Shi Danqiu", alsoKnownAs: ["Shi Dan-Qiu"]}
-  - {id: "shi-dechan", name: "Shi Dechan", alsoKnownAs: ["释德禅"]}
+  - {id: "shi-dechan", name: "Shi Dechan", alsoKnownAs: ["释德禅", "Liu Erhe", "劉二和"]}
   - {id: "shi-dejian", name: "Shi Dejian", alsoKnownAs: ["Master Dejian"]}
   - {id: "shi-deyang", name: "Shi Deyang", alsoKnownAs: ["释德扬"]}
   - {id: "shi-hongsheng", name: "Shi Hongsheng", alsoKnownAs: ["石鸿胜"]}
@@ -2021,10 +2026,10 @@ people:
   - {id: "shi-qingsheng", name: "Shi Qingsheng", alsoKnownAs: ["石庆生"]}
   - {id: "shi-ronghua", name: "Shi Ronghua", alsoKnownAs: ["Shi Rong Hua"]}
   - {id: "shi-shaonan", name: "Shi Shaonan"}
-  - {id: "shi-suxi", name: "Shi Suxi", alsoKnownAs: ["释素喜", "Geng Jinzhu 耿金柱"], born: 1926, died: 2006, yearsSource: "shaolin/kfm-shi-suxi", facts: [{text: "Wikidata gives 1924–2006.", sources: [wd-Q7495919]}]}
+  - {id: "shi-suxi", name: "Shi Suxi", alsoKnownAs: ["释素喜", "Geng Jinzhu 耿金柱", "Geng Shuanzhu (Baidu Baike)"], born: 1926, died: 2006, yearsSource: "shaolin/kfm-shi-suxi", facts: [{text: "Wikidata gives 1924–2006.", sources: [wd-Q7495919]}]}
   - {id: "shi-xiaowu", name: "Shi Xiaowu"}
   - {id: "shi-xingxiao", name: "Shi Xingxiao", died: 2009, yearsSource: "shaolin/rsf-shi-xingxiao"}
-  - {id: "shi-xingzheng", name: "Shi Xingzheng", alsoKnownAs: ["释行正", "释正行 (as English Wikipedia's Shaolin Monastery article writes it)"], born: 1914, died: 1987, yearsSource: "wd-Q16907620"}
+  - {id: "shi-xingzheng", name: "Shi Xingzheng", alsoKnownAs: ["释行正", "释正行 (as English Wikipedia's Shaolin Monastery article writes it)", "Li Taibao", "李太寶"], born: 1914, died: 1987, yearsSource: "wd-Q16907620"}
   - {id: "shi-xiongba", name: "Shi Xiongba", alsoKnownAs: ["史雄霸"]}
   - {id: "shi-yinle", name: "Shi Yinle", alsoKnownAs: ["释印乐"]}
   - {id: "shi-yongxin", name: "Shi Yongxin", alsoKnownAs: ["释永信", "釋永信"]}
@@ -2057,6 +2062,7 @@ people:
   - {id: "strider-clark", name: "Strider Clark"}
   - {id: "su-can", name: "Su Can", alsoKnownAs: ["蘇燦", "So Chan", "Beggar So", "蘇乞兒"]}
   - {id: "su-dongchen", name: "Su Dongchen"}
+  - {id: "su-guang", name: "Suguang", alsoKnownAs: ["素光"]}
   - {id: "su-lianman", name: "Su Lianman", alsoKnownAs: ["蘇連滿"]}
   - {id: "su-mengchun", name: "Su Mengchun"}
   - {id: "su-shen", name: "Su Shen"}
