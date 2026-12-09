@@ -108,6 +108,50 @@ sources:
     title: "\"刘云樵\", Chinese Wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/%E5%88%98%E4%BA%91%E6%A8%B5"
     changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-bajiquan"
+    title: "\"八极拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%85%AB%E6%9E%81%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-wu-zhong"
+    title: "\"吳鐘\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%90%B3%E9%90%98"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-huo-diange"
+    title: "\"霍殿阁\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%9C%8D%E6%AE%BF%E9%98%81"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-zhang-jingxing"
+    title: "\"张景星\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BC%A0%E6%99%AF%E6%98%9F/6617200"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-han-huachen"
+    title: "\"韩化臣\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%9F%A9%E5%8C%96%E8%87%A3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-huo-diange"
+    title: "\"霍殿阁\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%9C%8D%E6%AE%BF%E9%98%81"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-zhang-xiangwu"
+    title: "\"张骧伍\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BC%A0%E9%AA%A7%E4%BC%8D"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-ma-yingtu"
+    title: "\"马英图\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%A9%AC%E8%8B%B1%E5%9B%BE"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-wu-xiufeng"
+    title: "\"吴秀峰\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%90%B4%E7%A7%80%E5%B3%B0/63196"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-guo-changsheng"
+    title: "\"郭长生\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%83%AD%E9%95%BF%E7%94%9F/6446788"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-gong-baotian"
+    title: "\"宫宝田\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%AE%AB%E5%AE%9D%E7%94%B0"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -128,14 +172,14 @@ lines:
 people:
   - {id: "lai", note: "Legendary figure. Daoist of the baji origin story in the Cang County annals (1933), the Wu family manual and the Pobei manuscript; the Wu family itself regards it as legend [S22]."}
   - {id: "pi", note: "Legendary figure. Lai's disciple in the same story [S22]. The source does not say whom Lai or Pi taught."}
-  - {id: "wu-zhong", born: 1712, died: 1802, note: "Hui, of Mengcun, Cangzhou, Hebei; earliest practitioner clearly identified in written history; instructor at Prince Xun's court; taught c. 30 years in Mengcun [S22]; early-Qing \"大槍王\", taught in Luotuan and Mengcun [S23]. Who named the art is DISPUTED: Wu Ying 吴溁 in 1790 [S22] vs Li Dazhong 李大忠 (1810–1874) of Luotuan [S23]."}
+  - {id: "wu-zhong", born: 1712, died: 1802, note: "Hui, of Mengcun, Cangzhou, Hebei; earliest practitioner clearly identified in written history; instructor at Prince Xun's court; taught c. 30 years in Mengcun [S22]; early-Qing \"大槍王\", taught in Luotuan and Mengcun [S23]. Who named the art is DISPUTED: Wu Ying 吴溁 in 1790 [S22] vs Li Dazhong 李大忠 (1810–1874) of Luotuan [S23]. Chinese Wikipedia gives two accounts of his training: from the wanderers Lai (from 1727) and Pi, who taught him the spear; or, in the manual of Li Shuwen and his students, from Zhang Sicheng of Mengcun, then three years at Shaolin and three of spear under Lai Kuiyuan in Shaanxi [zhwp-wu-zhong]."}
   - {id: "wu-rong", note: "Wu Zhong's daughter [S23]."}
   - {id: "huang-sihai", note: "Popularised baji in the late Qing [S23]."}
-  - {id: "zhang-jingxing"}
-  - {id: "li-shuwen", died: 1934, note: "Years: born 1864 [S29] or 1860 [S22]; died 24 Jan 1934, place disputed (Weixian, Shandong or Xiaozhan, Tianjin) [S29] Popularised baji in the late Qing [S23]; the \"bodyguard style\" reputation comes from his students [S22]."}
-  - {id: "huo-diange", note: "Puyi's bodyguard [S22]. Dates not found."}
+  - {id: "zhang-jingxing", years: "1843–1924", yearsNote: "1843–1924 [bdbk-zhang-jingxing]", note: "Courtesy name Gongchen; ran the Zhang family training hall in Luotuan, with his senior Huang Sihai training its students [bdbk-zhang-jingxing][zhwp-li-shuwen]."}
+  - {id: "li-shuwen", died: 1934, note: "Years: born 1864 [S29] or 1860 [S22]; died 24 Jan 1934, place disputed (Weixian, Shandong or Xiaozhan, Tianjin) [S29] Popularised baji in the late Qing [S23]; the \"bodyguard style\" reputation comes from his students [S22]. Chinese Wikipedia gives 1862–1934 [zhwp-li-shuwen]."}
+  - {id: "huo-diange", years: "1886–1942", yearsNote: "1886–1942 [zhwp-huo-diange][bdbk-huo-diange]", note: "Puyi's bodyguard [S22]. Li Shuwen's first student; Puyi's teacher and guard from 1927, and in Changchun from 1932, where his line is called Huo-style Baji [zhwp-huo-diange][bdbk-huo-diange]."}
   - {id: "li-chenwu", note: "Mao's bodyguard [S22]."}
-  - {id: "zhang-xiangwu", note: "Also taught Liu Yunqiao Yang taiji [S31]."}
+  - {id: "zhang-xiangwu", years: "1873–1959", yearsNote: "1873–1959 [bdbk-zhang-xiangwu]", note: "Also taught Liu Yunqiao Yang taiji [S31]. Deputy head of the Central Guoshu Institute from 1928 [bdbk-zhang-xiangwu]."}
   - {id: "li-etang"}
   - {id: "liu-yunqiao", born: 1909, died: 1992, note: "Born Jibeitou village, Cangzhou; KMT agent, instructor to Chiang's guards [S22]; went to Taiwan 1949, taught in the Presidential guard from 1968, founded the Wutan centre [S31]; taught both Baji and Pigua [S27]. Many [S31] claims are tagged \"citation needed\"."}
   - {id: "zhang-yaoting", note: "Mizong teacher of Liu Yunqiao [S31]."}
@@ -145,7 +189,7 @@ people:
   - {id: "guo-dafa", note: "Head of the mid-Qing Nanpi branch [S27]; spelling as en.wikipedia, other spellings unverified."}
   - {id: "zhuo-baomei", note: "Head of the mid-Qing Yanshan branch (Qinglong and slow forms) [S27]; spelling as en.wikipedia, other spellings unverified."}
   - {id: "ma-yingtu", born: 1898, died: 1956, note: "With Guo Changsheng combined the Yanshan and Nanpi lines plus elements of the 24 Tongbei forms at the Central Guoshu Institute, 1928 [S27]; with Ma Fengtu introduced baji there [S22] (zh.wikipedia [S23] does not mention this, ⚠)."}
-  - {id: "guo-changsheng", born: 1896, died: 1967, note: "Combined the Pigua lineages with Ma Yingtu, 1928 [S27]. Years and his teacher Liu Yushun from [BJ]."}
+  - {id: "guo-changsheng", born: 1896, died: 1967, note: "Combined the Pigua lineages with Ma Yingtu, 1928 [S27]. Years and his teacher Liu Yushun from [BJ]. Learned Tongbei and the miao dao from Liu Yuchun in Cao Kun's martial arts battalion; taught the miao dao at the Central Guoshu Institute from 1928 [bdbk-guo-changsheng]."}
   - {id: "li-dengshan", note: "With Xie Yutang heads Blue Jade's Pigua chain [BJ]."}
   - {id: "xie-yutang"}
   - {id: "liu-yushun"}
@@ -155,7 +199,7 @@ people:
   - {id: "zhou-jingxuan", born: 1964, died: 2014, note: "Also in the Xingyi chart [BJ]. cdk-master-zhou gives his death as January 2015, aged 50. Learned Pigua from two teachers and Baji and Jingang Bashi from two gongfu brothers [cdk-master-zhou]."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade Martial Arts International; name and role only [BJ]."}
   - {id: "shi-yushan", note: "A contemporary of Li Ruidong (1851-1917), the only one who kept Shaolin Jingang Bashi alive; learned it from a monk whose name is lost [cdk-lost-art]. iaw-jingang: taught by a monk who had left the temple; known in Tianjin as the Iron Monk for taking blows unharmed; put in charge of a Tianjin martial arts academy, number 11; named Tian Jinzhong his successor."}
-  - {id: "wu-xiufeng", note: "Said by many to be the greatest teacher of Bajiquan [cdk-lost-art]."}
+  - {id: "wu-xiufeng", years: "1908–1976", yearsNote: "1908–1976 [bdbk-wu-xiufeng]", note: "Said by many to be the greatest teacher of Bajiquan [cdk-lost-art]. Hui, of Mengcun; son of Wu Huiqing, fifth head of Kaimen Baji; settled in Tianjin from 1932 [bdbk-wu-xiufeng]."}
   - {id: "tian-jinzhong", died: 1990, note: "Died in 1990, aged 74 [cdk-lost-art]. Taught Shaolin Jingang Bashi as a child by Shi Yushan [cdk-lost-art]."}
   - {id: "zhao-fujiang", died: 2007, note: "Died 2007 [cdk-lost-art]. Called Tian Jinzhong's younger gongfu brother in their Baji line [cdk-master-zhou]."}
   - {id: "shen-jiarui"}
@@ -175,21 +219,29 @@ people:
   - {id: "liu-huchen"}
   - {id: "liu-xudong"}
   - {id: "xu-ji"}
+  - {id: "zhang-keming"}
+  - {id: "zhang-sicheng"}
+  - {id: "han-huachen", years: "1886–1937", yearsNote: "1886–1937 [bdbk-han-huachen]", note: "Courtesy name Huiqing; first Baji teacher at the Whampoa Military Academy [bdbk-han-huachen]."}
+  - {id: "wang-zhongquan"}
+  - {id: "zhang-yuheng"}
+  - {id: "ma-fengtu"}
+  - {id: "wu-huiqing"}
+  - {id: "wu-lianzhi"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
-  - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]."}
-  - {teacher: "huang-sihai", student: "li-shuwen", kind: "student", source: "s29"}
-  - {teacher: "zhang-jingxing", student: "li-shuwen", kind: "student", source: "s29"}
-  - {teacher: "li-shuwen", student: "huo-diange", kind: "student", source: "s22"}
+  - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
+  - {teacher: "huang-sihai", student: "li-shuwen", kind: "student", source: "s29", note: "Also: zhwp-li-shuwen, bdbk-zhang-jingxing."}
+  - {teacher: "zhang-jingxing", student: "li-shuwen", kind: "student", source: "s29", note: "Also: zhwp-li-shuwen, bdbk-zhang-jingxing."}
+  - {teacher: "li-shuwen", student: "huo-diange", kind: "student", source: "s22", note: "Also: zhwp-huo-diange, bdbk-huo-diange."}
   - {teacher: "li-shuwen", student: "li-chenwu", kind: "student", source: "s22"}
-  - {teacher: "li-shuwen", student: "liu-yunqiao", kind: "disciple", source: "s22", note: "Also: S29, S31. Closed-door student from 1916 [S31]; called his last student [S29]."}
-  - {teacher: "li-shuwen", student: "zhang-xiangwu", kind: "student", source: "s29"}
-  - {teacher: "li-shuwen", student: "li-etang", kind: "student", source: "s29"}
-  - {teacher: "zhang-yaoting", student: "liu-yunqiao", kind: "student", source: "s31", note: "Mizong, 1914 [S31]."}
-  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Bagua, 1933 [S31]."}
+  - {teacher: "li-shuwen", student: "liu-yunqiao", kind: "disciple", source: "s22", note: "Also: S29, S31. Closed-door student from 1916 [S31]; called his last student [S29]. Also: zhwp-liu-yunqiao (his last disciple, from 1916)."}
+  - {teacher: "li-shuwen", student: "zhang-xiangwu", kind: "student", source: "s29", note: "Also: zhwp-li-shuwen, bdbk-zhang-xiangwu (indoor disciple)."}
+  - {teacher: "li-shuwen", student: "li-etang", kind: "student", source: "s29", note: "Also: zhwp-li-shuwen."}
+  - {teacher: "zhang-yaoting", student: "liu-yunqiao", kind: "student", source: "s31", note: "Mizong, 1914 [S31]. Also: zhwp-liu-yunqiao (a household servant who taught him Mizong from 1914)."}
+  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Bagua, 1933 [S31]. Also: bdbk-gong-baotian."}
   - {teacher: "ding-zicheng", student: "liu-yunqiao", kind: "student", source: "s31", note: "Liuhe tanglang [S31]."}
   - {teacher: "wang-yunzhang", student: "liu-yunqiao", kind: "student", source: "s31", note: "Bafan [S31]."}
-  - {teacher: "zhang-xiangwu", student: "liu-yunqiao", kind: "student", source: "s31", note: "Yang taiji [S31]."}
+  - {teacher: "zhang-xiangwu", student: "liu-yunqiao", kind: "student", source: "s31", note: "Yang taiji [S31]. Also: zhwp-liu-yunqiao."}
   - {teacher: "li-dengshan", student: "liu-yushun", kind: "student", source: "bj"}
   - {teacher: "xie-yutang", student: "liu-yushun", kind: "student", source: "bj"}
   - {teacher: "liu-yushun", student: "guo-changsheng", kind: "student", source: "bj"}
@@ -214,7 +266,7 @@ links:
   - {teacher: "li-dengshan", student: "liu-yuchun", kind: "student", source: "cdk-versatile-whip", note: "Studied under him early."}
   - {teacher: "xie-yutang", student: "ren-xiangrong", kind: "informal", source: "cdk-versatile-whip", note: "Met in 1891 and exchanged skills (miao dao, Taizu)."}
   - {teacher: "xie-yutang", student: "liu-yuchun", kind: "informal", source: "cdk-versatile-whip", note: "Met in 1891 and exchanged skills (miao dao, Taizu)."}
-  - {teacher: "liu-yuchun", student: "guo-changsheng", kind: "student", source: "cdk-versatile-whip", note: "Taught him all he knew."}
+  - {teacher: "liu-yuchun", student: "guo-changsheng", kind: "student", source: "cdk-versatile-whip", note: "Taught him all he knew. Also: bdbk-guo-changsheng."}
   - {teacher: "liu-yuchun", student: "liu-shikui", kind: "disciple", source: "cdk-versatile-whip"}
   - {teacher: "liu-shikui", student: "guo-changsheng", kind: "informal", source: "cdk-versatile-whip", note: "The post says he taught the Guo family Pigua."}
   - {teacher: "xue-qifu", student: "zhou-jingxuan", kind: "student", source: "iaw-about", note: "Piguazhang. bj names Peng Zhiqi and Wang Lianhe as his Pigua teachers instead."}
@@ -227,3 +279,18 @@ links:
   - {teacher: "li-shuwen", student: "liu-huchen", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
   - {teacher: "li-shuwen", student: "liu-xudong", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
   - {teacher: "liu-yunqiao", student: "xu-ji", kind: "student", source: "zhwp-liu-yunqiao", note: "Also: masters-chart."}
+  - {teacher: "lai", student: "wu-zhong", kind: "legendary", source: "zhwp-wu-zhong", note: "One of two accounts [zhwp-wu-zhong]."}
+  - {teacher: "pi", student: "wu-zhong", kind: "legendary", source: "zhwp-wu-zhong", note: "The spear; one of two accounts [zhwp-wu-zhong]."}
+  - {teacher: "zhang-sicheng", student: "wu-zhong", kind: "uncertain", source: "zhwp-wu-zhong", note: "Disputed. The other account, from the manual of Li Shuwen and his students; it has him taught with his wife [zhwp-wu-zhong]."}
+  - {teacher: "zhang-keming", student: "zhang-jingxing", kind: "student", source: "bdbk-zhang-jingxing", note: "Family. His father."}
+  - {teacher: "huang-sihai", student: "zhang-jingxing", kind: "informal", source: "bdbk-zhang-jingxing", note: "His senior in the school, who encouraged his Baji and spear [bdbk-zhang-jingxing]."}
+  - {teacher: "zhang-jingxing", student: "han-huachen", kind: "disciple", source: "bdbk-han-huachen", note: "Also: bdbk-zhang-jingxing."}
+  - {teacher: "huang-sihai", student: "han-huachen", kind: "informal", source: "bdbk-han-huachen", note: "Guidance from his teacher's senior [bdbk-han-huachen]."}
+  - {teacher: "zhang-jingxing", student: "ma-yingtu", kind: "student", source: "bdbk-ma-yingtu", note: "Also: bdbk-zhang-jingxing."}
+  - {teacher: "han-huachen", student: "ma-yingtu", kind: "informal", source: "bdbk-ma-yingtu", note: "Coached him as a senior student [bdbk-ma-yingtu]."}
+  - {teacher: "ma-fengtu", student: "ma-yingtu", kind: "student", source: "bdbk-ma-yingtu", note: "Family. His elder brother, who first taught him Pigua and Baji [bdbk-ma-yingtu]."}
+  - {teacher: "zhang-jingxing", student: "ma-fengtu", kind: "student", source: "bdbk-zhang-jingxing", note: "Also: bdbk-ma-yingtu."}
+  - {teacher: "zhang-jingxing", student: "wang-zhongquan", kind: "student", source: "bdbk-zhang-jingxing"}
+  - {teacher: "zhang-jingxing", student: "zhang-yuheng", kind: "student", source: "bdbk-zhang-jingxing"}
+  - {teacher: "wu-huiqing", student: "wu-xiufeng", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His father, from the age of twelve [bdbk-wu-xiufeng]."}
+  - {teacher: "wu-xiufeng", student: "wu-lianzhi", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His second son, to whom he passed the headship [bdbk-wu-xiufeng]."}
