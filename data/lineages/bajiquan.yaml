@@ -95,6 +95,19 @@ sources:
     published: "Blue Jade Martial Arts International (bluejadesociety.com), Jonathan Bluestein's school site, PDF"
     foundAt: "https://www.bluejadesociety.com/_files/ugd/0cde99_46c095d8bfaa4d7aa2664f7111e1ef20.pdf"
     changes: "Read in full on 2026-12-06 (PDF linked from the Blue Jade lineage pages, fetched in a browser, text extracted locally). Facts only; the text stays on the site. Used: Zhao Fujiang of Tianjin died on 26 July 2007; baji from Wu Xiufeng, gongfu brother of Tian Jinzhong; main arts baji, xingyi and Dachengquan (Yiquan)."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "zhwp-li-shuwen"
+    title: "\"李书文\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E6%9D%8E%E4%B9%A6%E6%96%87"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-liu-yunqiao"
+    title: "\"刘云樵\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%88%98%E4%BA%91%E6%A8%B5"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -154,6 +167,14 @@ people:
   - {id: "liu-shikui", note: "刘士奎 [cdk-versatile-whip]."}
   - {id: "xue-qifu", note: "Name romanised from the Hebrew of iaw-about (שואה צ'י פו); not checked against Chinese."}
 
+  - {id: "jin-diansheng"}
+  - {id: "li-jinglin"}
+  - {id: "xu-lanzhou"}
+  - {id: "ren-guodong"}
+  - {id: "na-yukun"}
+  - {id: "liu-huchen"}
+  - {id: "liu-xudong"}
+  - {id: "xu-ji"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]."}
@@ -198,3 +219,11 @@ links:
   - {teacher: "liu-shikui", student: "guo-changsheng", kind: "informal", source: "cdk-versatile-whip", note: "The post says he taught the Guo family Pigua."}
   - {teacher: "xue-qifu", student: "zhou-jingxuan", kind: "student", source: "iaw-about", note: "Piguazhang. bj names Peng Zhiqi and Wang Lianhe as his Pigua teachers instead."}
   - {teacher: "nitzan-oren", student: "jonathan-bluestein", kind: "student", source: "iaw-about", note: "Piguazhang."}
+  - {teacher: "jin-diansheng", student: "li-shuwen", kind: "student", source: "zhwp-li-shuwen", note: "As a boy, with the spear. Also: masters-chart."}
+  - {teacher: "li-shuwen", student: "li-jinglin", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
+  - {teacher: "li-shuwen", student: "xu-lanzhou", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
+  - {teacher: "li-shuwen", student: "ren-guodong", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
+  - {teacher: "li-shuwen", student: "na-yukun", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
+  - {teacher: "li-shuwen", student: "liu-huchen", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
+  - {teacher: "li-shuwen", student: "liu-xudong", kind: "student", source: "zhwp-li-shuwen", note: "One of the generals who sought his teaching. Also: masters-chart."}
+  - {teacher: "liu-yunqiao", student: "xu-ji", kind: "student", source: "zhwp-liu-yunqiao", note: "Also: masters-chart."}

@@ -517,6 +517,19 @@ sources:
     title: "Xingyiquan (Wu Wei Akademie, Hamburg)"
     foundAt: "https://www.wuwei-akademie.de/offene-veranstaltungen/xingyiquan/"
     changes: "Read on 2026-12-09. Used: Jan Leminsky teaches in the tradition of his teacher Li Suiyin."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "zhwp-wang-xiangzhai"
+    title: "\"王芗斋\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E7%8E%8B%E8%8A%97%E6%96%8B"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-yao-zongxun"
+    title: "\"姚宗勋\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%A7%9A%E5%AE%97%E5%8B%8B"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1075,6 +1088,11 @@ people:
   - {id: "hu-changhai"}
   - {id: "li-suiyin"}
   - {id: "jan-leminsky", note: "Hamburg [wuwei-xingyi]."}
+  - {id: "qian-yantang"}
+  - {id: "gao-zhendong"}
+  - {id: "zhang-changxin"}
+  - {id: "hong-lianshun"}
+  - {id: "dou-shiming"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1701,3 +1719,10 @@ links:
   - {teacher: "han-ziheng", student: "han-jijiu", kind: "student", source: "chinadaily-ziheng", note: "Family. Next in the line as the article gives it."}
   - {teacher: "han-jijiu", student: "han-wenshu", kind: "student", source: "chinadaily-ziheng", note: "Family. Han Wenshu is Han Ziheng's grandson."}
   - {teacher: "li-suiyin", student: "jan-leminsky", kind: "student", source: "wuwei-xingyi"}
+  - {teacher: "guo-yunshen", student: "qian-yantang", kind: "student", source: "zhwp-guo-yunshen", note: "Also: masters-chart."}
+  - {teacher: "wang-xiangzhai", student: "gao-zhendong", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
+  - {teacher: "wang-xiangzhai", student: "zhang-changxin", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
+  - {teacher: "wang-xiangzhai", student: "bu-enfu", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
+  - {teacher: "wang-xiangzhai", student: "hong-lianshun", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
+  - {teacher: "wang-xiangzhai", student: "dou-shiming", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
+  - {teacher: "hong-lianshun", student: "yao-zongxun", kind: "student", source: "zhwp-yao-zongxun", note: "His first xingyi teacher, before Wang Xiangzhai. Also: masters-chart."}
