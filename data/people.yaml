@@ -731,6 +731,7 @@ people:
   - {id: "cai-gang", name: "Cai Gang"}
   - {id: "cai-gongjing", name: "Cai Gongjing", alsoKnownAs: ["蔡公頸", "蔡公頌 (zh.wikipedia)"]}
   - {id: "cai-guiqin", name: "Cai Guiqin", alsoKnownAs: ["蔡桂勤"], born: 1877, died: 1956, yearsSource: "wd-Q3649816"}
+  - {id: "cai-jiuyi", name: "Choi Gau-yee", alsoKnownAs: ["蔡九仪", "Cai Jiuyi"]}
   - {id: "cai-longyun", name: "Cai Longyun", alsoKnownAs: ["蔡龍雲"], born: 1928, died: 2015, yearsSource: "chaquan-huaquan-jingwu/kfm-cai-longyun"}
   - {id: "cai-mao", name: "Cai Mao"}
   - {id: "cai-tai", name: "Cai Tai"}
@@ -1405,6 +1406,7 @@ people:
   - {id: "joseph-cheng", name: "Joseph Cheng"}
   - {id: "jp-lau", name: "J.P. Lau"}
   - {id: "ju-qingyuan", name: "Ju Qingyuan"}
+  - {id: "jue-yin", name: "Jueyin", alsoKnownAs: ["觉因"]}
   - {id: "juk-faat-wan", name: "Juk Faat Wan", alsoKnownAs: ["竺法雲"]}
   - {id: "jun-gen", name: "Jun Gen"}
   - {id: "kai-chi-leung", name: "Kai Chi Leung", died: 2022, yearsSource: "bajiquan/rsf-kai-chi-leung"}
@@ -1476,7 +1478,7 @@ people:
   - {id: "lao-siu-leung", name: "Lao Siu Leung"}
   - {id: "larry-johnson", name: "Larry Johnson"}
   - {id: "lau-bun", name: "Lau Bun"}
-  - {id: "lau-cham", name: "Lau Cham", alsoKnownAs: ["劉湛"], born: 1890, died: 1963, yearsSource: "wd-Q9468604"}
+  - {id: "lau-cham", name: "Lau Cham", alsoKnownAs: ["劉湛", "刘湛"], born: 1890, died: 1963, yearsSource: "wd-Q9468604"}
   - {id: "lau-hong", name: "Lau Hong", alsoKnownAs: ["劉康"]}
   - id: lau-kar-leung
     name: "Lau Kar-leung"
@@ -1603,6 +1605,7 @@ people:
       - {text: "His students included Huo Diange, Zhang Xiangwu, Liu Yunqiao and Li Etang.", sources: [wp-li-shuwen]}
   - {id: "li-shouqian", name: "Li Shouqian"}
   - {id: "li-suicheng", name: "Li Suicheng", alsoKnownAs: ["李随成", "李隨成"]}
+  - {id: "li-suicheng-nanhai", name: "Li Suicheng", alsoKnownAs: ["李遂成"]}
   - {id: "li-suiyin", name: "Li Suiyin"}
   - {id: "li-sun", name: "Li Sun", alsoKnownAs: ["李隼"]}
   - {id: "li-taihe", name: "Li Taihe"}
@@ -2011,6 +2014,7 @@ people:
   - {id: "song-guanghua", name: "Song Guanghua", alsoKnownAs: ["宋光华"]}
   - {id: "song-guobin", name: "Song Guobin"}
   - {id: "song-huchen", name: "Song Huchen"}
+  - {id: "song-huitang", name: "Song Huitang", alsoKnownAs: ["宋辉镗"]}
   - {id: "song-qingshan", name: "Song Qingshan", alsoKnownAs: ["宋青山"]}
   - {id: "song-shide", name: "Song Shide", alsoKnownAs: ["宋世德"], born: 1857, died: 1921, yearsSource: "xingyi-xinyi/bdbk-song-shide"}
   - {id: "song-shirong", name: "Song Shirong", alsoKnownAs: ["宋世荣"], born: 1849, died: 1927, yearsSource: "xingyi-xinyi/zhwp-song-shirong"}
