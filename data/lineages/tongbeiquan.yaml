@@ -28,6 +28,34 @@ sources:
     foundAt: "https://cookdingskitchen.blogspot.com/2020/01/ma-family-tong-bei-and-piqua.html"
     changes: "Read in full on 2026-12-06 in a browser. Facts only; the text stays on the site."
 
+  - id: "zhwp-tongbei"
+    title: "\"通臂拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%80%9A%E8%87%82%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-ma-fengtu"
+    title: "\"馬鳳圖\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%A6%AC%E9%B3%B3%E5%9C%96"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-tongbei"
+    title: "\"通背拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%80%9A%E8%83%8C%E6%8B%B3/225184"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-wuxing-tongbei"
+    title: "\"五行通臂拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E4%BA%94%E8%A1%8C%E9%80%9A%E8%87%82%E6%8B%B3/16987398"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-baiyuan-tongbei"
+    title: "\"白猿通背拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%99%BD%E7%8C%BF%E9%80%9A%E8%83%8C%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-xiu-jianchi"
+    title: "\"修剑痴\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E4%BF%AE%E5%89%91%E7%97%B4"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-ma-fengtu"
+    title: "\"马凤图\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%A9%AC%E5%87%A4%E5%9B%BE"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -44,24 +72,76 @@ lines:
   - {id: "shi", name: "Shi style (Baiyuan)", startsAt: ["shi-hongsheng"]}
 
 people:
-  - {id: "qi-xin", years: "active 1821–1850", yearsNote: "active in the Daoguang era (1821–1850) [S25]; mid or late Qing [S24]", note: "Of Zhejiang; taught in Gu'an County, Hebei; style first called \"Qi-style\", later renamed tongbei (Xu Jianchi's Boxing Chronicles, 1931) [S24]. Qi style is the most practised today [S24]."}
-  - {id: "qi-taichang", note: "Son of Qi Xin; \"young Qi\" vs \"old Qi\" [S24][S25]. Dates not found."}
-  - {id: "xu-jianchi", note: "Combined both Qi lines as Wuxing Tongbei (en.wikipedia spelling inconsistent) [S24]; called the fourth-generation master who proposed principles of posture, skill and theory [S26]; author of Boxing Chronicles (1931) [S24]. Teacher not named."}
-  - {id: "lu-yunqing"}
-  - {id: "shi-hongsheng", yearsNote: "active in the Daoguang era [S24][S25]", note: "Shi style, sometimes called heiquan 黑拳 (\"Black Fist\") and viewed as heterodox [S24]."}
-  - {id: "zhang-wencheng", note: "Beijing garrison officer; strict line [S24][S25]."}
-  - {id: "ma-xiaohe", note: "Added forms [S24][S25]."}
-  - {id: "ma-fengtu", note: "馬鳳圖; called the founder of Ma family Tongbei [cdk-ma-family]."}
+  - {id: "qi-xin", years: "active 1821–1850", yearsNote: "active in the Daoguang era (1821–1850) [S25]; mid or late Qing [S24]; Daoguang era [zhwp-tongbei]", note: "Of Zhejiang; taught in Gu'an County, Hebei; style first called \"Qi-style\", later renamed tongbei (Xu Jianchi's Boxing Chronicles, 1931) [S24]. Qi style is the most practised today [S24]. Chinese Wikipedia and Baidu Baike make him a man of Bazhou, Hebei [zhwp-tongbei][bdbk-tongbei]; he had learned Liuhe Quan and the Qi family spear before [zhwp-tongbei]."}
+  - {id: "qi-taichang", note: "Son of Qi Xin; \"young Qi\" vs \"old Qi\" [S24][S25]. Dates not found. Chinese Wikipedia: he studied further with a teacher named Ma (马学礼) in Henan and reworked the frame with Xinyi Quan, giving the softer \"young Qi\" style [zhwp-tongbei]."}
+  - {id: "xu-jianchi", note: "Combined both Qi lines as Wuxing Tongbei (en.wikipedia spelling inconsistent) [S24]; called the fourth-generation master who proposed principles of posture, skill and theory [S26]; author of Boxing Chronicles (1931) [S24]. Baidu Baike names Xu Tianhe as his teacher and gives 1883–1959 (born 1882 in another reading) [bdbk-xiu-jianchi]."}
+  - {id: "lu-yunqing", note: "Of Shandong, written 鲁云清 [bdbk-tongbei][bdbk-baiyuan-tongbei]."}
+  - {id: "shi-hongsheng", yearsNote: "active in the Daoguang era [S24][S25]", note: "Shi style, sometimes called heiquan 黑拳 (\"Black Fist\") and viewed as heterodox [S24]. 石鸿胜; Baiyuan Tongbei passed down in the Niujie and Guang'anmen areas of Beijing [bdbk-tongbei]."}
+  - {id: "zhang-wencheng", note: "Beijing garrison officer; strict line [S24][S25]. Written 张文诚 [bdbk-tongbei]."}
+  - {id: "ma-xiaohe", note: "Added forms [S24][S25]. Written 马晓和 [bdbk-tongbei]."}
+  - {id: "ma-fengtu", note: "馬鳳圖; called the founder of Ma family Tongbei [cdk-ma-family]. At twelve (1899) he became a student of Huang Linbiao of Yanshan and took up the Tongbei teaching of Li Yunbiao, Xiao Hecheng and Huang Linbiao [bdbk-ma-fengtu][zhwp-ma-fengtu]. His brother Ma Yingtu was also a martial artist [zhwp-ma-fengtu]."}
   - {id: "ma-yue"}
-  - {id: "ma-mingda", note: "馬明達; youngest son of Ma Fengtu, a historian of Chinese martial arts [cdk-ma-family]."}
+  - {id: "ma-mingda", note: "馬明達; youngest son of Ma Fengtu, a historian of Chinese martial arts [cdk-ma-family]. Named among Ma Fengtu's sons in Chinese Wikipedia too [zhwp-ma-fengtu]."}
   - {id: "chad-eisner"}
 
+  - {id: "ren-shi"}
+  - {id: "chen-qing", note: "Of Zhuozhou [zhwp-tongbei]."}
+  - {id: "wang-zhanchun"}
+  - {id: "zhang-ce", years: "1866–1934", yearsNote: "1866–1934 [bdbk-wuxing-tongbei]", note: "Called \"the Arm Sage\" (臂圣) and \"Iron Shoe Zhang Ce\"; taught in Beijing in the early Republic and around Shenyang and Dalian from 1931 [bdbk-wuxing-tongbei]. He joined Qi Tongbei with Yang Taijiquan [zhwp-tongbei]."}
+  - {id: "zhang-zhe", years: "1893–1959", yearsNote: "1893–1959 [bdbk-wuxing-tongbei]", note: "Zhang Ce's cousin; opened a Tongbei society in Tianjin in 1939 [bdbk-wuxing-tongbei]."}
+  - {id: "wu-tunan"}
+  - {id: "ma-xichun"}
+  - {id: "zhou-jinghai"}
+  - {id: "deng-hongzao", years: "1918–1987", yearsNote: "1918–1987 [bdbk-wuxing-tongbei]"}
+  - {id: "han-baoshun"}
+  - {id: "xu-tianhe"}
+  - {id: "xu-yongsheng"}
+  - {id: "xu-rang"}
+  - {id: "liu-peng"}
+  - {id: "liu-yueting"}
+  - {id: "yang-guilin"}
+  - {id: "ji-yulin", note: "Baidu Baike calls him the sixth generation of Qi family Tongbei and says he reworked the single drills [bdbk-tongbei]."}
+  - {id: "sha-guozheng"}
+  - {id: "cheng-chuanrui"}
+  - {id: "han-pengyao"}
+  - {id: "xue-yiheng"}
+  - {id: "wang-zhihe"}
+  - {id: "zhao-zhensheng", years: "1906–1972", yearsNote: "1906–1972 [bdbk-wuxing-tongbei]"}
+  - {id: "huang-linbiao", note: "Of Yanshan [bdbk-ma-fengtu]."}
 links:
-  - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]."}
-  - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25."}
-  - {teacher: "shi-hongsheng", student: "zhang-wencheng", kind: "student", source: "s24", note: "Also: S25."}
-  - {teacher: "shi-hongsheng", student: "ma-xiaohe", kind: "student", source: "s24", note: "Also: S25."}
+  - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
+  - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
+  - {teacher: "shi-hongsheng", student: "zhang-wencheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
+  - {teacher: "shi-hongsheng", student: "ma-xiaohe", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
   - {teacher: "lu-yunqing", student: "qi-xin", kind: "uncertain", source: "s25", note: "Disputed. Some Qi practitioners doubt Qi Xin learned from Lu Yunqing [S25]."}
   - {teacher: "ma-fengtu", student: "ma-yue", kind: "student", source: "cdk-ma-family", note: "Family. His son; teaching is not stated separately."}
-  - {teacher: "ma-fengtu", student: "ma-mingda", kind: "student", source: "cdk-ma-family", note: "Family. His youngest son; teaching is not stated separately."}
+  - {teacher: "ma-fengtu", student: "ma-mingda", kind: "student", source: "cdk-ma-family", note: "Family. His youngest son; teaching is not stated separately. Also: zhwp-ma-fengtu."}
   - {teacher: "ma-yue", student: "chad-eisner", kind: "student", source: "cdk-ma-family"}
+  - {teacher: "ren-shi", student: "shi-hongsheng", kind: "uncertain", source: "zhwp-tongbei", note: "Disputed. Chinese Wikipedia names Ren Shi, a Shandong man of the late Qing, as Shi Hongsheng's teacher; the other sources name Lu Yunqing."}
+  - {teacher: "qi-xin", student: "chen-qing", kind: "student", source: "zhwp-tongbei", note: "Also: bdbk-tongbei, bdbk-wuxing-tongbei."}
+  - {teacher: "chen-qing", student: "wang-zhanchun", kind: "student", source: "zhwp-tongbei", note: "Also: bdbk-tongbei."}
+  - {teacher: "chen-qing", student: "zhang-ce", kind: "student", source: "bdbk-wuxing-tongbei", note: "His first teacher [bdbk-wuxing-tongbei]."}
+  - {teacher: "wang-zhanchun", student: "zhang-ce", kind: "student", source: "zhwp-tongbei", note: "Also: bdbk-wuxing-tongbei. After Chen Qing died he went on with Wang Zhanchun, his senior in the school [bdbk-wuxing-tongbei]."}
+  - {teacher: "wang-zhanchun", student: "zhang-zhe", kind: "student", source: "bdbk-wuxing-tongbei", note: "Introduced by Zhang Ce [bdbk-wuxing-tongbei]."}
+  - {teacher: "zhang-ce", student: "zhang-zhe", kind: "informal", source: "bdbk-wuxing-tongbei", note: "Zhang Ce coached his cousin closely [bdbk-wuxing-tongbei]."}
+  - {teacher: "zhang-ce", student: "wu-tunan", kind: "student", source: "bdbk-wuxing-tongbei"}
+  - {teacher: "zhang-ce", student: "ma-xichun", kind: "student", source: "bdbk-wuxing-tongbei", note: "Also: bdbk-tongbei."}
+  - {teacher: "zhang-ce", student: "zhou-jinghai", kind: "student", source: "bdbk-wuxing-tongbei"}
+  - {teacher: "zhang-zhe", student: "deng-hongzao", kind: "student", source: "bdbk-wuxing-tongbei"}
+  - {teacher: "deng-hongzao", student: "han-baoshun", kind: "student", source: "bdbk-wuxing-tongbei"}
+  - {teacher: "qi-taichang", student: "xu-tianhe", kind: "student", source: "zhwp-tongbei", note: "Also: bdbk-xiu-jianchi."}
+  - {teacher: "xu-tianhe", student: "xu-jianchi", kind: "student", source: "zhwp-tongbei", note: "Also: bdbk-xiu-jianchi."}
+  - {teacher: "xu-tianhe", student: "xu-yongsheng", kind: "student", source: "zhwp-tongbei"}
+  - {teacher: "xu-tianhe", student: "xu-rang", kind: "student", source: "zhwp-tongbei"}
+  - {teacher: "xu-tianhe", student: "liu-peng", kind: "student", source: "zhwp-tongbei"}
+  - {teacher: "xu-tianhe", student: "liu-yueting", kind: "student", source: "zhwp-tongbei", note: "Sources disagree: Chinese Wikipedia places Liu Yueting under Xu Tianhe in the young Qi line; Baidu Baike places him under Wang Zhanchun in the old Qi line."}
+  - {teacher: "wang-zhanchun", student: "liu-yueting", kind: "student", source: "bdbk-tongbei", note: "Sources disagree: see the link from Xu Tianhe."}
+  - {teacher: "liu-yueting", student: "yang-guilin", kind: "student", source: "bdbk-tongbei"}
+  - {teacher: "yang-guilin", student: "ji-yulin", kind: "disciple", source: "bdbk-tongbei"}
+  - {teacher: "xu-jianchi", student: "sha-guozheng", kind: "student", source: "bdbk-xiu-jianchi"}
+  - {teacher: "xu-jianchi", student: "cheng-chuanrui", kind: "student", source: "bdbk-xiu-jianchi"}
+  - {teacher: "xu-jianchi", student: "han-pengyao", kind: "student", source: "bdbk-xiu-jianchi"}
+  - {teacher: "xu-jianchi", student: "xue-yiheng", kind: "student", source: "bdbk-xiu-jianchi"}
+  - {teacher: "xu-jianchi", student: "wang-zhihe", kind: "student", source: "bdbk-xiu-jianchi"}
+  - {teacher: "xu-jianchi", student: "zhao-zhensheng", kind: "student", source: "bdbk-wuxing-tongbei", note: "In Dalian [bdbk-wuxing-tongbei]."}
+  - {teacher: "huang-linbiao", student: "ma-fengtu", kind: "student", source: "bdbk-ma-fengtu", note: "Also: zhwp-ma-fengtu. From 1899 [bdbk-ma-fengtu]."}
