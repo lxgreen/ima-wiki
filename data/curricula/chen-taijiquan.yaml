@@ -10,6 +10,8 @@ sources:
   - {title: Chen-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Chen-style_tai_chi"}
   - {title: "Overlapping Steps: Traditional Training Methods in Chen Village Taijiquan", by: "David Gaffney, Journal of Asian Martial Arts 14:4", year: 2005, url: "https://chentaijiquangb.com/new-page-1"}
   - {title: Chen Taijiquan Forms, by: Jian Taiji, url: "https://jiantaiji.co.uk/chen-taijiquan/chen-taijiquan-forms"}
+  - {title: "陳氏太極拳圖說 (Chen Family Taijiquan Illustrated), table of contents", by: "Chen Xin; Beijing Science and Technology Press edition, ISBN 978-7-5304-8910-9", year: 1933, url: "https://www.books.com.tw/products/CN11440009"}
+  - {title: "陳氏太極拳圖說 (Chen Style Taiji Boxing Illustrated), sections one to five", by: "Chen Xin, translated by Paul Brennan", year: 1933, url: "https://brennantranslation.wordpress.com/2026/11/29/chen-xin-section-five/"}
   - {title: "陳氏世傳太極拳術 (The Inherited Chen Family Taiji Boxing Art)", by: "Chen Ziming, translated by Paul Brennan", year: 1932, url: "https://brennantranslation.wordpress.com/2017/08/31/taiji-boxing-according-to-chen-ziming/"}
 sections:
   - name: Foundation
@@ -21,6 +23,52 @@ sections:
       - Xinjia Yilu | 新架一路
       - Xinjia Erlu | 新架二路
       - {name: Thirteen Sections set, hanzi: 十三勢, note: "The name of the set in Chen Ziming's 1932 book."}
+  - name: Postures of Chen Xin's set
+    note: "The Thirteen Sections set of Chen Xin's book (finished 1919, printed 1933), in the order of its table of contents, each posture once. English names are ours, after Brennan's translation for the first postures."
+    items:
+      - {name: Vajrapani pounds the mortar, hanzi: 金剛搗碓}
+      - Grab and pull back the robe | 攬擦衣
+      - Single whip | 單鞭
+      - White goose shows its wings | 白鵝亮翅
+      - Brush past the knee, crossed stance | 摟膝拗步
+      - First gathering | 初收
+      - Walk diagonally, crossed stance | 斜行拗步
+      - Second gathering | 再收
+      - Facing ahead, crossed stance | 前堂拗步
+      - {name: Displaying the fist, hanzi: 演手捶, note: "The table of contents also writes 演手肱捶."}
+      - {name: Covering-body punch, hanzi: 庇身捶, note: "Also called 披身捶."}
+      - {name: Back-bending lean, hanzi: 背折靠, note: "The table of contents gives 演手捶 as another name."}
+      - Fist under the elbow | 肘底看拳
+      - Rolling back the arms | 倒卷紅
+      - Flash through the back | 閃通背
+      - Cloud hands, left and right | 左右雲手
+      - High pat on the horse | 高探馬
+      - Right brushing kick | 右擦腳
+      - Left brushing kick | 左擦腳
+      - Middle single whip | 中單鞭
+      - Low displaying hand | 下演手
+      - Double jump kick | 二起腳
+      - Beast's head | 獸頭勢
+      - Kick | 踢一腳
+      - Heel kick | 蹬一跟
+      - {name: Small catch and strike, hanzi: 小擒打, note: "Also called 小擒拿."}
+      - Hold the head, push the mountain | 抱頭推山
+      - Qian zhao | 前昭
+      - Hou zhao | 后昭
+      - Wild horse parts its mane | 野馬分鬃
+      - Jade maiden works the shuttle | 玉女穿梭
+      - Swinging kick | 擺腳
+      - {name: Snake along the ground, hanzi: 一堂蛇, note: "Also called 跌岔."}
+      - Golden rooster on one leg | 金雞獨立
+      - Stirrup to the sky | 朝天鐙
+      - Pearl rolls back the curtain | 珍珠倒卷簾
+      - {name: Cross kick, hanzi: 十字腳, note: "Also called 十字靠."}
+      - Punch to the crotch | 指襠捶
+      - Green dragon leaves the water | 青龍出水
+      - {name: Brocade spread on the ground, hanzi: 鋪地錦, note: "Also called 鋪地雞."}
+      - Step up to the seven stars | 上步七星
+      - Step down to ride the tiger | 下步跨虎
+      - Cannon overhead | 當頭炮
   - name: Push hands
     items: [Wan Hua, Ding Bu, Huan Bu, Da Lu, Luan Cai Hua, Free pushing]
   - name: Weapons
