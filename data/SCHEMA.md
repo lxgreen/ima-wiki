@@ -44,7 +44,7 @@ Accepted photo licences: public domain, CC0, CC BY, CC BY-SA (a CC licence needs
 | `license` | absent = CC0-1.0; `CC-BY-SA-4.0` where the source demands it |
 | `sources` | `[{id, title, creators?, withHelpOf?, published?, foundAt?, file?, changes?}]` |
 | `linkKinds` | what each kind of link means in this lineage |
-| `lines` | `[{id, name, startsAt: [person ids]}]`, named lines and where they start |
+| `lines` | `[{id, name, startsAt: [person ids], within?}]`, named lines and where they start; `within` (a line's id) makes it a branch of that line, listed under it with its own page |
 | `people` | members by id, with what this lineage's sources say: `born`, `died`, `years`, `generation`, `note` |
 
 Dates hold dates only (checked in CI). `born` and `died` are whole years. A member's `years` is a short

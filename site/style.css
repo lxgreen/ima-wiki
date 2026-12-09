@@ -284,6 +284,10 @@ footer { max-width: 1080px; margin: 0 auto; padding: 16px 24px 40px; font-size: 
   .steps .ghost { color: var(--sub); }
   .steps li.hit button { box-shadow: inset 3px 0 0 var(--red); padding-left: 8px; }
 }
+/* Line and branch pages: the way back up to the lineage and the parent line. */
+.page-crumbs { display: flex; flex-wrap: wrap; gap: 2px 6px; font-size: 14px; color: var(--sub); margin: 0 0 4px; }
+.page-crumbs a { color: var(--sub); text-decoration-color: var(--line); text-underline-offset: 3px; }
+.page-crumbs .sep { opacity: 0.6; }
 /* Classic texts */
 .crumb { font-size: 14px; margin: 0; color: var(--sub); }
 .byline { font-family: var(--medium); margin-top: -6px; }

@@ -546,6 +546,8 @@ lines:
   - {id: xin-yi-liu-he-quan, name: Xin Yi Liu He Quan, startsAt: [ma-xueli]}
   - {id: xing-yi-quan, name: Xing Yi Quan, startsAt: [li-luoneng]}
   - {id: da-cheng-quan, name: Da Cheng Quan, startsAt: [wang-xiangzhai]}
+  # Branches: a line inside a line (`within`), drawn from its founder down. Not printed on the chart.
+  - {id: lu-songgao, name: "Lu Songgao's branch", within: xin-yi-liu-he-quan, startsAt: [lu-songgao]}
 
 # generation: the row the chart prints the box in (0 = "Li Luoneng's Generation",
 # 1 to 7 = "First" to "Seventh Generation (After Li Luoneng)"). No value: above those rows.

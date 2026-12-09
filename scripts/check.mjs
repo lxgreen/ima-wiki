@@ -72,6 +72,8 @@ for (const { file, slug, doc } of d.lineages) {
   }
   for (const line of doc.lines ?? [])
     for (const s of line.startsAt ?? []) if (!members.has(s)) err(file, `line ${line.id} starts at non-member ${s}`);
+  for (const line of doc.lines ?? [])
+    if (line.within && !(doc.lines ?? []).some((x) => x.id === line.within && !x.within)) err(file, `line ${line.id} is within unknown line ${line.within}`);
 }
 
 for (const { file, slug, doc } of d.curricula) {
