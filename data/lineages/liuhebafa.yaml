@@ -13,6 +13,15 @@ sources:
     title: "Lineages, Blue Jade Martial Arts International (Shifu Jonathan Bluestein), page read 2026-11-23"
     foundAt: "https://www.bluejadesociety.com/lineage-chart"
     changes: "Read for the lineage research (lineage site, full-text). Chains of names joined by >>>; does not say disciple or student, gives no sources."
+
+  - id: "zhwp-liuhebafa"
+    title: "\"六合八法拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%90%88%E5%85%AB%E6%B3%95%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-liuhebafa"
+    title: "\"六合八法拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%85%AD%E5%90%88%E5%85%AB%E6%B3%95%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
   - id: "sm-yun-yinsen"
     title: "Master Yun Yin Sen from Shanghai, China teaches Liu He Ba Fa"
     creators: ["Susan A. Matthews"]
@@ -32,21 +41,61 @@ linkKinds:
 lines:
   - {id: "liuhebafa", name: "Liu He Ba Fa", startsAt: ["ben-bar"]}
   - {id: "wu-yihui", name: "Wu Yihui's line", startsAt: ["wu-yihui"]}
+  - {id: "tradition", name: "Traditional line before Wu Yihui", startsAt: ["chen-tuan"]}
 
 people:
   - {id: "ben-bar", note: "Living; Liu He Ba Fa, Shifu [BJ]."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade; name and role only [BJ]."}
-  - {id: "wu-yihui"}
+
+  - {id: "chen-tuan", years: "871–989", yearsNote: "871–989 [bdbk-liuhebafa]", note: "Chen Xiyi, the Daoist of Mount Hua named as the founder; Chinese Wikipedia notes there is no evidence for this and no record of him as a martial artist [zhwp-liuhebafa][bdbk-liuhebafa]."}
+  - {id: "li-dongfeng", note: "Named as Chen Tuan's heir in the art [bdbk-liuhebafa]."}
+  - {id: "guan-jie"}
+  - {id: "liu-yunsheng"}
+  - {id: "chen-guangdi", note: "Practised and spread the art in the Daoguang era (1821–1850) [bdbk-liuhebafa]."}
+  - {id: "yan-yuanxing"}
+  - {id: "wu-yihui", years: "1887–1961", yearsNote: "1887–1961 [zhwp-liuhebafa]", note: "Taught Liuhebafa at the Central Guoshu Institute in Nanjing from 1936 [zhwp-liuhebafa]; the first to teach it openly, later in Shanghai [bdbk-liuhebafa]. \"Wu Yihui's Huayue Xinyi Liuhebafa\" entered Anhui's provincial heritage list in 2014 [bdbk-liuhebafa]."}
+  - {id: "li-daoli"}
+  - {id: "lu-guiyao", note: "Of Foshan; went back there in 1994 [bdbk-liuhebafa]."}
   - {id: "zhang-changxin"}
+  - {id: "chen-yiren", note: "Of Foshan [bdbk-liuhebafa]."}
+  - {id: "long-hua"}
+  - {id: "luo-guihu"}
+  - {id: "mo-qihui"}
+  - {id: "liang-zipeng", note: "Of Foshan [bdbk-liuhebafa]."}
+  - {id: "huang-boxiang", note: "Also written 黄佰祥; from 1949 the first to teach the art openly in Foshan, at the Jingwu Association [bdbk-liuhebafa]."}
+  - {id: "sun-zhi"}
+  - {id: "zeng-gen", note: "Called the father of Foshan Dragon boxing; brought Liuhebafa into Dragon and Bak Mei boxing [bdbk-liuhebafa]."}
+  - {id: "zeng-kun", note: "Zeng Gen's younger brother; made shortened sets in the 1980s and 1990s and took the art to France in 2007 [bdbk-liuhebafa]. Teacher not named."}
+  - {id: "li-yuhang"}
+  - {id: "huai-yulong", note: "Of Bozhou, Chen Tuan's home, where a separate branch kept the art; Baidu Baike calls him the tenth generation of that branch [bdbk-liuhebafa]."}
+  - {id: "huai-peiyuan"}
   - {id: "yun-yinsen", note: "Living status unknown. Shanghai; president of the Anhui Liu He Ba Fa association [sm-yun-yinsen]."}
   - {id: "han-qiao"}
-  - {id: "lu-guiyao"}
   - {id: "liang-qizhong"}
 
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
-  - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "sm-yun-yinsen", note: "Called one of his top students."}
+  - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
+  - {teacher: "li-dongfeng", student: "guan-jie", kind: "legendary", source: "bdbk-liuhebafa"}
+  - {teacher: "li-dongfeng", student: "liu-yunsheng", kind: "legendary", source: "bdbk-liuhebafa"}
+  - {teacher: "chen-guangdi", student: "wu-yihui", kind: "disciple", source: "bdbk-liuhebafa", note: "Indoor disciple [bdbk-liuhebafa]."}
+  - {teacher: "yan-yuanxing", student: "wu-yihui", kind: "disciple", source: "bdbk-liuhebafa", note: "Indoor disciple [bdbk-liuhebafa]."}
+  - {teacher: "wu-yihui", student: "li-daoli", kind: "student", source: "zhwp-liuhebafa"}
+  - {teacher: "wu-yihui", student: "lu-guiyao", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa."}
+  - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "zhwp-liuhebafa", note: "Also: sm-yun-yinsen (one of his top students)."}
+  - {teacher: "wu-yihui", student: "chen-yiren", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa."}
+  - {teacher: "wu-yihui", student: "liang-zipeng", kind: "student", source: "bdbk-liuhebafa"}
+  - {teacher: "chen-yiren", student: "long-hua", kind: "student", source: "zhwp-liuhebafa"}
+  - {teacher: "chen-yiren", student: "luo-guihu", kind: "student", source: "zhwp-liuhebafa"}
+  - {teacher: "chen-yiren", student: "mo-qihui", kind: "student", source: "zhwp-liuhebafa"}
+  - {teacher: "liang-zipeng", student: "huang-boxiang", kind: "student", source: "bdbk-liuhebafa"}
+  - {teacher: "liang-zipeng", student: "sun-zhi", kind: "student", source: "bdbk-liuhebafa"}
+  - {teacher: "huang-boxiang", student: "zeng-gen", kind: "student", source: "bdbk-liuhebafa"}
+  - {teacher: "sun-zhi", student: "zeng-gen", kind: "informal", source: "bdbk-liuhebafa", note: "Guided him after his training under Huang Boxiang [bdbk-liuhebafa]."}
+  - {teacher: "zeng-kun", student: "li-yuhang", kind: "student", source: "bdbk-liuhebafa", note: "From 1970 [bdbk-liuhebafa]."}
+  - {teacher: "li-daoli", student: "huai-yulong", kind: "disciple", source: "bdbk-liuhebafa", note: "In Shanghai, 1987 [bdbk-liuhebafa]."}
+  - {teacher: "huai-yulong", student: "huai-peiyuan", kind: "student", source: "bdbk-liuhebafa", note: "Family. His son, who carries on the teaching [bdbk-liuhebafa]."}
   - {teacher: "zhang-changxin", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "From 1980; Liu He Ba Fa and Yi Quan standing."}
   - {teacher: "han-qiao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
-  - {teacher: "lu-guiyao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
+  - {teacher: "lu-guiyao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "As Lu Gui Yao."}
   - {teacher: "liang-qizhong", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}

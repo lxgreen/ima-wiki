@@ -22,6 +22,10 @@ sources:
     foundAt: "https://www.kungfutoday.com/ying-zhao-fan-zi-mizong-luohan-and-the-connection-with-jing-wu/"
     changes: "Read for the lineage research (blog, summary-only). School blog."
 
+  - id: "bdbk-chen-zizheng"
+    title: "\"陈子正\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%99%88%E5%AD%90%E6%AD%A3/12709"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -44,8 +48,13 @@ people:
   - {id: "liu-dekuan-eagle-claw", note: "Student of Liu Shijun; uncle of Liu Chengyou [S3]."}
   - {id: "liu-chengyou"}
   - {id: "liu-qiwen"}
-  - {id: "chen-zizheng", born: 1878, died: 1933, note: "One of the first masters to hold a Jingwu teaching post; took Zhao Lianhe's ten Jingwu forms into his system [S34][S3]."}
+  - {id: "chen-zizheng", yearsNote: "1878–1933 [bdbk-chen-zizheng]", born: 1878, died: 1933, note: "One of the first masters to hold a Jingwu teaching post; took Zhao Lianhe's ten Jingwu forms into his system [S34][S3]. Baidu Baike: also called Chen Jiping, from Lilin village in Xiong County; he learned Shaolin boxing, Fanzi, Yue family free hands and seizing (qinna) of the eagle claw, and it calls him the founder of Eagle Claw Fanzi, which English Wikipedia credits to Liu Shijun [bdbk-chen-zizheng][s3]. He taught for the Jingwu associations in Shanghai, Hong Kong, Singapore and Wuchang and died in Beiping in 1933 [bdbk-chen-zizheng]."}
 
+  - {id: "liu-zhixiang", note: "Left by Chen Zizheng to teach in Hong Kong; later a martial arts instructor in Wu Peifu's army [bdbk-chen-zizheng]."}
+  - {id: "guo-chengyao", note: "Placed high at the 1928 Nanjing national examination [bdbk-chen-zizheng]."}
+  - {id: "sun-chengzhi", note: "Placed high at the 1928 Nanjing national examination [bdbk-chen-zizheng]."}
+  - {id: "liu-fameng", note: "Sent in 1927 to teach at the Whampoa academy and in the army [bdbk-chen-zizheng]."}
+  - {id: "xiao-jinpo"}
 links:
   - {teacher: "fa-cheng", student: "liu-shijun", kind: "student", source: "s3"}
   - {teacher: "dao-ji-seng", student: "liu-shijun", kind: "student", source: "s3"}
@@ -53,4 +62,9 @@ links:
   - {teacher: "liu-dekuan-eagle-claw", student: "liu-chengyou", kind: "student", source: "s3", note: "Family. Uncle; Liu Chengyou trained under him first [S3]."}
   - {teacher: "liu-shijun", student: "liu-chengyou", kind: "student", source: "s3", note: "After training under his uncle Liu Dekuan [S3]."}
   - {teacher: "liu-chengyou", student: "liu-qiwen", kind: "student", source: "s3", note: "One of his main students [S3]."}
-  - {teacher: "liu-chengyou", student: "chen-zizheng", kind: "student", source: "s3", note: "One of his main students [S3]."}
+  - {teacher: "liu-chengyou", student: "chen-zizheng", kind: "student", source: "s3", note: "One of his main students [S3]. Baidu Baike names no teacher of his [bdbk-chen-zizheng]."}
+  - {teacher: "chen-zizheng", student: "liu-zhixiang", kind: "disciple", source: "bdbk-chen-zizheng"}
+  - {teacher: "chen-zizheng", student: "guo-chengyao", kind: "disciple", source: "bdbk-chen-zizheng"}
+  - {teacher: "chen-zizheng", student: "sun-chengzhi", kind: "disciple", source: "bdbk-chen-zizheng"}
+  - {teacher: "chen-zizheng", student: "liu-fameng", kind: "disciple", source: "bdbk-chen-zizheng"}
+  - {teacher: "chen-zizheng", student: "xiao-jinpo", kind: "disciple", source: "bdbk-chen-zizheng"}

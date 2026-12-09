@@ -75,6 +75,26 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Mantis1959, 27 January 2005"
     foundAt: "https://forum.kungfumagazine.com/t/lineage/30940"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: mantis108 (27 January 2005): his sifu, the late Chow Fook, learned Lung Ying from Lam Yui Kwai and Bak Mei from Cheung Lai Chun."
+  - id: "zhwp-bak-mei"
+    title: "\"白眉派\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%9C%89%E6%B4%BE"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-bak-mei"
+    title: "\"白眉拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%99%BD%E7%9C%89%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-cheung-lai-chuen"
+    title: "\"张礼泉\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BC%A0%E7%A4%BC%E6%B3%89"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-lung-ying"
+    title: "\"龙形拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%BE%99%E5%BD%A2%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-lam-yiu-gwai"
+    title: "\"林耀桂\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9E%97%E8%80%80%E6%A1%82"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -93,7 +113,7 @@ people:
   - {id: "bak-mei-monk", note: "Legendary figure. LEGEND: semi-mythical 17th-c. figure, one of the 'Five Elders' who survived a fictional destruction of Shaolin; often a Daoist; often the traitor who betrayed Shaolin to the Qing [S17]. A lineage site dates him to 1650–1700 at Mount Emei and itself says the Five Elders story is fiction [S22]."}
   - {id: "gwong-wai", note: "Legendary figure. In the claimed chain Bak Mei → Gwong Wai → Juk Faat Wan."}
   - {id: "juk-faat-wan", note: "Monk of a temple near Guangzhou, Cheung Lai-chuen's Pak Mei teacher in the style's account. DISPUTED historicity: Judkins doubts he existed (no paper trail) [S18][S19]; scholars generally treat it as a creation myth [S20]; lineage sites present it as fact [S21][S22]."}
-  - {id: "cheung-lai-chuen", note: "Years: 1882–1964 [S17][S20]; birth DISPUTED: 1889 per his son [S18][S19]; 1880, 1882, 1884 and 1889 listed [S21]; 1880 [S22] Hakka, from Huizhou, Dongjiang, Guangdong [S18][S20]. Death place: Shanghai per en.wikipedia [S20]; Judkins and the Dutch site say he moved to Hong Kong in 1949 [S18][S21]. Career: salt-tax enforcement, police training, Whampoa Military Academy (1924–28 per [S21]) [S18][S21]. Earliest documented Bak Mei figure [S17][S18][S20]."}
+  - {id: "cheung-lai-chuen", note: "Years: 1882–1964 [S17][S20]; birth DISPUTED: 1889 per his son [S18][S19]; 1880, 1882, 1884 and 1889 listed [S21]; 1880 [S22] Hakka, from Huizhou, Dongjiang, Guangdong [S18][S20]. Death place: Shanghai per en.wikipedia [S20]; Judkins and the Dutch site say he moved to Hong Kong in 1949 [S18][S21]. Career: salt-tax enforcement, police training, Whampoa Military Academy (1924–28 per [S21]) [S18][S21]. Earliest documented Bak Mei figure [S17][S18][S20]. Chinese Wikipedia gives 1882–1964 and his teachers as Lam Sek, then Li Yisi (Li family sets), then from the age of twelve Lam Yun, father of Lam Yiu-gwai [zhwp-bak-mei]. Baidu Baike gives 1882 (or 1880), names Lam Sek, Lei Mung and Lam Hap and then the monk Juk Faat-wan, and has him join the Xingzhonghui and the 1911 Huanghuagang uprising [bdbk-cheung-lai-chuen]."}
   - {id: "lam-sek", born: 1831, died: 1908, note: "Lau Man Gaau 流民教 ('wanderer's' style); S21 writes Lo Man Gaau 流浪教. Dates from [S21]."}
   - {id: "lei-mung", note: "Lei family boxing."}
   - {id: "lam-yun", note: "Father of Lam Yiu-gwai per Judkins [S18]; taught Cheung Dragon ground work. Whether he is the same as Lam Qing-yun (named as Lam Yiu-gwai's father by [S25]) is not stated."}
@@ -112,10 +132,10 @@ people:
   - {id: "leung-siu-hoi", born: 1918, died: 1987, note: "Characters for his name not given."}
   - {id: "daai-yuk", note: "Abbot of the Wa Sau Toi (Huashoutai) temple on Mount Luofu, Huizhou. en.wikipedia: no reliable records of the style before him [S26][S27]; his page cites no sources [S27]."}
   - {id: "lam-hao-hing", note: "Grandfather of Lam Yiu-gwai."}
-  - {id: "lam-qing-yun", note: "Father of Lam Yiu-gwai [S25][S26]. Whether he is Judkins' 'Lam Yun' is not stated."}
+  - {id: "lam-qing-yun", note: "Father of Lam Yiu-gwai [S25][S26]. Whether he is Judkins' 'Lam Yun' is not stated. Baidu Baike: with Lam Hap he learned Shaolin dragon boxing from Huang Lianjiao, who was taken in at Lianghua in 1850 [bdbk-lung-ying]."}
   - {id: "wong-lei-giu", note: "Daoist; taught Saam Tung Goh Kiu."}
   - {id: "ke-hing-ma", note: "Taught Mui Fa Chat Lo."}
-  - {id: "lam-yiu-gwai", years: "1877–1966", yearsNote: "1877–1966 [S25][S17]; [S25] also gives 1887 as the year of birth", note: "Born Huiyang, Huizhou; died Hong Kong after a 1965 stroke [S25]. Documented founder of the modern Hakka Dragon style [S25][S26]. Moved with Cheung to Guangzhou in the 1930s and both later to Hong Kong [S28]."}
+  - {id: "lam-yiu-gwai", years: "1877–1966", yearsNote: "1877–1966 [S25][S17]; [S25] also gives 1887 as the year of birth; 1874–1965 [bdbk-lam-yiu-gwai]", note: "Born Huiyang, Huizhou; died Hong Kong after a 1965 stroke [S25]. Documented founder of the modern Hakka Dragon style [S25][S26]. Moved with Cheung to Guangzhou in the 1930s and both later to Hong Kong [S28]. Baidu Baike names his father Lam Qing-yun as his first teacher and Daai Yuk of Mount Luofu as his Dragon teacher, gives the name Lung Ying from 1929, and his move to Hong Kong in 1956 [bdbk-lam-yiu-gwai][bdbk-lung-ying]."}
   - {id: "lam-chan-gwong", note: "Son of Lam Yiu-gwai."}
   - {id: "lam-wun-gwong", born: 1903, died: 1993, note: "Son of Lam Yiu-gwai [S25]; dates and running the Lam Yiu Gwai school in San Po Kong per CityU [S29]."}
   - {id: "chiu-chung"}
@@ -138,14 +158,15 @@ people:
   - {id: "lao-siu-leung"}
 
   - {id: "chow-fook"}
+  - {id: "huang-lianjiao", note: "A Southern Shaolin boxer from Haifeng [bdbk-lung-ying]. Possibly the same as Wong Lei-giu; no source joins them."}
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
   - {teacher: "gwong-wai", student: "juk-faat-wan", kind: "legendary", source: "s17", note: "Claimed chain; not supported by contemporary sources [S17]."}
-  - {teacher: "juk-faat-wan", student: "cheung-lai-chuen", kind: "uncertain", source: "s18", note: "Disputed. Also: S19, S20, S21, S22. Met via the young monk Lin Sang c. 1908; about three years' study to 1911 [S18][S20][S21]. DISPUTED: Judkins calls it a creation myth, 'much more a Hakka art than a Buddhist one' [S18][S19]; en.wikipedia: scholars generally treat it as a creation myth [S20]; lineage sites present it as fact [S21][S22]."}
-  - {teacher: "lam-sek", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21."}
-  - {teacher: "lei-mung", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21."}
-  - {teacher: "lam-yun", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21. Dragon ground work."}
-  - {teacher: "lam-hap", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21. Dragon form."}
+  - {teacher: "juk-faat-wan", student: "cheung-lai-chuen", kind: "uncertain", source: "s18", note: "Disputed. Also: S19, S20, S21, S22. Met via the young monk Lin Sang c. 1908; about three years' study to 1911 [S18][S20][S21]. DISPUTED: Judkins calls it a creation myth, 'much more a Hakka art than a Buddhist one' [S18][S19]; en.wikipedia: scholars generally treat it as a creation myth [S20]; lineage sites present it as fact [S21][S22]. Baidu Baike states the tie as fact [bdbk-cheung-lai-chuen]."}
+  - {teacher: "lam-sek", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21. Also: zhwp-bak-mei, bdbk-cheung-lai-chuen."}
+  - {teacher: "lei-mung", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21. Also: bdbk-cheung-lai-chuen."}
+  - {teacher: "lam-yun", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21. Dragon ground work. Also: zhwp-bak-mei (from the age of twelve)."}
+  - {teacher: "lam-hap", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S20, S21. Dragon form. Also: bdbk-cheung-lai-chuen."}
   - {teacher: "gwong-zeon", student: "lam-hap", kind: "student", source: "s21", note: "Character corrected in research (禪 → 禅, as S21 writes it)."}
   - {teacher: "cheung-lai-chuen", student: "cheung-bing-sum", kind: "student", source: "s21", note: "Family. Son, listed under branches; teaching implied, not described."}
   - {teacher: "cheung-lai-chuen", student: "cheung-ping-lam", kind: "student", source: "s21", note: "Family. Son, listed under branches; teaching implied, not described."}
@@ -160,9 +181,9 @@ links:
   - {teacher: "cheung-lai-chuen", student: "leung-siu-hoi", kind: "student", source: "s22"}
   - {teacher: "lam-yiu-gwai", student: "leung-siu-hoi", kind: "student", source: "s22"}
   - {teacher: "ha-hon-hung", student: "leung-siu-hoi", kind: "student", source: "s22"}
-  - {teacher: "daai-yuk", student: "lam-yiu-gwai", kind: "legendary", source: "s25", note: "Also: S26. Section marked LEGEND / not documented: the Daai Yuk transmission (c. 1900 per [S26]) is the style's own account, not independently documented [S25][S26]."}
+  - {teacher: "daai-yuk", student: "lam-yiu-gwai", kind: "legendary", source: "s25", note: "Also: S26. Section marked LEGEND / not documented: the Daai Yuk transmission (c. 1900 per [S26]) is the style's own account, not independently documented [S25][S26]. Baidu Baike states the tie as fact [bdbk-lam-yiu-gwai]."}
   - {teacher: "lam-hao-hing", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Also: S26. Grandfather."}
-  - {teacher: "lam-qing-yun", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Also: S26. Father."}
+  - {teacher: "lam-qing-yun", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Also: S26. Father. Also: bdbk-lam-yiu-gwai."}
   - {teacher: "lam-hap", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Also: S26. Uncle."}
   - {teacher: "wong-lei-giu", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Also: S26."}
   - {teacher: "ke-hing-ma", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Also: S26."}
@@ -187,3 +208,5 @@ links:
   - {teacher: "lao-siu-leung", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Bak Mei, from 1960."}
   - {teacher: "lam-yiu-gwai", student: "chow-fook", kind: "student", source: "kfm-chow-fook", note: "Lung Ying."}
   - {teacher: "cheung-lai-chuen", student: "chow-fook", kind: "student", source: "kfm-chow-fook", note: "Bak Mei."}
+  - {teacher: "huang-lianjiao", student: "lam-qing-yun", kind: "student", source: "bdbk-lung-ying"}
+  - {teacher: "huang-lianjiao", student: "lam-hap", kind: "student", source: "bdbk-lung-ying"}

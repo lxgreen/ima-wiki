@@ -110,6 +110,22 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by system, 1 May 2001"
     foundAt: "https://forum.kungfumagazine.com/t/wong-hun-fun-lineage/5322"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: a post by 'system' (2 May 2001): the poster's sifu Tony Chuy is a disciple of Brandan Lai (Dar Cheng), whose sifu was the late Wong Hon Fun."
+  - id: "bdbk-mantis"
+    title: "\"螳螂拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%9E%B3%E8%9E%82%E6%8B%B3/225408"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-liang-xuexiang"
+    title: "\"梁学香\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%A2%81%E5%AD%A6%E9%A6%99"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-li-bingxiao"
+    title: "\"李秉霄\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9D%8E%E7%A7%89%E9%9C%84"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-wei-xiaotang"
+    title: "\"卫笑堂\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%8D%AB%E7%AC%91%E5%A0%82"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -132,10 +148,10 @@ lines:
   - {id: "iron-ox", name: "Iron Ox Southern Mantis", startsAt: ["hung-mei", "choi-dit-ngau"]}
 
 people:
-  - {id: "wang-lang", note: "Legendary figure. LEGEND: founder, a man of Jimo, Shandong, late Ming or early Qing, who watched a mantis catch a cicada; 'no historical evidence' [S5]. Other versions: one of 18 masters gathered at Shaolin by 'Fu Ju' in the Song, or he lost a contest to General Han Tong [S2]. Liang Xuexiang's manuscripts credit him [S26]. Brown finds no historical Wang Lang doing mantis and suggests the name of the Three Kingdoms official Wang Lang (d. 228) was attached in the late Qing [S23]."}
-  - {id: "li-bingxiao", years: "1713–1813", yearsNote: "Qianlong to Daoguang reigns [S5]; 1713–1813 [S22]", note: "Brown treats him as the earliest verified figure [S22]."}
+  - {id: "wang-lang", note: "Legendary figure. LEGEND: founder, a man of Jimo, Shandong, late Ming or early Qing, who watched a mantis catch a cicada; 'no historical evidence' [S5]. Other versions: one of 18 masters gathered at Shaolin by 'Fu Ju' in the Song, or he lost a contest to General Han Tong [S2]. Liang Xuexiang's manuscripts credit him [S26]. Brown finds no historical Wang Lang doing mantis and suggests the name of the Three Kingdoms official Wang Lang (d. 228) was attached in the late Qing [S23]. Baidu Baike gives two identities: Yu Qi of Qixia, an anti-Qing fighter, or Wang Wencheng of Chunhua, Shaanxi; it also writes his name 王郎 [bdbk-mantis]."}
+  - {id: "li-bingxiao", years: "1713–1813", yearsNote: "Qianlong to Daoguang reigns [S5]; 1713–1813 [S22]; about 1720 – about 1800 [bdbk-li-bingxiao]", note: "Brown treats him as the earliest verified figure [S22]. Baidu Baike: also called Shengxiao Daoren; a failed degree candidate of Laiyang who took up martial arts, said to have learned from a robber he nursed in prison, and the founder of the Laiyang branch [bdbk-li-bingxiao]."}
   - {id: "zhao-qilu", years: "1764–1847", yearsNote: "Jiaqing to Xianfeng reigns [S5]; 1764–1847 [S22]"}
-  - {id: "liang-xuexiang", years: "1810–1895", yearsNote: "Daoguang to Guangxu reigns [S5]; 1810–1895 [S26][S22]; 1790–1860 [S2]", note: "From Haiyang county; an escort (biaoshi); probably the first to teach openly. His three manuscripts credit Wang Lang but do not name his own teacher [S26]. First to use the name 'Plum Blossom' [S2]."}
+  - {id: "liang-xuexiang", years: "1810–1895", yearsNote: "Daoguang to Guangxu reigns [S5]; 1810–1895 [S26][S22]; 1790–1860 [S2]", note: "From Haiyang county; an escort (biaoshi); probably the first to teach openly. His three manuscripts credit Wang Lang but do not name his own teacher [S26]. First to use the name 'Plum Blossom' [S2]. Baidu Baike: courtesy name Shupu, hall name Deshuntang; nicknamed One-eye Liang and Iron Hammer Liang; he broke with single-heir teaching and took many students [bdbk-liang-xuexiang]."}
   - {id: "jiang-hualong", born: 1855, died: 1924, note: "Taught in Laiyang, Yantai and Dalian [S26]. With Song Zide and the Long Fist man Li Danbai 李丹白 developed Quanzhong Zhaiyao 拳中摘要 [S26]. Claimed origin of Eight Step (DISPUTED) [S2][S27]."}
   - {id: "liang-jingchuan"}
   - {id: "sun-yuanchang"}
@@ -163,7 +179,7 @@ people:
   - {id: "lin-shichun"}
   - {id: "ding-zicheng"}
   - {id: "feng-huanyi", note: "Renamed Jiang Hualong's 'Liuhe Quan' as Eight Step, per Profatilov (JAMA) quoted on the forum [S27]."}
-  - {id: "wei-xiaotang", note: "Taiwan. First verifiable Eight Step teacher [S2][S27]. Wrote 《八步螳螂拳》 (逸文出版社) [S5]."}
+  - {id: "wei-xiaotang", yearsNote: "23 July 1902 – 2 March 1984 [bdbk-wei-xiaotang]", note: "Taiwan. First verifiable Eight Step teacher [S2][S27]. Wrote 《八步螳螂拳》 (逸文出版社) [S5]. Baidu Baike: born Wei Yantong of Qixia; learned Eight Step from Feng Huanyi; taught in Shanghai 1930–1936 and in Taipei from 1950 [bdbk-wei-xiaotang]."}
   - {id: "chow-ah-nam", years: "c. 1800", note: "Said to have trained at Southern Shaolin (LEGEND) [S28]."}
   - {id: "wong-fook-go"}
   - {id: "lau-soei", born: 1866, died: 1942, note: "Recognised as founding teacher of modern Chow Gar. Chow Gar and Chu Gar disagree over whether he taught Chu Gar [S28]. A claimed link between Kwong Sai Jook Lum and 'Lau Shui' (so spelled; the file does not say it is the same man) has been refuted [S28]."}
@@ -180,7 +196,7 @@ people:
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
   - {id: "ma-hanqing", note: "Beijing Ma style (Ma Pai) praying mantis; father of Ma Lei [rsf-ma-lei]."}
   - {id: "ma-lei", note: "Younger son of Ma Hanqing; led the Beijing Tanglang Quan Association; died in Beijing on 19 July 2009, aged 50 [rsf-ma-lei]."}
-  - {id: "zhao-zhu", note: "赵珠 [cdk-taiji-mantis]."}
+  - {id: "zhao-zhu", note: "赵珠 [cdk-taiji-mantis]. Baidu Baike names Zhao Zhu, Li Bingxiao's disciple, as Liang Xuexiang's teacher; Zhao Qilu is also called Zhao Zhu. No source here says they are one man, so both stay [bdbk-liang-xuexiang]."}
 
   - {id: "chiu-chuk-kai"}
   - {id: "paul-eng"}
@@ -209,12 +225,12 @@ people:
   - {id: "tony-chuy"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
-  - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]."}
-  - {teacher: "liang-xuexiang", student: "jiang-hualong", kind: "student", source: "s5"}
-  - {teacher: "liang-xuexiang", student: "liang-jingchuan", kind: "student", source: "s2"}
-  - {teacher: "liang-xuexiang", student: "sun-yuanchang", kind: "student", source: "s2"}
-  - {teacher: "liang-xuexiang", student: "hao-hong", kind: "student", source: "s2"}
-  - {teacher: "liang-xuexiang", student: "xiu-kunshan", kind: "student", source: "s2"}
+  - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
+  - {teacher: "liang-xuexiang", student: "jiang-hualong", kind: "student", source: "s5", note: "Also: bdbk-liang-xuexiang."}
+  - {teacher: "liang-xuexiang", student: "liang-jingchuan", kind: "student", source: "s2", note: "Also: bdbk-liang-xuexiang."}
+  - {teacher: "liang-xuexiang", student: "sun-yuanchang", kind: "student", source: "s2", note: "Also: bdbk-liang-xuexiang."}
+  - {teacher: "liang-xuexiang", student: "hao-hong", kind: "student", source: "s2", note: "Also: bdbk-liang-xuexiang."}
+  - {teacher: "liang-xuexiang", student: "xiu-kunshan", kind: "student", source: "s2", note: "Also: bdbk-liang-xuexiang."}
   - {teacher: "liang-xuexiang", student: "hao-lianru", kind: "student", source: "s2", note: "The source names him as 郝蓮茹."}
   - {teacher: "liang-xuexiang", student: "cao-zuohou", kind: "student", source: "s22", note: "Brown adds him [S22]."}
   - {teacher: "song-zide", student: "cui-shoushan", kind: "student", source: "s2", note: "S2 says Song Zide's line 'leads to' Cui Shoushan; a direct tie is not stated."}
@@ -236,7 +252,7 @@ links:
   - {teacher: "wei-san", student: "lin-shichun", kind: "student", source: "s2", note: "Also: S22."}
   - {teacher: "lin-shichun", student: "ding-zicheng", kind: "student", source: "s2", note: "Also: S22."}
   - {teacher: "jiang-hualong", student: "feng-huanyi", kind: "uncertain", source: "s2", note: "Disputed. Also: S27. Eight Step origin DISPUTED. Profatilov (JAMA, quoted on the forum): Jiang Hualong blended Mantis, Bagua, Xingyi and Tongbei c. 1912 as 'Liuhe Quan', and Feng Huanyi renamed it [S27]. Other posters dispute this [S27]. English Wikipedia calls the Jiang Hualong origin weaker than the Wei Xiaotang line [S2]."}
-  - {teacher: "feng-huanyi", student: "wei-xiaotang", kind: "student", source: "s2", note: "Also: S27."}
+  - {teacher: "feng-huanyi", student: "wei-xiaotang", kind: "student", source: "s2", note: "Also: S27. Also: bdbk-wei-xiaotang."}
   - {teacher: "chow-ah-nam", student: "wong-fook-go", kind: "student", source: "s28"}
   - {teacher: "wong-fook-go", student: "lau-soei", kind: "student", source: "s28"}
   - {teacher: "lau-soei", student: "ip-shui", kind: "student", source: "s28"}

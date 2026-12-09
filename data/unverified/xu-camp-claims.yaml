@@ -11,6 +11,7 @@ history:
   - {text: "Le style taiji is said to come from a Qing master Le Rei Dong, a brother of the emperor who taught the royal family. Yu Pei Kuan learned it from Zhang Wan Shen from 1975, and Zhou Hong is called an indoor student of Zhang Wang Shen, perhaps the same man spelled two ways.", source: sm-xu-camp-2010}
   - {text: "Guo Shu Pu learned Daoist arts at the White Cloud Temple in Beijing from a Daoist master printed as Qu Kei Zhang Ke; Shi Shen Lin learned Wudang sword in 1984 from a Daoist grandmaster printed as Qu Ku Zhang. The two may be one man.", source: sm-xu-camp-2010}
   - {text: "Wu Yi Hui is called the founder of Liu He Ba Fa; other accounts trace the art further back, so only his teaching of Zhang Chang Xin enters the lineage.", source: sm-yun-yinsen}
+  - {text: "Shi Shen Lin also studied with a grandmaster An Ji Hai before the revolution; the wiki's An Jihai, a student of Gao Yisheng, may or may not be the same man.", source: sm-xu-camp-2010}
   - {text: "George Xu also learned Cotton Fist from Yang Tian Gui, which his own account does not mention.", source: sm-xu-camp-2010}
 read:
   - {title: "George Xu China Camp 2010: the masters' biographies", url: "https://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm", kind: original}
@@ -33,3 +34,4 @@ claims:
   - {teacher: {name: "Qu Kei Zhang Ke"}, student: {id: guo-shupu}, kind: student, note: "Daoist arts, White Cloud Temple, Beijing", source: sm-xu-camp-2010}
   - {teacher: {name: "Qu Ku Zhang"}, student: {id: shi-shenlin}, kind: student, note: "Wudang sword, 1984", source: sm-xu-camp-2010}
   - {teacher: {name: "Yang Tian Gui"}, student: {id: george-xu}, kind: student, note: "Cotton Fist", source: sm-xu-camp-2010}
+  - {teacher: {name: "An Ji Hai"}, student: {id: shi-shenlin}, kind: student, note: "before the revolution; taiji or baji", source: sm-xu-camp-2010}

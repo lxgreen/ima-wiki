@@ -5,11 +5,116 @@ name: Chaquan
 hanzi: 查拳
 alsoKnownAs: [Cha Quan, Zha Quan]
 family: Northern arts
-summary: A start only. The one set the Central Martial Arts Institute's 1929 teaching manual gives; add the other sets of your line yourself.
+summary: "The sets and weapons of Chaquan as two encyclopedias list them, with the one set the Central Martial Arts Institute's 1929 teaching manual gives. The three branches (Zhang, Yang and Li) teach different sets; add those of your line yourself."
 sources:
   - {title: "國術教範查拳 (A Martial Arts Teaching Manual for Chaquan)", by: "Wu Zhiqing, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2017/09/30/chaquan-4/"}
+  - {title: "查拳 (Chaquan)", by: "Baidu Baike", url: "https://baike.baidu.com/item/%E6%9F%A5%E6%8B%B3/643627"}
+  - {title: "查拳 (Chaquan)", by: "Chinese Wikipedia", url: "https://zh.wikipedia.org/wiki/%E6%9F%A5%E6%8B%B3"}
 sections:
   - name: Sets
-    note: "The manual teaches the fourth set alone. The other sets are not in any book read."
+    note: "The manual teaches the fourth set alone. Both encyclopedias name ten sets, each with a main and a secondary form; they differ on the names of the fifth and tenth. Baidu Baike adds that some branches call the fourth set the mother set; Chinese Wikipedia gives that name to the first."
     items:
-      - Fourth set of Chaquan | 四路查拳
+      - {name: Fourth set of Chaquan, hanzi: 四路查拳, note: "Named Shengping 升平; Baidu Baike calls it the most widely practised set."}
+      - {name: "Muzi, the first set", hanzi: 母子}
+      - {name: "Xingshou, the second set", hanzi: 行手}
+      - {name: "Feijiao, the third set", hanzi: 飞脚}
+      - {name: "Guandong, the fifth set", hanzi: 关东, note: "Chinese Wikipedia names the fifth set Feihu 飞虎."}
+      - {name: "Maifu, the sixth set", hanzi: 埋伏}
+      - {name: "Meihua, the seventh set", hanzi: 梅花}
+      - {name: "Lianhuan, the eighth set", hanzi: 连环}
+      - {name: "Longbaiwei, the ninth set", hanzi: 龙摆尾}
+      - {name: "Chuanquan, the tenth set", hanzi: 串拳, note: "Chinese Wikipedia names it Chuantong 串通."}
+  - name: Foundation sets
+    note: "As Baidu Baike groups them."
+    items:
+      - Wubuquan | 五步拳
+      - Wuhuquan | 五虎拳
+      - Quan da sifang | 拳打四方
+      - Liuluzhuan | 六路转
+      - Quanshu ershi fa | 拳术二十法
+      - Huachao | 滑抄
+      - Chaohua | 抄滑
+      - Tantui | 弹腿
+      - Tantui secondary set | 四路弹腿副拳
+  - name: Other open-hand sets
+    note: "As Baidu Baike groups them."
+    items:
+      - Tuiquan | 腿拳
+      - Huaquan | 滑拳
+      - Hongquan | 洪拳
+      - Paoquan | 炮拳
+      - Huangying jiazi | 黄莺架子
+      - Liujiao shi | 六角势
+      - Ershisi shi | 二十四势
+      - Laojia quan | 老架拳
+      - Wuyao sanxue quan | 五遥三穴拳
+      - Jieshou quan | 截手拳
+      - Ying ba shi | 硬八式
+      - Ruan ba shi | 软八式
+      - Sanxing quan | 三星拳
+      - Qixing quan | 七星拳
+      - Jiuwei quan | 九巍拳
+      - Gaozu quan | 高祖拳
+      - Puji quan | 扑击拳
+  - name: Weapon sets
+    note: "As Baidu Baike groups them."
+    items:
+      - name: Broadsword
+        items:
+          - Cha dao | 查刀
+          - Wuhu qunyang dao | 五虎群羊刀
+          - Simen dao | 四门刀
+          - Chansi shuangdao | 缠丝双刀
+          - Chunqiu dadao | 春秋大刀
+          - Guangong shiba dao | 关公十八刀
+          - Pudao | 朴刀
+      - name: Spear
+        items:
+          - {name: Suohou qiang, hanzi: 锁喉枪, note: "Also called Suokou qiang 锁口枪."}
+          - Liutang qiang | 六趟枪
+          - Da huaqiang | 大花枪
+      - name: Staff
+        items:
+          - Panlong gun | 盘龙棍
+          - Wuhu qunyang gun | 五虎群羊棍
+      - name: Sword
+        items:
+          - {name: Kunwu jian, hanzi: 昆吾剑, note: "Also called the first Cha sword set."}
+          - Sancai jian | 三才剑
+          - Sanlu cha jian | 三路查剑
+          - Erlong jian | 二龙剑
+          - Chuanlin jian | 穿林剑
+          - Changshui kunwu jian | 长睡昆吾剑
+          - Longxing shuangjian | 龙形双剑
+          - Kunwu shuangjian | 昆吾双剑
+          - Chuanlin shuangjian | 穿林双剑
+      - name: Other weapons
+        items:
+          - Yueya chan | 月牙铲
+          - Tang | 镗
+          - Lanma jue | 栏马鐝
+          - Fengyang gou | 凤阳钩
+          - Juanlian gou | 眷镰钩
+          - Hushou shuanggou | 护手双钩
+  - name: Partner sets
+    note: "As Baidu Baike groups them."
+    items:
+      - Wuhu shuangren duiquan | 五虎双人对拳
+      - Chaquan wushou | 查拳五手
+      - Ershi fa duida | 二十法对打
+      - Po tantui | 破弹腿
+      - Tantui secondary set, partnered | 四路弹腿副拳对练
+      - Liuhe zhang | 六合掌
+      - Liulu duanda | 六路短打
+      - Shi'er na | 十二拿
+      - Fourth set of Chaquan, partnered | 四路查拳对练
+      - {name: Luhan duida, hanzi: 鲁汉对打, note: "Also called Lu Bajie 鲁八杰."}
+      - Kang batui duida | 康八腿对打
+      - Duizha qiang | 对扎枪
+      - Duishuai gun | 对摔棍
+      - Duici jian | 对刺剑
+      - Mo mei dao po qiang | 抹眉刀破枪
+      - Pudao jin qiang | 朴刀进枪
+      - Dandao jin pudao | 单刀进朴刀
+      - Tang jin qiang | 镗进枪
+      - Dachan jin qiang | 大铲进枪
