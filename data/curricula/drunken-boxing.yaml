@@ -11,6 +11,7 @@ taughtIn:
 sources:
   - {title: Drunken boxing, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Drunken_boxing"}
   - {title: 醉拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/醉拳"}
+  - {title: 耿德海, by: Baidu Baike, url: "https://baike.baidu.com/item/%E8%80%BF%E5%BE%B7%E6%B5%B7"}
   - {title: "Style Fundamentals: Zui Quan", by: Académie Wukong Wushu, url: "https://wukongwushu.com/style-fundamentals-zui-quan/", year: 2020}
 sections:
   - name: Hands and steps
@@ -40,5 +41,10 @@ sections:
       - Taibai Zuijiu | 太白醉酒
       - Lu Zhishen Zui Da Shanmen | 鲁智深醉打山门
       - Zui Luohan | 醉羅漢
+      - {name: Da Zui, hanzi: 大醉, note: "Hak Fu Mun, from Wong Cheung (Chinese Wikipedia)."}
+      - {name: Zui She, hanzi: 醉蛇, note: "Hak Fu Mun: drunken eight immortals mixed with snake boxing (Chinese Wikipedia)."}
+      - {name: Si Da Bo, hanzi: 四大跛, note: "Hung Fut, grown out of its eight immortals set (Chinese Wikipedia)."}
+      - {name: Taiyi Zui Quan, hanzi: 太乙醉拳, note: "Taiyi school, Taiwan (Chinese Wikipedia)."}
+      - {name: Zui Hou, hanzi: 醉猴, note: "Drunken monkey, one of the five monkey forms of Dasheng Pigua (Chinese Wikipedia, Baidu Baike)."}
   - name: Weapons
     items: [Drunken staff, Drunken sword]
