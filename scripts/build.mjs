@@ -321,6 +321,7 @@ function citeBox(path, title, editFile) {
 // Section pages under the start page, for the breadcrumb trail search engines show above a result.
 const SECTION = Object.fromEntries(NAV.map(([href, label]) => [href.slice(1, -1), label]));
 SECTION.books = "Classic texts";
+SECTION.unverified = "Unverified";
 const crumbs = (path, title) => {
   const [sec, ...rest] = path.split("/");
   if (!path || !rest.length || !SECTION[sec]) return "";
@@ -793,6 +794,75 @@ const freeReads = d.reading
   .map((r) => `<li><strong>${esc(r.title)}</strong>${r.hanzi ? ` <span class="hanzi">${esc(r.hanzi)}</span>` : ""} <span class="sub">${esc(r.author.name)}${hanziOf(r.author)}</span><ul>${r.links.map((l) => `<li><span class="chip">${esc(l.kind)}</span> <a href="${esc(l.url)}" rel="nofollow">${esc(l.title)}</a></li>`).join("")}</ul></li>`)
   .join("");
 
+
+// ---- Unverified charts ---------------------------------------------------------------------
+// A chart kept whole because nobody has checked it: every link as the chart draws it, each set
+// against every lineage in the wiki. Nothing here enters a lineage without a second source.
+
+const charts = d.unverified.filter((c) => c.doc.id);
+const LBY = new Map();
+for (const l of lineages) for (const x of l.links ?? []) LBY.set(x.student, [...(LBY.get(x.student) ?? []), { ...x, l }]);
+function compareAll(k) {
+  if (!k.teacher.id || !k.student.id) return { mark: "out", text: "" };
+  const ls = LBY.get(k.student.id) ?? [];
+  if (!ls.length) return { mark: "new", text: "not drawn in any lineage of the wiki" };
+  const hit = ls.filter((x) => x.teacher === k.teacher.id);
+  if (hit.length) return { mark: "same", text: "" };
+  const at = [...new Map(ls.map((x) => [x.teacher, x])).values()];
+  return { mark: "diff", text: `the wiki draws ${people.get(k.student.id)?.name} under ${at.map((x) => `${personLink(x.teacher)}${x.kind !== "disciple" && x.kind !== "student" ? ` (${esc(x.kind)})` : ""}`).join(" and ")}` };
+}
+const whoH = (x) => `${who(x)}${!x.id && x.hanzi && x.hanzi !== x.name ? ` <span class="hanzi">${esc(x.hanzi)}</span>` : ""}`;
+
+function chartPage({ doc: c, file }) {
+  const srcNo = new Map((c.sources ?? []).map((s, i) => [s.id, i + 1]));
+  const cite = (sid) => (sid && srcNo.has(sid) ? sup([{ s: c.sources[srcNo.get(sid) - 1], n: srcNo.get(sid), href: "" }]) : "");
+  const claims = c.claims ?? [];
+  const kids = new Map();
+  const hasT = new Set();
+  for (const k of claims) {
+    kids.set(kKey(k.teacher), [...(kids.get(kKey(k.teacher)) ?? []), k]);
+    hasT.add(kKey(k.student));
+  }
+  const roots = [...new Set(claims.map((k) => kKey(k.teacher)))].filter((t) => !hasT.has(t));
+  const tally = { same: 0, diff: 0, new: 0, out: 0 };
+  const shown = new Set();
+  const node = (x, via, up) => {
+    const c2 = via ? compareAll(via) : null;
+    if (c2) tally[c2.mark]++;
+    const key = kKey(x);
+    const tag = via && via.kind !== "student" && via.kind !== "disciple" ? ` <span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
+    const ks = up.has(key) ? [] : kids.get(key) ?? [];
+    const again = ks.length && shown.has(key);
+    shown.add(key);
+    const head = `${whoH(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${c2 && (c2.mark === "diff" || c2.mark === "new") ? `<div class="cmp cmp-${c2.mark}">${c2.mark === "diff" ? "Differs: " : ""}${c2.text}</div>` : ""}${again ? `<div class="cmp">Students listed above, under the first teacher the chart gives.</div>` : ""}`;
+    const sub = again ? "" : ks.map((k) => node(k.student, k, new Set([...up, key]))).join("");
+    return `<li class="${via ? `link-${esc(via.kind)}` : ""}${c2 ? ` m-${c2.mark}` : ""}">${head}${sub ? `<ul>${sub}</ul>` : ""}</li>`;
+  };
+  const trees = roots.map((r) => {
+    const top = claims.find((k) => kKey(k.teacher) === r).teacher;
+    return `<ul class="tree book-tree">${node(top, null, new Set())}</ul>`;
+  }).join("");
+  const reads = (c.read ?? []).map((r) => `<li><span class="chip">${esc(r.kind)}</span> <a href="${esc(r.url)}" rel="nofollow">${esc(r.title)}</a></li>`).join("");
+  const body = `
+<p class="crumb"><a href="/unverified/">Unverified</a></p>
+<h1 class="title">${esc(c.title)}${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</h1>
+<p class="byline">${esc(c.author)} · <span class="year">${esc(c.year)}</span>${cite(c.yearSource)}</p>
+<p class="chips"><span class="chip unv">Unverified</span> <span class="chip">${claims.length} links</span></p>
+<p class="lead">${esc(c.summary)}</p>
+<h2>History of the chart</h2>
+<ul class="claim-notes">${(c.history ?? []).map((h) => `<li>${esc(h.text)}${cite(h.source)}</li>`).join("")}</ul>
+<h2>See the original</h2>
+<ul class="reads">${reads}</ul>
+<p class="sub">The chart is linked, never copied. The tree below is the wiki's own, drawn from the links the chart gives.</p>
+<p class="sub">This chart is not part of the wiki's data: it stays out of the downloadable data file, the name search and the lineages. Only links that another source confirms are in the data, each citing this chart beside that source.</p>
+<h2>Who taught whom, as the chart tells it</h2>
+<p class="cmp-sum">Against all lineages in the wiki: <strong>${tally.same}</strong> links drawn the same, <strong class="red">${tally.diff}</strong> differ, <strong>${tally.new}</strong> not drawn there, <strong>${tally.out}</strong> with a name the wiki has no page for. A link from this chart enters a lineage only when another source says the same.</p>
+${trees}
+<h2>Sources</h2>
+<ol class="sources">${(c.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
+  page(`unverified/${c.id}`, { cite: true, title: `${c.title} (unverified chart)`, body, editFile: file, description: `${c.title} ${c.hanzi ?? ""}: ${c.summary}`, ogType: "article" });
+}
+
 // ---- Articles (Markdown) -------------------------------------------------------------------
 
 function articlePage(path, mdFile, editFile, after = "", fill = {}) {
@@ -811,6 +881,9 @@ for (const L of d.lineages) for (const x of L.doc.lines ?? []) linePage(L, x);
 d.people.forEach(personPage);
 d.curricula.forEach(curriculumPage);
 books.forEach(bookPage);
+charts.forEach(chartPage);
+const chartList = `<ul class="reads">${charts.map(({ doc: c }) => `<li><a href="/unverified/${c.id}/">${esc(c.title)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""} <span class="sub">${esc(c.author)}, ${esc(c.year)} · ${(c.claims ?? []).length} links</span></li>`).join("")}</ul>`;
+page("unverified", { title: "Unverified", description: "Charts of who taught whom that no second source has checked yet, kept whole with their history and set against the wiki's lineages.", body: `<h1 class="title">Unverified</h1><p class="lead">Charts of who taught whom that no second source has checked yet. Each is kept whole, with its history, and every link is set against the wiki's lineages. A link enters a lineage only when another source says the same.</p><p class="sub">Unverified charts are shown here only: they are not in the downloadable data file, the name search or the lineages.</p>${chartList}` });
 page("books", { title: "Classic texts", description: "Old books and inscriptions behind the internal martial arts: what each says about who taught whom and what was taught, checked against the text.", body: `<h1 class="title">Classic texts</h1><p class="lead">Old books and inscriptions behind the arts: what each one says about who taught whom and what was taught, checked against the text and linked, never copied.</p>${bookList}<h2>Books about the arts</h2><p class="sub">Modern studies and translations that historians and teachers cite as standard references. Each was checked at the linked page.</p>${bibList}<h2>More to read, free</h2><p class="sub">Old texts the wiki has no page for yet, free to read online: originals and translations, linked, never copied.</p><ul class="reads free-reads">${freeReads}</ul><p class="sub">Next: Huang Baijia's Internal School boxing method, each added once checked against the original.</p>` });
 
 const families = new Map();
@@ -822,7 +895,7 @@ const curriculaList = famOrder
   .join("");
 const lineageList = `<ul class="cols">${[...lineages].sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} teachers</span></li>`).join("")}</ul>`;
 
-page("lineages", { title: "Lineages", description: `Who taught whom in ${lineages.length} martial arts, art by art. Every teacher and student link names its source.`, body: `<h1 class="title">Lineages</h1><p class="lead">Who taught whom, art by art. Every link names its source.</p>${lineageList}` });
+page("lineages", { title: "Lineages", description: `Who taught whom in ${lineages.length} martial arts, art by art. Every teacher and student link names its source.`, body: `<h1 class="title">Lineages</h1><p class="lead">Who taught whom, art by art. Every link names its source.</p>${lineageList}<h2>Unverified</h2><p class="sub">Charts no second source has checked yet, kept whole and set against these lineages.</p>${chartList}` });
 page("curricula", { title: "Curricula", description: `Outlines of what ${d.curricula.length} martial arts teach: names of practices in groups, from named sources.`, body: `<h1 class="title">Curricula</h1><p class="lead">Outlines of what each art teaches: names of practices in groups, from named sources, without amounts.</p>${curriculaList}` });
 
 const byLetter = new Map();
@@ -1087,7 +1160,7 @@ const search = [
   ...books.map(({ doc: b }) => ({ n: b.title, a: [b.hanzi, b.author.name, b.year].filter(Boolean).join(" "), u: `/books/${b.id}/`, k: "text" })),
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
 ];
-const urls = ["/", "/books/", ...books.map((b) => `/books/${b.doc.id}/`), "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/", "/recent/",
+const urls = ["/", "/books/", ...books.map((b) => `/books/${b.doc.id}/`), "/unverified/", ...charts.map((c) => `/unverified/${c.doc.id}/`), "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/", "/recent/",
   ...lineages.flatMap((l) => [`/lineages/${l.id}/`, ...(l.lines ?? []).map((x) => lineUrl(l, x))]), ...d.people.map((p) => personUrl(p.id)),
   ...d.curricula.map((c) => `/curricula/${c.doc.id}/`)];
 writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
@@ -1095,6 +1168,14 @@ writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE
 writeFileSync(join(OUT, "search.json"), JSON.stringify(search));
 writeFileSync(join(OUT, "stats.json"), JSON.stringify({ pages: pageCount, people: d.people.length, links, lineages: lineages.length, curricula: d.curricula.length }, null, 2));
 const bundle = writeBundle(d, OUT, SITE);
+// Unverified charts stay out of the data file (and so out of Gong and every reuser): only the site shows them.
+for (const f of [BUNDLE_PATH, "search.json"]) {
+  const out = readFileSync(join(OUT, f), "utf8");
+  for (const { doc: c } of charts) if (out.includes(JSON.stringify(c.summary)) || (c.history ?? []).some((h) => out.includes(JSON.stringify(h.text)))) {
+    console.error(`${f}: holds the unverified chart "${c.title}"; it must stay out of the data file.`);
+    process.exit(1);
+  }
+}
 console.log(`Chinese font cut to ${hanFont.chars} characters (${Math.round(hanFont.bytes / 1024)} KB).`);
 console.log(`Built ${pageCount} pages into dist/, and ${BUNDLE_PATH} (data version ${bundle.version}).`);
 if (!existsSync(join(OUT, "index.html"))) process.exit(1);

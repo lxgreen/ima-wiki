@@ -16,12 +16,13 @@ const ids = new Map();
 const add = (id, what) => id != null && ids.set(String(id), what);
 for (const p of d.people) add(p.id, "person id");
 for (const s of d.peopleSources) add(s.id, "source id");
-for (const { doc } of [...d.lineages, ...d.curricula, ...d.books, ...d.bios]) {
+for (const { doc } of [...d.lineages, ...d.curricula, ...d.books, ...d.unverified, ...d.bios]) {
   for (const s of doc.sources ?? []) add(s.id, "source id");
 }
 for (const { doc } of d.lineages) add(doc.id, "lineage id");
 for (const { doc } of d.curricula) add(doc.id, "curriculum id");
 for (const { doc } of d.books) add(doc.id, "book id");
+for (const { doc } of d.unverified) add(doc.id, "chart id");
 
 // A word that is an id: an id with a hyphen, as the data spells it (lower case), or a bracketed id
 // ("[bj]", "[BJ]"); "S" + number ("S11") is always a source ref. A plain word that happens to be an

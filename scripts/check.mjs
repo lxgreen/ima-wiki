@@ -124,6 +124,23 @@ for (const { file, doc } of d.books) {
   if (doc.compareWith && !d.lineages.some((l) => l.doc.id === doc.compareWith)) err(file, `compareWith: unknown lineage "${doc.compareWith}"`);
 }
 
+// Unverified charts: kept whole, each link as the chart draws it.
+for (const { file, doc } of d.unverified) {
+  const sids = new Set((doc.sources ?? []).map((s) => s.id));
+  const known = new Set(d.people.map((p) => p.id));
+  const needSrc = (sid, what) => { if (!sids.has(sid)) err(file, `${what}: unknown or missing source "${sid}"`); };
+  if (!doc.id || !doc.title) err(file, "needs id and title");
+  needSrc(doc.yearSource, "year");
+  for (const h of doc.history ?? []) needSrc(h.source, "history");
+  for (const k of doc.claims ?? []) {
+    for (const x of [k.teacher, k.student]) {
+      if (x?.id && !known.has(x.id)) err(file, `claim: unknown person "${x.id}"`);
+      if (!x?.id && !x?.name) err(file, "claim: a person needs id or name");
+    }
+    needSrc(k.source, "claim");
+  }
+}
+
 // Free reading list: a title, an author and https links of a known kind.
 const READ_KINDS = new Set(["original", "translation", "study"]);
 for (const [i, r] of d.reading.entries()) {
