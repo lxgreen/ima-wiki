@@ -108,13 +108,13 @@ people:
   - {id: "jee-sin", note: "Legendary figure. LEGEND: monk at a Southern Shaolin temple (characters from [S13])."}
   - {id: "hung-hei-gun", note: "Legendary figure. LEGEND: combined tiger with the crane learned from his wife, giving 'Tiger-Crane' [S12]. zh.wikipedia: the claim that he founded the style 'began as a legend' [S13]."}
   - {id: "fong-wing-chun", note: "Legendary figure. LEGEND: Hung Hei-gun's wife; equated with Fang Qiniang of the White Crane story [S12]."}
-  - {id: "luk-ah-choi", years: "not found", note: "Semi-legendary: en.wikipedia lists him among legendary Shaolin students [S12]; zh.wikipedia says he taught Wong Tai at Hoi Tong temple in old age [S13]."}
-  - {id: "wong-tai", years: "ca. 1782–1867 (zh.wikipedia, uncited there) [S13]"}
-  - {id: "wong-kei-ying", born: 1810, died: 1886, note: "Dates from zh.wikipedia, uncited there [S13]. One of the 'Ten Tigers of Canton' [S12][S14]; credited with the Tiger-Crane Double Form 虎鶴雙形拳 [S13]."}
+  - {id: "luk-ah-choi", note: "Semi-legendary: en.wikipedia lists him among legendary Shaolin students [S12]; zh.wikipedia says he taught Wong Tai at Hoi Tong temple in old age [S13]."}
+  - {id: "wong-tai", years: "c. 1782–1867", yearsNote: "c. 1782–1867, given without a source of its own [S13]"}
+  - {id: "wong-kei-ying", born: 1810, died: 1886, note: "The dates are given without a source of their own [S13]. One of the 'Ten Tigers of Canton' [S12][S14]; credited with the Tiger-Crane Double Form 虎鶴雙形拳 [S13]."}
   - {id: "tit-kiu-saam", born: 1813, died: 1886, note: "Bridge-hand master from Nanhai."}
   - {id: "lam-fuk-sing", note: "Passed the Iron Wire form 鐵線拳 to Wong Fei-hung."}
-  - {id: "wong-fei-hung", years: "9 Jul 1847 – 17 Apr 1925 [S14]; 1847–1924 [S13][S15]", note: "Po Chi Lam 寶芝林 clinic opened 1886, destroyed 1924 [S14]. Systematised four core routines: Taming the Tiger, Tiger-Crane, Five Animals, Iron Wire [S12]. Wife Mok Kwai-lan 莫桂蘭 [S14]. Judkins: very little concrete information a historian would accept; fame mostly posthumous, his popular image largely a media creation [S15]. 'Tiger after the Ten Tigers' title sourced only to a self-published book [S14]."}
-  - {id: "lam-sai-wing", years: "1860–1943 [S16]; 1861–1943 [S13]", note: "Taught the Butchers' Association in Hong Kong from 1922; founded Nam Mou Athletic Association 1934 [S17] (the verification log notes S16 says invited about 1926, moved to Hong Kong 1928). Expanded Five Animals into the Ten Form fist [S12]."}
+  - {id: "wong-fei-hung", years: "1847–1925", yearsNote: "9 July 1847 – 17 April 1925 [S14]; 1847–1924 [S13][S15]", note: "Po Chi Lam 寶芝林 clinic opened 1886, destroyed 1924 [S14]. Systematised four core routines: Taming the Tiger, Tiger-Crane, Five Animals, Iron Wire [S12]. Wife Mok Kwai-lan 莫桂蘭 [S14]. Judkins: very little concrete information a historian would accept; fame mostly posthumous, his popular image largely a media creation [S15]. 'Tiger after the Ten Tigers' title sourced only to a self-published book [S14]."}
+  - {id: "lam-sai-wing", years: "1860–1943", yearsNote: "1860–1943 [S16]; 1861–1943 [S13]", note: "Taught the Butchers' Association in Hong Kong from 1922; founded Nam Mou Athletic Association 1934 [S17]. Expanded Five Animals into the Ten Form fist [S12]."}
   - {id: "leung-foon", note: "Student of Wong Fei-hung."}
   - {id: "dang-fong", note: "Student of Wong Fei-hung; a branch bears his name [S12]."}
   - {id: "ling-wan-kai", note: "Student of Wong Fei-hung."}
@@ -122,11 +122,11 @@ people:
   - {id: "lam-cho", born: 1910, died: 2012, note: "Lam Sai-wing's adopted nephew and successor; schools at Pottinger St (early 1930s) and the Blue House, Wan Chai (post-war) [S16][S17]."}
   - {id: "lam-chun-fai", note: "Son of Lam Cho; continued the line."}
   - {id: "chan-hon-chung", born: 1909, died: 1991, note: "Received Lam Sai-wing's system; gym 1938."}
-  - {id: "chiu-kau", years: "not found"}
+  - {id: "chiu-kau"}
   - {id: "chiu-chi-ling", note: "Son of Chiu Kau."}
   - {id: "chiu-wai", note: "Son of Chiu Kau."}
-  - {id: "lau-cham", years: "not found"}
-  - {id: "lau-kar-leung", years: "not found"}
+  - {id: "lau-cham"}
+  - {id: "lau-kar-leung"}
   - {id: "zhu-yuzhai", note: "Wrote the Wong Fei-hung biography 黃飛鴻別傳, a source of much later lore; co-author/publisher of Lam Sai-wing's manuals. No scholarly assessment of its reliability found."}
   - {id: "chiu-kow", born: 1895, died: 1995, note: "1895-1995 [cdk-chiu-wai]."}
   - {id: "siu-ying", born: 1904, died: 2002, note: "1904-2002 [cdk-chiu-wai]."}
@@ -139,7 +139,7 @@ people:
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
-  - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia; the research file treats Luk Ah-choi as semi-legendary (not marked LEGEND)."}
+  - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia. Luk Ah-choi is semi-legendary (not marked LEGEND)."}
   - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found'). Also: cdk-wfh-legacy (the author's view)."}
   - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5."}
   - {teacher: "tit-kiu-saam", student: "lam-fuk-sing", kind: "student", source: "s12", note: "Also: S13."}

@@ -55,9 +55,9 @@ people:
   - {id: "fang-zhonggong", note: "Legendary figure. LEGEND: Fang Qiniang's father, a Southern Shaolin monk or lay disciple skilled in 18 Luohan Hands who fled to Fujian after the temple's destruction [S1][S3]; possibly one person under several names. en.wikipedia's Fang Qiniang page calls him Fang Zhengdong and puts the destruction under Qianlong [S2]. Judkins: the Shaolin father is later folklore [S4]."}
   - {id: "chen-yonghua", note: "Legendary figure. In a zh.wikipedia variant story, teacher of Fang Qiniang as a daughter of the Chongzhen emperor hiding in Fuzhou."}
   - {id: "fang-qiniang", note: "Years: Kangxi era per the Yongchun gazetteer [S3]; teaching about 1660–1680 if the entry is from the 1684 edition (Judkins) [S4]; Shunzhi, Jiajing-reign and mid-17th-c. birth claims also exist [S1][S3] Gazetteer: she and her husband Zeng Si were banished to Yongchun, lived outside the west gate and taught there [S3]; Judkins reads the entry as 'Ding Number Seven', who taught 24 disciples [S4]. The entry names no style and no crane [S4]. Judkins: probably a real teacher; the crane story is later folklore [S4]. LEGEND: learned from watching a crane after her father's death [S1][S2]. Marriage DISPUTED: Zeng Si vs never married (Lee family Flying Crane) vs Hung Hei-gun (Hung Gar legend) [S1][S3]."}
-  - {id: "zeng-si", note: "Fang Qiniang's husband in the gazetteer [S3] (en.wikipedia marks the marriage 'citation needed' [S1]); third name in the Pan family line [S1]. The research file does not say whether he is the Zeng Sishu 曾四叔 of the Feeding Crane chain."}
-  - {id: "zheng-li", note: "Fang Qiniang's chief student, with his own gazetteer entry (Judkins) [S4]; characters from zh.wikipedia's lineage list [S3]. The research file does not say whether he is the Zheng Lishu 鄭禮叔 of the Feeding Crane chain."}
-  - {id: "pan-xian", note: "Romanisation added; the research file gives only characters. Lineage-internal list sourced to yongchunbaihechuen.com."}
+  - {id: "zeng-si", note: "Fang Qiniang's husband in the gazetteer [S3] (en.wikipedia marks the marriage 'citation needed' [S1]); third name in the Pan family line [S1]. The sources do not say whether he is the Zeng Sishu 曾四叔 of the Feeding Crane chain."}
+  - {id: "zheng-li", note: "Fang Qiniang's chief student, with his own gazetteer entry (Judkins) [S4]; characters from zh.wikipedia's lineage list [S3]. The sources do not say whether he is the Zheng Lishu 鄭禮叔 of the Feeding Crane chain."}
+  - {id: "pan-xian", note: "Romanisation added; the source gives only characters. Lineage-internal list sourced to yongchunbaihechuen.com."}
   - {id: "pan-duijin", note: "Romanisation added. The list continues '… → 潘瓊琪'."}
   - {id: "zeng-sishu"}
   - {id: "zheng-lishu"}
@@ -69,11 +69,11 @@ people:
   - {id: "liu-zhangyi", note: "Last named in the en/zh chain; zh.wikipedia continues the Liu family line to Liu Hanhong 劉瀚霟 [S3]."}
   - {id: "lin-shixian", note: "Taught Yongchun crane in Fuzhou at the end of the Qing; zh.wikipedia calls him '6th generation' from Wang Daxing 王打興 [S3]."}
   - {id: "pan-yuba", note: "Blended in Luohan boxing and created Crying Crane."}
-  - {id: "xie-zhongxiang", years: "born 1852 per Zhou Kunmin [S8]", note: "Of Changle [S1][S3]."}
+  - {id: "xie-zhongxiang", years: "born 1852", yearsNote: "born 1852 per Zhou Kunmin [S8]", note: "Of Changle [S1][S3]."}
   - {id: "fang-shipei", note: "Created Shaking Crane at the end of the Qing by combining the four crane styles; teacher not named. His descendants met Wang Xiangzhai in 1913."}
   - {id: "fang-yongcang", note: "Shaking Crane, Fujian; relation to Fang Shipei not stated."}
   - {id: "wang-xiangzhai", note: "Visited Fang Yongcang in Fujian in 1923, years before founding Yiquan."}
-  - {id: "higaonna-kanryo", years: "1853–1915 per Zhou Kunmin [S8]"}
+  - {id: "higaonna-kanryo", years: "1853–1915", yearsNote: "1853–1915 per Zhou Kunmin [S8]"}
   - {id: "miyagi-chojun"}
   - {id: "zhou-zihe"}
   - {id: "kanbun-uechi", note: "Studied 'Pangai-noon' in Fuzhou; en.wikipedia calls the White Crane link vague [S1]."}

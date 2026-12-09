@@ -176,14 +176,14 @@ people:
   - {id: "yim-wing-chun", note: "Legendary figure. LEGEND. Wikipedia calls her a 'mythical progenitor' [S1]. Judkins: the oldest written version of the story is Ip Man's own 1960s manuscript; Ip Man probably wrote it down but did not invent it [S2][S4]."}
   - {id: "leung-bok-chao", note: "Legendary figure. LEGEND: Yim Wing-chun's husband."}
   - {id: "leung-lan-kwai", note: "Legendary figure. LEGEND. zh.wikipedia writes the name 梁桂蘭."}
-  - {id: "wong-wah-bo", years: "not found", note: "Opera performer; semi-documented. Also appears as the last link of the Ng Mui legend chain."}
-  - {id: "leung-yee-tai", years: "not found", note: "Opera performer; semi-documented."}
-  - {id: "leung-jan", years: "1826–1901 [S6]; en.wikipedia infobox born 1821, body 1826 [S7]", note: "Foshan pharmacist/physician from Gulao 古勞, Heshan. One of the earliest people a historian treats as independently verifiable [S2]."}
+  - {id: "wong-wah-bo", note: "Opera performer; semi-documented. Also appears as the last link of the Ng Mui legend chain."}
+  - {id: "leung-yee-tai", note: "Opera performer; semi-documented."}
+  - {id: "leung-jan", years: "1826–1901", yearsNote: "1826–1901 [S6]; 1821 or 1826 to 1901 [S7]", note: "Foshan pharmacist/physician from Gulao 古勞, Heshan. One of the earliest people a historian treats as independently verifiable [S2]."}
   - {id: "chan-wah-shun", born: 1849, died: 1913, note: "Dates from [S6]; [S7] gives none. Taught from 1904 [S6]; high fees, few students (Ip Man said 16) [S2]. Had a stroke in 1909 [S5]."}
   - {id: "leung-bik", born: 1845, died: 1911, note: "Son of Leung Jan; characters as given on en.wikipedia. Internal oddity: born 1845 to a father born 1821/1826 as given [S7]."}
-  - {id: "ng-chung-so", years: "not found", note: "Chan Wah-shun's senior student."}
+  - {id: "ng-chung-so", note: "Chan Wah-shun's senior student."}
   - {id: "chan-yiu-min", born: 1884, died: 1942, note: "Chan Wah-shun's son; moved to Wuzhou 1932."}
-  - {id: "ip-man", born: 1893, died: 1972, years: "1 Oct 1893 – 2 Dec 1972 [S5]; 1893–1972 [S2]", note: "Moved to Hong Kong late 1949/1950 and taught professionally from 1950; first students largely from the Restaurant Workers' Association [S2][S5]. Ving Tsun Athletic Association founded 1967 by Ip Man and senior students [S1][S5] (the Ving Tsun Museum site dates its conception to 1968). The 'Three Heroes' label (Ip Man, Yuen Kay-san, Yiu Choi) is a product of later journalism per Judkins [S2]."}
+  - {id: "ip-man", born: 1893, died: 1972, yearsNote: "1 October 1893 – 2 December 1972 [S5]; 1893–1972 [S2]", note: "Moved to Hong Kong late 1949/1950 and taught professionally from 1950; first students largely from the Restaurant Workers' Association [S2][S5]. Ving Tsun Athletic Association founded 1967 by Ip Man and senior students [S1][S5] (the Ving Tsun Museum site dates its conception to 1968). The 'Three Heroes' label (Ip Man, Yuen Kay-san, Yiu Choi) is a product of later journalism per Judkins [S2]."}
   - {id: "leung-sheung", note: "Student of Ip Man."}
   - {id: "lok-yiu", note: "Student of Ip Man."}
   - {id: "chu-shong-tin", note: "Student of Ip Man."}
@@ -200,12 +200,12 @@ people:
   - {id: "ip-chun", note: "Ip Man's eldest son. DISPUTED: his claim to be sole inheritor of Ip Man's system is disputed by several schools, including in Foshan [S3]. Source of the alternative Cheung Ng origin account [S6]."}
   - {id: "ip-ching", note: "Ip Man's son."}
   - {id: "yiu-choi", note: "Student of Ng Chung-so [S6]."}
-  - {id: "yuen-kay-san", years: "1889–1956 [S3]; the research file's verification log notes S2 gives 1887–1956", note: "'Undefeated in 1000 duels' claim is unsourced [S3]. Teachers given differently by en and zh Wikipedia (see links)."}
+  - {id: "yuen-kay-san", years: "1889–1956", yearsNote: "1889–1956 [S3]; 1887–1956 [S2], not rechecked", note: "'Undefeated in 1000 duels' claim is unsourced [S3]. Teachers given differently by en and zh Wikipedia (see links)."}
   - {id: "fok-bo-chuen", note: "Named by en.wikipedia as a teacher of Yuen Kay-san."}
   - {id: "fung-siu-ching", note: "Named by en.wikipedia as a teacher of Yuen Kay-san; also in the Jee Shim Weng Chun chain after Painted-Face Kam (the chain continues '...')."}
-  - {id: "sum-nung", note: "Founded the Guangzhou line [S6]. The research file pairs him with Yuen Kay-san in the branch heading but does not state who taught him."}
+  - {id: "sum-nung", note: "Founded the Guangzhou line [S6]. The sources pair him with Yuen Kay-san but do not state who taught him."}
   - {id: "jiu-chow", note: "Student of Chan Yiu-min."}
-  - {id: "pan-nam", years: "died Dec 1995", note: "Studied Hung Gar 1934–1947, then Wing Chun under Jiu Chow; taught in Foshan from 1949 [S3]. Wikipedia says it is uncertain whether his art is 'Wing Chun or Weng Chun' [S3]. His lineage attributes the name to Chan Wing-wah, a Hongmen founder (LEGEND) [S1]."}
+  - {id: "pan-nam", years: "died 1995", yearsNote: "died December 1995", note: "Studied Hung Gar 1934–1947, then Wing Chun under Jiu Chow; taught in Foshan from 1949 [S3]. Wikipedia says it is uncertain whether his art is 'Wing Chun or Weng Chun' [S3]. His lineage attributes the name to Chan Wing-wah, a Hongmen founder (LEGEND) [S1]."}
   - {id: "wong-wah-sam", note: "Leung Jan's nephew, one of four youths said to have been taught a side-facing version in Gulao; claimed 40 point / 36 drill system [S3]. Sources are lineage material and Leung Ting [S3][S7]."}
   - {id: "dai-dong-fong", note: "Head of the Pao Fa Lien chain, which claims origin from an unspecified Shaolin Temple."}
   - {id: "tse-brothers", note: "Named as a pair in the Pao Fa Lien chain; individual names not given."}
@@ -274,10 +274,10 @@ links:
   - {teacher: "fung-siu-ching", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]; zh.wikipedia gives Ng Chung-so instead [S6]."}
   - {teacher: "chan-yiu-min", student: "jiu-chow", kind: "student", source: "s3"}
   - {teacher: "jiu-chow", student: "pan-nam", kind: "student", source: "s3"}
-  - {teacher: "leung-jan", student: "wong-wah-sam", kind: "uncertain", source: "s3", note: "Disputed. Also: S6, S7. Gulao: Leung Jan is said to have retired to Gulao and taught four youths incl. his nephew Wong Wah-sam [S6][S7]. Research file marks DISPUTED: lineage material and Leung Ting only, no independent documentation found."}
+  - {teacher: "leung-jan", student: "wong-wah-sam", kind: "uncertain", source: "s3", note: "Disputed. Also: S6, S7. Gulao: Leung Jan is said to have retired to Gulao and taught four youths incl. his nephew Wong Wah-sam [S6][S7]. Only lineage material and Leung Ting state it; no independent documentation was found."}
   - {teacher: "dai-dong-fong", student: "tse-brothers", kind: "student", source: "s3", note: "Pao Fa Lien chain as claimed (lineage-internal). Corrected in research: the chain Yat Chum Dai-si → Cheung Ng belongs to Hung Fa Yi, not Pao Fa Lien."}
   - {teacher: "tse-brothers", student: "lao-dat-sang", kind: "student", source: "s3", note: "Pao Fa Lien chain as claimed (lineage-internal)."}
-  - {teacher: "yat-chum-dai-si", student: "cheung-ng", kind: "uncertain", source: "s3", note: "Disputed. Also: S10. Hung Fa Yi lineage claim; research file marks DISPUTED: lineage-internal, no independent evidence found. A 2002 forum thread: Rene Ritchie says its origin stories contradict each other and lack specific references; a Hung Fa Yi member defended the history as museum-verified [S10]."}
+  - {teacher: "yat-chum-dai-si", student: "cheung-ng", kind: "uncertain", source: "s3", note: "Disputed. Also: S10. Hung Fa Yi lineage claim; it is lineage-internal, and no independent evidence was found. A 2002 forum thread: Rene Ritchie says its origin stories contradict each other and lack specific references; a Hung Fa Yi member defended the history as museum-verified [S10]."}
   - {teacher: "cheung-ng", student: "hung-gun-biu", kind: "uncertain", source: "s3", note: "Disputed. Hung Fa Yi lineage claim, DISPUTED (see above)."}
   - {teacher: "jee-shim", student: "painted-face-kam", kind: "student", source: "s3", note: "Lineage claim as reported; no independent evidence found."}
   - {teacher: "painted-face-kam", student: "fung-siu-ching", kind: "student", source: "s3", note: "Jee Shim Weng Chun chain as reported."}

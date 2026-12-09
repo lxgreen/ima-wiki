@@ -4,6 +4,7 @@
 // Only visible text is read: tags, attributes, scripts, styles and JSON-LD are skipped.
 // It also fails when a link to a source (#src-…, #bio-…) is not a superscript number: every ref
 // reads the same, a small number that opens the source.
+// And it fails when a page says how or where the data was read (see HOW_READ below).
 // Run after the build: node scripts/check-text.mjs [dist]
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -34,6 +35,11 @@ const visible = (html) =>
     .replace(/https?:\/\/[^\s\u0000}]+/g, " ") // a URL printed for citing the page is not an id
     .replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 
+// Readers see what a source says, never how or where the wiki read it: not the part of a source page
+// (its infobox, lead, body), not the research notes, not whose browser or which copy. /recent/ lists
+// change titles from the history as they were written, so it is skipped.
+const HOW_READ = /\b(?:infobox|article body|lead section|research file|verification log|maintainer'?s (?:browser|decision)|(?:in|through) (?:a|the|his|my) (?:local )?browser|saved copy|offline (?:copy|site)|page summary|link-following scan|logged-in session|agent'?s network|read (?:in full )?on \d{4}-\d\d-\d\d)\b/gi;
+
 const hits = [];
 const walk = (dir) => {
   for (const f of readdirSync(dir, { withFileTypes: true })) {
@@ -45,6 +51,11 @@ const walk = (dir) => {
       for (const m of bare.matchAll(/<a [^>]*href="[^"]*#(?:src|bio)-[^"]*"[^>]*>([\s\S]*?)<\/a>/g))
         if (!/class="ref-all"/.test(m[0])) hits.push(`${p.replace(DIST, "dist")}: source link not shown as a superscript number: "${m[1].replace(/<[^>]+>/g, "").slice(0, 60)}"`);
       const text = visible(html);
+      if (!/[\\/]recent[\\/]/.test(p))
+        for (const m of text.matchAll(HOW_READ)) {
+          const at = text.slice(Math.max(0, m.index - 50), m.index + m[0].length + 30).replace(/\u0000/g, "").replace(/\s+/g, " ");
+          hits.push(`${p.replace(DIST, "dist")}: says how the data was read ("${m[0]}") in "…${at}…"; cite the source only`);
+        }
       for (const m of text.matchAll(WORD)) {
         const word = (m[1] ?? m[2] ?? m[3]).replace(/\.yaml$/, "");
         const what = (m[1] ? ids.get(word) ?? ids.get(word.toLowerCase()) : ids.get(word)) ?? (m[2]?.endsWith(".yaml") ? "data file" : m[3] ? "source ref" : null);
@@ -57,9 +68,9 @@ const walk = (dir) => {
 };
 walk(DIST);
 if (hits.length) {
-  console.error(`${hits.length} problems: data ids shown as plain text (show a name, title or numbered source link instead), or source links that are not superscripts:`);
+  console.error(`${hits.length} problems: data ids shown as plain text (show a name, title or numbered source link instead), source links that are not superscripts, or notes on how the data was read:`);
   for (const h of hits.slice(0, 200)) console.error(`  ${h}`);
   if (hits.length > 200) console.error(`  … and ${hits.length - 200} more`);
   process.exit(1);
 }
-console.log("Text OK: no data ids shown as plain text, every source link a superscript.");
+console.log("Text OK: no data ids shown as plain text, every source link a superscript, no notes on how the data was read.");

@@ -11,6 +11,23 @@ const errors = [...d.errors];
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
 
 const LICENCES = new Set(["CC0-1.0", "CC-BY-SA-4.0"]);
+
+// Date fields hold dates only, never notes or source refs: born and died are whole years; a member's
+// years is a short span shown under the name on the chart ("1826–1901", "c. 1800", "died 1980s",
+// "founded 495", "1907 or 1908–1983"). Readings, refs and disagreements go in yearsNote.
+const YEAR = "(?:c\\. )?\\d{3,4}s?(?: or \\d{3,4})?";
+const SPAN = `${YEAR}(?:–${YEAR})?`;
+const YEARS = new RegExp(`^(?:(?:born|died|founded|active) )?${SPAN}(?: or ${SPAN})?$`);
+const isYear = (y) => Number.isInteger(y) && y > 0 && y <= new Date().getFullYear();
+// Where on a source's page a fact was read (its infobox, lead or body) is never shown to readers.
+const PAGE_PART = /\b(?:infobox|article body|lead section)\b|\((?:article )?body\)/i;
+const checkDates = (where, x) => {
+  for (const k of ["born", "died"]) if (x[k] != null && !isYear(x[k])) err(where, `${x.id}: ${k} must be a year, not ${JSON.stringify(x[k])}`);
+  if (x.born && x.died && x.born > x.died) err(where, `${x.id}: born after died`);
+  if (x.years != null && !YEARS.test(String(x.years)))
+    err(where, `${x.id}: years must be a date only (like "1826–1901" or "c. 1800"), not ${JSON.stringify(x.years)}; put readings and refs in yearsNote`);
+  for (const k of ["years", "yearsNote", "note"]) if (x[k] && PAGE_PART.test(x[k])) err(where, `${x.id}: ${k} says where on a source page it was read; cite the source only`);
+};
 const people = new Map();
 for (const p of d.people) {
   if (!p.id || !p.name) err(d.peopleFile, `a person without id or name: ${JSON.stringify(p)}`);
@@ -22,6 +39,7 @@ const sourceKeys = new Set(d.peopleSources.map((s) => s.id));
 for (const l of d.lineages) for (const s of l.doc.sources ?? []) sourceKeys.add(`${l.doc.id}/${s.id}`);
 
 for (const p of d.people) {
+  checkDates(d.peopleFile, p);
   if ((p.born || p.died) && !p.yearsSource) err(d.peopleFile, `${p.id}: years without yearsSource`);
   if (p.yearsSource && !sourceKeys.has(p.yearsSource)) err(d.peopleFile, `${p.id}: unknown yearsSource ${p.yearsSource}`);
   for (const f of p.facts ?? []) {
@@ -40,6 +58,7 @@ for (const { file, slug, doc } of d.lineages) {
   for (const m of doc.people ?? []) {
     if (!people.has(m.id)) err(file, `member ${m.id} is not in people.yaml`);
     if (members.has(m.id)) err(file, `member ${m.id} is listed twice`);
+    checkDates(file, m);
     members.add(m.id);
   }
   for (const k of doc.links ?? []) {
@@ -49,6 +68,7 @@ for (const { file, slug, doc } of d.lineages) {
     if (k.teacher === k.student) err(file, `${at}: own teacher`);
     if (!kinds.has(k.kind)) err(file, `${at}: kind ${k.kind} is not in linkKinds`);
     if (k.source && !srcs.has(k.source)) err(file, `${at}: unknown source ${k.source}`);
+    if (k.note && PAGE_PART.test(k.note)) err(file, `${at}: note says where on a source page it was read; cite the source only`);
   }
   for (const line of doc.lines ?? [])
     for (const s of line.startsAt ?? []) if (!members.has(s)) err(file, `line ${line.id} starts at non-member ${s}`);

@@ -110,12 +110,12 @@ people:
   - {id: "chan-tai-san"}
   - {id: "kot-siu-wong", note: "General; tried to use triads as an anti-communist network that later became 14K [S18]."}
   - {id: "leung-siu-hoi", born: 1918, died: 1987, note: "Characters for his name not given."}
-  - {id: "daai-yuk", note: "Abbot of the Wa Sau Toi (Huashoutai) temple on Mount Luofu, Huizhou. en.wikipedia: no reliable records of the style before him [S26][S27]; his page cites no sources [S27]. The characters 華首台 and 羅浮山 in the research file are marked ⚠ not in source text."}
+  - {id: "daai-yuk", note: "Abbot of the Wa Sau Toi (Huashoutai) temple on Mount Luofu, Huizhou. en.wikipedia: no reliable records of the style before him [S26][S27]; his page cites no sources [S27]."}
   - {id: "lam-hao-hing", note: "Grandfather of Lam Yiu-gwai."}
   - {id: "lam-qing-yun", note: "Father of Lam Yiu-gwai [S25][S26]. Whether he is Judkins' 'Lam Yun' is not stated."}
   - {id: "wong-lei-giu", note: "Daoist; taught Saam Tung Goh Kiu."}
   - {id: "ke-hing-ma", note: "Taught Mui Fa Chat Lo."}
-  - {id: "lam-yiu-gwai", years: "1877–1966 (article body) [S25][S17]; infobox gives 1887 birth [S25]", note: "Born Huiyang, Huizhou; died Hong Kong after a 1965 stroke [S25]. Documented founder of the modern Hakka Dragon style [S25][S26]. Moved with Cheung to Guangzhou in the 1930s and both later to Hong Kong [S28]."}
+  - {id: "lam-yiu-gwai", years: "1877–1966", yearsNote: "1877–1966 [S25][S17]; [S25] also gives 1887 as the year of birth", note: "Born Huiyang, Huizhou; died Hong Kong after a 1965 stroke [S25]. Documented founder of the modern Hakka Dragon style [S25][S26]. Moved with Cheung to Guangzhou in the 1930s and both later to Hong Kong [S28]."}
   - {id: "lam-chan-gwong", note: "Son of Lam Yiu-gwai."}
   - {id: "lam-wun-gwong", born: 1903, died: 1993, note: "Son of Lam Yiu-gwai [S25]; dates and running the Lam Yiu Gwai school in San Po Kong per CityU [S29]."}
   - {id: "chiu-chung"}
@@ -166,7 +166,7 @@ links:
   - {teacher: "lam-hap", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Also: S26. Uncle."}
   - {teacher: "wong-lei-giu", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Also: S26."}
   - {teacher: "ke-hing-ma", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Also: S26."}
-  - {teacher: "lam-yiu-gwai", student: "cheung-lai-chuen", kind: "informal", source: "s25", note: "Also: S26, S21. Not a teacher tie: friends from youth, later cousins by marriage, co-founded schools, both instructors at Whampoa [S25][S26]. The Dutch Pak Mei site lists Lam among Cheung's associates as a 'sister style' master [S21]. The research file's claim that S17 calls Lam 'not a formal teacher' is marked ⚠ not in source text."}
+  - {teacher: "lam-yiu-gwai", student: "cheung-lai-chuen", kind: "informal", source: "s25", note: "Also: S26, S21. Not a teacher tie: friends from youth, later cousins by marriage, co-founded schools, both instructors at Whampoa [S25][S26]. The Dutch Pak Mei site lists Lam among Cheung's associates as a 'sister style' master [S21]."}
   - {teacher: "lam-yiu-gwai", student: "lam-chan-gwong", kind: "student", source: "s25", note: "Family. Son."}
   - {teacher: "lam-yiu-gwai", student: "lam-wun-gwong", kind: "student", source: "s25", note: "Family. Also: S29. Son."}
   - {teacher: "lam-yiu-gwai", student: "chiu-chung", kind: "student", source: "s25"}

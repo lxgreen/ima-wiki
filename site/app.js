@@ -141,6 +141,16 @@ const glide = () => (calm() ? "auto" : "smooth");
     const meta = [yearsOf(li), k !== "disciple" && k !== "root" ? k : ""].filter(Boolean).join(" · ");
     return `<li class="${li === hit ? "hit" : ""}"><button type="button" data-i="${i}"><span class="line l-${k}"></span><span class="who">${esc(nameOf(li))}${meta ? `<small>${esc(meta)}</small>` : ""}</span>${ghost ? `<span class="more" aria-hidden="true">↗</span><span class="sr">, drawn under another teacher: go there</span>` : c ? `<span class="more" aria-hidden="true">${c} ›</span><span class="sr">, ${c} below</span>` : ""}</button></li>`;
   };
+  // Under the name: the years, then how they came to this teacher (the kind of link, with its source
+  // as a superscript), as in the rows below: "1821–1901 · student²".
+  const info = (li) => {
+    const meta = nodeOf(li).querySelector(".meta");
+    const k = kindOf(li);
+    const chips = meta ? [...meta.querySelectorAll(".kind")].map((x) => x.outerHTML).join(" ") : "";
+    const how = chips || (k !== "root" ? esc(k) : "");
+    const sup = meta?.querySelector("sup")?.outerHTML ?? "";
+    return [yearsOf(li) ? `<span>${esc(yearsOf(li))}</span>` : "", how || sup ? `<span class="m">${how}${sup}</span>` : ""].filter(Boolean).join('<span aria-hidden="true">·</span>');
+  };
   let rows = [];
   function render() {
     const cur = path[path.length - 1];
@@ -149,7 +159,7 @@ const glide = () => (calm() ? "auto" : "smooth");
       ? `<nav class="crumbs"><button type="button" data-up="0">Start</button>${path.slice(0, -1).map((li, i) => `<span class="sep">›</span><button type="button" data-up="${i + 1}">${esc(nameOf(li))}</button>`).join("")}</nav>`
       : "";
     const here = cur
-      ? `<div class="here"><div class="name" tabindex="-1">${nodeOf(cur).querySelector(".who a")?.outerHTML ?? esc(nameOf(cur))}</div><div class="info">${esc(yearsOf(cur))} ${nodeOf(cur).querySelector(".meta")?.innerHTML ?? ""}</div></div>`
+      ? `<div class="here"><div class="name" tabindex="-1">${nodeOf(cur).querySelector(".who a")?.outerHTML ?? esc(nameOf(cur))}</div><div class="info">${info(cur)}</div></div>`
       : "";
     box.innerHTML = `${crumbs}${here}<div class="steps-title" tabindex="-1">${cur ? (rows.length ? `Students (${rows.length})` : "No students recorded") : "Where it starts"}</div><ul class="steps">${rows.map(row).join("")}</ul>`;
   }
