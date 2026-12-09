@@ -542,12 +542,12 @@ linkKinds:
 # The four titles printed on the chart, each with the people it is first drawn over.
 # Who belongs to a line follows from the links below it; many people descend from two.
 lines:
-  - {id: dai-xin-yi-quan, name: Dai Xin Yi Quan, startsAt: [dai-longbang, dai-lingbang]}
-  - {id: xin-yi-liu-he-quan, name: Xin Yi Liu He Quan, startsAt: [ma-xueli]}
-  - {id: xing-yi-quan, name: Xing Yi Quan, startsAt: [li-luoneng]}
-  - {id: da-cheng-quan, name: Da Cheng Quan, startsAt: [wang-xiangzhai]}
-  # Branches: a line inside a line (`within`), drawn from its founder down. Not printed on the chart.
-  - {id: lu-songgao, name: "Lu Songgao's branch", within: xin-yi-liu-he-quan, startsAt: [lu-songgao]}
+  - {id: dai-xin-yi-quan, name: Dai Xin Yi Quan, kind: art, startsAt: [dai-longbang, dai-lingbang]}
+  - {id: xin-yi-liu-he-quan, name: Xin Yi Liu He Quan, kind: art, startsAt: [ma-xueli]}
+  - {id: xing-yi-quan, name: Xing Yi Quan, kind: art, startsAt: [li-luoneng]}
+  - {id: da-cheng-quan, name: Da Cheng Quan, kind: art, startsAt: [wang-xiangzhai]}
+  # Lines inside an art (`within`), drawn from its founder down. Not printed on the chart.
+  - {id: lu-songgao, name: "Lu Songgao's line", kind: line, within: xin-yi-liu-he-quan, startsAt: [lu-songgao]}
 
 # generation: the row the chart prints the box in (0 = "Li Luoneng's Generation",
 # 1 to 7 = "First" to "Seventh Generation (After Li Luoneng)"). No value: above those rows.
