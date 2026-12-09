@@ -332,7 +332,7 @@ function page(path, { title, fullTitle, body, editFile, description, ld, ogType 
   // citation box at the end: stable address, data version, retrieval date.
   if (cite) {
     const row = `<p class="page-tools"><a class="suggest" href="${suggestUrl(path, title)}">✎ Suggest a change</a><a href="#cite" data-open="cite">Cite this page</a>${tools}</p>`;
-    body = body.replace(/(<h1 class="title"[\s\S]*?<\/h1>(?:\s*<p class="aka">[\s\S]*?<\/p>)?)/, `$1\n${row}`) + citeBox(path, title, editFile);
+    body = body.replace(/(<h1 class="title"[\s\S]*?<\/h1>(?:\s*<p class="(?:aka|stats)">[\s\S]*?<\/p>)?)/, `$1\n${row}`) + citeBox(path, title, editFile);
   }
   const here = `/${path.split("/")[0]}/`;
   const head = fullTitle ?? `${title} · ${SITE_NAME}`;
@@ -457,14 +457,14 @@ function lineagePage({ doc: l, file }) {
     .join("");
   const body = `
 <h1 class="title">${esc(l.title)}</h1>
+<p class="stats"><span class="chip">${plural((l.people ?? []).length, "teacher", "teachers")}</span><span class="chip">${plural((l.links ?? []).length, "link", "links")}</span></p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
 ${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
 <h2>Who taught whom</h2>
-<details class="kinds-box chart-help"><summary><span><h3>How to read the chart</h3> <span class="sub">${plural((l.people ?? []).length, "teacher", "teachers")}, ${plural((l.links ?? []).length, "link", "links")}</span></span></summary><p>Each link carries the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p></details>
+<details class="kinds-box chart-help"><summary><h3>How to browse the lineage</h3></summary><p class="how">Each link carries the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p>${kinds ? `<h4>Kinds of link</h4><dl class="kinds">${kinds}</dl>` : ""}</details>
 ${tree}
 ${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span> ${linkNote(k)}</li>`).join("")}</ul>` : ""}
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
-<details class="kinds-box"><summary><h2>Kinds of link</h2></summary><dl class="kinds">${kinds}</dl></details>
 <h2>Sources</h2>
 <ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${s.changes ? `<br><span class="sub">${ref(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
   page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg">Download the chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
