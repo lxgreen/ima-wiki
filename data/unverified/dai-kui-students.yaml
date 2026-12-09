@@ -1,0 +1,39 @@
+# Unverified links, kept as the accounts give them. Data CC0 1.0: facts only, in the wiki's own words;
+# the accounts are linked, never copied. A link from here enters a lineage only when another source says the same.
+id: dai-kui-students
+title: "Dai Kui's students: names the accounts disagree on"
+hanzi: "戴奎"
+author: "Ren Dahua and Wang Yinghai, as told to others"
+year: "2011"
+yearSource: dxy-wang-yinghai
+summary: "Two men named as Dai Kui's students by one account each, where another account gives the name differently or not at all."
+history:
+  - {text: "Ren Dahua, one of Dai Kui's disciples in Baotou, told a visitor that two men came with Dai Kui to Baotou, a wealthy He Shaojiu of Qi county, whom he called a disciple, and Yue Guining.", source: dxy-baotou}
+  - {text: "Rong Xianggeng, from his teacher Zhang Yuchen's memory, names the companions as Yue Yunzhong and a Qiao Jiushao (real name Qiao Julan); Ren Dahua, he adds, remembered the name as He Jiushao. He does not call this man a disciple.", source: dxy-rong-xianggeng}
+  - {text: "In a 2011 interview Wang Yinghai named Gao Shengzhen \"(Duan Jin Fu)\" among Dai Kui's early students, then spoke of Duan Jinfu as a rich early student who supported Dai Kui: one man or two is unclear.", source: dxy-wang-yinghai}
+read:
+  - {title: "Dai Kui's teaching in Baotou", url: "https://medium.com/@daixinyi_6810/dai-kuis-teaching-in-baotou-by-the-years-pass-by-without-trace-web-nickname-821fa5280cfa", kind: translation}
+  - {title: "Dai Kui & Dai Style Xinyi Liuhe Quan, by Rong Xianggeng", url: "https://medium.com/@daixinyi_6810/dai-kui-dai-style-xinyi-liuhe-quan-by-rong-xiang-geng-translated-by-jon-nicklin-96ef94066ce1", kind: translation}
+  - {title: "Interview with Wang Yinhai (1/07/2011)", url: "https://medium.com/@daixinyi_6810/interview-with-wang-yinhai-1-07-2011-024cc9d09938", kind: original}
+sources:
+  - id: "dxy-baotou"
+    title: "Dai Kui's teaching in Baotou"
+    creators: ["\"The years pass by without trace\" (net name), from Ren Dahua", "Jon Nicklin, translator"]
+    published: "English translation on the Dai Xinyi blog (medium.com/@daixinyi_6810), 2023"
+    foundAt: "https://medium.com/@daixinyi_6810/dai-kuis-teaching-in-baotou-by-the-years-pass-by-without-trace-web-nickname-821fa5280cfa"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser."
+  - id: "dxy-rong-xianggeng"
+    title: "Dai Kui & Dai Style Xinyi Liuhe Quan"
+    creators: ["Rong Xianggeng", "Jon Nicklin, translator"]
+    published: "English translation on the Dai Xinyi blog (medium.com/@daixinyi_6810), 2023"
+    foundAt: "https://medium.com/@daixinyi_6810/dai-kui-dai-style-xinyi-liuhe-quan-by-rong-xiang-geng-translated-by-jon-nicklin-96ef94066ce1"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser."
+  - id: "dxy-wang-yinghai"
+    title: "Interview with Wang Yinhai (1/07/2011)"
+    creators: ["Jon Dyer"]
+    published: "the Dai Xinyi blog (medium.com/@daixinyi_6810), 2023 (interview 2011)"
+    foundAt: "https://medium.com/@daixinyi_6810/interview-with-wang-yinhai-1-07-2011-024cc9d09938"
+    changes: "Read in full on 2026-12-09 in the maintainer's browser."
+claims:
+  - {teacher: {id: dai-kui}, student: {name: "He Shaojiu"}, kind: disciple, note: "Ren Dahua's account; Rong Xianggeng gives Qiao Jiushao or He Jiushao, not as a disciple", source: dxy-baotou}
+  - {teacher: {id: dai-kui}, student: {name: "Duan Jinfu"}, kind: student, note: "named as an early student, perhaps the same man as Gao Shengzhen", source: dxy-wang-yinghai}
