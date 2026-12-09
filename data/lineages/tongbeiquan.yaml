@@ -44,11 +44,11 @@ lines:
   - {id: "shi", name: "Shi style (Baiyuan)", startsAt: ["shi-hongsheng"]}
 
 people:
-  - {id: "qi-xin", years: "active in the Daoguang era (1821–1850) [S25]; mid/late Qing [S24]", note: "Of Zhejiang; taught in Gu'an County, Hebei; style first called \"Qi-style\", later renamed tongbei (Xu Jianchi's Boxing Chronicles, 1931) [S24]. Qi style is the most practised today [S24]."}
+  - {id: "qi-xin", years: "active 1821–1850", yearsNote: "active in the Daoguang era (1821–1850) [S25]; mid or late Qing [S24]", note: "Of Zhejiang; taught in Gu'an County, Hebei; style first called \"Qi-style\", later renamed tongbei (Xu Jianchi's Boxing Chronicles, 1931) [S24]. Qi style is the most practised today [S24]."}
   - {id: "qi-taichang", note: "Son of Qi Xin; \"young Qi\" vs \"old Qi\" [S24][S25]. Dates not found."}
   - {id: "xu-jianchi", note: "Combined both Qi lines as Wuxing Tongbei (en.wikipedia spelling inconsistent) [S24]; called the fourth-generation master who proposed principles of posture, skill and theory [S26]; author of Boxing Chronicles (1931) [S24]. Teacher not named."}
   - {id: "lu-yunqing"}
-  - {id: "shi-hongsheng", years: "Daoguang period [S24][S25]", note: "Shi style, sometimes called heiquan 黑拳 (\"Black Fist\") and viewed as heterodox [S24]."}
+  - {id: "shi-hongsheng", yearsNote: "active in the Daoguang era [S24][S25]", note: "Shi style, sometimes called heiquan 黑拳 (\"Black Fist\") and viewed as heterodox [S24]."}
   - {id: "zhang-wencheng", note: "Beijing garrison officer; strict line [S24][S25]."}
   - {id: "ma-xiaohe", note: "Added forms [S24][S25]."}
   - {id: "ma-fengtu", note: "馬鳳圖; called the founder of Ma family Tongbei [cdk-ma-family]."}

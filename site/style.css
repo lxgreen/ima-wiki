@@ -267,6 +267,7 @@ footer { max-width: 1080px; margin: 0 auto; padding: 16px 24px 40px; font-size: 
   .here .name { font-family: var(--title); font-size: 30px; line-height: 1.2; filter: url(#press); }
   .here .name a { text-decoration: none; }
   .here .info { color: var(--sub); font-size: 14px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 2px; }
+  .here .info .m { display: inline; }
   .steps-title { font-family: var(--medium); color: var(--sub); font-size: 14px; margin: 14px 0 2px; }
   .steps { list-style: none; margin: 0; padding: 0; }
   .steps li { border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 var(--relief-hi); }

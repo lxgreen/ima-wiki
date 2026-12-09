@@ -504,7 +504,7 @@ people:
   # Before the generation rows
   - {id: "yue-fei", note: "Legendary founder; the chart joins him to Ji Longfeng with a striped line."}
   - {id: "the-shaolin-temple", note: "Drawn as a green box, joined to Ji Longfeng by a two-way arrow marked \"Knowledge exchange\"."}
-  - {id: "ji-longfeng", years: "1602-1683 or 1588-1662", note: "cdk-xingyi-yiquan gives 1602-1683 or 1588-1682. iaw-xingyi-history thinks he, not Yue Fei, most likely made the art, drawing on writings credited to Yue Fei."}
+  - {id: "ji-longfeng", years: "1602–1683 or 1588–1662", yearsNote: "1602–1683 or 1588–1662", note: "cdk-xingyi-yiquan gives 1602-1683 or 1588-1682. iaw-xingyi-history thinks he, not Yue Fei, most likely made the art, drawing on writings credited to Yue Fei."}
   - {id: "cao-jiwu"}
   - {id: "li-shiming"}
   - {id: "dai-lingbang"}

@@ -46,6 +46,17 @@ Accepted photo licences: public domain, CC0, CC BY, CC BY-SA (a CC licence needs
 | `linkKinds` | what each kind of link means in this lineage |
 | `lines` | `[{id, name, startsAt: [person ids]}]`, named lines and where they start |
 | `people` | members by id, with what this lineage's sources say: `born`, `died`, `years`, `generation`, `note` |
+
+Dates hold dates only (checked in CI). `born` and `died` are whole years. A member's `years` is a short
+span shown beside the name on the chart when `people.yaml` gives no years: `1826–1901`, `c. 1800`,
+`died 1980s`, `founded 495`, `active 1821–1850`, `1907 or 1908–1983`. Readings that differ, with their
+refs, go in `yearsNote` (`"1826–1901 [S6]; 1821 or 1826 to 1901 [S7]"`), shown on the person's page.
+Where nothing is known, leave the field out.
+
+A source's `changes` is the research log: how and when it was read. It stays in the data and is never
+shown, except on the licensed work a non-CC0 lineage is drawn from (CC BY-SA asks that changes be
+stated). Shown text never says how or where data was read (a page's infobox or body, whose browser,
+a saved copy, the research notes); the build fails if it does.
 | `links` | `[{teacher, student, kind, source?, confidence?, note?}]`; no `source` = the first listed |
 
 Link kinds: `disciple` and `student` make a line; `legendary` is a traditional attribution;

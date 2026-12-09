@@ -62,8 +62,8 @@ lines:
   - {id: "he-yang-indonesia", name: "He Yang branch (Indonesia / Singapore)", startsAt: ["lu-wanding", "shen-yangde"]}
 
 people:
-  - {id: "fengyang-po", note: "One of Chua Giok Beng's teachers per Weng; the research file gives only the epithet 凤阳婆 (romanisation added)."}
-  - {id: "heyang-shi", note: "One of Chua Giok Beng's teachers per Weng; the research file gives only the epithet 鹤(河)阳师 (romanisation added)."}
+  - {id: "fengyang-po", note: "One of Chua Giok Beng's teachers per Weng; the source gives only the epithet 凤阳婆 (romanisation added)."}
+  - {id: "heyang-shi", note: "One of Chua Giok Beng's teachers per Weng; the source gives only the epithet 鹤(河)阳师 (romanisation added)."}
   - {id: "chua-giok-beng", born: 1853, died: 1910, note: "Founder of the main Quanzhou system, supported by Weng's field study [S11] and Kung Fu Tea [S10]. Weng: trained about 20 years under masters from Anhui and Shandong, returned home at 29 [S11]. Tan Ka Hong (1956): native of Pan Be village, Chin Kang; passed the military exam at about 40 [S14]. Origin accounts crediting older 'five ancestors' or the monk Bai Yufeng are lineage traditions [S9]."}
   - {id: "weng-chaoyan", born: 1868, died: 1957, note: "Romanisation added. Weng flags the story of his recruitment as oral tradition [S11]."}
   - {id: "wei-yinnan", born: 1864, died: 1917, note: "Romanisation added."}
@@ -73,8 +73,8 @@ people:
   - {id: "yang-jieyu", note: "Romanisation added."}
   - {id: "weng-jinzhu", note: "Romanisation added."}
   - {id: "li-jiushi", note: "Romanisation added."}
-  - {id: "tan-kiong-beng", years: "not found", note: "One of the '10 Tigers of Ngo Cho Kun' [S10]; moved to the Philippines, later retired to China [S13]."}
-  - {id: "tan-ka-hong", years: "not found", note: "Opened the Philippine-Chinese Beng Kiam Athletic Club 菲律宾中华鸣谦国术馆 with his father [S13]; a 1956 annual marked its 21st anniversary [S14]. Named by en.wikipedia as a Philippine practitioner [S9]."}
+  - {id: "tan-kiong-beng", note: "One of the '10 Tigers of Ngo Cho Kun' [S10]; moved to the Philippines, later retired to China [S13]."}
+  - {id: "tan-ka-hong", note: "Opened the Philippine-Chinese Beng Kiam Athletic Club 菲律宾中华鸣谦国术馆 with his father [S13]; a 1956 annual marked its 21st anniversary [S14]. Named by en.wikipedia as a Philippine practitioner [S9]."}
   - {id: "alfonzo-ang-hua-kun", note: "Student of Tan Ka Hong; Tsing Hua Ngo Cho centre 清華五祖拳館."}
   - {id: "alex-co", note: "Student of Tan Ka Hong [S13]; named by en.wikipedia as a Philippine practitioner [S9]. Authorised the American Beng Hong Martial Arts Society in 1998 [S13]."}
   - {id: "lu-wanding", note: "Harder approach; Jakarta and Solo."}
@@ -101,7 +101,7 @@ links:
   - {teacher: "tan-kiong-beng", student: "tan-ka-hong", kind: "student", source: "s13", note: "Family. Son, sent to continue the work in the Philippines."}
   - {teacher: "tan-ka-hong", student: "alfonzo-ang-hua-kun", kind: "student", source: "s13"}
   - {teacher: "tan-ka-hong", student: "alex-co", kind: "student", source: "s13"}
-  - {teacher: "lu-wanding", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Nephew. The research file states the family tie and that he founded the Surakarta line; teaching is implied, not stated."}
+  - {teacher: "lu-wanding", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Nephew. The source states the family tie and that he founded the Surakarta line; teaching is implied, not stated."}
   - {teacher: "shen-yangde", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Adopted son. Teaching is implied by the branch account, not stated."}
   - {teacher: "chen-jingming", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Five Ancestors Boxing."}
   - {teacher: "chua-giok-beng", student: "yo-chiok-sam", kind: "disciple", source: "cdk-ngo-cho-kun-bible", note: "Author of the first known book on the art (1917)."}

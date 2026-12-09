@@ -74,8 +74,13 @@ const LICENCE = {
 
 const personUrl = (id) => `/people/${id}/`;
 const personLink = (id) => `<a href="${personUrl(id)}">${esc(people.get(id)?.name ?? id)}</a>`;
-const years = (x, text = esc) =>
-  x.years ? text(x.years) : x.born || x.died ? `${x.born ?? "?"}–${x.died ?? ""}` : "";
+// A year span: "1821–1901", "?–1882". Dates only; refs and readings never go into it.
+const span = (x) => (x?.born || x?.died ? `${x.born ?? "?"}–${x.died ?? ""}` : "");
+// The years shown beside a name on a lineage chart: the person's own record first (the same years as
+// their page), else what this lineage gives. Plain text: the person's page carries the sources.
+const datesOf = (id, m = {}) => span(people.get(id)) || (m.years ? String(m.years) : span(m));
+// What one lineage's sources say about the years, with refs: shown on the person's page only.
+const lineageYears = (m, note) => (m.yearsNote ? note(m.yearsNote) : m.years ? esc(m.years) : span(m));
 
 // Lineage notes cite sources inline: "[S11]", "[S10][S14]", "[S11, unchecked]", "[cdk-ben-lo]", a bare
 // "S2 gives …", and lists of further sources: "Also: S14, S20." or "Also: xyq-lu-songgao (met him in
@@ -425,7 +430,7 @@ function lineagePage({ doc: l, file }) {
   };
   const node = (id, via, depth) => {
     const m = memberOf.get(id) ?? {};
-    const y = years(m, ref);
+    const y = esc(datesOf(id, m));
     const kind = via?.kind ?? "root";
     const tag = via && via.kind !== "disciple" && via.kind !== "student" ? `<span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
     const conf = via?.confidence ? `<span class="kind">${esc(via.confidence)} confidence</span>` : "";
@@ -466,7 +471,8 @@ ${tree}
 ${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span> ${linkNote(k)}</li>`).join("")}</ul>` : ""}
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
 <h2>Sources</h2>
-<ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${s.changes ? `<br><span class="sub">${ref(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
+<ol class="sources">${/* A source's changes field is the research log (how and when it was read): kept in the data,
+    never shown, except the changes made to a licensed work (CC BY-SA asks that they be stated). */ ""}${(l.sources ?? []).map((s, i) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${i === 0 && licenceOf(l) !== "CC0-1.0" && s.changes ? `<br><span class="sub">${ref(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
   page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg">Download the chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
@@ -498,7 +504,7 @@ function personPage(p) {
         `<li>${personLink(other)} <span class="kind">${esc(k.kind)}</span> <span class="sub">${R.note(k.note, [R.find(k.source ?? l.sources?.[0]?.id)])}</span></li>`;
       const teachers = (l.links ?? []).filter((k) => k.student === p.id);
       const students = (l.links ?? []).filter((k) => k.teacher === p.id);
-      const y = years(m, ref);
+      const y = lineageYears(m, R.note);
       return `<section class="in-lineage">
 <h2><a href="/lineages/${l.id}/">${esc(l.title)}</a></h2>
 ${y || m.generation != null || m.note ? `<p>${y ? `Years in this lineage's sources: ${y}. ` : ""}${m.generation != null ? `Generation row ${esc(m.generation)}. ` : ""}${m.note ? R.note(m.note) : ""}</p>` : ""}
@@ -521,7 +527,7 @@ ${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", 
     const list = sids.filter((sid) => sid && (local.has(sid) || sourceOf(sid)));
     return list.length ? `<sup class="fn">${list.map((sid) => `<a href="#bio-${num(sid)}">${num(sid)}</a>`).join(",")}</sup>` : "";
   };
-  const yrs = p.born || p.died ? `${p.born ?? "?"}–${p.died ?? ""}` : "";
+  const yrs = span(p);
   const yrsHtml = yrs ? `<p>${yrs}${fn([p.yearsSource])}</p>` : "";
   const facts = (bio?.bio?.length ? [] : p.facts ?? []).map((f) => `<li>${esc(f.text)}${fn(f.sources ?? [])}</li>`).join("");
   const sourceList = () => `<ol class="sources bio-sources">${order.map((sid, i) => `<li id="bio-${i + 1}">${sourceCite(local.get(sid) ?? sourceOf(sid))}</li>`).join("")}</ol>`;
@@ -961,8 +967,7 @@ function chartSvg(l) {
     const again = seen.has(id);
     seen.add(id);
     const m = memberOf.get(id) ?? {};
-    const y = m.years ?? (m.born || m.died ? `${m.born ?? "?"}–${m.died ?? ""}` : "");
-    const row = { id, depth, kind: via?.kind ?? "root", again, parentRow, name: people.get(id)?.name ?? id, years: String(y ?? "") };
+    const row = { id, depth, kind: via?.kind ?? "root", again, parentRow, name: people.get(id)?.name ?? id, years: datesOf(id, m) };
     rows.push(row);
     if (!again) for (const k of kids.get(id) ?? []) walk(k.student, depth + 1, k, row);
   };

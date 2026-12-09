@@ -422,7 +422,7 @@ people:
   - {id: "liu-dekuan", note: "His \"64 linear palms\" are in Liang style [S28]. Also learned Yue family free fighting (Eagle Claw Fanzi) from Liu Shijun [stma-liu-dekuan]; the Eagle Claw file keeps a Liu Dekuan under Liu Shijun as a separate id."}
   - {id: "fan-zhiyong", note: "Fan style [S1]."}
   - {id: "jia-qishan", note: "Dong's student and Fu Zhensong's teacher per Kung Fu Tea [S16]."}
-  - {id: "fu-zhensong", years: "1872–1953, birth year disputed [S16]", note: "Fu style [S1]."}
+  - {id: "fu-zhensong", years: "1872–1953", yearsNote: "1872–1953, the year of birth disputed [S16]", note: "Fu style [S1]."}
   - {id: "li-cunyi"}
   - {id: "zhang-zhankui", note: "Combined Xingyi with bagua as \"Xingyi Baguazhang\" [S2]."}
   - {id: "han-fushun"}
@@ -603,16 +603,16 @@ links:
   - {teacher: "ma-gui", student: "fu-zhensong", kind: "student", source: "s16", note: "Later studied with Ma Gui [S16]. Also: cdk-fu-biography (in Beijing; Ma Gui called a senior disciple of Yin Fu)."}
   - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]."}
   - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]."}
-  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the research file does not say Cheng taught him directly. Also: cfi-liu-jingru."}
-  - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the research file does not say Cheng taught him directly."}
-  - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the research file does not say Cheng taught him directly."}
+  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru."}
+  - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly."}
+  - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly."}
   - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]."}
   - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]."}
   - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. Fourth son [S14]."}
   - {teacher: "yin-fu", student: "ma-gui", kind: "uncertain", source: "s16", note: "Disputed. Senior disciple of Yin Fu per Kung Fu Tea [S16]; en.wikipedia lists him as Dong's student [S1][S3]."}
-  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the research file does not say Yin Fu taught him directly."}
-  - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the research file does not say Yin Fu taught him directly."}
-  - {teacher: "yin-fu", student: "gong-baozhai", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the research file does not say Yin Fu taught him directly."}
+  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
+  - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
+  - {teacher: "yin-fu", student: "gong-baozhai", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
   - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]."}
   - {teacher: "liu-qilan", student: "zhang-zhankui", kind: "student", source: "s2", note: "Xingyi, not bagua."}
   - {teacher: "zhang-zhankui", student: "jiang-rongqiao", kind: "student", source: "s21"}

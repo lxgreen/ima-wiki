@@ -133,9 +133,9 @@ lines:
 
 people:
   - {id: "wang-lang", note: "Legendary figure. LEGEND: founder, a man of Jimo, Shandong, late Ming or early Qing, who watched a mantis catch a cicada; 'no historical evidence' [S5]. Other versions: one of 18 masters gathered at Shaolin by 'Fu Ju' in the Song, or he lost a contest to General Han Tong [S2]. Liang Xuexiang's manuscripts credit him [S26]. Brown finds no historical Wang Lang doing mantis and suggests the name of the Three Kingdoms official Wang Lang (d. 228) was attached in the late Qing [S23]."}
-  - {id: "li-bingxiao", years: "Qianlong to Daoguang reigns [S5]; 1713–1813 [S22]", note: "Brown treats him as the earliest verified figure [S22]."}
-  - {id: "zhao-qilu", years: "Jiaqing to Xianfeng reigns [S5]; 1764–1847 [S22]"}
-  - {id: "liang-xuexiang", years: "Daoguang to Guangxu reigns [S5]; 1810–1895 [S26][S22]; 1790–1860 [S2]", note: "From Haiyang county; an escort (biaoshi); probably the first to teach openly. His three manuscripts credit Wang Lang but do not name his own teacher [S26]. First to use the name 'Plum Blossom' [S2]."}
+  - {id: "li-bingxiao", years: "1713–1813", yearsNote: "Qianlong to Daoguang reigns [S5]; 1713–1813 [S22]", note: "Brown treats him as the earliest verified figure [S22]."}
+  - {id: "zhao-qilu", years: "1764–1847", yearsNote: "Jiaqing to Xianfeng reigns [S5]; 1764–1847 [S22]"}
+  - {id: "liang-xuexiang", years: "1810–1895", yearsNote: "Daoguang to Guangxu reigns [S5]; 1810–1895 [S26][S22]; 1790–1860 [S2]", note: "From Haiyang county; an escort (biaoshi); probably the first to teach openly. His three manuscripts credit Wang Lang but do not name his own teacher [S26]. First to use the name 'Plum Blossom' [S2]."}
   - {id: "jiang-hualong", born: 1855, died: 1924, note: "Taught in Laiyang, Yantai and Dalian [S26]. With Song Zide and the Long Fist man Li Danbai 李丹白 developed Quanzhong Zhaiyao 拳中摘要 [S26]. Claimed origin of Eight Step (DISPUTED) [S2][S27]."}
   - {id: "liang-jingchuan"}
   - {id: "sun-yuanchang"}
@@ -148,7 +148,7 @@ people:
   - {id: "wang-yushan"}
   - {id: "zhao-zhuxi"}
   - {id: "li-sanjian", note: "Credited with Seven Star [S25][S2]. Brown argues this credit is a tribute or branding move, since Li 'never did mantis boxing' [S22]."}
-  - {id: "wang-yunsheng", years: "1854–1926 [S25][S2]; birth about 1862 in another account [S25]"}
+  - {id: "wang-yunsheng", years: "1854–1926", yearsNote: "1854–1926 [S25][S2]; another account gives his birth as about 1862 [S25]"}
   - {id: "fan-xudong", note: "Yantai [S25]."}
   - {id: "luo-guangyu", born: 1888, died: 1944, note: "Born in Yantai or Penglai. Taught at Shanghai Jingwu from 1913 [S24] or from 1919 [S25] (DISPUTED). Moved to Hong Kong in 1932 to teach at Jingwu; returned to Shanghai 1942 [S24]. Took Seven Star to southern China and the world through Jingwu [S2][S24]."}
   - {id: "huang-hanxun"}
@@ -169,12 +169,12 @@ people:
   - {id: "lau-soei", born: 1866, died: 1942, note: "Recognised as founding teacher of modern Chow Gar. Chow Gar and Chu Gar disagree over whether he taught Chu Gar [S28]. A claimed link between Kwong Sai Jook Lum and 'Lau Shui' (so spelled; the file does not say it is the same man) has been refuted [S28]."}
   - {id: "ip-shui", born: 1912, died: 2004}
   - {id: "chu-fook-to", note: "Legendary figure. Ming royal claimed by Chu Gar (LEGEND) [S28]."}
-  - {id: "som-dot", years: "late 18th to early 19th c.", note: "[BJ] spells him San Da (Da Bo); read here as the same man."}
+  - {id: "som-dot", yearsNote: "late 18th to early 19th century", note: "[BJ] spells him San Da (Da Bo); read here as the same man."}
   - {id: "lee-siem-see", note: "[BJ] gives Li Guanqing (Li Chanshi); Li Chanshi is the Mandarin of Lee Siem See, so read as the same man."}
   - {id: "cheung-yiu-chung", note: "Taught in Bao'an from 1929 [S28]."}
   - {id: "lum-sang", born: 1910, died: 1991, note: "Taught in New York from 1942 [S28]. [BJ] gives Lin Sheng (Li Ronghui), 1910-1991; Li Ronghui is unexplained."}
   - {id: "hung-mei", note: "Legendary figure. Of Emei; legendary founder of Iron Ox [S28]."}
-  - {id: "choi-dit-ngau", note: "Named for Iron Ox; the research file gives no teacher or student [S28]."}
+  - {id: "choi-dit-ngau", note: "Named for Iron Ox; the source gives no teacher or student [S28]."}
   - {id: "yu-guanpu", born: 1939, died: 2018}
   - {id: "sapir-tal", note: "Living; name and role only [BJ]."}
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
@@ -215,7 +215,7 @@ links:
   - {teacher: "liang-xuexiang", student: "sun-yuanchang", kind: "student", source: "s2"}
   - {teacher: "liang-xuexiang", student: "hao-hong", kind: "student", source: "s2"}
   - {teacher: "liang-xuexiang", student: "xiu-kunshan", kind: "student", source: "s2"}
-  - {teacher: "liang-xuexiang", student: "hao-lianru", kind: "student", source: "s2", note: "The ✔ in the research file names 郝蓮茹 only."}
+  - {teacher: "liang-xuexiang", student: "hao-lianru", kind: "student", source: "s2", note: "The source names him as 郝蓮茹."}
   - {teacher: "liang-xuexiang", student: "cao-zuohou", kind: "student", source: "s22", note: "Brown adds him [S22]."}
   - {teacher: "song-zide", student: "cui-shoushan", kind: "student", source: "s2", note: "S2 says Song Zide's line 'leads to' Cui Shoushan; a direct tie is not stated."}
   - {teacher: "song-zide", student: "wang-yushan", kind: "student", source: "s2", note: "S2 says Song Zide's line 'leads to' Wang Yushan; a direct tie is not stated."}
