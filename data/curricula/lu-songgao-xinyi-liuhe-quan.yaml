@@ -1,0 +1,47 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lu-songgao-xinyi-liuhe-quan
+name: Lu Songgao's Xinyi Liuhe Quan
+family: Internal arts
+summary: The Xinyi Liuhe Quan of Lu Songgao's line in Shanghai, as the True Transmission lists it, taught by Lu Songgao and recorded by Ling Hanxing. Its groups (组) run from the four ba through the animal and bench methods to dantian work.
+taughtIn:
+  - {lineage: xingyi-xinyi, person: lu-songgao}
+sources:
+  - {title: "心意六合拳艺传真 (True Transmission of the Xinyi Liuhe Boxing Art), contents, pages 2-3", by: "taught by Lu Songgao, recorded by Ling Hanxing"}
+sections:
+  - name: Groups
+    note: "The groups (组) of the book, in the order of its contents. Most are practised right, left and turning round. English names are ours."
+    items:
+      - {name: Four ba, hanzi: 四巴, note: "Its postures in order: 轻步站, 虎扑, 过步箭钻, 猴竖蹲, 横拳, 鹞子入林, 丹凤朝阳, 沉劈, 挑领, 鹰捉, 猴束蹲, 虎登山, 怀抱顽石, 雷声 (some come back in the sequence)."}
+      - {name: Treading-step swaying ba, hanzi: 踩步摇闪巴, note: "With 拗步塌法."}
+      - Dragon hangs its shoulder | 龙吊膀
+      - Swinging force | 抡劲
+      - Small sweep | 小括
+      - Big chop | 大劈
+      - Cross sweep across | 十字括横
+      - Threading fist | 穿拳
+      - Draw the bow, loose the arrow | 开弓放箭
+      - Raised-hand single ba | 提手单巴
+      - Tiger pounce double ba | 虎扑双巴
+      - Embrace the stone, cross ba | 怀抱顽石十字巴
+      - Swallow takes water | 燕子取水
+      - Snake parts the grass | 蛇有拨草之能
+      - Night horse runs to the trough | 夜马奔槽
+      - Head smashes the tablet | 一头摔碑
+      - Bend and break the middle joint | 曲断中节
+      - {name: Dragon form wrapping across, hanzi: 龙形裹横, note: "With the stepping of the four sides and four corners 四正四隅之步法 and 勒马听风."}
+      - Cross turning flower | 十字翻花
+      - {name: Sparrowhawk enters the forest, hanzi: 鹞子入林, note: "With 龙缠身 and 绕树盘练."}
+      - Carp flips up | 鲤鱼打挺
+      - Wildcat climbs the tree | 狸猫上树
+      - Clouds cover the moon ba | 云遮月巴
+      - Dragon form swinging force | 龙形抡劲
+      - {name: Stepping back and pressing down, hanzi: 退步塌法, note: "Also called 退步鹰捉."}
+      - Passing-step arrow | 过步箭法
+      - Silk-reeling hands | 缠丝手
+      - Rubbing ba | 搓把
+      - Hand-grinding inner five elements | 手磨内五行
+      - {name: Bench four ba, hanzi: 板凳四巴, note: "顿中节, 抽中节, 拔中节, 剑出鞘."}
+      - Bench eagle catch | 板凳鹰捉
+      - Folding the dantian | 折丹田
+      - Child's skill | 童子功
