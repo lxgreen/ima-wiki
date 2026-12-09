@@ -10,6 +10,7 @@ sources:
   - {title: Bajiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Bajiquan"}
   - {title: Introduction, by: Ba Ji Quan Association R.O.C., url: "https://bajiquan.org.tw/en/introduction/"}
   - {title: Bajiquan wiki, by: r/bajiquan community}
+  - {title: 八极拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/%E5%85%AB%E6%9E%81%E6%8B%B3"}
 sections:
   - name: Standing
     items: [Zhan zhuang, Horse stance]
@@ -29,6 +30,7 @@ sections:
       - Da Baji | 大八極
       - Baji Lianhuan | 八極連環
   - name: Liu Da Kai
+    note: "Chinese Wikipedia: lines in Taiwan name the six openings kao, beng, tong, ta, lan and pu (靠崩捅塌拦扑)."
     items:
       - Ding | 頂
       - Bao | 抱
@@ -39,6 +41,14 @@ sections:
   - name: Ba Da Zhao
     items:
       - Ba Da Zhao | 八大招
+  - name: Other sets
+    note: "Named by Chinese Wikipedia for lines on the mainland; which sets a line teaches differs."
+    items:
+      - Baji Jia | 八极架
+      - Si Lang Kuan | 四郎宽
+      - Pa Ji Yao Qiao | 耙击摇桥
+      - Hard-hand Pa Ji | 硬手耙击
+      - Soft-hand Pa Ji | 软手耙击
   - name: Paired
     items:
       - Baji Duida | 対打
@@ -48,3 +58,8 @@ sections:
       - Chun Yang Jian
       - San Yin Dao
       - Xing Zhe Bang
+      - Chunqiu Dao | 春秋刀
+      - Ti Liu Dao | 提柳刀
+      - Piao Yao Dao | 飘摇刀
+      - Liu He Hua Qiang | 六合花枪
+      - Ba Gun Tou | 八棍头
