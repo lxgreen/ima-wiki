@@ -500,6 +500,14 @@ sources:
     title: "Лига синъицюань (Xingyiquan League), official site"
     foundAt: "http://www.shaolin.ru/about/league/"
     changes: "Read on 2026-12-09."
+  - id: "ru-zhendao"
+    title: "Синъи-цюань в школе Чжэнь Дао"
+    foundAt: "https://zhendaopai.org/sini-tsyuan/"
+    changes: "Read on 2026-12-09. Used: the school's line of transmission, one list of names: Li Nengran (Li Luoneng), Guo Yunshen, Xu Zhan'ao, Zhao Qingxiang, Xiao Gongzhuo, Lü Shiyang, Vitaly Lishchina. The page states no kind of tie."
+  - id: "ru-knights-sun-xu"
+    title: "Искусство синъицюань. Том 1 (Russian Knights Foundation book listing)"
+    foundAt: "https://xn----dtbhkbdbj7ckase1p.xn--p1ai/r01"
+    changes: "Read on 2026-12-09. Used: the translators, M. A. Andreev and N. V. Grigorieva, are the master's personal students."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1042,6 +1050,14 @@ people:
   - {id: "xie-kui", note: "Taught Hebei-branch Xingyi [baidu-sun-xu]."}
   - {id: "sun-xu", note: "Of Beijing. Author of a three-volume Xingyi handbook (2007), translated into Russian; taught in Russia from 2010 [baidu-sun-xu][sun-xu-art-of-xingyi]."}
   - {id: "mikhail-andreev", note: "President of the Xingyiquan League, Moscow [npr-fedorov]; the League's own site [xingyi-league]. Co-translated Sun Xu's handbook into Russian [sun-xu-art-of-xingyi]."}
+  # The Zhen Dao school line and more of Sun Xu's Russian students (2026-12-09).
+  - {id: "xu-zhanao"}
+  - {id: "zhao-qingxiang"}
+  - {id: "xiao-gongzhuo"}
+  - {id: "lu-shiyang"}
+  - {id: "vitaly-lishchina", note: "Last in the Zhen Dao school's line [ru-zhendao]."}
+  - {id: "natalia-grigorieva", note: "Co-translated Sun Xu's handbook into Russian [sun-xu-art-of-xingyi]."}
+  - {id: "andrei-fedorov", note: "Teaches in Mogilev [npr-fedorov]."}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1655,3 +1671,10 @@ links:
   - {teacher: "li-guichang", student: "sun-xu", kind: "disciple", source: "baidu-sun-xu", note: "From 1969 in Shanxi: the Liu Qilan and Song Shirong branches."}
   - {teacher: "xie-kui", student: "sun-xu", kind: "disciple", source: "baidu-sun-xu", note: "Later, after Li Guichang. Also: npr-fedorov."}
   - {teacher: "sun-xu", student: "mikhail-andreev", kind: "student", source: "npr-fedorov", note: "His personal student. Also: sun-xu-art-of-xingyi."}
+  - {teacher: "guo-yunshen", student: "xu-zhanao", kind: "student", source: "ru-zhendao", note: "In the school's line of transmission."}
+  - {teacher: "xu-zhanao", student: "zhao-qingxiang", kind: "student", source: "ru-zhendao", note: "In the school's line of transmission."}
+  - {teacher: "zhao-qingxiang", student: "xiao-gongzhuo", kind: "student", source: "ru-zhendao", note: "In the school's line of transmission."}
+  - {teacher: "xiao-gongzhuo", student: "lu-shiyang", kind: "student", source: "ru-zhendao", note: "In the school's line of transmission."}
+  - {teacher: "lu-shiyang", student: "vitaly-lishchina", kind: "student", source: "ru-zhendao", note: "In the school's line of transmission."}
+  - {teacher: "sun-xu", student: "natalia-grigorieva", kind: "student", source: "ru-knights-sun-xu", note: "His personal student."}
+  - {teacher: "mikhail-andreev", student: "andrei-fedorov", kind: "student", source: "npr-fedorov", note: "Also took part in Sun Xu's Moscow seminar."}

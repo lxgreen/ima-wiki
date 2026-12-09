@@ -378,6 +378,18 @@ sources:
     title: "A. Moriya, \"Religion and Martial Arts in Modern China: Sun Xi-kun and Yi Guan Dao\", Martial Arts Studies 19 (2026), pp. 103–110"
     foundAt: "https://doi.org/10.18573/mas.325"
     changes: "Read in full on 2026-12-07 (PDF, open access)."
+  - id: "ru-ude-tolyatti"
+    title: "Багуачжан семьи Лян (U De wushu and qigong centre, Tolyatti)"
+    foundAt: "https://centr-ude-tlt.tilda.ws/bagua"
+    changes: "Read on 2026-12-09. Used: Li Ziming learned from Liang Zhenpu; Sui Yunjiang learned from Li Ziming; Artem Marchenko learned first from Igor Gorbunov (Kemerovo), then directly from Sui Yunjiang in Beijing."
+  - id: "wp-sui-yunjiang"
+    title: "\"Sui Yunjiang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Sui_Yunjiang"
+    changes: "Read on 2026-12-09. Used: his name in Chinese, his teacher Li Ziming, and four years teaching in the former Soviet Union from 1990."
+  - id: "ru-wushu-msk-bagua"
+    title: "Багуачжан (Zhongnanshan wushu school, Moscow)"
+    foundAt: "http://wushu-msk.ru/wushu/paqua/"
+    changes: "Read on 2026-12-09. Used: Chen Jiye's teacher Liu Baochang (Zi Xushei) of Nangong, Hebei, who learned from Li Cunyi and made Dingzi Baguazhang from Bagua and Xingyi."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -569,6 +581,12 @@ people:
   - {id: "wu-liangfa"}
   - {id: "li-tianji"}
   - {id: "wang-peisheng"}
+  # Teachers of Russian schools (2026-12-09).
+  - {id: "sui-yunjiang", note: "Taught in the former Soviet Union from 1990 [wp-sui-yunjiang]."}
+  - {id: "igor-gorbunov", note: "Of Kemerovo [ru-ude-tolyatti]."}
+  - {id: "artem-marchenko", note: "Heads the U De wushu and qigong centre in Tolyatti [ru-ude-tolyatti]."}
+  - {id: "liu-baochang", note: "Of Nangong, Hebei; made Dingzi Baguazhang from Bagua and Xingyi [ru-wushu-msk-bagua]."}
+  - {id: "chen-jiye", note: "Teaches Dingzi Baguazhang [ru-wushu-msk-bagua]."}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -768,3 +786,8 @@ links:
   - {teacher: "song-changrong", student: "gao-yisheng", kind: "student", source: "zhwp-gao-yisheng", note: "His first teacher: in three years learned only the single palm change, then went to Cheng Tinghua."}
   - {teacher: "yin-fu", student: "gao-yisheng", kind: "disciple", source: "zhwp-gao-yisheng", note: "Became Yin Fu's disciple through Zhou Yuxiang after Cheng Tinghua died, but learned mostly from Zhou Yuxiang."}
   - {teacher: "zhou-yuxiang", student: "gao-yisheng", kind: "student", source: "zhwp-gao-yisheng", note: "Trained with Zhou Yuxiang for twenty years."}
+  - {teacher: "li-ziming", student: "sui-yunjiang", kind: "student", source: "wp-sui-yunjiang", note: "Also: ru-ude-tolyatti."}
+  - {teacher: "sui-yunjiang", student: "artem-marchenko", kind: "student", source: "ru-ude-tolyatti", note: "In Beijing, and later in Moscow."}
+  - {teacher: "igor-gorbunov", student: "artem-marchenko", kind: "student", source: "ru-ude-tolyatti", note: "His first Bagua teacher."}
+  - {teacher: "li-cunyi", student: "liu-baochang", kind: "student", source: "ru-wushu-msk-bagua"}
+  - {teacher: "liu-baochang", student: "chen-jiye", kind: "student", source: "ru-wushu-msk-bagua"}

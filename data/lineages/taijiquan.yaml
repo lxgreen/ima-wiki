@@ -633,6 +633,19 @@ sources:
     title: "D. Wile, \"Fighting Words: Four New Document Finds Reignite Old Debates in Taijiquan Historiography\", Martial Arts Studies 4 (2017)"
     foundAt: "https://doi.org/10.18573/j.2017.10184"
     changes: "Read in full on 2026-12-07 (PDF, open access). A survey of positions in the Chinese debate: each claim below is attributed to the author Wile reports, not to Wile."
+  - id: "ru-alchemist-spb"
+    title: "Учитель (Alchemist of Movement school, Saint Petersburg)"
+    foundAt: "https://taichi.spb.ru/glavnaya/uchitel/"
+    changes: "Read on 2026-12-09. Used: Dmitry Mishchenko trained from 1998 under Chen Xiaowang and Chen Xiaoxing (Chenjiagou school), became Chen Jinzhun's personal disciple (20th generation) in 2018, and is the adopted successor of the Zhaobao master Chang Jie of Xi'an from 2011."
+  - id: "ru-school-taichi"
+    title: "Инструкторы (Hieroglyph qigong school)"
+    foundAt: "https://school-taichi.ru/instruktors.html"
+    changes: "Read on 2026-12-09. Used: Pavel Yudin, the head, is Jesse Tsao's personal student and also learned from Chen Xiaowang and Chen Yu among others; Anna Zulfigarova and Tatyana Sergienko are Yudin's personal students."
+  - id: "henan-kobiakova"
+    title: "Russian master follows tai chi to ancient roots"
+    published: "Henan provincial government (english.henan.gov.cn), 2 June 2026"
+    foundAt: "https://english.henan.gov.cn/2026/06-02/3361670.html"
+    changes: "Read on 2026-12-09. Used: Svetlana Kobiakova (Chen Yimei) of Yakutsk is a student of Chen Ziqiang, 20th generation of the Chen family, head coach at the Chenjiagou Taijiquan School."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -913,6 +926,16 @@ people:
   - {id: "li-helin"}
   - {id: "chang-naizhou"}
   - {id: "wang-qingyan"}
+  # Teachers of Russian schools (2026-12-09).
+  - {id: "dmitry-mishchenko", note: "Heads the Alchemist of Movement school, Saint Petersburg [ru-alchemist-spb]."}
+  - {id: "chen-jinzhun", note: "20th generation of the Chen family [ru-alchemist-spb]."}
+  - {id: "chang-jie", note: "Zhaobao Taijiquan master of Xi'an [ru-alchemist-spb]."}
+  - {id: "jesse-tsao"}
+  - {id: "pavel-yudin", note: "Heads the Hieroglyph qigong school [ru-school-taichi]."}
+  - {id: "anna-zulfigarova"}
+  - {id: "tatyana-sergienko"}
+  - {id: "chen-ziqiang", note: "20th generation of the Chen family; head coach at the Chenjiagou Taijiquan School [henan-kobiakova]."}
+  - {id: "svetlana-kobiakova", note: "Of Yakutsk [henan-kobiakova]."}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -1198,3 +1221,13 @@ links:
   - {teacher: "dong-bingqian", student: "chen-wangting", kind: "uncertain", source: "mas-wile-2017", note: "Disputed. Daoist priest of the Thousand Year Temple. Yan Ziyuan (2016) says Chen Wangting learned from him, and Yuan Fuquan credits him with teaching Chen Wangting the Thirteen Postures; both as Wile reports them. Against it, the Chen Village genesis view (Tang Hao and others)."}
   - {teacher: "li-helin", student: "chang-naizhou", kind: "uncertain", source: "mas-wile-2017", note: "Disputed. At the Thousand Year Temple, per the Wang family spear manual tradition Wile reports; Kang Gewu denied that Chang Naizhou studied with Li Helin."}
   - {teacher: "chen-qingping", student: "wang-qingyan", kind: "student", source: "mas-wile-2017", note: "Of the Wang family of Wangbao; Wile cites an anonymous 2012 source."}
+  - {teacher: "chen-xiaowang", student: "dmitry-mishchenko", kind: "student", source: "ru-alchemist-spb", note: "At his seminars and school."}
+  - {teacher: "chen-xiaoxing", student: "dmitry-mishchenko", kind: "student", source: "ru-alchemist-spb", note: "At his seminars and school."}
+  - {teacher: "chen-jinzhun", student: "dmitry-mishchenko", kind: "disciple", source: "ru-alchemist-spb", note: "Personal disciple."}
+  - {teacher: "chang-jie", student: "dmitry-mishchenko", kind: "disciple", source: "ru-alchemist-spb", note: "Zhaobao style: adopted son and successor."}
+  - {teacher: "jesse-tsao", student: "pavel-yudin", kind: "disciple", source: "ru-school-taichi", note: "Personal student."}
+  - {teacher: "chen-xiaowang", student: "pavel-yudin", kind: "student", source: "ru-school-taichi", note: "Classes and seminars."}
+  - {teacher: "chen-yu", student: "pavel-yudin", kind: "student", source: "ru-school-taichi", note: "Classes and seminars."}
+  - {teacher: "pavel-yudin", student: "anna-zulfigarova", kind: "disciple", source: "ru-school-taichi", note: "Personal student."}
+  - {teacher: "pavel-yudin", student: "tatyana-sergienko", kind: "disciple", source: "ru-school-taichi", note: "Personal student."}
+  - {teacher: "chen-ziqiang", student: "svetlana-kobiakova", kind: "student", source: "henan-kobiakova"}
