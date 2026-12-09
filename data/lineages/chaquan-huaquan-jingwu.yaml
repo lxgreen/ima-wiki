@@ -55,6 +55,15 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 18 January 2016"
     foundAt: "https://forum.kungfumagazine.com/t/rip-grandmaster-cai-longyun/57832"
     changes: "Read in full on 2026-12-06 in a browser (community forum scan). A member post, not a published source: the claim is attributed to the poster. Facts only. Used: Gene Ching (19 January 2016) gives the magazine's obituary title 'Grandmaster Cai Longyun 1928-2015'; he died in December 2015 per the first post."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "zhwp-huo-yuanjia"
+    title: "\"霍元甲\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%85%83%E7%94%B2"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -91,6 +100,7 @@ people:
 
   - {id: "li-mao-ching"}
   - {id: "john-wang"}
+  - {id: "huo-endi"}
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -104,3 +114,4 @@ links:
   - {teacher: "cai-guiqin", student: "cai-longyun", kind: "student", source: "s32", note: "Family. Son."}
   - {teacher: "yang-hongxiu", student: "wang-ziping", kind: "student", source: "cdk-wang-ziping"}
   - {teacher: "li-mao-ching", student: "john-wang", kind: "student", source: "rsf-li-mao-ching", note: "Three years in high school (a 1961 class photo)."}
+  - {teacher: "huo-endi", student: "huo-yuanjia", kind: "student", source: "zhwp-huo-yuanjia", note: "Family. Father. Also: masters-chart."}

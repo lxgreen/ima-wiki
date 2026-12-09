@@ -414,6 +414,35 @@ sources:
     title: "致柔內家拳社 (Taipei)"
     foundAt: "https://taichi-taipei.com/"
     changes: "Read on 2026-12-09. Used: Ding Qinsun learned Cheng-Gao bagua in Tianjin from 2004 under Li Xueyi, called a sixth-generation heir."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "zhwp-cheng-tinghua"
+    title: "\"程廷華\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E7%A8%8B%E5%BB%B7%E8%8F%AF"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-dong-haichuan"
+    title: "\"董海川\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E8%91%A3%E6%B5%B7%E5%B7%9D"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-fu-zhensong"
+    title: "\"傅振嵩\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%82%85%E6%8C%AF%E5%B5%A9"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-gong-baotian"
+    title: "\"宮寶田\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%AE%AE%E5%AF%B6%E7%94%B0"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-liang-zhenpu"
+    title: "\"梁振蒲\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E6%A2%81%E6%8C%AF%E8%92%B2"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-yin-fu"
+    title: "\"尹福\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%B0%B9%E7%A6%8F"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -631,6 +660,21 @@ people:
   - {id: "zhao-shide"}
   - {id: "li-xueyi", note: "Cheng-Gao bagua, Tianjin [zhirou-ding-bagua]."}
   - {id: "ding-qinsun"}
+  - {id: "li-yongqing"}
+  - {id: "ma-shiqing"}
+  - {id: "men-baozhen"}
+  - {id: "zhong-sheng"}
+  - {id: "jin-zengqi"}
+  - {id: "gong-guanyi"}
+  - {id: "gong-luzhai"}
+  - {id: "gong-shuang"}
+  - {id: "cheng-yougong"}
+  - {id: "cheng-yousheng"}
+  - {id: "feng-junyi"}
+  - {id: "tian-jinfeng"}
+  - {id: "song-yongxiang"}
+  - {id: "he-kecai"}
+  - {id: "lin-chaozhen"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -853,3 +897,20 @@ links:
   - {teacher: "han-qichang", student: "sui-yunjiang", kind: "student", source: "baidu-sui-yunjiang"}
   - {teacher: "zhao-shide", student: "sui-yunjiang", kind: "student", source: "baidu-sui-yunjiang"}
   - {teacher: "li-xueyi", student: "ding-qinsun", kind: "disciple", source: "zhirou-ding-bagua", note: "From 2004."}
+  - {teacher: "yin-fu", student: "ju-qingyuan", kind: "student", source: "zhwp-yin-fu", note: "Also: masters-chart."}
+  - {teacher: "yin-fu", student: "li-yongqing", kind: "student", source: "zhwp-yin-fu", note: "Also: masters-chart."}
+  - {teacher: "yin-fu", student: "ma-shiqing", kind: "student", source: "zhwp-yin-fu", note: "Also: masters-chart."}
+  - {teacher: "yin-fu", student: "men-baozhen", kind: "student", source: "zhwp-yin-fu", note: "Also: masters-chart."}
+  - {teacher: "yin-fu", student: "zhong-sheng", kind: "student", source: "zhwp-yin-fu", note: "Also: masters-chart."}
+  - {teacher: "yin-fu", student: "jin-zengqi", kind: "student", source: "zhwp-yin-fu", note: "Also: masters-chart."}
+  - {teacher: "gong-baotian", student: "gong-guanyi", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
+  - {teacher: "gong-baotian", student: "gong-luzhai", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
+  - {teacher: "gong-baotian", student: "gong-shuang", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
+  - {teacher: "cheng-tinghua", student: "cheng-yougong", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
+  - {teacher: "cheng-tinghua", student: "cheng-yousheng", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
+  - {teacher: "cheng-tinghua", student: "feng-junyi", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
+  - {teacher: "liang-zhenpu", student: "tian-jinfeng", kind: "student", source: "zhwp-liang-zhenpu", note: "Also: masters-chart."}
+  - {teacher: "dong-haichuan", student: "song-yongxiang", kind: "student", source: "zhwp-dong-haichuan", note: "Named on the memorial inscription. Also: masters-chart."}
+  - {teacher: "gao-yisheng", student: "he-kecai", kind: "student", source: "zhwp-gao-yisheng", note: "Also: masters-chart."}
+  - {teacher: "gao-yisheng", student: "wu-mengxia", kind: "student", source: "zhwp-gao-yisheng", note: "Also: masters-chart."}
+  - {teacher: "fu-zhensong", student: "lin-chaozhen", kind: "student", source: "zhwp-fu-zhensong", note: "Also: masters-chart."}

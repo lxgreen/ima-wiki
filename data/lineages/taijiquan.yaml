@@ -740,6 +740,31 @@ sources:
     title: "致柔內家拳社 (Taipei)"
     foundAt: "https://taichi-taipei.com/"
     changes: "Read on 2026-12-09. Used: Ding Qinsun's teachers: his uncle Xie Jisheng (1974; a student of Chen Weiming), Zhu Zhenshun in Boston (1980; a student of Yang Shouzhong), Yang Shouzhong and his daughter Yang Mali in Hong Kong (1994), Li Xueyi in Tianjin (2004, Cheng-Gao bagua); Ye Dade, Yang Shouzhong's first student."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "zhwp-chen-changxing"
+    title: "\"陈长兴\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E9%99%88%E9%95%BF%E5%85%B4"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-wang-xian"
+    title: "\"王西安\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E7%8E%8B%E8%A5%BF%E5%AE%89"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-yang-banhou"
+    title: "\"楊班侯\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E6%A5%8A%E7%8F%AD%E4%BE%AF"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-yang-chengfu"
+    title: "\"楊澄甫\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%BE%84%E7%94%AB"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-yang-jianhou"
+    title: "\"楊健侯\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E6%A5%8A%E5%81%A5%E4%BE%AF"
+    changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1087,6 +1112,11 @@ people:
   - {id: "zhu-zhenshun", note: "Boston [zhirou-ding]."}
   - {id: "yang-mali"}
   - {id: "ye-dade"}
+  - {id: "niu-lianyuan"}
+  - {id: "yang-zhaoyuan"}
+  - {id: "cui-yishi"}
+  - {id: "yang-zhenji"}
+  - {id: "wang-xian"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -1445,3 +1475,9 @@ links:
   - {teacher: "yang-shouzhong", student: "yang-mali", kind: "student", source: "zhirou-ding", note: "Family. His daughter."}
   - {teacher: "yang-mali", student: "ding-qinsun", kind: "student", source: "zhirou-ding", note: "Hong Kong, 1994."}
   - {teacher: "yang-shouzhong", student: "ye-dade", kind: "student", source: "zhirou-ding", note: "His first student."}
+  - {teacher: "yang-banhou", student: "niu-lianyuan", kind: "student", source: "zhwp-yang-banhou", note: "Also: masters-chart."}
+  - {teacher: "yang-jianhou", student: "yang-zhaoyuan", kind: "student", source: "zhwp-yang-jianhou", note: "Family. Son; died young. Also: masters-chart."}
+  - {teacher: "yang-chengfu", student: "cui-yishi", kind: "student", source: "zhwp-yang-chengfu", note: "Also: masters-chart."}
+  - {teacher: "yang-chengfu", student: "yang-zhenji", kind: "student", source: "zhwp-yang-chengfu", note: "Family. Son. Also: masters-chart."}
+  - {teacher: "chen-changxing", student: "chen-gengyun", kind: "student", source: "zhwp-chen-changxing", note: "Family. Son. Also: masters-chart."}
+  - {teacher: "chen-zhaopi", student: "wang-xian", kind: "student", source: "zhwp-wang-xian", note: "From 1958. Also: masters-chart."}
