@@ -14,17 +14,37 @@ sources:
   - {title: "Dai Family Xinyiquan, 1985, early footage", by: Owen Schilling, url: "https://boulderinternalmartialarts.blogspot.com/2020/07/dai-family-xinyiquan-1985-early-footage.html"}
   - {title: "Dai Family Xinyiquan: Technical Characteristics", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/daitech1.html"}
   - {title: "The Secret of Old Three Fists", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/sanquan.html"}
+  - {title: "Dai Kui & Dai Style Xinyi Liuhe Quan", by: "Rong Xianggeng, translated by Jon Nicklin (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/dai-kui-dai-style-xinyi-liuhe-quan-by-rong-xiang-geng-translated-by-jon-nicklin-96ef94066ce1"}
+  - {title: "Interview with Ren Da Hua (2011)", by: "Jon Dyer (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/interview-with-ren-da-hua-monday-18th-of-april-2011-b10708945b02"}
+  - {title: "Interview with Wang Yinhai (2011)", by: "Jon Dyer (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/interview-with-wang-yinhai-1-07-2011-024cc9d09938"}
+  - {title: "Master Liu Jingang (刘金刚) interview, Qi Xian (2025)", by: "Jon Dyer (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/master-liu-jingang-%E5%88%98%E9%87%91%E5%88%9A-interview-qi-xian-2025-ff5d721e1bec"}
+  - {title: "What have we been up to recently? (course outline under Liu Jingang)", by: "Jon Dyer (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/what-have-we-have-been-up-to-recently-dea7368a4617"}
+  - {title: "四把 Sì Bǎ: Four Grasps", by: "Xue Lirong, corrected by Liu Jingang (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/%E5%9B%9B%E6%8A%8A-s%C3%AC-b%C7%8E-four-grasps-5cf470f6ff22"}
+  - {title: "Dai Xinyi Quan: \"Squatting Monkey\" and \"Raised Blood Pressure\"", by: "Yue Cunming (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/dai-xinyi-quan-squatting-monkey-and-raised-blood-pressure-2cedd184deb9"}
+  - {title: "On the Practice of the Three Movements of Dai Xinyi Quan", by: "Dai Xinyi blog", url: "https://medium.com/@daixinyi_6810/%E8%B0%88%E8%B0%88%E6%88%B4%E6%B0%8F%E5%BF%83%E6%84%8F%E6%8B%B3-%E4%B8%89%E5%8A%A8-%E7%9A%84%E7%BB%83%E6%B3%95%E7%81%B5%E5%8A%A8-6cf1f6d83d95"}
+  - {title: "Essentials of Dai Shi Xin Yi Quan (excerpts from 戴氏心意拳精要)", by: "Wang Yinghai (Dai Xinyi blog)", url: "https://medium.com/@daixinyi_6810/essentials-of-dai-shi-xin-yi-quan-excerpts-translated-from-%E6%88%B4%E6%B0%8F%E5%BF%83%E6%84%8F%E6%8B%B3%E7%B2%BE%E8%A6%81-by-master-wang-yinhai-14c570767ebf"}
 sections:
   - name: Dantian work
     items:
-      - Squatting Monkey | 蹲猴
+      - {name: Squatting Monkey, hanzi: 蹲猴, note: "Also Dun Mao Hou 蹲毛猴, Dun Hou Shi 蹲猴式, and as Dun Dantian 蹲丹田 or Hunyuan Zhuang 混元桩 (Primordial Post) in Liu Jingang's course."}
       - Two-step Monkey
       - Seven Hands linked form
-      - Za Dantian (Pounding Dantian)
-      - She Dantian (Discharging Dantian)
+      - {name: Za Dantian (Pounding Dantian), hanzi: 砸丹田, note: "Also called Mantis Hand 螳螂手 (Liu Jingang's course)."}
+      - {name: She Dantian (Discharging Dantian), hanzi: 射丹田, note: "Also called Brother Hammer 弟兄锤 (Liu Jingang's course)."}
+      - {name: Zhuan Dantian (Turning Dantian), note: "One of the five methods of dantian work that Rong Xianggeng names: squatting, turning, moving, pounding, discharging."}
+      - {name: Ban Dantian (Moving Dantian), hanzi: 搬丹田, note: "With tiger steps (虎步搬丹田, Yue Cunming); Ren Dahua and Wang Yinghai name it too."}
+      - Cai Dantian (Ren Dahua)
+      - {name: Gun Dantian (Rolling Dantian), hanzi: 滚丹田, note: "Also called Yin-Yang Shoulder 阴阳膀 (Liu Jingang's course)."}
+      - Fan Dantian (Flipping Dantian) | 翻丹田
+      - {name: Yang Dantian (Nourishing Dantian), hanzi: 养丹田, note: "Yue Cunming: done through Squatting Monkey."}
+      - {name: Polishing the Mirror, hanzi: 磨胫摸镜, note: "Mojing mojing; Liu Jingang, Ren Dahua and Rong Xianggeng name it (Rong among the small animals)."}
+      - Iron Bull Ploughs the Land | 铁牛耕地
   - name: Footwork (Bu Fa)
     note: "Dantian rotations with the steps; fast power (Kuai Jin) is added later."
-    items: [Cun Bu (Inch Step), Dingzi Bu, Hu Bu (Tiger Step)]
+    items: [Cun Bu (Inch Step), Dingzi Bu, Hu Bu (Tiger Step), Yizi Bu | 一字步, Chelun Bu (Wheel Step) | 车轮步, Guo Jiao Jian Bu (Passing-foot Step) | 过脚践步, Cai Bu]
+  - name: Body methods
+    note: "Named by Liu Jingang."
+    items: [Bang Fa (shoulder methods) | 膀法, Longxing Tui (dragon-shape legs) | 龙形腿, Five hand methods | 五种手法]
   - name: Three fists
     items:
       - Three Fists form
@@ -33,10 +53,39 @@ sections:
   - name: Five elements
     items: [Pi Quan, Beng Quan, Zuan Quan, Pao Quan, Heng Quan, Five Elements interlinked forms]
   - name: Animals
-    items: [Ten Large Animals, Seven Small Animals]
+    items:
+      - Ten Large Animals
+      - Seven Small Animals
+      - {name: The twelve animals, note: "Ten plus two, as the older generation said; Rong Xianggeng names them and the further small forms below.", items: [Dragon, Tiger, Snake, Monkey, Horse, Eagle, Chicken, Swallow, Hawk, Bear, Tuo, Tai]}
+      - {name: Further small forms, note: "As Rong Xianggeng names them.", items: [Cat, Mantis, Crane, Magpie Alights on the Plum Branch, Dragonfly Skims the Water, Bull Rolls Its Head, Lion Shakes Its Mane, Deer Runs Through the Forest, Halberd Hand]}
   - name: Routines
-    items: [Si Ba, Er Ba, Zha Shi, Cannon Fist routines, Seven Cannons, Five Shoulder strikes, Extracts of Ten Methods (Shi Fa Zhai Yao)]
+    items:
+      - {name: Si Ba, hanzi: 四把, note: "Also Si Ba Chui. Its movements as Liu Jingang corrected Xue Lirong's notes: 六合式, 按头势 (美女梳头), 投手, 一寸二践三横拳, 反背如虎搜山, 鹞入林, 挑顶, 退步鹰捉, 上步斩手炮, 单点, 车行如风, 刀轮手, 横拳, 左右鹞形膀收式."}
+      - Er Ba
+      - {name: Zha Shi, note: "Also Wu Tang Zha Shi 五趟闸势 or Zha Shi Chui (floodgate fist): Xinyi with praying mantis elements (Rong Xianggeng)."}
+      - Cannon Fist routines
+      - Seven Cannons
+      - Five Shoulder strikes
+      - Extracts of Ten Methods (Shi Fa Zhai Yao)
+      - {name: Ba Shi Chui (Eight Postures Fist), note: "Rong Xianggeng."}
+      - Seven Shoulders (Qi Bang)
+      - Seven Ba (Wang Yinghai)
   - name: Weapons
-    items: [Liuhe Dao, Liuhe sword, Liuhe spear, Liuhe stick, Emei blade, Iron chopsticks, Unicorn's Horn Broadsword (Linjiao Dao)]
+    items:
+      - {name: Liuhe Dao, note: "Also Tanglang Dao (mantis sabre) or Xinyi sabre (Rong Xianggeng)."}
+      - Liuhe sword
+      - Liuhe spear
+      - Liuhe stick
+      - {name: Emei blade, note: "Rong Xianggeng: a single piercer, its routine walked in the shape of 井; Liu Jingang calls it Jing Pan Jian 井盘剑."}
+      - Iron chopsticks
+      - Unicorn's Horn Broadsword (Linjiao Dao)
+      - Iron egg (Tie Dan)
   - name: Methods
-    items: [San Shou (free fighting), Dian Xue (point striking)]
+    items:
+      - San Shou (free fighting)
+      - {name: Dian Xue (point striking), note: "With point-striking pegs (Rong Xianggeng)."}
+      - Yangsheng Gong | 养身功
+      - {name: Thunder sounds (Lei Sheng), note: "Han, yang, yi, hou, he (Rong Xianggeng)."}
+  - name: Stages
+    note: "The three movements, also called the three changes: of bone, sinew and marrow (Ren Dahua, Yue Cunming, an article on the three movements). Wang Yinghai gives his three stages as body method, stepping method and hand method."
+    items: [Zhong Dong (heavy movement) | 重动, Qing Dong (light movement) | 轻动, Ling Dong (nimble movement) | 灵动]
