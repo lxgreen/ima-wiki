@@ -25,7 +25,12 @@ sections:
       - Sup Ying Kuen
       - Tid Sin Kuen | 铁线拳
   - name: Other hand forms
-    items: [Lau Gar Kuen, Chin Cheung, Ban Bo Kuen]
+    items:
+      - Lau Gar Kuen
+      - Chin Cheung
+      - Ban Bo Kuen
+      - {name: Fa Kuen, hanzi: 花拳, note: "Chinese Wikipedia: one of the few fast sets of Hung Gar."}
+      - Five Animals of Ng Kam | 五禽拳
   - name: Weapons
     items:
       - Ng Long Baat Gwa Gwan | 五郎八卦棍
@@ -34,6 +39,10 @@ sections:
       - Single broadsword
       - Spring and Autumn guandao | 春秋大刀
       - Tiger fork
+      - Command sword | 指挥刀
+      - Pigua broadsword | 劈挂单刀
+      - Plum blossom double dragon broadswords | 梅花双龙刀
+      - Moon double broadswords | 行月双刀
   - name: Paired sets
     items: [Gung Gee Doy Da, Fu Hok Seung Ying Doy Da, Seung Tao Kwan Doy Da]
   - name: Lion dance
