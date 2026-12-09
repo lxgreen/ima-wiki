@@ -410,60 +410,99 @@ ${noindex ? "" : BEACON}</body>
 
 const TREE_KINDS = new Set(["disciple", "student", "legendary", "uncertain"]);
 
-function lineagePage({ doc: l, file }) {
-  const srcIds = new Map((l.sources ?? []).map((s) => [s.id, s]));
-  const firstSrc = l.sources?.[0]?.id;
-  const R = refs(l);
-  const ref = R.text;
-  const linkNote = (k) => R.note(k.note, [R.find(k.source ?? firstSrc)]);
-  const memberOf = new Map((l.people ?? []).map((m) => [m.id, m]));
-  const children = new Map();
+// The tree as drawn: each person once, under the first teacher met when walking the data in its
+// own order; under any other teacher a pointer (ghost). Then every branch is sorted by how many it
+// holds below (leaves and sub-branches together), most first; ties keep the data's order. The page,
+// the phone list and the SVG all draw this one tree. `starts` draws one line from its founders.
+function treeOf(l, starts) {
+  const links = new Map();
   const hasTeacher = new Set();
   for (const k of l.links ?? []) {
-    if (!TREE_KINDS.has(k.kind)) continue;
-    if (!children.has(k.teacher)) children.set(k.teacher, []);
-    children.get(k.teacher).push(k);
+    if (!TREE_KINDS.has(k.kind) || k.teacher === k.student) continue;
+    if (!links.has(k.teacher)) links.set(k.teacher, []);
+    links.get(k.teacher).push(k);
     hasTeacher.add(k.student);
   }
-  const roots = (l.people ?? []).map((m) => m.id).filter((id) => !hasTeacher.has(id) && children.has(id));
-  // The chart: each person once, under their first teacher; under any other teacher a small
-  // pointer node that jumps to them. Subtrees fold; deep levels start folded.
-  const OPEN_DEPTH = 3;
-  const shown = new Set();
-  const count = (id, seen = new Set()) => {
-    if (seen.has(id)) return 0;
-    seen.add(id);
-    let n = 0;
-    for (const k of children.get(id) ?? []) if (!seen.has(k.student)) n += 1 + count(k.student, seen);
-    return n;
+  const placed = new Set();
+  const place = (id) => {
+    placed.add(id);
+    for (const k of links.get(id) ?? []) if (!placed.has(k.student)) place(k.student);
   };
-  const node = (id, via, depth) => {
-    const m = memberOf.get(id) ?? {};
-    const y = esc(datesOf(id, m));
+  const roots = [];
+  for (const id of starts ?? (l.people ?? []).map((m) => m.id).filter((id) => !hasTeacher.has(id) && links.has(id))) {
+    if (placed.has(id)) continue;
+    roots.push(id);
+    place(id);
+  }
+  // Placement again in the same order, now recording who is drawn where.
+  const home = new Map();
+  const kids = new Map();
+  const walk = (id) => {
+    const list = [];
+    for (const k of links.get(id) ?? []) {
+      const ghost = home.has(k.student) && home.get(k.student) !== k;
+      if (!home.has(k.student)) home.set(k.student, k);
+      list.push({ k, ghost });
+      if (!ghost) walk(k.student);
+    }
+    kids.set(id, list);
+  };
+  for (const r of roots) { home.set(r, null); walk(r); }
+  const size = new Map();
+  const sizeOf = (id) => {
+    if (!size.has(id)) size.set(id, (kids.get(id) ?? []).reduce((n, c) => n + (c.ghost ? 0 : 1 + sizeOf(c.k.student)), 0));
+    return size.get(id);
+  };
+  const bySize = (a, b) => b.n - a.n;
+  for (const [id, list] of kids)
+    kids.set(id, list.map((c, i) => ({ ...c, i, n: c.ghost ? -1 : sizeOf(c.k.student) })).sort((a, b) => bySize(a, b) || a.i - b.i));
+  roots.forEach((r) => sizeOf(r));
+  const sortedRoots = roots.map((id, i) => ({ id, i, n: size.get(id) })).sort((a, b) => bySize(a, b) || a.i - b.i).map((x) => x.id);
+  return { roots: sortedRoots, kids, size, count: home.size };
+}
+
+// The chart on a lineage page or a line page: a folding tree on wide screens, a step-by-step list
+// on phones (built in app.js from the same markup).
+const OPEN_DEPTH = 3;
+function chartHtml(l, tree, what = "lineage") {
+  const memberOf = new Map((l.people ?? []).map((m) => [m.id, m]));
+  const srcNo = (k) => {
+    const i = (l.sources ?? []).findIndex((x) => x.id === k.source);
+    return i > 0 ? sup([{ s: l.sources[i], n: i + 1, href: "" }]) : "";
+  };
+  const node = (id, via, ghost, depth) => {
     const kind = via?.kind ?? "root";
+    if (ghost)
+      return `<li class="link-${esc(kind)}"><a class="node ghost" href="#p-${esc(id)}" data-jump="${esc(id)}">${esc(people.get(id)?.name ?? id)} <span class="sub" aria-hidden="true">↗</span><span class="sr">, drawn under another teacher: go there</span></a></li>`;
+    const y = esc(datesOf(id, memberOf.get(id) ?? {}));
     const tag = via && via.kind !== "disciple" && via.kind !== "student" ? `<span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
     const conf = via?.confidence ? `<span class="kind">${esc(via.confidence)} confidence</span>` : "";
-    if (shown.has(id))
-      return `<li class="link-${esc(kind)}"><a class="node ghost" href="#p-${esc(id)}" data-jump="${esc(id)}">${esc(people.get(id)?.name ?? id)} <span class="sub" aria-hidden="true">↗</span><span class="sr">, drawn under another teacher: go there</span></a></li>`;
-    shown.add(id);
-    const kids = (children.get(id) ?? []).filter((k) => k.student !== id);
-    const n = kids.length ? count(id) : 0;
+    const kids = tree.kids.get(id) ?? [];
+    const n = tree.size.get(id) ?? 0;
     const open = depth < OPEN_DEPTH;
-    const srcNo = (k) => {
-      const i = (l.sources ?? []).findIndex((x) => x.id === k.source);
-      return i > 0 ? sup([{ s: l.sources[i], n: i + 1, href: "" }]) : "";
-    };
     const sc = via ? srcNo(via) : "";
-    const card = `<div class="node" id="p-${esc(id)}"><span class="who">${personLink(id)}${y ? ` <span class="years">${y}</span>` : ""}</span>${tag || conf || sc ? `<span class="meta">${tag}${conf}${sc}</span>` : ""}${kids.length ? `<button type="button" class="fold" aria-expanded="${open}" aria-controls="u-${esc(id)}" data-n="${n}" data-name="${esc(people.get(id)?.name ?? id)}" aria-label="${n} below ${esc(people.get(id)?.name ?? id)}" title="${open ? "Fold" : "Show"} ${n} below">${open ? "−" : `+${n}`}</button>` : ""}</div>`;
-    return `<li class="link-${esc(kind)}${kids.length && !open ? " folded" : ""}">${card}${kids.length ? `<ul id="u-${esc(id)}">${kids.map((k) => node(k.student, k, depth + 1)).join("")}</ul>` : ""}</li>`;
+    const name = esc(people.get(id)?.name ?? id);
+    const card = `<div class="node" id="p-${esc(id)}"><span class="who">${personLink(id)}${y ? ` <span class="years">${y}</span>` : ""}</span>${tag || conf || sc ? `<span class="meta">${tag}${conf}${sc}</span>` : ""}${kids.length ? `<button type="button" class="fold" aria-expanded="${open}" aria-controls="u-${esc(id)}" data-n="${n}" data-name="${name}" aria-label="${n} below ${name}" title="${open ? "Fold" : "Show"} ${n} below">${open ? "−" : `+${n}`}</button>` : ""}</div>`;
+    return `<li class="link-${esc(kind)}${kids.length && !open ? " folded" : ""}">${card}${kids.length ? `<ul id="u-${esc(id)}">${kids.map((c) => node(c.k.student, c.k, c.ghost, depth + 1)).join("")}</ul>` : ""}</li>`;
   };
-  const tree = `<div class="chart-tools"><button type="button" data-all="open">Unfold all</button><button type="button" data-all="fold">Fold to ${OPEN_DEPTH} generations</button><input type="search" class="find" placeholder="Find in this lineage" aria-label="Find in this lineage"><span class="sr find-status" role="status" aria-live="polite"></span><span class="legend">Links come from source<sup>1</sup> unless marked. <i class="l-disciple"></i>disciple <i class="l-student"></i>student <i class="l-legendary"></i>legend or disputed</span></div>
+  return `<div class="chart-tools"><button type="button" data-all="open">Unfold all</button><button type="button" data-all="fold">Fold to ${OPEN_DEPTH} generations</button><input type="search" class="find" placeholder="Find in this ${what}" aria-label="Find in this ${what}"><span class="sr find-status" role="status" aria-live="polite"></span><span class="legend">Links come from source<sup>1</sup> unless marked. <i class="l-disciple"></i>disciple <i class="l-student"></i>student <i class="l-legendary"></i>legend or disputed</span></div>
 <div class="stepper"></div>
-<div class="chart-wrap"><ul class="chart">${roots.map((r) => node(r, null, 0)).join("")}</ul></div>`;
+<div class="chart-wrap"><ul class="chart">${tree.roots.map((r) => node(r, null, false, 0)).join("")}</ul></div>`;
+}
+
+const chartHelp = (l, kinds) => `<details class="kinds-box chart-help"><summary><h3>How to browse the lineage</h3></summary><p class="how">Each link carries the source that states it. Tap − or + to fold a branch. Branches with the most people below come first. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p>${kinds ? `<h4>Kinds of link</h4><dl class="kinds">${kinds}</dl>` : ""}</details>`;
+const lineUrl = (l, x) => `/lineages/${l.id}/${x.id}/`;
+
+function lineagePage({ doc: l, file }) {
+  const R = refs(l);
+  const ref = R.text;
+  const firstSrc = l.sources?.[0]?.id;
+  const linkNote = (k) => R.note(k.note, [R.find(k.source ?? firstSrc)]);
+  const tree = chartHtml(l, treeOf(l));
   const other = (l.links ?? []).filter((k) => !TREE_KINDS.has(k.kind));
   const lic = LICENCE[licenceOf(l)];
   const lines = (l.lines ?? [])
-    .map((x) => `<li><strong>${esc(x.name)}</strong>, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")}</li>`)
+    .map((x) => `<li><a href="${lineUrl(l, x)}"><strong>${esc(x.name)}</strong></a>, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")} <span class="sub">${plural(treeOf(l, x.startsAt).count, "teacher", "teachers")}</span></li>`)
     .join("");
   const curr = d.curricula.filter((c) => (c.doc.taughtIn ?? []).some((t) => t.lineage === l.id));
   const kinds = Object.entries(l.linkKinds ?? {})
@@ -475,7 +514,7 @@ function lineagePage({ doc: l, file }) {
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
 ${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
 <h2>Who taught whom</h2>
-<details class="kinds-box chart-help"><summary><h3>How to browse the lineage</h3></summary><p class="how">Each link carries the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p>${kinds ? `<h4>Kinds of link</h4><dl class="kinds">${kinds}</dl>` : ""}</details>
+${chartHelp(l, kinds)}
 ${tree}
 ${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span> ${linkNote(k)}</li>`).join("")}</ul>` : ""}
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
@@ -484,6 +523,27 @@ ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => 
     never shown, except the changes made to a licensed work (CC BY-SA asks that they be stated). */ ""}${(l.sources ?? []).map((s, i) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${i === 0 && licenceOf(l) !== "CC0-1.0" && s.changes ? `<br><span class="sub">${ref(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
   page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
+}
+
+// A line's own page: the same chart, drawn only from the line's founders down.
+function linePage({ doc: l, file }, x) {
+  const t = treeOf(l, x.startsAt ?? []);
+  const kinds = Object.entries(l.linkKinds ?? {}).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+  const lic = LICENCE[licenceOf(l)];
+  const curr = d.curricula.filter((c) => (c.doc.taughtIn ?? []).some((w) => w.lineage === l.id && w.line === x.id));
+  const body = `
+<h1 class="title">${esc(x.name)}</h1>
+<p class="lead">A line of the <a href="/lineages/${l.id}/">${esc(l.title)}</a> lineage, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")}.</p>
+<p class="stats"><span class="chip">${plural(t.count, "teacher", "teachers")}</span></p>
+${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
+<h2>Who taught whom</h2>
+${chartHelp(l, kinds)}
+${chartHtml(l, t, "line")}
+${curr.length ? `<h2>Curricula taught in this line</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
+<h2>Sources</h2>
+<ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
+  page(`lineages/${l.id}/${x.id}`, { cite: true, tools: `<a href="${lineUrl(l, x)}chart.svg" download="${l.id}-${x.id}-line.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, title: `${x.name}`, fullTitle: `${x.name}, a line of ${l.title}: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in the ${x.name} line of ${l.title}, from ${(x.startsAt ?? []).map((id) => people.get(id)?.name ?? id).join(" and ")}: ${t.count} names, each link with the source that states it.`,
+    ld: { "@type": "WebPage", name: `${x.name} (${l.title})`, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
 // ---- Person pages --------------------------------------------------------------------------
@@ -621,7 +681,7 @@ function curriculumPage({ doc: c, file }) {
       const l = lineages.find((x) => x.id === t.lineage);
       if (t.person) return `${personLink(t.person)} and those below, in <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
       const line = l?.lines?.find((x) => x.id === t.line);
-      return `the ${esc(line?.name ?? t.line)} line of <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
+      return `the ${line ? `<a href="${lineUrl(l, line)}">${esc(line.name)}</a>` : esc(t.line)} line of <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
     })
     .join("; ");
   const body = `
@@ -747,6 +807,7 @@ function articlePage(path, mdFile, editFile, after = "", fill = {}) {
 // ---- Build ---------------------------------------------------------------------------------
 
 d.lineages.forEach(lineagePage);
+for (const L of d.lineages) for (const x of L.doc.lines ?? []) linePage(L, x);
 d.people.forEach(personPage);
 d.curricula.forEach(curriculumPage);
 books.forEach(bookPage);
@@ -960,27 +1021,17 @@ ${recent.slice(0, 30).map((e) => {
 // One picture per lineage, drawn as an outline: each generation one step to the right, each person
 // once under their first teacher (as on the page), "see above" under any other. Printable, light
 // paper colours, the address and licence on it, so a shared copy still says where it came from.
-function chartSvg(l) {
-  const kids = new Map();
-  const hasT = new Set();
-  for (const k of l.links ?? []) {
-    if (!TREE_KINDS.has(k.kind) || k.teacher === k.student) continue;
-    kids.set(k.teacher, [...(kids.get(k.teacher) ?? []), k]);
-    hasT.add(k.student);
-  }
+function chartSvg(l, line) {
+  const tree = treeOf(l, line?.startsAt);
   const memberOf = new Map((l.people ?? []).map((m) => [m.id, m]));
-  const roots = (l.people ?? []).map((m) => m.id).filter((id) => !hasT.has(id) && kids.has(id));
   const rows = [];
-  const seen = new Set();
-  const walk = (id, depth, via, parentRow) => {
-    const again = seen.has(id);
-    seen.add(id);
+  const walk = (id, depth, via, again, parentRow) => {
     const m = memberOf.get(id) ?? {};
     const row = { id, depth, kind: via?.kind ?? "root", again, parentRow, name: people.get(id)?.name ?? id, years: datesOf(id, m) };
     rows.push(row);
-    if (!again) for (const k of kids.get(id) ?? []) walk(k.student, depth + 1, k, row);
+    if (!again) for (const c of tree.kids.get(id) ?? []) walk(c.k.student, depth + 1, c.k, c.ghost, row);
   };
-  roots.forEach((r) => walk(r, 0, null, null));
+  tree.roots.forEach((r) => walk(r, 0, null, false, null));
   const X = 22, Y = 22, TOP = 84, LEFT = 24;
   const maxDepth = Math.max(0, ...rows.map((r) => r.depth));
   const width = Math.max(720, LEFT * 2 + maxDepth * X + 340);
@@ -1000,21 +1051,25 @@ function chartSvg(l) {
       : `<text x="${x}" y="${r.y}"><tspan fill="${INK}">${esc(r.name)}</tspan>${r.years ? `<tspan fill="${SUB}" font-size="11"> ${esc(r.years)}</tspan>` : ""}${tag ? `<tspan fill="${RED}" font-size="11">${tag}</tspan>` : ""}</text>`;
   }).join("\n");
   const lic = LICENCE[licenceOf(l)];
+  const here = line ? lineUrl(l, line) : `/lineages/${l.id}/`;
   const credit = licenceOf(l) !== "CC0-1.0" ? ` Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map((s) => s.creators.join(", ")).join("")}.` : "";
   return `<?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="'Noto Sans', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" dominant-baseline="middle">
-<title>${esc(l.title)} lineage: who taught whom</title>
+<title>${esc(line ? `${line.name}, a line of ${l.title}` : `${l.title} lineage`)}: who taught whom</title>
 <rect width="100%" height="100%" fill="#f5f1ea"/>
-<text x="${LEFT}" y="34" font-size="22" fill="${INK}">${esc(l.title)} lineage</text>
-<text x="${LEFT}" y="58" font-size="12" fill="${SUB}">Who taught whom, as the wiki's sources draw it. Each link's source: ${SITE}/lineages/${l.id}/</text>
+<text x="${LEFT}" y="34" font-size="22" fill="${INK}">${esc(line ? `${line.name}, a line of ${l.title}` : `${l.title} lineage`)}</text>
+<text x="${LEFT}" y="58" font-size="12" fill="${SUB}">Who taught whom, as the wiki's sources draw it. Each link's source: ${SITE}${here}</text>
 <g fill="none" stroke="${LINE}" stroke-width="1">${lines}</g>
 ${texts}
 <text x="${LEFT}" y="${height - 36}" font-size="11" fill="${SUB}">Dashed red: legend or disputed. A name drawn twice appears once in full; "see above" marks a second teacher.</text>
-<text x="${LEFT}" y="${height - 18}" font-size="11" fill="${SUB}">Neijia Wiki, ${SITE}/lineages/${l.id}/${H.head ? `, data version ${SHORT}` : ""}. ${lic.name}.${esc(credit)}</text>
+<text x="${LEFT}" y="${height - 18}" font-size="11" fill="${SUB}">Neijia Wiki, ${SITE}${here}${H.head ? `, data version ${SHORT}` : ""}. ${lic.name}.${esc(credit)}</text>
 </svg>
 `;
 }
-for (const l of lineages) writeFileSync(join(OUT, "lineages", l.id, "chart.svg"), chartSvg(l));
+for (const l of lineages) {
+  writeFileSync(join(OUT, "lineages", l.id, "chart.svg"), chartSvg(l));
+  for (const x of l.lines ?? []) writeFileSync(join(OUT, "lineages", l.id, x.id, "chart.svg"), chartSvg(l, x));
+}
 
 // ---- Redirects: a teacher's old address when their record was merged into another -----------
 // Found by the old record's name, which the merged record keeps among its other names.
@@ -1033,7 +1088,7 @@ const search = [
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
 ];
 const urls = ["/", "/books/", ...books.map((b) => `/books/${b.doc.id}/`), "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/", "/recent/",
-  ...lineages.map((l) => `/lineages/${l.id}/`), ...d.people.map((p) => personUrl(p.id)),
+  ...lineages.flatMap((l) => [`/lineages/${l.id}/`, ...(l.lines ?? []).map((x) => lineUrl(l, x))]), ...d.people.map((p) => personUrl(p.id)),
   ...d.curricula.map((c) => `/curricula/${c.doc.id}/`)];
 writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
