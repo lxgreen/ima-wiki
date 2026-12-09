@@ -19,7 +19,9 @@ const LICENCES = {
 export function makeBundle(d, site) {
   const data = {
     people: { schema: 1, sources: d.peopleSources, people: d.people },
-    lineages: d.lineages.map(({ doc }) => ({ ...doc, license: doc.license ?? "CC0-1.0" })),
+    // Format 1 lines are {id, name, startsAt}; a line's `kind` and `within` (art, line inside an art)
+    // stay on the site until the format grows, so readers with a strict format 1 keep working.
+    lineages: d.lineages.map(({ doc }) => ({ ...doc, ...(doc.lines ? { lines: doc.lines.map(({ kind, within, ...x }) => x) } : {}), license: doc.license ?? "CC0-1.0" })),
     curricula: d.curricula.map(({ doc }) => doc),
     books: d.books.map(({ doc }) => doc).filter((b) => b.id),
     bios: d.bios.map(({ doc }) =>

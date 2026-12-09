@@ -502,18 +502,22 @@ function lineagePage({ doc: l, file }) {
   const tree = chartHtml(l, treeOf(l));
   const other = (l.links ?? []).filter((k) => !TREE_KINDS.has(k.kind));
   const lic = LICENCE[licenceOf(l)];
-  const lines = (l.lines ?? [])
-    .map((x) => `<li><a href="${lineUrl(l, x)}"><strong>${esc(x.name)}</strong></a>, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")} <span class="sub">${plural(treeOf(l, x.startsAt).count, "teacher", "teachers")}</span></li>`)
-    .join("");
+  // Lines, each with its branches (a line entry with `within`) listed under it.
+  const lineItem = (x) => {
+    const sub = branchesOf(l, x);
+    return `<li><a href="${lineUrl(l, x)}"><strong>${esc(x.name)}</strong></a>, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")} <span class="sub">${plural(treeOf(l, x.startsAt).count, "teacher", "teachers")}</span>${sub.length ? `<ul>${sub.map(lineItem).join("")}</ul>` : ""}</li>`;
+  };
+  const lines = (l.lines ?? []).filter((x) => !x.within).map(lineItem).join("");
   const curr = d.curricula.filter((c) => (c.doc.taughtIn ?? []).some((t) => t.lineage === l.id));
   const kinds = Object.entries(l.linkKinds ?? {})
     .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`)
     .join("");
   const body = `
+<p class="page-kind">Lineage</p>
 <h1 class="title">${esc(l.title)}</h1>
 <p class="stats"><span class="chip">${plural((l.people ?? []).length, "teacher", "teachers")}</span><span class="chip">${plural((l.links ?? []).length, "link", "links")}</span></p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
-${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
+${lines ? `<h2>${(l.lines ?? []).filter((x) => !x.within).every((x) => kindOf(x) === "art") ? "Arts" : (l.lines ?? []).filter((x) => !x.within).every((x) => kindOf(x) === "style") ? "Styles" : "Lines"}</h2><ul>${lines}</ul>` : ""}
 <h2>Who taught whom</h2>
 ${chartHelp(l, kinds)}
 ${tree}
@@ -526,24 +530,38 @@ ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => 
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
-// A line's own page: the same chart, drawn only from the line's founders down.
+// What a line is: an art the lineage joins, a style, a branch (`within` another line) or just a line.
+const kindOf = (x) => x.kind ?? (x.within ? "branch" : "line");
+const an = (w) => (/^[aeiou]/.test(w) ? `an ${w}` : `a ${w}`);
+// A line's branches: the lines whose `within` names it.
+const branchesOf = (l, x) => (l.lines ?? []).filter((y) => y.within === x.id);
+
+// A line's own page: the same chart, drawn only from the line's founders down. A branch is a line
+// inside a line (`within`): its page says which line it belongs to; a line's page lists its branches.
 function linePage({ doc: l, file }, x) {
+  const parent = x.within ? (l.lines ?? []).find((y) => y.id === x.within) : null;
+  const branches = branchesOf(l, x);
   const t = treeOf(l, x.startsAt ?? []);
   const kinds = Object.entries(l.linkKinds ?? {}).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
   const lic = LICENCE[licenceOf(l)];
   const curr = d.curricula.filter((c) => (c.doc.taughtIn ?? []).some((w) => w.lineage === l.id && w.line === x.id));
+  // Way back up, as the phone chart's path does: lineage, then the line a branch belongs to.
+  const trail = [`<a href="/lineages/${l.id}/">${esc(l.title)}</a>`, ...(parent ? [`<a href="${lineUrl(l, parent)}">${esc(parent.name)}</a>`] : [])];
   const body = `
+<nav class="page-crumbs" aria-label="Breadcrumb">${trail.join('<span class="sep" aria-hidden="true">›</span>')}</nav>
+<p class="page-kind">${parent ? `${cap(kindOf(x))} of ${an(kindOf(parent))}` : `${cap(kindOf(x))} in a lineage`}</p>
 <h1 class="title">${esc(x.name)}</h1>
-<p class="lead">A line of the <a href="/lineages/${l.id}/">${esc(l.title)}</a> lineage, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")}.</p>
+<p class="lead">${parent ? `${cap(an(kindOf(x)))} of <a href="${lineUrl(l, parent)}">${esc(parent.name)}</a>, ${an(kindOf(parent))} in the <a href="/lineages/${l.id}/">${esc(l.title)}</a> lineage` : kindOf(x) === "art" ? `One of the arts the <a href="/lineages/${l.id}/">${esc(l.title)}</a> lineage brings together` : `${cap(an(kindOf(x)))} of the <a href="/lineages/${l.id}/">${esc(l.title)}</a> lineage`}, drawn from ${(x.startsAt ?? []).map(personLink).join(" and ")}.</p>
 <p class="stats"><span class="chip">${plural(t.count, "teacher", "teachers")}</span></p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
 <h2>Who taught whom</h2>
 ${chartHelp(l, kinds)}
 ${chartHtml(l, t, "line")}
-${curr.length ? `<h2>Curricula taught in this line</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
+${branches.length ? `<h2>${branches.every((y) => kindOf(y) === "line") ? "Lines" : "Branches"} in this ${kindOf(x)}</h2><ul>${branches.map((y) => `<li><a href="${lineUrl(l, y)}"><strong>${esc(y.name)}</strong></a>, drawn from ${(y.startsAt ?? []).map(personLink).join(" and ")} <span class="sub">${plural(treeOf(l, y.startsAt).count, "teacher", "teachers")}</span></li>`).join("")}</ul>` : ""}
+${curr.length ? `<h2>Curricula taught in this ${kindOf(x)}</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
 <h2>Sources</h2>
 <ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
-  page(`lineages/${l.id}/${x.id}`, { cite: true, tools: `<a href="${lineUrl(l, x)}chart.svg" download="${l.id}-${x.id}-line.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, title: `${x.name}`, fullTitle: `${x.name}, a line of ${l.title}: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in the ${x.name} line of ${l.title}, from ${(x.startsAt ?? []).map((id) => people.get(id)?.name ?? id).join(" and ")}: ${t.count} names, each link with the source that states it.`,
+  page(`lineages/${l.id}/${x.id}`, { cite: true, tools: `<a href="${lineUrl(l, x)}chart.svg" download="${l.id}-${x.id}-line.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, title: `${x.name}`, fullTitle: `${x.name}, ${an(kindOf(x))} in ${l.title}: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in the ${x.name} ${kindOf(x)} of ${l.title}, from ${(x.startsAt ?? []).map((id) => people.get(id)?.name ?? id).join(" and ")}: ${t.count} names, each link with the source that states it.`,
     ld: { "@type": "WebPage", name: `${x.name} (${l.title})`, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
@@ -682,7 +700,7 @@ function curriculumPage({ doc: c, file }) {
       const l = lineages.find((x) => x.id === t.lineage);
       if (t.person) return `${personLink(t.person)} and those below, in <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
       const line = l?.lines?.find((x) => x.id === t.line);
-      return `the ${line ? `<a href="${lineUrl(l, line)}">${esc(line.name)}</a>` : esc(t.line)} line of <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
+      return `the ${line ? `<a href="${lineUrl(l, line)}">${esc(line.name)}</a>` : esc(t.line)} ${line ? kindOf(line) : "line"} of <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
     })
     .join("; ");
   const body = `
@@ -1128,9 +1146,9 @@ function chartSvg(l, line) {
   const credit = licenceOf(l) !== "CC0-1.0" ? ` Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map((s) => s.creators.join(", ")).join("")}.` : "";
   return `<?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="'Noto Sans', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" dominant-baseline="middle">
-<title>${esc(line ? `${line.name}, a line of ${l.title}` : `${l.title} lineage`)}: who taught whom</title>
+<title>${esc(line ? `${line.name}, ${an(kindOf(line))} in ${l.title}` : `${l.title} lineage`)}: who taught whom</title>
 <rect width="100%" height="100%" fill="#f5f1ea"/>
-<text x="${LEFT}" y="34" font-size="22" fill="${INK}">${esc(line ? `${line.name}, a line of ${l.title}` : `${l.title} lineage`)}</text>
+<text x="${LEFT}" y="34" font-size="22" fill="${INK}">${esc(line ? `${line.name}, ${an(kindOf(line))} in ${l.title}` : `${l.title} lineage`)}</text>
 <text x="${LEFT}" y="58" font-size="12" fill="${SUB}">Who taught whom, as the wiki's sources draw it. Each link's source: ${SITE}${here}</text>
 <g fill="none" stroke="${LINE}" stroke-width="1">${lines}</g>
 ${texts}

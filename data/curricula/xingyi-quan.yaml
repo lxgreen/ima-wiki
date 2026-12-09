@@ -22,6 +22,8 @@ sources:
   - {title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
   - {title: "Zhang Jun-feng's Badass Combative Lineage: Query (forum thread, post by kenneth fish)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=22539", year: 2015}
   - {title: Xing Yi Demonstration (video titles), by: Hai Yang, url: "https://www.youtube.com/playlist?list=PLFlSvqfCTaVTRPZgNE2XDTxT--huXqWsd"}
+  - {title: "形意拳術講義 (Lectures on Xingyi Boxing), in 薛顛武學錄, table of contents", by: "Xue Dian; 大展, ISBN 978-986-346-084-8", url: "https://www.books.com.tw/products/0010688916"}
+  - {title: "形意母拳 (Xingyi Mother Fist), table of contents", by: "Jiang Rongqiao"}
 sections:
   - name: Standing
     note: "Sun Lutang (1915) leads into San Ti through Nonpolarity, Emptiness holding one qi, Grand polarity and the Two aspects."
@@ -46,14 +48,25 @@ sections:
       - Beng Quan | 崩拳
       - Pao Quan | 炮拳
       - Heng Quan | 橫拳
+  - name: Internal work
+    note: "Exercises of the internal work chapter of Jiang Rongqiao's 形意母拳, in its order (names hard to read in the copy are left out). English names are ours."
+    items:
+      - Scoop the moon from the sea bottom | 海底撈月
+      - Divine dragon turns its head | 神龍回首
+      - Look left, gaze right | 左顧右盼
+      - Python sways its head | 大蟒搖頭
+      - Pull the tendons behind the head | 腦後摘筋
+      - The two breaths heng and ha | 哼哈二氣
   - name: Twelve animals
+    note: "Xue Dian's lectures have 鶻形 (falcon) where others have the Tai bird."
     items: [Dragon, Tiger, Monkey, Horse, Alligator, Rooster, Sparrowhawk, Swallow, Snake, Tai bird, Eagle, Bear]
   - name: Linking forms
     items:
-      - {name: Wu Xing Lian Huan, hanzi: 五行连环, note: "The books of Sun Lutang, Li Jianqiu and Liu Dianchen call it Advance and Retreat Continuous Boxing, 進退連環拳."}
+      - {name: Wu Xing Lian Huan, hanzi: 五行连环, note: "The books of Sun Lutang, Li Jianqiu and Liu Dianchen call it Advance and Retreat Continuous Boxing, 進退連環拳. Jiang Rongqiao's 形意母拳 names its movements: 崩拳, 退步橫拳, 子午崩拳, 白鶴亮翅, 炮拳, 包裹式, 劈拳, 拗步鑽拳, 狸貓上樹, 回身過渡法, 狸貓倒上樹."}
       - Ba Shi | 八式
       - Shi Er Xing Lian Huan
       - Za Shi Chui
+      - {name: Five elements generating and overcoming boxing, hanzi: 五行生剋拳, note: "A chapter of Xue Dian's lectures, after the linked five elements. Jiang Rongqiao's 形意母拳 teaches it as two sets, 相生 (generating) and 相尅 (overcoming)."}
       - Hu Xing Ba Shi
       - 17-Posture Routine | 河北形意十七式
       - 12 Fists Form

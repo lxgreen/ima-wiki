@@ -1,0 +1,88 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lu-songgao-xinyi-liuhe-quan
+name: Lu Songgao's Xinyi Liuhe Quan
+family: Internal arts
+summary: The Xinyi Liuhe Quan of Lu Songgao's line in Shanghai. The groups (组) of the True Transmission, taught by Lu Songgao and recorded by Ling Hanxing, and the movements, ten forms, body beating and internal work of Yu Jiang's books on Lu style.
+taughtIn:
+  - {lineage: xingyi-xinyi, line: lu-songgao}
+sources:
+  - {title: "心意六合拳艺传真 (True Transmission of the Xinyi Liuhe Boxing Art), contents, pages 2-3", by: "taught by Lu Songgao, recorded by Ling Hanxing"}
+  - {title: "盧式心意六合拳入門 (Lu Style Xinyi Liuhe Quan: Getting Started), table of contents", by: "Yu Jiang; 大展, ISBN 978-986-346-129-6", year: 2016, url: "https://www.books.com.tw/products/0010731817"}
+  - {title: "盧式心意六合拳開拳 (Lu Style Xinyi Liuhe Quan: Opening the Fist), table of contents", by: "Yu Jiang; 大展, ISBN 978-986-346-166-1", year: 2017, url: "https://www.books.com.tw/products/0010755487"}
+sections:
+  - name: Groups
+    note: "The groups (组) of the book, in the order of its contents. Most are practised right, left and turning round. English names are ours."
+    items:
+      - {name: Four ba, hanzi: 四巴, note: "Its postures in order: 轻步站, 虎扑, 过步箭钻, 猴竖蹲, 横拳, 鹞子入林, 丹凤朝阳, 沉劈, 挑领, 鹰捉, 猴束蹲, 虎登山, 怀抱顽石, 雷声 (some come back in the sequence)."}
+      - {name: Treading-step swaying ba, hanzi: 踩步摇闪巴, note: "With 拗步塌法."}
+      - Dragon hangs its shoulder | 龙吊膀
+      - Swinging force | 抡劲
+      - Small sweep | 小括
+      - Big chop | 大劈
+      - Cross sweep across | 十字括横
+      - Threading fist | 穿拳
+      - Draw the bow, loose the arrow | 开弓放箭
+      - Raised-hand single ba | 提手单巴
+      - Tiger pounce double ba | 虎扑双巴
+      - Embrace the stone, cross ba | 怀抱顽石十字巴
+      - Swallow takes water | 燕子取水
+      - Snake parts the grass | 蛇有拨草之能
+      - Night horse runs to the trough | 夜马奔槽
+      - Head smashes the tablet | 一头摔碑
+      - Bend and break the middle joint | 曲断中节
+      - {name: Dragon form wrapping across, hanzi: 龙形裹横, note: "With the stepping of the four sides and four corners 四正四隅之步法 and 勒马听风."}
+      - Cross turning flower | 十字翻花
+      - {name: Sparrowhawk enters the forest, hanzi: 鹞子入林, note: "With 龙缠身 and 绕树盘练."}
+      - Carp flips up | 鲤鱼打挺
+      - Wildcat climbs the tree | 狸猫上树
+      - Clouds cover the moon ba | 云遮月巴
+      - Dragon form swinging force | 龙形抡劲
+      - {name: Stepping back and pressing down, hanzi: 退步塌法, note: "Also called 退步鹰捉."}
+      - Passing-step arrow | 过步箭法
+      - Silk-reeling hands | 缠丝手
+      - Rubbing ba | 搓把
+      - Hand-grinding inner five elements | 手磨内五行
+      - {name: Bench four ba, hanzi: 板凳四巴, note: "顿中节, 抽中节, 拔中节, 剑出鞘."}
+      - Bench eagle catch | 板凳鹰捉
+      - Folding the dantian | 折丹田
+      - Child's skill | 童子功
+  - name: Movements
+    note: "The movements of Yu Jiang's 2016 book, in its order. It also has 鯉魚打挺 and 狸貓上樹 (in the groups above). English names are ours."
+    items:
+      - Fixed-step swaying ba | 定步搖閃把
+      - Cannon on the ground | 臥地炮
+      - Wrapping cannon | 裹邊炮
+      - Cannon to the sky | 沖天炮
+      - Head-on cannon | 當頭炮
+      - Bear leaves the cave | 熊出洞
+      - Eagle catch, tiger pounce ba | 鷹捉虎撲把
+      - Sliding chicken leg | 溜雞腿
+      - Cold chicken looks for food | 寒雞尋食
+      - Swaying ba | 搖閃把
+      - Long Diao Bang | 龍調膀
+      - Tough force | 韌勁
+      - Wind across the ground | 過地風
+  - name: Ten forms
+    note: "Yu Jiang's 2017 book gives each form with the movement that carries it."
+    items:
+      - {name: Chicken form, hanzi: 雞形, note: "搓把."}
+      - {name: Sparrowhawk form, hanzi: 鷂形, note: "鷂子入林."}
+      - {name: Swallow form, hanzi: 燕形, note: "燕子抄水."}
+      - {name: Eagle form, hanzi: 鷹形, note: "大劈挑領."}
+      - {name: Tiger form, hanzi: 虎形, note: "虎撲把."}
+      - {name: Horse form, hanzi: 馬形, note: "夜馬奔槽."}
+      - {name: Bear form, hanzi: 熊形, note: "單把."}
+      - {name: Monkey form, hanzi: 猴形, note: "小裹."}
+      - {name: Snake form, hanzi: 蛇形, note: "蛇撥草."}
+      - {name: Dragon form, hanzi: 龍形, note: "大龍形."}
+  - name: Body beating
+    hanzi: 排打
+    items:
+      - Knocking elbows | 磕肘
+      - Clashing shoulders | 鬥肩
+      - Beating the body | 排身
+      - Two-person attack and defence | 二人攻防
+  - name: Internal work
+    items:
+      - Nine-nine work | 九九之功
