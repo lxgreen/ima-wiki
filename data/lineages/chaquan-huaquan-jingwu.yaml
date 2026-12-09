@@ -64,6 +64,38 @@ sources:
     title: "\"霍元甲\", Chinese Wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%85%83%E7%94%B2"
     changes: "Read in full on 2026-12-09 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "zhwp-yang-hongxiu"
+    title: "\"杨鸿修\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E6%9D%A8%E9%B8%BF%E4%BF%AE"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site."
+  - id: "zhwp-zhang-wenguang"
+    title: "\"张文广\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%96%87%E5%B9%BF"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site. A stub: years and a line of description."
+  - id: "bdbk-chaquan"
+    title: "\"查拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9F%A5%E6%8B%B3/643627"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site. An open encyclopedia; its sections on history, sets and branches used."
+  - id: "bdbk-zhang-qiwei"
+    title: "\"张其维\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BC%A0%E5%85%B6%E7%BB%B4"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-li-enju"
+    title: "\"李恩聚\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9D%8E%E6%81%A9%E8%81%9A"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-ma-jinbiao"
+    title: "\"马金镖\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%A9%AC%E9%87%91%E9%95%96"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-zhang-wenguang"
+    title: "\"张文广\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BC%A0%E6%96%87%E5%B9%BF"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site."
+  - id: "kft-chaquan"
+    title: "Nick Scrima, A Brief Introduction to Cha Quan, Kung Fu Today (26 July 2025)"
+    foundAt: "https://www.kungfutoday.com/a-brief-introduction-to-cha-quan/"
+    changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site. School blog."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -75,17 +107,59 @@ linkKinds:
 
 lines:
   - {id: "chaquan", name: "Chaquan", startsAt: ["zha-mier"]}
+  - {id: "chaquan-zhang", name: "Chaquan, Zhang style of Guanxian", startsAt: ["zhang-qian"], within: "chaquan"}
+  - {id: "chaquan-yang", name: "Chaquan, Yang style of Guanxian", startsAt: ["zhang-jintang", "ma-laowei"], within: "chaquan"}
+  - {id: "chaquan-li", name: "Chaquan, Li style of Rencheng", startsAt: ["li-zhenji"], within: "chaquan"}
+  - {id: "chaquan-beijing", name: "Chaquan in Beijing, Liu Kun", startsAt: ["liu-kun"], within: "chaquan"}
   - {id: "huaquan-cai", name: "Huaquan, Cai family", startsAt: ["cai-tai", "cai-gang"]}
   - {id: "jingwu", name: "Jingwu (Chin Woo) Athletic Association", startsAt: ["jingwu-association"]}
 
 people:
   - {id: "zha-mier", note: "Legendary figure. LEGEND: a Hui general of the late Ming, from Central Asia or Xinjiang, who fell ill in Shandong on an anti-pirate campaign and taught the local Hui who nursed him [S30][S29]. English Wikipedia names 'Sha Da Chuan' as founder [S29]."}
-  - {id: "ma-jinbiao", born: 1881, note: "Hui, of Jinan. Became known after the 1928 Hangzhou contest [S30]. His son Ma Junling 马峻岭 co-founded the Qunying Wushu Society in Shanghai (1947) [S30]. Reviewed Wu Zhiqing's 《六路查拳》 (1928) [S30]."}
+  - {id: "ma-jinbiao", born: 1881, died: 1973, note: "Hui, of Jinan. Became known after the 1928 Hangzhou contest [S30]. His son Ma Junling 马峻岭 co-founded the Qunying Wushu Society in Shanghai (1947) [S30]. Reviewed Wu Zhiqing's 《六路查拳》 (1928) [S30]. Taught at the Central Guoshu Institute and, from 1953, at the Qunying Wushu Society in Shanghai, its head from 1958 [bdbk-ma-jinbiao]."}
   - {id: "bai-zijing"}
   - {id: "sai-hehong"}
-  - {id: "yang-hongxiu", note: "Named only as a teacher of Ma Jinbiao [S30]."}
+  - {id: "yang-hongxiu", note: "Of Guanxian, Shandong; the founder of the Yang style of Chaquan [zhwp-yang-hongxiu], one of its three branches of the late Qing [bdbk-chaquan][kft-chaquan]. Called 'Big Spear Yang' and 'Fast Fist Yang' [zhwp-yang-hongxiu][bdbk-chaquan]. Taught in Ma Liang's army and helped him write the Zhonghua Xin Wushu [zhwp-yang-hongxiu]."}
   - {id: "zhang-chongsheng"}
   - {id: "sha-zhengtao"}
+  - {id: "zhang-qian", note: "Of the same clan as Zhang Qiwei; taught him from the age of seven [bdbk-zhang-qiwei]."}
+  - {id: "zhang-qiwei", born: 1850, died: 1934, yearsNote: "1850–1934 [bdbk-zhang-qiwei][kft-chaquan]; also given as 1849–1933 [bdbk-zhang-qiwei]", note: "Hui, of Zhangyin village, Guanxian. The leading figure of the Zhang style of Chaquan [bdbk-chaquan][kft-chaquan]; known for Chaquan, Huaquan, Paoquan, Hongquan and Tuiquan, and for the tiger-tail tang [bdbk-zhang-qiwei]. Declined Ma Liang's offer of a teaching post and taught at home [bdbk-zhang-qiwei]."}
+  - {id: "zhang-yingzhen", note: "Later a first-grade professor at the Central Guoshu Institute [bdbk-zhang-qiwei]."}
+  - {id: "zhang-yingjian"}
+  - {id: "zhang-xitai", note: "Known in Taiyuan [bdbk-zhang-qiwei]."}
+  - {id: "li-chaoqun", note: "Head of the Guanxian martial arts hall at eighteen [bdbk-zhang-qiwei]."}
+  - {id: "zhang-ziying", note: "Grandson of Zhang Qiwei; later also learned from Zhang Xitai and taught at the Guanxian Chaquan school [bdbk-zhang-qiwei]."}
+  - {id: "chang-zhenfang", born: 1898, died: 1979, note: "Of the Zhang style. Led a broadsword unit in the war against Japan; came to Beijing in 1956 at the State Sports Commission's invitation and was vice-chairman of the Beijing Wushu Association from 1960 [bdbk-chaquan][bdbk-zhang-qiwei]. In Beijing he was the first to take Han Chinese as Chaquan students [bdbk-chaquan]."}
+  - {id: "zhang-wenguang", yearsNote: "1914–2010 [zhwp-zhang-wenguang]; 1915–2010 [bdbk-zhang-wenguang]", note: "Hui, of Tongxu, Henan; professor at the Beijing Sport University [zhwp-zhang-wenguang]. Entered the Central Guoshu Institute in 1933 [bdbk-zhang-wenguang]."}
+  - {id: "qi-mouye"}
+  - {id: "zhai-jinsheng"}
+  - {id: "dong-shiming"}
+  - {id: "liu-hongchi", note: "One article names him among the students of both Chang Zhenfang and Liu Kun [bdbk-chaquan]."}
+  - {id: "mao-shuying"}
+  - {id: "zhang-jintang"}
+  - {id: "ma-laowei"}
+  - {id: "he-zhenjiang"}
+  - {id: "mi-guangting"}
+  - {id: "ma-yongkui"}
+  - {id: "ma-yufu"}
+  - {id: "wang-zhaolin"}
+  - {id: "yu-zhensheng", note: "Reviewed Wu Zhiqing's Liulu Chaquan (1928) with Ma Jinbiao [S30][bdbk-ma-jinbiao]."}
+  - {id: "li-zhenji", note: "Third generation of the Li style [bdbk-li-enju]."}
+  - {id: "li-enju", born: 1857, died: 1932, yearsNote: "1857–1932 [bdbk-li-enju][bdbk-chaquan]; 1859–1932 [kft-chaquan]", note: "Of Rencheng (Jining). Fourth generation, not the founder, of the Li style of Chaquan [bdbk-li-enju][bdbk-chaquan]. Opened an escort agency in Rencheng; at Huo Yuanjia's invitation taught at the Jingwu Association in Shanghai [bdbk-li-enju]."}
+  - {id: "li-longbiao", note: "Learned and taught at the Jingwu Association [bdbk-chaquan]."}
+  - {id: "li-fengbiao", note: "Learned and taught at the Jingwu Association [bdbk-chaquan]."}
+  - {id: "li-ruibiao", note: "Learned and taught at the Jingwu Association [bdbk-chaquan]."}
+  - {id: "sha-rongmin"}
+  - {id: "yao-dianxia"}
+  - {id: "liu-kun", born: 1868, died: 1965, note: "Hui, from Linqing, Shandong; called 'Big Spear Liu'. Taught in Beijing, at Northeastern University, and after 1949 at the Ritan park [bdbk-chaquan]."}
+  - {id: "zhao-depu"}
+  - {id: "li-guangfu"}
+  - {id: "li-zhaoxiang"}
+  - {id: "du-jiantang"}
+  - {id: "wan-changsheng"}
+  - {id: "zhang-xiaocai"}
+  - {id: "xu-zhibin"}
+  - {id: "chen-enyi"}
   - {id: "cai-mao", note: "Legendary figure. LEGEND: originator, of Mount Hua (Tang). English Wikipedia also says the art may date to the Liu Song near Mount Hua [S32]."}
   - {id: "cai-tai", note: "Jining [S32]."}
   - {id: "cai-gang", note: "Jining [S32]."}
@@ -115,3 +189,40 @@ links:
   - {teacher: "yang-hongxiu", student: "wang-ziping", kind: "student", source: "cdk-wang-ziping"}
   - {teacher: "li-mao-ching", student: "john-wang", kind: "student", source: "rsf-li-mao-ching", note: "Three years in high school (a 1961 class photo)."}
   - {teacher: "huo-endi", student: "huo-yuanjia", kind: "student", source: "zhwp-huo-yuanjia", note: "Family. Father. Also: masters-chart."}
+  - {teacher: "zhang-qian", student: "zhang-qiwei", kind: "student", source: "bdbk-zhang-qiwei", note: "Of the same clan."}
+  - {teacher: "zhang-qiwei", student: "zhang-yingzhen", kind: "student", source: "bdbk-zhang-qiwei", note: "Also: bdbk-chaquan."}
+  - {teacher: "zhang-qiwei", student: "zhang-yingjian", kind: "student", source: "bdbk-zhang-qiwei", note: "Also: bdbk-chaquan."}
+  - {teacher: "zhang-qiwei", student: "zhang-xitai", kind: "student", source: "bdbk-zhang-qiwei", note: "Also: bdbk-chaquan."}
+  - {teacher: "zhang-qiwei", student: "li-chaoqun", kind: "student", source: "bdbk-zhang-qiwei", note: "Also: bdbk-chaquan."}
+  - {teacher: "zhang-qiwei", student: "chang-zhenfang", kind: "student", source: "bdbk-zhang-qiwei", note: "Also: bdbk-chaquan."}
+  - {teacher: "zhang-qiwei", student: "zhang-ziying", kind: "student", source: "bdbk-zhang-qiwei", note: "Family. Grandson."}
+  - {teacher: "zhang-xitai", student: "zhang-ziying", kind: "student", source: "bdbk-zhang-qiwei"}
+  - {teacher: "chang-zhenfang", student: "zhang-wenguang", kind: "student", source: "bdbk-zhang-wenguang", note: "From the age of ten. Also: bdbk-chaquan."}
+  - {teacher: "chang-zhenfang", student: "qi-mouye", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "chang-zhenfang", student: "zhai-jinsheng", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "chang-zhenfang", student: "dong-shiming", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "chang-zhenfang", student: "liu-hongchi", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "chang-zhenfang", student: "mao-shuying", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "zhang-jintang", student: "yang-hongxiu", kind: "student", source: "zhwp-yang-hongxiu"}
+  - {teacher: "ma-laowei", student: "yang-hongxiu", kind: "student", source: "zhwp-yang-hongxiu"}
+  - {teacher: "yang-hongxiu", student: "he-zhenjiang", kind: "student", source: "zhwp-yang-hongxiu", note: "Also: bdbk-chaquan."}
+  - {teacher: "yang-hongxiu", student: "mi-guangting", kind: "student", source: "zhwp-yang-hongxiu", note: "Also: bdbk-chaquan."}
+  - {teacher: "yang-hongxiu", student: "ma-yongkui", kind: "student", source: "zhwp-yang-hongxiu", note: "Also: bdbk-chaquan."}
+  - {teacher: "yang-hongxiu", student: "ma-yufu", kind: "student", source: "zhwp-yang-hongxiu"}
+  - {teacher: "yang-hongxiu", student: "wang-zhaolin", kind: "student", source: "zhwp-yang-hongxiu"}
+  - {teacher: "yang-hongxiu", student: "yu-zhensheng", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "li-zhenji", student: "li-enju", kind: "student", source: "bdbk-li-enju", note: "Family. Uncle [bdbk-li-enju]; the art's own article calls him the father [bdbk-chaquan]."}
+  - {teacher: "li-enju", student: "li-longbiao", kind: "student", source: "bdbk-li-enju", note: "Family. Son or daughter. Also: bdbk-chaquan."}
+  - {teacher: "li-enju", student: "li-fengbiao", kind: "student", source: "bdbk-li-enju", note: "Family. Son or daughter. Also: bdbk-chaquan."}
+  - {teacher: "li-enju", student: "li-ruibiao", kind: "student", source: "bdbk-li-enju", note: "Family. Nephew. Also: bdbk-chaquan."}
+  - {teacher: "li-enju", student: "sha-rongmin", kind: "student", source: "bdbk-li-enju", note: "Also: bdbk-chaquan."}
+  - {teacher: "li-enju", student: "yao-dianxia", kind: "student", source: "bdbk-li-enju"}
+  - {teacher: "liu-kun", student: "zhao-depu", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "liu-kun", student: "li-guangfu", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "liu-kun", student: "li-zhaoxiang", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "liu-kun", student: "liu-hongchi", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "liu-kun", student: "du-jiantang", kind: "student", source: "bdbk-chaquan"}
+  - {teacher: "ma-jinbiao", student: "wan-changsheng", kind: "student", source: "bdbk-ma-jinbiao"}
+  - {teacher: "ma-jinbiao", student: "zhang-xiaocai", kind: "student", source: "bdbk-ma-jinbiao"}
+  - {teacher: "ma-jinbiao", student: "xu-zhibin", kind: "student", source: "bdbk-ma-jinbiao"}
+  - {teacher: "ma-jinbiao", student: "chen-enyi", kind: "student", source: "bdbk-ma-jinbiao"}
