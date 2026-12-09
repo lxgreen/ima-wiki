@@ -11,6 +11,7 @@ import { groupSources } from "./sources.mjs";
 import { writeHanFont } from "./fonts.mjs";
 import { KINDS, FIELDS, WHO, WHO_ME, ABOUT, MAX } from "../worker/suggest.js";
 
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const REPO = "https://github.com/lxgreen/ima-wiki";
 const OUT = join(ROOT, "dist");
 const d = loadData();
@@ -456,10 +457,10 @@ function lineagePage({ doc: l, file }) {
     .join("");
   const body = `
 <h1 class="title">${esc(l.title)}</h1>
-<p class="lead">${(l.people ?? []).length} teachers and ${(l.links ?? []).length} links, each link with the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
 ${lines ? `<h2>Lines</h2><ul>${lines}</ul>` : ""}
 <h2>Who taught whom</h2>
+<details class="kinds-box chart-help"><summary><span><h3>How to read the chart</h3> <span class="sub">${plural((l.people ?? []).length, "teacher", "teachers")}, ${plural((l.links ?? []).length, "link", "links")}</span></span></summary><p>Each link carries the source that states it. Tap − or + to fold a branch. Someone with several teachers is drawn under the first; under the others a small ↗ card leads to them.</p></details>
 ${tree}
 ${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span> ${linkNote(k)}</li>`).join("")}</ul>` : ""}
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
@@ -761,7 +762,6 @@ page("people", {
 
 // "Where the data came from": every cited site, from the source records, so it never falls behind.
 const SRC = groupSources(d);
-const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const srcEntry = (e) => {
   const name = e.url ? `<a href="${esc(e.url)}">${esc(e.name)}</a>` : esc(e.name);
   if (e.by !== undefined) return `<li>${name}${e.by ? `, ${esc(e.by)}` : ""}${e.published ? ` <span class="sub">(${esc(e.published)})</span>` : ""}${e.chart ? ` <span class="sub">CC BY-SA 4.0; the lineage drawn from it keeps that licence and their credit</span>` : ""}</li>`;
