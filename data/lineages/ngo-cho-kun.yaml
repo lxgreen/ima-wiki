@@ -47,6 +47,10 @@ sources:
     published: "DAOI Talks (Daoist Arts Organization International), YouTube episode description, 25 November 2025"
     foundAt: "https://www.youtube.com/watch?v=8EkUqxUnsOM"
     changes: "Read in full on 2026-12-06 in a browser. The guest introduction DAOI wrote for the episode (the video itself was not watched). Facts only. Used: Mark V. Wiley names Alex Ko as his Sifu in Ngo Cho Kun."
+  - id: "bdbk-wuzu-heyang"
+    title: "\"五祖鹤阳拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E4%BA%94%E7%A5%96%E9%B9%A4%E9%98%B3%E6%8B%B3/7301101"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -64,7 +68,7 @@ lines:
 people:
   - {id: "fengyang-po", note: "One of Chua Giok Beng's teachers per Weng; the source gives only the epithet 凤阳婆 (romanisation added)."}
   - {id: "heyang-shi", note: "One of Chua Giok Beng's teachers per Weng; the source gives only the epithet 鹤(河)阳师 (romanisation added)."}
-  - {id: "chua-giok-beng", born: 1853, died: 1910, note: "Founder of the main Quanzhou system, supported by Weng's field study [S11] and Kung Fu Tea [S10]. Weng: trained about 20 years under masters from Anhui and Shandong, returned home at 29 [S11]. Tan Ka Hong (1956): native of Pan Be village, Chin Kang; passed the military exam at about 40 [S14]. Origin accounts crediting older 'five ancestors' or the monk Bai Yufeng are lineage traditions [S9]."}
+  - {id: "chua-giok-beng", yearsNote: "1853–1910 [bdbk-wuzu-heyang]", born: 1853, died: 1910, note: "Founder of the main Quanzhou system, supported by Weng's field study [S11] and Kung Fu Tea [S10]. Weng: trained about 20 years under masters from Anhui and Shandong, returned home at 29 [S11]. Tan Ka Hong (1956): native of Pan Be village, Chin Kang; passed the military exam at about 40 [S14]. Origin accounts crediting older 'five ancestors' or the monk Bai Yufeng are lineage traditions [S9]. Baidu Baike: from Fengwei village, Wutang, Jinjiang; had mastered Taizu, Luohan, Damo, monkey and crane boxing by 18, then studied northern boxing under He Yang of Shandong, whom he met in Zhangzhou and took as adoptive father, and joined the two in the Guangxu years; it notes that He Yang 和陽 came to be written 鶴陽 through a dialect mishearing [bdbk-wuzu-heyang]."}
   - {id: "weng-chaoyan", born: 1868, died: 1957, note: "Romanisation added. Weng flags the story of his recruitment as oral tradition [S11]."}
   - {id: "wei-yinnan", born: 1864, died: 1917, note: "Romanisation added."}
   - {id: "lin-jiuru", born: 1862, died: 1927, note: "Romanisation added. Weng flags the story of his challenge as oral tradition [S11]."}
@@ -78,7 +82,7 @@ people:
   - {id: "alfonzo-ang-hua-kun", note: "Student of Tan Ka Hong; Tsing Hua Ngo Cho centre 清華五祖拳館."}
   - {id: "alex-co", note: "Student of Tan Ka Hong [S13]; named by en.wikipedia as a Philippine practitioner [S9]. Authorised the American Beng Hong Martial Arts Society in 1998 [S13]."}
   - {id: "lu-wanding", note: "Harder approach; Jakarta and Solo."}
-  - {id: "shen-yangde", note: "Taught in Xiamen, then Singapore."}
+  - {id: "shen-yangde", note: "Taught in Xiamen, then Singapore. Baidu Baike: came to Xin'an (Xiamen) in 1919 and opened the He Yang hall and a Yuming martial arts society there; left in 1938 for Burma, then settled in Singapore [bdbk-wuzu-heyang]."}
   - {id: "lin-shui-gang", note: "Lu Wanding's nephew and Shen Yangde's adopted son; founded the Surakarta line."}
   - {id: "chen-jingming", note: "Called a famed master of Wu Zu Quan (Five Ancestors Boxing 五祖拳) [cdk-bp-chan]."}
   - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
@@ -86,15 +90,25 @@ people:
   - {id: "yo-chiok-sam"}
   - {id: "alex-ko"}
   - {id: "mark-wiley"}
+  - {id: "qiu-sizhi"}
+  - {id: "qiu-jiangang", note: "Founded the Xinjiang martial arts hall and set down a teaching method for Sanzhan [bdbk-wuzu-heyang]."}
+  - {id: "qiu-henghuang"}
+  - {id: "he-suwu"}
+  - {id: "qiu-jiazhu"}
+  - {id: "qiu-jishi"}
+  - {id: "qiu-tianqi"}
+  - {id: "cai-ruiquan"}
+  - {id: "ye-balian"}
+  - {id: "qiu-sitan", note: "Ran the Xin'an hall from 1947 [bdbk-wuzu-heyang]."}
 links:
   - {teacher: "fengyang-po", student: "chua-giok-beng", kind: "student", source: "s11"}
-  - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11"}
-  - {teacher: "chua-giok-beng", student: "weng-chaoyan", kind: "student", source: "s11"}
+  - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang (also his adoptive father; from Shandong)."}
+  - {teacher: "chua-giok-beng", student: "weng-chaoyan", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
   - {teacher: "chua-giok-beng", student: "wei-yinnan", kind: "student", source: "s11"}
-  - {teacher: "chua-giok-beng", student: "lin-jiuru", kind: "student", source: "s11"}
-  - {teacher: "chua-giok-beng", student: "yu-chiok-sam", kind: "student", source: "s10", note: "Also: S11. Named as a student by Weng [S11, unchecked] and among the '10 Tigers' by Kung Fu Tea [S10]."}
+  - {teacher: "chua-giok-beng", student: "lin-jiuru", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
+  - {teacher: "chua-giok-beng", student: "yu-chiok-sam", kind: "student", source: "s10", note: "Also: S11. Named as a student by Weng [S11, unchecked] and among the '10 Tigers' by Kung Fu Tea [S10]. Also: bdbk-wuzu-heyang, which quotes his book calling Chua Giok Beng his teacher."}
   - {teacher: "chua-giok-beng", student: "zhang-yunzhang", kind: "student", source: "s11"}
-  - {teacher: "chua-giok-beng", student: "yang-jieyu", kind: "student", source: "s11"}
+  - {teacher: "chua-giok-beng", student: "yang-jieyu", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
   - {teacher: "chua-giok-beng", student: "weng-jinzhu", kind: "student", source: "s11"}
   - {teacher: "chua-giok-beng", student: "li-jiushi", kind: "student", source: "s11"}
   - {teacher: "chua-giok-beng", student: "tan-kiong-beng", kind: "disciple", source: "s10", note: "Also: S13. 'A Chua Giok Beng disciple' [S13, unchecked]; among the '10 Tigers' [S10]."}
@@ -106,3 +120,14 @@ links:
   - {teacher: "chen-jingming", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Five Ancestors Boxing."}
   - {teacher: "chua-giok-beng", student: "yo-chiok-sam", kind: "disciple", source: "cdk-ngo-cho-kun-bible", note: "Author of the first known book on the art (1917)."}
   - {teacher: "alex-ko", student: "mark-wiley", kind: "student", source: "daoi-wiley"}
+  - {teacher: "chua-giok-beng", student: "shen-yangde", kind: "student", source: "bdbk-wuzu-heyang", note: "Named with Lin Jiuru as a follower who spread the art in southern Fujian and Southeast Asia [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "qiu-sizhi", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "qiu-jiangang", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "qiu-henghuang", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "he-suwu", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "qiu-jiazhu", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "qiu-jishi", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "qiu-tianqi", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "cai-ruiquan", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "ye-balian", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
+  - {teacher: "shen-yangde", student: "qiu-sitan", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
