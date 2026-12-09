@@ -901,7 +901,7 @@ people:
   - {id: "chen-zijiang", name: "Chen Zijiang", alsoKnownAs: ["陈子江"]}
   - {id: "chen-ziming", name: "Chen Ziming", alsoKnownAs: ["陈子明"]}
   - {id: "chen-ziqiang", name: "Chen Ziqiang", alsoKnownAs: ["陈自强", "Чэнь Цзыцян"]}
-  - {id: "chen-zizheng", name: "Chen Zizheng", alsoKnownAs: ["陳子正"], born: 1878, died: 1933, yearsSource: "wd-Q3667114"}
+  - {id: "chen-zizheng", name: "Chen Zizheng", alsoKnownAs: ["陳子正", "陈子正", "Chen Jiping", "陈纪平"], born: 1878, died: 1933, yearsSource: "wd-Q3667114"}
   - {id: "chen-zouzhang", name: "Chen Zouzhang", alsoKnownAs: ["陈奏章"]}
   - {id: "cheng-chuanrui", name: "Cheng Chuanrui", alsoKnownAs: ["成传锐"]}
   - {id: "cheng-da", name: "Cheng Da"}
@@ -1162,6 +1162,7 @@ people:
   - {id: "guan-jie", name: "Guan Jie", alsoKnownAs: ["关杰"]}
   - {id: "guan-xuezhi", name: "Guan Xuezhi", alsoKnownAs: ["关学智"]}
   - {id: "guo-changsheng", name: "Guo Changsheng", born: 1896, died: 1967, yearsSource: "bajiquan/bj"}
+  - {id: "guo-chengyao", name: "Guo Chengyao", alsoKnownAs: ["郭成尧"]}
   - {id: "guo-dafa", name: "Guo Dafa"}
   - {id: "guo-fen", name: "Guo Fen"}
   - {id: "guo-gumin", name: "Guo Gumin", alsoKnownAs: ["郭古民", "Guo Enpu", "郭恩普"], born: 1887, died: 1968, yearsSource: "baguazhang/cfi-ma-chuanxu"}
@@ -1695,6 +1696,7 @@ people:
   - {id: "liu-dianjie", name: "Liu Dianjie", alsoKnownAs: ["刘点杰"]}
   - {id: "liu-dongchen", name: "Liu Dongchen", alsoKnownAs: ["刘栋臣"]}
   - {id: "liu-erbiao", name: "Liu Erbiao", alsoKnownAs: ["Liu Er Biao", "劉二彪"]}
+  - {id: "liu-fameng", name: "Liu Fameng", alsoKnownAs: ["刘法孟"]}
   - {id: "liu-fengchun", name: "Liu Fengchun", alsoKnownAs: ["刘凤春", "劉鳳春"], born: 1853, died: 1922, yearsSource: "wd-Q3835096"}
   - {id: "liu-fengming", name: "Liu Fengming"}
   - {id: "liu-fengqi", name: "Liu Fengqi", alsoKnownAs: ["刘凤歧"]}
@@ -1754,6 +1756,7 @@ people:
   - {id: "liu-zhangyi", name: "Liu Zhangyi", alsoKnownAs: ["劉長益"]}
   - {id: "liu-zhenlan", name: "Liu Zhenlan", alsoKnownAs: ["刘贞兰"]}
   - {id: "liu-zhihe", name: "Liu Zhihe", alsoKnownAs: ["刘志和"]}
+  - {id: "liu-zhixiang", name: "Liu Zhixiang", alsoKnownAs: ["刘致祥"]}
   - {id: "liu-ziyang", name: "Liu Ziyang", alsoKnownAs: ["刘子扬"]}
   - {id: "lloyd-day", name: "Lloyd Day"}
   - {id: "lo-man-kam", name: "Lo Man-kam", alsoKnownAs: ["盧文錦"]}
@@ -2044,6 +2047,7 @@ people:
   - {id: "sum-nung", name: "Sum Nung", alsoKnownAs: ["岑能"], born: 1926, died: 2002, yearsSource: "wd-Q60686031"}
   - {id: "sun-baogang", name: "Sun Baogang", alsoKnownAs: ["孙宝刚"]}
   - {id: "sun-baohe", name: "Sun Baohe", alsoKnownAs: ["孙宝和"]}
+  - {id: "sun-chengzhi", name: "Sun Chengzhi", alsoKnownAs: ["孙成之"]}
   - {id: "sun-cunzhou", name: "Sun Cunzhou", alsoKnownAs: ["孙存周"], born: 1893, died: 1963, yearsSource: "xingyi-xinyi/bdbk-sun-cunzhou"}
   - {id: "sun-deyi", name: "Sun Deyi"}
   - {id: "sun-haibao", name: "Sun Haibao", alsoKnownAs: ["孙海宝"]}
@@ -2327,6 +2331,7 @@ people:
   - {id: "xiang-huiqun", name: "Xiang Huiqun", alsoKnownAs: ["向辉群"]}
   - {id: "xiao-gongzhuo", name: "Xiao Gongzhuo", alsoKnownAs: ["萧公卓", "Сяо Гунчжо"]}
   - {id: "xiao-haibo", name: "Xiao Haibo", born: 1863, died: 1954, yearsSource: "baguazhang/cfi-bapanzhang"}
+  - {id: "xiao-jinpo", name: "Xiao Jinpo", alsoKnownAs: ["肖金坡"]}
   - {id: "xie-bingcan", name: "Xie Bingcan", alsoKnownAs: ["謝炳燦"], born: 1934, died: 2020, yearsSource: "wd-Q96603172"}
   - {id: "xie-jisheng", name: "Xie Jisheng", alsoKnownAs: ["謝吉生"]}
   - {id: "xie-kui", name: "Xie Kui", alsoKnownAs: ["谢奎", "Се Куй"]}
