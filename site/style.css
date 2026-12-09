@@ -158,6 +158,13 @@ a.ref:not(sup a) { font-size: 0.85em; }
 .src-box h3 { display: inline; font-size: 16px; margin: 0; color: inherit; }
 .src-box[open] ul { margin: 10px 0 2px; }
 .src-box .sources li { margin: 0 0 8px; }
+/* "How to read the chart" on lineage pages: folded help just above the chart tools. */
+.chart-help { margin: 0 0 14px; }
+.chart-help h3 { display: inline; font-size: 16px; margin: 0; color: inherit; }
+.chart-help .how { margin: 8px 0 0; font-size: 13px; color: var(--sub); }
+.chart-help h4 { margin: 14px 0 4px; font-size: 14px; }
+.stats { margin: 8px 0 12px; }
+.stats .chip { font-size: 13px; }
 .src-box summary .sub { white-space: nowrap; }
 /* A folding box's title shows focus by turning red, not with the ring. */
 .kinds-box summary:focus-visible { outline: none; }
