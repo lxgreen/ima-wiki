@@ -5,7 +5,7 @@ request that the maintainer reads against its sources before it is merged.
 
 ## How to suggest a change
 
-- Every page has **Suggest a change**. No account is needed: say what you want to do (fix something,
+- Every page has **Edit**, which opens a form to suggest a change. No account is needed: say what you want to do (fix something,
   add a teacher or a student, add to a life story, your own page, or anything else), answer a few
   plain questions, and send. Your suggestion becomes a public note on the wiki's
   [GitHub page](https://github.com/lxgreen/ima-wiki/issues?q=label%3Asuggestion); your email, if you
@@ -44,6 +44,6 @@ do not assign it to anyone. Only submit what you have the right to release.
 
 ## Removal and correction requests
 
-Use **Suggest a change** → "This is me" on your page, open an issue, or write to the maintainer
+Use **Edit** → "This is me" on your page, open an issue, or write to the maintainer
 through GitHub (@lxgreen). Requests about a living
 person, or about copyrighted material, are handled first.

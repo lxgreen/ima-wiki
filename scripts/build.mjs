@@ -72,6 +72,14 @@ const LICENCE = {
 
 // ---- Pieces --------------------------------------------------------------------------------
 
+// The page actions' icons: one line weight, drawn in the text colour, hidden from screen readers.
+const icon = (d) => `<svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">${d}</svg>`;
+const ICON = {
+  edit: icon(`<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>`),
+  cite: icon(`<path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h5V7zM10 12c0 3-1.5 4.5-4 5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h5V7zM19 12c0 3-1.5 4.5-4 5"/>`),
+  download: icon(`<path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/>`),
+};
+
 const personUrl = (id) => `/people/${id}/`;
 const personLink = (id) => `<a href="${personUrl(id)}">${esc(people.get(id)?.name ?? id)}</a>`;
 // A year span: "1821–1901", "?–1882". Dates only; refs and readings never go into it.
@@ -336,7 +344,7 @@ function page(path, { title, fullTitle, body, editFile, description, ld, ogType 
   // Record pages (a person, lineage, curriculum or text) get the tools row under the title and the
   // citation box at the end: stable address, data version, retrieval date.
   if (cite) {
-    const row = `<p class="page-tools"><a class="suggest" href="${suggestUrl(path, title)}">✎ Suggest a change</a><a href="#cite" data-open="cite">Cite this page</a>${tools}</p>`;
+    const row = `<p class="page-tools"><a class="suggest" href="${suggestUrl(path, title)}" aria-label="Edit: suggest a change to this page">${ICON.edit}Edit</a><a href="#cite" data-open="cite" aria-label="Cite this page">${ICON.cite}Cite</a>${tools}</p>`;
     body = body.replace(/(<h1 class="title"[\s\S]*?<\/h1>(?:\s*<p class="(?:aka|stats)">[\s\S]*?<\/p>)?)/, `$1\n${row}`) + citeBox(path, title, editFile);
   }
   const here = `/${path.split("/")[0]}/`;
@@ -473,7 +481,7 @@ ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => 
 <h2>Sources</h2>
 <ol class="sources">${/* A source's changes field is the research log (how and when it was read): kept in the data,
     never shown, except the changes made to a licensed work (CC BY-SA asks that they be stated). */ ""}${(l.sources ?? []).map((s, i) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${i === 0 && licenceOf(l) !== "CC0-1.0" && s.changes ? `<br><span class="sub">${ref(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
-  page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg">Download the chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
+  page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
