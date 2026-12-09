@@ -481,6 +481,25 @@ sources:
     title: "\"心意六合拳\", Chinese Wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3"
     changes: "Read in full on 2026-12-07 (plain text through the Wikipedia API, the revision of that day)."
+  - id: "baidu-sun-xu"
+    title: "\"孙绪\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%AD%99%E7%BB%AA/13981517"
+    changes: "Read in full on 2026-12-09 from a phone screenshot of the whole article sent by the maintainer; the page does not load for automated readers. Used: Sun Xu learned from Wu Zizhen from age ten, became a disciple of Li Guichang in Shanxi in 1969 (Hebei Liu Qilan and Shanxi Song Shirong branches), and later a disciple of Xie Kui (Hebei branch); taught in Moscow and Yekaterinburg from 2010."
+  - id: "npr-fedorov"
+    title: "Успешные люди и их проекты: Андрей Федоров и стиль ушу синъицюань"
+    published: "npr.by (also on Dzen)"
+    foundAt: "https://npr.by/uspeshnye-ljudi-i-ih-proekty-andrej-fedorov-i-stil-ushu-sinicjuan/"
+    changes: "Read on 2026-12-09. Used: Mikhail Andreev, president of the Xingyiquan League in Moscow, is a personal student of Sun Xu (Сунь Сюй), who held a seminar in Moscow in 2008; Sun Xu followed the master Xie Kui (Се Куй)."
+  - id: "sun-xu-art-of-xingyi"
+    title: "Сунь Сюй, «Искусство синъицюань. Полный курс теории и практики», т. 1"
+    creators: [Sun Xu]
+    published: "Хобби Пресс, Moscow, 2010, ISBN 978-5-904792-03-9; translated by M. A. Andreev and N. V. Grigorieva"
+    foundAt: "https://www.labirint.ru/books/404454/"
+    changes: "Publisher's listing read on 2026-12-09 (the Russian Knights Foundation's listing of the same book says the translators are the master's personal students)."
+  - id: "xingyi-league"
+    title: "Лига синъицюань (Xingyiquan League), official site"
+    foundAt: "http://www.shaolin.ru/about/league/"
+    changes: "Linked at the maintainer's request on 2026-12-09 as the League's own site. It did not load from here, so no claim rests on it alone."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1019,6 +1038,10 @@ people:
   - {id: "ryosuke-obata"}
   - {id: "zhang-wanru"}
   - {id: "li-bingchen"}
+  # Sun Xu's teachers and his Russian student.
+  - {id: "xie-kui", note: "Taught Hebei-branch Xingyi [baidu-sun-xu]."}
+  - {id: "sun-xu", note: "Of Beijing. Author of a three-volume Xingyi handbook (2007), translated into Russian; taught in Russia from 2010 [baidu-sun-xu][sun-xu-art-of-xingyi]."}
+  - {id: "mikhail-andreev", note: "President of the Xingyiquan League, Moscow [npr-fedorov]; the League's own site [xingyi-league]. Co-translated Sun Xu's handbook into Russian [sun-xu-art-of-xingyi]."}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1628,3 +1651,7 @@ links:
   - {teacher: "li-cunyi", student: "dong-xiusheng", kind: "student", source: "rsf-xue-dian-article", note: "When Li went to Shanxi; Dong was already a master [xingyijuan p43670]."}
   - {teacher: "guo-yunshen", student: "guo-yuan", kind: "student", source: "zhwp-guo-yunshen", note: "Family. His son, listed among his students."}
   - {teacher: "lu-songgao", student: "sun-shaofu", kind: "student", source: "zhwp-xinyi-liuhe", note: "Listed first among Lu Songgao's students, as Sun Shaofu of Zhoukou, Henan."}
+  - {teacher: "wu-zizhen", student: "sun-xu", kind: "student", source: "baidu-sun-xu", note: "Xingyi, Bagua and Taiji, in Beijing."}
+  - {teacher: "li-guichang", student: "sun-xu", kind: "disciple", source: "baidu-sun-xu", note: "From 1969 in Shanxi: the Liu Qilan and Song Shirong branches."}
+  - {teacher: "xie-kui", student: "sun-xu", kind: "disciple", source: "baidu-sun-xu", note: "Later, after Li Guichang. Also: npr-fedorov."}
+  - {teacher: "sun-xu", student: "mikhail-andreev", kind: "student", source: "npr-fedorov", note: "His personal student. Also: sun-xu-art-of-xingyi."}
