@@ -646,6 +646,14 @@ sources:
     published: "Henan provincial government (english.henan.gov.cn), 2 June 2026"
     foundAt: "https://english.henan.gov.cn/2026/06-02/3361670.html"
     changes: "Read on 2026-12-09. Used: Svetlana Kobiakova (Chen Yimei) of Yakutsk is a student of Chen Ziqiang, 20th generation of the Chen family, head coach at the Chenjiagou Taijiquan School."
+  - id: "sina-zhaobao-roll"
+    title: "中国武当赵堡太极拳历代（主要）传承人名录总汇 (blog)"
+    foundAt: "https://blog.sina.com.cn/s/blog_537a68390101oe34.html"
+    changes: "Read on 2026-12-09. Used: Chang Jie in the 11th generation under Zheng Wuqing (10th), one of those who taught Zheng Wuqing's method in Xi'an."
+  - id: "jesse-tsao-bio"
+    title: "Jesse Tsao (Rancho Valencia team page)"
+    foundAt: "https://ranchovalencia.com/our-team/jesse-tsao-2/"
+    changes: "Read on 2026-12-09. Used: trained from childhood under Li Deyin."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -929,7 +937,9 @@ people:
   # Teachers of Russian schools (2026-12-09).
   - {id: "dmitry-mishchenko", note: "Heads the Alchemist of Movement school, Saint Petersburg [ru-alchemist-spb]."}
   - {id: "chen-jinzhun", note: "20th generation of the Chen family [ru-alchemist-spb]."}
-  - {id: "chang-jie", note: "Zhaobao Taijiquan master of Xi'an [ru-alchemist-spb]."}
+  - {id: "chang-jie", note: "Zhaobao Taijiquan master of Xi'an [ru-alchemist-spb]; 11th generation [sina-zhaobao-roll]."}
+  - {id: "zheng-wuqing", note: "10th generation of Zhaobao Taijiquan [sina-zhaobao-roll]."}
+  - {id: "li-deyin"}
   - {id: "jesse-tsao"}
   - {id: "pavel-yudin", note: "Heads the Hieroglyph qigong school [ru-school-taichi]."}
   - {id: "anna-zulfigarova"}
@@ -1231,3 +1241,5 @@ links:
   - {teacher: "pavel-yudin", student: "anna-zulfigarova", kind: "disciple", source: "ru-school-taichi", note: "Personal student."}
   - {teacher: "pavel-yudin", student: "tatyana-sergienko", kind: "disciple", source: "ru-school-taichi", note: "Personal student."}
   - {teacher: "chen-ziqiang", student: "svetlana-kobiakova", kind: "student", source: "henan-kobiakova"}
+  - {teacher: "zheng-wuqing", student: "chang-jie", kind: "student", source: "sina-zhaobao-roll"}
+  - {teacher: "li-deyin", student: "jesse-tsao", kind: "student", source: "jesse-tsao-bio", note: "From childhood."}
