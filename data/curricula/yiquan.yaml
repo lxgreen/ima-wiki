@@ -14,6 +14,7 @@ sources:
   - {title: Yiquan Academy training program, by: International Yiquan Academy, url: "https://yiquan-academy.blogspot.com/2012/08/yiquan-academy-training-program.html", year: 2012}
   - {title: Yiquan Rumen, by: "Yao Chengrong, translated by J. P. Lau", url: "https://neigong.net/2007/07/29/yiquan-rumen/"}
   - {title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
+  - {title: 意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/%E6%84%8F%E6%8B%B3"}
 sections:
   - name: Zhan zhuang
     items:
@@ -48,6 +49,18 @@ sections:
   - name: Jian wu
     items:
       - Jian wu | 健舞
+      - {name: Swimming dragon, hanzi: 游龙, note: "Baidu Baike: one of the health dances Wang Xiangzhai made after meeting Huang Muqiao in 1925."}
+      - Startled snake | 惊蛇
+      - Crane play | 鹤戏
+      - Waving waves | 挥浪
+  - name: Weapons
+    note: "Chinese Wikipedia names the big spear and the long two-handed sword as the original weapons; Yao Zongxun's line trains with the long pole and short stick instead. Baidu Baike names the half pole and the two-handed broadsword."
+    items:
+      - Big spear | 大枪
+      - Long sword | 长剑
+      - White wax pole | 白蜡杆
+      - Half pole | 半把杆
+      - Two-handed broadsword | 双把崐刀
   - name: Techniques of the 1929 book
     note: "Chapters of Wang Xiangzhai's early book; the later programme does not list them."
     items:

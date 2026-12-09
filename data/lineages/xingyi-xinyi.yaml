@@ -793,6 +793,34 @@ sources:
     title: "\"岳蕴忠\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E5%B2%B3%E8%95%B4%E5%BF%A0"
     changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-yiquan"
+    title: "\"意拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E6%84%8F%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "zhwp-you-pengxi"
+    title: "\"尤彭熙\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%B0%A4%E5%BD%AD%E7%86%99"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-yiquan"
+    title: "\"意拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%84%8F%E6%8B%B3"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-dou-shiming"
+    title: "\"窦世明\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%AA%A6%E4%B8%96%E6%98%8E"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-wang-xuanjie"
+    title: "\"王选杰\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E9%80%89%E6%9D%B0"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-wang-binkui"
+    title: "\"王斌魁\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E6%96%8C%E9%AD%81"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-you-pengxi"
+    title: "\"尤彭熙\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%B0%A4%E5%BD%AD%E7%86%99"
+    changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1271,8 +1299,8 @@ people:
   - {id: "fu-shoubo", note: "A student of Li Cunyi [blitz-yang-hai]."}
   - {id: "xie-tie-fu", note: "Called \"the madman\", a practitioner of Xin Yi Chuan 心意拳; the article places their meeting in Hubei and also calls him Hunan's Xie Tie Fu [cdk-xingyi-yiquan]."}
   - {id: "zhao-fengyao", note: "One of ten students Zhang Zhaodong sent to Wang Xiangzhai, and one of the three who stayed, with Zhao Daoxin and Zhang Entong [cdk-xingyi-yiquan]. The others named: Gu Xiaochi, Ma Qichang, Deng Zhisong, Miao Chunyu, Zhang Zonghui, Qiu Zhihe and Zhao Zuoyao [cdk-xingyi-yiquan]."}
-  - {id: "wang-xuanjie", note: "His book gives Wang Xiangzhai's birth as 1890 and has him begin with Guo Yunshen in 1904 [cdk-xingyi-yiquan]."}
-  - {id: "yu-pengshi", note: "Introduced yiquan to the San Francisco Bay Area in the early 1980s (Adam D. Frank, as quoted) [cdk-xingyi-yiquan]."}
+  - {id: "wang-xuanjie", years: "1936–2000", yearsNote: "1936–2000 [bdbk-wang-xuanjie]", note: "His book gives Wang Xiangzhai's birth as 1890 and has him begin with Guo Yunshen in 1904 [cdk-xingyi-yiquan]."}
+  - {id: "yu-pengshi", years: "1902–1983 or 1900–1983", yearsNote: "1902–1983 [zhwp-you-pengxi]; 1900–1983 [bdbk-you-pengxi]", note: "Introduced yiquan to the San Francisco Bay Area in the early 1980s (Adam D. Frank, as quoted) [cdk-xingyi-yiquan]. Written 尤彭熙, a doctor from Wuxi who moved to California in 1981 [zhwp-you-pengxi]."}
   - {id: "li-jianyu"}
   - {id: "yu-yongnian", note: "A doctor who studied zhan zhuang medically [cdk-xingyi-yiquan]."}
   - {id: "cui-fushan"}
@@ -1357,7 +1385,7 @@ people:
   - {id: "gao-zhendong"}
   - {id: "zhang-changxin"}
   - {id: "hong-lianshun"}
-  - {id: "dou-shiming"}
+  - {id: "dou-shiming", years: "1921–1997", yearsNote: "6 March 1921 – 11 June 1997 [bdbk-dou-shiming]", note: "Of Shenyang; taught in Heilongjiang, Zhejiang and Shenzhen, and in Jinhua from 1993 [bdbk-dou-shiming]."}
   - {id: "gao-shengzhen", born: 1895, died: 1972}
   - {id: "chen-yundiao"}
   - {id: "lu-yi"}
@@ -1431,6 +1459,12 @@ people:
   - {id: "chen-zijiang"}
   - {id: "lu-keyou"}
   - {id: "yu-lixiao"}
+  - {id: "wang-binkui", note: "Born in Beijing in 1915; trained in Bagua, Xingyi and Taiji before joining Wang Xiangzhai in 1940 [bdbk-wang-binkui]."}
+  - {id: "li-yongzong", note: "Trained in Xingyi and Taiji before Yiquan [bdbk-wang-xuanjie]."}
+  - {id: "yang-demao", note: "Trained in Xingyi and Taiji before Yiquan [bdbk-wang-xuanjie]."}
+  - {id: "wang-shangwen"}
+  - {id: "li-rongyu"}
+  - {id: "xia-chengqun"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1738,15 +1772,15 @@ links:
   - {teacher: wei-meiru, student: zhang-entong, kind: informal}
   - {teacher: zhang-entong, student: zhao-fujiang, kind: disciple}
   - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple, note: "Also: cdk-reminiscing (one of his teachers)."}
-  - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-wang-xiangzhai."}
-  - {teacher: wang-xiangzhai, student: han-xingqiao, kind: disciple, note: "Also: bdbk-wang-xiangzhai."}
-  - {teacher: wang-xiangzhai, student: bu-enfu, kind: disciple}
+  - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan."}
+  - {teacher: wang-xiangzhai, student: han-xingqiao, kind: disciple, note: "Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan."}
+  - {teacher: wang-xiangzhai, student: bu-enfu, kind: disciple, note: "Also: zhwp-yiquan, bdbk-yiquan."}
   - {teacher: wang-xiangzhai, student: kuo-lien-ying, kind: disciple}
-  - {teacher: wang-xiangzhai, student: yao-zongxun, kind: disciple}
-  - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple, note: "cdk-xingyi-yiquan: accepted as his student, but taught mostly by Yao Zongxun."}
-  - {teacher: wang-xiangzhai, student: han-xingyuan, kind: disciple}
+  - {teacher: wang-xiangzhai, student: yao-zongxun, kind: disciple, note: "Also: zhwp-yiquan, bdbk-yiquan."}
+  - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple, note: "cdk-xingyi-yiquan: accepted as his student, but taught mostly by Yao Zongxun. Also: bdbk-yiquan."}
+  - {teacher: wang-xiangzhai, student: han-xingyuan, kind: disciple, note: "Also: zhwp-yiquan, bdbk-yiquan."}
   - {teacher: wang-xiangzhai, student: lee-ying-arng, kind: disciple}
-  - {teacher: wang-xiangzhai, student: zhang-entong, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed)."}
+  - {teacher: wang-xiangzhai, student: zhang-entong, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-yiquan."}
   - {teacher: kuo-lien-ying, student: david-chin, kind: disciple}
   - {teacher: kuo-lien-ying, student: yc-chiang, kind: disciple}
   - {teacher: han-xingqiao, student: chen-yik-yan, kind: disciple}
@@ -1755,7 +1789,7 @@ links:
   - {teacher: wai-lunchoi, student: ray-howard, kind: disciple}
   - {teacher: wai-lunchoi, student: nik-ogura, kind: disciple, confidence: medium, note: "Two parallel lines run down to Nik Ogura, one of them through Ray Howard."}
   - {teacher: ray-howard, student: nik-ogura, kind: disciple, confidence: medium}
-  - {teacher: yao-zongxun, student: yao-chengrong, kind: disciple}
+  - {teacher: yao-zongxun, student: yao-chengrong, kind: disciple, note: "Also: zhwp-yiquan."}
   - {teacher: yao-zongxun, student: yao-chengguang, kind: disciple}
   - {teacher: yao-zongxun, student: cui-ruibin, kind: disciple}
   - {teacher: han-xingyuan, student: fong-ha, kind: disciple}
@@ -1966,11 +2000,11 @@ links:
   - {teacher: "liu-zhihe", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Xue Dian branch."}
   - {teacher: "xie-tie-fu", student: "wang-xiangzhai", kind: "student", source: "cdk-xingyi-yiquan", note: "Wang stayed and learned from him for over a year. Also: bdbk-xie-tiefu (from 1918, over a year)."}
   - {teacher: "zhang-zhankui", student: "zhao-fengyao", kind: "student", source: "cdk-xingyi-yiquan", note: "Named as Zhang Zhaodong's student, sent by him to Wang Xiangzhai."}
-  - {teacher: "wang-xiangzhai", student: "zhao-fengyao", kind: "student", source: "cdk-xingyi-yiquan"}
-  - {teacher: "wang-xiangzhai", student: "wang-xuanjie", kind: "disciple", source: "cdk-xingyi-yiquan", note: "One of his last disciples."}
-  - {teacher: "wang-xiangzhai", student: "yu-pengshi", kind: "disciple", source: "cdk-xingyi-yiquan", note: "Adam D. Frank, as quoted in the article."}
+  - {teacher: "wang-xiangzhai", student: "zhao-fengyao", kind: "student", source: "cdk-xingyi-yiquan", note: "Also: bdbk-yiquan."}
+  - {teacher: "wang-xiangzhai", student: "wang-xuanjie", kind: "disciple", source: "cdk-xingyi-yiquan", note: "One of his last disciples. Also: bdbk-yiquan, bdbk-wang-xuanjie. From the late 1950s, after training with Li Yongzong and Yang Demao [bdbk-wang-xuanjie]."}
+  - {teacher: "wang-xiangzhai", student: "yu-pengshi", kind: "disciple", source: "cdk-xingyi-yiquan", note: "Adam D. Frank, as quoted in the article. Also: zhwp-yiquan, zhwp-you-pengxi, bdbk-yiquan. From 1928, in Shanghai [zhwp-you-pengxi]."}
   - {teacher: "wang-xiangzhai", student: "li-jianyu", kind: "disciple", source: "cdk-xingyi-yiquan", note: "A photo caption."}
-  - {teacher: "wang-xiangzhai", student: "yu-yongnian", kind: "uncertain", source: "cdk-xingyi-yiquan", note: "Disputed. The article's text calls him Wang's grand-student, a caption calls him one of Wang's notable students. Also: cdk-yiquan-essentials (calls him Wang's student 于永年, died 2014)."}
+  - {teacher: "wang-xiangzhai", student: "yu-yongnian", kind: "uncertain", source: "cdk-xingyi-yiquan", note: "Disputed. The article's text calls him Wang's grand-student, a caption calls him one of Wang's notable students. Also: cdk-yiquan-essentials (calls him Wang's student 于永年, died 2014). Baidu Baike lists him among the students of Wang's health class in Beijing [bdbk-yiquan]."}
   - {teacher: "bu-enfu", student: "cui-fushan", kind: "student", source: "cdk-xingyi-yiquan", note: "Called Wang Xiangzhai's grand-student."}
   - {teacher: "yao-zongxun", student: "kenichi-sawai", kind: "student", source: "cdk-xingyi-yiquan", note: "Wang did not care to teach Sawai himself; Sawai learned mostly from Yao."}
   - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "cdk-lost-art", note: "Zhou was his grand-teacher, but he learned most of his Pigua and some of his Xingyi from him directly. Also: cdk-master-zhou (studied under him on two occasions), iaw-about (a month of daily training at Zhou's workshop in Israel; later Xingyi and Pigua with Zhou in China)."}
@@ -2017,7 +2051,7 @@ links:
   - {teacher: "yao-chengrong", student: "jp-lau", kind: "student", source: "cdk-yiquan-ebook", note: "Author of a free Yiquan eBook (J.P. Lau's YiQuan Research)."}
   - {teacher: "wang-xiangzhai", student: "yang-shaogen", kind: "student", source: "cdk-martial-acupuncturist", note: "\"The late Yang Shaogen, a student of Wang Xiangzhai\"."}
   - {teacher: "guo-yuan", student: "wang-yufang", kind: "student", source: "rsf-wang-yufang", note: "Xingyi five fists, from age seven; Guo Yuan called a son of Guo Yunshen."}
-  - {teacher: "wang-xiangzhai", student: "wang-yufang", kind: "student", source: "rsf-wang-yufang", note: "Her father: Yiquan standing, footwork and theory."}
+  - {teacher: "wang-xiangzhai", student: "wang-yufang", kind: "student", source: "rsf-wang-yufang", note: "Her father: Yiquan standing, footwork and theory. Also: bdbk-yiquan (his second daughter, in the health class)."}
   - {teacher: "bu-enfu", student: "wang-yufang", kind: "other-art", source: "rsf-wang-yufang", note: "Shuaijiao and western boxing."}
   - {teacher: "wang-xuanjie", student: "jin-leiming", kind: "disciple", source: "rsf-jin-leiming", note: "Dachengquan, formal bai shi in 1993."}
   - {teacher: "kenny-gong", student: "lloyd-day", kind: "student", source: "rsf-lloyd-day", note: "Hebei xingyi and Jiang baguazhang; also from Gong's senior students."}
@@ -2058,11 +2092,11 @@ links:
   - {teacher: "han-jijiu", student: "han-wenshu", kind: "student", source: "chinadaily-ziheng", note: "Family. Han Wenshu is Han Ziheng's grandson."}
   - {teacher: "li-suiyin", student: "jan-leminsky", kind: "student", source: "wuwei-xingyi"}
   - {teacher: "guo-yunshen", student: "qian-yantang", kind: "student", source: "zhwp-guo-yunshen", note: "Also: masters-chart. Also: bdbk-guo-yunshen."}
-  - {teacher: "wang-xiangzhai", student: "gao-zhendong", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-wang-xiangzhai."}
-  - {teacher: "wang-xiangzhai", student: "zhang-changxin", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-wang-xiangzhai."}
+  - {teacher: "wang-xiangzhai", student: "gao-zhendong", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-wang-xiangzhai. Also: bdbk-yiquan."}
+  - {teacher: "wang-xiangzhai", student: "zhang-changxin", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan. In Shanghai from 1928 [bdbk-yiquan]."}
   - {teacher: "wang-xiangzhai", student: "bu-enfu", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
-  - {teacher: "wang-xiangzhai", student: "hong-lianshun", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
-  - {teacher: "wang-xiangzhai", student: "dou-shiming", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart."}
+  - {teacher: "wang-xiangzhai", student: "hong-lianshun", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-yiquan. In 1937, after losing three trials, he brought his students to Wang [bdbk-yiquan]."}
+  - {teacher: "wang-xiangzhai", student: "dou-shiming", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-yiquan, bdbk-dou-shiming. An indoor disciple from 1940, given the name Zhirong [bdbk-dou-shiming]."}
   - {teacher: "hong-lianshun", student: "yao-zongxun", kind: "student", source: "zhwp-yao-zongxun", note: "His first xingyi teacher, before Wang Xiangzhai. Also: masters-chart."}
   - {teacher: "dai-kui", student: "gao-shengzhen", kind: "disciple", source: "dxy-gao-shengzhen", note: "Accepted in 1910 at Lu Village, the first disciple of another surname, at 16. Also: dxy-wang-yinghai (an early student). Also: dxy-zhongxian-wu. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
   - {teacher: "dai-kui", student: "chen-yundiao", kind: "student", source: "dxy-gao-shengzhen", note: "Gao Shengzhen's junior martial brother; went to Shenyang about 1926."}
@@ -2143,3 +2177,11 @@ links:
   - {teacher: "shang-yunxiang", student: "chen-zijiang", kind: "student", source: "bdbk-shang-style"}
   - {teacher: "shang-yunxiang", student: "lu-keyou", kind: "student", source: "bdbk-shang-style"}
   - {teacher: "fu-jianqiu", student: "pei-xirong", kind: "student", source: "bdbk-fu-jianqiu"}
+  - {teacher: "wang-xiangzhai", student: "wang-binkui", kind: "disciple", source: "bdbk-wang-binkui", note: "From 1940. Also: bdbk-yiquan."}
+  - {teacher: "wang-xiangzhai", student: "li-yongzong", kind: "student", source: "bdbk-yiquan", note: "Also: bdbk-wang-xuanjie."}
+  - {teacher: "wang-xiangzhai", student: "yang-demao", kind: "student", source: "bdbk-yiquan", note: "Also: bdbk-wang-xuanjie."}
+  - {teacher: "li-yongzong", student: "wang-xuanjie", kind: "student", source: "bdbk-wang-xuanjie"}
+  - {teacher: "yang-demao", student: "wang-xuanjie", kind: "student", source: "bdbk-wang-xuanjie"}
+  - {teacher: "wang-xuanjie", student: "wang-shangwen", kind: "disciple", source: "bdbk-wang-xuanjie", note: "From 1986; named his heir [bdbk-wang-xuanjie]."}
+  - {teacher: "wang-binkui", student: "li-rongyu", kind: "student", source: "bdbk-wang-binkui"}
+  - {teacher: "wang-binkui", student: "xia-chengqun", kind: "student", source: "bdbk-wang-binkui"}
