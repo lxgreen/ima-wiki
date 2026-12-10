@@ -1,0 +1,62 @@
+# Neijia Quan of Huang Zongxi's epitaph: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+#
+# The chain Huang Zongxi gives in his 1669 epitaph for Wang Zhengnan, as Chinese Wikipedia retells it.
+
+schema: 1
+id: neijia-quan
+title: "Neijia Quan (Wang Zhengnan's line)"
+
+sources:
+  - id: zhwp-neijiaquan
+    title: "\"内家拳\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%86%85%E5%AE%B6%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Retells Huang Zongxi's Epitaph for Wang Zhengnan (1669). Facts only."
+  - id: wp-wudangquan
+    title: "\"Wudangquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wudangquan"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "ningbo", name: "Neijia Quan of Wenzhou and Ningbo", kind: art, startsAt: ["wang-zong", "zhang-songxi", "wang-zhengnan"]}
+
+people:
+  - {id: "zhang-sanfeng", note: "Legendary figure. The epitaph says the art was created by Zhang Sanfeng of the Song; the article notes this is not the Zhang Sanfeng of the late Yuan and early Ming, and that the epitaph says nothing of taijiquan [zhwp-neijiaquan]."}
+  - {id: "wang-zong", note: "Of Shaanxi; the best known holder of the art in the mid-Ming, after it spread through Qin and Jin [zhwp-neijiaquan]."}
+  - {id: "chen-zhoutong", note: "Of Wenzhou, where the art then spread [zhwp-neijiaquan]."}
+  - {id: "zhang-songxi", note: "The best known holder in the Jiajing years (1522–1566) [zhwp-neijiaquan]."}
+  - {id: "ye-jimei", note: "Of Ningbo; first among Zhang Songxi's three or four students, through whom the art spread in Ningbo [zhwp-neijiaquan]."}
+  - {id: "wu-kunshan"}
+  - {id: "zhou-yunquan"}
+  - {id: "chen-zhenshi"}
+  - {id: "sun-jicha"}
+  - {id: "dan-sinan", note: "Went on campaign against Kampaku (Hideyoshi), then taught at home, keeping the finer points to himself [zhwp-neijiaquan]."}
+  - {id: "ye-jinquan", note: "Of Siming [zhwp-neijiaquan]."}
+  - {id: "laixian", note: "Named only as Laixian 來咸 in the retelling [zhwp-neijiaquan]."}
+  - {id: "wang-zhengnan", note: "The art came down from Zhang Songxi through Ye Jinquan and others to him, the last in the chain; the article knows no record after him [zhwp-neijiaquan]."}
+  - {id: "huang-baijia", note: "Son of Huang Zongxi; wrote down Wang Zhengnan's boxing in 1676 [wp-wudangquan]."}
+
+links:
+  - {teacher: "zhang-sanfeng", student: "wang-zong", kind: "legendary", source: "zhwp-neijiaquan", note: "Zhang Sanfeng of the Song; the art passed through Qin and Jin before Wang Zong."}
+  - {teacher: "wang-zong", student: "chen-zhoutong", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "zhang-songxi", student: "ye-jimei", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "ye-jimei", student: "wu-kunshan", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "ye-jimei", student: "zhou-yunquan", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "ye-jimei", student: "chen-zhenshi", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "ye-jimei", student: "sun-jicha", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "ye-jimei", student: "dan-sinan", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "zhang-songxi", student: "ye-jinquan", kind: "student", source: "zhwp-neijiaquan"}
+  - {teacher: "dan-sinan", student: "laixian", kind: "student", source: "zhwp-neijiaquan", note: "Watched through a hole in the floor, then, after a gift, was taught what Dan had held back."}
+  - {teacher: "wang-zhengnan", student: "huang-baijia", kind: "student", source: "wp-wudangquan"}

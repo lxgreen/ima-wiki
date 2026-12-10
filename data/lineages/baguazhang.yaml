@@ -591,6 +591,10 @@ sources:
     title: "\"Hung I-Hsiang\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Hong_Yixiang"
     changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "bdbk-xingyi-baguazhang"
+    title: "\"形意八卦掌\" (internal art), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BD%A2%E6%84%8F%E5%85%AB%E5%8D%A6%E6%8E%8C"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -799,7 +803,7 @@ people:
   - {id: "herve-marigliano", note: "Saint-Brieuc [fb-marigliano]."}
   - {id: "huang-pojui"}
   - {id: "zeev-fuchs"}
-  - {id: "ren-dingcai", note: "Made Xingyi Bagua Zhang and its generation names; died in 1959 [xybgz-lineage]."}
+  - {id: "ren-dingcai", yearsNote: "1884–1959 [bdbk-xingyi-baguazhang]", note: "Made Xingyi Bagua Zhang and its generation names; died in 1959 [xybgz-lineage]. Of Jiangdu, Jiangsu; a merchant who studied with Zhang Zhankui alongside Jiang Rongqiao and cared for him in his last years [bdbk-xingyi-baguazhang]."}
   - {id: "su-lianman"}
   - {id: "guo-lianzhou"}
   - {id: "wang-liankun"}
@@ -864,6 +868,8 @@ people:
   - {id: "yu-peikuan", note: "Living status unknown."}
   - {id: "gao-zhiyong"}
   - {id: "xu-hongji", note: "Changed the system further as Shen Long Tang Shou Tao 神龍唐手道 [wp-tang-shou-tao]. See the Xingyi lineage."}
+  - {id: "zheng-yunpeng", note: "Learned from 1982, travelling between Dangshan and Shanghai; taught in Dangshan from 1988 and founded the Suzhou (Anhui) Xingyi Bagua Zhang research society in 2006 [bdbk-xingyi-baguazhang]."}
+  - {id: "guo-zhaohui", note: "Head of the Suzhou (Anhui) Xingyi Bagua Zhang research society [bdbk-xingyi-baguazhang]."}
 
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
@@ -1153,3 +1159,5 @@ links:
   - {teacher: "gao-zhiying", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Dong Haichuan Bagua and its weapons, from 1986."}
   - {teacher: "gao-zhiyong", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "From 1984."}
   - {teacher: "hong-yixiang", student: "xu-hongji", kind: "student", source: "wp-tang-shou-tao", note: "Tang Shou Tao."}
+  - {teacher: "xu-liansheng", student: "zheng-yunpeng", kind: "student", source: "bdbk-xingyi-baguazhang"}
+  - {teacher: "zheng-yunpeng", student: "guo-zhaohui", kind: "student", source: "bdbk-xingyi-baguazhang", note: "From 1996."}

@@ -845,6 +845,18 @@ sources:
     published: "WACIMA USA (World Association for Chinese Internal Martial Arts) website, officers page"
     foundAt: "https://wacimausa.wordpress.com/officers/george-xu-international-president/"
     changes: "Read on 2026-12-09. George Xu's own account of his teachers, in the first person; the same text is on the WACIMA masters list of taichi-bensheim.de. Facts only."
+  - id: "wp-kenichi-sawai"
+    title: "\"Kenichi Sawai\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Kenichi_Sawai"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "jawp-taikiken"
+    title: "\"太気拳\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E5%A4%AA%E6%B0%97%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only."
+  - id: "jawp-sawai"
+    title: "\"澤井健一\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%BE%A4%E4%BA%95%E5%81%A5%E4%B8%80"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -876,6 +888,7 @@ lines:
 
 # generation: the row the chart prints the box in (0 = "Li Luoneng's Generation",
 # 1 to 7 = "First" to "Seventh Generation (After Li Luoneng)"). No value: above those rows.
+  - {id: taikiken, name: "Taikiken (Taiki Shisei Kenpo)", kind: art, within: da-cheng-quan, startsAt: [kenichi-sawai]}
 people:
   # Before the generation rows
   - {id: "yue-fei", note: "Legendary founder; the chart joins him to Ji Longfeng with a striped line."}
@@ -976,7 +989,7 @@ people:
   - {id: "bu-enfu", generation: 3}
   - {id: "kuo-lien-ying", generation: 3}
   - {id: "yao-zongxun", generation: 3}
-  - {id: "kenichi-sawai", generation: 3}
+  - {id: "kenichi-sawai", generation: 3, note: "Founded Taikiken in Japan in 1947; Wang Xiangzhai allowed him to teach under a name of his own [jawp-taikiken][jawp-sawai]. Since his death his son-in-law Sato Yoshimichi and other instructors teach it [jawp-taikiken]."}
   - {id: "han-xingyuan", generation: 3}
   - {id: "lee-ying-arng", generation: 3}
   - {id: "zhang-entong", born: 1910, died: 1968, generation: 3}
@@ -1505,6 +1518,9 @@ people:
   - {id: "wang-nafa"}
   - {id: "zhu-gangfa"}
   - {id: "zhang-shuchen"}
+  - {id: "royama-hatsuo", note: "One of the early Kyokushin students who trained under Sawai [wp-kenichi-sawai]."}
+  - {id: "jan-kallenbach", note: "Called one of the notable teachers of Taikiken [wp-kenichi-sawai]."}
+  - {id: "anton-geesink", note: "Olympic judo champion of 1964; learned Taikiken from Sawai [wp-kenichi-sawai][jawp-sawai]."}
 
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -2231,3 +2247,6 @@ links:
   - {teacher: "wang-nafa", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "From the age of 13; xingyi and weapons."}
   - {teacher: "zhu-gangfa", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "After 1980; xingyi, bagua, tongbei and taiji."}
   - {teacher: "zhang-shuchen", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "After 1980; xingyi, bagua, tongbei and taiji."}
+  - {teacher: "kenichi-sawai", student: "royama-hatsuo", kind: "student", source: "wp-kenichi-sawai",}
+  - {teacher: "kenichi-sawai", student: "jan-kallenbach", kind: "student", source: "wp-kenichi-sawai",}
+  - {teacher: "kenichi-sawai", student: "anton-geesink", kind: "student", source: "wp-kenichi-sawai", note: "Also: jawp-sawai."}

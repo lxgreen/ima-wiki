@@ -6,8 +6,11 @@ hanzi: 自然門
 alsoKnownAs: [Natural Boxing, Ziran Quan, 自然拳]
 family: Internal arts
 summary: Natural Boxing as Wan Laisheng wrote it down in 1929. Stretching, the circle-walking basics, the kicks, the one set, the conditioning tools and the weapons he names.
+taughtIn:
+  - {lineage: ziranmen}
 sources:
   - {title: "自然拳 (Natural Boxing), from 武術滙宗", by: "Wan Laisheng, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2024/03/08/natural-boxing-ziran-quan/"}
+  - {title: "自然门", by: Baidu Baike, url: "https://baike.baidu.com/item/%E8%87%AA%E7%84%B6%E9%97%A8"}
 sections:
   - name: Stretching
     items:
@@ -52,3 +55,39 @@ sections:
       - Snapping staff | 彈棍
       - Eight Immortals single-head staff | 八仙單頭棍
       - Saber | 單刀
+  - name: Postures of the boxing
+    note: "Further postures that Baidu Baike lists for Natural Boxing."
+    items:
+      - Crow and Magpie posture | 雅雀式
+      - Turning-back posture | 回身式
+      - Long-hand pushing palm | 長手推掌
+      - Twisting step | 捻步
+      - Turning hammer | 翻錘
+      - Upward strike | 撩打
+      - Cutting palm | 削掌
+      - Tiger climbing the mountain | 上山虎
+      - Leaning strike | 靠打
+      - Cannon dodge | 炮閃
+      - Level-chest palm, closing | 平胸掌收式
+  - name: Inner and conditioning work
+    note: "As Baidu Baike gives them; it credits the inner work to Du Xinwu, and the kicking and body-guarding work to the Iron Leopard branch."
+    items:
+      - Breath-changing method | 換氣法
+      - Great Strength work | 大力神功
+      - name: Life-taking foot
+        hanzi: 奪命腳
+        items:
+          - Taming-the-tiger stance | 伏虎樁功
+          - Hanging brick in the air | 懸空掛磚
+          - Kicking the wooden post | 踹踢木樁
+          - Ghost foot into the earth | 鬼腳入地
+          - Gathered-qi kicks in the air | 凝氣踢空
+      - name: Body-guarding work
+        hanzi: 護體功
+        items:
+          - One round whole | 渾圓一體
+          - Slapping the whole body | 遍身拍打
+          - Washing the body with spirit qi | 靈氣洗身
+          - Sitting and seeing light | 盤坐觀光
+          - Golden cicada groin work | 金蟬陰襠功
+      - Striking method | 插打法

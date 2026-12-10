@@ -1,0 +1,78 @@
+# Ziranmen (Natural Boxing): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: ziranmen
+title: "Ziranmen (Natural Boxing)"
+
+sources:
+  - id: bdbk-ziranmen
+    title: "\"自然门\" (Chinese martial arts school), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%87%AA%E7%84%B6%E9%97%A8"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: bdbk-ziranquan
+    title: "\"自然拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%87%AA%E7%84%B6%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: bdbk-du-xinwu
+    title: "\"杜心五\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9D%9C%E5%BF%83%E4%BA%94"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: bdbk-wan-laisheng
+    title: "\"万籁声\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E4%B8%87%E7%B1%81%E5%A3%B0"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Not used in this lineage."
+  legendary: "Not used in this lineage."
+  uncertain: "Disputed: sources disagree whether this link existed, or the source leaves it unclear (said in the note)."
+  exchange: "Not used in this lineage."
+  other-art: "Taught him another art, not Ziranmen."
+
+lines:
+  - {id: "liu-ziranquan", name: "Liu family Ziran boxing", startsAt: ["liu-peishao"]}
+
+people:
+  - {id: "xu-aishi", note: "Founder. Called Xu the Dwarf or Xu the Knight; his given name was not known, and he was said to come from Guizhou [bdbk-ziranmen]. Another article gives his name as Xu Tengjiao and dates the founding to the late Qing [bdbk-ziranquan]. Said to have gone to Mount Emei after teaching Du Xinwu, and not heard of again [bdbk-ziranmen]."}
+  - {id: "xu-qingxu", note: "A Wudang Daoist on Mount Emei who taught Du Xinwu in his youth [bdbk-du-xinwu]. The article does not say whether he is Xu Aishi."}
+  - {id: "yan-ke", note: "Of Ganyan, Cili; taught Du Xinwu southern boxing [bdbk-du-xinwu]."}
+  - {id: "du-xinwu", note: "Second head of the school; studied with Xu Aishi from the age of sixteen and was his only heir; later a caravan guard, an official, and a judge at the first national martial arts examination in 1928 [bdbk-du-xinwu]."}
+  - {id: "wan-laisheng", yearsNote: "born 3 March 1903, died 8 August 1992 in Fuzhou [bdbk-wan-laisheng]", note: "Third head of the school; a graduate of the Beijing agricultural college, where Du Xinwu taught. Before Du he studied with Liu Baichuan, and Zhao Xinzhou introduced him to Du; he also learned from Zhao Xinzhou, Yang Duzhi, Deng Zhiling, Wang Mengzhai and Wang Rongbiao. Spread the art in Fuzhou and elsewhere in the 1930s [bdbk-wan-laisheng][bdbk-ziranquan]."}
+  - {id: "zhao-xinzhou"}
+  - {id: "guo-qifeng", note: "Came to Du Xinwu for his name; Du later backed him in joining the anti-Japanese forces in the Northeast after 1931 [bdbk-du-xinwu]."}
+  - {id: "li-lijiu", note: "Du Xinwu's senior student; led the daily practice at Du's home in Cili [bdbk-du-xinwu]."}
+  - {id: "li-rugui"}
+  - {id: "li-rutong"}
+  - {id: "zhu-guozhen", note: "The one student Du kept with him when the family went to Shanghai [bdbk-du-xinwu]."}
+  - {id: "zhu-yunnian", note: "Son of Zhu Taishun of Liulinpu, also Du's student; with Du during his eight years at Doumi Temple [bdbk-du-xinwu]."}
+  - {id: "wei-jingcheng", note: "With Du at Doumi Temple; learned herbal medicine from him [bdbk-du-xinwu]."}
+  - {id: "li-jiaqi", note: "Learned herbal medicine from Du [bdbk-du-xinwu]."}
+  - {id: "dai-zixian", note: "Learned herbal medicine from Du [bdbk-du-xinwu]."}
+  - {id: "liu-peishao", note: "Third-generation holder of Ziranmen; founded Liu family Ziran boxing [bdbk-ziranquan]. The article does not name his teacher."}
+  - {id: "liu-jiaping", note: "Third-generation holder of Liu family Ziran boxing; opened a martial arts school in Lianyungang in 2001 [bdbk-ziranquan]."}
+  - {id: "liu-qianming", note: "Fourth-generation holder of Liu family Ziran boxing [bdbk-ziranquan]."}
+  - {id: "xu-xiaofei", note: "Called a seventh-generation holder; his Xu family Ziranmen is listed as intangible heritage in Ningxia [bdbk-ziranquan]. The article does not give the generations between."}
+
+links:
+  - {teacher: "xu-aishi", student: "du-xinwu", kind: "disciple", source: "bdbk-ziranmen", note: "Eight years; said to be his last student. Also: bdbk-du-xinwu, bdbk-ziranquan."}
+  - {teacher: "xu-qingxu", student: "du-xinwu", kind: "uncertain", source: "bdbk-du-xinwu", note: "The same article says he learned from this Wudang Daoist on Emei as a youth, and at sixteen went to Emei to study with Xu Aishi."}
+  - {teacher: "yan-ke", student: "du-xinwu", kind: "other-art", source: "bdbk-du-xinwu", note: "Southern boxing."}
+  - {teacher: "du-xinwu", student: "wan-laisheng", kind: "disciple", source: "bdbk-wan-laisheng", note: "Also: bdbk-du-xinwu, bdbk-ziranquan."}
+  - {teacher: "zhao-xinzhou", student: "wan-laisheng", kind: "student", source: "bdbk-wan-laisheng", note: "Also introduced him to Du Xinwu."}
+  - {teacher: "du-xinwu", student: "guo-qifeng", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "du-xinwu", student: "li-lijiu", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "du-xinwu", student: "li-rugui", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "du-xinwu", student: "li-rutong", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "du-xinwu", student: "zhu-guozhen", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "du-xinwu", student: "zhu-yunnian", kind: "student", source: "bdbk-du-xinwu", note: "Du also took him into his household."}
+  - {teacher: "du-xinwu", student: "wei-jingcheng", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "du-xinwu", student: "li-jiaqi", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "du-xinwu", student: "dai-zixian", kind: "student", source: "bdbk-du-xinwu"}
+  - {teacher: "liu-peishao", student: "liu-jiaping", kind: "uncertain", source: "bdbk-ziranquan", note: "The article calls him the third-generation holder of the Liu family art without naming his teacher."}
+  - {teacher: "liu-jiaping", student: "liu-qianming", kind: "uncertain", source: "bdbk-ziranquan", note: "Called the fourth-generation holder; the article does not name his teacher."}
