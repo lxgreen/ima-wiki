@@ -1,0 +1,45 @@
+# Chang family boxing: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: changjiaquan
+title: "Chang family boxing (Changjiaquan)"
+
+sources:
+  - id: bdbk-changjiaquan
+    title: "\"苌家拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%8B%8C%E5%AE%B6%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site. Quotes Chang Naizhou's own prefaces to his manuals on who taught him."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "chang", name: "Changjiaquan", kind: art, startsAt: ["chang-naizhou"]}
+
+people:
+  - {id: "zhang-ba", note: "Of Hulao (Sishui); a late-Ming martial artist whose art was handed down in the Yu family [bdbk-changjiaquan]."}
+  - {id: "yu-rang", note: "Of the Yu family of Sishui, which kept Zhang Ba's art; taught the spear [bdbk-changjiaquan]."}
+  - {id: "yan-shengdao", note: "Of Luoyang [bdbk-changjiaquan]."}
+  - {id: "liang-dao", note: "A traveller from Sichuan who stayed with Chang Naizhou in 1756 [bdbk-changjiaquan]."}
+  - {id: "wang-xinxiang", note: "Of Gusui; master of the double swords [bdbk-changjiaquan]."}
+  - {id: "chang-naizhou", years: "1724–1783", note: "Of Sishui (now Xingyang), Henan; a scholar who wrote the Treatise on Central Qi 中氣論 and illustrated manuals of the fist, spear, sword and staff. His art is on the national list of intangible heritage (2008) [bdbk-changjiaquan]."}
+  - {id: "jing-wenpu", note: "Fifth generation; in 1931 gathered Chang's manuals for the Henan guoshu institute, lost in the war [bdbk-changjiaquan]."}
+  - {id: "chang-wenwei", note: "Sixth-generation descendant of Chang Naizhou; gathered the family manuals in 1940 [bdbk-changjiaquan]."}
+  - {id: "chang-shanlin", note: "Seventh-generation direct heir; his compiled manual burned in 2000 [bdbk-changjiaquan]."}
+
+links:
+  - {teacher: "zhang-ba", student: "chang-naizhou", kind: "uncertain", source: "bdbk-changjiaquan", note: "Disputed. One passage says he studied under Zhang Ba of Hulao; another that he learned Zhang Ba's art (the twenty-four great postures, the monkey fist, the spear) from the Yu family of Sishui, which kept it five generations after Zhang."}
+  - {teacher: "yu-rang", student: "chang-naizhou", kind: "student", source: "bdbk-changjiaquan", note: "Spear."}
+  - {teacher: "yan-shengdao", student: "chang-naizhou", kind: "informal", source: "bdbk-changjiaquan", note: "Gave him pointers ten years after he began; Chang's own preface."}
+  - {teacher: "liang-dao", student: "chang-naizhou", kind: "student", source: "bdbk-changjiaquan", note: "The staff, in 1756; Chang's own preface to the staff manual."}
+  - {teacher: "wang-xinxiang", student: "chang-naizhou", kind: "student", source: "bdbk-changjiaquan", note: "The double swords; Chang's own preface."}

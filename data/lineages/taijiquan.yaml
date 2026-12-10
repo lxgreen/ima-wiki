@@ -1051,6 +1051,22 @@ sources:
     title: "\"李氏太极拳\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E6%9D%8E%E6%B0%8F%E5%A4%AA%E6%9E%81%E6%8B%B3"
     changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-he-style"
+    title: "\"和式太极拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%92%8C%E5%BC%8F%E5%A4%AA%E6%9E%81%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-wang-qihe-taiji"
+    title: "\"王其和太极拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E5%85%B6%E5%92%8C%E5%A4%AA%E6%9E%81%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-wang-qihe"
+    title: "\"王其和\" (founder of Wang Qihe taijiquan), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E5%85%B6%E5%92%8C"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-hulei"
+    title: "\"忽雷太极拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BF%BD%E9%9B%B7%E5%A4%AA%E6%9E%81%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -1077,6 +1093,9 @@ lines:
   - {id: "wudang-taiji", name: "Wudang tai chi (Cheng Tin Hung)", within: "wu", startsAt: ["qi-minxuan"]}
   - {id: "hunyuan", name: "Chen style Hunyuan Taijiquan", within: "chen-new-frame", startsAt: ["feng-zhiqiang"]}
   - {id: "li", name: "Li style", startsAt: ["li-ruidong"]}
+  - {id: "he", name: "He style", within: "zhaobao", startsAt: ["he-zhaoyuan"]}
+  - {id: "hulei", name: "Hulei Jia (Thunder Frame)", within: "zhaobao", startsAt: ["li-jingyan"]}
+  - {id: "wang-qihe", name: "Wang Qihe style", within: "wu-hao", startsAt: ["wang-qihe"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. LEGEND. Daoist immortal of Wudang said to have created taiji; dated to the Song (Yang Chengfu preface, per zh.wiki) [S2] or the Yuan (Sun Lutang 1919) [S17] ✔. Mainstream in Republican-era prefaces [S19] ✔. Historians treat it as myth: earliest martial link is Huang Zongxi's 1669 epitaph [S1]; Tang Hao calls the attribution a later addition [S15] ✔; see also [S8] ✔."}
@@ -1180,7 +1199,7 @@ people:
   - {id: "chen-zhongshen", yearsNote: "1809–1891 [cfi-small-frame]; 1809–1871 [bdbk-chen-zhongshen]", years: "1809–1891 or 1809–1871"}
   - {id: "chen-jishen"}
   - {id: "chen-gengyun"}
-  - {id: "li-jingyan"}
+  - {id: "li-jingyan", note: "Of Chenxinzhuang, Zhaobao. Late in life made the Hulei Jia (Thunder Frame) 忽雷架 from the frame Chen Qingping taught him [bdbk-hulei]."}
   - {id: "chen-chunyuan"}
   - {id: "chen-honglie"}
   - {id: "chen-kedi"}
@@ -1427,7 +1446,7 @@ people:
   - {id: "li-fuyin"}
   - {id: "zhang-zhenzong"}
   - {id: "shen-wenkui"}
-  - {id: "wang-qihe"}
+  - {id: "wang-qihe", note: "Of Ren county, Xingtai, Hebei. Joined the Wu (Hao) style he learned from Hao Weizhen for six years with the Yang style into his own, first called the mixed frame or Hao-Yang frame; national intangible heritage since 2014 [bdbk-wang-qihe][bdbk-wang-qihe-taiji]."}
   - {id: "feng-chaoru"}
   - {id: "wang-ziying"}
   - {id: "xiu-pixun"}
@@ -1503,6 +1522,20 @@ people:
   - {id: "wang-keling"}
   - {id: "ma-yuhai"}
   - {id: "zhou-qi"}
+  - {id: "he-runzhi", note: "Son of He Zhaoyuan [bdbk-he-style]."}
+  - {id: "miao-yansheng"}
+  - {id: "he-xuemin", note: "Son of He Qingxi; moved to Baoji [bdbk-he-style]."}
+  - {id: "he-xuehui", note: "Nephew of He Qingxi [bdbk-he-style]."}
+  - {id: "liu-shiying"}
+  - {id: "chen-guilin", note: "Moved to Shaanxi [bdbk-he-style]."}
+  - {id: "liu-renhai", note: "Wang Qihe's eldest disciple, taught by him for fifteen years [bdbk-wang-qihe-taiji]."}
+  - {id: "wang-jingfang", note: "Wang Qihe's son [bdbk-wang-qihe-taiji]."}
+  - {id: "zhang-jinbang"}
+  - {id: "wu-zhenkui"}
+  - {id: "zhang-guodong", note: "One of the two students whose sets became the two branches of Hulei Jia [bdbk-hulei]."}
+  - {id: "yang-hu", note: "One of the two students whose sets became the two branches of Hulei Jia [bdbk-hulei]."}
+  - {id: "chen-yingde", note: "Third generation of Hulei Jia [bdbk-hulei]."}
+  - {id: "wang-jinrang", note: "Taught Hulei Jia in Taiwan from 1964 [bdbk-hulei]."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -1977,3 +2010,21 @@ links:
   - {teacher: "li-qiying", student: "wang-keling", kind: "student", source: "bdbk-li-ruidong"}
   - {teacher: "li-qiying", student: "ma-yuhai", kind: "student", source: "bdbk-li-ruidong"}
   - {teacher: "li-qiying", student: "zhou-qi", kind: "student", source: "bdbk-li-ruidong"}
+  - {teacher: "he-zhaoyuan", student: "he-runzhi", kind: "student", source: "bdbk-he-style", note: "Family."}
+  - {teacher: "he-zhaoyuan", student: "he-qingxi", kind: "student", source: "bdbk-he-style", note: "Family. His grandson. The other sources here put He Jingzhi between them."}
+  - {teacher: "he-zhaoyuan", student: "miao-yansheng", kind: "student", source: "bdbk-he-style"}
+  - {teacher: "he-qingxi", student: "he-xuemin", kind: "student", source: "bdbk-he-style", note: "Family."}
+  - {teacher: "he-qingxi", student: "he-xuehui", kind: "student", source: "bdbk-he-style", note: "Family."}
+  - {teacher: "he-qingxi", student: "liu-shiying", kind: "student", source: "bdbk-he-style"}
+  - {teacher: "he-qingxi", student: "chen-guilin", kind: "student", source: "bdbk-he-style"}
+  - {teacher: "liu-yingzhou", student: "wang-qihe", kind: "other-art", source: "bdbk-wang-qihe", note: "Sanhuang Paochui. Also: bdbk-wang-qihe-taiji."}
+  - {teacher: "yang-chengfu", student: "wang-qihe", kind: "student", source: "bdbk-wang-qihe", note: "In Beijing, from about 1914; Yang Chengfu listed him among his chosen students. Also: bdbk-wang-qihe-taiji."}
+  - {teacher: "yang-jianhou", student: "wang-qihe", kind: "student", source: "bdbk-wang-qihe"}
+  - {teacher: "yang-shaohou", student: "wang-qihe", kind: "student", source: "bdbk-wang-qihe"}
+  - {teacher: "wang-qihe", student: "liu-renhai", kind: "disciple", source: "bdbk-wang-qihe-taiji", note: "Also: bdbk-wang-qihe."}
+  - {teacher: "wang-qihe", student: "wang-jingfang", kind: "student", source: "bdbk-wang-qihe-taiji", note: "Family. Also: bdbk-wang-qihe."}
+  - {teacher: "wang-qihe", student: "zhang-jinbang", kind: "student", source: "bdbk-wang-qihe"}
+  - {teacher: "wang-qihe", student: "wu-zhenkui", kind: "student", source: "bdbk-wang-qihe"}
+  - {teacher: "li-jingyan", student: "zhang-guodong", kind: "student", source: "bdbk-hulei"}
+  - {teacher: "li-jingyan", student: "yang-hu", kind: "student", source: "bdbk-hulei"}
+  - {teacher: "chen-yingde", student: "wang-jinrang", kind: "student", source: "bdbk-hulei"}

@@ -1,0 +1,43 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wang-qihe-taijiquan
+name: Wang Qihe Taijiquan
+hanzi: 王其和太極拳
+alsoKnownAs: [Wang Qihe style taijiquan, Hao-Yang frame, 郝楊架, Qihe frame, 其和架, mixed frame, 混合架]
+family: Internal arts
+summary: Wang Qihe's taiji from Ren county, Hebei, joining the Wu (Hao) and Yang styles, with its long and short forms, weapons, partner work and standing.
+taughtIn:
+  - {lineage: taijiquan, line: wang-qihe}
+sources:
+  - {title: "王其和太极拳", by: Baidu Baike, url: "https://baike.baidu.com/item/%E7%8E%8B%E5%85%B6%E5%92%8C%E5%A4%AA%E6%9E%81%E6%8B%B3"}
+  - {title: "王其和", by: Baidu Baike, url: "https://baike.baidu.com/item/%E7%8E%8B%E5%85%B6%E5%92%8C"}
+sections:
+  - name: Traditional forms
+    items:
+      - 84-posture form | 八十四式
+      - 108-posture form | 一百零八式
+  - name: Short forms
+    items:
+      - 24-posture short form | 二十四式
+      - 29-posture short form | 二十九式
+      - 13-posture short form | 十三式
+      - 38-posture Hunyuan fast fist | 三十八式混元快拳
+  - name: Weapons
+    items:
+      - Taiji sword | 太極劍
+      - Taiji saber | 太極刀
+      - Taiji spear | 太極槍
+  - name: Partner work
+    items:
+      - Push hands | 推手
+      - Free hands | 散手
+  - name: Standing and step work
+    items:
+      - Wuji standing | 無極樁
+      - Taiji standing | 太極樁
+      - One-leg standing | 獨立樁
+      - Low-posture standing | 下勢樁
+      - Four images standing | 四象樁
+      - Fixed-step balance work | 定步平衡功
+      - Fixed-step turning work | 定步旋轉功
+      - Moving-step work | 活步動練功

@@ -1,0 +1,71 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: changjiaquan
+name: Changjiaquan
+hanzi: 萇家拳
+alsoKnownAs: [Chang family boxing, Chang Naizhou's martial arts, 萇氏武技]
+family: Internal arts
+summary: Chang Naizhou's art from Sishui, Henan, built on his Treatise on Central Qi, with its fist sets, weapons, partner sets, and standing work for nourishing qi.
+taughtIn:
+  - {lineage: changjiaquan, line: chang}
+sources:
+  - {title: "苌家拳", by: Baidu Baike, url: "https://baike.baidu.com/item/%E8%8B%8C%E5%AE%B6%E6%8B%B3"}
+sections:
+  - name: Theory
+    items:
+      - Treatise on Central Qi | 中氣論
+      - On hard and soft helping each other | 剛柔相濟論
+      - On nourishing qi | 養氣論
+  - name: Basic work
+    items:
+      - Push-hands work | 推手功
+      - Single whip work | 單鞭功
+      - Slant-step work | 斜行功
+      - Dodging-hand work | 閃手功
+      - Four-posture linked set | 四式連環
+  - name: Fist sets
+    items:
+      - {name: "Twenty-four postures, upper, middle and lower", hanzi: 二十四勢, note: "The middle set is also called Green Dragon Leaves the Sea 青龍出海."}
+      - {name: Twenty-four character fist, hanzi: 二十四字拳, note: "In a straight 正 and a slanted 偏 version."}
+      - Twenty-four great postures | 二十四大勢
+      - Ape fist | 猿猴拳
+      - Forty-eight methods | 四十八法
+      - Great Sage Sun's twenty-seven postures | 孫大聖二十七勢拳
+      - Zhi-character fist | 之字拳
+      - Great Luohan fist | 大羅漢拳
+      - Small Luohan fist | 小羅漢拳
+      - Black Tiger fist | 黑虎拳
+      - White Tiger fist | 白虎拳
+      - Cannon fist | 炮拳
+      - Double Snake palm | 雙蛇掌
+      - Twenty-four great battle fist | 二十四大戰拳
+      - Twenty-four qi fist | 二十四式氣拳
+      - White Ape fist | 白猿拳
+      - Small Hong fist | 小洪拳
+  - name: Weapons
+    items:
+      - Thirty-six spear | 三十六槍
+      - Twenty-four staff | 二十四棒
+      - Ape thirty-six staff | 猿猴三十六棒
+      - Double swords | 雙劍
+      - Single sword | 單劍
+      - Fifteen saber | 十五刀
+      - Twenty-four saber | 二十四刀
+      - Twelve saber methods | 十二刀法
+      - Spring and Autumn saber | 春秋刀
+      - Bagua chicken-claw axes | 八卦雞爪鉞
+      - Double maces | 雙鐧
+      - Wandering-dragon tiger-head spear | 游龍虎頭槍
+      - Double-sickle spear | 雙鐮槍
+      - Hundred-and-eight spear | 一百零八槍
+  - name: Partner sets
+    items:
+      - Sword partner set | 單劍對練
+      - Spear partner set | 對槍
+      - Double swords against spear | 雙劍對槍
+      - Ape staff partner set | 猿猴對棒
+  - name: Standing for nourishing qi
+    items:
+      - Qian-kun standing | 乾坤樁
+      - Cloud hands standing | 雲手樁
+      - Slant-step standing | 斜行樁

@@ -1,0 +1,37 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: emei-twelve-zhuang
+name: Emei Twelve Zhuang
+hanzi: 峨嵋十二莊
+alsoKnownAs: [Emei Shier Zhuang, 峨眉十二樁, Emei Linji qigong]
+family: Qigong and conditioning
+summary: The twelve sets of the Emei Linji school for working the inner channels, practised in a fixed order, in large and small forms of a civil and a martial kind.
+taughtIn:
+  - {lineage: emei-linji, line: emei-twelve-zhuang}
+sources:
+  - {title: "峨嵋十二庄", by: Baidu Baike, url: "https://baike.baidu.com/item/%E5%B3%A8%E5%B5%8B%E5%8D%81%E4%BA%8C%E5%BA%84"}
+sections:
+  - name: The twelve zhuang
+    note: "In the order they are practised: heaven, earth, zhi, heart; dragon, crane, wind, cloud; great, small, hidden, bright."
+    items:
+      - Heaven zhuang | 天字莊
+      - Earth zhuang | 地字莊
+      - Zhi zhuang | 之字莊
+      - Heart zhuang | 心字莊
+      - Wandering Dragon zhuang | 游龍莊
+      - Soaring Crane zhuang | 鶴翔莊
+      - Whirlwind zhuang | 旋風莊
+      - Grasping Cloud zhuang | 拿雲莊
+      - Great zhuang | 大字莊
+      - Small zhuang | 小字莊
+      - Hidden zhuang | 幽字莊
+      - Bright zhuang | 明字莊
+  - name: Ways of practice
+    items:
+      - {name: Large form, hanzi: 大練形, note: "The whole body; in a civil 文 and a martial 武 manner."}
+      - {name: Small form, hanzi: 小練形, note: "Aimed at one organ or ailment."}
+  - name: Related methods
+    note: "Named in the books listed with the art."
+    items:
+      - Emei Tiangang point-pressing method | 峨嵋天罡指穴法
+      - Emei eighteen methods | 峨嵋十八法
