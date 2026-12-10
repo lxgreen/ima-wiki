@@ -74,8 +74,16 @@ for (const { file, slug, doc } of d.lineages) {
     for (const s of line.startsAt ?? []) if (!members.has(s)) err(file, `line ${line.id} starts at non-member ${s}`);
   for (const line of doc.lines ?? [])
     if (line.kind && !["art", "style", "line", "branch"].includes(line.kind)) err(file, `line ${line.id}: kind must be art, style, line or branch`);
-  for (const line of doc.lines ?? [])
-    if (line.within && !(doc.lines ?? []).some((x) => x.id === line.within && !x.within)) err(file, `line ${line.id} is within unknown line ${line.within}`);
+  // A line may sit within a line that is itself within another (Shanxi Xingyi > Che style), never in a loop.
+  for (const line of doc.lines ?? []) {
+    if (!line.within) continue;
+    if (!(doc.lines ?? []).some((x) => x.id === line.within)) err(file, `line ${line.id} is within unknown line ${line.within}`);
+    const seen = new Set([line.id]);
+    for (let up = line.within; up; up = (doc.lines ?? []).find((x) => x.id === up)?.within) {
+      if (seen.has(up)) { err(file, `line ${line.id}: its within chain loops`); break; }
+      seen.add(up);
+    }
+  }
 }
 
 for (const { file, slug, doc } of d.curricula) {

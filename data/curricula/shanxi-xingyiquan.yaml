@@ -1,0 +1,49 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: shanxi-xingyiquan
+name: Shanxi Xingyiquan
+hanzi: 山西形意拳
+alsoKnownAs: [Shanxi small frame, 山西小架]
+family: Internal arts
+summary: "The Shanxi branch of Xingyi, taught in Taigu and around it by Li Luoneng's Shanxi students: Chinese Wikipedia and Baidu Baike name Che Yizhai, Song Shirong, Song Shide and Li Guangheng, and Baidu Baike says Che and Song founded its two main styles. Baidu Baike calls it the small frame, against Hebei's big frame. Jarek Szymanski's notes say it is known for compact movements and agile footwork, and grew apart from Hebei. Wang Fuyuan brought Hebei Xingyi to Taiyuan and Pingyao (Baidu Baike); the Northern branch of Shanxi Xingyi, around Taiyuan and Yuci, mixes the two (China From Inside)."
+taughtIn:
+  - {lineage: xingyi-xinyi, line: shanxi-xingyi}
+sources:
+  - {title: 形意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/形意拳/44041"}
+  - {title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
+  - {title: "深州形意拳 (Shenzhou Xingyiquan)", by: Baidu Baike, url: "https://baike.baidu.com/item/深州形意拳/3602932"}
+  - {title: "Xinyi - Xingyi - Yi Quan VCDs: \"Shanxi Xingyiquan\" (Zhang Xigui, Zhao Chuanhui, Gao Baodong and others) and Cao Zhiqing sets (contents)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {title: "Interview with Mr. Di Guoyong (Part 2)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
+  - {title: "Ode to Che Style Xingyiquan", by: "Che Xiangqian, translated by Jarek Szymanski", url: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"}
+sections:
+  - name: Standing
+    items:
+      - {name: San Ti Shi, hanzi: 三体势, note: "Stood for short times only in Che style, unlike Hebei (Ode to Che Style Xingyiquan)."}
+  - name: Foundations
+    items:
+      - Five Elements Fists (Wu Xing Quan) | 五行拳
+      - Twelve (Animal) Forms (Shi Er Xing) | 十二形
+  - name: Single routines
+    items:
+      - Advancing and Retreating Linked Fists (Jin Tui Lianhuan Quan) | 進退連環拳
+      - {name: Mixed Postures Hammers (Za Shi Chui), note: "In Shanxi written with a character meaning \"floodgate\": the set breaks through like floodwater through a dam (Di Guoyong interview, part 2). An old routine of the Che branch."}
+      - {name: Chicken Shape Four Seizes (Ji Xing Si Ba), note: "One of the oldest routines, named after four movements of the chicken shape."}
+      - {name: Eight Postures (Ba Shi Quan), note: "Also called the Eight Characters routine."}
+      - {name: Xingyi Comprehensive Routine (Zonghe Xingyiquan), note: "A modern routine."}
+  - name: Eight characters
+    items: [Cutting, Intercepting, Wrapping, Collapsing, Lifting, Propping, Waving, Leading]
+  - name: Partner routines
+    items:
+      - {name: Cannon Close to the Body (Ai Shen Pao), note: "The Safe Body Cannon (An Shen Pao) of Hebei; the name says both partners work very close (Di Guoyong interview, part 2)."}
+  - name: Weapons
+    items:
+      - {name: Short stick (Bian Gan), note: "The Shanxi short stick, using both ends."}
+      - {name: Unicorn's Horn Broadsword (Lin Jiao Dao), note: "A weapon of Song style."}
+      - Xingyi Spear (Xingyi Qiang)
+      - Battle Hero Broadsword (Zhan Xiong Dao)
+      - Zi Wu Straight Sword (Zi Wu Jian)
+  - name: Northern branch (Taiyuan and Yuci)
+    note: "Cao Zhiqing's set of this branch teaches each fist and shape in many variations; his book adds the fourteen striking methods."
+    items:
+      - {name: Splitting Fist variations, items: ["High, medium and low stances", "Upper, middle and lower hand", "Obvious, hidden and neutralizing", Character eight single splitting, Character eight double splitting, Seven star step splitting]}
+      - Fourteen Striking Methods

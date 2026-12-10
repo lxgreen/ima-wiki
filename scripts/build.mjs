@@ -545,8 +545,10 @@ function linePage({ doc: l, file }, x) {
   const kinds = Object.entries(l.linkKinds ?? {}).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
   const lic = LICENCE[licenceOf(l)];
   const curr = d.curricula.filter((c) => (c.doc.taughtIn ?? []).some((w) => w.lineage === l.id && w.line === x.id));
-  // Way back up, as the phone chart's path does: lineage, then the line a branch belongs to.
-  const trail = [`<a href="/lineages/${l.id}/">${esc(l.title)}</a>`, ...(parent ? [`<a href="${lineUrl(l, parent)}">${esc(parent.name)}</a>`] : [])];
+  // Way back up, as the phone chart's path does: lineage, then each line the branch sits in.
+  const ancestors = [];
+  for (let up = parent; up && !ancestors.includes(up); up = up.within ? (l.lines ?? []).find((y) => y.id === up.within) : null) ancestors.unshift(up);
+  const trail = [`<a href="/lineages/${l.id}/">${esc(l.title)}</a>`, ...ancestors.map((y) => `<a href="${lineUrl(l, y)}">${esc(y.name)}</a>`)];
   const body = `
 <nav class="page-crumbs" aria-label="Breadcrumb">${trail.join('<span class="sep" aria-hidden="true">›</span>')}</nav>
 <p class="page-kind">${parent ? `${cap(kindOf(x))} of ${an(kindOf(parent))}` : `${cap(kindOf(x))} in a lineage`}</p>

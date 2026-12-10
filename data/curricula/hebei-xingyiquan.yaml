@@ -1,0 +1,55 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: hebei-xingyiquan
+name: Hebei Xingyiquan
+hanzi: 河北形意拳
+alsoKnownAs: [Shenzhou Xingyiquan, 深州形意拳, Hebei big frame, 河北大架]
+family: Internal arts
+summary: "The Hebei branch of Xingyi, taught by Li Luoneng's Hebei students (Baidu Baike names Li Taihe, Guo Yunshen and Liu Qilan, all of Shen County; Chinese Wikipedia names Guo Yunshen, Liu Qilan, Liu Xiaolan and He Yunheng). Baidu Baike calls it the big frame, against Shanxi's small frame. Jarek Szymanski's notes say it took shape under Guo Yunshen's ideas and stresses training the basics and perfecting a few techniques over learning many routines. Che style writers set it against Shanxi: long San Ti standing, the chicken step, and a body firm as Mount Tai."
+taughtIn:
+  - {lineage: xingyi-xinyi, line: hebei-xingyi}
+sources:
+  - {title: "深州形意拳 (Shenzhou Xingyiquan, also called Hebei Xingyiquan)", by: Baidu Baike, url: "https://baike.baidu.com/item/深州形意拳/3602932"}
+  - {title: 形意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/形意拳/44041"}
+  - {title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
+  - {title: "Xinyi - Xingyi - Yi Quan VCDs: Wang Deming, \"Hebei Xingyiquan\" (contents of the set)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {title: "Interview with Mr. Di Guoyong (Part 2), with notes on the Three Steps of Skill", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
+  - {title: "Ode to Che Style Xingyiquan", by: "Che Xiangqian, translated by Jarek Szymanski", url: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"}
+sections:
+  - name: Standing
+    note: "Che style writers say Hebei branches stand in San Ti for long periods, where Che style keeps standing short (Ode to Che Style Xingyiquan)."
+    items:
+      - San Ti Shi | 三体势
+  - name: Stepping
+    items:
+      - {name: Chicken step (Ji Bu), note: "The front leg stays rooted while the rear foot comes up to the inside of the front ankle; Che style uses the tiger step instead (Ode to Che Style Xingyiquan)."}
+  - name: Foundations
+    items:
+      - Five Elements Fists (Wu Xing Quan) | 五行拳
+      - {name: Half-step Crushing Fist, hanzi: 半步崩拳, note: "Guo Yunshen's famous technique (Di Guoyong interview, part 2; Chinese Wikipedia)."}
+      - Twelve (Animal) Shapes (Shi Er Xing) | 十二形
+  - name: Single routines
+    note: "Baidu Baike names Advancing and Retreating Linked Fists, Safe Body Cannon and Mixed Strikes as its routines; the rest are the routines of Wang Deming's set."
+    items:
+      - Advancing and Retreating Linked Fists (Jin Tui Lian Huan) | 進退連環
+      - Five Elements Linked Fists (Wu Xing Lianhuan Quan)
+      - Five Elements Combined into One (Wu Xing Quan He Yi)
+      - Mixed Strikes (Za Shi Chui) | 雜式捶
+      - Eight Postures of Vajra (Jin Gang Ba Shi)
+      - Eight Postures of Dragon Shape (Long Xing Ba Shi)
+      - Leaving the Cave, Entering the Cave (Chu Dong Ru Dong)
+      - Chicken Shape Four Seizes (Ji Xing Si Ba)
+      - Twelve Red Hammers (Shi Er Hong Chui)
+      - Twelve Linked Fists (Shi Er Lian Quan)
+      - Eight Characters Method (Ba Zi Gong)
+      - {name: Xingyiquan Essential Routine (Zonghe Xingyiquan), note: "A modern routine."}
+  - name: Partner routines
+    items:
+      - {name: Safe Body Cannon (An Shen Pao), hanzi: 安身炮, note: "Called Cannon Close to the Body (Ai Shen Pao) in Shanxi (Di Guoyong interview, part 2)."}
+  - name: Weapons
+    items: [Broadsword (Dao), Spear (Qiang), Straight Sword (Jian), Staff (Gun)]
+  - name: Other training
+    items: [Internal work (Nei Gong), Free fighting (San Shou)]
+  - name: Three Steps of Skill (San Bu Gongfu)
+    note: "Credited to Guo Yunshen and widely taken up in Hebei; Shanxi branches, which grew apart from Hebei, often reject it, and many of Che Yizhai's heirs train the three powers together rather than one after another (Di Guoyong interview, part 2)."
+    items: [Obvious Power (Ming Jin), Hidden Power (An Jin), Neutralizing Power (Hua Jin)]

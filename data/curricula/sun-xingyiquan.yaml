@@ -1,0 +1,46 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: sun-xingyiquan
+name: Sun Lutang's Xingyiquan
+alsoKnownAs: [Sun style Xingyiquan]
+family: Internal arts
+summary: "Hebei Xingyi as Sun Lutang set it out in his book 形意拳學 (1915): the order of its chapters, from nonpolarity to San Ti, the five fists and their linked and partner sets, then the twelve animals and their two combined sets."
+taughtIn:
+  - {lineage: xingyi-xinyi, line: sun-style}
+sources:
+  - {title: "形意拳學 (A Study of Xingyi Boxing), contents", by: "Sun Lutang, translated by Paul Brennan", year: 1915, url: "https://brennantranslation.wordpress.com/2015/05/01/the-xingyi-manual-of-sun-lutang/"}
+sections:
+  - name: Before the fists
+    items:
+      - Nonpolarity | 無極
+      - Emptiness containing a singleness of energy | 虛無含一氣
+      - Grand polarity | 太極
+      - The dual aspects | 兩儀
+      - The three substances (San Ti) | 三體
+  - name: Five elements
+    items:
+      - Chopping | 劈拳
+      - Crashing | 崩拳
+      - Drilling | 躦拳
+      - Blasting | 炮拳
+      - Crossing | 橫拳
+      - Advance and retreat continuous boxing | 五拳合一進退連環
+      - {name: Five elements cannon, hanzi: 五拳生尅五行炮, note: "The five elements generating and overcoming each other."}
+  - name: Twelve animals
+    items:
+      - Dragon | 龍形
+      - Tiger | 虎形
+      - Monkey | 猴形
+      - Horse | 馬形
+      - Alligator | 鼉形
+      - Rooster | 鷄形
+      - Hawk | 鷂形
+      - Swallow | 燕形
+      - Snake | 蛇形
+      - Kestrel | 𩿡形
+      - Eagle | 鷹形
+      - Bear | 熊形
+  - name: Twelve animals combined
+    items:
+      - Mixed postures boxing set | 雜式捶
+      - Settled-body cannon | 安身炮
