@@ -1,0 +1,45 @@
+# Liangyi Quan of Shenqiu, Henan: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+#
+# Not the Liangyi Quan of Fu Zhensong's family (see the Baguazhang lineage, Fu style), which the
+# pages read do not trace beyond Fu Zhensong.
+
+schema: 1
+id: liangyiquan
+title: "Liangyi Quan (Shenqiu, Henan)"
+
+sources:
+  - id: bdbk-liangyiquan
+    title: "\"两仪拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E4%B8%A4%E4%BB%AA%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "shenqiu", name: "Liangyi Quan of Shenqiu", kind: art, startsAt: ["wei-hongshen"]}
+
+people:
+  - {id: "liu-rongqing", note: "Military top graduate (wu zhuangyuan) of the Qianlong years, of Taizhou, Jiangsu; one account names him the art's teacher, passing on his family's Liangyi point-striking fist [bdbk-liangyiquan]."}
+  - {id: "wu-fenglai", note: "Military top graduate of the Jiaqing years; another account says he taught the art in Shenqiu on his way home [bdbk-liangyiquan]."}
+  - {id: "wei-hongshen", years: "c. 1838–1925", note: "Of Weishi county; named the eleventh head of the art, which from him was handed down around Shenqiu, Henan [bdbk-liangyiquan]."}
+  - {id: "duan-shengtang", years: "1873–1957", note: "Of Daxingzhuang, Shenqiu county; twelfth head [bdbk-liangyiquan]."}
+  - {id: "duan-qingong", years: "1902–1984", note: "Of Daxingzhuang, Shenqiu county; thirteenth head [bdbk-liangyiquan]."}
+  - {id: "zhang-zhenling", note: "Fourteenth head from 1972. Showed the art's point striking in public in 1985, which brought it back to notice, and wrote it down as the book Liangyi Dianxue 两仪点穴 [bdbk-liangyiquan]."}
+
+links:
+  - {teacher: "liu-rongqing", student: "wei-hongshen", kind: "uncertain", source: "bdbk-liangyiquan", note: "Disputed. One account; another names Wu Fenglai instead. Neither is marked right."}
+  - {teacher: "wu-fenglai", student: "wei-hongshen", kind: "uncertain", source: "bdbk-liangyiquan", note: "Disputed. One account; another names Liu Rongqing instead. Neither is marked right."}
+  - {teacher: "wei-hongshen", student: "duan-shengtang", kind: "disciple", source: "bdbk-liangyiquan", note: "His indoor disciple."}
+  - {teacher: "duan-shengtang", student: "duan-qingong", kind: "student", source: "bdbk-liangyiquan"}
+  - {teacher: "duan-qingong", student: "zhang-zhenling", kind: "disciple", source: "bdbk-liangyiquan", note: "Family. His son-in-law, taught everything he knew."}

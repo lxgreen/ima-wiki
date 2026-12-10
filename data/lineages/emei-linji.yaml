@@ -1,0 +1,43 @@
+# Emei Linji school (Twelve Zhuang): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: emei-linji
+title: "Emei Linji school (Twelve Zhuang)"
+
+sources:
+  - id: bdbk-emei-12
+    title: "\"峨嵋十二庄\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%B3%A8%E5%B5%8B%E5%8D%81%E4%BA%8C%E5%BA%84"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site. Its book list says who taught whom."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "emei-twelve-zhuang", name: "Emei Twelve Zhuang", kind: art, startsAt: ["zhou-qianchuan", "fu-weizhong"]}
+
+people:
+  - {id: "baiyun-chanshi", note: "Legendary figure. The Chan master Baiyun, said to have begun the Twelve Zhuang on Mount Emei [bdbk-emei-12]."}
+  - {id: "zhou-qianchuan", note: "Twelfth head of the Emei Linji school; first published part of the Twelve Zhuang verses in 1959 [bdbk-emei-12]."}
+  - {id: "ye-disheng", note: "Published his book on the Twelve Zhuang in 1986, at eighty [bdbk-emei-12]."}
+  - {id: "zhou-chaofu", note: "Son of Zhou Qianchuan [bdbk-emei-12]."}
+  - {id: "zhou-huaijiang", note: "Child of Zhou Qianchuan [bdbk-emei-12]."}
+  - {id: "fu-weizhong", note: "Called the thirteenth heir of the Emei Linji school; wrote the 1988 account of the Twelve Zhuang [bdbk-emei-12]."}
+  - {id: "sun-shengtang", note: "Living status unknown. Demonstrates the postures on the disc with the 2011 edition of Fu Weizhong's book [bdbk-emei-12]."}
+
+links:
+  - {teacher: "baiyun-chanshi", student: "zhou-qianchuan", kind: "legendary", source: "bdbk-emei-12", note: "The art is said to come down from Baiyun; the generations between are not given."}
+  - {teacher: "zhou-qianchuan", student: "ye-disheng", kind: "student", source: "bdbk-emei-12", note: "Taught in person, decades before Ye's book."}
+  - {teacher: "zhou-qianchuan", student: "zhou-chaofu", kind: "student", source: "bdbk-emei-12", note: "Family. Taught by word of mouth."}
+  - {teacher: "zhou-qianchuan", student: "zhou-huaijiang", kind: "student", source: "bdbk-emei-12", note: "Family. Taught by word of mouth."}
+  - {teacher: "fu-weizhong", student: "sun-shengtang", kind: "disciple", source: "bdbk-emei-12"}

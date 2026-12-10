@@ -1,0 +1,60 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: hulei-taijiquan
+name: Hulei Taijiquan
+hanzi: 忽雷太極拳
+alsoKnownAs: [Hulei Jia, 忽雷架, Huling Jia, 忽靈架, Thunder Frame, Fangyuan Bagua Taijiquan, 方圓八卦太極拳]
+family: Internal arts
+summary: Li Jingyan's Thunder Frame from Zhaobao, in its two branches (Yang Hu's and Zhang Guodong's), with the layers of practice, partner work and supporting training.
+taughtIn:
+  - {lineage: taijiquan, line: hulei}
+sources:
+  - {title: "忽雷太极拳", by: Baidu Baike, url: "https://baike.baidu.com/item/%E5%BF%BD%E9%9B%B7%E5%A4%AA%E6%9E%81%E6%8B%B3"}
+sections:
+  - name: Yang Hu's sets
+    note: "Learned in this order; the last makes the art complete."
+    items:
+      - Soft frame | 柔架
+      - Fast-and-slow frame | 快慢架
+      - Fast frame | 快架
+      - {name: Fierce-shape frame, hanzi: 惡形架, note: "Also called the power frame 勁架, in a fast-and-slow and a fast version."}
+      - {name: Gongfu frame, hanzi: 功夫架, note: "Also called the trembling frame 顫架."}
+  - name: Zhang Guodong's sets
+    items:
+      - First road | 一路
+      - Second road | 二路
+      - Spring and Autumn broadsword | 春秋大刀
+      - Single saber | 單刀
+      - Thirteen spear | 十三槍
+      - Flower staff | 花棍
+      - Four spears | 四槍
+      - Eight-spear partner set | 八槍對刺
+      - Taiji long pole | 太極大杆
+      - Taiji staff | 太極棍
+  - name: Layers of practice
+    items:
+      - Linking | 一聯
+      - Circles | 二圈
+      - Turning the body | 三身轉
+      - Dividing | 四分
+      - Powers | 五勁
+      - Joints | 六圪節
+      - Rising | 七起
+      - Falling | 八落
+      - Self-respect | 九自尊
+      - Facing | 十朝
+      - Wisdom | 十一哲
+  - name: Push hands
+    items:
+      - Fixed-step push hands | 定步推手
+      - Moving-step push hands | 活步推手
+      - Flower-step push hands | 花步推手
+      - Sliding-step push hands | 滑步推手
+  - name: Supporting training
+    items:
+      - Sandbag striking | 擊沙袋
+      - Taiji standing | 太極樁
+      - Striking a tree post | 打樹樁
+      - Two-person drills | 二人對練
+      - Double-arm work | 雙臂功
+      - Rubbing-foot practice | 搓腳練習

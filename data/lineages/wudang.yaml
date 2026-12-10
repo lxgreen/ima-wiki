@@ -5,7 +5,7 @@
 # People who may be alive carry no years.
 #
 # The arts taught at Wudang Mountain since its Daoist community reopened (1980s): Taiyi Wuxing Quan,
-# Sanfeng Pai taijiquan and Taihe Quan. The Taiyi Wuxing school chart that runs back to Zhang Shouxing
+# Sanfeng Pai taijiquan, Taihe Quan and the Xuanwu Pai. The Taiyi Wuxing school chart that runs back to Zhang Shouxing
 # is kept apart, in data/unverified/wudang-taiyi-chart.yaml: only links a page states in words are here.
 
 schema: 1
@@ -37,6 +37,14 @@ sources:
     published: "Okanagan Valley Wudang website (okanaganvalleywudang.com)"
     foundAt: "https://okanaganvalleywudang.com/tai-chi-1"
     changes: "Read on 2026-12-10 (school page, summary-only). Lineage in prose, by generation numbers of the Dragon Gate (Longmen) order. Facts only."
+  - id: bdbk-xuanwu-pai
+    title: "\"武当玄武派\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%AD%A6%E5%BD%93%E7%8E%84%E6%AD%A6%E6%B4%BE"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site. Its lineage is drawn as chains of generations: '13th Wang Tongsheng (Wang Guangde) - 14th You Xuande - 15th Tian Liyang, Zhu Liming...'."
+  - id: bdbk-you-xuande
+    title: "\"游玄德\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%B8%B8%E7%8E%84%E5%BE%B7"
+    changes: "Read on 2026-12-10 in a browser. A living person: only his name and role are used."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -51,6 +59,7 @@ lines:
   - {id: "taiyi-wuxing", name: "Taiyi Wuxing Quan", kind: art, startsAt: ["li-helin-wudang"]}
   - {id: "sanfeng-pai", name: "Wudang Sanfeng Pai", kind: art, startsAt: ["qiu-xuanqing", "lu-zhizheng", "wang-xintang", "xiao-yaowan", "li-chengyu"]}
   - {id: "taihe-quan", name: "Taihe Quan (Supreme Harmony Fist)", kind: art, startsAt: ["chen-helong"]}
+  - {id: "xuanwu-pai", name: "Wudang Xuanwu Pai", kind: art, startsAt: ["you-xuande", "xu-xuanshen", "liu-tongli"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. Named as the creator of taijiquan and the Wudang sword [wp-wudangquan]; the Sanfeng Pai school traces its taiji to him through his disciple Qiu Xuanqing [ovw-sanfeng]."}
@@ -64,7 +73,7 @@ people:
   - {id: "zhu-chengde", years: "1898–1990", yearsNote: "1898–1990 [wp-wudangquan]; 1900–1990 [ovw-sanfeng]", note: "A Longmen master who came back to Wudang in 1980 and was later head qigong master of the academy [wp-wudangquan]."}
   - {id: "li-chengyu", years: "1885–2003", note: "A Longmen master; years as the article gives them [wp-wudangquan]."}
   - {id: "xiao-yaowan", years: "1911–1997", note: "Twelfth-generation head of Wudang Sanfeng Pai [wp-wudangquan]."}
-  - {id: "wang-guangde", years: "1947–2001", note: "Thirteenth-generation leader; head of Wudang Mountain after religious practice was allowed again in 1979 [wp-wudangquan]."}
+  - {id: "wang-guangde", years: "1947–2001", note: "Thirteenth-generation leader; head of Wudang Mountain after religious practice was allowed again in 1979 [wp-wudangquan]. As head of the Wudang Daoist Association he restored the Xuanwu Pai 玄武派 in 1989, counting himself its thirteenth generation [bdbk-xuanwu-pai]."}
   - {id: "zhong-yunlong", note: "Living. Came to Wudang in 1981; founded the martial arts academy of the Daoist Association at the Purple Cloud Temple in 1989; called fourteenth-generation Sanfeng Pai grandmaster [wp-wudangquan]."}
   - {id: "yuan-xiugang", note: "Living. Called one of the first fifteenth-generation masters, and the first to take non-Chinese disciples [wp-wudangquan]."}
   - {id: "zhong-xuechao", note: "Living. Called one of the first fifteenth-generation masters [wp-wudangquan]."}
@@ -78,12 +87,38 @@ people:
   - {id: "wu-jiaopeng", years: "1890–1990", note: "Seventeenth generation [ovw-taihe]."}
   - {id: "li-yongguang-wudang", note: "Eighteenth generation; taught Taihe Quan openly in the 1980s [ovw-taihe]."}
   - {id: "tan-dajiang", note: "Living status unknown. Published a description of Taihe Quan in Wudang Magazine in 1992 [ovw-taihe]."}
-  - {id: "you-xuande", note: "Called a grand master of the Xuanwu sect 玄武派 [ovw-taihe]."}
+  - {id: "you-xuande", note: "Living. Called a grand master of the Xuanwu sect 玄武派 [ovw-taihe]; fourteenth generation of the Xuanwu Pai [bdbk-xuanwu-pai]; head of the Daoist association of South Wudang Mountain [bdbk-you-xuande]."}
   - {id: "zheng-heyu", note: "A disciple of Abbot Xu Benshan [ovw-taiyi]."}
   - {id: "wang-jiaohua", years: "1901–1989", note: "One of Wang Guangde's teachers [ovw-taiyi]."}
   - {id: "jin-zitao", years: "1906–1985", yearsNote: "1906–1985 [ovw-taiyi]; born 26 July 1906 in Beijing [taiping-taiyi]", note: "Of the Manchu imperial family; a study companion of Pu Yi as a child. Showed Taiyi Wuxing Quan in public at a national wushu meeting in Taiyuan in 1980, and later taught it at Wudang and in Huzhou, Zhejiang [taiping-taiyi][wp-wudangquan]."}
   - {id: "zhao-jianying", years: "1926–2011", yearsNote: "1926–2011 [ovw-taiyi]; 1929–2011 [taiping-taiyi]", note: "Also studied bagua and xingyi with Sha Guozheng and Lu Zijian [taiping-taiyi]."}
   - {id: "fei-shengxiang", note: "Living status unknown. Of the Zhejiang provincial wushu team [taiping-taiyi]."}
+  - {id: "xu-xuanshen", note: "Living. Fourteenth generation of the Xuanwu Pai [bdbk-xuanwu-pai]."}
+  - {id: "liu-tongli", note: "Thirteenth generation of the Xuanwu Pai [bdbk-xuanwu-pai]."}
+  - {id: "feng-xuanpu", note: "Living. Fourteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "huang-xuanming", note: "Living. Fourteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "hu-xuanxue", note: "Living. Fourteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "tian-liyang", note: "Living. Fifteenth generation; has taught Wudang arts at his own school near Wudang and in Europe [bdbk-xuanwu-pai]."}
+  - {id: "zhu-liming", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "yuan-limin", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "tian-lifang", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "chen-lisheng", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "zhou-lican", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "wang-liping", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "wang-lisheng", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "ji-lirui", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "xu-liwei", note: "Living. Fifteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "qingfeng-xuanwu", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "qin-qinglin", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "cangsong-xuanwu", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "yuzhu-xuanwu", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "qian-cong", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "hanfeng-xuanwu", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "xiaojian-xuanwu", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "liu-song-xuanwu", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "zhang-weihai", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "yuan-weixin", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
+  - {id: "xiong-weizheng", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
@@ -115,3 +150,29 @@ links:
   - {teacher: "li-helin-wudang", student: "jin-zitao", kind: "student", source: "wp-wudangquan", note: "At Wudang Mountain, from 1929. Also: taiping-taiyi (a stay of about seven months), ovw-taiyi."}
   - {teacher: "jin-zitao", student: "zhao-jianying", kind: "student", source: "taiping-taiyi", note: "Met him at the national wushu meeting of 1980 and learned the whole art. Also: ovw-taiyi."}
   - {teacher: "jin-zitao", student: "fei-shengxiang", kind: "student", source: "taiping-taiyi", note: "In Huzhou, Zhejiang."}
+  - {teacher: "wang-guangde", student: "you-xuande", kind: "student", source: "bdbk-xuanwu-pai", note: "Xuanwu Pai, thirteenth to fourteenth generation."}
+  - {teacher: "wang-guangde", student: "xu-xuanshen", kind: "student", source: "bdbk-xuanwu-pai", note: "Xuanwu Pai, thirteenth to fourteenth generation."}
+  - {teacher: "liu-tongli", student: "feng-xuanpu", kind: "student", source: "bdbk-xuanwu-pai", note: "Thirteenth to fourteenth generation."}
+  - {teacher: "liu-tongli", student: "huang-xuanming", kind: "student", source: "bdbk-xuanwu-pai", note: "Thirteenth to fourteenth generation."}
+  - {teacher: "liu-tongli", student: "hu-xuanxue", kind: "student", source: "bdbk-xuanwu-pai", note: "Thirteenth to fourteenth generation."}
+  - {teacher: "you-xuande", student: "tian-liyang", kind: "student", source: "bdbk-xuanwu-pai", note: "Fourteenth to fifteenth generation. The same source also draws him after Liu Tongli's fourteenth generation."}
+  - {teacher: "you-xuande", student: "zhu-liming", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "you-xuande", student: "yuan-limin", kind: "student", source: "bdbk-xuanwu-pai", note: "The same source also draws him after Liu Tongli's fourteenth generation."}
+  - {teacher: "you-xuande", student: "tian-lifang", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "you-xuande", student: "chen-lisheng", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "you-xuande", student: "zhou-lican", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "you-xuande", student: "wang-liping", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "you-xuande", student: "wang-lisheng", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "xu-xuanshen", student: "ji-lirui", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "xu-xuanshen", student: "xu-liwei", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "tian-liyang", student: "qingfeng-xuanwu", kind: "student", source: "bdbk-xuanwu-pai", note: "Called his disciple."}
+  - {teacher: "tian-liyang", student: "qin-qinglin", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "tian-liyang", student: "cangsong-xuanwu", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "tian-liyang", student: "yuzhu-xuanwu", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "tian-liyang", student: "qian-cong", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "tian-liyang", student: "hanfeng-xuanwu", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "tian-liyang", student: "xiaojian-xuanwu", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "tian-liyang", student: "liu-song-xuanwu", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "yuan-limin", student: "zhang-weihai", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "yuan-limin", student: "yuan-weixin", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "yuan-limin", student: "xiong-weizheng", kind: "student", source: "bdbk-xuanwu-pai"}
