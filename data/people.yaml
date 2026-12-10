@@ -674,6 +674,10 @@ sources:
     title: "\"Sun Lu-t'ang\" (Q981411), Wikidata"
     foundAt: "https://www.wikidata.org/wiki/Q981411"
     changes: "Read on 2026-12-07 through the Wikidata Query Service (CC0): Chinese labels, dates of birth and death, student of / student. Matched to this person by name, and checked against the item's description and occupation."
+  - id: ripski-lohan-palm-book
+    title: "Neil Ripski, Eighteen Lohan Palm (book)"
+    foundAt: "https://github.com/lxgreen/ima-wiki/issues/98"
+    changes: "The Chinese name of Chen Qiming as the book prints it, sent by lxgreen through the suggestion form (issue 98) on 2026-12-10. The book itself was not opened by the agent; the maintainer read it."
 
 people:
   - {id: "abi-moriya", name: "Abi Moriya"}
@@ -859,7 +863,11 @@ people:
   - {id: "chen-peiju", name: "Chen Peiju"}
   - {id: "chen-peilin", name: "Chen Peilin"}
   - {id: "chen-peishan", name: "Chen Peishan"}
-  - {id: "chen-qiming", name: "Chen Qiming", alsoKnownAs: ["Chen Qi Ming", "Qi Ming Chen"]}
+  - id: chen-qiming
+    name: "Chen Qiming"
+    alsoKnownAs: ["Chen Qi Ming", "Qi Ming Chen", "陳啟明"]
+    facts:
+      - {text: "Neil Ripski's book on Eighteen Lohan Palm gives his name in Chinese as 陳啟明.", sources: [ripski-lohan-palm-book]}
   - {id: "chen-qing", name: "Chen Qing", alsoKnownAs: ["陈庆"]}
   - {id: "chen-qingping", name: "Chen Qingping", alsoKnownAs: ["陈清萍", "陈清苹", "陳清平"], born: 1795, died: 1868, yearsSource: "taijiquan/cfi-small-frame"}
   - {id: "chen-ruihua", name: "Chen Ruihua"}
