@@ -1009,6 +1009,44 @@ sources:
     published: "WACIMA USA (World Association for Chinese Internal Martial Arts) website, officers page"
     foundAt: "https://wacimausa.wordpress.com/officers/george-xu-international-president/"
     changes: "Read on 2026-12-09. George Xu's own account of his teachers, in the first person; the same text is on the WACIMA masters list of taichi-bensheim.de. Facts only."
+  - id: "wp-guang-ping-yang"
+    title: "\"Guang Ping Yang tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Guang_Ping_Yang_tai_chi"
+    changes: "Read on 2026-12-10 for the search for internal arts not yet in the wiki (encyclopedia, summary-only)."
+  - id: "wp-kuo-lien-ying"
+    title: "\"Kuo Lien Ying\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Kuo_Lien_Ying"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "wp-yangjia-michuan"
+    title: "\"Yangjia Michuan tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Yangjia_Michuan_tai_chi"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only). The article notes that it relies heavily on its sources."
+  - id: "wp-zhang-qinlin"
+    title: "\"Zhang Qinlin\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Zhang_Qinlin"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "wp-wudang-taichi"
+    title: "\"Wudang tai chi\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wudang_tai_chi"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "wp-cheng-tin-hung"
+    title: "\"Cheng Tin Hung\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Cheng_Tin_Hung"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "wp-cheng-manching"
+    title: "\"Cheng Man-ch'ing\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Cheng_Man-ch%27ing"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "hm-hunyuan"
+    title: "Hunyuan Taiji"
+    creators: ["Henry McCann"]
+    published: "Henry McCann's website (henry-mccann.squarespace.com)"
+    foundAt: "https://henry-mccann.squarespace.com/hunyuan-taiji"
+    changes: "Read on 2026-12-10 (teacher's site, summary-only). Facts only."
+  - id: "wp-hong-yixiang"
+    title: "\"Hung I-Hsiang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Hong_Yixiang"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -1029,6 +1067,11 @@ lines:
   - {id: "wu-hao", name: "Wu (Hao) style", startsAt: ["wu-yuxiang"]}
   - {id: "wu", name: "Wu style", startsAt: ["wu-quanyou"]}
   - {id: "sun", name: "Sun style", startsAt: ["sun-lutang"]}
+  - {id: "guang-ping-yang", name: "Guang Ping Yang", within: "yang", startsAt: ["wang-jiaoyu"]}
+  - {id: "yangjia-michuan", name: "Yangjia Michuan", within: "yang", startsAt: ["zhang-qinlin"]}
+  - {id: "zheng-manqing-37", name: "Zheng Manqing's 37 postures", within: "yang", startsAt: ["zheng-manqing"]}
+  - {id: "wudang-taiji", name: "Wudang tai chi (Cheng Tin Hung)", within: "wu", startsAt: ["qi-minxuan"]}
+  - {id: "hunyuan", name: "Chen style Hunyuan Taijiquan", within: "chen-new-frame", startsAt: ["feng-zhiqiang"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. LEGEND. Daoist immortal of Wudang said to have created taiji; dated to the Song (Yang Chengfu preface, per zh.wiki) [S2] or the Yuan (Sun Lutang 1919) [S17] ✔. Mainstream in Republican-era prefaces [S19] ✔. Historians treat it as myth: earliest martial link is Huang Zongxi's 1669 epitaph [S1]; Tang Hao calls the attribution a later addition [S15] ✔; see also [S8] ✔."}
@@ -1149,7 +1192,7 @@ people:
   - {id: "chen-ruihua"}
   - {id: "lei-muni"}
   - {id: "tian-xiuchen"}
-  - {id: "feng-zhiqiang"}
+  - {id: "feng-zhiqiang", note: "Near the end of the 20th century began calling his own reading of Chen taiji Chen style Hunyuan Taijiquan 陳氏混元太極拳 [hm-hunyuan]."}
   - {id: "hong-junsheng"}
   - {id: "li-jingwu"}
   - {id: "shen-jiazhen"}
@@ -1405,6 +1448,32 @@ people:
   - {id: "zhang-mingde"}
   - {id: "zhou-yuanlong", note: "Vice president of the Shanghai Wushu Association [wacima-george-xu]."}
   - {id: "yu-peikuan", note: "Living status unknown."}
+  - {id: "wang-jiaoyu", note: "A stableman for the imperial family; Yang Banhou's lineage-holding disciple in Guang Ping Yang [wp-guang-ping-yang]."}
+  - {id: "kuo-lien-ying", note: "Brought Guang Ping Yang taiji to the United States [wp-kuo-lien-ying]. See the Xingyi lineage."}
+  - {id: "kwok-wo-ngai", note: "Taught the whole system by Kuo before Kuo left for America [wp-guang-ping-yang]."}
+  - {id: "henry-look"}
+  - {id: "peter-kwok"}
+  - {id: "yc-wong"}
+  - {id: "yc-chiang"}
+  - {id: "david-chin", note: "Kuo's first student in the United States [wp-kuo-lien-ying]."}
+  - {id: "gilles-messenger"}
+  - {id: "zhang-qinlin", born: 1888, died: 1967, note: "Credited with a win in the 1929 national fighting championship, of which the article says there is no written record [wp-zhang-qinlin]."}
+  - {id: "wang-yennian", years: "died 2008", note: "Moved to Taipei in 1949 and taught Yangjia Michuan widely, so that the style would not be lost [wp-zhang-qinlin][wp-yangjia-michuan]."}
+  - {id: "qi-gechen", note: "Qi Minxuan's father [wp-wudang-taichi]."}
+  - {id: "jing-yi", note: "A Buddhist monk [wp-wudang-taichi]."}
+  - {id: "qi-minxuan", note: "Taught taiji and neigong; what became of him is not known [wp-wudang-taichi]."}
+  - {id: "cheng-wingkwong", note: "Cheng Tin Hung's uncle; taught in the Wu family's Hong Kong school [wp-wudang-taichi]."}
+  - {id: "cheng-minchueng", note: "Cheng Tin Hung's father, who taught him the family's Southern Boxing [wp-wudang-taichi]."}
+  - {id: "cheng-tinhung", born: 1930, died: 2005, note: "Founded his taiji academy in Hong Kong in 1950 and the Hong Kong Tai Chi Association 香港太極總會 in 1972 [wp-cheng-tin-hung]."}
+  - {id: "cheng-kamyan", note: "Living. His son; head of the Hong Kong Tai Chi Association [wp-wudang-taichi]."}
+  - {id: "dan-docherty", born: 1954, died: 2021, note: "Born in Glasgow; began training in Hong Kong in 1975 [wp-wudang-taichi]."}
+  - {id: "ian-cameron", note: "Trained with Cheng Tin Hung from 1971 to 1974 [wp-wudang-taichi]."}
+  - {id: "xu-yizhong"}
+  - {id: "qi-jiangtao"}
+  - {id: "ed-young", note: "A student in New York [wp-cheng-manching]."}
+  - {id: "robert-smith"}
+  - {id: "tam-gibbs", note: "A student in New York [wp-cheng-manching]."}
+  - {id: "hong-yixiang", note: "See the Baguazhang lineage (Tang Shou Tao)."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -1530,7 +1599,7 @@ links:
   - {teacher: "chen-boxiang", student: "chen-ruihua", kind: "disciple", source: "cfi-small-frame"}
   - {teacher: "chen-fake", student: "lei-muni", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-lei-muni (from 1932), bdbk-chen-fake."}
   - {teacher: "chen-fake", student: "tian-xiuchen", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-tian-xiuchen, bdbk-chen-fake."}
-  - {teacher: "chen-fake", student: "feng-zhiqiang", kind: "student", source: "cfi-feng-zhiqiang", note: "Chen corrected Feng's routine from 1950 to 1957. Also: bdbk-feng-zhiqiang, bdbk-chen-fake."}
+  - {teacher: "chen-fake", student: "feng-zhiqiang", kind: "student", source: "cfi-feng-zhiqiang", note: "Chen corrected Feng's routine from 1950 to 1957. Also: bdbk-feng-zhiqiang, bdbk-chen-fake, hm-hunyuan (a formal disciple, on Hu Yaozhen's introduction)."}
   - {teacher: "chen-fake", student: "hong-junsheng", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: blitz-yang-hai (learned directly from Chen Fake). Also: zhwp-hong-junsheng (1930–1944), bdbk-hong-junsheng."}
   - {teacher: "chen-fake", student: "li-jingwu", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-li-jingwu, bdbk-chen-fake."}
   - {teacher: "chen-fake", student: "shen-jiazhen", kind: "student", source: "cfi-feng-zhiqiang"}
@@ -1827,3 +1896,31 @@ links:
   - {teacher: "shi-wende", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "Yang style. George Xu's own account names Zhang Ming De as his Yang-style teacher instead; neither is marked right."}
   - {teacher: "zhang-mingde", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Yang style. The camp biography names Shi Wen Deu instead; neither is marked right."}
   - {teacher: "wang-peisheng", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "Wu style, from 1984."}
+  - {teacher: "yang-banhou", student: "wang-jiaoyu", kind: "disciple", source: "wp-guang-ping-yang", note: "Guang Ping Yang. Also: wp-kuo-lien-ying (one of two inner-door students)."}
+  - {teacher: "wang-jiaoyu", student: "kuo-lien-ying", kind: "disciple", source: "wp-kuo-lien-ying", note: "At 23; one of four inner-door disciples. Also: wp-guang-ping-yang."}
+  - {teacher: "kuo-lien-ying", student: "kwok-wo-ngai", kind: "student", source: "wp-guang-ping-yang"}
+  - {teacher: "kuo-lien-ying", student: "henry-look", kind: "student", source: "wp-kuo-lien-ying", note: "Also: wp-guang-ping-yang."}
+  - {teacher: "kuo-lien-ying", student: "peter-kwok", kind: "student", source: "wp-kuo-lien-ying"}
+  - {teacher: "kuo-lien-ying", student: "yc-wong", kind: "student", source: "wp-kuo-lien-ying"}
+  - {teacher: "kuo-lien-ying", student: "yc-chiang", kind: "student", source: "wp-kuo-lien-ying"}
+  - {teacher: "kuo-lien-ying", student: "david-chin", kind: "student", source: "wp-kuo-lien-ying"}
+  - {teacher: "kuo-lien-ying", student: "gilles-messenger", kind: "student", source: "wp-guang-ping-yang", note: "Also: wp-kuo-lien-ying."}
+  - {teacher: "yang-jianhou", student: "zhang-qinlin", kind: "student", source: "wp-yangjia-michuan", note: "Yangjia Michuan, taught privately [wp-zhang-qinlin]."}
+  - {teacher: "yang-chengfu", student: "zhang-qinlin", kind: "student", source: "wp-zhang-qinlin", note: "Under his father Yang Jianhou's eye."}
+  - {teacher: "zhang-qinlin", student: "wang-yennian", kind: "student", source: "wp-zhang-qinlin", note: "Also: wp-yangjia-michuan."}
+  - {teacher: "wu-quanyou", student: "qi-gechen", kind: "student", source: "wp-wudang-taichi"}
+  - {teacher: "qi-gechen", student: "qi-minxuan", kind: "student", source: "wp-wudang-taichi", note: "Family."}
+  - {teacher: "wang-lanting", student: "jing-yi", kind: "student", source: "wp-wudang-taichi"}
+  - {teacher: "jing-yi", student: "qi-minxuan", kind: "student", source: "wp-wudang-taichi"}
+  - {teacher: "wu-jianquan", student: "cheng-wingkwong", kind: "student", source: "wp-wudang-taichi"}
+  - {teacher: "qi-minxuan", student: "cheng-tinhung", kind: "student", source: "wp-wudang-taichi", note: "From the summer of 1946 to the winter of 1948."}
+  - {teacher: "cheng-minchueng", student: "cheng-tinhung", kind: "other-art", source: "wp-wudang-taichi", note: "Family. Southern Boxing (nanquan)."}
+  - {teacher: "cheng-tinhung", student: "dan-docherty", kind: "student", source: "wp-wudang-taichi", note: "Also: wp-cheng-tin-hung."}
+  - {teacher: "cheng-tinhung", student: "ian-cameron", kind: "student", source: "wp-wudang-taichi", note: "Also: wp-cheng-tin-hung."}
+  - {teacher: "cheng-tinhung", student: "cheng-kamyan", kind: "student", source: "wp-wudang-taichi", note: "Family. Also: wp-cheng-tin-hung."}
+  - {teacher: "zheng-manqing", student: "robert-smith", kind: "student", source: "wp-cheng-manching"}
+  - {teacher: "zheng-manqing", student: "xu-yizhong", kind: "student", source: "wp-cheng-manching"}
+  - {teacher: "zheng-manqing", student: "qi-jiangtao", kind: "student", source: "wp-cheng-manching"}
+  - {teacher: "zheng-manqing", student: "ed-young", kind: "student", source: "wp-cheng-manching"}
+  - {teacher: "zheng-manqing", student: "tam-gibbs", kind: "student", source: "wp-cheng-manching"}
+  - {teacher: "chen-panling", student: "hong-yixiang", kind: "student", source: "wp-hong-yixiang", note: "The 99-form taijiquan, with comments on xingyi and bagua."}

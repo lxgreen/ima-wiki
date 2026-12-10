@@ -1,0 +1,36 @@
+# Unverified links, kept as the accounts give them. Data CC0 1.0: facts only, in the wiki's own words;
+# the accounts are linked, never copied. A link from here enters a lineage only when another source says the same.
+id: wudang-taiyi-chart
+title: "Wudang Taiyi Wuxing Quan: a school's transmission chart"
+hanzi: "武當太乙五行拳"
+author: "Okanagan Valley Wudang (school website)"
+year: "undated"
+yearSource: ovw-taiyi
+summary: "A thirteen-generation chart of Taiyi Wuxing Quan, from Zhang Shouxing of the Ming to Yuan Xiugang today, given as a bare list of names with no sources. Only the links that a page states in words are in the Wudang lineage."
+history:
+  - {text: "A Wudang school's page gives the art a full transmission chart of thirteen generations, beginning with Zhang Shouxing, placed between the fifteenth and seventeenth centuries, and passing through the Daoists Zhan Tailin, Chen Qingjue, Liu Yiming, He Yangchun, Yang Laiwang and Wang Fumiao to Abbot Xu Benshan. It does not say how the chart was made.", source: ovw-taiyi}
+  - {text: "Another school's article says Zhang Shouxing, an eighth-generation Wudang Longmen master, is said to have made the set in the Hongzhi years of the Ming (1487–1505).", source: taiping-taiyi}
+  - {text: "After Jin Zitao the chart runs through Zhao Jianying to Zhong Yunlong and Yuan Xiugang. The page also says its lineage comes from both Jin Zitao's and Wang Jiaohua's transmissions.", source: ovw-taiyi}
+read:
+  - {title: "Wudang Taiyi Five Elements Fist", url: "https://www.okanaganvalleywudang.com/taiyi-wuxing-quan", kind: original}
+  - {title: "Wudang Taiyi Wuxing Quan 武当太乙五行拳", url: "https://taipinginstitute.com/?p=313", kind: original}
+sources:
+  - id: "ovw-taiyi"
+    title: "Wudang Taiyi Five Elements Fist"
+    published: "Okanagan Valley Wudang website (okanaganvalleywudang.com)"
+    foundAt: "https://www.okanaganvalleywudang.com/taiyi-wuxing-quan"
+    changes: "Read on 2026-12-10 (summary-only)."
+  - id: "taiping-taiyi"
+    title: "Wudang Taiyi Wuxing Quan 武当太乙五行拳"
+    published: "Taiping Institute website (taipinginstitute.com)"
+    foundAt: "https://taipinginstitute.com/?p=313"
+    changes: "Read on 2026-12-10 (summary-only)."
+claims:
+  - {teacher: {name: "Zhang Shouxing", hanzi: "张守性"}, student: {name: "Zhan Tailin", hanzi: "詹太林"}, kind: student, note: "generations 1 to 2 of the chart; Zhan Tailin 1625–1712", source: ovw-taiyi}
+  - {teacher: {name: "Zhan Tailin", hanzi: "詹太林"}, student: {name: "Chen Qingjue", hanzi: "陈清觉"}, kind: student, note: "generations 2 to 3; Chen Qingjue 1606–1705", source: ovw-taiyi}
+  - {teacher: {name: "Chen Qingjue", hanzi: "陈清觉"}, student: {name: "Liu Yiming", hanzi: "刘一明"}, kind: student, note: "generations 3 to 4; Liu Yiming 1734–1821", source: ovw-taiyi}
+  - {teacher: {name: "Liu Yiming", hanzi: "刘一明"}, student: {name: "He Yangchun", hanzi: "何阳春"}, kind: student, note: "generations 4 to 5; He Yangchun of the 19th century", source: ovw-taiyi}
+  - {teacher: {name: "He Yangchun", hanzi: "何阳春"}, student: {name: "Yang Laiwang", hanzi: "杨来旺"}, kind: student, note: "generations 5 to 6; Yang Laiwang died 1909", source: ovw-taiyi}
+  - {teacher: {name: "Yang Laiwang", hanzi: "杨来旺"}, student: {name: "Wang Fumiao", hanzi: "王复渺"}, kind: student, note: "generations 6 to 7", source: ovw-taiyi}
+  - {teacher: {name: "Wang Fumiao", hanzi: "王复渺"}, student: {id: xu-benshan}, kind: student, note: "generations 7 to 8", source: ovw-taiyi}
+  - {teacher: {id: zhao-jianying}, student: {id: zhong-yunlong}, kind: student, note: "generations 11 to 12", source: ovw-taiyi}

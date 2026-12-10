@@ -1,0 +1,60 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wudang-sanfeng-taijiquan
+name: Wudang Sanfeng Pai Taijiquan
+hanzi: 武当三丰派太极拳
+alsoKnownAs: [Wudang San Feng Tai Chi]
+family: Internal arts
+summary: The taiji of the Sanfeng Pai at Wudang Mountain as one of its schools outside China teaches it, with the other Wudang sets taught beside it.
+taughtIn:
+  - {lineage: wudang, line: sanfeng-pai}
+sources:
+  - {title: Wudang San Feng Tai Chi, by: Okanagan Valley Wudang, url: "https://okanaganvalleywudang.com/wudang-taijiquan"}
+sections:
+  - name: Fixed postures
+    note: "Basics, ding shi 定式."
+    items:
+      - Cloud hands | 云手
+      - Grinding hands | 磨盘手
+      - Double pushing hands | 双推手
+  - name: Moving postures
+    note: "Basics, xing shi 行式."
+    items:
+      - Taiji walking | 太极步
+      - Cloud hands, walking
+      - Parting the wild horse's mane | 野马分鬃
+  - name: Standing
+    note: "Zhuang gong 桩功."
+    items:
+      - Post standing | 站桩
+      - Wuji standing | 无极桩
+      - Taiji primordial standing | 太极混元桩
+  - name: Push hands
+    note: "Tui shou 推手."
+    items:
+      - Single-hand push hands | 单手推手
+      - Double-hand push hands | 双手推手
+      - Listening power | 听劲
+      - Ward-off power | 掤劲
+      - Rollback power | 捋劲
+      - Press power | 擠劲
+  - name: Forms
+    items:
+      - Taihe Quan (Supreme Harmony Fist) | 太和拳
+      - Taiji Quan, 28 postures | 太极拳28式
+      - Taiji Quan, 48 postures | 太极拳48式
+      - Taiji Quan, 108 postures | 太极拳108式
+      - Thirteen Postures | 十三势
+      - Taiji straight sword | 太极剑
+      - Taiyi Wuxing Quan | 太乙五行拳
+      - Xuanwu Quan | 玄武拳
+      - Taiyi Xuanmen sword | 太乙玄门剑
+      - Taiyi horsetail whisk | 太乙拂尘
+  - name: Partner training
+    note: "San shou 散手."
+    items:
+      - Hand techniques | 手法
+      - Kicks
+      - Throws | 摔法
+      - Traditional fighting | 散手
+      - Taiji sword, thirteen methods | 太极剑十三法

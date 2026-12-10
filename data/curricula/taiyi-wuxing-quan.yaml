@@ -1,0 +1,78 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: taiyi-wuxing-quan
+name: Taiyi Wuxing Quan
+hanzi: 太乙五行拳
+alsoKnownAs: [Wudang Taiyi Wuxing Quan, Taiyi Five Elements Fist, Wudang Taiyi Qinpu, 武當太乙擒撲]
+family: Internal arts
+summary: The Wudang set that Jin Zitao learned from Li Helin in 1929, its postures grouped under the five elements, with the partner training and inner work one Wudang school teaches with it.
+taughtIn:
+  - {lineage: wudang, line: taiyi-wuxing}
+sources:
+  - {title: "Wudang Taiyi Wuxing Quan 武当太乙五行拳", by: Taiping Institute, url: "https://taipinginstitute.com/?p=313"}
+  - {title: Wudang Taiyi Five Elements Fist, by: Okanagan Valley Wudang, url: "https://www.okanaganvalleywudang.com/taiyi-wuxing-quan"}
+sections:
+  - name: Basics
+    note: "Okanagan Valley Wudang."
+    items:
+      - Hand positions | 手型
+      - Hand techniques | 手法
+      - Stances | 步型
+      - Footwork | 步法
+  - name: Postures of the set
+    note: "In the order the Taiping Institute gives them, grouped under the five elements; the last postures are not put under an element there. English names are ours, after theirs."
+    items:
+      - "Opening: primordial qi turns heaven and earth | 混元一氣，旋轉乾坤"
+      - name: Metal
+        items:
+          - White ape leaves the cave, two peaks bow to the sun | 白猿出洞，雙峰拜日
+          - Rein in at the cliff, lift the cloud from the sea floor | 懸崖勒馬，海底頂雲
+      - name: Water
+        items:
+          - Flood dragon in the mist, thunder splits the mountain | 蛟龍溟蒙，雷劈山洪
+          - Rhinoceros gazes at the moon, turn and hold up heaven | 犀牛望月，轉身托天
+          - Green lion holds the ball | 青獅抱球，閃耀金庭
+          - Leopard lifts its head, the forest is startled | 豹子含美，仰頸驚林
+          - Great roc spreads its wings | 大鵬展翅，群獸震驚
+      - name: Wood
+        items:
+          - Spotted deer picks the herb and drinks from the spring | 花鹿采芝，俯飲清泉
+          - Yellow python teases the great beasts | 黃蟒含津，戲引眾猛
+          - Carp flips, the waves rise | 鯉魚打挺，波浪滔
+          - Hawk searches the mountain and seizes the chickens | 雄鷹探山，雙擒雞群
+      - name: Fire
+        items:
+          - Immortal crane flies up through wind and cloud | 仙鶴騰空，飛舞風雲
+          - Golden monkey steals the elixir | 金猴竊丹，爐火皆平
+          - Whale and crocodile reach for the moon | 鯨鱷探月，波平浪靜
+          - Black bear turns its palm | 黑熊反掌，威震森林
+      - name: Earth
+        items:
+          - Golden toad sheds its skin, drunk by the Jade Pool | 金蟾脫殼，醉臥瑤池
+          - Magpie climbs the branch | 喜鵲登枝，寒立梅蔭
+          - Grey dragon enters the sea | 蒼龍入海，意守心寧
+      - name: Further postures
+        items:
+          - Wild horse shakes its mane | 野馬抖鬃，烈性飛騰
+          - Spirit ape goes back into the cave | 神猿入洞，性歸心田
+          - Coloured phoenix in the sky | 彩鳳淩空，百鳥齊鳴
+          - Crouching tiger on the altar | 伏虎靈台，永守黃庭
+          - Embrace the origin and keep the one | 抱元守一，正氣共存
+      - "Closing: stillness and motion joined | 動靜結合，反轉乾坤"
+  - name: Partner training
+    note: "Okanagan Valley Wudang, under sanshou 散手. English names are ours."
+    items:
+      - Rein in the horse at the cliff | 勒马悬崖
+      - Cloudy summit from the sea floor | 海底顶云
+      - Turn and hold up heaven | 转身托天
+      - Leopard holds its cub | 豹子含美
+      - Seize the nape, rouse the forest | 仰頸驚林
+      - Great Peng spreads its wings | 大鹏展翅
+      - Spotted deer gathers mushrooms | 花鹿采芝
+      - Golden monkey steals the elixir (partner) | 金猴窃丹
+      - Lying drunk by the Jade Pool | 醉卧瑶池
+  - name: Inner training
+    note: "Okanagan Valley Wudang."
+    items:
+      - Issuing power | 发劲
+      - Revolving the Nine Palaces, standing methods | 九宫旋转十二桩法
