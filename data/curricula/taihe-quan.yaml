@@ -1,0 +1,28 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: taihe-quan
+name: Taihe Quan
+hanzi: 太和拳
+alsoKnownAs: [Wudang Supreme Harmony Fist, 武当三丰派太和拳]
+family: Internal arts
+summary: The Wudang Supreme Harmony Fist, a single form with the hand techniques, throws, stances and standing work taught with it.
+taughtIn:
+  - {lineage: wudang, line: taihe-quan}
+sources:
+  - {title: Wudang Supreme Harmony Fist, by: Okanagan Valley Wudang, url: "https://okanaganvalleywudang.com/tai-chi-1"}
+sections:
+  - name: Form
+    items:
+      - Taihe Quan | 太和拳
+      - {name: Opening of primordial chaos, hanzi: 混沌初开, note: "One of the movements named."}
+      - {name: Dividing heaven and earth, hanzi: 分判天地, note: "One of the movements named."}
+      - {name: Returning to taiji, hanzi: 回归太极, note: "One of the movements named."}
+  - name: Techniques
+    items:
+      - Hand techniques | 手法
+      - Throws | 摔法
+      - Stances
+  - name: Inner training
+    items:
+      - Wuji standing | 无极桩
+      - Supreme Harmony primordial training | 太和混元功

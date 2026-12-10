@@ -1,0 +1,117 @@
+# Wudang Mountain arts: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+#
+# The arts taught at Wudang Mountain since its Daoist community reopened (1980s): Taiyi Wuxing Quan,
+# Sanfeng Pai taijiquan and Taihe Quan. The Taiyi Wuxing school chart that runs back to Zhang Shouxing
+# is kept apart, in data/unverified/wudang-taiyi-chart.yaml: only links a page states in words are here.
+
+schema: 1
+id: wudang
+title: "Wudang Mountain arts"
+
+sources:
+  - id: wp-wudangquan
+    title: "\"Wudangquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Wudangquan"
+    changes: "Read on 2026-12-10 for the search for internal arts not yet in the wiki (encyclopedia, summary-only). The article spells Wang Guangde also Wang Kuangde, and Yang Guishan also Yang Guishang."
+  - id: taiping-taiyi
+    title: "Wudang Taiyi Wuxing Quan 武当太乙五行拳"
+    published: "Taiping Institute website (taipinginstitute.com)"
+    foundAt: "https://taipinginstitute.com/?p=313"
+    changes: "Read on 2026-12-10 (school article, summary-only). Spells the teacher both Li Helin 李合林 and Li Heling. Facts only."
+  - id: ovw-taiyi
+    title: "Wudang Taiyi Five Elements Fist"
+    published: "Okanagan Valley Wudang website (okanaganvalleywudang.com)"
+    foundAt: "https://www.okanaganvalleywudang.com/taiyi-wuxing-quan"
+    changes: "Read on 2026-12-10 (school page, summary-only). Its 13-generation chart is kept as an unverified chart; the links it states in words are used here. Facts only."
+  - id: ovw-sanfeng
+    title: "Wudang San Feng Tai Chi"
+    published: "Okanagan Valley Wudang website (okanaganvalleywudang.com)"
+    foundAt: "https://okanaganvalleywudang.com/wudang-taijiquan"
+    changes: "Read on 2026-12-10 (school page, summary-only). Lineage in prose; the school's own grandmaster is not named on the page. Facts only."
+  - id: ovw-taihe
+    title: "Wudang Supreme Harmony Fist"
+    published: "Okanagan Valley Wudang website (okanaganvalleywudang.com)"
+    foundAt: "https://okanaganvalleywudang.com/tai-chi-1"
+    changes: "Read on 2026-12-10 (school page, summary-only). Lineage in prose, by generation numbers of the Dragon Gate (Longmen) order. Facts only."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "taiyi-wuxing", name: "Taiyi Wuxing Quan", kind: art, startsAt: ["li-helin-wudang"]}
+  - {id: "sanfeng-pai", name: "Wudang Sanfeng Pai", kind: art, startsAt: ["qiu-xuanqing", "lu-zhizheng", "wang-xintang", "xiao-yaowan", "li-chengyu"]}
+  - {id: "taihe-quan", name: "Taihe Quan (Supreme Harmony Fist)", kind: art, startsAt: ["chen-helong"]}
+
+people:
+  - {id: "zhang-sanfeng", note: "Legendary figure. Named as the creator of taijiquan and the Wudang sword [wp-wudangquan]; the Sanfeng Pai school traces its taiji to him through his disciple Qiu Xuanqing [ovw-sanfeng]."}
+  - {id: "qiu-xuanqing", years: "1327–1393", note: "Called Zhang Sanfeng's main disciple and the first head of the Sanfeng Pai taiji line [ovw-sanfeng]."}
+  - {id: "lu-zhizheng", yearsNote: "18th century [ovw-sanfeng]", note: "A Dragon Gate (Longmen) master who passed on the Thirteen Postures [ovw-sanfeng]."}
+  - {id: "wang-liyang", years: "1811–1943", note: "Years as the school page gives them [ovw-sanfeng]."}
+  - {id: "jin-zongcheng", years: "1884–1948", note: "Zhu Chengde's taiji teacher [ovw-sanfeng]."}
+  - {id: "wang-xintang", note: "A Dragon Gate (Longmen) master who passed on the 108-posture form [ovw-sanfeng]."}
+  - {id: "tang-chongliang", years: "1869–1984", note: "Years as the school page gives them [ovw-sanfeng]."}
+  - {id: "guo-gaoyi", years: "1900–1996", note: "A Longmen master who came back to Wudang in 1980 after the Cultural Revolution and was later head martial arts teacher of the academy [wp-wudangquan]. Years from [wp-wudangquan] and [ovw-sanfeng]."}
+  - {id: "zhu-chengde", years: "1898–1990", yearsNote: "1898–1990 [wp-wudangquan]; 1900–1990 [ovw-sanfeng]", note: "A Longmen master who came back to Wudang in 1980 and was later head qigong master of the academy [wp-wudangquan]."}
+  - {id: "li-chengyu", years: "1885–2003", note: "A Longmen master; years as the article gives them [wp-wudangquan]."}
+  - {id: "xiao-yaowan", years: "1911–1997", note: "Twelfth-generation head of Wudang Sanfeng Pai [wp-wudangquan]."}
+  - {id: "wang-guangde", years: "1947–2001", note: "Thirteenth-generation leader; head of Wudang Mountain after religious practice was allowed again in 1979 [wp-wudangquan]."}
+  - {id: "zhong-yunlong", note: "Living. Came to Wudang in 1981; founded the martial arts academy of the Daoist Association at the Purple Cloud Temple in 1989; called fourteenth-generation Sanfeng Pai grandmaster [wp-wudangquan]."}
+  - {id: "yuan-xiugang", note: "Living. Called one of the first fifteenth-generation masters, and the first to take non-Chinese disciples [wp-wudangquan]."}
+  - {id: "zhong-xuechao", note: "Living. Called one of the first fifteenth-generation masters [wp-wudangquan]."}
+  - {id: "alex-mieza", note: "Living. Named among the first Western disciples, sixteenth generation [wp-wudangquan]."}
+  - {id: "jeff-reid", note: "Living. Named among the first Western disciples, sixteenth generation [wp-wudangquan]."}
+  - {id: "jake-pinnick", note: "Living. Named among the first Western disciples, sixteenth generation [wp-wudangquan]."}
+  - {id: "ming-le", note: "Fourteenth generation of the Wudang Dragon Gate order [ovw-taihe]."}
+  - {id: "xu-benshan", years: "1851–1932", yearsNote: "1851–1932 [ovw-taiyi]; 1860–1932 [ovw-taihe]", note: "Abbot; fifteenth generation of the Dragon Gate order [ovw-taihe]. Taught Taiyi Wuxing Quan to many disciples [ovw-taiyi]."}
+  - {id: "li-helin-wudang", yearsNote: "1898–1930 [ovw-taiyi]; born 1898, no year of death [taiping-taiyi]", note: "Daoist priest, sixteenth generation of the Wudang Longmen order [taiping-taiyi]."}
+  - {id: "chen-helong", note: "Sixteenth generation of the Dragon Gate order [ovw-taihe]."}
+  - {id: "wu-jiaopeng", years: "1890–1990", note: "Seventeenth generation [ovw-taihe]."}
+  - {id: "li-yongguang-wudang", note: "Eighteenth generation; taught Taihe Quan openly in the 1980s [ovw-taihe]."}
+  - {id: "tan-dajiang", note: "Living status unknown. Published a description of Taihe Quan in Wudang Magazine in 1992 [ovw-taihe]."}
+  - {id: "you-xuande", note: "Called a grand master of the Xuanwu sect 玄武派 [ovw-taihe]."}
+  - {id: "zheng-heyu", note: "A disciple of Abbot Xu Benshan [ovw-taiyi]."}
+  - {id: "wang-jiaohua", years: "1901–1989", note: "One of Wang Guangde's teachers [ovw-taiyi]."}
+  - {id: "jin-zitao", years: "1906–1985", yearsNote: "1906–1985 [ovw-taiyi]; born 26 July 1906 in Beijing [taiping-taiyi]", note: "Of the Manchu imperial family; a study companion of Pu Yi as a child. Showed Taiyi Wuxing Quan in public at a national wushu meeting in Taiyuan in 1980, and later taught it at Wudang and in Huzhou, Zhejiang [taiping-taiyi][wp-wudangquan]."}
+  - {id: "zhao-jianying", years: "1926–2011", yearsNote: "1926–2011 [ovw-taiyi]; 1929–2011 [taiping-taiyi]", note: "Also studied bagua and xingyi with Sha Guozheng and Lu Zijian [taiping-taiyi]."}
+  - {id: "fei-shengxiang", note: "Living status unknown. Of the Zhejiang provincial wushu team [taiping-taiyi]."}
+
+links:
+  - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
+  - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
+  - {teacher: "wang-liyang", student: "jin-zongcheng", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
+  - {teacher: "jin-zongcheng", student: "zhu-chengde", kind: "student", source: "ovw-sanfeng", note: "Taiji."}
+  - {teacher: "wang-xintang", student: "tang-chongliang", kind: "student", source: "ovw-sanfeng", note: "The 108-posture form."}
+  - {teacher: "tang-chongliang", student: "guo-gaoyi", kind: "student", source: "ovw-sanfeng", note: "The 108-posture form."}
+  - {teacher: "li-chengyu", student: "wang-guangde", kind: "student", source: "wp-wudangquan"}
+  - {teacher: "xiao-yaowan", student: "wang-guangde", kind: "disciple", source: "wp-wudangquan", note: "Passed him the Sanfeng Pai lineage."}
+  - {teacher: "wang-jiaohua", student: "wang-guangde", kind: "student", source: "ovw-taiyi", note: "One of his teachers."}
+  - {teacher: "wang-guangde", student: "zhong-yunlong", kind: "disciple", source: "wp-wudangquan"}
+  - {teacher: "guo-gaoyi", student: "zhong-yunlong", kind: "disciple", source: "wp-wudangquan"}
+  - {teacher: "zhu-chengde", student: "zhong-yunlong", kind: "disciple", source: "wp-wudangquan"}
+  - {teacher: "zhong-yunlong", student: "yuan-xiugang", kind: "student", source: "wp-wudangquan", note: "One of his first students, early 1990s."}
+  - {teacher: "zhong-yunlong", student: "zhong-xuechao", kind: "student", source: "wp-wudangquan", note: "One of his first students, early 1990s."}
+  - {teacher: "yuan-xiugang", student: "alex-mieza", kind: "disciple", source: "wp-wudangquan", note: "Disciple name Zi Xiao."}
+  - {teacher: "yuan-xiugang", student: "jeff-reid", kind: "disciple", source: "wp-wudangquan", note: "Disciple name Zi He."}
+  - {teacher: "yuan-xiugang", student: "jake-pinnick", kind: "disciple", source: "wp-wudangquan", note: "Disciple name Zi Gen."}
+  - {teacher: "ming-le", student: "xu-benshan", kind: "student", source: "ovw-taihe"}
+  - {teacher: "xu-benshan", student: "li-helin-wudang", kind: "disciple", source: "taiping-taiyi", note: "Also: ovw-taihe, ovw-taiyi."}
+  - {teacher: "xu-benshan", student: "chen-helong", kind: "disciple", source: "ovw-taihe", note: "Taihe Quan."}
+  - {teacher: "xu-benshan", student: "zheng-heyu", kind: "disciple", source: "ovw-taiyi", note: "Taiyi Wuxing Quan."}
+  - {teacher: "zheng-heyu", student: "wang-jiaohua", kind: "student", source: "ovw-taiyi", note: "Taiyi Wuxing Quan."}
+  - {teacher: "chen-helong", student: "wu-jiaopeng", kind: "student", source: "ovw-taihe", note: "Taihe Quan."}
+  - {teacher: "wu-jiaopeng", student: "li-yongguang-wudang", kind: "student", source: "ovw-taihe", note: "Taihe Quan."}
+  - {teacher: "li-yongguang-wudang", student: "tan-dajiang", kind: "student", source: "ovw-taihe", note: "Taihe Quan."}
+  - {teacher: "wu-jiaopeng", student: "you-xuande", kind: "student", source: "ovw-taihe", note: "A photo caption shows Wu teaching him."}
+  - {teacher: "li-helin-wudang", student: "jin-zitao", kind: "student", source: "wp-wudangquan", note: "At Wudang Mountain, from 1929. Also: taiping-taiyi (a stay of about seven months), ovw-taiyi."}
+  - {teacher: "jin-zitao", student: "zhao-jianying", kind: "student", source: "taiping-taiyi", note: "Met him at the national wushu meeting of 1980 and learned the whole art. Also: ovw-taiyi."}
+  - {teacher: "jin-zitao", student: "fei-shengxiang", kind: "student", source: "taiping-taiyi", note: "In Huzhou, Zhejiang."}

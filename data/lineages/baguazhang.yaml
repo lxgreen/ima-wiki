@@ -583,6 +583,14 @@ sources:
     published: "WACIMA USA (World Association for Chinese Internal Martial Arts) website, officers page"
     foundAt: "https://wacimausa.wordpress.com/officers/george-xu-international-president/"
     changes: "Read on 2026-12-09. George Xu's own account of his teachers, in the first person; the same text is on the WACIMA masters list of taichi-bensheim.de. Facts only."
+  - id: "wp-tang-shou-tao"
+    title: "\"Tang Shou Tao\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Tang_Shou_Tao"
+    changes: "Read on 2026-12-10 for the search for internal arts not yet in the wiki (encyclopedia, summary-only)."
+  - id: "wp-hong-yixiang"
+    title: "\"Hung I-Hsiang\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Hong_Yixiang"
+    changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -608,6 +616,7 @@ lines:
   - {id: "xingyi-bagua", name: "Xingyi Baguazhang", startsAt: ["zhang-zhankui"]}
   - {id: "bagua-taiji", name: "Bagua Taijiquan", startsAt: [xia-guoxun]}
   - {id: "bapanzhang", name: "Yin Yang Bapanzhang", startsAt: [li-zhenqing]}
+  - {id: "tang-shou-tao", name: "Yizong Tang Shou Tao", kind: style, startsAt: ["hong-yixiang"]}
 
 people:
   - {id: "dong-haichuan", died: 1882, note: "Years: born 1797 [S2][S7][S21]; 1797 or 1813 [S3]; around 1813 per Kang Gewu as reported by Judkins [S17]; 1798 [S11]. Died 25 Oct 1882 in Beijing [S3][S21]; winter 1882 [S4]. Earliest historically attested figure of bagua; served as a eunuch in a prince's household (Prince Su's palace per the 1883 stele [S4]); began teaching 1874 per [S8]. His teacher is unknown/unverifiable [S13][S14][S8]. Sun Lutang (1916/17): Dong met \"a unique man\" in Anhui [S13]. Per Kang Gewu he studied Ba Fan Quan with a cousin [S9][S17]. About 1813 with 1815 in Vercammen's thesis; says early documents name no teacher [tl-dong-haichuan]. 1797–1882 [zhwp-dong-haichuan][bdbk-dong-haichuan]; about 1797, or 1813, to 1882 [bdbk-wenan-baguazhang]. Baguazhang is on the national intangible heritage list (VI-25, 2008) [bdbk-baguazhang][bdbk-wenan-baguazhang]."}
@@ -718,7 +727,7 @@ people:
   - {id: "wang-shujin", note: "DISPUTED teachers: Zhang Zhaodong, a year with Wang Xiangzhai, and Xiao Haibo, as Pa Kua Chang Journal tells it; kenneth fish says the Zhang Zhaodong story was made up and that Wang learned mostly from Zhang Junfeng and Chen Panling [rsf-wang-shujin][rsf-zhang-junfeng]. Disciples named by RobT, art not named [rsf-bagua-tree]."}
   - {id: "zhang-junfeng", note: "His Bagua came only from Gao Yisheng and his classmate Wu Mengxia (kenneth fish) [rsf-wang-shujin]. See the Xingyi lineage."}
   - {id: "xu-baomei", note: "Zhang Junfeng's wife; kenneth fish went on studying with her after Zhang's death [rsf-wang-shujin]."}
-  - {id: "hong-yixiang", note: "Expelled from Zhang Junfeng's school, with his brother, around 1963 or 1964 [rsf-zhang-junfeng]. See the Xingyi lineage."}
+  - {id: "hong-yixiang", note: "Expelled from Zhang Junfeng's school, with his brother, around 1963 or 1964 [rsf-zhang-junfeng]. See the Xingyi lineage. Founded Yizong Tang Shou Tao 易宗唐手道 in Taipei, his first school opening in the mid-1960s; it joins xingyi, bagua and taiji with other training [wp-tang-shou-tao]."}
   - {id: "hong-yimian", note: "Hong Yixiang's brother (\"the Hong brothers\") [rsf-zhang-junfeng]. kenneth fish writes Hong Yimin in 2011 [rsf-bagua-chart] and Hong Yimian in 2015 [rsf-zhang-junfeng]; taken as one man, unconfirmed."}
   - {id: "luo-dexiu", note: "Did not study with Zhang Junfeng himself (kenneth fish) [rsf-bagua-chart]."}
   - {id: "kenneth-fish", note: "Living. Accepted as Zhang Junfeng's student; studied with Mrs Zhang after his death [rsf-zhang-junfeng][rsf-wang-shujin]."}
@@ -854,6 +863,7 @@ people:
   - {id: "gao-zhiying"}
   - {id: "yu-peikuan", note: "Living status unknown."}
   - {id: "gao-zhiyong"}
+  - {id: "xu-hongji", note: "Changed the system further as Shen Long Tang Shou Tao 神龍唐手道 [wp-tang-shou-tao]. See the Xingyi lineage."}
 
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
@@ -1142,3 +1152,4 @@ links:
   - {teacher: "liou-wanfu", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Dragon Bagua and double broadsword."}
   - {teacher: "gao-zhiying", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Dong Haichuan Bagua and its weapons, from 1986."}
   - {teacher: "gao-zhiyong", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "From 1984."}
+  - {teacher: "hong-yixiang", student: "xu-hongji", kind: "student", source: "wp-tang-shou-tao", note: "Tang Shou Tao."}

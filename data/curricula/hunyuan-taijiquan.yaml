@@ -1,0 +1,52 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: hunyuan-taijiquan
+name: Chen style Hunyuan Taijiquan
+hanzi: 陳氏混元太極拳
+alsoKnownAs: [Hunyuan Taiji, Chen Shi Xinyi Hunyuan Taiji]
+family: Internal arts
+summary: Feng Zhiqiang's reading of Chen taiji, with its forms, cannon fist sets, neigong and weapons, as one of its teachers lists them.
+taughtIn:
+  - {lineage: taijiquan, line: hunyuan}
+sources:
+  - {title: Hunyuan Taiji, by: Henry McCann, url: "https://henry-mccann.squarespace.com/hunyuan-taiji"}
+sections:
+  - name: Forms
+    items:
+      - Taiji eight foundational moves | 太極八法
+      - Beginners' 12-posture form
+      - Basic 24-posture form
+      - Advanced 24-posture form
+      - 48-posture form
+      - 83-posture form (Yi Lu)
+      - 24-posture cannon fist | 炮捶
+      - 32-posture cannon fist
+      - 71-posture cannon fist (Er Lu)
+      - Yin Yang 24 elbow form
+      - Taiji qigong short form
+      - Seated form
+  - name: Qigong and neigong
+    items:
+      - Silk reeling
+      - Taiji ball
+      - Daoist stick and ruler neigong
+      - Daoist neigong
+      - Paida (patting)
+      - Six sounds for nourishing life
+      - 24 seasonal node daoyin
+  - name: Weapons
+    items:
+      - Straight sword | 劍
+      - Double sword | 雙劍
+      - Saber | 刀
+      - Double saber | 雙刀
+      - Sword breaker | 鐧
+      - Spear | 槍
+      - Long pole | 棍
+      - Halberd | 大刀
+  - name: Partner work
+    items:
+      - Push hands
+      - Form applications
+      - Qin na
+      - Two-person long pole
