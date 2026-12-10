@@ -864,6 +864,15 @@ lines:
   - {id: da-cheng-quan, name: Da Cheng Quan, kind: art, startsAt: [wang-xiangzhai]}
   # Lines inside an art (`within`), drawn from its founder down. Not printed on the chart.
   - {id: lu-songgao, name: "Lu Songgao's line", kind: line, within: xin-yi-liu-he-quan, startsAt: [lu-songgao]}
+  # Xingyi's two provincial branches, as Chinese Wikipedia and Baidu Baike (形意拳, 深州形意拳) name
+  # Li Luoneng's Shanxi and Hebei students, and the styles inside each.
+  - {id: shanxi-xingyi, name: Shanxi Xingyi, kind: branch, within: xing-yi-quan, startsAt: [che-yizhai, song-shirong, song-shide, li-guangheng]}
+  - {id: che-style, name: Che style, kind: style, within: shanxi-xingyi, startsAt: [che-yizhai]}
+  - {id: song-style, name: Song style, kind: style, within: shanxi-xingyi, startsAt: [song-shirong, song-shide]}
+  - {id: hebei-xingyi, name: Hebei Xingyi, kind: branch, within: xing-yi-quan, startsAt: [liu-qilan, guo-yunshen, li-taihe, liu-xiaolan, he-yunheng]}
+  - {id: shang-style, name: Shang style, kind: style, within: hebei-xingyi, startsAt: [shang-yunxiang]}
+  - {id: sun-style, name: "Sun Lutang's line", kind: line, within: hebei-xingyi, startsAt: [sun-lutang]}
+  - {id: zhang-zhankui, name: "Zhang Zhankui's Xingyi and Bagua", kind: line, within: hebei-xingyi, startsAt: [zhang-zhankui]}
 
 # generation: the row the chart prints the box in (0 = "Li Luoneng's Generation",
 # 1 to 7 = "First" to "Seventh Generation (After Li Luoneng)"). No value: above those rows.

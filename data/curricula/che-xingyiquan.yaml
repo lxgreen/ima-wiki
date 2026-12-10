@@ -1,0 +1,59 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: che-xingyiquan
+name: Che style Xingyiquan
+hanzi: 車派形意拳
+alsoKnownAs: [Che Yizhai's Xingyiquan]
+family: Internal arts
+summary: "Shanxi Xingyi of Che Yizhai's line in Taigu, shaped by him and his disciples Li Fuzhen and Bu Xuekuan. Baidu Baike says Che cut some of the twelve shapes down to one technique practised left and right, and reworked Advancing and Retreating Linked Fists, Mixed Strikes and Safe Body Cannon. Che Xiangqian's ode sets it against Hebei: short standing, a moving San Ti, the tiger step, and a body always moving like wind. Hardening exercises (sandbags, weights, wooden targets, iron sand hand) are forbidden."
+taughtIn:
+  - {lineage: xingyi-xinyi, line: che-style}
+sources:
+  - {title: "Ode to Che Style Xingyiquan", by: "Che Xiangqian, translated by Jarek Szymanski", url: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"}
+  - {title: "Xinyi - Xingyi - Yi Quan VCDs: Gao Baodong, \"Shanxi Che Style Xingyiquan\" (contents of the set)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {title: "车永宏 (Che Yonghong)", by: Baidu Baike, url: "https://baike.baidu.com/item/车永宏/55145"}
+  - {title: 車永宏, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/車永宏"}
+sections:
+  - name: Standing
+    note: "Standing and sitting are practised, but never for long, unlike Hebei branches (the ode)."
+    items:
+      - Static San Ti Shi
+      - {name: Dynamic San Ti Shi (Iron triangle), note: "Found only in Che style (the ode)."}
+  - name: Stepping
+    items:
+      - {name: Tiger Step (Hu Bu), items: [Surveying Step (Ce Bu), Step Forward (Shang Bu), Following Step (Gen Bu)]}
+  - name: Foundations
+    items:
+      - Five Elements Fists (Wu Xing Quan)
+      - {name: Twelve (Animal) Shapes (Shi Er Xing), note: "Some shapes cut down to one technique, practised left and right (Baidu Baike)."}
+  - name: Single routines
+    items:
+      - Advancing and Retreating Linked Fists (Jin Tui Lianhuan Quan)
+      - Four Seizes (Si Ba Quan)
+      - Mixed Strikes (Za Shi Chui)
+  - name: Partner routines
+    items:
+      - Five Flowers Cannon
+      - Five Elements Cannon
+      - Close Body Cannon
+      - {name: Xingyi partner practice (Xingyi Duilian), note: "Compiled by Bu Xuekuan."}
+  - name: Kicks
+    items:
+      - {name: Eighteen Kicks (Shi Ba Tui), note: "Also called Mandarin Duck Kicks (Yuanyang Jiao). Li Fuzhen made them from what he learned of Chuojiao from Wei Changyi."}
+  - name: Bu Xuekuan's additions
+    items:
+      - Marrow Washing Classic (Xisuijing)
+      - Linked Hands (Lianhuanshou)
+      - Lion Swallows Hand (Shizi Tun Shou)
+  - name: Fighting
+    note: "Routines fall into traditional, self-defence and fighting ones; the fighting ones add kicks to the hands, striking with three pieces at once (the ode)."
+    items:
+      - {name: Fourteen striking places (Shi Si Chu Dafa), hanzi: 十四处打法, note: "Che Yizhai's speciality (Baidu Baike); the ode says he struck with fourteen parts of the body."}
+      - {name: Guarding first (Gu Fa), note: "Che was best at guarding, then striking (Chinese Wikipedia)."}
+  - name: Weapons
+    items:
+      - Six Harmonies Big Spear (Liu He Da Qiang)
+      - Liu Qiang Dianzi
+      - {name: Bagua Broadsword (Bagua Dao), note: "Gao Baodong's set has it as a partner routine, Bagua Chopping Broadsword."}
+  - name: Weapon partner routines
+    items: [Six Harmonies Staff, Upper Six Harmonies Piercing Spear]

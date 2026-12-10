@@ -1,0 +1,86 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: song-xingyiquan
+name: Song style Xingyiquan
+hanzi: 宋氏形意拳
+alsoKnownAs: [Song Shirong's Xingyiquan]
+family: Internal arts
+summary: "Shanxi Xingyi of the brothers Song Shirong and Song Shide in Taigu, as Baidu Baike lays it out. It is built on the Four Classics of Internal Work, which are studied in a set order, and keeps a secret internal exercise of its own, Internal Coiling Root. Song Huchen, Song Tielin and their generation added more routines."
+taughtIn:
+  - {lineage: xingyi-xinyi, line: song-style}
+sources:
+  - {title: "宋氏形意拳 (Song style Xingyiquan)", by: Baidu Baike, url: "https://baike.baidu.com/item/宋氏形意拳/2664953"}
+  - {title: "Xinyi - Xingyi - Yi Quan VCDs: \"Shanxi Xingyiquan\" (Unicorn's Horn Broadsword by Zhao Chuanhui)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+sections:
+  - name: Four Classics of Internal Work (内功四经)
+    note: "Studied in this order, with the twelve great strength methods between the second and the third. English names are ours."
+    items:
+      - Classic of internal work | 内功经
+      - Classic of taking in the trigrams | 纳卦经
+      - Twelve great strength methods of internal work | 内功十二大力法
+      - Classic of spirit in motion | 神运经
+      - Classic of the earth dragon | 地龙经
+  - name: Standing
+    items:
+      - {name: San Ti Shi, hanzi: 三体式, note: "In yin and yang forms, Ren and Du, upper, middle and lower levels, single and double weighted."}
+      - {name: Internal Coiling Root, hanzi: 内功盘根, note: "Song Shirong's own exercise, kept secret; trained together with San Ti."}
+  - name: Foundations
+    items:
+      - {name: Five Elements Fists, hanzi: 五行拳, note: "An inner and an outer set, with many variations."}
+      - {name: Twelve Shapes, hanzi: 十二形拳, note: "With the fourteen striking places worked into them."}
+      - Big spear shaking | 大枪抖绝功
+      - Single drills and free hands | 单操散手
+  - name: Single routines
+    items:
+      - Advancing and Retreating Linked Fists | 进退连环
+      - Four Seizes | 四把捶
+      - Mixed Strikes | 杂式捶
+      - Eight Characters | 八字功
+  - name: Partner routines
+    items:
+      - Sixteen Seizes | 十六把
+      - Five Flowers Cannon | 五花炮
+      - Safe Body Cannon | 安身炮
+  - name: Weapons
+    items:
+      - Six Harmonies Big Spear | 六合大枪
+      - Yide big spear | 翼德大枪
+      - Three Powers Sword | 三才剑
+      - Tiangang Sword | 天罡剑
+      - Six Harmonies Broadsword | 六合刀
+      - Six-row broadsword | 六排刀
+      - Six Harmonies Staff | 六合棍
+      - {name: Unicorn's Horn Broadsword, hanzi: 麟角刀, note: "A creation of the Song brothers."}
+  - name: Added by later generations
+    note: "Made by Song Huchen, Song Tielin and others of the first generation of students."
+    items:
+      - Ambush on ten sides | 十面埋伏
+      - Yin and yang seize | 阴阳把
+      - Three-section pushing palm | 三节推掌
+      - Soft ball posture | 软球势
+      - Five-direction mandarin duck hall | 五方鸳鸯堂
+      - Touching-body palm | 摸身掌
+      - Left and right linked five elements fists | 左右五行连环拳
+      - Battle spear | 战斗枪
+      - Battle sword | 战斗剑
+      - Internal coiling root double broadswords | 内功盘根刀
+      - Qiankun cymbals | 乾坤钹
+  - name: For beginners
+    items:
+      - Six Harmonies long fist | 六合长拳
+      - Twelve roads of tan tui | 十二路弹腿
+  - name: Basic and health exercises
+    items:
+      - Softening the body | 柔身术
+      - Stretching tendons and bones | 伸筋拨骨功
+      - Inner strength | 内劲功
+      - Hun Yuan standing | 浑圆桩
+      - Dantian work | 丹田功
+      - Quiet sitting | 静坐功
+  - name: Texts
+    items:
+      - Meaning of boxing | 拳术运义
+      - Collected records of the way of boxing | 拳道集录
+      - Summary of ten methods | 拾法摘要
+      - Nine essentials | 九要论
+      - Six harmonies | 六合论

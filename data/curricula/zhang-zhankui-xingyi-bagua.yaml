@@ -1,0 +1,34 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: zhang-zhankui-xingyi-bagua
+name: Zhang Zhankui's Xingyi and Bagua
+hanzi: 形意八卦
+alsoKnownAs: [Zhang Zhaodong's Xingyi and Bagua, Xingyi Bagua]
+family: Internal arts
+summary: "Hebei Xingyi from Liu Qilan taught together with Baguazhang, as Zhang Zhankui's line does: Chinese Wikipedia says teaching the two openly under the one name Xingyi Bagua began with Zhang Zhankui's branch. The outline follows the set of Xiong Shounian, of Qian Shuqiao's line, whose Bagua is close to Cheng Tinghua's but changed by Zhang's Xingyi."
+taughtIn:
+  - {lineage: xingyi-xinyi, line: zhang-zhankui}
+sources:
+  - {title: "Xinyi - Xingyi - Yi Quan VCDs: Xiong Shounian, \"Bagua and Xingyi of Zhang Zhaodong (Zhang Zhankui)\" (contents of the set)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
+sections:
+  - name: Xingyi routines
+    items:
+      - {name: Five Elements Linked Fists (Wu Xing Lianhuan Quan), note: "With the dragon and turtle shapes."}
+      - Mixed Strikes (Za Shi Chui)
+      - Twelve Linked Hammers (Shi Er Lian Chui)
+  - name: Xingyi partner routines
+    items: [Calm Body Cannon (An Shen Pao)]
+  - name: Xingyi weapons
+    items:
+      - {name: Linked Chopping Broadsword (Lianhuan Pi Dao), note: "Made by Li Cunyi."}
+      - Linked Straight Sword (Lianhuan Jian)
+      - Pure Yang Straight Sword (Chunyang Jian)
+      - Nine Continents Staff (Jiuzhou Gun)
+  - name: Baguazhang
+    items:
+      - Eight Palms
+      - Rolling Body Big Broadsword (Gun Shen Dao)
+      - Double Headed Snake (spear) (Shuang Tou She)
+      - Swimming Body Big Straight Sword (You Shen Bagua Jian)
+      - Ziwu Mandarin Ducks Knives (Ziwu Yuanyang Yue)
