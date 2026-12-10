@@ -1,0 +1,29 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: fu-taijiquan
+name: Fu style Taijiquan
+hanzi: 傅式太極拳
+alsoKnownAs: [Fu family boxing, 傅家拳, 傅氏太極拳]
+family: Internal arts
+summary: Fu Zhensong's taiji, built on Yang style with xingyi power and bagua stepping, in three graded sets, with a lightning set, a sword and bagua push hands.
+taughtIn:
+  - {lineage: taijiquan, line: fu}
+  - {lineage: baguazhang, line: fu}
+sources:
+  - {title: "傅振嵩", by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/%E5%82%85%E6%8C%AF%E5%B5%A9"}
+  - {title: "傅振嵩", by: Baidu Baike, url: "https://baike.baidu.com/item/%E5%82%85%E6%8C%AF%E5%B5%A9"}
+  - {title: "傅式太极", by: Baidu Baike, url: "https://baike.baidu.com/item/%E5%82%85%E6%B0%8F%E5%A4%AA%E6%9E%81%E6%8B%B3"}
+sections:
+  - name: Hand sets
+    note: "Fu Zhensong created the graded sets and the lightning set; the encyclopedia article on Fu style taiji describes the main set as Yang style taiji with xingyi power and bagua stepping."
+    items:
+      - Fu style beginner taijiquan | 傅式初級太極拳
+      - Fu style intermediate taijiquan | 傅式中級太極拳
+      - Fu style advanced taijiquan | 傅式高級太極拳
+      - {name: Taiji lightning fist, hanzi: 太極閃電拳, note: "Also called taiji lightning palm 太極閃電掌."}
+  - name: Partner work
+    items:
+      - {name: Dragon-shape bagua push hands, hanzi: 龍形八卦推手, note: "Also called bagua push hands 八卦推手."}
+  - name: Weapons
+    items:
+      - Fu style taiji sword | 傅式太極劍

@@ -1067,6 +1067,18 @@ sources:
     title: "\"忽雷太极拳\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E5%BF%BD%E9%9B%B7%E5%A4%AA%E6%9E%81%E6%8B%B3"
     changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-fu-taiji"
+    title: "\"傅式太极\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%82%85%E6%B0%8F%E5%A4%AA%E6%9E%81%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-fu-zhensong"
+    title: "\"傅振嵩\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%82%85%E6%8C%AF%E5%B5%A9"
+    changes: "Read on 2026-12-10 in a browser, for Fu style taijiquan. Facts only; the text stays on the site."
+  - id: "zhwp-fu-zhensong"
+    title: "\"傅振嵩\", Chinese Wikipedia"
+    foundAt: "https://zh.wikipedia.org/wiki/%E5%82%85%E6%8C%AF%E5%B5%A9"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -1096,6 +1108,7 @@ lines:
   - {id: "he", name: "He style", within: "zhaobao", startsAt: ["he-zhaoyuan"]}
   - {id: "hulei", name: "Hulei Jia (Thunder Frame)", within: "zhaobao", startsAt: ["li-jingyan"]}
   - {id: "wang-qihe", name: "Wang Qihe style", within: "wu-hao", startsAt: ["wang-qihe"]}
+  - {id: "fu", name: "Fu style", startsAt: ["fu-zhensong"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. LEGEND. Daoist immortal of Wudang said to have created taiji; dated to the Song (Yang Chengfu preface, per zh.wiki) [S2] or the Yuan (Sun Lutang 1919) [S17] ✔. Mainstream in Republican-era prefaces [S19] ✔. Historians treat it as myth: earliest martial link is Huang Zongxi's 1669 epitaph [S1]; Tang Hao calls the attribution a later addition [S15] ✔; see also [S8] ✔."}
@@ -1536,6 +1549,21 @@ people:
   - {id: "yang-hu", note: "One of the two students whose sets became the two branches of Hulei Jia [bdbk-hulei]."}
   - {id: "chen-yingde", note: "Third generation of Hulei Jia [bdbk-hulei]."}
   - {id: "wang-jinrang", note: "Taught Hulei Jia in Taiwan from 1964 [bdbk-hulei]."}
+  - {id: "fu-wingfay", note: "Fu Zhensong's son; taught in his own hall in Guangzhou [bdbk-fu-zhensong]; performed with his father in Hong Kong in 1930 [zhwp-fu-zhensong]."}
+  - {id: "sun-baogang", note: "A lieutenant general who became Fu Zhensong's student; Fu lived in his house after 1945 [bdbk-fu-zhensong]."}
+  - {id: "zhai-rongji"}
+  - {id: "liang-qiangya", note: "Sun Baogang's nephew; the first heir Fu chose, until he left to join the army [bdbk-fu-zhensong]."}
+  - {id: "li-huangsheng", note: "Left for the army after a few months [bdbk-fu-zhensong]."}
+  - {id: "zheng-zhongzhi"}
+  - {id: "zeng-guowei"}
+  - {id: "fu-wenxiu"}
+  - {id: "bow-sim-mark", note: "Ran the Chinese Wushu Research Institute in Boston, which teaches Fu family boxing [zhwp-fu-zhensong]."}
+  - {id: "guo-yunping", note: "His school in Hong Kong teaches Fu family boxing [zhwp-fu-zhensong]."}
+  - {id: "fu-meilan"}
+  - {id: "fu-meiqin"}
+  - {id: "fu-shenglong"}
+  - {id: "fu-wenlong"}
+  - {id: "yang-manyun", note: "Edited a 2006 book on Fu family boxing [zhwp-fu-zhensong]."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -2028,3 +2056,18 @@ links:
   - {teacher: "li-jingyan", student: "zhang-guodong", kind: "student", source: "bdbk-hulei"}
   - {teacher: "li-jingyan", student: "yang-hu", kind: "student", source: "bdbk-hulei"}
   - {teacher: "chen-yingde", student: "wang-jinrang", kind: "student", source: "bdbk-hulei"}
+  - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", source: "bdbk-fu-zhensong", note: "Family. His son. Also: zhwp-fu-zhensong."}
+  - {teacher: "fu-zhensong", student: "sun-baogang", kind: "student", source: "bdbk-fu-zhensong", note: "Also: zhwp-fu-zhensong."}
+  - {teacher: "fu-zhensong", student: "zhai-rongji", kind: "student", source: "bdbk-fu-zhensong", note: "Also: zhwp-fu-zhensong."}
+  - {teacher: "fu-zhensong", student: "liang-qiangya", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-zhensong", student: "li-huangsheng", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-zhensong", student: "zheng-zhongzhi", kind: "disciple", source: "bdbk-fu-zhensong", note: "After 1949, in Guangzhou."}
+  - {teacher: "fu-zhensong", student: "zeng-guowei", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-zhensong", student: "fu-wenxiu", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-wingfay", student: "bow-sim-mark", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-wingfay", student: "guo-yunping", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-wingfay", student: "fu-meilan", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-wingfay", student: "fu-meiqin", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-wingfay", student: "fu-shenglong", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-wingfay", student: "fu-wenlong", kind: "student", source: "bdbk-fu-zhensong"}
+  - {teacher: "fu-wingfay", student: "yang-manyun", kind: "student", source: "bdbk-fu-zhensong"}
