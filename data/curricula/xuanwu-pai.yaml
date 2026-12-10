@@ -1,0 +1,59 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: xuanwu-pai
+name: Wudang Xuanwu Pai
+hanzi: 武當玄武派
+alsoKnownAs: [Zhenwu Xuanwu Pai, 真武玄武派, Xuanwu sect]
+family: Internal arts
+summary: The martial arts and health work of the Xuanwu Pai, one of Wudang Mountain's own Daoist schools, restored in 1989.
+taughtIn:
+  - {lineage: wudang, line: xuanwu-pai}
+sources:
+  - {title: "武当玄武派", by: Baidu Baike, url: "https://baike.baidu.com/item/%E6%AD%A6%E5%BD%93%E7%8E%84%E6%AD%A6%E6%B4%BE"}
+sections:
+  - name: Fist arts
+    items:
+      - {name: Puzhen Quan, hanzi: 朴真拳, note: "Described as an internal fist built on whole-body inner strength."}
+      - Taiyi Wuxing Quan | 太乙五行拳
+      - Taiyi Xiaoyao palm | 太乙逍遥掌
+      - Taiyi cotton palm | 太乙绵掌
+      - Wudang mysterious-skill Qiankun palm | 武当玄功乾坤掌
+  - name: Baguazhang
+    items:
+      - Xingyi Bagua | 形意八卦
+      - Dragon-form Bagua | 龙形八卦
+      - Yin-yang Bagua | 阴阳八卦
+      - Bagua turning palm | 八卦转掌
+      - Post walking | 穿桩
+      - Weaving through flowers | 穿花
+      - Weaving the nine palaces | 穿九宫
+  - name: Xingyiquan
+    items:
+      - Five element fists | 五行拳
+      - Twelve shapes | 十二形
+      - Dragon and tiger linked fist | 龙虎大连环
+      - Five elements partner set | 五行对练
+  - name: Taijiquan
+    items:
+      - Wudang taiji, thirteen postures | 武当太极十三式
+      - Eighteen postures | 十八式
+      - Thirty-six postures | 三十六式
+      - Sixty-four postures | 六十四式
+      - Five elements six harmonies work | 五行六合功
+      - Eighty-one postures | 八十一式
+  - name: Health work
+    items:
+      - Five elements health work | 五行养生功
+      - Ba Duan Jin | 八段锦
+      - Six healing sounds | 六字诀
+      - Five animals' play | 五禽戏
+      - Daoist health exercises, thirteen | 道家养生十三式
+  - name: Weapons
+    items:
+      - Bagua saber | 八卦刀
+      - Black Tiger saber | 黑虎刀
+      - Black Dragon spear | 乌龙枪
+      - Xuanwu staff | 玄武棍
+      - Elixir sword | 丹剑
+      - Walking sword | 行剑
+      - Bagua sword | 八卦剑

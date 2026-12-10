@@ -1047,6 +1047,10 @@ sources:
     title: "\"Hung I-Hsiang\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Hong_Yixiang"
     changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: "bdbk-li-taiji"
+    title: "\"李氏太极拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9D%8E%E6%B0%8F%E5%A4%AA%E6%9E%81%E6%8B%B3"
+    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -1072,6 +1076,7 @@ lines:
   - {id: "zheng-manqing-37", name: "Zheng Manqing's 37 postures", within: "yang", startsAt: ["zheng-manqing"]}
   - {id: "wudang-taiji", name: "Wudang tai chi (Cheng Tin Hung)", within: "wu", startsAt: ["qi-minxuan"]}
   - {id: "hunyuan", name: "Chen style Hunyuan Taijiquan", within: "chen-new-frame", startsAt: ["feng-zhiqiang"]}
+  - {id: "li", name: "Li style", startsAt: ["li-ruidong"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. LEGEND. Daoist immortal of Wudang said to have created taiji; dated to the Song (Yang Chengfu preface, per zh.wiki) [S2] or the Yuan (Sun Lutang 1919) [S17] ✔. Mainstream in Republican-era prefaces [S19] ✔. Historians treat it as myth: earliest martial link is Huang Zongxi's 1669 epitaph [S1]; Tang Hao calls the attribution a later addition [S15] ✔; see also [S8] ✔."}
@@ -1410,7 +1415,7 @@ people:
   - {id: "wu-huichuan"}
   - {id: "wang-yongquan"}
   - {id: "wang-chonglu"}
-  - {id: "li-ruidong"}
+  - {id: "li-ruidong", note: "Founded Li style taijiquan 李氏太極拳, first taught inside the princes' mansions as Funei Quan 府內拳; also called the Golden Toad school and the Wuqing school. Listed as national intangible heritage in 2014 [bdbk-li-taiji]. Taught at the courts of Prince Duan and Prince Gong and, from 1894, was a palace guard [zhwp-li-ruidong]."}
   - {id: "chen-huahui"}
   - {id: "chen-huaiyuan"}
   - {id: "chen-zouzhang"}
@@ -1474,6 +1479,30 @@ people:
   - {id: "robert-smith"}
   - {id: "tam-gibbs", note: "A student in New York [wp-cheng-manching]."}
   - {id: "hong-yixiang", note: "See the Baguazhang lineage (Tang Shou Tao)."}
+  - {id: "gan-danran", note: "Li Ruidong's last teacher, of the Bagua Qimen fist [zhwp-li-ruidong][bdbk-li-ruidong]."}
+  - {id: "zaiyi", note: "Prince Duan; learned from Yang Luchan, then Wang Lanting, then took Li Ruidong as his teacher [bdbk-li-ruidong]."}
+  - {id: "xiang-runtian"}
+  - {id: "li-jinxiu", note: "Called Li Ruidong's eldest disciple [bdbk-li-ruidong]."}
+  - {id: "li-zilian", note: "Taught with his father at Prince Gong's mansion [zhwp-li-ruidong]."}
+  - {id: "zhang-tao"}
+  - {id: "chen-jixian"}
+  - {id: "cheng-an", note: "A monk [zhwp-li-ruidong]."}
+  - {id: "jiang-wanhe"}
+  - {id: "jiang-wanliang"}
+  - {id: "wen-shiquan"}
+  - {id: "luo-ziming"}
+  - {id: "wang-fengming"}
+  - {id: "liu-ziming"}
+  - {id: "gao-ruizhou"}
+  - {id: "li-qiying", born: 1891, died: 1963, note: "Eldest daughter; taught at home in Wuqing [bdbk-li-ruidong]."}
+  - {id: "li-boying", born: 1894, died: 1952, note: "Eldest son; taught at Peiping University and the Hebei guoshu institute [bdbk-li-ruidong]."}
+  - {id: "li-juying", born: 1897, died: 1967, note: "Second daughter [bdbk-li-ruidong]."}
+  - {id: "li-zhongying", born: 1899, died: 1926, note: "Second son; a main transmitter of the Heaven Plate fist [bdbk-li-ruidong]."}
+  - {id: "li-jiying", born: 1904, died: 1962, note: "Third son; taught Li style in Beijing in the early 1950s [bdbk-li-ruidong]."}
+  - {id: "wang-rongbiao", note: "A Tongbei master [zhwp-li-ruidong]."}
+  - {id: "wang-keling"}
+  - {id: "ma-yuhai"}
+  - {id: "zhou-qi"}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
@@ -1924,3 +1953,27 @@ links:
   - {teacher: "zheng-manqing", student: "ed-young", kind: "student", source: "wp-cheng-manching"}
   - {teacher: "zheng-manqing", student: "tam-gibbs", kind: "student", source: "wp-cheng-manching"}
   - {teacher: "chen-panling", student: "hong-yixiang", kind: "student", source: "wp-hong-yixiang", note: "The 99-form taijiquan, with comments on xingyi and bagua."}
+  - {teacher: "gan-danran", student: "li-ruidong", kind: "other-art", source: "zhwp-li-ruidong", note: "Bagua Qimen fist 八卦奇門拳, after 1900. Also: bdbk-li-ruidong, bdbk-li-taiji."}
+  - {teacher: "li-ruidong", student: "zaiyi", kind: "disciple", source: "bdbk-li-ruidong"}
+  - {teacher: "li-ruidong", student: "xiang-runtian", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "li-jinxiu", kind: "disciple", source: "zhwp-li-ruidong", note: "Also: bdbk-li-ruidong (his eldest disciple)."}
+  - {teacher: "li-ruidong", student: "li-zilian", kind: "student", source: "zhwp-li-ruidong", note: "Family."}
+  - {teacher: "li-ruidong", student: "zhang-tao", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "chen-jixian", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "cheng-an", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "jiang-wanhe", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "jiang-wanliang", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "wen-shiquan", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "luo-ziming", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "wang-fengming", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "liu-ziming", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "gao-ruizhou", kind: "student", source: "zhwp-li-ruidong"}
+  - {teacher: "li-ruidong", student: "li-qiying", kind: "student", source: "bdbk-li-ruidong", note: "Family. Also: zhwp-li-ruidong."}
+  - {teacher: "li-ruidong", student: "li-boying", kind: "student", source: "bdbk-li-ruidong", note: "Family. Also: zhwp-li-ruidong."}
+  - {teacher: "li-ruidong", student: "li-juying", kind: "student", source: "bdbk-li-ruidong", note: "Family. Also: zhwp-li-ruidong."}
+  - {teacher: "li-ruidong", student: "li-zhongying", kind: "student", source: "bdbk-li-ruidong", note: "Family. Also: zhwp-li-ruidong."}
+  - {teacher: "li-ruidong", student: "li-jiying", kind: "student", source: "bdbk-li-ruidong", note: "Family. Also: zhwp-li-ruidong."}
+  - {teacher: "li-boying", student: "wang-rongbiao", kind: "student", source: "zhwp-li-ruidong", note: "After Li Ruidong's death; they became fellow disciples."}
+  - {teacher: "li-qiying", student: "wang-keling", kind: "student", source: "bdbk-li-ruidong"}
+  - {teacher: "li-qiying", student: "ma-yuhai", kind: "student", source: "bdbk-li-ruidong"}
+  - {teacher: "li-qiying", student: "zhou-qi", kind: "student", source: "bdbk-li-ruidong"}

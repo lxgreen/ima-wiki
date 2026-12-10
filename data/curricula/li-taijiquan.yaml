@@ -1,0 +1,61 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: li-taijiquan
+name: Li style Taijiquan
+hanzi: 李氏太極拳
+alsoKnownAs: [Li Pai Taijiquan, 李派太極拳, Funei Quan, 府內拳, Jinchan Pai Taiji Gong, 金蟾派太極功, Wuqing Pai Taijiquan]
+family: Internal arts
+summary: Li Ruidong's taiji, built on three main fists named for heaven, earth and man, with short supporting forms, weapons, and still work.
+taughtIn:
+  - {lineage: taijiquan, line: li}
+sources:
+  - {title: "李氏太极拳", by: Baidu Baike, url: "https://baike.baidu.com/item/%E6%9D%8E%E6%B0%8F%E5%A4%AA%E6%9E%81%E6%8B%B3"}
+sections:
+  - name: The three plates
+    note: "The main fists, matched to heaven, earth and man."
+    items:
+      - {name: Heaven Plate fist, hanzi: 天盤拳, note: "Also called Seven Star As-You-Wish fist 七星如意拳."}
+      - {name: Earth Plate fist, hanzi: 地盤拳, note: "Also called Eight Methods Qimen fist 八法奇門拳."}
+      - {name: Man Plate fist, hanzi: 人盤拳, note: "Also called Taiji Five Elements Hammer 太極五行捶."}
+  - name: Short and supporting forms
+    note: "Together called the moving plate 動盤."
+    items:
+      - Small Baji | 小八極
+      - Big Baji | 大八極
+      - Squatting three stops | 蹲三停
+      - Four Gates Cannon | 四門炮
+      - Eight beginner's postures | 初學八式
+      - Six Harmonies eight postures | 六合八式
+      - Vajra eight postures | 金剛八式
+      - Eight body methods | 身形八法
+      - Old three pushes | 老三推
+      - Thirteen Postures | 十三勢
+      - Thirteen Elixirs | 十三丹
+      - Taiji small frame | 太極小架
+      - Taiji large frame | 太極大架
+      - Six Harmonies wind-grinding fist | 六合風摩拳
+      - Li style taijiquan, 44 postures | 李式太極拳四十四式
+      - Taiji thirteen elixirs outer elixir work | 太極十三丹外丹功
+      - Taiji twelve shapes | 太極十二形
+      - Taiji eight hard and twelve soft | 太極八剛十二柔
+      - Taiji Bagua nine-extremes golden lock and jade chain hands | 太極八卦九極金鎖玉連環手
+      - Taiji eight big frames | 太極八大架
+      - Taiji eight small frames | 太極八小架
+      - Taiji thirteen hard frames | 太極十三剛架
+  - name: Weapons
+    items:
+      - Azure Dragon thirteen saber | 青龍十三刀
+      - White Tiger thirteen saber | 白虎十三刀
+      - Thirteen sword | 十三劍
+      - Thirteen spear | 十三槍
+      - Six Harmonies spear | 六合槍
+      - Snowflake saber | 雪片刀
+      - Li style taiji Clear Wind sword | 李派太極清風劍
+      - Taiji thirteen staff | 太極十三把棍
+      - Eyebrow-height staff | 齊眉棍
+  - name: Still plate
+    note: "Still work 靜盤, set against the moving plate."
+    items:
+      - Standing | 樁功
+      - Seated stillness | 靜坐
+      - Lying work | 臥功

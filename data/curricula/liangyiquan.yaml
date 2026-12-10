@@ -1,0 +1,50 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: liangyiquan
+name: Liangyi Quan
+hanzi: 兩儀拳
+alsoKnownAs: [Liang Yi Kung-Fu, Liangyi Dianxue Shenquan, 两仪点穴神拳, Guoqi Quan, 过气拳, Yinyang Zhi, 阴阳指, Taiji Kuaiquan, 太极快拳, Bazi Men, 八子门]
+family: Internal arts
+summary: The Liangyi Quan of Shenqiu, Henan, known for striking and releasing points, with its forms, weapons and the health and healing work taught with it.
+taughtIn:
+  - {lineage: liangyiquan, line: shenqiu}
+sources:
+  - {title: "两仪拳", by: Baidu Baike, url: "https://baike.baidu.com/item/%E4%B8%A4%E4%BB%AA%E6%8B%B3"}
+sections:
+  - name: Forms and methods
+    items:
+      - {name: Liangyi Quan basic postures, hanzi: 两仪拳三十六式, note: "The basic training."}
+      - Former-heaven Bagua | 先天八卦
+      - Later-heaven Bagua | 后天八卦
+      - Twenty-four handling hands | 二十四操手
+      - Seventy-two breaking hands | 七十二破手
+      - Twelve great powers striking the great points | 十二大劲点打三十六大穴
+      - One power striking three points | 一劲点三穴
+  - name: Powers
+    note: "The twelve powers named as the base of point striking."
+    items:
+      - Scooping power | 捞劲
+      - Nimble power | 灵劲
+      - Inch power | 寸劲
+      - Nail-driving power | 钉钉劲
+      - Inner hook power | 里钩劲
+      - Outer back power | 外背劲
+      - Cutting back power | 切背劲
+      - Seizing power | 篡劲
+      - Draining power | 泄劲
+      - Back-to-back power | 背背劲
+      - Shaking power | 颤抖劲
+      - Rooted power | 根根劲
+  - name: Weapons
+    items:
+      - {name: Liangyi staff, hanzi: 两仪棍术, note: "Starting staff 起手棍, answering staff 应手棍 and others."}
+      - {name: Liangyi saber, hanzi: 两仪刀术, note: "Large and small saber."}
+      - Six-road mantis sickle | 六路螳镰
+      - {name: Hidden weapons, hanzi: 两仪暗器, note: "Meteor ball 流星子 and flying spike 飞刺."}
+  - name: Health and healing work
+    items:
+      - Point striking | 点穴
+      - Releasing points | 解穴
+      - Hunyuan health work | 混元养生功
+      - Point-pressing massage | 点穴推拿疗法
+      - Herbal remedies | 两仪秘方
