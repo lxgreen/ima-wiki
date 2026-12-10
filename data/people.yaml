@@ -678,6 +678,10 @@ sources:
     title: "Neil Ripski, Eighteen Lohan Palm (book)"
     foundAt: "https://github.com/lxgreen/ima-wiki/issues/98"
     changes: "The Chinese name of Chen Qiming as the book prints it, sent by lxgreen through the suggestion form (issue 98) on 2026-12-10. The book itself was not opened by the agent; the maintainer read it."
+  - id: is-lohan-lineage
+    title: "Eighteen Lohan Palm Lineage: Chen Qiming, Internally Still"
+    foundAt: "https://internally-still.com/lohan-lineage.html"
+    changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
   - {id: "abi-moriya", name: "Abi Moriya"}
@@ -865,9 +869,13 @@ people:
   - {id: "chen-peishan", name: "Chen Peishan"}
   - id: chen-qiming
     name: "Chen Qiming"
-    alsoKnownAs: ["Chen Qi Ming", "Qi Ming Chen", "陳啟明"]
+    alsoKnownAs: ["Chen Qi Ming", "Qi Ming Chen", "陳啟明", "陳其明"]
+    born: 1945
+    died: 2022
+    yearsSource: "is-lohan-lineage"
     facts:
       - {text: "Neil Ripski's book on Eighteen Lohan Palm gives his name in Chinese as 陳啟明.", sources: [ripski-lohan-palm-book]}
+      - {text: "Internally Still writes his name in Chinese as 陳其明.", sources: [is-lohan-lineage]}
   - {id: "chen-qing", name: "Chen Qing", alsoKnownAs: ["陈庆"]}
   - {id: "chen-qingping", name: "Chen Qingping", alsoKnownAs: ["陈清萍", "陈清苹", "陳清平"], born: 1795, died: 1868, yearsSource: "taijiquan/cfi-small-frame"}
   - {id: "chen-ruihua", name: "Chen Ruihua"}
