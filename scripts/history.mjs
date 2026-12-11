@@ -55,7 +55,9 @@ export function readHistory() {
     const [hash, date, subject, body] = r.split("\x1f");
     const pr = /^Merge pull request #(\d+)/.exec(subject);
     const title = pr ? `${(body ?? "").split("\n").find((x) => x.trim()) ?? subject} (#${pr[1]})` : subject;
-    return { hash, date, title: title.trim() };
+    // A commit title may name a data id in brackets, "(kfil-poo-yee)": readers see no ids, so drop it.
+    const clean = title.replace(/\s*\((?:[a-z0-9]+-)+[a-z0-9]+(?:,\s*(?:[a-z0-9]+-)+[a-z0-9]+)*\)/g, "");
+    return { hash, date, title: clean.trim() };
   });
 
   const entries = [];

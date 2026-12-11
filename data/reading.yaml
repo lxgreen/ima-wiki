@@ -3,11 +3,6 @@
 # Wikisource, found by an exact-title search) when it was added. When a text gets its own record
 # in data/books/, move its links there and drop it from this list.
 reading:
-  - title: "Internal School boxing method"
-    hanzi: "內家拳法"
-    author: {name: "Huang Baijia", hanzi: "黃百家"}
-    links:
-      - {title: "Boxing Methods of the Internal School (Brennan Translation)", url: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/", kind: translation}
   - title: "Taiji boxing classic"
     hanzi: "太極拳經"
     author: {name: "attributed to Wang Zongyue", hanzi: "王宗岳"}

@@ -1,0 +1,36 @@
+# Classic text record. Data CC0 1.0. Facts only; translations are linked, never copied.
+id: huang-baijia-neijia-quanfa
+title: "Biography of Wang Zhengnan (Boxing Methods of the Internal School)"
+hanzi: "王征南先生傳"
+author: {id: huang-baijia, hanzi: "黃百家"}
+year: "1676"
+yearSource: brennan-wzn
+summary: "Huang Baijia's record of the boxing and archery he learned from Wang Zhengnan, written seven years after Wang's death so the art would not be lost. Known in a shorter form as 內家拳法. It names the fighting techniques, hand and step methods and faults, explains the two sets posture by posture, and sets out Wang's archery."
+read:
+  - {title: "Boxing Methods of the Internal School (Brennan Translation, 2014, with the Chinese text)", url: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/", kind: translation}
+claims:
+  - {teacher: {id: dan-sinan}, student: {id: wang-zhengnan}, kind: student, note: "Wang was the only one of Shan's students to get the whole art", source: brennan-wzn}
+  - {teacher: {id: wang-zhengnan}, student: {id: huang-baijia}, kind: student, note: "taught at the Iron Buddha Temple; Wang said he had no other heir", source: brennan-wzn}
+claimNotes:
+  - {text: "Zhang Sanfeng is said to have been a master of Shaolin boxing who turned it around to make the internal school.", source: brennan-wzn}
+  - {text: "Wang would not teach five kinds of people: the devious, the quarrelsome, drinkers, gossips and the clumsy.", source: brennan-wzn}
+  - {text: "For Wang's family and fuller life the text points to his father Huang Zongxi's epitaph.", source: brennan-wzn}
+compareWith: neijia-quan
+contents:
+  - name: "What the text covers"
+    source: brennan-wzn
+    items:
+      - "Named fighting techniques | 應敵打法"
+      - "Points struck | 穴法"
+      - "Faults to avoid | 禁犯病法"
+      - "Hand methods | 鍊手"
+      - "Step methods | 鍊步"
+      - "Six Lines, verse and explanation | 六路"
+      - "Ten Sections of Brocade, verse and explanation | 十段錦"
+      - "Archery: equipment, the target, posture | 射法"
+      - "Wang's twisting chop and close-range archery practice | 盤斫"
+      - {name: "Wang's later teaching: from many techniques to five words", note: "the names are in the Neijia Quan curriculum"}
+sources:
+  - id: brennan-wzn
+    title: "Huang Baijia, 王征南先生傳 (1676), translated by Paul Brennan (2014), with the Chinese text"
+    foundAt: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/"
