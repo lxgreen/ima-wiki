@@ -27,7 +27,7 @@ export const FIELDS = {
       options: ["taught {name}", "learned from {name}", "practised with {name}, as equals", "not sure"] },
     { id: "teacher", type: "text", label: "Who taught them?", hint: "Their teacher in this lineage, if you know.", on: "lineages" },
     { id: "students", type: "text", label: "Whom did they teach?", hint: "Their students in this lineage, if you know.", on: "lineages" },
-    { id: "art", type: "text", label: "In which art?", hint: "Xingyiquan, Baguazhang, Taijiquan…", on: "people" },
+    { id: "art", type: "text", label: "In which art?", hint: "Xingyiquan, Baguazhang, Taijiquan…", on: "people lineages" },
     { id: "source", type: "text", label: "How do you know?", hint: "A book (title, page), a web address, or “I was taught this by my teacher, …”.", need: true },
     { id: "more", type: "area", label: "Anything else?", short: true },
   ],
