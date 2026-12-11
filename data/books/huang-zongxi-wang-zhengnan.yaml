@@ -8,17 +8,41 @@ yearSource: weinert-2019
 summary: "A grave inscription for the boxer Wang Zhengnan that names an 'internal school' (內家) and traces it back to Zhang Sanfeng."
 read:
   - {title: "Original text (Chinese Wikisource)", url: "https://zh.wikisource.org/zh-hant/%E7%8E%8B%E5%BE%81%E5%8D%97%E5%A2%93%E8%AA%8C%E9%8A%98", kind: original}
+  - {title: "Memorial Inscription for Wang Zhengnan (Brennan Translation, 2014, with the Chinese text, after Huang Baijia's biography)", url: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/", kind: translation}
   - {title: "Weinert 2019, German translation and study (JOMAR 2/4)", url: "https://jomar.dshs-koeln.de/wp-content/uploads/2022/01/Eine-Gedenkinschrift-aus-dem-17.-Jahrhundert-und-ihre-Rolle-als-Quelle-fuer-die-chinesischen-Kampfkuenste.pdf", kind: study}
 claims:
   - {teacher: {id: zhang-sanfeng}, student: {gap: "links the text does not name"}, kind: legendary, source: weinert-2019}
   - {teacher: {name: "Shan Sinan"}, student: {name: "Wang Zhengnan"}, kind: student, source: weinert-2019}
+  - {teacher: {id: wang-zong}, student: {id: chen-zhoutong}, kind: student, note: "Chen of Wenzhou then taught it at home", source: brennan-epitaph}
+  - {teacher: {id: zhang-songxi}, student: {id: ye-jimei}, kind: student, note: "the best of Zhang's three or four students; the text writes 葉繼美近泉", source: brennan-epitaph}
+  - {teacher: {id: ye-jimei}, student: {id: wu-kunshan}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: ye-jimei}, student: {id: zhou-yunquan}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: ye-jimei}, student: {id: dan-sinan}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: ye-jimei}, student: {id: chen-zhenshi}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: ye-jimei}, student: {id: sun-jicha}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: wu-kunshan}, student: {id: li-tianmu}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: wu-kunshan}, student: {id: xu-daiyue}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: li-tianmu}, student: {id: yu-bozhong}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: li-tianmu}, student: {id: wu-qilang}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: li-tianmu}, student: {id: chen-maohong}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: zhou-yunquan}, student: {id: lu-shaoqi}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: chen-zhenshi}, student: {id: dong-fuyu}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: chen-zhenshi}, student: {id: xia-zhixi}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: sun-jicha}, student: {id: chai-xuanming}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: sun-jicha}, student: {id: yao-shimen}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: sun-jicha}, student: {id: seng-er}, kind: student, source: brennan-epitaph}
+  - {teacher: {id: sun-jicha}, student: {id: seng-wei}, kind: student, source: brennan-epitaph}
 claimNotes:
+  - {text: "Wang Zhengnan was born in 1617 and died in 1669, aged fifty-three by Chinese count, a month after his elder son.", source: brennan-epitaph}
   - {text: "Wang Zhengnan died without a successor, the epitaph says.", source: weinert-2019}
   - {text: "Guan Baiyi (1912) read the epitaph's Wang Zong as Wang Zongyue; Weinert treats this as contested.", source: weinert-2019}
 sources:
   - id: weinert-2019
     title: "Weinert 2019, Eine Gedenkinschrift aus dem 17. Jahrhundert und ihre Rolle als Quelle für die chinesischen Kampfkünste, JOMAR 2(4)"
     foundAt: "https://jomar.dshs-koeln.de/wp-content/uploads/2022/01/Eine-Gedenkinschrift-aus-dem-17.-Jahrhundert-und-ihre-Rolle-als-Quelle-fuer-die-chinesischen-Kampfkuenste.pdf"
+  - id: brennan-epitaph
+    title: "Huang Zongxi, 王征南墓誌銘 (1669), translated by Paul Brennan (2014), with the Chinese text"
+    foundAt: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/"
   - id: wikisource-wzn
     title: "王征南墓誌銘, Chinese Wikisource"
     foundAt: "https://zh.wikisource.org/zh-hant/%E7%8E%8B%E5%BE%81%E5%8D%97%E5%A2%93%E8%AA%8C%E9%8A%98"

@@ -4,7 +4,9 @@
 # Names as the sources spell them; Chinese and other spellings are other names.
 # People who may be alive carry no years.
 #
-# The chain Huang Zongxi gives in his 1669 epitaph for Wang Zhengnan, as Chinese Wikipedia retells it.
+# The chain Huang Zongxi gives in his 1669 epitaph for Wang Zhengnan, read in the Chinese text
+# (with Paul Brennan's translation) and as Chinese Wikipedia retells it, and Huang Baijia's 1676
+# account of learning from Wang.
 
 schema: 1
 id: neijia-quan
@@ -19,6 +21,14 @@ sources:
     title: "\"Wudangquan\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Wudangquan"
     changes: "Read on 2026-12-10 (encyclopedia, summary-only)."
+  - id: brennan-epitaph
+    title: "Huang Zongxi, 王征南墓誌銘 (Epitaph for Wang Zhengnan, 1669), Chinese text with a translation by Paul Brennan (2014)"
+    foundAt: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/"
+    changes: "Read in full on 2026-12-11, Chinese and English. Facts only."
+  - id: brennan-wzn
+    title: "Huang Baijia, 王征南先生傳 (Biography of Wang Zhengnan, also 內家拳法, 1676), Chinese text with a translation by Paul Brennan (2014)"
+    foundAt: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/"
+    changes: "Read in full on 2026-12-11, Chinese and English. Facts only."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -30,23 +40,33 @@ linkKinds:
   other-art: "Not used in this lineage."
 
 lines:
-  - {id: "ningbo", name: "Neijia Quan of Wenzhou and Ningbo", kind: art, startsAt: ["wang-zong", "zhang-songxi", "wang-zhengnan"]}
+  - {id: "ningbo", name: "Neijia Quan of Wenzhou and Ningbo", kind: art, startsAt: ["wang-zong", "zhang-songxi"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. The epitaph says the art was created by Zhang Sanfeng of the Song; the article notes this is not the Zhang Sanfeng of the late Yuan and early Ming, and that the epitaph says nothing of taijiquan [zhwp-neijiaquan]."}
-  - {id: "wang-zong", note: "Of Shaanxi; the best known holder of the art in the mid-Ming, after it spread through Qin and Jin [zhwp-neijiaquan]."}
-  - {id: "chen-zhoutong", note: "Of Wenzhou, where the art then spread [zhwp-neijiaquan]."}
+  - {id: "wang-zong", note: "Of Shaanxi; the best known holder of the art in the mid-Ming, after it spread through Qin and Jin [zhwp-neijiaquan]. The epitaph puts him a hundred years after Zhang Sanfeng [brennan-epitaph]."}
+  - {id: "chen-zhoutong", note: "Of Wenzhou, where the art then spread [zhwp-neijiaquan]. The epitaph does not say how it passed from him to Zhang Songxi [brennan-epitaph]."}
   - {id: "zhang-songxi", note: "The best known holder in the Jiajing years (1522–1566) [zhwp-neijiaquan]."}
-  - {id: "ye-jimei", note: "Of Ningbo; first among Zhang Songxi's three or four students, through whom the art spread in Ningbo [zhwp-neijiaquan]."}
+  - {id: "ye-jimei", note: "Of Siming (Ningbo); first among Zhang Songxi's three or four students, through whom the art spread there [zhwp-neijiaquan]. The epitaph names him 葉繼美近泉: Ye Jimei, called Jinquan, one man [brennan-epitaph]."}
   - {id: "wu-kunshan"}
+  - {id: "li-tianmu"}
+  - {id: "yu-bozhong"}
+  - {id: "wu-qilang"}
+  - {id: "chen-maohong"}
+  - {id: "xu-daiyue"}
   - {id: "zhou-yunquan"}
+  - {id: "lu-shaoqi"}
   - {id: "chen-zhenshi"}
+  - {id: "dong-fuyu"}
+  - {id: "xia-zhixi"}
   - {id: "sun-jicha"}
+  - {id: "chai-xuanming"}
+  - {id: "yao-shimen"}
+  - {id: "seng-er", note: "A monk, named only as 僧耳 [brennan-epitaph]."}
+  - {id: "seng-wei", note: "A monk, named only as 僧尾 [brennan-epitaph]."}
   - {id: "dan-sinan", note: "Went on campaign against Kampaku (Hideyoshi), then taught at home, keeping the finer points to himself [zhwp-neijiaquan]."}
-  - {id: "ye-jinquan", note: "Of Siming [zhwp-neijiaquan]."}
-  - {id: "laixian", note: "Named only as Laixian 來咸 in the retelling [zhwp-neijiaquan]."}
-  - {id: "wang-zhengnan", note: "The art came down from Zhang Songxi through Ye Jinquan and others to him, the last in the chain; the article knows no record after him [zhwp-neijiaquan]."}
-  - {id: "huang-baijia", note: "Son of Huang Zongxi; wrote down Wang Zhengnan's boxing in 1676 [wp-wudangquan]."}
+  - {id: "wang-zhengnan", note: "Personal name Laixian 來咸, Zhengnan his courtesy name; of Ningbo, moved from Fenghua to Yin county; an officer of the Ming who left the army after its fall. He died a month after his elder son [brennan-epitaph]. The art came down from Zhang Songxi through Ye Jinquan and others to him, the last in the chain; the article knows no record after him [zhwp-neijiaquan]. Huang Baijia says he alone was taught the whole art, and Wang told him he had no other heir [brennan-wzn]."}
+  - {id: "huang-baijia", note: "Son of Huang Zongxi; learned from Wang Zhengnan at the Iron Buddha Temple near Wang's home, with spear, saber, sword and axe besides the boxing, then left it for the civil service examinations. He wrote the art down in 1676, seven years after Wang's death [brennan-wzn]."}
 
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zong", kind: "legendary", source: "zhwp-neijiaquan", note: "Zhang Sanfeng of the Song; the art passed through Qin and Jin before Wang Zong."}
@@ -57,6 +77,17 @@ links:
   - {teacher: "ye-jimei", student: "chen-zhenshi", kind: "student", source: "zhwp-neijiaquan"}
   - {teacher: "ye-jimei", student: "sun-jicha", kind: "student", source: "zhwp-neijiaquan"}
   - {teacher: "ye-jimei", student: "dan-sinan", kind: "student", source: "zhwp-neijiaquan"}
-  - {teacher: "zhang-songxi", student: "ye-jinquan", kind: "student", source: "zhwp-neijiaquan"}
-  - {teacher: "dan-sinan", student: "laixian", kind: "student", source: "zhwp-neijiaquan", note: "Watched through a hole in the floor, then, after a gift, was taught what Dan had held back."}
-  - {teacher: "wang-zhengnan", student: "huang-baijia", kind: "student", source: "wp-wudangquan"}
+  - {teacher: "wu-kunshan", student: "li-tianmu", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "wu-kunshan", student: "xu-daiyue", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "li-tianmu", student: "yu-bozhong", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "li-tianmu", student: "wu-qilang", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "li-tianmu", student: "chen-maohong", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "zhou-yunquan", student: "lu-shaoqi", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "chen-zhenshi", student: "dong-fuyu", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "chen-zhenshi", student: "xia-zhixi", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "sun-jicha", student: "chai-xuanming", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "sun-jicha", student: "yao-shimen", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "sun-jicha", student: "seng-er", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "sun-jicha", student: "seng-wei", kind: "student", source: "brennan-epitaph"}
+  - {teacher: "dan-sinan", student: "wang-zhengnan", kind: "student", source: "brennan-epitaph", note: "Watched through a hole in the floor, then, after a gift of silver cups, was taught what Shan had held back. Also: zhwp-neijiaquan, brennan-wzn."}
+  - {teacher: "wang-zhengnan", student: "huang-baijia", kind: "student", source: "brennan-wzn", note: "His only student, by his own account. Also: wp-wudangquan."}

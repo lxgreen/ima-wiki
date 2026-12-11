@@ -5,7 +5,7 @@ name: Neijia Quan
 hanzi: 內家拳
 alsoKnownAs: [Boxing of the Internal School, Wang Zhengnan's boxing, 內家拳法]
 family: Internal arts
-summary: The boxing of Wang Zhengnan as his student Huang Baijia wrote it down in 1676. Two sets, the Six Lines and the Ten Sections of Brocade, and the named fighting techniques. A historical record; the text also lists hand and step methods by single words.
+summary: The boxing of Wang Zhengnan as his student Huang Baijia wrote it down in 1676. Two sets, the Six Lines and the Ten Sections of Brocade, the named fighting techniques, hand and step methods named by single words, the faults to avoid, the points struck, and Wang's archery. A historical record.
 taughtIn:
   - {lineage: neijia-quan, line: ningbo}
 sources:
@@ -70,11 +70,125 @@ sections:
       - Swallow Tilts Up a Cheek | 燕擡腮
       - Tiger Hides Its Head | 虎抱頭
       - Wrapping All the Way Around the Waist | 四把腰
+      - Punch in Twisting-Vine Step | 絞花槌
   - name: The chops
-    note: "The text says chopping matters most in this boxing, names four kinds and adds Wang Zhengnan's own. Hanzi as printed; the English of each was not read."
+    note: "The text says chopping matters most in this boxing, names four kinds and adds Wang Zhengnan's own, the twisting chop (Pan Zhuo), made to beat a chop with a chop. In the translation: rolling, willow leaf, crossed-body, Lei Gong (the thunder god) and twisting chop."
     items:
       - Gun Zhuo | 滚斫
       - Liuye Zhuo | 柳葉斫
       - Shizi Zhuo | 十字斫
       - Leigong Zhuo | 雷公斫
       - Pan Zhuo | 盤斫
+  - name: Hand methods
+    note: "Practised one by one, then used inside the two sets. Each is one character in the text; English as the translator gives it."
+    items:
+      - Chop | 斫
+      - Erase | 削
+      - Shake | 枓
+      - Knock | 磕
+      - Bump | 靠
+      - Wrap | 擄
+      - Urge | 逼
+      - Wipe | 抹
+      - Hack | 芟
+      - Beat | 敲
+      - Wave | 搖
+      - Swing | 擺
+      - Deflect | 撒
+      - Slash | 鐮
+      - Clap | 囂
+      - Cover | 兠
+      - Meet | 搭
+      - Cut | 剪
+      - Spread | 分
+      - Carry | 挑
+      - Entwine | 綰
+      - Thrust | 衝
+      - Hook | 鈎
+      - Pull | 勒
+      - Dazzle | 耀
+      - Replace | 兊
+      - Switch | 換
+      - Contract | 括
+      - Lift | 起
+      - Overturn | 倒
+      - Crush | 壓
+      - Shoot | 發
+      - Insert | 揷
+      - Peel | 削
+      - Dangle | 釣
+  - name: Step methods
+    note: "Practised one by one, then used inside the two sets. English as the translator gives it."
+    items:
+      - Cushion Step | 㼭步
+      - Rear Cushion Step | 後㼭步
+      - Grinding Step | 碾步
+      - Racing Step | 冲步
+      - Scattering Stance | 撒步
+      - Crouching Stance | 曲步
+      - Stomping Step | 蹋步
+      - Withdrawing Step | 歛步
+      - Horse-Riding Stance | 坐馬步
+      - High Horse-Riding Stance | 釣馬步
+      - Alignment Stance | 連枝步
+      - Immortal's Stance | 仙人步
+      - Sideways-Body Step | 分身步
+      - Turning-Body Step | 翻身步
+      - Chasing Step | 追步
+      - Urgent Step | 逼步
+      - Diagonal Step | 斜步
+      - Twisting-Vine Step | 絞花步
+  - name: From many to few
+    note: "Wang Zhengnan's later teaching, as Huang Baijia records it: the art goes from the many named throws to the hand methods, to the methods held in the Six Lines, to twelve, and at last to five words to keep in mind. The Chinese names only the twelve and the five; the translator adds the Six Lines methods in brackets."
+    items:
+      - name: Methods held in the Six Lines
+        note: "The translator's bracketed list; the Chinese text does not spell them out."
+        items: [Testing, Sending, Aiding, Seizing, Pulling, Pushing, Crowding, Absorbing, Sticking, Hoisting, Curving, Inserting, Throwing, Propping, Rubbing, Scattering, Vanishing, Ejecting]
+      - name: The twelve
+        note: "With Overturn, Switch and Entwine, which are hand methods too and are listed there."
+        items: [Twist | 搓, Shift | 挪, Roll | 滚, Shed | 脫, Lead | 牽, Kneel | 跪, Sit | 坐, Drum | 撾, Grab | 拿]
+      - name: The five words
+        items: [Focused | 敬, Sticky | 緊, Expedient | 徑, Potent | 勁, Precise | 切]
+  - name: Faults to avoid
+    note: "Bad habits the text forbids."
+    items:
+      - Laziness | 嬾散
+      - Sluggishness | 遲緩
+      - Slouching | 歪斜
+      - Raised shoulders | 寒肩
+      - Old man's step | 老步
+      - Chest stuck out | 腆胸
+      - Standing upright | 直立
+      - Soft legs | 軟腿
+      - Loose elbows | 脫肘
+      - Bent-wrist punch | 戳拳
+      - Hips stuck out | 紐臀
+      - Bent waist | 曲腰
+      - Engaging at random | 開門捉影
+      - Both hands out together | 雙手齊出
+  - name: Points struck
+    note: "Kinds of point and named points the text lists as targets."
+    items:
+      - Death points | 死穴
+      - Muteness points | 啞穴
+      - Fainting points | 暈穴
+      - Coughing points | 咳穴
+      - Bladder | 膀胱
+      - Croaking Toad | 蝦蟆
+      - Jumping Ape | 猿跳
+      - Qu Chi | 曲池
+      - Suo Hou | 鎖㗋
+      - Jie Yi | 解頤
+      - He Gu | 合谷
+      - Nei Guan | 內關
+      - San Li | 三里
+  - name: Weapons
+    note: "Wang taught them alongside the boxing, saying that once the boxing sets are learned the weapons come easily, since some boxing techniques are spear, sword or axe techniques."
+    items: [Spear | 槍, Saber | 刀, Sword | 劔, Axe | 鉞]
+  - name: Archery
+    note: "Wang's other art. Huang Baijia was taught its principles without a bow; the drawing posture was to come later."
+    items:
+      - Proper equipment | 利器
+      - Addressing the target | 審鵠
+      - Proper posture | 正體
+      - Close-range practice on a rolled mat
