@@ -260,7 +260,7 @@ links:
   - {teacher: "lee-siem-see", student: "cheung-yiu-chung", kind: "student", source: "s28"}
   - {teacher: "lee-siem-see", student: "lum-sang", kind: "student", source: "s28"}
   - {teacher: "lum-sang", student: "yu-guanpu", kind: "student", source: "bj", note: "Also: kfil-poo-yee (from 1955 in New York; named his fourth-generation heir in 1984)."}
-  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Jook Lum Southern Mantis as Henry Poo Yee passed it on). Also: kfil-poo-yee (formal disciple, 2014)."}
+  - {teacher: "yu-guanpu", student: "sapir-tal", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014. Also: bj, cdk-wing-chun (Jook Lum Southern Mantis as Henry Poo Yee passed it on)."}
   - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Sapir Tal is called Henry Poo Yee's disciple)."}
   - {teacher: "ma-hanqing", student: "ma-lei", kind: "student", source: "rsf-ma-lei", note: "Family. Father and son; that the son learned from his father is implied by the memorial, not stated."}
   - {teacher: "li-bingxiao", student: "zhao-zhu", kind: "disciple", source: "cdk-taiji-mantis", note: "Called his best disciple."}
