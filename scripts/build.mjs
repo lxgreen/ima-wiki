@@ -281,12 +281,14 @@ const markChinese = (html) =>
 const shorten = (s, n = 160) => (s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, "")}…`);
 // "Suggest a change": the form knows the page it came from by its address, so a link from a
 // section opens it already pointed at that part (like a wiki's per-section edit link).
-const suggestUrl = (path, name, { kind, part } = {}) => {
-  const q = new URLSearchParams(Object.entries({ page: path, name: path ? name : "", part }).filter(([, v]) => v));
+// Whatever else the page knows comes along too and fills the form's fields: the art (art), and
+// whether a new name is a teacher or a student of this person (rel).
+const suggestUrl = (path, name, { kind, part, art, rel } = {}) => {
+  const q = new URLSearchParams(Object.entries({ page: path, name: path ? name : "", part, art, rel }).filter(([, v]) => v));
   return `/suggest/${kind ? `${kind}/` : ""}${q.size ? `?${q}` : ""}`.replace(/&/g, "&amp;");
 };
-const sectionLink = (path, name, kind, part) =>
-  ` <a class="sec-suggest" href="${suggestUrl(path, name, { kind, part })}" aria-label="Suggest a change: ${esc(part)}">✎ Suggest</a>`;
+const sectionLink = (path, name, kind, part, more = {}) =>
+  ` <a class="sec-suggest" href="${suggestUrl(path, name, { kind, part, ...more })}" aria-label="Suggest a change: ${esc(part)}">✎ Suggest</a>`;
 const jsonLd = (o) => `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", ...o }).replace(/</g, "\\u003c")}</script>`;
 
 // ---- Citing ------------------------------------------------------------------------------
@@ -339,14 +341,14 @@ const crumbs = (path, title) => {
  * Writes one page. path is the URL path without slashes ("" for the start page); fullTitle
  * replaces the "<title> · Neijia Wiki" pattern; ld is schema.org data; noindex keeps it out of search.
  */
-function page(path, { title, fullTitle, body, editFile, description, ld, ogType = "website", noindex, file = "index.html", cite, tools = "" }) {
+function page(path, { title, fullTitle, body, editFile, description, ld, ogType = "website", noindex, file = "index.html", cite, tools = "", known = {} }) {
   const edit = editFile ? ` · <a href="${REPO}/blob/main/${editFile}">Data</a>` : "";
   const url = `${SITE}/${path ? `${path}/` : ""}`;
   const suggest = suggestUrl(path.startsWith("suggest") ? "" : path, title);
   // Record pages (a person, lineage, curriculum or text) get the tools row under the title and the
   // citation box at the end: stable address, data version, retrieval date.
   if (cite) {
-    const row = `<p class="page-tools"><a class="suggest" href="${suggestUrl(path, title)}" aria-label="Edit: suggest a change to this page">${ICON.edit}Edit</a><a href="#cite" data-open="cite" aria-label="Cite this page">${ICON.cite}Cite</a>${tools}</p>`;
+    const row = `<p class="page-tools"><a class="suggest" href="${suggestUrl(path, title, known)}" aria-label="Edit: suggest a change to this page">${ICON.edit}Edit</a><a href="#cite" data-open="cite" aria-label="Cite this page">${ICON.cite}Cite</a>${tools}</p>`;
     body = body.replace(/(<h1 class="title"[\s\S]*?<\/h1>(?:\s*<p class="(?:aka|stats)">[\s\S]*?<\/p>)?)/, `$1\n${row}`) + citeBox(path, title, editFile);
   }
   const here = `/${path.split("/")[0]}/`;
@@ -526,7 +528,7 @@ ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => 
 <h2>Sources</h2>
 <ol class="sources">${/* A source's changes field is the research log (how and when it was read): kept in the data,
     never shown, except the changes made to a licensed work (CC BY-SA asks that they be stated). */ ""}${(l.sources ?? []).map((s, i) => `<li id="src-${esc(s.id)}">${sourceCite(s)}${i === 0 && licenceOf(l) !== "CC0-1.0" && s.changes ? `<br><span class="sub">${ref(s.changes)}</span>` : ""}</li>`).join("")}</ol>`;
-  page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
+  page(`lineages/${l.id}`, { cite: true, tools: `<a href="/lineages/${l.id}/chart.svg" download="${l.id}-lineage.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, known: { art: lineageArt(l) }, title: l.title, fullTitle: `${l.title} lineage: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in ${l.title}: ${(l.people ?? []).length} names and ${(l.links ?? []).length} teacher and student links, each with the source that states it.`,
     ld: { "@type": "WebPage", name: l.title, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
@@ -535,6 +537,29 @@ const kindOf = (x) => x.kind ?? (x.within ? "branch" : "line");
 const an = (w) => (/^[aeiou]/.test(w) ? `an ${w}` : `a ${w}`);
 // A line's branches: the lines whose `within` names it.
 const branchesOf = (l, x) => (l.lines ?? []).filter((y) => y.within === x.id);
+// The art a page is about, to fill the suggestion form's "In which art?". A lineage that joins
+// several arts (lines of kind art) names no single art; one that joins none is its own art.
+const artLines = (l) => (l.lines ?? []).filter((x) => kindOf(x) === "art");
+const lineArt = (l, x) => {
+  for (let up = x, seen = 0; up && seen < 20; up = (l.lines ?? []).find((y) => y.id === up.within), seen++) if (kindOf(up) === "art") return up.name;
+  return artLines(l).length ? "" : l.title;
+};
+const lineageArt = (l) => (artLines(l).length ? "" : l.title);
+// A person's art in a lineage: the art whose founder is nearest above them (or they themselves),
+// going up the teacher links. Li Luoneng learned Dai Xin Yi Quan, yet his students are Xing Yi Quan.
+const personArt = (l, id) => {
+  const arts = artLines(l);
+  if (!arts.length) return l.title;
+  const up = new Map();
+  for (const k of l.links ?? []) if (TREE_KINDS.has(k.kind)) up.set(k.student, [...(up.get(k.student) ?? []), k.teacher]);
+  const seen = new Set([id]);
+  for (let row = [id]; row.length; ) {
+    const hit = arts.filter((x) => row.some((y) => (x.startsAt ?? []).includes(y)));
+    if (hit.length) return hit.map((x) => x.name).join(", ");
+    row = row.flatMap((y) => up.get(y) ?? []).filter((y) => !seen.has(y) && seen.add(y));
+  }
+  return "";
+};
 
 // A line's own page: the same chart, drawn only from the line's founders down. A branch is a line
 // inside a line (`within`): its page says which line it belongs to; a line's page lists its branches.
@@ -563,7 +588,7 @@ ${branches.length ? `<h2>${branches.every((y) => kindOf(y) === "line") ? "Lines"
 ${curr.length ? `<h2>Curricula taught in this ${kindOf(x)}</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
 <h2>Sources</h2>
 <ol class="sources">${(l.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
-  page(`lineages/${l.id}/${x.id}`, { cite: true, tools: `<a href="${lineUrl(l, x)}chart.svg" download="${l.id}-${x.id}-line.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, title: `${x.name}`, fullTitle: `${x.name}, ${an(kindOf(x))} in ${l.title}: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in the ${x.name} ${kindOf(x)} of ${l.title}, from ${(x.startsAt ?? []).map((id) => people.get(id)?.name ?? id).join(" and ")}: ${t.count} names, each link with the source that states it.`,
+  page(`lineages/${l.id}/${x.id}`, { cite: true, tools: `<a href="${lineUrl(l, x)}chart.svg" download="${l.id}-${x.id}-line.svg" aria-label="Chart: download it as an image">${ICON.download}Chart</a>`, known: { art: lineArt(l, x) }, title: `${x.name}`, fullTitle: `${x.name}, ${an(kindOf(x))} in ${l.title}: who taught whom · ${SITE_NAME}`, body, editFile: file, description: `Who taught whom in the ${x.name} ${kindOf(x)} of ${l.title}, from ${(x.startsAt ?? []).map((id) => people.get(id)?.name ?? id).join(" and ")}: ${t.count} names, each link with the source that states it.`,
     ld: { "@type": "WebPage", name: `${x.name} (${l.title})`, license: lic.url, isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE}/` } } });
 }
 
@@ -598,8 +623,8 @@ function personPage(p) {
       return `<section class="in-lineage">
 <h2><a href="/lineages/${l.id}/">${esc(l.title)}</a></h2>
 ${y || m.generation != null || m.note ? `<p>${y ? `Years in this lineage's sources: ${y}. ` : ""}${m.generation != null ? `Generation row ${esc(m.generation)}. ` : ""}${m.note ? R.note(m.note) : ""}</p>` : ""}
-${teachers.length ? `<h3>Teachers${sectionLink(`people/${p.id}`, p.name, "add", `Teachers in ${l.title}`)}</h3><ul>${teachers.map((k) => row(k.teacher, k)).join("")}</ul>` : ""}
-${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", `Students in ${l.title}`)}</h3><ul>${students.map((k) => row(k.student, k)).join("")}</ul>` : ""}
+${teachers.length ? `<h3>Teachers${sectionLink(`people/${p.id}`, p.name, "add", `Teachers in ${l.title}`, { art: personArt(l, p.id), rel: "teacher" })}</h3><ul>${teachers.map((k) => row(k.teacher, k)).join("")}</ul>` : ""}
+${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", `Students in ${l.title}`, { art: personArt(l, p.id), rel: "student" })}</h3><ul>${students.map((k) => row(k.student, k)).join("")}</ul>` : ""}
 </section>`;
     })
     .join("");
@@ -686,7 +711,8 @@ ${order.length && !lifeHtml.includes("bio-sources") ? `<h2>Sources</h2>${sourceL
   const fullTitle = teacherIds.length || studentIds.length
     ? `${p.name}${hanzi}: ${[teacherIds.length && "teachers", studentIds.length && "students"].filter(Boolean).join(" and ")} · ${SITE_NAME}`
     : `${p.name}${hanzi} · ${SITE_NAME}`;
-  page(`people/${p.id}`, { cite: true, title: p.name, fullTitle, body, editFile: d.peopleFile, description, ld, ogType: "profile" });
+  const arts = [...new Set((memberships.get(p.id) ?? []).flatMap(({ lineage: l }) => personArt(l, p.id).split(", ")).filter(Boolean))];
+  page(`people/${p.id}`, { cite: true, known: { art: arts.join(", ") }, title: p.name, fullTitle, body, editFile: d.peopleFile, description, ld, ogType: "profile" });
 }
 
 // ---- Curriculum pages ----------------------------------------------------------------------
@@ -711,7 +737,7 @@ ${c.alsoKnownAs?.length ? `<p class="aka">${c.alsoKnownAs.map(esc).join(" · ")}
 <p class="lead">${esc(c.summary)}</p>
 <p class="sub">An outline: names of practices and their grouping as the sources below give them. No counts or amounts. Branches differ.</p>
 ${where ? `<p>Taught in: ${where}.</p>` : ""}
-${(c.sections ?? []).map((s) => `<h2>${esc(s.name)}</h2>${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}<ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}
+${(c.sections ?? []).map((s) => `<h2>${esc(s.name)}${sectionLink(`curricula/${c.id}`, c.name, "", s.name)}</h2>${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}<ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}
 <h2>Sources</h2>
 <ol class="sources">${(c.sources ?? []).map((s) => `<li>${sourceCite(s)}</li>`).join("")}</ol>`;
   page(`curricula/${c.id}`, { cite: true, title: c.name, body, editFile: file, description: `${c.name}${c.hanzi ? ` ${c.hanzi}` : ""}: ${c.summary ?? "outline of the curriculum."} Names and grouping from named sources.` });

@@ -232,7 +232,7 @@ const glide = () => (calm() ? "auto" : "smooth");
   const box = document.querySelector(".suggest");
   if (!box) return;
   const q = new URLSearchParams(location.search);
-  const ctx = { page: (q.get("page") ?? "").replace(/[^a-z0-9/-]/g, ""), name: q.get("name") ?? "", part: q.get("part") ?? "", n: /^\d{1,7}$/.test(q.get("n") ?? "") ? q.get("n") : "" };
+  const ctx = { page: (q.get("page") ?? "").replace(/[^a-z0-9/-]/g, ""), name: q.get("name") ?? "", part: q.get("part") ?? "", n: /^\d{1,7}$/.test(q.get("n") ?? "") ? q.get("n") : "", art: (q.get("art") ?? "").slice(0, 300), rel: q.get("rel") ?? "" };
   const sec = /^(people|lineages|curricula|books)\//.exec(ctx.page)?.[1] ?? "";
   const fill = (key, text) => box.querySelectorAll(`[data-fill="${key}"]`).forEach((el) => { el.textContent = text; });
   if (ctx.name) fill("name", ctx.name);
@@ -253,11 +253,17 @@ const glide = () => (calm() ? "auto" : "smooth");
     if (on.includes("any") || on.includes(sec || (field ? "people" : "")) || (!sec && !field)) return;
     el.remove();
   });
-  box.querySelectorAll("a[data-keep-query]").forEach((a) => { a.search = new URLSearchParams(Object.entries({ page: ctx.page, name: ctx.name, part: ctx.part }).filter(([, v]) => v)).toString(); });
+  const keep = new URLSearchParams(Object.entries({ page: ctx.page, name: ctx.name, part: ctx.part, art: ctx.art, rel: ctx.rel }).filter(([, v]) => v)).toString();
+  box.querySelectorAll("a[data-keep-query]").forEach((a) => { a.search = keep; });
 
   const form = box.querySelector("form");
   if (!form) return;
   for (const k of ["page", "name", "part"]) form.elements[k].value = ctx[k];
+  // Fields the page already knows come filled in; the sender can still change them.
+  if (ctx.art && form.elements.art) form.elements.art.value = ctx.art;
+  const rel = { teacher: "taught {name}", student: "learned from {name}" }[ctx.rel];
+  if (rel && sec === "people") form.querySelector(`input[name="relation"][value="${rel}"]`)?.click();
+  if (form.elements.kind.value === "me" && sec === "people" && ctx.name && !form.elements.by.value) form.elements.by.value = ctx.name;
   const person = form.elements.person;
   person?.addEventListener("input", () => fill("person", person.value.trim() || "They"));
   // The consent box shows only for the choice it is about.
