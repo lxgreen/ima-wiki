@@ -9,10 +9,10 @@ taughtIn:
   - {lineage: xingyi-xinyi, person: shang-yunxiang}
   - {lineage: xingyi-xinyi, line: shang-style}
 sources:
-  - {title: "Interview with Mr. Di Guoyong, Xingyiquan expert from Beijing (Part 1)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyong.html"}
-  - {title: "Interview with Mr. Di Guoyong (Part 2)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
-  - {title: "Xinyi - Xingyi - Yi Quan VCDs: Cui Guogui, \"Shang Yunxiang's Xingyiquan\" (contents of the disc)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
-  - {title: "尚派形意拳械抉微 (Shang School Xingyi Boxing and Weapons), volumes 1-3, tables of contents", by: "Li Wenbin, Shang Zhirong (vol. 1); Li Hong, Wu Gaohui (vols. 2-3); 大展, ISBN 978-957-468-586-8, 978-957-468-632-2, 978-957-468-651-3", year: 2008, url: "https://www.books.com.tw/products/0010394217"}
+  - {kind: article, title: "Interview with Mr. Di Guoyong, Xingyiquan expert from Beijing (Part 1)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyong.html"}
+  - {kind: article, title: "Interview with Mr. Di Guoyong (Part 2)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
+  - {kind: video, title: "Xinyi - Xingyi - Yi Quan VCDs: Cui Guogui, \"Shang Yunxiang's Xingyiquan\" (contents of the disc)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {kind: book, title: "尚派形意拳械抉微 (Shang School Xingyi Boxing and Weapons), volumes 1-3, tables of contents", by: "Li Wenbin, Shang Zhirong (vol. 1); Li Hong, Wu Gaohui (vols. 2-3); 大展, ISBN 978-957-468-586-8, 978-957-468-632-2, 978-957-468-651-3", year: 2008, url: "https://www.books.com.tw/products/0010394217"}
 sections:
   - name: Standing
     items: [San Ti Shi, Standing Methods (Zhuang Gong)]
@@ -43,6 +43,7 @@ sections:
     note: "Five Elements, linked and Six Harmonies routines for each of the common weapons."
     items: [Broadsword (Dao), Straight Sword (Jian), Stick (Gun), Spear (Qiang), Unicorn's Horn Broadsword (Lin Jiao Dao), Phoenix Wing Dang (Feng Chi Dang), Long pole (Da Ganzi)]
   - name: Weapon routines
+    sources: [4]
     note: "The weapon chapters of the three volumes of 尚派形意拳械抉微 (2008). English names are ours."
     items:
       - Linked broadsword | 形意連環刀

@@ -69,10 +69,26 @@ this art. A lineage is a graph: a person may have several teachers. No one is th
 |---|---|
 | `id`, `name`, `hanzi`, `alsoKnownAs`, `family`, `summary` | what the art is called and where it is listed |
 | `taughtIn` | `[{lineage, line}]` or `[{lineage, person}]`: where the outline applies |
-| `sources` | `[{title, by, url?, year?}]` |
-| `sections` | `[{name, note?, items}]`; an item is `"Name"`, `"Name \| 漢字"`, `{name, hanzi?, note?}` or a group `{name, items}` |
+| `sources` | `[{kind, title, by, url?, year?}]` |
+| `sections` | `[{name, sources?, note?, items}]`; an item is `"Name"`, `"Name \| 漢字"`, `{name, hanzi?, note?}` or a group `{name, items}` |
 
 No amounts: no counts, durations, sets or weights. A name appears once in a curriculum.
+
+A source's `kind` says what it is, so a reader can tell an old manual from a school's own list:
+
+| `kind` | What it is |
+|---|---|
+| `classic` | a manual written by a master of the art up to 1980 (`year` required), the original or a translation |
+| `book` | any other published book, or its table of contents |
+| `reference` | an encyclopedia, a public register or a list of books (Wikipedia, Baidu Baike, Wingchunpedia) |
+| `article` | an article by a researcher, a journal, a magazine or a newspaper |
+| `school` | a school's, club's, association's or teacher's own site, syllabus, course or blog |
+| `forum` | a forum thread or community post |
+| `video` | a video, a disc or a catalogue of discs |
+
+A section's `sources` (numbers into the curriculum's `sources`, from 1) names the sources its names
+were read from, when the section's note or the reading says so. A section without it is read from the
+curriculum's sources as a whole. The page shows these numbers as references.
 
 ## `books/<id>.yaml`: a classic text (planned)
 

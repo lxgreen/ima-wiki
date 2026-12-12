@@ -9,8 +9,8 @@ summary: The Wudang set that Jin Zitao learned from Li Helin in 1929, its postur
 taughtIn:
   - {lineage: wudang, line: taiyi-wuxing}
 sources:
-  - {title: "Wudang Taiyi Wuxing Quan 武当太乙五行拳", by: Taiping Institute, url: "https://taipinginstitute.com/?p=313"}
-  - {title: Wudang Taiyi Five Elements Fist, by: Okanagan Valley Wudang, url: "https://www.okanaganvalleywudang.com/taiyi-wuxing-quan"}
+  - {kind: school, title: "Wudang Taiyi Wuxing Quan 武当太乙五行拳", by: Taiping Institute, url: "https://taipinginstitute.com/?p=313"}
+  - {kind: school, title: Wudang Taiyi Five Elements Fist, by: Okanagan Valley Wudang, url: "https://www.okanaganvalleywudang.com/taiyi-wuxing-quan"}
 sections:
   - name: Basics
     note: "Okanagan Valley Wudang."

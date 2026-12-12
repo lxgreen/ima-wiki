@@ -10,22 +10,22 @@ summary: Hebei and Shanxi Xingyi as most schools list it. Standing, the five fis
 taughtIn:
   - {lineage: xingyi-xinyi, line: xing-yi-quan}
 sources:
-  - {title: Xingyiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
-  - {title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
-  - {title: Xingyiquan (Straight Line Boxing), by: Wudang Dan Pai academy, url: "https://www.wudangdanpai.com/xingyiquan"}
-  - {title: Partner Forms, by: Qingxiao Xinyi-Dao, url: "https://sites.google.com/site/abodeoflaughter/xingyiquan/paired-practice"}
-  - {title: "Xing Yi Quan: An Introduction to Form and Will Boxing", by: Scott Jensen, year: 2013}
-  - {title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
-  - {title: "形意拳學 (A Study of Xingyi Boxing)", by: "Sun Lutang, translated by Paul Brennan", year: 1915, url: "https://brennantranslation.wordpress.com/2015/05/01/the-xingyi-manual-of-sun-lutang/"}
-  - {title: "形意拳術 (The Art of Xingyi Boxing)", by: "Li Jianqiu, translated by Paul Brennan", year: 1919, url: "https://brennantranslation.wordpress.com/2013/02/23/the-xingyi-manual-of-li-jianqiu/"}
-  - {title: "形意拳術抉微 (Selected Subtleties of the Xingyi Boxing Art)", by: "Liu Dianchen, translated by Paul Brennan", year: 1921, url: "https://brennantranslation.wordpress.com/2012/09/29/the-xingyi-manual-of-liu-dianchen/"}
-  - {title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
-  - {title: "Zhang Jun-feng's Badass Combative Lineage: Query (forum thread, post by kenneth fish)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=22539", year: 2015}
-  - {title: Xing Yi Demonstration (video titles), by: Hai Yang, url: "https://www.youtube.com/playlist?list=PLFlSvqfCTaVTRPZgNE2XDTxT--huXqWsd"}
-  - {title: "形意拳術講義 (Lectures on Xingyi Boxing), in 薛顛武學錄, table of contents", by: "Xue Dian; 大展, ISBN 978-986-346-084-8", url: "https://www.books.com.tw/products/0010688916"}
-  - {title: "形意母拳 (Xingyi Mother Fist), table of contents", by: "Jiang Rongqiao"}
-  - {title: 宋世榮, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/宋世榮"}
-  - {title: 形意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/形意拳/44041"}
+  - {kind: reference, title: Xingyiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
+  - {kind: reference, title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
+  - {kind: school, title: Xingyiquan (Straight Line Boxing), by: Wudang Dan Pai academy, url: "https://www.wudangdanpai.com/xingyiquan"}
+  - {kind: school, title: Partner Forms, by: Qingxiao Xinyi-Dao, url: "https://sites.google.com/site/abodeoflaughter/xingyiquan/paired-practice"}
+  - {kind: book, title: "Xing Yi Quan: An Introduction to Form and Will Boxing", by: Scott Jensen, year: 2013}
+  - {kind: school, title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
+  - {kind: classic, title: "形意拳學 (A Study of Xingyi Boxing)", by: "Sun Lutang, translated by Paul Brennan", year: 1915, url: "https://brennantranslation.wordpress.com/2015/05/01/the-xingyi-manual-of-sun-lutang/"}
+  - {kind: classic, title: "形意拳術 (The Art of Xingyi Boxing)", by: "Li Jianqiu, translated by Paul Brennan", year: 1919, url: "https://brennantranslation.wordpress.com/2013/02/23/the-xingyi-manual-of-li-jianqiu/"}
+  - {kind: classic, title: "形意拳術抉微 (Selected Subtleties of the Xingyi Boxing Art)", by: "Liu Dianchen, translated by Paul Brennan", year: 1921, url: "https://brennantranslation.wordpress.com/2012/09/29/the-xingyi-manual-of-liu-dianchen/"}
+  - {kind: classic, title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
+  - {kind: forum, title: "Zhang Jun-feng's Badass Combative Lineage: Query (forum thread, post by kenneth fish)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=22539", year: 2015}
+  - {kind: video, title: Xing Yi Demonstration (video titles), by: Hai Yang, url: "https://www.youtube.com/playlist?list=PLFlSvqfCTaVTRPZgNE2XDTxT--huXqWsd"}
+  - {kind: book, title: "形意拳術講義 (Lectures on Xingyi Boxing), in 薛顛武學錄, table of contents", by: "Xue Dian; 大展, ISBN 978-986-346-084-8", url: "https://www.books.com.tw/products/0010688916"}
+  - {kind: book, title: "形意母拳 (Xingyi Mother Fist), table of contents", by: "Jiang Rongqiao"}
+  - {kind: reference, title: 宋世榮, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/宋世榮"}
+  - {kind: reference, title: 形意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/形意拳/44041"}
 sections:
   - name: Standing
     note: "Sun Lutang (1915) leads into San Ti through Nonpolarity, Emptiness holding one qi, Grand polarity and the Two aspects."
@@ -51,6 +51,7 @@ sections:
       - Pao Quan | 炮拳
       - Heng Quan | 橫拳
   - name: Internal work
+    sources: [14]
     note: "Exercises of the internal work chapter of Jiang Rongqiao's 形意母拳, in its order (names hard to read in the copy are left out). English names are ours."
     items:
       - Scoop the moon from the sea bottom | 海底撈月
@@ -91,6 +92,7 @@ sections:
       - Twelve Animal Spear
       - Advance and Retreat Continuous Spear
   - name: Zhang Junfeng's school (Taiwan)
+    sources: [11]
     note: "The forms kenneth fish names from Zhang Junfeng's school, besides the five elements, twelve animals, linked five elements and An Shen Pao above (rum soaked fist forum, 2015). Its weapons also included sword, broadsword, staff and spear."
     items:
       - {name: Ba Shou, note: "Eight hands; a set like tantui."}

@@ -9,12 +9,12 @@ summary: "The Shanxi branch of Xingyi, taught in Taigu and around it by Li Luone
 taughtIn:
   - {lineage: xingyi-xinyi, line: shanxi-xingyi}
 sources:
-  - {title: 形意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/形意拳/44041"}
-  - {title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
-  - {title: "深州形意拳 (Shenzhou Xingyiquan)", by: Baidu Baike, url: "https://baike.baidu.com/item/深州形意拳/3602932"}
-  - {title: "Xinyi - Xingyi - Yi Quan VCDs: \"Shanxi Xingyiquan\" (Zhang Xigui, Zhao Chuanhui, Gao Baodong and others) and Cao Zhiqing sets (contents)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
-  - {title: "Interview with Mr. Di Guoyong (Part 2)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
-  - {title: "Ode to Che Style Xingyiquan", by: "Che Xiangqian, translated by Jarek Szymanski", url: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"}
+  - {kind: reference, title: 形意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/形意拳/44041"}
+  - {kind: reference, title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
+  - {kind: reference, title: "深州形意拳 (Shenzhou Xingyiquan)", by: Baidu Baike, url: "https://baike.baidu.com/item/深州形意拳/3602932"}
+  - {kind: video, title: "Xinyi - Xingyi - Yi Quan VCDs: \"Shanxi Xingyiquan\" (Zhang Xigui, Zhao Chuanhui, Gao Baodong and others) and Cao Zhiqing sets (contents)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {kind: article, title: "Interview with Mr. Di Guoyong (Part 2)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/xyxy/diguoyongBIS.html"}
+  - {kind: article, title: "Ode to Che Style Xingyiquan", by: "Che Xiangqian, translated by Jarek Szymanski", url: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"}
 sections:
   - name: Standing
     items:

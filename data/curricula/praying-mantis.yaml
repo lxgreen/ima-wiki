@@ -7,11 +7,11 @@ alsoKnownAs: [Tanglang Quan, Northern Praying Mantis, Tang Lang]
 family: Northern arts
 summary: The core forms shared by the Seven Star, Plum Blossom and Taiji branches. Each branch adds many of its own.
 sources:
-  - {title: Northern Praying Mantis, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Northern_Praying_Mantis"}
-  - {title: The Core Forms of Taiji Mantis Kung Fu, by: "Will Wain-Williams, Kung Fu Magazine", year: 2024, url: "https://www.kungfumagazine.com/news/special-reports/the-core-forms-of-taiji-mantis-kung-fu"}
-  - {title: Mantis boxing sets of Huang Hanxun (list of translated books), by: Paul Brennan, url: "https://brennantranslation.wordpress.com/"}
-  - {title: "螳螂拳術闡秘 (Secrets of the Mantis Boxing Art)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1946, url: "https://brennantranslation.wordpress.com/2020/08/31/secrets-of-the-mantis-boxing-art/"}
-  - {title: "羅漢功 (The Luohan Exercises)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1958, url: "https://brennantranslation.wordpress.com/2021/09/17/the-eighteen-luohan-exercises-according-to-wong-honfan/"}
+  - {kind: reference, title: Northern Praying Mantis, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Northern_Praying_Mantis"}
+  - {kind: article, title: The Core Forms of Taiji Mantis Kung Fu, by: "Will Wain-Williams, Kung Fu Magazine", year: 2024, url: "https://www.kungfumagazine.com/news/special-reports/the-core-forms-of-taiji-mantis-kung-fu"}
+  - {kind: reference, title: Mantis boxing sets of Huang Hanxun (list of translated books), by: Paul Brennan, url: "https://brennantranslation.wordpress.com/"}
+  - {kind: classic, title: "螳螂拳術闡秘 (Secrets of the Mantis Boxing Art)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1946, url: "https://brennantranslation.wordpress.com/2020/08/31/secrets-of-the-mantis-boxing-art/"}
+  - {kind: classic, title: "羅漢功 (The Luohan Exercises)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1958, url: "https://brennantranslation.wordpress.com/2021/09/17/the-eighteen-luohan-exercises-according-to-wong-honfan/"}
 sections:
   - name: Single movements
     items:
@@ -75,6 +75,7 @@ sections:
       - Fan Che
       - Da Fan Che | 大番車
   - name: Sets published by Huang Hanxun
+    sources: [3]
     note: "Each is the subject of one of his books; the English names are the translator's."
     items:
       - Dodging Hardness | 躱剛
@@ -122,10 +123,12 @@ sections:
           - Zhang Liao Presents a Robe | 張遼献袍
           - Vase Hanging from Golden Hooks | 金鈎掛瓶
   - name: Conditioning
+    sources: [4]
     note: "Named in the 1946 book as a training of the school."
     items:
       - Iron Palm | 鐵砂掌
   - name: Weapons
+    sources: [4]
     note: "Named in the 1946 book."
     items:
       - "Yan Qing's Saber | 浪子燕青刀"

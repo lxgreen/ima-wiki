@@ -7,13 +7,13 @@ alsoKnownAs: [Chen-style tai chi, Chen Taiji]
 family: Internal arts
 summary: Chen Village large frame. Standing and silk reeling, Yilu then Erlu, the five push hands methods, weapons, pole and single-posture work.
 sources:
-  - {title: Chen-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Chen-style_tai_chi"}
-  - {title: "Overlapping Steps: Traditional Training Methods in Chen Village Taijiquan", by: "David Gaffney, Journal of Asian Martial Arts 14:4", year: 2005, url: "https://chentaijiquangb.com/new-page-1"}
-  - {title: Chen Taijiquan Forms, by: Jian Taiji, url: "https://jiantaiji.co.uk/chen-taijiquan/chen-taijiquan-forms"}
-  - {title: "陳氏太極拳圖說 (Chen Family Taijiquan Illustrated), table of contents", by: "Chen Xin; Beijing Science and Technology Press edition, ISBN 978-7-5304-8910-9", year: 1933, url: "https://www.books.com.tw/products/CN11440009"}
-  - {title: "陳氏太極拳圖說 (Chen Style Taiji Boxing Illustrated), sections one to five", by: "Chen Xin, translated by Paul Brennan", year: 1933, url: "https://brennantranslation.wordpress.com/2026/11/29/chen-xin-section-five/"}
-  - {title: "陳氏世傳太極拳術 (The Inherited Chen Family Taiji Boxing Art)", by: "Chen Ziming, translated by Paul Brennan", year: 1932, url: "https://brennantranslation.wordpress.com/2017/08/31/taiji-boxing-according-to-chen-ziming/"}
-  - {title: "陳式太極拳 (Chen Style Taijiquan), table of contents", by: "Shen Jiazhen, Gu Liuxin; 人民體育出版社, ISBN 978-7-5009-1102-9", url: "https://www.books.com.tw/products/CN10051385"}
+  - {kind: reference, title: Chen-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Chen-style_tai_chi"}
+  - {kind: article, title: "Overlapping Steps: Traditional Training Methods in Chen Village Taijiquan", by: "David Gaffney, Journal of Asian Martial Arts 14:4", year: 2005, url: "https://chentaijiquangb.com/new-page-1"}
+  - {kind: school, title: Chen Taijiquan Forms, by: Jian Taiji, url: "https://jiantaiji.co.uk/chen-taijiquan/chen-taijiquan-forms"}
+  - {kind: classic, title: "陳氏太極拳圖說 (Chen Family Taijiquan Illustrated), table of contents", by: "Chen Xin; Beijing Science and Technology Press edition, ISBN 978-7-5304-8910-9", year: 1933, url: "https://www.books.com.tw/products/CN11440009"}
+  - {kind: classic, title: "陳氏太極拳圖說 (Chen Style Taiji Boxing Illustrated), sections one to five", by: "Chen Xin, translated by Paul Brennan", year: 1933, url: "https://brennantranslation.wordpress.com/2026/11/29/chen-xin-section-five/"}
+  - {kind: classic, title: "陳氏世傳太極拳術 (The Inherited Chen Family Taiji Boxing Art)", by: "Chen Ziming, translated by Paul Brennan", year: 1932, url: "https://brennantranslation.wordpress.com/2017/08/31/taiji-boxing-according-to-chen-ziming/"}
+  - {kind: book, title: "陳式太極拳 (Chen Style Taijiquan), table of contents", by: "Shen Jiazhen, Gu Liuxin; 人民體育出版社, ISBN 978-7-5009-1102-9", url: "https://www.books.com.tw/products/CN10051385"}
 sections:
   - name: Foundation
     items: [Zhan zhuang, Silk reeling, Loosening exercises]
@@ -26,6 +26,7 @@ sections:
       - Xinjia Erlu | 新架二路
       - {name: Thirteen Sections set, hanzi: 十三勢, note: "The name of the set in Chen Ziming's 1932 book."}
   - name: Postures of Chen Xin's set
+    sources: [4, 5]
     note: "The Thirteen Sections set of Chen Xin's book (finished 1919, printed 1933), in the order of its table of contents, each posture once. English names are ours, after Brennan's translation for the first postures."
     items:
       - {name: Vajrapani pounds the mortar, hanzi: 金剛搗碓}

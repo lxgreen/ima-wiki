@@ -7,15 +7,17 @@ alsoKnownAs: [Sun-style tai chi, Sun Taiji]
 family: Internal arts
 summary: The taiji of Sun Lutang as his 1921 book and his daughter's 1957 book give it. The two standing postures, the solo set in both printings, its postures for single practice, and pushing hands.
 sources:
-  - {title: "太極拳學 (A Study of Taiji Boxing)", by: "Sun Lutang, translated by Paul Brennan", year: 1921, url: "https://brennantranslation.wordpress.com/2015/04/28/the-taiji-manual-of-sun-lutang/"}
-  - {title: "太極拳 (Taiji Boxing)", by: "Sun Jianyun, translated by Paul Brennan", year: 1957, url: "https://brennantranslation.wordpress.com/2015/03/08/sun-style-taiji/"}
+  - {kind: classic, title: "太極拳學 (A Study of Taiji Boxing)", by: "Sun Lutang, translated by Paul Brennan", year: 1921, url: "https://brennantranslation.wordpress.com/2015/04/28/the-taiji-manual-of-sun-lutang/"}
+  - {kind: classic, title: "太極拳 (Taiji Boxing)", by: "Sun Jianyun, translated by Paul Brennan", year: 1957, url: "https://brennantranslation.wordpress.com/2015/03/08/sun-style-taiji/"}
 sections:
   - name: Standing
+    sources: [1]
     note: "The first two chapters of the 1921 book."
     items:
       - Wuji posture | 無極
       - Taiji posture | 太極
   - name: Solo set
+    sources: [2]
     note: "Sun Jianyun writes that her version follows her father's later practice and differs slightly from his book."
     items:
       - {name: Taiji Boxing set of the 1921 book, hanzi: 太極拳學}

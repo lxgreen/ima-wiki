@@ -9,10 +9,10 @@ summary: Drunken sets differ from line to line. This outline holds what the sour
 taughtIn:
   - {lineage: xingyi-xinyi, person: neil-ripsky}
 sources:
-  - {title: Drunken boxing, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Drunken_boxing"}
-  - {title: 醉拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/醉拳"}
-  - {title: 耿德海, by: Baidu Baike, url: "https://baike.baidu.com/item/%E8%80%BF%E5%BE%B7%E6%B5%B7"}
-  - {title: "Style Fundamentals: Zui Quan", by: Académie Wukong Wushu, url: "https://wukongwushu.com/style-fundamentals-zui-quan/", year: 2020}
+  - {kind: reference, title: Drunken boxing, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Drunken_boxing"}
+  - {kind: reference, title: 醉拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/醉拳"}
+  - {kind: reference, title: 耿德海, by: Baidu Baike, url: "https://baike.baidu.com/item/%E8%80%BF%E5%BE%B7%E6%B5%B7"}
+  - {kind: school, title: "Style Fundamentals: Zui Quan", by: Académie Wukong Wushu, url: "https://wukongwushu.com/style-fundamentals-zui-quan/", year: 2020}
 sections:
   - name: Hands and steps
     items:

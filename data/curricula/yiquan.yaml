@@ -9,12 +9,12 @@ summary: Wang Xiangzhai's art, without fixed routines. Its seven methods, from s
 taughtIn:
   - {lineage: xingyi-xinyi, line: da-cheng-quan}
 sources:
-  - {title: 意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/意拳"}
-  - {title: Yiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yiquan"}
-  - {title: Yiquan Academy training program, by: International Yiquan Academy, url: "https://yiquan-academy.blogspot.com/2012/08/yiquan-academy-training-program.html", year: 2012}
-  - {title: Yiquan Rumen, by: "Yao Chengrong, translated by J. P. Lau", url: "https://neigong.net/2007/07/29/yiquan-rumen/"}
-  - {title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
-  - {title: 意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/%E6%84%8F%E6%8B%B3"}
+  - {kind: reference, title: 意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/意拳"}
+  - {kind: reference, title: Yiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yiquan"}
+  - {kind: school, title: Yiquan Academy training program, by: International Yiquan Academy, url: "https://yiquan-academy.blogspot.com/2012/08/yiquan-academy-training-program.html", year: 2012}
+  - {kind: book, title: Yiquan Rumen, by: "Yao Chengrong, translated by J. P. Lau", url: "https://neigong.net/2007/07/29/yiquan-rumen/"}
+  - {kind: classic, title: "意拳正軌 (The Correct Path of Yiquan)", by: "Wang Xiangzhai, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2016/08/31/the-correct-path-of-yiquan/"}
+  - {kind: reference, title: 意拳, by: Baidu Baike, url: "https://baike.baidu.com/item/%E6%84%8F%E6%8B%B3"}
 sections:
   - name: Zhan zhuang
     items:
@@ -54,6 +54,7 @@ sections:
       - Crane play | 鹤戏
       - Waving waves | 挥浪
   - name: Weapons
+    sources: [1, 6]
     note: "Chinese Wikipedia names the big spear and the long two-handed sword as the original weapons; Yao Zongxun's line trains with the long pole and short stick instead. Baidu Baike names the half pole and the two-handed broadsword."
     items:
       - Big spear | 大枪
@@ -62,6 +63,7 @@ sections:
       - Half pole | 半把杆
       - Two-handed broadsword | 双把崐刀
   - name: Techniques of the 1929 book
+    sources: [5]
     note: "Chapters of Wang Xiangzhai's early book; the later programme does not list them."
     items:
       - Dragon techniques | 龍法

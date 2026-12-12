@@ -7,9 +7,9 @@ alsoKnownAs: [Baihe Quan, Yong Chun White Crane, Bai He Quan]
 family: Southern arts
 summary: The main forms of Yong Chun White Crane as one school lists them. Other branches (Flying, Feeding, Crying, Sleeping, Shaking) keep their own.
 sources:
-  - {title: The System, by: Yong Chun Bai He Chuen, url: "https://yongchunbaihechuen.com/system.html"}
-  - {title: Fujian White Crane, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Fujian_White_Crane"}
-  - {title: 白鶴拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%B6%B4%E6%8B%B3"}
+  - {kind: school, title: The System, by: Yong Chun Bai He Chuen, url: "https://yongchunbaihechuen.com/system.html"}
+  - {kind: reference, title: Fujian White Crane, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Fujian_White_Crane"}
+  - {kind: reference, title: 白鶴拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%B6%B4%E6%8B%B3"}
 sections:
   - name: Foundation
     items:
@@ -45,6 +45,7 @@ sections:
       - Tie Ba | 鐵鈀
       - Bai He Gun | 白鶴棍
   - name: Feeding Crane frames (Fuzhou)
+    sources: [3]
     note: "The eight sets of Fuzhou Feeding Crane as Chinese Wikipedia lists them."
     items:
       - Diao Gu | 吊骨
