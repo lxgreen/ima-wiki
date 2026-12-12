@@ -7,10 +7,10 @@ alsoKnownAs: [Baji Quan, Eight Extremes Fist]
 family: Northern arts
 summary: Standing, the single movements, Xiao Baji and Da Baji, the six openings, the paired form and the long spear.
 sources:
-  - {title: Bajiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Bajiquan"}
-  - {title: Introduction, by: Ba Ji Quan Association R.O.C., url: "https://bajiquan.org.tw/en/introduction/"}
-  - {title: Bajiquan wiki, by: r/bajiquan community}
-  - {title: 八极拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/%E5%85%AB%E6%9E%81%E6%8B%B3"}
+  - {kind: reference, title: Bajiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Bajiquan"}
+  - {kind: school, title: Introduction, by: Ba Ji Quan Association R.O.C., url: "https://bajiquan.org.tw/en/introduction/"}
+  - {kind: forum, title: Bajiquan wiki, by: r/bajiquan community}
+  - {kind: reference, title: 八极拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/%E5%85%AB%E6%9E%81%E6%8B%B3"}
 sections:
   - name: Standing
     items: [Zhan zhuang, Horse stance]
@@ -42,6 +42,7 @@ sections:
     items:
       - Ba Da Zhao | 八大招
   - name: Other sets
+    sources: [4]
     note: "Named by Chinese Wikipedia for lines on the mainland; which sets a line teaches differs."
     items:
       - Baji Jia | 八极架

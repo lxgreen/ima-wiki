@@ -9,9 +9,9 @@ summary: Standing postures named across the internal arts.
 taughtIn:
   - {lineage: xingyi-xinyi, person: neil-ripsky}
 sources:
-  - {title: Zhan zhuang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Zhan_zhuang"}
-  - {title: Xingyiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
-  - {title: "宇宙樁 (Cosmic Stance), from 太極拳譜", by: "Guo Lianyin, translated by Paul Brennan", year: 1962, url: "https://brennantranslation.wordpress.com/2026/10/26/poetry-in-stillness/"}
+  - {kind: reference, title: Zhan zhuang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Zhan_zhuang"}
+  - {kind: reference, title: Xingyiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
+  - {kind: classic, title: "宇宙樁 (Cosmic Stance), from 太極拳譜", by: "Guo Lianyin, translated by Paul Brennan", year: 1962, url: "https://brennantranslation.wordpress.com/2026/10/26/poetry-in-stillness/"}
 sections:
   - name: Postures
     items:

@@ -7,11 +7,12 @@ alsoKnownAs: [Cha Quan, Zha Quan]
 family: Northern arts
 summary: "The sets and weapons of Chaquan as two encyclopedias list them, with the one set the Central Martial Arts Institute's 1929 teaching manual gives. The three branches (Zhang, Yang and Li) teach different sets; add those of your line yourself."
 sources:
-  - {title: "國術教範查拳 (A Martial Arts Teaching Manual for Chaquan)", by: "Wu Zhiqing, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2017/09/30/chaquan-4/"}
-  - {title: "查拳 (Chaquan)", by: "Baidu Baike", url: "https://baike.baidu.com/item/%E6%9F%A5%E6%8B%B3/643627"}
-  - {title: "查拳 (Chaquan)", by: "Chinese Wikipedia", url: "https://zh.wikipedia.org/wiki/%E6%9F%A5%E6%8B%B3"}
+  - {kind: classic, title: "國術教範查拳 (A Martial Arts Teaching Manual for Chaquan)", by: "Wu Zhiqing, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2017/09/30/chaquan-4/"}
+  - {kind: reference, title: "查拳 (Chaquan)", by: "Baidu Baike", url: "https://baike.baidu.com/item/%E6%9F%A5%E6%8B%B3/643627"}
+  - {kind: reference, title: "查拳 (Chaquan)", by: "Chinese Wikipedia", url: "https://zh.wikipedia.org/wiki/%E6%9F%A5%E6%8B%B3"}
 sections:
   - name: Sets
+    sources: [1, 2, 3]
     note: "The manual teaches the fourth set alone. Both encyclopedias name ten sets, each with a main and a secondary form; they differ on the names of the fifth and tenth. Baidu Baike adds that some branches call the fourth set the mother set; Chinese Wikipedia gives that name to the first."
     items:
       - {name: Fourth set of Chaquan, hanzi: 四路查拳, note: "Named Shengping 升平; Baidu Baike calls it the most widely practised set."}
@@ -25,6 +26,7 @@ sections:
       - {name: "Longbaiwei, the ninth set", hanzi: 龙摆尾}
       - {name: "Chuanquan, the tenth set", hanzi: 串拳, note: "Chinese Wikipedia names it Chuantong 串通."}
   - name: Foundation sets
+    sources: [2]
     note: "As Baidu Baike groups them."
     items:
       - Wubuquan | 五步拳
@@ -37,6 +39,7 @@ sections:
       - Tantui | 弹腿
       - Tantui secondary set | 四路弹腿副拳
   - name: Other open-hand sets
+    sources: [2]
     note: "As Baidu Baike groups them."
     items:
       - Tuiquan | 腿拳
@@ -57,6 +60,7 @@ sections:
       - Gaozu quan | 高祖拳
       - Puji quan | 扑击拳
   - name: Weapon sets
+    sources: [2]
     note: "As Baidu Baike groups them."
     items:
       - name: Broadsword
@@ -97,6 +101,7 @@ sections:
           - Juanlian gou | 眷镰钩
           - Hushou shuanggou | 护手双钩
   - name: Partner sets
+    sources: [2]
     note: "As Baidu Baike groups them."
     items:
       - Wuhu shuangren duiquan | 五虎双人对拳

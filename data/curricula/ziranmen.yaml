@@ -9,8 +9,8 @@ summary: Natural Boxing as Wan Laisheng wrote it down in 1929. Stretching, the c
 taughtIn:
   - {lineage: ziranmen}
 sources:
-  - {title: "自然拳 (Natural Boxing), from 武術滙宗", by: "Wan Laisheng, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2024/03/08/natural-boxing-ziran-quan/"}
-  - {title: "自然门", by: Baidu Baike, url: "https://baike.baidu.com/item/%E8%87%AA%E7%84%B6%E9%97%A8"}
+  - {kind: classic, title: "自然拳 (Natural Boxing), from 武術滙宗", by: "Wan Laisheng, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2024/03/08/natural-boxing-ziran-quan/"}
+  - {kind: reference, title: "自然门", by: Baidu Baike, url: "https://baike.baidu.com/item/%E8%87%AA%E7%84%B6%E9%97%A8"}
 sections:
   - name: Stretching
     items:
@@ -18,6 +18,7 @@ sections:
       - Inward Triangle Feet | 倒八字式
       - Outward Triangle Feet | 正八字式
   - name: Basic practice
+    sources: [1]
     note: "Walked in a circle, in the order the book gives. The book says the tools below come only after long work on the forward rolling hands."
     items:
       - Showing the Tablet of Authority | 令牌式
@@ -40,6 +41,7 @@ sections:
     items:
       - Natural Boxing set | 自然拳法
   - name: Conditioning tools
+    sources: [1]
     note: "The six the book shows. It names more without showing them."
     items:
       - Mother and Child Spheres | 子母球
@@ -50,12 +52,14 @@ sections:
       - Balancing Stake | 上樁
       - Basket Walking | 走簸籮
   - name: Weapons
+    sources: [1]
     note: "Named in the book, not described."
     items:
       - Snapping staff | 彈棍
       - Eight Immortals single-head staff | 八仙單頭棍
       - Saber | 單刀
   - name: Postures of the boxing
+    sources: [2]
     note: "Further postures that Baidu Baike lists for Natural Boxing."
     items:
       - Crow and Magpie posture | 雅雀式
@@ -70,6 +74,7 @@ sections:
       - Cannon dodge | 炮閃
       - Level-chest palm, closing | 平胸掌收式
   - name: Inner and conditioning work
+    sources: [2]
     note: "As Baidu Baike gives them; it credits the inner work to Du Xinwu, and the kicking and body-guarding work to the Iron Leopard branch."
     items:
       - Breath-changing method | 換氣法

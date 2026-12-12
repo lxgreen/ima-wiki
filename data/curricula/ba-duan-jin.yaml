@@ -9,10 +9,10 @@ summary: The standing set of eight, in the most common version and in the versio
 taughtIn:
   - {lineage: xingyi-xinyi, person: neil-ripsky}
 sources:
-  - {title: Baduanjin qigong, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Baduanjin_qigong"}
-  - {title: 八段锦, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/八段锦"}
-  - {title: "真本岳飛八段錦 (An Authentic Depiction of Yue Fei's Baduanjin)", by: "Jin Tisheng, translated by Paul Brennan", year: 1936, url: "https://brennantranslation.wordpress.com/2020/03/29/the-baduanjin-manual-of-jin-tisheng/"}
-  - {title: "拳術餘論問答集 (Taiji Boxing Q&A, with Baduanjin instructions)", by: "Shi Diaomei, translated by Paul Brennan", url: "https://brennantranslation.wordpress.com/2024/09/30/shi-diaomeis-baduanjin-instructions/"}
+  - {kind: reference, title: Baduanjin qigong, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Baduanjin_qigong"}
+  - {kind: reference, title: 八段锦, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/八段锦"}
+  - {kind: classic, title: "真本岳飛八段錦 (An Authentic Depiction of Yue Fei's Baduanjin)", by: "Jin Tisheng, translated by Paul Brennan", year: 1936, url: "https://brennantranslation.wordpress.com/2020/03/29/the-baduanjin-manual-of-jin-tisheng/"}
+  - {kind: book, title: "拳術餘論問答集 (Taiji Boxing Q&A, with Baduanjin instructions)", by: "Shi Diaomei, translated by Paul Brennan", url: "https://brennantranslation.wordpress.com/2024/09/30/shi-diaomeis-baduanjin-instructions/"}
 sections:
   - name: The standing set
     note: "Shi Diaomei's book prints these same eight lines in another order: after the fourth come the fists with glaring eyes, the heel drops, the head and tail, and last the hands to the feet."
@@ -26,6 +26,7 @@ sections:
       - Clench the Fists and Glare Fiercely | 攥拳怒目增气力
       - Bouncing on the Toes | 背后七颠百病消
   - name: The standing set of Jin Tisheng
+    sources: [3]
     note: "The 1936 book says its version differs from the common ones. The Chinese lines are the book's; the English names are plain renderings of them."
     items:
       - Rise from the Ground and Prop up the Sky | 拔地擎天理三焦

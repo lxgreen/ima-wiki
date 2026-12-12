@@ -7,10 +7,10 @@ alsoKnownAs: [Shiba Luohan Shou, Eighteen Lohan Hands, 18 Luohan Qigong]
 family: Qigong and conditioning
 summary: The qigong set of eighteen exercises, in the order one school lists it. Versions differ in names and order.
 sources:
-  - {title: The Various Eighteen-Lohan Arts, by: Shaolin Wahnam Institute, url: "https://shaolin.org/general-2/eighteen-lohan-arts.html"}
-  - {title: "History of Qigong: The 18 Luohan Hands", by: Anthony Korahais, url: "https://flowingzen.com/18-luohan-hands-qigong/"}
-  - {title: "羅漢行功法 (The Luohan Exercises)", by: "Xu Yusheng, translated by Paul Brennan", year: 1924, url: "https://brennantranslation.wordpress.com/2021/07/31/the-eighteen-luohan-exercises-according-to-xu-yusheng/"}
-  - {title: "羅漢功 (The Luohan Exercises)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1958, url: "https://brennantranslation.wordpress.com/2021/09/17/the-eighteen-luohan-exercises-according-to-wong-honfan/"}
+  - {kind: school, title: The Various Eighteen-Lohan Arts, by: Shaolin Wahnam Institute, url: "https://shaolin.org/general-2/eighteen-lohan-arts.html"}
+  - {kind: school, title: "History of Qigong: The 18 Luohan Hands", by: Anthony Korahais, url: "https://flowingzen.com/18-luohan-hands-qigong/"}
+  - {kind: classic, title: "羅漢行功法 (The Luohan Exercises)", by: "Xu Yusheng, translated by Paul Brennan", year: 1924, url: "https://brennantranslation.wordpress.com/2021/07/31/the-eighteen-luohan-exercises-according-to-xu-yusheng/"}
+  - {kind: classic, title: "羅漢功 (The Luohan Exercises)", by: "Huang Hanxun (Wong Honfan), translated by Paul Brennan", year: 1958, url: "https://brennantranslation.wordpress.com/2021/09/17/the-eighteen-luohan-exercises-according-to-wong-honfan/"}
 sections:
   - name: The eighteen exercises
     items:
@@ -33,6 +33,7 @@ sections:
       - Deep Knee Bend
       - Rotating Knees | 仙鶴轉膝
   - name: The eighteen exercises of the Luohan Xing Gong Fa
+    sources: [3, 4]
     note: "Another set of eighteen, from Xu Yusheng's 1924 book 羅漢行功法. Huang Hanxun's 1958 book 羅漢功 gives the same eighteen as the Luohan Gong of the Mantis school. English names are the translator's."
     items:
       - Immortal Performs a Salutation | 仙人拱手式

@@ -6,10 +6,10 @@ alsoKnownAs: [Zhong Xin Dao, ILC]
 family: Internal arts
 summary: The art of the Chin family as Sam F.S. Chin teaches it, in the order of its student levels. The fifteen basic exercises are not named one by one in the pages read.
 sources:
-  - {title: I Liq Chuan, by: EverybodyWiki, url: "https://en.everybodywiki.com/I_Liq_Chuan"}
-  - {title: Student curriculum, by: iliqchuan.com, url: "https://www.iliqchuan.com/student-curriculum"}
-  - {title: Beginner's guide, by: iliqchuan.com, url: "https://iliqchuan.com/beginners-guide"}
-  - {title: Sam F.S. Chin, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Sam_FS_Chin"}
+  - {kind: reference, title: I Liq Chuan, by: EverybodyWiki, url: "https://en.everybodywiki.com/I_Liq_Chuan"}
+  - {kind: school, title: Student curriculum, by: iliqchuan.com, url: "https://www.iliqchuan.com/student-curriculum"}
+  - {kind: school, title: Beginner's guide, by: iliqchuan.com, url: "https://iliqchuan.com/beginners-guide"}
+  - {kind: reference, title: Sam F.S. Chin, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Sam_FS_Chin"}
 sections:
   - name: Basic exercises
     note: "Student levels one and two."

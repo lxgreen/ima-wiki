@@ -9,9 +9,9 @@ summary: Qigong, the strikes on the bag, and the care of the hands afterwards. M
 taughtIn:
   - {lineage: xingyi-xinyi, person: neil-ripsky}
 sources:
-  - {title: Iron palm, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Iron_palm"}
-  - {title: The Complete Iron Palm Method (lesson list), by: Chris Lomas, url: "https://www.ironpalmproductions.com/courses/the-complete-iron-palm-method/"}
-  - {title: "Book 1: Iron Palm Fundamentals (table of contents)", by: Brian Gray, year: 2008}
+  - {kind: reference, title: Iron palm, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Iron_palm"}
+  - {kind: school, title: The Complete Iron Palm Method (lesson list), by: Chris Lomas, url: "https://www.ironpalmproductions.com/courses/the-complete-iron-palm-method/"}
+  - {kind: book, title: "Book 1: Iron Palm Fundamentals (table of contents)", by: Brian Gray, year: 2008}
 sections:
   - name: Qigong
     items: [Standing meditation, Horse stance, Gu Yu Cheung Iron Palm Qigong]

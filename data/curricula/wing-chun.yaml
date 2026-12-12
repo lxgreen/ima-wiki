@@ -7,10 +7,10 @@ alsoKnownAs: [Ving Tsun, Wing Tsun, Yong Chun]
 family: Southern arts
 summary: Stances and basic hands, the three forms, the dummy, the pole and the knives, sticking hands. Mostly as the Ip Man line names them.
 sources:
-  - {title: Wing Chun, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wing_Chun"}
-  - {title: Wing Chun Syllabus, by: Allan Lee, url: "https://ewingchun.com/node/162", year: 2010}
-  - {title: Full Curriculum of Mai Gei Wong, by: Ivan Rzounek, url: "https://wingchunpedia.org/pmwiki.php/WCP/FullCurriculumOfMaiGaiWong"}
-  - {title: Curriculum, by: Columbia University kung fu club, url: "https://www.columbia.edu/cu/kungfu/curriculum/curriculum.html"}
+  - {kind: reference, title: Wing Chun, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wing_Chun"}
+  - {kind: school, title: Wing Chun Syllabus, by: Allan Lee, url: "https://ewingchun.com/node/162", year: 2010}
+  - {kind: reference, title: Full Curriculum of Mai Gei Wong, by: Ivan Rzounek, url: "https://wingchunpedia.org/pmwiki.php/WCP/FullCurriculumOfMaiGaiWong"}
+  - {kind: school, title: Curriculum, by: Columbia University kung fu club, url: "https://www.columbia.edu/cu/kungfu/curriculum/curriculum.html"}
 sections:
   - name: Stances and footwork
     items: [Yi Ji Kim Yeung Ma, Jak Sun Ma, Sei Ping Ma, Running horse]

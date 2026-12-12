@@ -9,8 +9,8 @@ summary: "Hebei Xingyi from Liu Qilan taught together with Baguazhang, as Zhang 
 taughtIn:
   - {lineage: xingyi-xinyi, line: zhang-zhankui}
 sources:
-  - {title: "Xinyi - Xingyi - Yi Quan VCDs: Xiong Shounian, \"Bagua and Xingyi of Zhang Zhaodong (Zhang Zhankui)\" (contents of the set)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
-  - {title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
+  - {kind: video, title: "Xinyi - Xingyi - Yi Quan VCDs: Xiong Shounian, \"Bagua and Xingyi of Zhang Zhaodong (Zhang Zhankui)\" (contents of the set)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {kind: reference, title: 形意拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/形意拳"}
 sections:
   - name: Xingyi routines
     items:

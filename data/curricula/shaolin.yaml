@@ -7,11 +7,11 @@ alsoKnownAs: [Shaolin kung fu, Songshan Shaolin]
 family: Northern arts
 summary: The Songshan Shaolin forms the sources name, with staff and other weapons, paired forms and qigong. No one school teaches all of them.
 sources:
-  - {title: Shaolin kung fu, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Shaolin_kung_fu"}
-  - {title: "Styles, Forms, and Weapons of Shaolin", by: Maling Shaolin Kung Fu Academy, url: "https://shaolin-kungfu.com/styles-forms-weapons-of-shaolin/", year: 2025}
-  - {title: Shaolin forms examples, by: Kunyu Mountain Shaolin academy, url: "https://www.chineseshaolins.com/Shaolin-forms-examples.html"}
-  - {title: "少林拳圖解 (Shaolin Boxing Illustrated)", by: "Jin Jiafu and Jin Yiming, translated by Paul Brennan", year: 1931, url: "https://brennantranslation.wordpress.com/2020/07/31/teachings-of-jin-jiafu/"}
-  - {title: "少林護山子門羅漢拳圖影 (Midnight Style Luohan Boxing)", by: "Zhu Xiatian, translated by Paul Brennan", year: 1930, url: "https://brennantranslation.wordpress.com/2021/03/31/midnight-style-luohan-boxing/"}
+  - {kind: reference, title: Shaolin kung fu, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Shaolin_kung_fu"}
+  - {kind: school, title: "Styles, Forms, and Weapons of Shaolin", by: Maling Shaolin Kung Fu Academy, url: "https://shaolin-kungfu.com/styles-forms-weapons-of-shaolin/", year: 2025}
+  - {kind: school, title: Shaolin forms examples, by: Kunyu Mountain Shaolin academy, url: "https://www.chineseshaolins.com/Shaolin-forms-examples.html"}
+  - {kind: classic, title: "少林拳圖解 (Shaolin Boxing Illustrated)", by: "Jin Jiafu and Jin Yiming, translated by Paul Brennan", year: 1931, url: "https://brennantranslation.wordpress.com/2020/07/31/teachings-of-jin-jiafu/"}
+  - {kind: classic, title: "少林護山子門羅漢拳圖影 (Midnight Style Luohan Boxing)", by: "Zhu Xiatian, translated by Paul Brennan", year: 1930, url: "https://brennantranslation.wordpress.com/2021/03/31/midnight-style-luohan-boxing/"}
 sections:
   - name: Foundation
     items: [Stretching, Stances, Kicks]
@@ -37,6 +37,7 @@ sections:
     items:
       - Yi Jin Jing | 易筋经
   - name: First set of Jin Jiafu
+    sources: [4]
     note: "The first Shaolin set as taught in Nanjing by Jin Jiafu, from the 1931 book. Repeated postures are written once. English names are the translator's."
     items:
       - name: The five stances

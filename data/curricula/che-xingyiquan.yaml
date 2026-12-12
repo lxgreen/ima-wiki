@@ -9,10 +9,10 @@ summary: "Shanxi Xingyi of Che Yizhai's line in Taigu, shaped by him and his dis
 taughtIn:
   - {lineage: xingyi-xinyi, line: che-style}
 sources:
-  - {title: "Ode to Che Style Xingyiquan", by: "Che Xiangqian, translated by Jarek Szymanski", url: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"}
-  - {title: "Xinyi - Xingyi - Yi Quan VCDs: Gao Baodong, \"Shanxi Che Style Xingyiquan\" (contents of the set)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
-  - {title: "车永宏 (Che Yonghong)", by: Baidu Baike, url: "https://baike.baidu.com/item/车永宏/55145"}
-  - {title: 車永宏, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/車永宏"}
+  - {kind: article, title: "Ode to Che Style Xingyiquan", by: "Che Xiangqian, translated by Jarek Szymanski", url: "http://www.chinafrominside.com/ma/xyxy/chexingyi.html"}
+  - {kind: video, title: "Xinyi - Xingyi - Yi Quan VCDs: Gao Baodong, \"Shanxi Che Style Xingyiquan\" (contents of the set)", by: Jarek Szymanski (China From Inside), url: "http://www.chinafrominside.com/ma/store/storeVCDxy.html"}
+  - {kind: reference, title: "车永宏 (Che Yonghong)", by: Baidu Baike, url: "https://baike.baidu.com/item/车永宏/55145"}
+  - {kind: reference, title: 車永宏, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/車永宏"}
 sections:
   - name: Standing
     note: "Standing and sitting are practised, but never for long, unlike Hebei branches (the ode)."

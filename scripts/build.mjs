@@ -731,15 +731,20 @@ function curriculumPage({ doc: c, file }) {
       return `the ${line ? `<a href="${lineUrl(l, line)}">${esc(line.name)}</a>` : esc(t.line)} ${line ? kindOf(line) : "line"} of <a href="/lineages/${t.lineage}/">${esc(l?.title)}</a>`;
     })
     .join("; ");
+  // A section read from some of the sources names them, as numbers into the list at the foot.
+  const sectionRefs = (s) =>
+    s.sources?.length
+      ? `<sup class="refs">${s.sources.map((n) => `<a class="ref" href="#src-${n}" title="${esc(c.sources[n - 1]?.title)}" aria-label="source ${n}: ${esc(c.sources[n - 1]?.title)}">${n}</a>`).join(",")}</sup>`
+      : "";
   const body = `
 <h1 class="title">${esc(c.name)}${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</h1>
 ${c.alsoKnownAs?.length ? `<p class="aka">${c.alsoKnownAs.map(esc).join(" · ")}</p>` : ""}
 <p class="lead">${esc(c.summary)}</p>
 <p class="sub">An outline: names of practices and their grouping as the sources below give them. No counts or amounts. Branches differ.</p>
 ${where ? `<p>Taught in: ${where}.</p>` : ""}
-${(c.sections ?? []).map((s) => `<h2>${esc(s.name)}${sectionLink(`curricula/${c.id}`, c.name, "", s.name)}</h2>${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}<ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}
+${(c.sections ?? []).map((s) => `<h2>${esc(s.name)}${sectionRefs(s)}${sectionLink(`curricula/${c.id}`, c.name, "", s.name)}</h2>${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}<ul class="items">${(s.items ?? []).map(item).join("")}</ul>`).join("")}
 <h2>Sources</h2>
-<ol class="sources">${(c.sources ?? []).map((s) => `<li>${sourceCite(s)}</li>`).join("")}</ol>`;
+<ol class="sources">${(c.sources ?? []).map((s, i) => `<li id="src-${i + 1}">${sourceCite(s)}</li>`).join("")}</ol>`;
   page(`curricula/${c.id}`, { cite: true, title: c.name, body, editFile: file, description: `${c.name}${c.hanzi ? ` ${c.hanzi}` : ""}: ${c.summary ?? "outline of the curriculum."} Names and grouping from named sources.` });
 }
 

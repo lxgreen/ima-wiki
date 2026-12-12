@@ -9,12 +9,12 @@ summary: The Henan and Shanghai art. Chicken step, the single movements (ba), th
 taughtIn:
   - {lineage: xingyi-xinyi, line: xin-yi-liu-he-quan}
 sources:
-  - {title: 心意六合拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/心意六合拳"}
-  - {title: Xingyiquan (section on Xinyi Liuhe Quan), by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
-  - {title: Xin Yi Liu He Collection (discs of Li Rubo), by: Plum Publishing, url: "https://www.plumpub.com/sales/vcd/coll_xinyi.htm"}
-  - {title: Xin Yi Liu He Quan, by: "Zhou Minde, Shanghai Chin Woo"}
-  - {title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
-  - {title: "Xinyiliuhequan curriculum (forum thread, posts by nicklinjm)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=28059", year: 2019}
+  - {kind: reference, title: 心意六合拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/心意六合拳"}
+  - {kind: reference, title: Xingyiquan (section on Xinyi Liuhe Quan), by: Wikipedia, url: "https://en.wikipedia.org/wiki/Xingyiquan"}
+  - {kind: video, title: Xin Yi Liu He Collection (discs of Li Rubo), by: Plum Publishing, url: "https://www.plumpub.com/sales/vcd/coll_xinyi.htm"}
+  - {kind: school, title: Xin Yi Liu He Quan, by: "Zhou Minde, Shanghai Chin Woo"}
+  - {kind: school, title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
+  - {kind: forum, title: "Xinyiliuhequan curriculum (forum thread, posts by nicklinjm)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=28059", year: 2019}
 sections:
   - name: Standing and stepping
     items:

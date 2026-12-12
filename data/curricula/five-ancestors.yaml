@@ -7,9 +7,9 @@ alsoKnownAs: [Wuzuquan, Ngo Cho Kun, Ngor Chor]
 family: Southern arts
 summary: Sam Chien first and for life, then the further forms. Only a few are named here, from one forum list; add your own line's.
 sources:
-  - {title: Wuzuquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wuzuquan"}
-  - {title: "What forms are in your Style? (Wuzuquan list)", by: MartialTalk forum, url: "https://martialtalk.com/threads/what-forms-are-in-your-style.65149/page-2"}
-  - {title: 五祖鹤阳拳, by: Baidu Baike, url: "https://baike.baidu.com/item/%E4%BA%94%E7%A5%96%E9%B9%A4%E9%98%B3%E6%8B%B3/7301101"}
+  - {kind: reference, title: Wuzuquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wuzuquan"}
+  - {kind: forum, title: "What forms are in your Style? (Wuzuquan list)", by: MartialTalk forum, url: "https://martialtalk.com/threads/what-forms-are-in-your-style.65149/page-2"}
+  - {kind: reference, title: 五祖鹤阳拳, by: Baidu Baike, url: "https://baike.baidu.com/item/%E4%BA%94%E7%A5%96%E9%B9%A4%E9%98%B3%E6%8B%B3/7301101"}
 sections:
   - name: Foundation
     items:
@@ -21,6 +21,7 @@ sections:
   - name: Conditioning
     items: [Iron body, Breathing methods]
   - name: Sets of the Cai Yuming system
+    sources: [3]
     note: "The hand sets after Sanzhan as Baidu Baike lists them, in its order."
     items:
       - Tian Di Ren Zhan | 天地人战
@@ -70,6 +71,7 @@ sections:
       - Wu Cao | 五槽
       - Liu Cao | 六槽
   - name: Weapons and tools
+    sources: [3]
     note: "Weapons and everyday tools Baidu Baike names for the Cai Yuming system."
     items:
       - Chuan Pa | 川耙

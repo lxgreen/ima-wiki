@@ -7,29 +7,34 @@ alsoKnownAs: [Liu He Ba Fa, Xinyi Liuhebafa, 心意六合八法, Hua Yue Xin Yi 
 family: Internal arts
 summary: The line of Wu Yihui. The main set in its two parts from Chen Yiren's 1969 book, and what two later teachers' lines name beside it; they do not agree on the extra sets, so both stay.
 sources:
-  - {title: "六合八法拳學 (A Study of Liuhebafa Boxing)", by: "Chen Yiren, translated by Paul Brennan", year: 1969, url: "https://brennantranslation.wordpress.com/2021/05/04/liuhebafa-demonstrated-by-chen-yiren/"}
-  - {title: The Liuhe Bafa Heritage of Tao Pingxiang, by: "Nick Scrima, Kung Fu Today", url: "https://www.kungfutoday.com/six-harmonies-eight-methods-water-boxing/"}
-  - {title: Liu Ho Pa Fa (article 4), by: "liuhopafa.com, line of Wai Lun Choi", url: "https://liuhopafa.com/article-4"}
-  - {title: "六合八法拳 (Liuhebafa)", by: "Baidu Baike", url: "https://baike.baidu.com/item/%E5%85%AD%E5%90%88%E5%85%AB%E6%B3%95%E6%8B%B3"}
+  - {kind: classic, title: "六合八法拳學 (A Study of Liuhebafa Boxing)", by: "Chen Yiren, translated by Paul Brennan", year: 1969, url: "https://brennantranslation.wordpress.com/2021/05/04/liuhebafa-demonstrated-by-chen-yiren/"}
+  - {kind: article, title: The Liuhe Bafa Heritage of Tao Pingxiang, by: "Nick Scrima, Kung Fu Today", url: "https://www.kungfutoday.com/six-harmonies-eight-methods-water-boxing/"}
+  - {kind: school, title: Liu Ho Pa Fa (article 4), by: "liuhopafa.com, line of Wai Lun Choi", url: "https://liuhopafa.com/article-4"}
+  - {kind: reference, title: "六合八法拳 (Liuhebafa)", by: "Baidu Baike", url: "https://baike.baidu.com/item/%E5%85%AD%E5%90%88%E5%85%AB%E6%B3%95%E6%8B%B3"}
 sections:
   - name: Solo set
+    sources: [1, 2]
     note: "The book prints the set in two parts. Tao Pingxiang's line calls it the 66 Postures Form."
     items:
       - Liuhebafa Boxing set, part one | 上段
       - Liuhebafa Boxing set, part two | 下段
   - name: Other sets
+    sources: [3]
     note: "Named in Wai Lun Choi's line, where the animal forms are the basics."
     items: [Twelve Animal set, Tiger versus Dragon fighting form, Swimming Dragon, Mother and Sons Eight Linked Palms]
   - name: Inner work
+    sources: [2]
     note: "Named in Tao Pingxiang's line."
     items:
       - {name: Liuhe Bafa Qigong, hanzi: 桩法, note: "Called Zhuang Fa; nei gong, not standing still."}
       - {name: Hun Yuan Qiu, hanzi: 混元球, note: "Ball exercises."}
   - name: Weapons
+    sources: [2]
     note: "Tao Pingxiang's line says the sword is the art's only weapon."
     items:
       - {name: Qing Long Jian, hanzi: 青龍劍, note: "Green Dragon Sword, earlier Yu Guan Jian 玉關劍."}
   - name: Twelve postures | 十二势
+    sources: [4]
     note: "Baidu Baike names twelve single practices, each after an animal, that run through the set; the set also moves through three levels (三盘), upper, middle and lower."
     items:
       - Dragon | 龙战

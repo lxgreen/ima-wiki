@@ -86,9 +86,21 @@ for (const { file, slug, doc } of d.lineages) {
   }
 }
 
+// Kinds of curriculum source (data/SCHEMA.md). A classic is a manual written by 1980.
+const SOURCE_KINDS = ["classic", "book", "reference", "article", "school", "forum", "video"];
+const CLASSIC_UNTIL = 1980;
+
 for (const { file, slug, doc } of d.curricula) {
   if (doc.id !== slug) err(file, `id ${doc.id} differs from the file name`);
   if (!doc.sources?.length) err(file, "no sources");
+  // What kind each source is, so a reader (and Gong) can tell an old manual from a school's own list.
+  for (const [i, s] of (doc.sources ?? []).entries()) {
+    if (!SOURCE_KINDS.includes(s.kind)) err(file, `source ${i + 1}: kind must be one of ${SOURCE_KINDS.join(", ")}`);
+    if (s.kind === "classic" && !(Number(s.year) <= CLASSIC_UNTIL)) err(file, `source ${i + 1}: a classic needs a year up to ${CLASSIC_UNTIL}`);
+  }
+  for (const s of doc.sections ?? [])
+    for (const n of s.sources ?? [])
+      if (!Number.isInteger(n) || n < 1 || n > (doc.sources ?? []).length) err(file, `section "${s.name}": no source ${n}`);
   for (const t of doc.taughtIn ?? []) {
     if (!lineageIds.has(t.lineage)) err(file, `taughtIn: unknown lineage ${t.lineage}`);
     if (t.person && !people.has(t.person)) err(file, `taughtIn: unknown person ${t.person}`);
