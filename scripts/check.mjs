@@ -43,6 +43,9 @@ for (const p of d.people) {
   checkDates(d.peopleFile, p);
   if ((p.born || p.died) && !p.yearsSource) err(d.peopleFile, `${p.id}: years without yearsSource`);
   if (p.yearsSource && !sourceKeys.has(p.yearsSource)) err(d.peopleFile, `${p.id}: unknown yearsSource ${p.yearsSource}`);
+  // bornSource: the source of the birth year when another source than yearsSource gives it.
+  if (p.bornSource && !p.born) err(d.peopleFile, `${p.id}: bornSource without born`);
+  if (p.bornSource && !sourceKeys.has(p.bornSource)) err(d.peopleFile, `${p.id}: unknown bornSource ${p.bornSource}`);
   // Other readings of the years: each with the sources that give it.
   for (const o of p.otherYears ?? []) {
     checkDates(d.peopleFile, { id: p.id, born: o.born, died: o.died });
@@ -210,6 +213,11 @@ for (const g of d.bibliography) {
 // death in people.yaml, or `deceased` naming a source that says so), or a living teacher's own opt-in
 // recorded as `consent`. Photos only from open sources.
 const NON_FREE = "Non-free (fair use)";
+// Years a bio sentence states outright: "(1900–1970)", "born in 1891", "born on 30 May 1922", "died in
+// January 1993". A circa year ("born about 1937", "in the 1930s") or an age at death is not a year.
+const BIO_RANGE = /\((?:[^()]*?\b)?\d{3,4}\s*[–-]\s*\d{3,4}\)/;
+const BIO_BORN = /\b[Bb]orn\b(?:(?!\b(?:about|around|circa|c\.|aged|or|in the|\d{3,4}s)\b)[^.;])*?\b(?:in|on)\s+(?:\d{1,2}\s+)?(?:[A-Z][a-z]+\s+)?\d{3,4}\b(?!s)/;
+const BIO_DIED = /\b[Dd]ied\b(?:(?!\b(?:about|around|circa|c\.|or|in the)\b)[^.;])*?\b(?:in|on)\s+(?:\d{1,2}\s+)?(?:[A-Z][a-z]+\s+)?\d{3,4}\b(?!s)/;
 const NON_FREE_MAX = 300;
 const PHOTO_LICENCES = new Set(["Public domain", "CC0 1.0", "CC BY 4.0", "CC BY-SA 4.0", "CC BY 3.0", "CC BY-SA 3.0", "CC BY 2.0", "CC BY-SA 2.0"]);
 for (const { file, slug, doc } of d.bios) {
@@ -230,6 +238,12 @@ for (const { file, slug, doc } of d.bios) {
     if (!b.text) err(file, `a bio sentence without text`);
     if (!b.sources?.length) err(file, `"${String(b.text).slice(0, 40)}...": no sources`);
     for (const s of b.sources ?? []) if (!known(s)) err(file, `unknown source ${s}`);
+    // A year of birth or death the bio states belongs in people.yaml too, or the page shows none.
+    if (doc.consent) continue; // a living teacher's own bio: years only as they chose to give them
+    const t = String(b.text ?? "");
+    const range = t.match(BIO_RANGE);
+    if ((range || BIO_BORN.test(t)) && !p.born) err(file, `the bio gives a year of birth but people.yaml has no born for ${doc.id}: "${t.slice(0, 60)}..."`);
+    if ((range || BIO_DIED.test(t)) && !p.died) err(file, `the bio gives a year of death but people.yaml has no died for ${doc.id}: "${t.slice(0, 60)}..."`);
   }
   if (doc.photo) {
     const ph = doc.photo;

@@ -35,7 +35,7 @@ export const sourceClass = (s) => {
 /** Every reading of a person's years: their own, then `otherYears`. [{born?, died?, sources}] */
 export function readingsOf(p) {
   const out = [];
-  if (p?.born || p?.died) out.push({ born: p.born, died: p.died, sources: [p.yearsSource].filter(Boolean) });
+  if (p?.born || p?.died) out.push({ born: p.born, died: p.died, sources: [p.bornSource, p.yearsSource].filter(Boolean) });
   for (const o of p?.otherYears ?? []) out.push({ born: o.born, died: o.died, precision: o.precision, sources: o.sources ?? [] });
   return out;
 }
