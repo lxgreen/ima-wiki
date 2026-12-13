@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { marked } from "marked";
 import { loadData, ROOT, splitItem } from "./data.mjs";
-import { writeBundle, BUNDLE_PATH } from "./bundle.mjs";
+import { writeBundle, BUNDLE_PATH, BUNDLE_FORMATS, bundlePath } from "./bundle.mjs";
 import { readHistory } from "./history.mjs";
 import { groupSources } from "./sources.mjs";
 import { writeHanFont } from "./fonts.mjs";
@@ -89,6 +89,8 @@ const span = (x) => (x?.born || x?.died ? `${x.born ?? "?"}–${x.died ?? ""}` :
 // their page), else what this lineage gives. Plain text: the person's page carries the sources.
 const datesOf = (id, m = {}) => span(people.get(id)) || (m.years ? String(m.years) : span(m));
 // What one lineage's sources say about the years, with refs: shown on the person's page only.
+// A link the sources draw although the two people's years leave no room for it (`doubt: chronology`).
+const doubtTag = (k) => (k?.doubt ? `<span class="kind kind-uncertain">dates do not fit</span>` : "");
 const lineageYears = (m, note) => (m.yearsNote ? note(m.yearsNote) : m.years ? esc(m.years) : span(m));
 
 // Lineage notes cite sources inline: "[S11]", "[S10][S14]", "[S11, unchecked]", "[cdk-ben-lo]", a bare
@@ -479,7 +481,7 @@ function chartHtml(l, tree, what = "lineage") {
       return `<li class="link-${esc(kind)}"><a class="node ghost" href="#p-${esc(id)}" data-jump="${esc(id)}">${esc(people.get(id)?.name ?? id)} <span class="sub" aria-hidden="true">↗</span><span class="sr">, drawn under another teacher: go there</span></a></li>`;
     const y = esc(datesOf(id, memberOf.get(id) ?? {}));
     const tag = via && via.kind !== "disciple" && via.kind !== "student" ? `<span class="kind kind-${esc(via.kind)}">${esc(via.kind)}</span>` : "";
-    const conf = via?.confidence ? `<span class="kind">${esc(via.confidence)} confidence</span>` : "";
+    const conf = (via?.confidence ? `<span class="kind">${esc(via.confidence)} confidence</span>` : "") + doubtTag(via);
     const kids = tree.kids.get(id) ?? [];
     const n = tree.size.get(id) ?? 0;
     const open = depth < OPEN_DEPTH;
@@ -523,7 +525,7 @@ ${lines ? `<h2>${(l.lines ?? []).filter((x) => !x.within).every((x) => kindOf(x)
 <h2>Who taught whom</h2>
 ${chartHelp(l, kinds)}
 ${tree}
-${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span> ${linkNote(k)}</li>`).join("")}</ul>` : ""}
+${other.length ? `<h2>Other ties</h2><ul>${other.map((k) => `<li>${personLink(k.teacher)} and ${personLink(k.student)}: <span class="kind">${esc(k.kind)}</span>${doubtTag(k)} ${linkNote(k)}</li>`).join("")}</ul>` : ""}
 ${curr.length ? `<h2>Curricula taught in this lineage</h2><ul>${curr.map((c) => `<li><a href="/curricula/${c.doc.id}/">${esc(c.doc.name)}</a></li>`).join("")}</ul>` : ""}
 <h2>Sources</h2>
 <ol class="sources">${/* A source's changes field is the research log (how and when it was read): kept in the data,
@@ -597,7 +599,7 @@ ${curr.length ? `<h2>Curricula taught in this ${kindOf(x)}</h2><ul>${curr.map((c
 // The person's own English Wikipedia article, when their years, facts or bio cite it.
 function wikipediaOf(p, bio) {
   const names = new Set([p.name, ...(p.alsoKnownAs ?? [])].map((n) => n.toLowerCase()));
-  const keys = [p.yearsSource, ...(p.facts ?? []).flatMap((f) => f.sources ?? []), ...(bio?.bio ?? []).flatMap((b) => b.sources ?? [])].filter(Boolean);
+  const keys = [p.yearsSource, ...(p.otherYears ?? []).flatMap((o) => o.sources ?? []), ...(p.facts ?? []).flatMap((f) => f.sources ?? []), ...(bio?.bio ?? []).flatMap((b) => b.sources ?? [])].filter(Boolean);
   const local = new Map((bio?.sources ?? []).map((s) => [s.id, s]));
   const out = new Set();
   for (const k of keys) {
@@ -615,16 +617,21 @@ function personPage(p) {
     .map(({ lineage: l, member: m }) => {
       const R = refs(l, `/lineages/${l.id}/`);
       const ref = R.text;
-      const row = (other, k) =>
-        `<li>${personLink(other)} <span class="kind">${esc(k.kind)}</span> <span class="sub">${R.note(k.note, [R.find(k.source ?? l.sources?.[0]?.id)])}</span></li>`;
+      // One row for each person; a tie that several sources draw keeps each source's kind and words.
+      const said = (k) => `<span class="kind">${esc(k.kind)}</span>${doubtTag(k)} <span class="sub">${R.note(k.note, [R.find(k.source ?? l.sources?.[0]?.id)])}</span>`;
+      const rows = (links, who) => {
+        const by = new Map();
+        for (const k of links) by.set(k[who], [...(by.get(k[who]) ?? []), k]);
+        return [...by].map(([other, ks]) => `<li>${personLink(other)} ${ks.map(said).join("; ")}</li>`).join("");
+      };
       const teachers = (l.links ?? []).filter((k) => k.student === p.id);
       const students = (l.links ?? []).filter((k) => k.teacher === p.id);
       const y = lineageYears(m, R.note);
       return `<section class="in-lineage">
 <h2><a href="/lineages/${l.id}/">${esc(l.title)}</a></h2>
 ${y || m.generation != null || m.note ? `<p>${y ? `Years in this lineage's sources: ${y}. ` : ""}${m.generation != null ? `Generation row ${esc(m.generation)}. ` : ""}${m.note ? R.note(m.note) : ""}</p>` : ""}
-${teachers.length ? `<h3>Teachers${sectionLink(`people/${p.id}`, p.name, "add", `Teachers in ${l.title}`, { art: personArt(l, p.id), rel: "teacher" })}</h3><ul>${teachers.map((k) => row(k.teacher, k)).join("")}</ul>` : ""}
-${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", `Students in ${l.title}`, { art: personArt(l, p.id), rel: "student" })}</h3><ul>${students.map((k) => row(k.student, k)).join("")}</ul>` : ""}
+${teachers.length ? `<h3>Teachers${sectionLink(`people/${p.id}`, p.name, "add", `Teachers in ${l.title}`, { art: personArt(l, p.id), rel: "teacher" })}</h3><ul>${rows(teachers, "teacher")}</ul>` : ""}
+${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", `Students in ${l.title}`, { art: personArt(l, p.id), rel: "student" })}</h3><ul>${rows(students, "student")}</ul>` : ""}
 </section>`;
     })
     .join("");
@@ -643,7 +650,9 @@ ${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", 
     return list.length ? `<sup class="fn">${list.map((sid) => `<a href="#bio-${num(sid)}">${num(sid)}</a>`).join(",")}</sup>` : "";
   };
   const yrs = span(p);
-  const yrsHtml = yrs ? `<p>${yrs}${fn([p.yearsSource])}</p>` : "";
+  const mainFn = yrs ? fn([p.yearsSource]) : "";
+  const other = (p.otherYears ?? []).map((o) => `${o.precision === "circa" ? "about " : ""}${span(o)}${o.precision === "estimate" ? " (an estimate)" : ""}${fn(o.sources ?? [])}`);
+  const yrsHtml = yrs ? `<p>${yrs}${mainFn}${other.length ? `. Other sources give ${other.join(", ")}.` : ""}</p>` : "";
   const facts = (bio?.bio?.length ? [] : p.facts ?? []).map((f) => `<li>${esc(f.text)}${fn(f.sources ?? [])}</li>`).join("");
   const sourceList = () => `<ol class="sources bio-sources">${order.map((sid, i) => `<li id="bio-${i + 1}">${sourceCite(local.get(sid) ?? sourceOf(sid))}</li>`).join("")}</ol>`;
   let lifeHtml = "";
@@ -1220,7 +1229,7 @@ writeFileSync(join(OUT, "search.json"), JSON.stringify(search));
 writeFileSync(join(OUT, "stats.json"), JSON.stringify({ pages: pageCount, people: d.people.length, links, lineages: lineages.length, curricula: d.curricula.length }, null, 2));
 const bundle = writeBundle(d, OUT, SITE);
 // Unverified charts stay out of the data file (and so out of Gong and every reuser): only the site shows them.
-for (const f of [BUNDLE_PATH, "search.json"]) {
+for (const f of [...BUNDLE_FORMATS.map(bundlePath), "search.json"]) {
   const out = readFileSync(join(OUT, f), "utf8");
   for (const { doc: c } of charts) if (out.includes(JSON.stringify(c.summary)) || (c.history ?? []).some((h) => out.includes(JSON.stringify(h.text)))) {
     console.error(`${f}: holds the unverified chart "${c.title}"; it must stay out of the data file.`);

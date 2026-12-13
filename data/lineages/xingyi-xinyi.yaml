@@ -875,6 +875,42 @@ sources:
     published: "Bob Lau's own site (boblaumartialarts.wordpress.com); he translated Ling Hanxing's True Transmission preface"
     foundAt: "https://boblaumartialarts.wordpress.com/my-teachers/qian-zhao-hong/"
     changes: "Read on 2026-12-13. A student's page about his own teacher: attributed, not asserted. Used: Qian Zhao Hong, a Shanghai martial artist and Xin Yi teacher, started martial arts at eight and learned from Lu Songgao among others; Bob Lau calls him his teacher (a six-day intensive Qian taught in Malmo in April 2008). Its My Teachers section also lists George Xu (Taijiquan and Xin Yi Liu He Quan). Facts only."
+  - id: "ihchina-xingyiquan-shenzhou"
+    title: "形意拳 (Shenzhou, Hebei), national list of intangible cultural heritage, 2nd batch (2008), item 798, Ⅵ-26"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/Article/Index/detail?id=13826"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-liang-xiaofeng"
+    title: "\"梁晓峰\", representative bearer of 心意拳 (Jinzhong, Shanxi), national list of intangible cultural heritage, 3rd batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2534.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-mu-jinqiao"
+    title: "\"穆金桥\", representative bearer of 心意拳 (Qi County, Shanxi), national list of intangible cultural heritage, 5th batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2572.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-mai-xishan"
+    title: "\"买西山\", representative bearer of 心意六合拳 (Zhoukou, Henan), national list of intangible cultural heritage, 3rd batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2535.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-li-rubo"
+    title: "\"李洳波\", representative bearer of 心意六合拳 (Luohe, Henan), national list of intangible cultural heritage, 4th batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2545.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "enwp-cao-jiwu"
+    title: "\"Cao Jiwu\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Cao_Jiwu"
+    changes: "Read on 2026-12-13 for the chronology review (issue 114): his years, the military examination, his teacher and students, and the doubts the article reports. The article gives 1662-1722 in its text and both 1698 and 1722 as the year of death elsewhere."
+  - id: "wsyj-dai-xinyi"
+    title: "戴氏心意拳起源发展与现状分析"
+    creators: [Wang Jianguo]
+    published: "武术研究 (Wushu Research), 2014; read at fx361.com"
+    foundAt: "https://m.fx361.com/news/2014/0330/12395735.html"
+    changes: "Read on 2026-12-13 for the chronology review (issue 114): the opening sections on the origin story and the founding of Dai family Xinyiquan. The rest of the article sits behind a login and was not read."
+
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -911,7 +947,7 @@ people:
   - {id: "yue-fei", note: "Legendary founder; the chart joins him to Ji Longfeng with a striped line."}
   - {id: "the-shaolin-temple", note: "Drawn as a green box, joined to Ji Longfeng by a two-way arrow marked \"Knowledge exchange\"."}
   - {id: "ji-longfeng", years: "1602–1683 or 1588–1662", yearsNote: "1602–1683 [zhwp-ji-jike][bdbk-ji-jike]; 1602–1680 [bdbk-xingyiquan]; 1588–1662 in English Wikipedia", note: "cdk-xingyi-yiquan gives 1602-1683 or 1588-1682. iaw-xingyi-history thinks he, not Yue Fei, most likely made the art, drawing on writings credited to Yue Fei."}
-  - {id: "cao-jiwu", yearsNote: "1665–1698 in Wikidata; 1671–1706 [bdbk-cao-yuewei], under the name 曹曰玮, military top graduate of 1694, died aged 36", years: "1665–1698 or 1671–1706"}
+  - {id: "cao-jiwu", yearsNote: "1665–1698 in Wikidata; 1671–1706 [bdbk-cao-yuewei], under the name 曹曰玮, military top graduate of 1694, died aged 36; 1662–1722 [enwp-cao-jiwu]", years: "1665–1698 or 1671–1706", note: "That Cao Jiwu is the military graduate Cao Yuewei 曹曰玮 is Baidu Baike's reading [bdbk-cao-yuewei]; English Wikipedia tells the same career under the name Cao Jiwu [enwp-cao-jiwu]. Under every reading of his years he died before Dai Longbang and Ma Xueli were grown, and long before Dai Erlu was born: see those links. Dai Longbang's preface has Ji Longfeng teach Cao for twelve years at Qiupu and Cao teach Dai for ten at Chizhou, and many scholars doubt the preface [wsyj-dai-xinyi]. Some historians say Cao did not teach Dai and had no tie to Xinyiquan at all [cfi-dai-history]."}
   - {id: "li-shiming"}
   - {id: "dai-lingbang"}
   - {id: "dai-longbang", yearsNote: "About 1732–1801 on the chart; 1720–1801 in Wikidata; years unknown, estimated by some at 1713–1803 [bdbk-dai-longbang]", born: 1732, died: 1801}
@@ -1233,7 +1269,7 @@ people:
   - {id: "liang-shuang"}
   - {id: "yang-shen"}
   - {id: "liu-lianxing"}
-  - {id: "li-yongguang"}
+  - {id: "li-yongguang", note: "A namesake of the Taihe Quan teacher of Wudang (the same characters, 李永光). Nothing found ties the two, so they stay two records."}
   - {id: "guan-xuezhi"}
   - {id: "sun-ximin"}
   - {id: "sun-haibao"}
@@ -1543,20 +1579,32 @@ people:
   - {id: "ju-hao", note: "Hebei style [vm-wu-chaoxiang]."}
   - {id: "bob-lau", note: "Translated the preface of Ling Hanxing's True Transmission [bl-qian-zhaohong]."}
   - {id: "nelson-ferreira", note: "Head of the Zhong Yi Kung Fu Association, Madison, Wisconsin [vm-wu-chaoxiang]."}
+  - {id: "liang-xiaofeng"}
+  - {id: "xu-ziqing"}
+  - {id: "ma-chaodong"}
+  - {id: "zhao-yu"}
+  - {id: "mu-jinqiao"}
+  - {id: "duan-xian"}
+  - {id: "mai-xishan"}
+  - {id: "mai-wenzeng"}
+  - {id: "liu-zhiqi"}
+  - {id: "chen-jingxian"}
+  - {id: "li-rubo"}
+  - {id: "lu-ruifang"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
   - {teacher: the-shaolin-temple, student: li-shiming, kind: exchange, confidence: low, note: "A branch of the \"Knowledge exchange\" arrow points down to Li Shiming; what it means is not stated."}
-  - {teacher: ji-longfeng, student: cao-jiwu, kind: disciple}
+  - {teacher: ji-longfeng, student: cao-jiwu, kind: disciple, note: "Their years fit only under some readings: Ji Longfeng is given 1588–1662 or 1602–1683, Cao Jiwu 1662–1722, 1665–1698 or 1671–1706. Also: wsyj-dai-xinyi (twelve years at Qiupu, as Dai Longbang's preface tells it). Also: enwp-cao-jiwu."}
   - {teacher: ji-longfeng, student: li-shiming, kind: disciple}
   - {teacher: cao-jiwu, student: dai-lingbang, kind: disciple}
-  - {teacher: cao-jiwu, student: dai-longbang, kind: disciple, note: "Also: cfi-dai-history (the common belief; some historians say Cao did not teach Dai)."}
-  - {teacher: cao-jiwu, student: ma-xueli, kind: disciple}
+  - {teacher: cao-jiwu, student: dai-longbang, kind: disciple, doubt: chronology, note: "The dates do not fit: Cao's death is given as 1698, 1706 or 1722 and Dai's birth as about 1713, 1720 or 1732, so Dai was a small child at most when Cao died; a generation may be missing. Also: cfi-dai-history (the common belief; some historians say Cao did not teach Dai). Also: wsyj-dai-xinyi (ten years at Chizhou, as Dai's own preface tells it; the study adds that many scholars doubt the preface). Also: enwp-cao-jiwu (later research, it adds, says Cao did not teach Dai)."}
+  - {teacher: cao-jiwu, student: ma-xueli, kind: disciple, doubt: chronology, note: "The dates do not fit: Ma Xueli is given 1714–1790 [cdk-kennedy-xingyi-manuals] and Cao's death 1698, 1706 or 1722. English Wikipedia lists Ma among Ji Longfeng's disciples, not Cao's [enwp-cao-jiwu]; Ma's descendants name an unknown wandering master [cfi-xinyi-liuhe]."}
   - {teacher: li-shiming, student: ma-xueli, kind: disciple}
   - {teacher: dai-longbang, student: dai-erlu, kind: disciple, note: "Also: cfi-guo-weihan (father and son, per the Dai family chronicles)."}
   - {teacher: dai-longbang, student: dai-dalu, kind: disciple, note: "Also: cfi-guo-weihan (father and son, per the Dai family chronicles)."}
   - {teacher: dai-longbang, student: guo-weihan, kind: disciple, note: "Also: cfi-guo-weihan (Cao Jizhi, Gao Jiangheng and the Dai family say so)."}
-  - {teacher: cao-jiwu, student: dai-erlu, kind: student, confidence: medium, source: blue-jade-lineages, note: "The Blue Jade page goes from Cao Jiwu straight to Dai Wenxiong and Guo Weihan; the chart puts Dai Longbang between them. Kept as the page has it."}
+  - {teacher: cao-jiwu, student: dai-erlu, kind: student, confidence: medium, doubt: chronology, source: blue-jade-lineages, note: "The Blue Jade page goes from Cao Jiwu straight to Dai Wenxiong and Guo Weihan; the chart puts Dai Longbang between them. Kept as the page has it. The dates do not fit: Dai Erlu is given 1778–1873 and Cao died by 1722 at the latest, so the page's chain skips at least a generation."}
   - {teacher: cao-jiwu, student: guo-weihan, kind: student, confidence: medium, source: blue-jade-lineages, note: "The Blue Jade page goes from Cao Jiwu straight to Dai Wenxiong and Guo Weihan; the chart puts Dai Longbang between them. Kept as the page has it."}
   - {teacher: dai-erlu, student: dai-dalu, kind: exchange, note: Arrows in both directions.}
   - {teacher: dai-dalu, student: guo-weihan, kind: exchange, note: Arrows in both directions.}
@@ -1630,9 +1678,9 @@ links:
   - {teacher: george-xu, student: neil-ripsky, kind: disciple}
   - {teacher: george-xu, student: jason-argos, kind: disciple, confidence: medium, note: "Drawn in yellow, the lower part striped; the chart does not say what that means."}
   - {teacher: li-luoneng, student: che-yizhai, kind: disciple, note: "Also: cfi-che-xingyi (from 1856), iaw-xingyi-history, bj-li-luoneng (his first disciple, 1856). Also: zhwp-che-yonghong, bdbk-li-luoneng (formal disciple in 1856)."}
-  - {teacher: li-luoneng, student: li-taihe, kind: disciple, note: "Also: zhwp-li-luoneng (his son)."}
-  - {teacher: li-luoneng, student: liu-qilan, kind: disciple, note: "Also: iaw-xingyi-history. Also: zhwp-li-luoneng, bdbk-liu-qilan."}
-  - {teacher: li-luoneng, student: guo-yunshen, kind: disciple, note: "Also: cfi-di-guoyong-2, iaw-xingyi-history. Also: zhwp-guo-yunshen, bdbk-guo-yunshen."}
+  - {teacher: li-luoneng, student: li-taihe, kind: disciple, note: "Also: zhwp-li-luoneng (his son). Also: ihchina-xingyiquan-shenzhou."}
+  - {teacher: li-luoneng, student: liu-qilan, kind: disciple, note: "Also: iaw-xingyi-history. Also: zhwp-li-luoneng, bdbk-liu-qilan. Also: ihchina-xingyiquan-shenzhou."}
+  - {teacher: li-luoneng, student: guo-yunshen, kind: disciple, note: "Also: cfi-di-guoyong-2, iaw-xingyi-history. Also: zhwp-guo-yunshen, bdbk-guo-yunshen. Also: ihchina-xingyiquan-shenzhou."}
   - {teacher: li-luoneng, student: he-yunheng, kind: disciple, note: "Also: zhwp-li-luoneng, bdbk-he-yunheng (with Li Guangheng)."}
   - {teacher: li-luoneng, student: bai-xiyuan, kind: disciple, note: "Also: zhwp-li-luoneng, bdbk-bai-xiyuan."}
   - {teacher: li-luoneng, student: song-shirong, kind: disciple, note: "Also: iaw-xingyi-history. Also: zhwp-song-shirong, zhwp-li-luoneng."}
@@ -1753,7 +1801,7 @@ links:
   - {teacher: guo-yunshen, student: huang-gin-yi, kind: disciple}
   - {teacher: guo-yunshen, student: sun-lutang, kind: student, note: Dotted line.}
   - {teacher: guo-yunshen, student: shang-yunxiang, kind: student, note: "Dotted line. Also: cfi-di-guoyong-1 (Guo passed many methods to Shang). Also: zhwp-shang-yunxiang."}
-  - {teacher: guo-yunshen, student: wang-xiangzhai, kind: student, note: "Dotted line. cdk-xingyi-yiquan doubts it: Wang Xuanjie's book has Wang begin with Guo in 1904, aged 14, but Guo died in 1898 or 1901; Wang later went through the bai shi ceremony before Guo's grave. Also: bdbk-wang-xiangzhai, bdbk-guo-yunshen."}
+  - {teacher: guo-yunshen, student: wang-xiangzhai, kind: student, note: "Dotted line. cdk-xingyi-yiquan doubts it: Wang Xuanjie's book has Wang begin with Guo in 1904, aged 14, but Guo died in 1898 or 1901; Wang later went through the bai shi ceremony before Guo's grave. Also: bdbk-wang-xiangzhai, bdbk-guo-yunshen. Also: ihchina-xingyiquan-shenzhou (calls Wang Xiangzhai Guo Yunshen's disciple)."}
   - {teacher: li-kuiyuan, student: sun-lutang, kind: disciple}
   - {teacher: li-bao, student: wang-xiangzhai, kind: informal, note: "Thick arrow. cdk-xingyi-yiquan reads it as a teacher link: Li Bao (Li Zhenshan), a disciple of Guo Yunshen, was Wang's real teacher."}
   - {teacher: huang-gin-yi, student: kuo-lien-ying, kind: disciple}
@@ -2276,3 +2324,14 @@ links:
   - {teacher: wu-chaoxiang, student: nelson-ferreira, kind: student, source: vm-wu-chaoxiang}
   - {teacher: "qian-zhahong", student: "bob-lau", kind: "student", source: "bl-qian-zhaohong", note: "Xin Yi; 'my teacher'."}
   - {teacher: "george-xu", student: "bob-lau", kind: "student", source: "bl-qian-zhaohong", note: "Listed under My Teachers; Taijiquan and Xin Yi Liu He Quan."}
+  - {teacher: "xu-ziqing", student: "liang-xiaofeng", kind: "student", source: "ihchina-liang-xiaofeng", note: "Xinyiquan."}
+  - {teacher: "ma-chaodong", student: "liang-xiaofeng", kind: "student", source: "ihchina-liang-xiaofeng", note: "Xinyiquan."}
+  - {teacher: "zhao-yu", student: "liang-xiaofeng", kind: "student", source: "ihchina-liang-xiaofeng", note: "Xinyiquan."}
+  - {teacher: "wang-yinghai", student: "liang-xiaofeng", kind: "student", source: "ihchina-liang-xiaofeng", note: "Xinyiquan."}
+  - {teacher: "duan-xian", student: "mu-jinqiao", kind: "disciple", source: "ihchina-mu-jinqiao", note: "Xinyiquan of Qi County; at the age of thirteen."}
+  - {teacher: "mai-wenzeng", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "Family. His father, from the age of eight."}
+  - {teacher: "liu-zhiqi", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "Called a noted teacher of eastern Henan."}
+  - {teacher: "chen-jingxian", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "Called a noted teacher of eastern Henan."}
+  - {teacher: "mai-jinkui", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "From 1962. Family: his grandfather's brother, whom the page calls the eighth-generation heir."}
+  - {teacher: "lu-ruifang", student: "li-rubo", kind: "disciple", source: "ihchina-li-rubo", note: "From 1962: Xinyi Liuhe Quan and Chaquan."}
+  - {teacher: "wang-peisheng", student: "li-rubo", kind: "disciple", source: "ihchina-li-rubo", note: "From 1990: Wu style Taijiquan, Xingyiquan and qigong."}

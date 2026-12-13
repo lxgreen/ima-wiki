@@ -30,7 +30,9 @@ credit. The classic texts themselves are on the [Texts](/books/) page, with book
 - **How to get it.** All the records are in one file, [/data/v1.json](/data/v1.json): people,
   lineages, curricula, classic texts and bios (with their photos' addresses and licences), rebuilt on
   every change. Its `version` changes exactly when the data changes, and each lineage states its
-  licence. The same records are YAML files in the
+  licence. [/data/v2.json](/data/v2.json) is the fuller form: every link names its source and the
+  sources its note cites, a link whose dates do not fit is marked, and a person carries every reading
+  of their years, each with its sources. The same records are YAML files in the
   [repository](https://github.com/lxgreen/ima-wiki/tree/main/data), and [Recently added](/recent/)
   has a feed of changes, [/recent.xml](/recent.xml).
 - **Who uses it.** [Gong](https://gong-fu.app), a practice tracker for students and teachers, builds

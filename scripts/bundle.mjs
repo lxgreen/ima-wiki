@@ -1,14 +1,24 @@
-// The whole data set as one JSON file, for anyone who reuses it: dist/data/v1.json.
-// `format` is the shape of this file (a new shape gets a new file name, v2.json, and v1 stays);
+// The whole data set as JSON files, for anyone who reuses it: dist/data/v1.json and v2.json.
+// `format` is the shape of a file (a new shape gets a new file name and the old one stays);
 // `version` is a hash of the data, so it changes exactly when the data changes. The records are the
 // YAML files as they are (comments left out), each lineage with its licence spelled out. Bios come
 // with their photo's address on the site (`photo.url`); a photo keeps the licence its source gives it.
+//
+// Format 1 is frozen: readers check it strictly, so fields added to the data later are left out of it.
+// Format 2 carries everything, and says outright what format 1 leaves to be worked out: every link
+// names its `source` (never "the first listed") and the sources its note cites (`cited`), a link
+// whose dates do not fit says so (`doubt`), a person carries every reading of their years
+// (`otherYears`, each with its sources) and the namesakes they are not (`distinctFrom`), a source
+// names the sources it repeats (`derivedFrom`), and a line its `kind` and the line it is `within`.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
+import { linkSources } from "./audit.mjs";
 
+export const BUNDLE_FORMATS = [1, 2];
 export const BUNDLE_FORMAT = 1;
-export const BUNDLE_PATH = `data/v${BUNDLE_FORMAT}.json`;
+export const bundlePath = (format) => `data/v${format}.json`;
+export const BUNDLE_PATH = bundlePath(BUNDLE_FORMAT);
 
 const LICENCES = {
   "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -16,12 +26,23 @@ const LICENCES = {
 };
 
 /** The bundle object for loadData()'s result. Unverified charts (data/unverified/) are left out on purpose. */
-export function makeBundle(d, site) {
+export function makeBundle(d, site, format = BUNDLE_FORMAT) {
+  const full = format >= 2;
+  const lineage = (doc) => ({
+    ...doc,
+    sources: full ? doc.sources : (doc.sources ?? []).map(({ derivedFrom, ...s }) => s),
+    // Format 1 lines are {id, name, startsAt}.
+    ...(doc.lines ? { lines: full ? doc.lines : doc.lines.map(({ kind, within, ...x }) => x) } : {}),
+    // A link without `source` is on the lineage's first source: written out, so no reader has to know.
+    links: (doc.links ?? []).map(({ doubt, ...k }) => {
+      const { source, cited } = linkSources(doc, k);
+      return full ? { ...k, source, ...(cited.length ? { cited } : {}), ...(doubt ? { doubt } : {}) } : { ...k, source };
+    }),
+    license: doc.license ?? "CC0-1.0",
+  });
   const data = {
-    people: { schema: 1, sources: d.peopleSources, people: d.people },
-    // Format 1 lines are {id, name, startsAt}; a line's `kind` and `within` (art, line inside an art)
-    // stay on the site until the format grows, so readers with a strict format 1 keep working.
-    lineages: d.lineages.map(({ doc }) => ({ ...doc, ...(doc.lines ? { lines: doc.lines.map(({ kind, within, ...x }) => x) } : {}), license: doc.license ?? "CC0-1.0" })),
+    people: { schema: 1, sources: d.peopleSources, people: full ? d.people : d.people.map(({ otherYears, distinctFrom, ...p }) => p) },
+    lineages: d.lineages.map(({ doc }) => lineage(doc)),
     curricula: d.curricula.map(({ doc }) => doc),
     books: d.books.map(({ doc }) => doc).filter((b) => b.id),
     bios: d.bios.map(({ doc }) =>
@@ -30,7 +51,7 @@ export function makeBundle(d, site) {
   };
   const version = createHash("sha256").update(JSON.stringify(data)).digest("hex").slice(0, 16);
   return {
-    format: BUNDLE_FORMAT,
+    format,
     version,
     site,
     source: "https://github.com/lxgreen/ima-wiki",
@@ -41,10 +62,13 @@ export function makeBundle(d, site) {
   };
 }
 
-/** Writes the bundle into the built site; returns it. */
+/** Writes every format into the built site; returns format 1 (the site's citations use its version). */
 export function writeBundle(d, outDir, site) {
-  const bundle = makeBundle(d, site);
   mkdirSync(join(outDir, "data"), { recursive: true });
-  writeFileSync(join(outDir, BUNDLE_PATH), JSON.stringify(bundle));
-  return bundle;
+  const [first] = BUNDLE_FORMATS.map((format) => {
+    const bundle = makeBundle(d, site, format);
+    writeFileSync(join(outDir, bundlePath(format)), JSON.stringify(bundle));
+    return bundle;
+  });
+  return first;
 }

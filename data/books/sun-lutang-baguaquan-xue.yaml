@@ -15,7 +15,7 @@ claims:
   - {teacher: {id: dong-haichuan}, student: {id: yin-fu}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: dong-haichuan}, student: {id: ma-weiqi}, kind: student, note: "the text prints 馬維祺", source: brennan-sun-bagua}
   - {teacher: {id: dong-haichuan}, student: {name: "Wei Ji", hanzi: "魏吉"}, kind: student, source: brennan-sun-bagua}
-  - {teacher: {id: dong-haichuan}, student: {name: "Song Yongxiang", hanzi: "宋永祥"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: dong-haichuan}, student: {id: song-yongxiang}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: dong-haichuan}, student: {id: song-changrong}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: dong-haichuan}, student: {id: liu-fengchun}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: dong-haichuan}, student: {id: liang-zhenpu}, kind: student, note: "the text prints 梁振普", source: brennan-sun-bagua}
@@ -36,7 +36,7 @@ claims:
   - {teacher: {id: cheng-tinghua}, student: {id: sun-lutang}, kind: student, note: "Sun came to Beijing and learned from him", source: brennan-sun-bagua}
   - {teacher: {id: cheng-tinghua}, student: {name: "Zhang Yukui", hanzi: "張玉魁"}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: cheng-tinghua}, student: {name: "Han Qiying", hanzi: "韓奇英"}, kind: student, source: brennan-sun-bagua}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Feng Junyi", hanzi: "馮俊義"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: cheng-tinghua}, student: {id: feng-junyi}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: cheng-tinghua}, student: {name: "Kan Lingfeng", hanzi: "闞齡峯"}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: cheng-tinghua}, student: {name: "Zhou Xiang", hanzi: "周祥"}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: cheng-tinghua}, student: {name: "Li Hanzhang", hanzi: "李漢章"}, kind: student, source: brennan-sun-bagua}

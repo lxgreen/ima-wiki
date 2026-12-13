@@ -602,6 +602,26 @@ sources:
     published: "Chapter 2 of Chinese Combatives: An Anthology (Via Media Publishing)"
     foundAt: "https://www.viamediapublishing.com/product-page/chinese-combatives-an-anthology"
     changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Fu Yonghui (Fu Wing Fei) born 1911 in Mapo village, Henan; studied with his father in Beijing under Jia Fengming (Jia Qishen), a student of Dong Haichuan; sword with Li Jinglin and Guo Qifeng; bajiquan and spear with Li Shuwen; bajiquan with Huo Diange; taijiquan and xingyiquan with Sun Lutang; most influenced, after his father, by Yang Chengfu; sixiangquan (four images fist) is part of the Fu system. Facts only."
+  - id: "ihchina-liu-jingru"
+    title: "\"刘敬儒\", representative bearer of 八卦掌 (Xicheng, Beijing), national list of intangible cultural heritage, 5th batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2570.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-sun-zhijun"
+    title: "\"孙志均\", representative bearer of 八卦掌 (Xicheng, Beijing), national list of intangible cultural heritage, 4th batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2543.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-ren-wenzhu"
+    title: "\"任文柱\", representative bearer of 八卦掌 (Langfang, Hebei), national list of intangible cultural heritage, 3rd batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2531.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-baguazhang"
+    title: "八卦掌 (Beijing), national list of intangible cultural heritage, 3rd batch (2011), item 797, Ⅵ-25"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/13824/"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -877,27 +897,34 @@ people:
   - {id: "zheng-yunpeng", note: "Learned from 1982, travelling between Dangshan and Shanghai; taught in Dangshan from 1988 and founded the Suzhou (Anhui) Xingyi Bagua Zhang research society in 2006 [bdbk-xingyi-baguazhang]."}
   - {id: "guo-zhaohui", note: "Head of the Suzhou (Anhui) Xingyi Bagua Zhang research society [bdbk-xingyi-baguazhang]."}
 
+  - {id: "zhuang-hui"}
+  - {id: "shang-yu"}
+  - {id: "han-yanwu"}
+  - {id: "ren-shouran"}
+  - {id: "sun-huixiang"}
+  - {id: "wang-deming"}
+  - {id: "ge-chunyan"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
   - {teacher: "bi-chengxia", student: "dong-haichuan", kind: "legendary", source: "s8", note: "Also: S21. ✔ on [S8] only. Held by the Han Muxia and Gao Yisheng lines, rejected by other sources [S8]; YMAA version names Dong Menglin [S21]. Also: cfi-bapanzhang (the third of Dong Linmeng's disciples, Dong Hanqing, is said to be another name of Dong Haichuan)."}
   - {teacher: "guo-yuanji", student: "dong-haichuan", kind: "legendary", source: "s11", note: "Low-reliability aggregate site, unsourced."}
   - {teacher: "quanzhen-longmen", student: "dong-haichuan", kind: "uncertain", source: "s9", note: "Disputed. Also: S17. Kang Gewu's field research (1979–81 [S7] / 1980–82 [S9]): Dong may have joined the school; called the most widely accepted reconstruction [S17], \"not without gaps\" [S17]; Kang could not determine where Dong went [S9]."}
-  - {teacher: "dong-haichuan", student: "yin-fu", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it)."}
-  - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-cheng-tinghua."}
-  - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]. Also: cfi-ma-chuanxu. Also: tl-liang-zhenpu, tl-tradition. Also: bdbk-liang-zhenpu, bdbk-liang-style."}
+  - {teacher: "dong-haichuan", student: "yin-fu", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: ihchina-baguazhang."}
+  - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-cheng-tinghua. Also: ihchina-baguazhang."}
+  - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]. Also: cfi-ma-chuanxu. Also: tl-liang-zhenpu, tl-tradition. Also: bdbk-liang-zhenpu, bdbk-liang-style. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "ma-weiqi", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-ma-weiqi."}
-  - {teacher: "dong-haichuan", student: "shi-jidong", kind: "student", source: "s1", note: "Also: S8. Also: zhwp-shi-jidong, bdbk-shi-jidong."}
+  - {teacher: "dong-haichuan", student: "shi-jidong", kind: "student", source: "s1", note: "Also: S8. Also: zhwp-shi-jidong, bdbk-shi-jidong. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "ma-gui", kind: "uncertain", source: "s1", note: "Disputed. Also: S3. ✔ on [S3]. Listed as Dong's student by en.wikipedia [S1][S3]; Kung Fu Tea calls Ma Gui a senior disciple of Yin Fu [S16]."}
   - {teacher: "dong-haichuan", student: "song-changrong", kind: "student", source: "s1", note: "Also: S8. ✔ on [S1]. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it)."}
-  - {teacher: "dong-haichuan", student: "liu-fengchun", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-liu-fengchun."}
-  - {teacher: "dong-haichuan", student: "liu-baozhen", kind: "student", source: "s1", note: "Also: cfi-bapanzhang (Disputed: Prof. Kang Gewu says Bapanzhang came from Dong through Liu Baozhen; Bapanzhang practitioners say it grew apart from Dong)."}
+  - {teacher: "dong-haichuan", student: "liu-fengchun", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-liu-fengchun. Also: ihchina-baguazhang."}
+  - {teacher: "dong-haichuan", student: "liu-baozhen", kind: "student", source: "s1", note: "Also: cfi-bapanzhang (Disputed: Prof. Kang Gewu says Bapanzhang came from Dong through Liu Baozhen; Bapanzhang practitioners say it grew apart from Dong). Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "liu-dekuan", kind: "disciple", source: "s1", note: "\"Listed as disciple\" [S1]. Also: zhwp-liu-dekuan, bdbk-liu-dekuan."}
-  - {teacher: "dong-haichuan", student: "fan-zhiyong", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua. Also: zhwp-fan-zhiyong."}
+  - {teacher: "dong-haichuan", student: "fan-zhiyong", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua. Also: zhwp-fan-zhiyong. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "jia-qishan", kind: "student", source: "s16"}
   - {teacher: "dong-haichuan", student: "fu-zhensong", kind: "uncertain", source: "s3", note: "Disputed. Also: S16. en.wikipedia lists him among those taught by Dong [S3]; Kung Fu Tea says he was not a direct Dong student: his teacher was Jia Qishan [S16]."}
   - {teacher: "dong-haichuan", student: "li-cunyi", kind: "student", source: "s7", note: "Also: S21."}
-  - {teacher: "dong-haichuan", student: "zhang-zhankui", kind: "student", source: "s7", note: "Also: S21. zh.wikipedia says he learned bagua via Cheng Tinghua \"on Dong's behalf at Dong's grave\" [S2]. Cheng Tinghua accepted him for Dong after Dong's death [zhwp-zhang-zhankui][bdbk-zhang-zhankui]."}
+  - {teacher: "dong-haichuan", student: "zhang-zhankui", kind: "student", source: "s7", note: "Also: S21. zh.wikipedia says he learned bagua via Cheng Tinghua \"on Dong's behalf at Dong's grave\" [S2]. Cheng Tinghua accepted him for Dong after Dong's death [zhwp-zhang-zhankui][bdbk-zhang-zhankui]. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "han-fushun", kind: "student", source: "s7", note: "Also: S21."}
   - {teacher: "dong-haichuan", student: "wei-jixiang", kind: "student", source: "s8"}
   - {teacher: "dong-haichuan", student: "gu-buyun", kind: "student", source: "s8"}
@@ -959,7 +986,7 @@ links:
   - {teacher: "li-cunyi", student: "hao-enguang", kind: "student", source: "cfi-liu-jingru"}
   - {teacher: "li-wenbiao", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Also: bdbk-luo-xingwu."}
   - {teacher: "hao-enguang", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Xingyi; the sentence links Luo to both Li Wenbiao and Hao Enguang."}
-  - {teacher: "luo-xingwu", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Baguazhang and Hebei Xingyiquan, from 1957."}
+  - {teacher: "luo-xingwu", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Baguazhang and Hebei Xingyiquan, from 1957. Also: ihchina-liu-jingru (from 1957)."}
   - {teacher: "he-zhongqi", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Yin style. He Zhongqi is called Yin Fu's grandson."}
   - {teacher: "zhang-zhankui", student: "qiu-zhihe", kind: "student", source: "cfi-liu-jingru", note: "Also called a student of Wang Xiangzhai."}
   - {teacher: "qiu-zhihe", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Baguazhang and Luoxuanquan."}
@@ -993,8 +1020,8 @@ links:
   - {teacher: "li-zhenqing", student: "ren-zhicheng", kind: "student", source: "cfi-bapanzhang", note: "One of his three best-known students."}
   - {teacher: "xiao-haibo", student: "lu-zhongren", kind: "student", source: "cfi-bapanzhang", note: "his best-known student; Lu also wrote as Zheng Wen Also: rsf-lu-zhongren."}
   - {teacher: "ren-zhicheng", student: "gao-junkui", kind: "student", source: "cfi-bapanzhang", note: "Wrote down Ren's dictated book."}
-  - {teacher: "gao-junkui", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Ren Wenzhu is called Ren Zhicheng's grand-disciple. Also: bdbk-ren-wenzhu."}
-  - {teacher: "liu-hushan", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Also: bdbk-ren-wenzhu."}
+  - {teacher: "gao-junkui", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Ren Wenzhu is called Ren Zhicheng's grand-disciple. Also: bdbk-ren-wenzhu. Also: ihchina-ren-wenzhu."}
+  - {teacher: "liu-hushan", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Also: bdbk-ren-wenzhu. Also: ihchina-ren-wenzhu."}
   - {teacher: "liu-baozhen", student: "guo-mengshen", kind: "disciple", source: "cfi-bapanzhang"}
   - {teacher: "li-ziming", student: "dan-vercammen", kind: "student", source: "tl-li-ziming", note: "In Li's last teaching years. Also: tl-vercammen, tl-tradition."}
   - {teacher: "li-ziming", student: "an-woestenborghs", kind: "informal", source: "tl-woestenborghs", note: "Seminars and meetings; the tradition page calls it an encounter, not formal training [tl-tradition]."}
@@ -1110,9 +1137,9 @@ links:
   - {teacher: "gong-baotian", student: "gong-shuang", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
   - {teacher: "cheng-tinghua", student: "cheng-yougong", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
   - {teacher: "cheng-tinghua", student: "cheng-yousheng", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
-  - {teacher: "cheng-tinghua", student: "feng-junyi", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
+  - {teacher: "cheng-tinghua", student: "feng-junyi", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: S13 (Sun Lutang names him among those who, like himself, learned from Cheng in person). Also: masters-chart."}
   - {teacher: "liang-zhenpu", student: "tian-jinfeng", kind: "student", source: "zhwp-liang-zhenpu", note: "Also: masters-chart."}
-  - {teacher: "dong-haichuan", student: "song-yongxiang", kind: "student", source: "zhwp-dong-haichuan", note: "Named on the memorial inscription. Also: masters-chart."}
+  - {teacher: "dong-haichuan", student: "song-yongxiang", kind: "student", source: "zhwp-dong-haichuan", note: "Named on the memorial inscription. Also: S13 (in Sun Lutang's list of Dong's students). Also: masters-chart."}
   - {teacher: "gao-yisheng", student: "he-kecai", kind: "student", source: "zhwp-gao-yisheng", note: "Also: masters-chart."}
   - {teacher: "gao-yisheng", student: "wu-mengxia", kind: "student", source: "zhwp-gao-yisheng", note: "Also: masters-chart."}
   - {teacher: "fu-zhensong", student: "lin-chaozhen", kind: "student", source: "zhwp-fu-zhensong", note: "Also: masters-chart."}
@@ -1152,9 +1179,9 @@ links:
   - {teacher: "gu-buyun", student: "guo-gumin", kind: "informal", source: "bdbk-guo-gumin"}
   - {teacher: "guo-gumin", student: "zhuge-jiabao", kind: "student", source: "bdbk-guo-gumin"}
   - {teacher: "guo-gumin", student: "gao-ziying", kind: "student", source: "bdbk-guo-gumin"}
-  - {teacher: "cheng-youxin", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: bdbk-cheng-youxin."}
-  - {teacher: "cheng-yousheng", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun"}
-  - {teacher: "liu-ziyang", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun"}
+  - {teacher: "cheng-youxin", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: bdbk-cheng-youxin. Also: ihchina-sun-zhijun (from 1946)."}
+  - {teacher: "cheng-yousheng", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946)."}
+  - {teacher: "liu-ziyang", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946)."}
   - {teacher: "gong-baotian", student: "wang-mingqu", kind: "student", source: "zhwp-gong-baotian"}
   - {teacher: "fu-zhensong", student: "liang-richu", kind: "student", source: "zhwp-fu-zhensong"}
   - {teacher: "fu-zhensong", student: "ma-riqing", kind: "student", source: "zhwp-fu-zhensong"}
@@ -1168,3 +1195,10 @@ links:
   - {teacher: "xu-liansheng", student: "zheng-yunpeng", kind: "student", source: "bdbk-xingyi-baguazhang"}
   - {teacher: "zheng-yunpeng", student: "guo-zhaohui", kind: "student", source: "bdbk-xingyi-baguazhang", note: "From 1996."}
   - {teacher: "jia-qishan", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui", note: "With his father, in Beijing; the source calls the teacher Jia Fengming (Jia Qishen), a student of Dong Haichuan."}
+  - {teacher: "liu-jingnru", student: "zhuang-hui", kind: "disciple", source: "ihchina-liu-jingru"}
+  - {teacher: "liu-jingnru", student: "shang-yu", kind: "disciple", source: "ihchina-liu-jingru"}
+  - {teacher: "liu-jingnru", student: "han-yanwu", kind: "disciple", source: "ihchina-liu-jingru"}
+  - {teacher: "liu-jingnru", student: "ren-shouran", kind: "disciple", source: "ihchina-liu-jingru"}
+  - {teacher: "sun-zhijun", student: "sun-huixiang", kind: "disciple", source: "ihchina-sun-zhijun", note: "Named among his representative formal disciples."}
+  - {teacher: "sun-zhijun", student: "wang-deming", kind: "disciple", source: "ihchina-sun-zhijun", note: "Named among his representative formal disciples."}
+  - {teacher: "sun-zhijun", student: "ge-chunyan", kind: "disciple", source: "ihchina-sun-zhijun", note: "Named among his representative formal disciples."}

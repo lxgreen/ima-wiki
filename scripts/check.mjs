@@ -5,6 +5,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { loadData, splitItem, ROOT } from "./data.mjs";
+import { audit } from "./audit.mjs";
 
 const d = loadData();
 const errors = [...d.errors];
@@ -42,6 +43,15 @@ for (const p of d.people) {
   checkDates(d.peopleFile, p);
   if ((p.born || p.died) && !p.yearsSource) err(d.peopleFile, `${p.id}: years without yearsSource`);
   if (p.yearsSource && !sourceKeys.has(p.yearsSource)) err(d.peopleFile, `${p.id}: unknown yearsSource ${p.yearsSource}`);
+  // Other readings of the years: each with the sources that give it.
+  for (const o of p.otherYears ?? []) {
+    checkDates(d.peopleFile, { id: p.id, born: o.born, died: o.died });
+    if (o.born == null && o.died == null) err(d.peopleFile, `${p.id}: otherYears entry without a year`);
+    if (!o.sources?.length) err(d.peopleFile, `${p.id}: otherYears ${o.born ?? "?"}–${o.died ?? "?"} without sources`);
+    for (const s of o.sources ?? []) if (!sourceKeys.has(s)) err(d.peopleFile, `${p.id}: otherYears: unknown source ${s}`);
+    if (o.precision && !["circa", "estimate"].includes(o.precision)) err(d.peopleFile, `${p.id}: otherYears precision must be circa or estimate`);
+    for (const k of Object.keys(o)) if (!["born", "died", "precision", "sources"].includes(k)) err(d.peopleFile, `${p.id}: otherYears: unknown field ${k}`);
+  }
   for (const f of p.facts ?? []) {
     if (!f.sources?.length) err(d.peopleFile, `${p.id}: a fact without sources`);
     for (const s of f.sources ?? []) if (!sourceKeys.has(s)) err(d.peopleFile, `${p.id}: unknown source ${s}`);
@@ -53,6 +63,9 @@ for (const { file, slug, doc } of d.lineages) {
   if (doc.license && !LICENCES.has(doc.license)) err(file, `unknown license ${doc.license}`);
   if (!doc.sources?.length) err(file, "no sources");
   const srcs = new Set((doc.sources ?? []).map((s) => s.id));
+  // A source that repeats another (a chart redrawn from a book) names it, so the two count once.
+  for (const s of doc.sources ?? [])
+    for (const from of s.derivedFrom ?? []) if (!srcs.has(from) || from === s.id) err(file, `source ${s.id}: derivedFrom names unknown source ${from}`);
   const kinds = new Set(Object.keys(doc.linkKinds ?? {}));
   const members = new Set();
   for (const m of doc.people ?? []) {
@@ -224,6 +237,9 @@ for (const { file, slug, doc } of d.bios) {
     if (ph.file && !existsSync(join(ROOT, "data/photos", ph.file))) err(file, `photo: data/photos/${ph.file} does not exist`);
   }
 }
+
+// The audit: chronology, cycles, repeated pairs, namesakes, years without a source (scripts/audit.mjs).
+if (!errors.length) errors.push(...audit(d).errors);
 
 if (errors.length) {
   console.error(`${errors.length} problem(s):\n` + errors.map((e) => `  - ${e}`).join("\n"));
