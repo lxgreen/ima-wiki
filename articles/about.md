@@ -3,6 +3,22 @@
 The Neijia Wiki gathers sourced records of the internal martial arts in one neutral place: the
 lineages (who taught whom), the curricula (what each art teaches), and the classic texts behind them.
 
+<h2 id="neijia-and-related-arts">Neijia and related arts</h2>
+
+Neijia (內家, "the internal family") is the wiki's subject: Taijiquan, Xingyiquan and Baguazhang, the
+three arts Sun Lutang grouped together, and the other arts that sources call internal. The wiki also
+keeps the lineages of other Chinese arts, listed apart as **related Chinese arts**. They are here
+because the lines cross: teachers learned both kinds of art, and one teacher's students carry both.
+[Chen Qiming](/people/chen-qiming/), who taught the Eighteen Luohan Palm, trained in Hung Ga before
+it; the Baji and Bagua lines share teachers. A lineage that stopped at the border of an internal art
+would lose those links.
+
+No source settles once and for all which arts are internal, and the wiki does not decide it either.
+Each lineage is listed under the heading its sources support, with the reason; a placement no source
+settles yet is marked. A correction with a source is welcome, as for any record.
+
+<!-- families -->
+
 ## Principles
 
 - **Sourced.** Every link between teacher and student, every year and every fact names its source.

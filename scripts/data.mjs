@@ -18,7 +18,7 @@ function read(file, errors) {
   }
 }
 
-/** { people, lineages, curricula, books, unverified, reading, bios, errors } with files as paths relative to the repo. */
+/** { people, lineages, curricula, books, unverified, reading, bios, families, errors } with files as paths relative to the repo. */
 export function loadData() {
   const errors = [];
   const rel = (f) => f.replace(ROOT, "");
@@ -40,6 +40,8 @@ export function loadData() {
   const reading = existsSync(readingFile) ? (read(readingFile, errors)?.reading ?? []) : [];
   const bibliographyFile = join(DATA, "bibliography.yaml");
   const bibliography = existsSync(bibliographyFile) ? (read(bibliographyFile, errors)?.books ?? []) : [];
+  const familiesFile = join(DATA, "families.yaml");
+  const familiesDoc = existsSync(familiesFile) ? (read(familiesFile, errors) ?? {}) : {};
   const bios = yamlFiles(join(DATA, "bios"))
     .map((f) => ({ file: rel(f), slug: basename(f, ".yaml"), doc: read(f, errors) }))
     .filter((b) => b.doc);
@@ -56,6 +58,7 @@ export function loadData() {
     bibliographyFile: rel(bibliographyFile),
     readingFile: rel(readingFile),
     bios,
+    families: { file: rel(familiesFile), sources: familiesDoc.sources ?? [], families: familiesDoc.families ?? [], lineages: familiesDoc.lineages ?? [] },
     errors,
   };
 }

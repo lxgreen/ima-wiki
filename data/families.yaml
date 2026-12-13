@@ -1,0 +1,77 @@
+# Which lineages the wiki lists as neijia (internal arts) and which as related Chinese arts. Data CC0 1.0.
+#
+# The wiki is about the internal arts, but it also keeps the lineages of other Chinese arts that cross
+# them: teachers who learned both, lines that meet. This file says, lineage by lineage, under which
+# heading it is listed and why, with the sources that call the art internal (or not). Like everything
+# else, it records what sources say: an art is listed as neijia when a source opened for it calls it
+# internal. `open: true` marks a placement no source settles yet; the maintainer decides.
+# Every lineage in data/lineages/ is listed here once (checked in CI).
+
+sources:
+  - id: enwp-neijia
+    title: "\"Neijia\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Neijia"
+    changes: "Read on 2026-12-13 for the split into neijia and related arts (encyclopedia, summary-only)."
+  - id: enwp-liuhebafa
+    title: "\"Liuhebafa\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Liuhebafa"
+    changes: "Read on 2026-12-13 (encyclopedia, summary-only)."
+  - id: enwp-ziranmen
+    title: "\"Ziranmen\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Ziranmen"
+    changes: "Read on 2026-12-13 (encyclopedia, summary-only)."
+  - id: enwp-tongbeiquan
+    title: "\"Tongbeiquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Tongbeiquan"
+    changes: "Read on 2026-12-13 (encyclopedia, summary-only)."
+  - id: enwp-bajiquan
+    title: "\"Bajiquan\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Bajiquan"
+    changes: "Read on 2026-12-13 (encyclopedia, summary-only). It does not call Bajiquan internal or external."
+  - id: ewiki-iliqchuan
+    title: "\"I Liq Chuan\", EverybodyWiki"
+    foundAt: "https://en.everybodywiki.com/I_Liq_Chuan"
+    changes: "Read on 2026-12-13 (encyclopedia, summary-only). Attributes the internal label to Jonathan Bluestein's Research of Martial Arts (2014)."
+  - id: wells-scholar-boxer
+    title: "Marnix Wells, Scholar Boxer: Chang Naizhou's Theory of Internal Martial Arts and the Evolution of Taijiquan (North Atlantic Books)"
+    foundAt: "https://www.biggerbooks.com/scholar-boxer-chang-naizhous-theory/bk/9781556434822"
+    changes: "Title read at the bookseller's page on 2026-12-13 (the page checked for the book list)."
+
+families:
+  - id: neijia
+    name: Neijia
+    hanzi: 內家
+    title: "Neijia: the internal arts"
+    summary: "Taijiquan, Xingyiquan and Baguazhang, the three Sun Lutang named, and the arts that sources call internal."
+  - id: related
+    name: Related Chinese arts
+    title: "Related Chinese arts"
+    summary: "Other Chinese arts whose lineages cross the internal ones: shared teachers, lines that meet."
+
+lineages:
+  - {id: taijiquan, family: neijia, sources: [enwp-neijia], note: "One of the three arts Sun Lutang named as the Wudang (internal) group."}
+  - {id: xingyi-xinyi, family: neijia, sources: [enwp-neijia], note: "Xingyiquan is one of Sun Lutang's three; Yiquan (Da Cheng Quan) is among the arts often called internal."}
+  - {id: baguazhang, family: neijia, sources: [enwp-neijia], note: "One of Sun Lutang's three."}
+  - {id: neijia-quan, family: neijia, sources: [neijia-quan/brennan-epitaph, neijia-quan/zhwp-neijiaquan], note: "The art Huang Zongxi's 1669 epitaph calls the internal school, the first known use of the name."}
+  - {id: wudang, family: neijia, sources: [enwp-neijia, neijia-quan/wp-wudangquan], note: "Wudangquan, named for the Wudang Mountains of popular legend, is a grouping of internal arts."}
+  - {id: liuhebafa, family: neijia, sources: [enwp-liuhebafa, enwp-neijia], note: "Called a neijia (internal) art."}
+  - {id: ziranmen, family: neijia, sources: [enwp-ziranmen, enwp-neijia], note: "Called a northern internal style."}
+  - {id: changjiaquan, family: neijia, sources: [wells-scholar-boxer], note: "Chang Naizhou's writings are studied as a theory of the internal martial arts."}
+  - {id: i-liq-chuan, family: neijia, sources: [ewiki-iliqchuan], note: "Some authors call it internal (Jonathan Bluestein among them)."}
+  - {id: luohan-palm, family: neijia, sources: [luohan-palm/s36], note: "The course site sets it among the internal Southern Shaolin systems. Chen Qiming trained in Hung Ga before he learned it."}
+  - {id: liangyiquan, family: neijia, open: true, note: "The sources read for the lineage do not say whether it is internal; listed with its curriculum, which the wiki groups with the internal arts."}
+  - {id: bajiquan, family: related, sources: [enwp-bajiquan, enwp-neijia], note: "Not called internal or external in its own article; some lists of Wudang arts include it. Shares teachers with Baguazhang and Xingyiquan."}
+  - {id: tongbeiquan, family: related, sources: [enwp-tongbeiquan], note: "Many of its training methods are said to be like those of the internal styles."}
+  - {id: bak-mei-lung-ying, family: related, sources: [enwp-neijia], open: true, note: "Bak Mei is among the arts often called (or calling themselves) internal; the lineage also holds Lung Ying (Southern Dragon). Listed with the southern arts for now."}
+  - {id: emei-linji, family: related, open: true, note: "The Emei Twelve Zhuang is a qigong and conditioning method; no source read calls it internal or external."}
+  - {id: shaolin, family: related, sources: [enwp-neijia], note: "The usual example of an external art."}
+  - {id: wing-chun, family: related, sources: [enwp-neijia], note: "Generally classed as external, though some call it internal too."}
+  - {id: hung-gar, family: related}
+  - {id: choy-li-fut, family: related}
+  - {id: white-crane, family: related}
+  - {id: ngo-cho-kun, family: related}
+  - {id: praying-mantis, family: related}
+  - {id: eagle-claw, family: related}
+  - {id: chaquan-huaquan-jingwu, family: related}
+  - {id: drunken-boxing, family: related}
+  - {id: lanshoumen, family: related}

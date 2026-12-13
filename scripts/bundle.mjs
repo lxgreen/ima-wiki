@@ -23,6 +23,8 @@ export function makeBundle(d, site) {
     // stay on the site until the format grows, so readers with a strict format 1 keep working.
     lineages: d.lineages.map(({ doc }) => ({ ...doc, ...(doc.lines ? { lines: doc.lines.map(({ kind, within, ...x }) => x) } : {}), license: doc.license ?? "CC0-1.0" })),
     curricula: d.curricula.map(({ doc }) => doc),
+    // Under which heading each lineage is listed (neijia or related arts), with why and the sources.
+    families: { sources: d.families.sources, families: d.families.families, lineages: d.families.lineages },
     books: d.books.map(({ doc }) => doc).filter((b) => b.id),
     bios: d.bios.map(({ doc }) =>
       doc.photo ? { ...doc, photo: { ...doc.photo, url: `${site}/photos/${doc.photo.file}` } } : doc,

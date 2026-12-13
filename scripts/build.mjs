@@ -39,6 +39,9 @@ const esc = (s) =>
 
 const people = new Map(d.people.map((p) => [p.id, p]));
 const lineages = d.lineages.map((l) => l.doc);
+// Neijia or a related art, per lineage (data/families.yaml): how lists are grouped and pages labelled.
+const FAM = new Map(d.families.families.map((f) => [f.id, f]));
+const famOf = new Map(d.families.lineages.map((x) => [x.id, x]));
 const lineageFile = new Map(d.lineages.map((l) => [l.doc.id, l.file]));
 /** person id -> [{ lineage, member }] */
 const memberships = new Map();
@@ -515,7 +518,7 @@ function lineagePage({ doc: l, file }) {
     .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`)
     .join("");
   const body = `
-<p class="page-kind">Lineage</p>
+<p class="page-kind">${famOf.get(l.id)?.family === "neijia" ? `Lineage · <a href="/about/#neijia-and-related-arts">Neijia</a>` : `Lineage · <a href="/about/#neijia-and-related-arts">Related Chinese art</a>`}</p>
 <h1 class="title">${esc(l.title)}</h1>
 <p class="stats"><span class="chip">${plural((l.people ?? []).length, "teacher", "teachers")}</span><span class="chip">${plural((l.links ?? []).length, "link", "links")}</span></p>
 ${l.license && l.license !== "CC0-1.0" ? `<p class="note">This lineage is under <a href="${lic.url}">${lic.name}</a>, not CC0. Credit: ${(l.sources ?? []).filter((s) => s.creators).slice(0, 1).map(sourceCite).join("")}${l.sources?.[0]?.withHelpOf ? `, with the help of ${esc(l.sources[0].withHelpOf.join(", "))}` : ""}.</p>` : ""}
@@ -939,12 +942,17 @@ page("books", { title: "Classic texts", description: "Old books and inscriptions
 
 const families = new Map();
 for (const { doc } of d.curricula) families.set(doc.family ?? "Other", [...(families.get(doc.family ?? "Other") ?? []), doc]);
-const famOrder = ["Internal arts", ...[...families.keys()].filter((f) => f !== "Internal arts").sort()];
-const curriculaList = famOrder
-  .filter((f) => families.has(f))
-  .map((f) => `<h2>${esc(f)}</h2><ul class="cols">${families.get(f).sort((a, b) => a.name.localeCompare(b.name)).map((c) => `<li><a href="/curricula/${c.id}/">${esc(c.name)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</li>`).join("")}</ul>`)
-  .join("");
-const lineageList = `<ul class="cols">${[...lineages].sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} teachers</span></li>`).join("")}</ul>`;
+const curList = (f) => `<ul class="cols">${families.get(f).sort((a, b) => a.name.localeCompare(b.name)).map((c) => `<li><a href="/curricula/${c.id}/">${esc(c.name)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</li>`).join("")}</ul>`;
+// Two headings, as for lineages: the internal arts first, then the related arts by family.
+const famHead = (id) => `<h2 id="${id}">${esc(FAM.get(id).title)}${FAM.get(id).hanzi ? ` <span class="hanzi">${esc(FAM.get(id).hanzi)}</span>` : ""}</h2><p class="sub">${esc(FAM.get(id).summary)} <a href="/about/#neijia-and-related-arts">Why both are here</a>.</p>`;
+const curriculaList = `${families.has("Internal arts") ? `${famHead("neijia")}${curList("Internal arts")}` : ""}${famHead("related")}${[...families.keys()]
+  .filter((f) => f !== "Internal arts")
+  .sort()
+  .map((f) => `<h3>${esc(f)}</h3>${curList(f)}`)
+  .join("")}`;
+const lineageItems = (fam) => `<ul class="cols">${lineages.filter((l) => famOf.get(l.id)?.family === fam).sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} teachers</span></li>`).join("")}</ul>`;
+const lineageList = `${famHead("neijia")}${lineageItems("neijia")}${famHead("related")}${lineageItems("related")}`;
+const lineageListHome = lineageList.replace(/<h2 /g, "<h3 ").replace(/<\/h2>/g, "</h3>");
 
 page("lineages", { title: "Lineages", description: `Who taught whom in ${lineages.length} martial arts, art by art. Every teacher and student link names its source.`, body: `<h1 class="title">Lineages</h1><p class="lead">Who taught whom, art by art. Every link names its source.</p>${lineageList}<h2>Unverified</h2><p class="sub">Charts no second source has checked yet, kept whole and set against these lineages.</p>${chartList}` });
 page("curricula", { title: "Curricula", description: `Outlines of what ${d.curricula.length} martial arts teach: names of practices in groups, from named sources.`, body: `<h1 class="title">Curricula</h1><p class="lead">Outlines of what each art teaches: names of practices in groups, from named sources, without amounts.</p>${curriculaList}` });
@@ -973,7 +981,24 @@ const sourcesHtml = `<p class="sub">${plural(SRC.total, "source", "sources")} in
     return `<details class="kinds-box src-box"><summary><span><h3>${esc(k.label)}</h3> <span class="sub">${plural(n, "source", "sources")}${k.entries.length > 1 && k.kind !== "charts" ? `, ${plural(k.entries.length, "site", "sites")}` : ""}</span></span></summary><ul class="${k.kind === "charts" || k.entries.length < 4 ? "sources" : "cols sources"}">${k.entries.map(srcEntry).join("")}</ul></details>`;
   })
   .join("")}`;
-articlePage("about", "articles/about.md", "articles/about.md", "", { sources: sourcesHtml });
+// "Neijia and related arts": each lineage, where it is listed and why, from data/families.yaml.
+const famSrc = (id) => {
+  const [lin, sid] = id.includes("/") ? id.split("/") : [null, id];
+  const s = lin ? lineages.find((l) => l.id === lin)?.sources?.find((x) => x.id === sid) : d.families.sources.find((x) => x.id === id);
+  return s ? (s.foundAt ?? s.url ? `<a href="${esc(s.foundAt ?? s.url)}">${esc(s.title)}</a>` : esc(s.title)) : "";
+};
+const familiesHtml = d.families.families
+  .map((f) => {
+    const rows = d.families.lineages
+      .filter((x) => x.family === f.id)
+      .map((x) => ({ x, l: lineages.find((l) => l.id === x.id) }))
+      .sort((a, b) => a.l.title.localeCompare(b.l.title))
+      .map(({ x, l }) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a>${x.note ? `: ${esc(x.note)}` : ""}${x.open ? ` <span class="kind">not settled</span>` : ""}${x.sources?.length ? ` <span class="sub">(${x.sources.map(famSrc).join("; ")})</span>` : ""}</li>`)
+      .join("");
+    return `<h3>${esc(f.title)}${f.hanzi ? ` <span class="hanzi">${esc(f.hanzi)}</span>` : ""}</h3><ul class="sources">${rows}</ul>`;
+  })
+  .join("");
+articlePage("about", "articles/about.md", "articles/about.md", "", { sources: sourcesHtml, families: familiesHtml });
 // Everyone whose work is merged, from the repository's history (authors and Co-authored-by lines), by
 // the name and GitHub account they chose. Never an email address.
 const contributorsHtml = H.contributors.length
@@ -1070,7 +1095,7 @@ page("", {
 <h1 class="title home">Neijia Wiki <span class="hanzi">內家</span></h1>
 <p class="lead">Open, sourced records of the internal martial arts: who taught whom, what each art teaches, and the classic texts behind them. Every claim names its source. Free to reuse.</p>
 <p class="stats">${d.people.length} teachers · ${links} teacher and student links · ${lineages.length} lineages · ${d.curricula.length} curricula</p>
-<h2>Lineages</h2>${lineageList}
+<h2>Lineages</h2>${lineageListHome}
 <h2>Curricula</h2><p><a href="/curricula/">All ${d.curricula.length} curricula</a>, grouped by family.</p>
 <h2>Classic texts</h2>${bookList}`,
 });

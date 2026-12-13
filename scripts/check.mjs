@@ -193,6 +193,25 @@ for (const g of d.bibliography) {
   }
 }
 
+// Families: every lineage listed once, under neijia or related arts. Neijia needs a source that calls
+// the art internal, unless the placement is marked `open` (not settled yet).
+{
+  const F = d.families, at = F.file;
+  const fam = new Set(F.families.map((f) => f.id));
+  const local = new Set(F.sources.map((s) => s.id));
+  for (const s of F.sources) if (!s.id || !s.title || !s.foundAt) err(at, `a source needs id, title and foundAt: ${JSON.stringify(s)}`);
+  const seen = new Set();
+  for (const x of F.lineages) {
+    if (!lineageIds.has(x.id)) err(at, `${x.id} is not a lineage`);
+    if (seen.has(x.id)) err(at, `${x.id} is listed twice`);
+    seen.add(x.id);
+    if (!fam.has(x.family)) err(at, `${x.id}: unknown family ${x.family}`);
+    if (x.family === "neijia" && !x.sources?.length && !x.open) err(at, `${x.id}: listed as neijia without a source; add one or mark it open`);
+    for (const s of x.sources ?? []) if (!local.has(s) && !sourceKeys.has(s)) err(at, `${x.id}: unknown source ${s}`);
+  }
+  for (const id of lineageIds) if (!seen.has(id)) err(at, `lineage ${id} is not listed; say whether it is neijia or a related art`);
+}
+
 // Bios and photos: one file per person in data/bios/. Only for people known to be dead (a year of
 // death in people.yaml, or `deceased` naming a source that says so), or a living teacher's own opt-in
 // recorded as `consent`. Photos only from open sources.
