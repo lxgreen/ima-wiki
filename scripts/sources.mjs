@@ -66,6 +66,8 @@ const SITES = {
   "sport.gov.cn": ["writing", "General Administration of Sport of China"],
   "meipian.cn": ["writing", "Meipian (美篇)"],
   "taijiren.blogspot.com": ["writing", "Taijiren blog"],
+  "max.book118.com": ["writing", "book118.com (book previews)"],
+  "fy.szu.edu.cn": ["reference", "Chinese sports intangible heritage database (Shenzhen University)"],
   "rumsoakedfist.org": ["forums", "Rum Soaked Fist (internal martial arts forum)"],
   "martialtalk.com": ["forums", "MartialTalk"],
   "forum.kungfumagazine.com": ["forums", "Kung Fu Magazine forum"],

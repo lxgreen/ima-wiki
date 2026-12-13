@@ -935,6 +935,26 @@ sources:
     published: "Sohu"
     foundAt: "https://www.sohu.com/a/245147419_161623"
     changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-mai-zhiqiang"
+    title: "买志强 (Baidu Baike entry)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E4%B9%B0%E5%BF%97%E5%BC%BA/59277749"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sina-zhu-feng"
+    title: "尚学礼系心意六合拳之母体拳艺; 四拳八式, by 朱峰 (2019-12-25)"
+    published: "Sina blog"
+    foundAt: "https://blog.sina.com.cn/s/blog_7e80c0270102yl1b.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "szu-xinyi-bearers"
+    title: "心意六合拳传承人: 吕延芝、李洳波、买西山"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/xylhqccr__lyz_lrb_mxs.htm"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sohu-zhang-yulin"
+    title: "武林瑰宝、国家级非遗项目——形意拳 (2018-11-14)"
+    published: "Sohu"
+    foundAt: "https://www.sohu.com/a/275272033_100193221"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -1619,6 +1639,13 @@ people:
   - {id: "zhang-yulin"}
   - {id: "meng-qingyuan"}
   - {id: "gao-qingying"}
+  - {id: "mai-qingxuan"}
+  - {id: "mai-guisheng"}
+  - {id: "mai-zhiqiang"}
+  - {id: "zhou-quanfa"}
+  - {id: "li-xinmin"}
+  - {id: "zhu-feng"}
+  - {id: "zhang-cong"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -2360,9 +2387,15 @@ links:
   - {teacher: "mai-wenzeng", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "Family. His father, from the age of eight."}
   - {teacher: "liu-zhiqi", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "Called a noted teacher of eastern Henan."}
   - {teacher: "chen-jingxian", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "Called a noted teacher of eastern Henan."}
-  - {teacher: "mai-jinkui", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "From 1962. Family: his grandfather's brother, whom the page calls the eighth-generation heir."}
-  - {teacher: "lu-ruifang", student: "li-rubo", kind: "disciple", source: "ihchina-li-rubo", note: "From 1962: Xinyi Liuhe Quan and Chaquan."}
+  - {teacher: "mai-jinkui", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "From 1962. Family: his grandfather's brother, whom the page calls the eighth-generation heir. Also: szu-xinyi-bearers (which calls him Mai Jinkui's grandson)."}
+  - {teacher: "lu-ruifang", student: "li-rubo", kind: "disciple", source: "ihchina-li-rubo", note: "From 1962: Xinyi Liuhe Quan and Chaquan. Also: szu-xinyi-bearers."}
   - {teacher: "wang-peisheng", student: "li-rubo", kind: "disciple", source: "ihchina-li-rubo", note: "From 1990: Wu style Taijiquan, Xingyiquan and qigong."}
   - {teacher: "zhang-yulin", student: "meng-qingyuan", kind: "disciple", source: "sina-meng-qingyuan"}
   - {teacher: "gao-qingying", student: "gao-baodong", kind: "student", source: "taijiren-gao-baodong", note: "Family. Father."}
   - {teacher: "liu-jian", student: "gao-qingying", kind: "disciple", source: "taijiren-gao-baodong"}
+  - {teacher: "mai-qingxuan", student: "mai-zhiqiang", kind: "student", source: "bdbk-mai-zhiqiang", note: "Family. Grandfather."}
+  - {teacher: "mai-guisheng", student: "mai-zhiqiang", kind: "student", source: "bdbk-mai-zhiqiang", note: "Family. Father."}
+  - {teacher: "shang-xueli", student: "zhou-quanfa", kind: "student", source: "sina-zhu-feng", note: "Shang was a hired martial arts teacher of Zhou's family school."}
+  - {teacher: "zhou-quanfa", student: "li-xinmin", kind: "student", source: "sina-zhu-feng", note: "Family. Maternal grandfather."}
+  - {teacher: "li-xinmin", student: "zhu-feng", kind: "student", source: "sina-zhu-feng", note: "Written by Zhu Feng himself."}
+  - {teacher: "zhang-yulin", student: "zhang-cong", kind: "disciple", source: "sohu-zhang-yulin", note: "A photo caption names Zhang Cong as his disciple."}
