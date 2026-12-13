@@ -870,6 +870,11 @@ sources:
     published: "Chapter 9 of Bagua and Xingyi: An Intersection of the Straight and Curved (Via Media Publishing); also in Henning's Scholarly Works on Chinese Combative Traditions"
     foundAt: "https://www.viamediapublishing.com/product-page/bagua-and-xingyi-an-intersection-of-the-straight-and-curved"
     changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Wu Chaoxiang (Wu Chaohsiang, 1917-2000) from Shanxi, student of Bu Xuekuan (1876-1971) of Taigu, who studied under Che Yizhai (1833-1914); taught Che style in Taipei; to Rio de Janeiro in 1972; his students include Nelson Ferreira; Ju Hao had studied Hebei style under Sun Lutang in the Central Martial Arts Institute. Facts only."
+  - id: "bl-qian-zhaohong"
+    title: "Qian Zhao Hong, My Teachers, Bob Lau Martial Arts"
+    published: "Bob Lau's own site (boblaumartialarts.wordpress.com); he translated Ling Hanxing's True Transmission preface"
+    foundAt: "https://boblaumartialarts.wordpress.com/my-teachers/qian-zhao-hong/"
+    changes: "Read on 2026-12-13. A student's page about his own teacher: attributed, not asserted. Used: Qian Zhao Hong, a Shanghai martial artist and Xin Yi teacher, started martial arts at eight and learned from Lu Songgao among others; Bob Lau calls him his teacher (a six-day intensive Qian taught in Malmo in April 2008). Its My Teachers section also lists George Xu (Taijiquan and Xin Yi Liu He Quan). Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1156,7 +1161,7 @@ people:
   - {id: "zhang-zibin", generation: 5}
   - {id: "li-zunsi", generation: 5}
   - {id: "yu-hualong", generation: 5, note: "Met Lu Songgao in Shanghai at 19 and became his student [xyq-lu-songgao]; the grand master of the Yu HuaLong XinYiLiuHeQuan Association [xyq-yu-hualong]. Earlier, Chaquan as a child and Xinyi Liuhe in Zhoukou, Henan [mn-yu-hualong]."}
-  - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\". Called ninth generation of Xin Yi Liu He Quan (Ten Animal) and a vice chairman of the Shanghai Bagua institute [sm-xingyi]."}
+  - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\". Called ninth generation of Xin Yi Liu He Quan (Ten Animal) and a vice chairman of the Shanghai Bagua institute [sm-xingyi]. Bob Lau: a Shanghai Xin Yi teacher who started martial arts at eight and learned from Lu Songgao among others [bl-qian-zhaohong]."}
   # Sixth Generation
   - {id: "hao-qingfu", generation: 6}
   - {id: "miroslav-bakos", generation: 6}
@@ -1536,6 +1541,7 @@ people:
 
   - {id: "fu-wingfay", note: "Fu Zhensong's son [vm-fu-yonghui]."}
   - {id: "ju-hao", note: "Hebei style [vm-wu-chaoxiang]."}
+  - {id: "bob-lau", note: "Translated the preface of Ling Hanxing's True Transmission [bl-qian-zhaohong]."}
   - {id: "nelson-ferreira", note: "Head of the Zhong Yi Kung Fu Association, Madison, Wisconsin [vm-wu-chaoxiang]."}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
@@ -1613,7 +1619,7 @@ links:
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple, note: "Disputed: Jarek says Li Zunsi learned from Lu Song'gao in Shanghai but was not his disciple, as far as he knows [rsf-li-zunsi]."}
   - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong, xyq-lu-songgao (met him in Shanghai at 19), xyq-lineage. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao."}
-  - {teacher: lu-songgao, student: qian-zhahong, kind: disciple}
+  - {teacher: lu-songgao, student: qian-zhahong, kind: disciple, note: "Also: bl-qian-zhaohong (learned from Lu Songgao; no word on discipleship)."}
   - {teacher: lu-songgao, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
   - {teacher: bao-ding, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
@@ -2268,3 +2274,5 @@ links:
   - {teacher: sun-lutang, student: fu-wingfay, kind: student, source: vm-fu-yonghui, note: Xingyiquan.}
   - {teacher: sun-lutang, student: ju-hao, kind: student, source: vm-wu-chaoxiang, note: Hebei style at the Central Martial Arts Institute.}
   - {teacher: wu-chaoxiang, student: nelson-ferreira, kind: student, source: vm-wu-chaoxiang}
+  - {teacher: "qian-zhahong", student: "bob-lau", kind: "student", source: "bl-qian-zhaohong", note: "Xin Yi; 'my teacher'."}
+  - {teacher: "george-xu", student: "bob-lau", kind: "student", source: "bl-qian-zhaohong", note: "Listed under My Teachers; Taijiquan and Xin Yi Liu He Quan."}
