@@ -20,7 +20,9 @@ npm run serve     # preview
 ```
 
 Every build also writes `dist/data/v1.json` (served at https://neijia-wiki.org/data/v1.json): the
-whole data set as one JSON file for reuse, from `scripts/bundle.mjs`. `format` is its shape (a new
+whole data set as one JSON file for reuse, from `scripts/bundle.mjs`. `v2.json` beside it adds what
+format 1 has no place for: each link's source and cited sources by id, links whose dates do not fit,
+every reading of a person's years. `format` is its shape (a new
 shape gets a new file, v1 stays); `version` is a hash of the data; each lineage carries `license`;
 `bios` hold each bio with its photo's address (`photo.url`) and licence.
 

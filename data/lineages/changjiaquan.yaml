@@ -13,6 +13,11 @@ sources:
     title: "\"苌家拳\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E8%8B%8C%E5%AE%B6%E6%8B%B3"
     changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site. Quotes Chang Naizhou's own prefaces to his manuals on who taught him."
+  - id: "ihchina-chang-hongjun"
+    title: "\"苌红军\", representative bearer of 苌家拳 (Xingyang, Henan), national list of intangible cultural heritage, 3rd batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2537.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -37,9 +42,11 @@ people:
   - {id: "chang-wenwei", note: "Sixth-generation descendant of Chang Naizhou; gathered the family manuals in 1940 [bdbk-changjiaquan]."}
   - {id: "chang-shanlin", note: "Seventh-generation direct heir; his compiled manual burned in 2000 [bdbk-changjiaquan]."}
 
+  - {id: "chang-hongjun"}
 links:
   - {teacher: "zhang-ba", student: "chang-naizhou", kind: "uncertain", source: "bdbk-changjiaquan", note: "Disputed. One passage says he studied under Zhang Ba of Hulao; another that he learned Zhang Ba's art (the twenty-four great postures, the monkey fist, the spear) from the Yu family of Sishui, which kept it five generations after Zhang."}
   - {teacher: "yu-rang", student: "chang-naizhou", kind: "student", source: "bdbk-changjiaquan", note: "Spear."}
   - {teacher: "yan-shengdao", student: "chang-naizhou", kind: "informal", source: "bdbk-changjiaquan", note: "Gave him pointers ten years after he began; Chang's own preface."}
   - {teacher: "liang-dao", student: "chang-naizhou", kind: "student", source: "bdbk-changjiaquan", note: "The staff, in 1756; Chang's own preface to the staff manual."}
   - {teacher: "wang-xinxiang", student: "chang-naizhou", kind: "student", source: "bdbk-changjiaquan", note: "The double swords; Chang's own preface."}
+  - {teacher: "chang-shanlin", student: "chang-hongjun", kind: "student", source: "ihchina-chang-hongjun", note: "Family. His father, from childhood; the page also gives the father's name as 苌新法."}

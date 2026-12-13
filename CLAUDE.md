@@ -101,6 +101,11 @@ Readers and teachers without GitHub send changes through "Suggest a change" (`/s
   text (a source id, "S11", a person or lineage id, a `.yaml` name). In notes, cite with `[s11]` or
   `[source-id]` and name people by id only where the build turns it into their name.
   `npm run serve` previews `dist/`. CI runs the same on every pull request; keep it green.
+- `npm run audit` prints what the records say against each other (dates that do not fit, namesakes,
+  repeated pairs, links resting on forums alone); its errors are part of `npm run check`. A link the
+  sources draw against the dates stays, marked `doubt: chronology` with the reason in its note; rival
+  years go in the person's `otherYears`, each with its sources. `/data/v1.json` is frozen (Gong reads it
+  strictly): new fields go to `/data/v2.json` only (`scripts/bundle.mjs`).
 - Data layout and fields: `data/SCHEMA.md`. Ids are lowercase-hyphenated pinyin or the common
   romanisation; one person, one id, across every lineage. Two people of one name stay two ids.
 - Names stay as the source prints them; other spellings and Chinese characters go in `alsoKnownAs`.

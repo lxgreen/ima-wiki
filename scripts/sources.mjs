@@ -20,6 +20,7 @@ const SITES = {
   "wikidata.org": ["reference", "Wikidata"],
   "en.everybodywiki.com": ["reference", "EverybodyWiki"],
   "wingchunpedia.org": ["reference", "Wingchunpedia"],
+  "ihchina.cn": ["reference", "China Intangible Cultural Heritage Network (the national registry)"],
   "zh.wikisource.org": ["classics", "Wikisource (Chinese): original texts"],
   "brennantranslation.wordpress.com": ["classics", "Brennan Translation (Paul Brennan)"],
   "doi.org": ["studies", null, "each"],

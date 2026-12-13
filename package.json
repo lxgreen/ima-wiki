@@ -5,9 +5,10 @@
   "description": "Neijia Wiki: open, sourced data on the lineages, classic texts and curricula of the internal martial arts",
   "scripts": {
     "check": "node scripts/check.mjs",
-    "build": "node scripts/check.mjs && node --test worker/suggest.test.mjs && node scripts/build.mjs && node scripts/check-text.mjs",
+    "audit": "node scripts/audit.mjs",
+    "build": "node scripts/check.mjs && node --test worker/suggest.test.mjs scripts/audit.test.mjs && node scripts/build.mjs && node scripts/check-text.mjs",
     "serve": "npx --yes serve dist",
-    "test": "node --test worker/suggest.test.mjs"
+    "test": "node --test worker/suggest.test.mjs scripts/audit.test.mjs"
   },
   "engines": {
     "node": ">=20"

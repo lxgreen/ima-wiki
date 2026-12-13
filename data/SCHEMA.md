@@ -12,6 +12,8 @@ their ids.
 | `alsoKnownAs` | other spellings, Chinese characters, titles |
 | `kind` | `institution` for a temple, school or association; absent for a person |
 | `born`, `died`, `yearsSource` | years, with the source that states them (only for people known to be dead) |
+| `otherYears` | `[{born?, died?, precision?, sources: [ids]}]`: every other reading of the years, each with the sources that give it; `precision` is `circa` or `estimate` when the source says so |
+| `distinctFrom` | `[ids]`: people of the same Chinese name who are someone else (each lists the other); the reason goes in a lineage note |
 | `facts` | `[{text, sources: [ids]}]`, short facts in our own words |
 
 `sources:` at the top lists sources used by people's facts and years. A fact may also name a lineage
@@ -42,7 +44,7 @@ Accepted photo licences: public domain, CC0, CC BY, CC BY-SA (a CC licence needs
 |---|---|
 | `id`, `title` | the file name is the id |
 | `license` | absent = CC0-1.0; `CC-BY-SA-4.0` where the source demands it |
-| `sources` | `[{id, title, creators?, withHelpOf?, published?, foundAt?, file?, changes?}]` |
+| `sources` | `[{id, title, creators?, withHelpOf?, published?, foundAt?, file?, changes?, derivedFrom?}]`; `derivedFrom` lists the sources this one repeats (a chart redrawn from a book), so a copy is not counted as a second witness |
 | `linkKinds` | what each kind of link means in this lineage |
 | `lines` | `[{id, name, startsAt: [person ids], within?}]`, named lines and where they start; `within` (a line's id) makes it a branch of that line, listed under it with its own page (a branch may hold branches of its own: Shanxi Xingyi > Che style); `kind` (art, style, line, branch) says what it is: `art` where the lineage joins several arts |
 | `people` | members by id, with what this lineage's sources say: `born`, `died`, `years`, `generation`, `note` |
@@ -57,11 +59,37 @@ A source's `changes` is the research log: how and when it was read. It stays in 
 shown, except on the licensed work a non-CC0 lineage is drawn from (CC BY-SA asks that changes be
 stated). Shown text never says how or where data was read (a page's infobox or body, whose browser,
 a saved copy, the research notes); the build fails if it does.
-| `links` | `[{teacher, student, kind, source?, confidence?, note?}]`; no `source` = the first listed |
+| `links` | `[{teacher, student, kind, source?, confidence?, doubt?, note?}]`; no `source` = the first listed |
 
 Link kinds: `disciple` and `student` make a line; `legendary` is a traditional attribution;
 `uncertain` is disputed; `informal`, `exchange` and `other-art` are ties that are not teaching in
 this art. A lineage is a graph: a person may have several teachers. No one is their own teacher.
+
+How to read a link as evidence. Its `source` states it; sources named in its note after "Also:" say
+the same, and a source in brackets is cited for the words beside it. `disciple` is formal discipleship
+as a source states it; `student` is being taught, with "Family." in the note for teaching inside a
+family; `legendary` only reports a tradition; `uncertain` is a claim that sources dispute. A chain of
+names on a school's page is that page's claim, not proof that each taught the next in person.
+
+`doubt: chronology` marks a `student` or `disciple` link that the sources draw although the two
+people's years leave no room for it (the teacher died before the student was born or grown). The link
+stays, because the wiki records what sources say; its note says what does not fit. Years are compared
+under every reading (`otherYears`), so a link fails the check only when no reading allows it.
+
+## The audit
+
+`npm run audit` (`scripts/audit.mjs`) sets the records against each other. `npm run check` fails on:
+a teaching cycle; a student born after the teacher died with no `doubt` mark; a lineage's years for a
+person that are not among the person's readings; the same teacher and student twice on one source;
+two people sharing a Chinese name who are not declared `distinctFrom` each other. It only reports:
+links that fit under some readings of the years, students under ten at a teacher's death, two people
+drawn as each other's teacher, a name in a book that matches a person by its characters, how many
+links have no dates to compare, and links that rest only on forums and encyclopedias.
+
+## The data file
+
+`/data/v1.json` is frozen in shape: readers check it strictly. `/data/v2.json` holds every field
+above, and each link in it names its `source` outright and lists the sources its note cites (`cited`).
 
 ## `curricula/<id>.yaml`: an outline of what an art teaches
 

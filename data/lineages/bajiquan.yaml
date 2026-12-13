@@ -165,6 +165,16 @@ sources:
     published: "Chapter 2 of Chinese Combatives: An Anthology (Via Media Publishing)"
     foundAt: "https://www.viamediapublishing.com/product-page/chinese-combatives-an-anthology"
     changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Fu Yonghui (Fu Wing Fei) born 1911 in Mapo village, Henan; studied with his father in Beijing under Jia Fengming (Jia Qishen), a student of Dong Haichuan; sword with Li Jinglin and Guo Qifeng; bajiquan and spear with Li Shuwen; bajiquan with Huo Diange; taijiquan and xingyiquan with Sun Lutang; most influenced, after his father, by Yang Chengfu; sixiangquan (four images fist) is part of the Fu system. Facts only."
+  - id: "ihchina-guo-guizeng"
+    title: "\"郭贵增\", representative bearer of 沧州武术（劈挂拳） (Cangzhou, Hebei), national list of intangible cultural heritage, 5th batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2559.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "ihchina-wu-lianzhi"
+    title: "\"吴连枝\", representative bearer of 沧州武术（孟村八极拳） (Cangzhou, Hebei), national list of intangible cultural heritage, 3rd batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2527.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -246,6 +256,8 @@ people:
   - {id: "shi-shenlin", note: "Living status unknown."}
 
   - {id: "fu-wingfay", note: "Fu Zhensong's son [vm-fu-yonghui]."}
+  - {id: "guo-guizeng"}
+  - {id: "liu-xiuping"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -312,8 +324,11 @@ links:
   - {teacher: "zhang-jingxing", student: "wang-zhongquan", kind: "student", source: "bdbk-zhang-jingxing"}
   - {teacher: "zhang-jingxing", student: "zhang-yuheng", kind: "student", source: "bdbk-zhang-jingxing"}
   - {teacher: "wu-huiqing", student: "wu-xiufeng", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His father, from the age of twelve [bdbk-wu-xiufeng]."}
-  - {teacher: "wu-xiufeng", student: "wu-lianzhi", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His second son, to whom he passed the headship [bdbk-wu-xiufeng]."}
+  - {teacher: "wu-xiufeng", student: "wu-lianzhi", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His second son, to whom he passed the headship [bdbk-wu-xiufeng]. Also: ihchina-wu-lianzhi."}
   - {teacher: "guo-jinwu", student: "guo-shupu", kind: "student", source: "sm-xu-camp-2010", note: "Pigua, from a young age."}
   - {teacher: "an-shubao", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Taiji and Baji; the page does not say which art he gave."}
   - {teacher: "li-shuwen", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui", note: "Bajiquan and spear."}
   - {teacher: "huo-diange", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui"}
+  - {teacher: "guo-changsheng", student: "guo-guizeng", kind: "student", source: "ihchina-guo-guizeng", note: "Family. His grandfather. Piguaquan."}
+  - {teacher: "wu-lianzhi", student: "liu-xiuping", kind: "disciple", source: "ihchina-wu-lianzhi"}
+  - {teacher: "wu-huiqing", student: "wu-lianzhi", kind: "student", source: "ihchina-wu-lianzhi", note: "Family. His grandfather, from childhood."}
