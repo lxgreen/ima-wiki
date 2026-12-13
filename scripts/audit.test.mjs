@@ -1,7 +1,7 @@
 // The audit's rules on small made-up data, then the cases of issue #114 on the real data.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { audit, linkSources, readingsOf } from "./audit.mjs";
+import { audit, linkSources, readingsOf, independentSources, isFamily } from "./audit.mjs";
 import { makeBundle } from "./bundle.mjs";
 import { loadData } from "./data.mjs";
 
@@ -78,6 +78,19 @@ test("a link's sources: its own or the first listed, then those its note cites",
   assert.deepEqual(linkSources(l, { source: "book", note: "As the book has it [chart]." }), { source: "book", cited: ["chart"] });
 });
 
+test("a source that repeats another counts once", () => {
+  const l = { sources: [{ id: "chart" }, { id: "redrawn", derivedFrom: ["chart"] }, { id: "book" }] };
+  assert.deepEqual(independentSources(l, ["redrawn", "chart", "book"]), ["chart", "book"]);
+  assert.deepEqual(independentSources(l, ["redrawn", "book"]), ["redrawn", "book"]);
+});
+
+test("a link a source disputes is listed; family comes from the note", () => {
+  const people = [P("a"), P("b")];
+  const r = audit(data(people, [{ teacher: "a", student: "b", kind: "student", stance: { chart: "supports", book: "disputes" }, note: "Also: book." }]));
+  assert.deepEqual(r.report.disputed, [{ lineage: "x", teacher: "a", student: "b", sources: ["book"] }]);
+  assert.ok(isFamily({ note: "Family. Son." }) && !isFamily({ note: "Not family." }));
+});
+
 // ---- The real data: the cases the audit of 2026-12 found stay decided.
 const d = loadData();
 const real = audit(d);
@@ -144,4 +157,15 @@ test("the data file: format 1 keeps its shape, format 2 names every source", () 
   assert.deepEqual(xy.sources[0].creators, ["Nitzan Oren", "Jonathan Bluestein"]);
   assert.equal(xy.links.find((k) => k.teacher === "cao-jiwu" && k.student === "dai-erlu").doubt, "chronology");
   assert.equal(v2.people.people.find((p) => p.id === "cao-jiwu").otherYears.length, 3);
+});
+
+test("format 2 says what each source does with a link, successions and family ties", () => {
+  const v2 = makeBundle(d, "https://example.org", 2);
+  const links = (id) => v2.lineages.find((l) => l.id === id).links;
+  const xy = links("xingyi-xinyi");
+  assert.equal(xy.find((k) => k.teacher === "li-kuiyuan" && k.student === "sun-lutang").stance["brennan-qyz"], "supports");
+  assert.equal(xy.find((k) => k.teacher === "cao-jiwu" && k.student === "dai-longbang").stance["enwp-cao-jiwu"], "disputes");
+  assert.equal(links("taijiquan").find((k) => k.teacher === "tian-zhaolin" && k.student === "tian-yingjia").succession, true);
+  assert.equal(links("taijiquan").find((k) => k.teacher === "tian-zhaolin" && k.student === "tian-yingjia").family, true);
+  assert.ok(real.report.successions >= 14);
 });

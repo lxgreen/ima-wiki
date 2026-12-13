@@ -60,7 +60,7 @@ A source's `changes` is the research log: how and when it was read. It stays in 
 shown, except on the licensed work a non-CC0 lineage is drawn from (CC BY-SA asks that changes be
 stated). Shown text never says how or where data was read (a page's infobox or body, whose browser,
 a saved copy, the research notes); the build fails if it does.
-| `links` | `[{teacher, student, kind, source?, confidence?, doubt?, note?}]`; no `source` = the first listed |
+| `links` | `[{teacher, student, kind, source?, confidence?, doubt?, stance?, succession?, note?}]`; no `source` = the first listed |
 
 Link kinds: `disciple` and `student` make a line; `legendary` is a traditional attribution;
 `uncertain` is disputed; `informal`, `exchange` and `other-art` are ties that are not teaching in
@@ -71,6 +71,16 @@ the same, and a source in brackets is cited for the words beside it. `disciple` 
 as a source states it; `student` is being taught, with "Family." in the note for teaching inside a
 family; `legendary` only reports a tradition; `uncertain` is a claim that sources dispute. A chain of
 names on a school's page is that page's claim, not proof that each taught the next in person.
+
+`stance` says what each of the link's own sources (its `source` or one named in its note) does with it:
+`supports` (says it happened), `disputes` (says it did not), `reports` (passes the story on and takes
+no side). Leave it out when every source simply states the link. A link a source disputes shows
+"disputed" beside it. `succession: true` marks a `student` or `disciple` link whose sources name the
+student the teacher's successor or heir; it shows "named successor". The kinds of tie, in short:
+formal discipleship `disciple`; direct study `student`; succession `succession: true`; family
+"Family." at the start of the note; influence or pointers without teaching in this art `informal`;
+institutional membership is not a link (a school or association is named in the note). A disciple
+accepted after the teacher's death is not in the data yet; it would be `informal` with a note.
 
 `doubt: chronology` marks a `student` or `disciple` link that the sources draw although the two
 people's years leave no room for it (the teacher died before the student was born or grown). The link
@@ -85,12 +95,15 @@ person that are not among the person's readings; the same teacher and student tw
 two people sharing a Chinese name who are not declared `distinctFrom` each other. It only reports:
 links that fit under some readings of the years, students under ten at a teacher's death, two people
 drawn as each other's teacher, a name in a book that matches a person by its characters, how many
-links have no dates to compare, and links that rest only on forums and encyclopedias.
+links have no dates to compare, links that rest only on forums and encyclopedias (a source that
+repeats another by `derivedFrom` counts once), links one of their own sources disputes, and how many
+links are marked as a succession.
 
 ## The data file
 
 `/data/v1.json` is frozen in shape: readers check it strictly. `/data/v2.json` holds every field
-above, and each link in it names its `source` outright and lists the sources its note cites (`cited`).
+above, and each link in it names its `source` outright and lists the sources its note cites (`cited`);
+it carries `doubt`, `stance` and `succession`, and `family: true` for a link whose note opens "Family.".
 
 ## `curricula/<id>.yaml`: an outline of what an art teaches
 

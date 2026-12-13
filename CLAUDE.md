@@ -104,7 +104,9 @@ Readers and teachers without GitHub send changes through "Suggest a change" (`/s
 - `npm run audit` prints what the records say against each other (dates that do not fit, namesakes,
   repeated pairs, links resting on forums alone); its errors are part of `npm run check`. A link the
   sources draw against the dates stays, marked `doubt: chronology` with the reason in its note; rival
-  years go in the person's `otherYears`, each with its sources. `/data/v1.json` is frozen (Gong reads it
+  years go in the person's `otherYears`, each with its sources. A link may say what each of its sources does with it
+  (`stance`: supports, disputes, reports) and that a source names the student the successor
+  (`succession: true`). `/data/v1.json` is frozen (Gong reads it
   strictly): new fields go to `/data/v2.json` only (`scripts/bundle.mjs`).
 - Data layout and fields: `data/SCHEMA.md`. Ids are lowercase-hyphenated pinyin or the common
   romanisation; one person, one id, across every lineage. Two people of one name stay two ids.

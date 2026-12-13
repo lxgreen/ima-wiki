@@ -197,7 +197,7 @@ links:
   - {teacher: "wong-fei-hung", student: "dang-fong", kind: "student", source: "s14", note: "Also: bdbk-dang-fong."}
   - {teacher: "wong-fei-hung", student: "ling-wan-kai", kind: "student", source: "s14"}
   - {teacher: "wu-kam-sing", student: "lam-sai-wing", kind: "student", source: "s16", note: "Lam Sai-wing also learned from family members and others (unnamed). Also: zhwp-lam-sai-wing."}
-  - {teacher: "lam-sai-wing", student: "lam-cho", kind: "student", source: "s16", note: "Family. Also: S17. Adopted nephew/successor. Only Lam Cho's dates carry a ✔ mark; the relationship is unmarked."}
+  - {teacher: "lam-sai-wing", student: "lam-cho", kind: "student", succession: true, source: "s16", note: "Family. Also: S17. Adopted nephew/successor. Only Lam Cho's dates carry a ✔ mark; the relationship is unmarked."}
   - {teacher: "lam-cho", student: "lam-chun-fai", kind: "student", source: "s17", note: "Family. Son."}
   - {teacher: "lam-sai-wing", student: "chan-hon-chung", kind: "student", source: "s12", note: "Also: S16."}
   - {teacher: "lam-sai-wing", student: "chiu-kau", kind: "student", source: "s12", note: "Also: S16."}

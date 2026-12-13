@@ -2000,7 +2000,7 @@ links:
   - {teacher: "yang-jianhou", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "His first teacher, in the older small frame. Also: tl-tradition. Also: bdbk-tian-zhaolin."}
   - {teacher: "yang-shaohou", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "Small frame, after Yang Jianhou's death. Also: tl-tradition. Also: bdbk-tian-zhaolin."}
   - {teacher: "yang-chengfu", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "Large frame. Also: tl-tradition. Also: bdbk-tian-zhaolin."}
-  - {teacher: "tian-zhaolin", student: "tian-yingjia", kind: "student", source: "tl-tian-zhaolin", note: "Family. Son and successor. Also: bdbk-tian-zhaolin (his son)."}
+  - {teacher: "tian-zhaolin", student: "tian-yingjia", kind: "student", succession: true, source: "tl-tian-zhaolin", note: "Family. Son and successor. Also: bdbk-tian-zhaolin (his son)."}
   - {teacher: "tian-zhaolin", student: "wang-chengjie", kind: "disciple", source: "tl-tian-zhaolin", note: "Adopted disciple."}
   - {teacher: "tian-zhaolin", student: "chen-yanlin", kind: "student", source: "tl-tian-zhaolin"}
   - {teacher: "tian-zhaolin", student: "ye-dami", kind: "student", source: "tl-tian-zhaolin", note: "Also: bdbk-tian-zhaolin."}
@@ -2187,7 +2187,7 @@ links:
   - {teacher: "chen-xiaowang", student: "dmitry-mishchenko", kind: "student", source: "ru-alchemist-spb", note: "At his seminars and school."}
   - {teacher: "chen-xiaoxing", student: "dmitry-mishchenko", kind: "student", source: "ru-alchemist-spb", note: "At his seminars and school."}
   - {teacher: "chen-jinzhun", student: "dmitry-mishchenko", kind: "disciple", source: "ru-alchemist-spb", note: "Personal disciple."}
-  - {teacher: "chang-jie", student: "dmitry-mishchenko", kind: "disciple", source: "ru-alchemist-spb", note: "Zhaobao style: adopted son and successor."}
+  - {teacher: "chang-jie", student: "dmitry-mishchenko", kind: "disciple", succession: true, source: "ru-alchemist-spb", note: "Zhaobao style: adopted son and successor."}
   - {teacher: "jesse-tsao", student: "pavel-yudin", kind: "disciple", source: "ru-school-taichi", note: "Personal student."}
   - {teacher: "chen-xiaowang", student: "pavel-yudin", kind: "student", source: "ru-school-taichi", note: "Classes and seminars."}
   - {teacher: "chen-yu", student: "pavel-yudin", kind: "student", source: "ru-school-taichi", note: "Classes and seminars."}
@@ -2217,7 +2217,7 @@ links:
   - {teacher: "phoa-yantiong", student: "robert-jan-schippers", kind: "student", source: "tqa-docenten", note: "Main teacher in the internal styles, 1990 to 1996."}
   - {teacher: "marc-de-bruyn", student: "robert-jan-schippers", kind: "student", source: "tqa-docenten", note: "Main teacher since 2007."}
   - {teacher: "fu-zhensong", student: "to-yu", kind: "student", source: "wudang-it-fu", note: "Inner student for more than twenty years."}
-  - {teacher: "to-yu", student: "severino-maistrello", kind: "student", source: "wudang-it-fu", note: "Inner student, named his successor."}
+  - {teacher: "to-yu", student: "severino-maistrello", kind: "student", succession: true, source: "wudang-it-fu", note: "Inner student, named his successor."}
   - {teacher: "chen-weiming", student: "xie-jisheng", kind: "student", source: "zhirou-ding"}
   - {teacher: "xie-jisheng", student: "ding-qinsun", kind: "student", source: "zhirou-ding", note: "Family. His uncle; from 1974."}
   - {teacher: "yang-shouzhong", student: "zhu-zhenshun", kind: "student", source: "zhirou-ding"}

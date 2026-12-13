@@ -5,7 +5,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { loadData, splitItem, ROOT } from "./data.mjs";
-import { audit } from "./audit.mjs";
+import { audit, linkSources, LINE_KINDS, STANCES } from "./audit.mjs";
 
 const d = loadData();
 const errors = [...d.errors];
@@ -85,6 +85,17 @@ for (const { file, slug, doc } of d.lineages) {
     if (!kinds.has(k.kind)) err(file, `${at}: kind ${k.kind} is not in linkKinds`);
     if (k.source && !srcs.has(k.source)) err(file, `${at}: unknown source ${k.source}`);
     if (k.note && PAGE_PART.test(k.note)) err(file, `${at}: note says where on a source page it was read; cite the source only`);
+    // What each source does with the link (data/SCHEMA.md): only the link's own sources, only these words.
+    if (k.stance !== undefined) {
+      const { source, cited } = linkSources(doc, k);
+      if (typeof k.stance !== "object" || Array.isArray(k.stance) || !Object.keys(k.stance).length) err(file, `${at}: stance must map source ids to supports, disputes or reports`);
+      else for (const [id, v] of Object.entries(k.stance)) {
+        if (![source, ...cited].includes(id)) err(file, `${at}: stance names ${id}, which is not among the link's sources (its source or "Also:" in its note)`);
+        if (!STANCES.includes(v)) err(file, `${at}: stance ${v} for ${id}: use ${STANCES.join(", ")}`);
+      }
+    }
+    if (k.succession !== undefined && k.succession !== true) err(file, `${at}: succession is true or left out`);
+    if (k.succession && !LINE_KINDS.has(k.kind)) err(file, `${at}: succession goes on a student or disciple link`);
   }
   for (const line of doc.lines ?? [])
     for (const s of line.startsAt ?? []) if (!members.has(s)) err(file, `line ${line.id} starts at non-member ${s}`);

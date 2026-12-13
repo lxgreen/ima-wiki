@@ -14,10 +14,15 @@
 //   - a link that fits only under some readings of the years, or leaves the student under ten;
 //   - two people who taught each other (reviewed apart from cycles);
 //   - a name in a book's or chart's claims that matches a person by its Chinese characters;
-//   - links that rest only on forums and encyclopedias.
+//   - links that rest only on forums and encyclopedias (a source that repeats another counts once);
+//   - links that one of their own sources disputes (`stance`).
 import { pathToFileURL } from "node:url";
 
 export const LINE_KINDS = new Set(["student", "disciple"]);
+/** What a source does with a link it mentions (`stance`): says it happened, says it did not, or only passes the story on. */
+export const STANCES = ["supports", "disputes", "reports"];
+/** The family tie a note opens with ("Family. Son."): format 2 says it outright as `family: true`. */
+export const isFamily = (k) => /^Family\b/.test(String(k?.note ?? ""));
 /** A student younger than this when the teacher died is worth a second look. */
 export const YOUNGEST = 10;
 
@@ -51,6 +56,12 @@ export function linkSources(l, k) {
     if (id && id !== main && !cited.includes(id)) cited.push(id);
   }
   return { source: main, cited };
+}
+
+/** The ids left when a source that repeats another (`derivedFrom`) given in the same list is dropped. */
+export function independentSources(l, ids) {
+  const by = new Map((l.sources ?? []).map((s) => [s.id, s]));
+  return ids.filter((id) => !(by.get(id)?.derivedFrom ?? []).some((from) => from !== id && ids.includes(from)));
 }
 
 export function audit(d) {
@@ -186,15 +197,28 @@ export function audit(d) {
     let n = 0;
     for (const k of l.links ?? []) {
       const { source, cited } = linkSources(l, k);
-      if ([source, ...cited].every((id) => src.has(id) && sourceClass(src.get(id)) !== "other")) n++;
+      if (independentSources(l, [source, ...cited]).every((id) => src.has(id) && sourceClass(src.get(id)) !== "other")) n++;
     }
     if (n) thin.push({ lineage: l.id, links: n, of: (l.links ?? []).length });
   }
 
+  // ---- Links that one of their own sources disputes, and links marked as a succession.
+  const disputed = [];
+  let successions = 0;
+  for (const { doc: l } of d.lineages)
+    for (const k of l.links ?? []) {
+      if (k.succession) successions++;
+      const against = Object.entries(k.stance ?? {}).filter(([, v]) => v === "disputes").map(([id]) => id);
+      if (against.length) {
+        disputed.push({ lineage: l.id, teacher: k.teacher, student: k.student, sources: against });
+        warnings.push(`${l.id}: ${k.teacher} -> ${k.student} is disputed by ${against.join(", ")}`);
+      }
+    }
+
   return {
     errors,
     warnings,
-    report: { lineLinks: line, datedLinks: dated, chronology, reciprocal, repeated, namesakes, matches, thin },
+    report: { lineLinks: line, datedLinks: dated, chronology, reciprocal, repeated, namesakes, matches, thin, disputed, successions },
   };
 }
 
@@ -207,6 +231,8 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   list("Chronology", r.chronology.map((c) => `${c.lineage}: ${c.teacher} -> ${c.student}: ${c.status}, ${c.gap} years${c.doubt ? `, marked doubt: ${c.doubt}` : ""}`));
   list("The same pair on several sources", r.repeated.map((x) => `${x.lineage}: ${x.pair} (${x.sources.join(", ")})`));
   list("Same Chinese name, kept apart", r.namesakes.map((x) => `${x.han}: ${x.ids.join(", ")}`));
+  list("Links a source disputes", r.disputed.map((x) => `${x.lineage}: ${x.teacher} -> ${x.student} (${x.sources.join(", ")})`));
+  console.log(`\nLinks marked as a succession: ${r.successions}`);
   list("Links resting only on forums and encyclopedias", r.thin.map((x) => `${x.lineage}: ${x.links} of ${x.of}`));
   list("Warnings", warnings);
   list("Errors", errors);

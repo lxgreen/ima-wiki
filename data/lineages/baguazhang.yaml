@@ -1110,7 +1110,7 @@ links:
   - {teacher: "gong-baotian", student: "gong-baozhai", kind: "student", source: "rsf-gong-baozhai", note: "Family. Gong Baotian, his uncle, adopted him."}
   - {teacher: "gong-baozhai", student: "he-jinghan", kind: "student", source: "rsf-gong-baozhai"}
   - {teacher: "li-ziming", student: "zhang-huasen", kind: "student", source: "rsf-gong-baozhai"}
-  - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", source: "cdk-fu-progression", note: "Family. Studied under his father for 40 years and inherited the system. Also: cdk-fu-biography (the elder son inherited the lineage)."}
+  - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", succession: true, source: "cdk-fu-progression", note: "Family. Studied under his father for 40 years and inherited the system. Also: cdk-fu-biography (the elder son inherited the lineage)."}
   - {teacher: "fu-wingfay", student: "bow-sim-mark", kind: "student", source: "cdk-fu-progression", note: "Also: cdk-fu-biography."}
   - {teacher: "gao-yisheng", student: "zhang-junfeng", kind: "student", source: "cdk-tang-shou-dao", note: "Gao style bagua, privately in Tianjin."}
   - {teacher: "gong-baotian", student: "wang-zhuangfei", kind: "student", source: "cdk-authentic-xingyi"}

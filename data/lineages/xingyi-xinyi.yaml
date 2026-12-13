@@ -955,6 +955,12 @@ sources:
     published: "Sohu"
     foundAt: "https://www.sohu.com/a/275272033_100193221"
     changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "brennan-qyz"
+    title: "Sun Lutang, The Voices of Sun Lutang's Teachers (拳意述真, 1924), tr. Paul Brennan 2013"
+    creators: [Sun Lutang, Paul Brennan]
+    published: "Brennan Translation, 2013-04-29"
+    foundAt: "https://brennantranslation.wordpress.com/2013/04/29/the-voices-of-sun-lutangs-teachers/"
+    changes: "Read on 2026-12-13 for issue 114: Chen Weiming's preface (December 1923). Facts only; the translation stays on the site."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -1653,8 +1659,8 @@ links:
   - {teacher: ji-longfeng, student: cao-jiwu, kind: disciple, note: "Their years fit only under some readings: Ji Longfeng is given 1588–1662 or 1602–1683, Cao Jiwu 1662–1722, 1665–1698 or 1671–1706. Also: wsyj-dai-xinyi (twelve years at Qiupu, as Dai Longbang's preface tells it). Also: enwp-cao-jiwu."}
   - {teacher: ji-longfeng, student: li-shiming, kind: disciple}
   - {teacher: cao-jiwu, student: dai-lingbang, kind: disciple}
-  - {teacher: cao-jiwu, student: dai-longbang, kind: disciple, doubt: chronology, note: "The dates do not fit: Cao's death is given as 1698, 1706 or 1722 and Dai's birth as about 1713, 1720 or 1732, so Dai was a small child at most when Cao died; a generation may be missing. Also: cfi-dai-history (the common belief; some historians say Cao did not teach Dai). Also: wsyj-dai-xinyi (ten years at Chizhou, as Dai's own preface tells it; the study adds that many scholars doubt the preface). Also: enwp-cao-jiwu (later research, it adds, says Cao did not teach Dai)."}
-  - {teacher: cao-jiwu, student: ma-xueli, kind: disciple, doubt: chronology, note: "The dates do not fit: Ma Xueli is given 1714–1790 [cdk-kennedy-xingyi-manuals] and Cao's death 1698, 1706 or 1722. English Wikipedia lists Ma among Ji Longfeng's disciples, not Cao's [enwp-cao-jiwu]; Ma's descendants name an unknown wandering master [cfi-xinyi-liuhe]."}
+  - {teacher: cao-jiwu, student: dai-longbang, kind: disciple, doubt: chronology, stance: {wsyj-dai-xinyi: reports, cfi-dai-history: reports, enwp-cao-jiwu: disputes}, note: "The dates do not fit: Cao's death is given as 1698, 1706 or 1722 and Dai's birth as about 1713, 1720 or 1732, so Dai was a small child at most when Cao died; a generation may be missing. Also: cfi-dai-history (the common belief; some historians say Cao did not teach Dai). Also: wsyj-dai-xinyi (ten years at Chizhou, as Dai's own preface tells it; the study adds that many scholars doubt the preface). Also: enwp-cao-jiwu (later research, it adds, says Cao did not teach Dai)."}
+  - {teacher: cao-jiwu, student: ma-xueli, kind: disciple, doubt: chronology, stance: {enwp-cao-jiwu: disputes, cfi-xinyi-liuhe: disputes}, note: "The dates do not fit: Ma Xueli is given 1714–1790 [cdk-kennedy-xingyi-manuals] and Cao's death 1698, 1706 or 1722. English Wikipedia lists Ma among Ji Longfeng's disciples, not Cao's [enwp-cao-jiwu]; Ma's descendants name an unknown wandering master [cfi-xinyi-liuhe]."}
   - {teacher: li-shiming, student: ma-xueli, kind: disciple}
   - {teacher: dai-longbang, student: dai-erlu, kind: disciple, note: "Also: cfi-guo-weihan (father and son, per the Dai family chronicles)."}
   - {teacher: dai-longbang, student: dai-dalu, kind: disciple, note: "Also: cfi-guo-weihan (father and son, per the Dai family chronicles)."}
@@ -1664,7 +1670,7 @@ links:
   - {teacher: dai-erlu, student: dai-dalu, kind: exchange, note: Arrows in both directions.}
   - {teacher: dai-dalu, student: guo-weihan, kind: exchange, note: Arrows in both directions.}
   - {teacher: guo-weihan, student: li-luoneng, kind: disciple, note: "Also: cfi-guo-weihan (Disputed. The Dai family practitioners' reading [cfi-guo-weihan]; one of three readings)."}
-  - {teacher: dai-erlu, student: li-luoneng, kind: informal, note: "Arrow marked \"Written on Che Yizhai's gravestone\". Also: bj-li-luoneng (taught by Dai Erlu, made his successor in 1855). Also: cfi-guo-weihan (Disputed. The Shanxi (Taigu) reading, which the article calls very possible; its only hard evidence is Che Yizhai's 1925 memorial tablet)."}
+  - {teacher: dai-erlu, student: li-luoneng, kind: informal, stance: {bj-li-luoneng: supports, cfi-guo-weihan: disputes}, note: "Arrow marked \"Written on Che Yizhai's gravestone\". Also: bj-li-luoneng (taught by Dai Erlu, made his successor in 1855). Also: cfi-guo-weihan (Disputed. The Shanxi (Taigu) reading, which the article calls very possible; its only hard evidence is Che Yizhai's 1925 memorial tablet)."}
   - {teacher: dai-erlu, student: dai-liangdong, kind: disciple, note: "Also: cfi-dai-history (to his nephew)."}
   - {teacher: dai-erlu, student: dai-wuchang, kind: disciple, note: "Also: cfi-dai-history (to his son)."}
   - {teacher: dai-erlu, student: che-yizhai, kind: uncertain, note: "The chart itself marks this line \"???\"."}
@@ -1854,10 +1860,10 @@ links:
   - {teacher: guo-yunshen, student: li-kuiyuan, kind: disciple, note: "Also: bdbk-guo-yunshen."}
   - {teacher: guo-yunshen, student: li-bao, kind: disciple, note: "Also: zhwp-guo-yunshen (as Li Zhenshan)."}
   - {teacher: guo-yunshen, student: huang-gin-yi, kind: disciple}
-  - {teacher: guo-yunshen, student: sun-lutang, kind: student, note: Dotted line.}
+  - {teacher: guo-yunshen, student: sun-lutang, kind: student, stance: {brennan-qyz: supports}, note: "Dotted line. Also: brennan-qyz (Chen Weiming's 1923 preface says Sun's real learning came from Guo Yunshen, whom he followed longest, though his formal teacher was Li Kuiyuan)."}
   - {teacher: guo-yunshen, student: shang-yunxiang, kind: student, note: "Dotted line. Also: cfi-di-guoyong-1 (Guo passed many methods to Shang). Also: zhwp-shang-yunxiang."}
   - {teacher: guo-yunshen, student: wang-xiangzhai, kind: student, note: "Dotted line. cdk-xingyi-yiquan doubts it: Wang Xuanjie's book has Wang begin with Guo in 1904, aged 14, but Guo died in 1898 or 1901; Wang later went through the bai shi ceremony before Guo's grave. Also: bdbk-wang-xiangzhai, bdbk-guo-yunshen. Also: ihchina-xingyiquan-shenzhou (calls Wang Xiangzhai Guo Yunshen's disciple)."}
-  - {teacher: li-kuiyuan, student: sun-lutang, kind: disciple}
+  - {teacher: li-kuiyuan, student: sun-lutang, kind: disciple, stance: {brennan-qyz: supports}, note: "Also: brennan-qyz (Chen Weiming's 1923 preface: Sun entered Li Kuiyuan's school for Xingyi; Li's own teacher was Guo Yunshen)."}
   - {teacher: li-bao, student: wang-xiangzhai, kind: informal, note: "Thick arrow. cdk-xingyi-yiquan reads it as a teacher link: Li Bao (Li Zhenshan), a disciple of Guo Yunshen, was Wang's real teacher."}
   - {teacher: huang-gin-yi, student: kuo-lien-ying, kind: disciple}
   - {teacher: sun-lutang, student: fu-zhensong, kind: exchange, note: Arrows in both directions.}
@@ -2363,7 +2369,7 @@ links:
   - {teacher: "wang-xiangzhai", student: "yang-demao", kind: "student", source: "bdbk-yiquan", note: "Also: bdbk-wang-xuanjie."}
   - {teacher: "li-yongzong", student: "wang-xuanjie", kind: "student", source: "bdbk-wang-xuanjie"}
   - {teacher: "yang-demao", student: "wang-xuanjie", kind: "student", source: "bdbk-wang-xuanjie"}
-  - {teacher: "wang-xuanjie", student: "wang-shangwen", kind: "disciple", source: "bdbk-wang-xuanjie", note: "From 1986; named his heir [bdbk-wang-xuanjie]."}
+  - {teacher: "wang-xuanjie", student: "wang-shangwen", kind: "disciple", succession: true, source: "bdbk-wang-xuanjie", note: "From 1986; named his heir [bdbk-wang-xuanjie]."}
   - {teacher: "wang-binkui", student: "li-rongyu", kind: "student", source: "bdbk-wang-binkui"}
   - {teacher: "wang-binkui", student: "xia-chengqun", kind: "student", source: "bdbk-wang-binkui"}
   - {teacher: "zhu-hongbao", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "From 1966: Xing Yi Six Harmony, Ten Animal Cha Fist and Chi Shu Seven Postures. Also: wacima-george-xu (Cha Fist, called a Muslim style of Xing Yi)."}
