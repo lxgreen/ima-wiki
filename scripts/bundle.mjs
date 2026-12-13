@@ -11,10 +11,12 @@
 // whose dates do not fit says so (`doubt`), a person carries every reading of their years
 // (`otherYears`, each with its sources; `bornSource` when the birth year has its own source) and the namesakes they are not (`distinctFrom`), a source
 // names the sources it repeats (`derivedFrom`), and a line its `kind` and the line it is `within`.
+// A link also says what each source does with it (`stance`), whether a source names the student the
+// teacher's successor (`succession`), and whether the two are family (`family`, from a note that opens "Family.").
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
-import { linkSources } from "./audit.mjs";
+import { linkSources, isFamily } from "./audit.mjs";
 
 export const BUNDLE_FORMATS = [1, 2];
 export const BUNDLE_FORMAT = 1;
@@ -35,9 +37,17 @@ export function makeBundle(d, site, format = BUNDLE_FORMAT) {
     // Format 1 lines are {id, name, startsAt}.
     ...(doc.lines ? { lines: full ? doc.lines : doc.lines.map(({ kind, within, ...x }) => x) } : {}),
     // A link without `source` is on the lineage's first source: written out, so no reader has to know.
-    links: (doc.links ?? []).map(({ doubt, ...k }) => {
+    links: (doc.links ?? []).map(({ doubt, stance, succession, ...k }) => {
       const { source, cited } = linkSources(doc, k);
-      return full ? { ...k, source, ...(cited.length ? { cited } : {}), ...(doubt ? { doubt } : {}) } : { ...k, source };
+      if (!full) return { ...k, source };
+      return {
+        ...k, source,
+        ...(cited.length ? { cited } : {}),
+        ...(doubt ? { doubt } : {}),
+        ...(stance ? { stance } : {}),
+        ...(succession ? { succession } : {}),
+        ...(isFamily(k) ? { family: true } : {}),
+      };
     }),
     license: doc.license ?? "CC0-1.0",
   });

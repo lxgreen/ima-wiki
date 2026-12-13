@@ -91,7 +91,11 @@ const span = (x) => (x?.born || x?.died ? `${x.born ?? "?"}–${x.died ?? ""}` :
 const datesOf = (id, m = {}) => span(people.get(id)) || (m.years ? String(m.years) : span(m));
 // What one lineage's sources say about the years, with refs: shown on the person's page only.
 // A link the sources draw although the two people's years leave no room for it (`doubt: chronology`).
-const doubtTag = (k) => (k?.doubt ? `<span class="kind kind-uncertain">dates do not fit</span>` : "");
+const doubtTag = (k) =>
+  (k?.doubt ? `<span class="kind kind-uncertain">dates do not fit</span>` : "") +
+  // A source names the student the teacher's successor; one of the link's own sources says it did not happen.
+  (k?.succession ? `<span class="kind">named successor</span>` : "") +
+  (Object.values(k?.stance ?? {}).includes("disputes") ? `<span class="kind kind-uncertain">disputed</span>` : "");
 const lineageYears = (m, note) => (m.yearsNote ? note(m.yearsNote) : m.years ? esc(m.years) : span(m));
 
 // Lineage notes cite sources inline: "[S11]", "[S10][S14]", "[S11, unchecked]", "[cdk-ben-lo]", a bare
