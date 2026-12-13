@@ -1090,14 +1090,14 @@ page("", {
 // The hidden joke page (see scripts/easter-egg.mjs): quoted jokes with links, not wiki data, not
 // under the wiki's licences, not indexed, not in the sitemap or the search file.
 page(EGG_PATH, {
-  title: "Chuck Norris facts",
+  title: "Chuck Norris",
   noindex: true,
-  body: `<div class="egg"><p class="egg-mark">Easter egg · jokes</p>
-<h1 class="title">Chuck Norris facts</h1>
-<p class="lead">You found the wiki's one page with no sources worth trusting. These are internet jokes, not facts and not a biography: the wiki keeps no life story of Chuck Norris, and nothing here is a lineage claim.</p>
-<ol class="facts">${FACTS.map(([id, text]) => `<li><blockquote cite="${EGG_SITE}/fact/${id}"><p>${esc(text)}</p></blockquote><a class="sub" href="${EGG_SITE}/fact/${id}" rel="noopener">chucknorrisfacts.net ↗</a></li>`).join("")}</ol>
-<p class="sub">The jokes are quoted from <a href="${EGG_SITE}/" rel="noopener">chucknorrisfacts.net</a>, each with a link to its page there; they belong to that site and their authors and are not covered by the wiki's CC0 or CC BY-SA licences.</p>
-<p><a href="/">Back to the serious records</a></p></div>`,
+  body: `<article class="prose"><h1 class="title">Chuck Norris</h1>
+<p>Chuck Norris facts are an internet joke that has run since the early 2000s: absurd, exaggerated claims about the toughness of the martial artist and actor Chuck Norris.<sup class="refs"><a class="ref" href="#src-1" title="Chuck Norris Facts" aria-label="source 1: Chuck Norris Facts">1</a></sup> Some of the best known:</p>
+<ul>${FACTS.map(([, text], i) => `<li>${esc(text)}<sup class="refs"><a class="ref" href="#src-${i + 2}" title="Chuck Norris Facts" aria-label="source ${i + 2}: Chuck Norris Facts">${i + 2}</a></sup></li>`).join("")}</ul>
+<h2>Sources</h2>
+<ol class="sources"><li id="src-1"><a href="${EGG_SITE}/" rel="noopener">Chuck Norris Facts</a>, chucknorrisfacts.net, home page.</li>${FACTS.map(([id], i) => `<li id="src-${i + 2}"><a href="${EGG_SITE}/fact/${id}" rel="noopener">Chuck Norris Facts</a>, chucknorrisfacts.net, fact page.</li>`).join("")}</ol>
+<p class="sub">The quoted lines belong to chucknorrisfacts.net and their authors and are not covered by the wiki's CC0 or CC BY-SA licences.</p></article>`,
 });
 pageCount--; // not one of the wiki's pages in stats.json
 page("", { title: "Not found", noindex: true, file: "404.html", body: '<h1 class="title">Not found</h1><p>No page lives at this address. Try the search above, or go <a href="/">back to the start</a>.</p>' });
