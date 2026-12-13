@@ -1312,6 +1312,47 @@ sources:
     published: "Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E9%99%88%E6%B2%9B%E8%8F%8A/8749540"
     changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-zhao-xianping"
+    title: "\"赵现平\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%B5%B5%E7%8E%B0%E5%B9%B3/59322842"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-zhong-zhenshan"
+    title: "\"钟振山\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%92%9F%E6%8C%AF%E5%B1%B1/1319731"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-li-lizhou"
+    title: "\"李利周\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9D%8E%E5%88%A9%E5%91%A8/68716518"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-han-xingmin"
+    title: "\"韩兴民\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%9F%A9%E5%85%B4%E6%B0%91/3316909"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-xiao-gongzhuo"
+    title: "\"萧功卓\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%90%A7%E5%8A%9F%E5%8D%93/10232958"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-xiao-tieseng"
+    title: "\"萧铁僧\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%90%A7%E9%93%81%E5%83%A7/8999382"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-zhang-jinfang"
+    title: "\"张劲芳\" (姚式太极拳传承人), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BC%A0%E5%8A%B2%E8%8A%B3/59322538"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-yao-fuchun"
+    title: "\"姚馥春\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%A7%9A%E9%A6%A5%E6%98%A5/283599"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-yao-taiji"
+    title: "\"姚式太极拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%A7%9A%E5%BC%8F%E5%A4%AA%E6%9E%81%E6%8B%B3"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-wang-zhihai"
+    title: "\"王志海\" (沧县), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E5%BF%97%E6%B5%B7/3099969"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1868,6 +1909,30 @@ people:
   - {id: "zhang-dongwu"}
   - {id: "ren-dawen"}
   - {id: "jin-dehua"}
+  - {id: "zhao-xianping"}
+  - {id: "zhong-zhenshan"}
+  - {id: "hu-liping"}
+  - {id: "li-lizhou"}
+  - {id: "han-xingmin"}
+  - {id: "zhai-baojing"}
+  - {id: "wang-zhihai"}
+  - {id: "fu-zhou"}
+  - {id: "fu-ying"}
+  - {id: "xiao-gongzhuo"}
+  - {id: "xiao-tieseng"}
+  - {id: "liu-chunbao"}
+  - {id: "sun-deyong"}
+  - {id: "zhang-jinfang"}
+  - {id: "tang-shilin"}
+  - {id: "yao-fuchun"}
+  - {id: "jiang-rongqiao"}
+  - {id: "yao-shiyu"}
+  - {id: "wang-guangsheng"}
+  - {id: "wang-guangde-yao"}
+  - {id: "sun-yunpu"}
+  - {id: "liu-yuming"}
+  - {id: "zhou-yuhua"}
+
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -2455,3 +2520,27 @@ links:
   - {teacher: "chen-zhenglei", student: "zhang-dongwu", kind: "disciple", source: "bdbk-zhang-dongwu"}
   - {teacher: "wang-peisheng", student: "ren-dawen", kind: "disciple", source: "sohu-ren-dawen", note: "Learned from the 1980s; disciple from 1995."}
   - {teacher: "wu-tunan", student: "jin-dehua", kind: "student", source: "book118-jin-dehua", note: "Yang style middle frame; taught over many years."}
+  - {teacher: "zhai-wenzhang", student: "zhao-xianping", kind: "student", source: "bdbk-zhao-xianping", note: "From 1972, at the age of twelve."}
+  - {teacher: "yao-jizu", student: "zhong-zhenshan", kind: "disciple", source: "bdbk-zhong-zhenshan", note: "Formally at the age of thirteen; Wu (Hao) style. He helped Yao compile his complete book of the style (1998)."}
+  - {teacher: "hu-liping", student: "li-lizhou", kind: "disciple", source: "bdbk-li-lizhou", note: "Indoor disciple from 2006: Yang and Wu (Hao) style."}
+  - {teacher: "han-huiming", student: "han-xingmin", kind: "student", source: "bdbk-han-xingmin", note: "Family. Son, from the age of six."}
+  - {teacher: "fu-zongyuan", student: "han-xingmin", kind: "student", source: "bdbk-han-xingmin", note: "From about 1970, after Fu came back from Shanghai."}
+  - {teacher: "fu-zhongwen", student: "han-xingmin", kind: "student", source: "bdbk-han-xingmin", note: "The article's summary names Fu Zhongwen beside Fu Zongyuan as his teachers; its account of his training names only Fu Zongyuan."}
+  - {teacher: "han-xingmin", student: "zhai-baojing", kind: "disciple", source: "bdbk-han-xingmin", note: "His first disciple, 2004."}
+  - {teacher: "ma-hong", student: "wang-zhihai", kind: "student", source: "bdbk-wang-zhihai", note: "Chen style, from 1998."}
+  - {teacher: "yang-luchan", student: "fu-zhou", kind: "student", source: "bdbk-xiao-gongzhuo", note: "Fu Nei (prince's mansion) Yang style: the chain Yang Luchan, Fu Zhou, Fu Ying, Xiao Gongzhuo. Also: bdbk-xiao-tieseng (Fu Zhou was Yang Luchan's disciple in the prince's mansion)."}
+  - {teacher: "fu-zhou", student: "fu-ying", kind: "student", source: "bdbk-xiao-gongzhuo", note: "In the Fu Nei line. Also: bdbk-xiao-tieseng (Fu Ying's father was Fu Zhou)."}
+  - {teacher: "fu-ying", student: "xiao-gongzhuo", kind: "student", source: "bdbk-xiao-gongzhuo", note: "Fu Nei style taiji."}
+  - {teacher: "hao-weizhen", student: "xiao-gongzhuo", kind: "student", source: "bdbk-xiao-gongzhuo", note: "Hao style."}
+  - {teacher: "li-ruidong", student: "xiao-gongzhuo", kind: "student", source: "bdbk-xiao-gongzhuo", note: "After Li Ruidong's student Li Boying lost to him; each then studied with the other's teacher."}
+  - {teacher: "xiao-gongzhuo", student: "xiao-tieseng", kind: "student", source: "bdbk-xiao-tieseng", note: "Family. Son, from childhood: Fu Nei Yang style and the family art. Also: bdbk-xiao-gongzhuo."}
+  - {teacher: "xiao-gongzhuo", student: "liu-chunbao", kind: "disciple", source: "bdbk-xiao-gongzhuo", note: "Called a fifth-generation heir of Fu Nei style."}
+  - {teacher: "sun-deyong", student: "zhang-jinfang", kind: "disciple", source: "bdbk-zhang-jinfang", note: "Yao style, from 1996; later a formal disciple. The article calls Sun a second-generation heir of Yao style. Also: bdbk-yao-taiji (Sun Deyong is a disciple of Yao Fuchun's students)."}
+  - {teacher: "tang-shilin", student: "yao-fuchun", kind: "student", source: "bdbk-yao-fuchun", note: "Taijiquan, together with Jiang Rongqiao."}
+  - {teacher: "tang-shilin", student: "jiang-rongqiao", kind: "student", source: "bdbk-yao-fuchun", note: "Taijiquan, together with Yao Fuchun."}
+  - {teacher: "yao-fuchun", student: "yao-shiyu", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town."}
+  - {teacher: "yao-fuchun", student: "wang-guangsheng", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town; taught for him. Also: bdbk-yao-taiji."}
+  - {teacher: "yao-fuchun", student: "wang-guangde-yao", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town."}
+  - {teacher: "yao-fuchun", student: "sun-yunpu", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town. Also: bdbk-yao-taiji."}
+  - {teacher: "yao-fuchun", student: "liu-yuming", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town."}
+  - {teacher: "yao-fuchun", student: "zhou-yuhua", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town."}
