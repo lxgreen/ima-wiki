@@ -684,6 +684,35 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "chang-guancheng", name: "Chang Guancheng", alsoKnownAs: ["常关成"]}
+  - {id: "yang-zhifang", name: "Yang Zhifang", alsoKnownAs: ["杨志芳"]}
+  - {id: "hu-jianlei", name: "Hu Jianlei", alsoKnownAs: ["胡俭雷", "胡儉雷"]}
+  - {id: "hu-jianzhen", name: "Hu Jianzhen", alsoKnownAs: ["胡俭珍", "Hu Xipu", "胡席圃"]}
+  - {id: "zhai-shizong", name: "Zhai Shizong", alsoKnownAs: ["翟世宗"]}
+  - {id: "li-jianfang", name: "Li Jianfang", alsoKnownAs: ["李剑方"]}
+  - {id: "cui-zhongsan", name: "Cui Zhongsan", alsoKnownAs: ["崔仲三"]}
+  - {id: "luan-xinchun", name: "Luan Xinchun", alsoKnownAs: ["栾新春"]}
+  - {id: "dai-jianying", name: "Dai Jianying", alsoKnownAs: ["戴建英"]}
+  - {id: "liu-wei", name: "Liu Wei", alsoKnownAs: ["刘伟"]}
+  - {id: "li-bingci", name: "Li Bingci", alsoKnownAs: ["李秉慈"]}
+  - {id: "liu-yunting", name: "Liu Yunting", alsoKnownAs: ["刘云廷"]}
+  - {id: "wang-rongtang", name: "Wang Rongtang", alsoKnownAs: ["王荣堂"]}
+  - {id: "han-qingmin", name: "Han Qingmin", alsoKnownAs: ["韩清民"]}
+  - {id: "fu-zongyuan", name: "Fu Zongyuan", alsoKnownAs: ["傅宗元"]}
+  - {id: "yang-jianchao", name: "Yang Jianchao", alsoKnownAs: ["杨建超"]}
+  - {id: "yan-shenyu", name: "Yan Shenyu", alsoKnownAs: ["晏慎余"]}
+  - {id: "zhang-yankun", name: "Zhang Yankun", alsoKnownAs: ["张艳坤"]}
+  - {id: "guo-zhenya", name: "Guo Zhenya", alsoKnownAs: ["郭振亚"]}
+  - {id: "guo-hao", name: "Guo Hao", alsoKnownAs: ["郭浩"]}
+  - {id: "li-xiuren", name: "Li Xiuren", alsoKnownAs: ["李秀人"]}
+  - {id: "fang-guodong", name: "Fang Guodong", alsoKnownAs: ["方国栋"]}
+  - {id: "zhang-yulin", name: "Zhang Yulin", alsoKnownAs: ["张玉林"]}
+  - {id: "meng-qingyuan", name: "Meng Qingyuan", alsoKnownAs: ["孟庆元"]}
+  - {id: "gao-qingying", name: "Gao Qingying", alsoKnownAs: ["高庆瑛"]}
+  - {id: "bao-yousheng", name: "Bao Yousheng", alsoKnownAs: ["鲍有声", "Bao Zhiwen", "鲍质文"]}
+  - {id: "liu-dianshi", name: "Liu Dianshi", alsoKnownAs: ["刘殿仕"]}
+  - {id: "wang-shiquan", name: "Wang Shiquan", alsoKnownAs: ["王世泉"]}
+  - {id: "wu-dawei", name: "Wu Dawei", alsoKnownAs: ["吴大伟"]}
   - {id: "abi-moriya", name: "Abi Moriya"}
   - {id: "abraham-chu", name: "Abraham Chu", alsoKnownAs: ["Abe Chu"]}
   - {id: "ai-bao", name: "Ai Bao"}
@@ -737,7 +766,7 @@ people:
   - {id: "brian-r-hall", name: "Brian R. Hall"}
   - {id: "bruce-frantzis", name: "Bruce Frantzis"}
   - {id: "bruce-lee", name: "Bruce Lee", alsoKnownAs: ["李小龍"], died: 1973, yearsSource: "wing-chun/kfm-bruce-lee"}
-  - {id: "bu-bingquan", name: "Bu Bingquan"}
+  - {id: "bu-bingquan", name: "Bu Bingquan", alsoKnownAs: ["布秉全"]}
   - {id: "bu-enfu", name: "Bu Enfu", alsoKnownAs: ["卜恩富", "Bu Daokui"]}
   - {id: "bu-xuekuan", name: "Bu Xuekuan", alsoKnownAs: ["布学宽"], born: 1876, died: 1971, yearsSource: "xingyi-xinyi/cfi-che-xingyi"}
   - {id: "byron-jacobs", name: "Byron Jacobs"}
@@ -1882,7 +1911,7 @@ people:
   - {id: "liu-shijun", name: "Liu Shijun", alsoKnownAs: ["劉士俊", "劉仕俊"], born: 1840, died: 1910, yearsSource: "wd-Q3835098"}
   - {id: "liu-shikui", name: "Liu Shikui", alsoKnownAs: ["刘士奎"]}
   - {id: "liu-shiying", name: "Liu Shiying", alsoKnownAs: ["刘世英"]}
-  - {id: "liu-shuchun", name: "Liu Shuchun"}
+  - {id: "liu-shuchun", name: "Liu Shuchun", alsoKnownAs: ["刘树春"]}
   - {id: "liu-song-xuanwu", name: "Liu Song", alsoKnownAs: ["刘松"]}
   - {id: "liu-tongli", name: "Liu Tongli", alsoKnownAs: ["刘通理", "Liu Wenguo", "刘文国"]}
   - {id: "liu-wanchun", name: "Liu Wanchun"}

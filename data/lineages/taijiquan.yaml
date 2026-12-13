@@ -1162,6 +1162,76 @@ sources:
     published: "China Intangible Cultural Heritage Network (ihchina.cn)"
     foundAt: "https://www.ihchina.cn/ccr_detail/2561.html"
     changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-chang-guancheng"
+    title: "常关成 (Baidu Baike entry)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%B8%B8%E5%85%B3%E6%88%90"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-yang-zhifang"
+    title: "杨志芳 (Baidu Baike entry, chair of the Handan Yang style committee)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9D%A8%E5%BF%97%E8%8A%B3"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "zhwp-hu-jianlei"
+    title: "胡儉雷 (Chinese Wikipedia article)"
+    published: "Wikipedia (Chinese)"
+    foundAt: "https://zh.wikipedia.org/wiki/%E8%83%A1%E5%84%89%E9%9B%B7"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-hu-jianlei"
+    title: "胡俭雷 (Baidu Baike entry)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%83%A1%E4%BF%AD%E9%9B%B7/496526"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-zhai-shizong"
+    title: "翟世宗 (Baidu Baike entry)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%BF%9F%E4%B8%96%E5%AE%97"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-cui-zhongsan"
+    title: "崔仲三 (Baidu Baike entry)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%B4%94%E4%BB%B2%E4%B8%89"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sohu-luan-xinchun"
+    title: "国家级非物质文化遗产代表性传承人，保定+6 (2025-03-22)"
+    published: "Sohu"
+    foundAt: "https://www.sohu.com/a/874335429_121106842"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sina-dai-jianying"
+    title: "孙氏太极拳与养生, by 戴建英 (2014-08-21)"
+    published: "Sina blog of 于卓"
+    foundAt: "https://blog.sina.com.cn/s/blog_70055c090102ux4z.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "cctv-liu-wei"
+    title: "刘伟——北京市武协吴式太极拳研究会会长 (2017-07-06)"
+    published: "CCTV Sports"
+    foundAt: "https://sports.cctv.com/2017/07/06/ARTIKdmzujtDmLm3cACoizFg170706.shtml"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sohu-li-jianfang"
+    title: "李剑方——非遗太极传人李剑方的武学传承 (2026-05-23)"
+    published: "Sohu"
+    foundAt: "https://www.sohu.com/a/1026688062_120863903"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "toutiao-liu-yunting"
+    title: "刘云廷：太极一脉 百年传承 (2019-06-14)"
+    published: "Toutiao"
+    foundAt: "https://www.toutiao.com/article/6702230361780257283/"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sohu-han-qingmin"
+    title: "邯郸永年杨氏太极传承人韩清民的太极人生 (2019-06-20)"
+    published: "Sohu"
+    foundAt: "https://www.sohu.com/a/321863719_172158"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sohu-yang-jianchao"
+    title: "舒展优美，轻沉兼备——这套杨氏太极拳打的真有范儿 (2021-01-06)"
+    published: "Sohu"
+    foundAt: "https://www.sohu.com/a/442784193_173827"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "meipian-zhang-yankun"
+    title: "吴氏太极拳第六代传人张艳坤简介 (undated)"
+    published: "Meipian"
+    foundAt: "https://www.meipian.cn/2y4om2k0"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1683,6 +1753,24 @@ people:
   - {id: "han-huiming"}
   - {id: "li-wancheng"}
   - {id: "he-youlu"}
+  - {id: "chang-guancheng"}
+  - {id: "yang-zhifang"}
+  - {id: "hu-jianzhen"}
+  - {id: "hu-jianlei"}
+  - {id: "zhai-shizong"}
+  - {id: "li-jianfang"}
+  - {id: "cui-zhongsan"}
+  - {id: "luan-xinchun"}
+  - {id: "dai-jianying"}
+  - {id: "li-bingci"}
+  - {id: "liu-wei"}
+  - {id: "liu-yunting"}
+  - {id: "wang-rongtang"}
+  - {id: "han-qingmin"}
+  - {id: "fu-zongyuan"}
+  - {id: "yang-jianchao"}
+  - {id: "yan-shenyu"}
+  - {id: "zhang-yankun"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -2230,3 +2318,25 @@ links:
   - {teacher: "yang-zhenduo", student: "yang-zhenhe", kind: "student", source: "ihchina-yang-zhenhe", note: "From 1967."}
   - {teacher: "li-wancheng", student: "han-huiming", kind: "student", source: "ihchina-han-huiming", note: "From the age of thirteen; the page calls Li a third-generation heir of Yang style."}
   - {teacher: "he-shiying", student: "he-youlu", kind: "student", source: "ihchina-he-youlu", note: "Family. His father, from the age of nine."}
+  - {teacher: "yang-zhenji", student: "chang-guancheng", kind: "disciple", source: "bdbk-chang-guancheng"}
+  - {teacher: "yang-zhenguo", student: "yang-zhifang", kind: "student", source: "bdbk-yang-zhifang", note: "Family. Son; learned from him from the age of six."}
+  - {teacher: "yang-zhenji", student: "yang-zhifang", kind: "student", source: "bdbk-yang-zhifang", note: "Family. Uncle."}
+  - {teacher: "yang-zhenduo", student: "yang-zhifang", kind: "student", source: "bdbk-yang-zhifang", note: "Family. Uncle."}
+  - {teacher: "sun-lutang", student: "hu-jianzhen", kind: "student", source: "zhwp-hu-jianlei"}
+  - {teacher: "hu-jianzhen", student: "hu-jianlei", kind: "student", source: "zhwp-hu-jianlei", note: "Family. A distant elder kinsman; from 1972. Also: bdbk-hu-jianlei (became his disciple in 1974)."}
+  - {teacher: "sun-jianyun", student: "hu-jianlei", kind: "student", source: "zhwp-hu-jianlei", note: "Guidance from 1979. Also: bdbk-hu-jianlei (became her disciple in 1981)."}
+  - {teacher: "zhai-weichuan", student: "zhai-shizong", kind: "student", source: "bdbk-zhai-shizong", note: "Family. Son."}
+  - {teacher: "li-jianfang", student: "zhai-shizong", kind: "disciple", source: "bdbk-zhai-shizong", note: "Earlier he studied at Yao Jizu's taiji school."}
+  - {teacher: "liu-renhai", student: "li-jianfang", kind: "student", source: "sohu-li-jianfang"}
+  - {teacher: "yao-jizu", student: "li-jianfang", kind: "student", source: "sohu-li-jianfang"}
+  - {teacher: "fu-zhongwen", student: "li-jianfang", kind: "student", source: "sohu-li-jianfang"}
+  - {teacher: "wang-rongtang", student: "li-jianfang", kind: "student", source: "sohu-li-jianfang"}
+  - {teacher: "cui-yishi", student: "cui-zhongsan", kind: "student", source: "bdbk-cui-zhongsan", note: "Family. Grandson; from the age of four."}
+  - {teacher: "sun-jianyun", student: "luan-xinchun", kind: "disciple", source: "sohu-luan-xinchun", note: "From 1986."}
+  - {teacher: "sun-jianyun", student: "dai-jianying", kind: "disciple", source: "sina-dai-jianying", note: "She lived in his home in her last years."}
+  - {teacher: "li-bingci", student: "liu-wei", kind: "disciple", source: "cctv-liu-wei"}
+  - {teacher: "liu-renhai", student: "liu-yunting", kind: "student", source: "toutiao-liu-yunting", note: "Family. An elder of his clan; from the age of six."}
+  - {teacher: "han-huiming", student: "han-qingmin", kind: "student", source: "sohu-han-qingmin", note: "Family. Son."}
+  - {teacher: "fu-zongyuan", student: "han-qingmin", kind: "disciple", source: "sohu-han-qingmin", note: "From the age of twelve, for seventeen years."}
+  - {teacher: "yang-zhenhe", student: "yang-jianchao", kind: "student", source: "sohu-yang-jianchao", note: "Family. Son."}
+  - {teacher: "yan-shenyu", student: "zhang-yankun", kind: "disciple", source: "meipian-zhang-yankun", note: "Wu (Quanyou) style; the page also names Wang Peisheng and Li Bingci as teachers who advised her."}

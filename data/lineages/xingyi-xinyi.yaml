@@ -910,6 +910,31 @@ sources:
     published: "武术研究 (Wushu Research), 2014; read at fx361.com"
     foundAt: "https://m.fx361.com/news/2014/0330/12395735.html"
     changes: "Read on 2026-12-13 for the chronology review (issue 114): the opening sections on the origin story and the founding of Dai family Xinyiquan. The rest of the article sits behind a login and was not read."
+  - id: "sina-meng-qingyuan"
+    title: "河北省非遗形意拳代表性传承人孟庆元喜收门徒 (2018-01-01)"
+    published: "Sina blog"
+    foundAt: "https://blog.sina.com.cn/s/blog_898f0f510102x760.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sohu-bu-bingquan"
+    title: "非遗听我说丨形意拳代表性传承人：布秉全 (Jinzhong Library, 2025-11-29)"
+    published: "Sohu"
+    foundAt: "https://www.sohu.com/a/959668603_121106991"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "myiq-cui-ruibin"
+    title: "崔瑞彬 (teacher page)"
+    published: "Malaysia Yiquan Society"
+    foundAt: "https://malaysiayiquansociety.com/%E5%B4%94%E7%91%9E%E5%BD%AC/"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "taijiren-gao-baodong"
+    title: "3 Shanxi Masters, Part 2: Gao Baodong (2009-10-10)"
+    published: "Taijiren blog"
+    foundAt: "https://taijiren.blogspot.com/2009/10/3-shanxi-masters-part-2-gao-baodong.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sohu-liu-shuchun"
+    title: "刘树春：武学传承必须深入其中 (2018-08-04)"
+    published: "Sohu"
+    foundAt: "https://www.sohu.com/a/245147419_161623"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
@@ -1591,6 +1616,9 @@ people:
   - {id: "chen-jingxian"}
   - {id: "li-rubo"}
   - {id: "lu-ruifang"}
+  - {id: "zhang-yulin"}
+  - {id: "meng-qingyuan"}
+  - {id: "gao-qingying"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -1697,12 +1725,12 @@ links:
   - {teacher: liu-ximao, student: hao-qingfu, kind: disciple}
   - {teacher: liu-jian, student: wu-zhitai, kind: disciple}
   - {teacher: liu-jian, student: wu-lianfu, kind: disciple}
-  - {teacher: wu-zhitai, student: gao-baodong, kind: disciple}
+  - {teacher: wu-zhitai, student: gao-baodong, kind: disciple, note: "Also: taijiren-gao-baodong."}
   - {teacher: wu-lianfu, student: yang-fansheng, kind: disciple, note: "Also: rsf-yang-fansheng (disciple from 1967)."}
   - {teacher: yang-fansheng, student: frank-wong, kind: student, confidence: medium, note: "A dotted line joins the short bar above these three; it may be meant for the whole group under Li Tailiang."}
   - {teacher: yang-fansheng, student: andre-chow, kind: student, confidence: medium, note: "A dotted line joins the short bar above these three; it may be meant for the whole group under Li Tailiang."}
   - {teacher: yang-fansheng, student: sudan-jeffers, kind: student, confidence: medium, note: "A dotted line joins the short bar above these three; it may be meant for the whole group under Li Tailiang."}
-  - {teacher: bu-xuekuan, student: bu-bingquan, kind: disciple}
+  - {teacher: bu-xuekuan, student: bu-bingquan, kind: disciple, note: "Also: sohu-bu-bingquan (his father)."}
   - {teacher: bu-xuekuan, student: li-shiquan, kind: disciple}
   - {teacher: li-shiquan, student: li-tailiang, kind: disciple}
   - {teacher: li-tailiang, student: frank-wong, kind: disciple}
@@ -1821,7 +1849,7 @@ links:
   - {teacher: sun-jianyun, student: tong-xudong, kind: disciple}
   - {teacher: sun-jianyun, student: huo-peilin, kind: disciple}
   - {teacher: sun-jianyun, student: sun-yongtian, kind: disciple}
-  - {teacher: sun-jianyun, student: liu-shuchun, kind: disciple}
+  - {teacher: sun-jianyun, student: liu-shuchun, kind: disciple, note: "Also: sohu-liu-shuchun (among her first indoor disciples)."}
   - {teacher: sun-jianyun, student: per-nyfelt, kind: disciple}
   - {teacher: sun-jianyun, student: dave-martin, kind: disciple}
   - {teacher: shang-yunxiang, student: li-wenbin, kind: disciple, note: "Also: cfi-di-guoyong-1 (the New Style, at the end of Shang's life). Also: bdbk-shang-style."}
@@ -1917,7 +1945,7 @@ links:
   - {teacher: ray-howard, student: nik-ogura, kind: disciple, confidence: medium}
   - {teacher: yao-zongxun, student: yao-chengrong, kind: disciple, note: "Also: zhwp-yiquan."}
   - {teacher: yao-zongxun, student: yao-chengguang, kind: disciple}
-  - {teacher: yao-zongxun, student: cui-ruibin, kind: disciple}
+  - {teacher: yao-zongxun, student: cui-ruibin, kind: disciple, note: "Also: myiq-cui-ruibin (from October 1972)."}
   - {teacher: han-xingyuan, student: fong-ha, kind: disciple}
   - {teacher: lee-ying-arng, student: wu-ahn-ming, kind: disciple}
   - {teacher: wu-ahn-ming, student: tyrone-jackson, kind: disciple}
@@ -2335,3 +2363,6 @@ links:
   - {teacher: "mai-jinkui", student: "mai-xishan", kind: "student", source: "ihchina-mai-xishan", note: "From 1962. Family: his grandfather's brother, whom the page calls the eighth-generation heir."}
   - {teacher: "lu-ruifang", student: "li-rubo", kind: "disciple", source: "ihchina-li-rubo", note: "From 1962: Xinyi Liuhe Quan and Chaquan."}
   - {teacher: "wang-peisheng", student: "li-rubo", kind: "disciple", source: "ihchina-li-rubo", note: "From 1990: Wu style Taijiquan, Xingyiquan and qigong."}
+  - {teacher: "zhang-yulin", student: "meng-qingyuan", kind: "disciple", source: "sina-meng-qingyuan"}
+  - {teacher: "gao-qingying", student: "gao-baodong", kind: "student", source: "taijiren-gao-baodong", note: "Family. Father."}
+  - {teacher: "liu-jian", student: "gao-qingying", kind: "disciple", source: "taijiren-gao-baodong"}
