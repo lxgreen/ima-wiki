@@ -1,0 +1,42 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: ma-family-bayingquan
+name: Ma family gongfu (Bayingquan)
+hanzi: 八影拳
+alsoKnownAs: [Ma Jia Gongfu, 馬家功夫, Eight Shadows, Ba Ying Quan]
+family: Northern arts
+summary: What Neil Ripski names as the Ma family arts he learned from Ma Qinglong in Edmonton. The style holds many systems, learned to fighting competence and used together; the drunken boxing is its best known part. Only what his blog, school site and video titles place in the Ma family is listed.
+taughtIn:
+  - {lineage: drunken-boxing, line: ma-family}
+sources:
+  - {kind: school, title: "Zui Quan Ba Fa 醉拳八法", by: "Neil Ripski (blog)", year: 2019, url: "https://neilthekungfuguy.wordpress.com/2019/08/04/zui-quan-ba-fa-%e9%86%89%e6%8b%b3%e5%85%ab%e6%b3%95/"}
+  - {kind: school, title: "Excerpt from Book 4: Eight Immortals (with the list of his books, among them The Eight Secret Exercises of Ma Drunken Boxing)", by: "Neil Ripski (blog)", year: 2017, url: "https://neilthekungfuguy.wordpress.com/2017/02/06/excerpt-from-book-4-eight-immortals/"}
+  - {kind: school, title: "Classes", by: "Red Jade Martial Arts (Neil Ripski)", url: "https://www.redjade.ca/class"}
+  - {kind: school, title: "Body of Iron", by: "Neil Ripski (blog)", year: 2016, url: "https://neilthekungfuguy.wordpress.com/2016/01/18/body-of-iron/"}
+  - {kind: school, title: "Finding the moment in between, the sword falls from my hands", by: "Neil Ripski (blog)", year: 2015, url: "https://neilthekungfuguy.wordpress.com/2015/12/28/finding-the-moment-in-between-the-sword-falls-from-my-hands/"}
+  - {kind: school, title: "Vibrating Palm: Q&A", by: "Neil Ripski (blog)", year: 2016, url: "https://neilthekungfuguy.wordpress.com/2016/05/03/vibrating-palm-qa/"}
+  - {kind: school, title: "Sleeve Daggers 袖鏢 (Kung Fu Magazine article, 2014)", by: "Neil Ripski (blog)", year: 2016, url: "https://neilthekungfuguy.wordpress.com/2016/01/20/sleeve-daggers-%e8%a2%96%e9%8f%a2/"}
+  - {kind: video, title: "Neil Ripski, YouTube channel: video titles (Ma Shaolin monkey, Ma Style longfist, Ma Family Wild Horse Boxing, Ma Style Praying Mantis Dao, Ma family broadsword foundations)", by: "Neil Ripski", url: "https://www.youtube.com/@neilripski"}
+sections:
+  - name: Drunken boxing
+    sources: [1, 2, 3]
+    note: "Ripski calls the eight Fu Zhu Gong Fa (supplemental training methods) the essence of the Ma family drunken boxing."
+    items:
+      - {name: Drunken Fist Eight Methods, hanzi: 醉拳八法, items: [Lotus Flower Steps, Three Cannons | 三大砲, Spitting Wine, Roll the Barrel, Cloud Hands, Snake Body, Shake Power Left Right, Wash the Barrel]}
+      - {name: Drunken form, note: "Its second section was taught only to Ma Qinglong's disciples (Red Jade)."}
+  - name: Other systems of the style
+    sources: [4, 5, 6, 8]
+    items:
+      - {name: Praying Mantis, note: "A small mantis system, with its own apparatus training for the forearms (螳螂骨擊法)."}
+      - Dragon Boxing
+      - Sick Fist (Ganmao Quan) | 感冒
+      - Monkey
+      - Ma Shi Chang Chuan (Long Fist)
+      - Wild Horse Boxing | 馬家野馬拳
+  - name: Weapons
+    sources: [5, 7, 8]
+    items:
+      - {name: Sleeve darts, hanzi: 袖鏢, note: "From the Ma family of Honan Province; Ma Qinglong taught them to indoor students and disciples."}
+      - Two-handed sword | 雙手劍
+      - Broadsword
+      - Praying Mantis broadsword
