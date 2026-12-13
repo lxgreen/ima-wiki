@@ -748,6 +748,53 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "wang-guangde-yao", name: "Wang Guangde", alsoKnownAs: ["汪广德"]}
+  - {id: "wu-hao-baji", name: "Wu Hao", alsoKnownAs: ["吴昊"]}
+  - {id: "jing-xuecai", name: "Jing Xuecai", alsoKnownAs: ["敬学才"]}
+  - {id: "wang-zhihai", name: "Wang Zhihai", alsoKnownAs: ["王志海"]}
+  - {id: "guo-ruixiang", name: "Guo Ruixiang", alsoKnownAs: ["郭瑞祥", "Guo Muqiu", "郭慕秋"], born: 1932, died: 2013, yearsSource: "bajiquan/bdbk-guo-ruixiang"}
+  - {id: "zhao-xianping", name: "Zhao Xianping", alsoKnownAs: ["赵现平"]}
+  - {id: "zhong-zhenshan", name: "Zhong Zhenshan", alsoKnownAs: ["钟振山"], born: 1949, died: 2025, yearsSource: "taijiquan/bdbk-zhong-zhenshan"}
+  - {id: "hu-liping", name: "Hu Liping", alsoKnownAs: ["胡利平"]}
+  - {id: "li-lizhou", name: "Li Lizhou", alsoKnownAs: ["李利周"]}
+  - {id: "han-xingmin", name: "Han Xingmin", alsoKnownAs: ["韩兴民"]}
+  - {id: "zhai-baojing", name: "Zhai Baojing", alsoKnownAs: ["翟宝静"]}
+  - {id: "fu-zhou", name: "Fu Zhou", alsoKnownAs: ["富周"]}
+  - {id: "fu-ying", name: "Fu Ying", alsoKnownAs: ["富英"]}
+  - {id: "liu-chunbao", name: "Liu Chunbao", alsoKnownAs: ["刘春宝"]}
+  - {id: "xiao-tieseng", name: "Xiao Tieseng", alsoKnownAs: ["萧铁僧"]}
+  - {id: "sun-deyong", name: "Sun Deyong", alsoKnownAs: ["孙德永"]}
+  - {id: "zhang-jinfang", name: "Zhang Jinfang", alsoKnownAs: ["张劲芳"]}
+  - {id: "yao-fuchun", name: "Yao Fuchun", alsoKnownAs: ["姚馥春", "Yao Lan", "姚兰"], born: 1879, died: 1941, yearsSource: "taijiquan/bdbk-yao-fuchun"}
+  - {id: "tang-shilin", name: "Tang Shilin", alsoKnownAs: ["汤士林"]}
+  - {id: "yao-shiyu", name: "Yao Shiyu", alsoKnownAs: ["姚士虞"]}
+  - {id: "wang-guangsheng", name: "Wang Guangsheng", alsoKnownAs: ["汪广生"]}
+  - {id: "sun-yunpu", name: "Sun Yunpu", alsoKnownAs: ["孙云圃", "孙芸圃"]}
+  - {id: "liu-yuming", name: "Liu Yuming", alsoKnownAs: ["刘玉明"]}
+  - {id: "zhou-yuhua", name: "Zhou Yuhua", alsoKnownAs: ["周玉华"]}
+  - {id: "chen-guoqing", name: "Chen Guoqing", alsoKnownAs: ["陈国庆", "Chen Kaiyuan", "陈凯元"]}
+  - {id: "chen-zhengyao", name: "Chen Zhengyao", alsoKnownAs: ["陈正耀"], born: 1933, died: 2009, yearsSource: "eagle-claw/bdbk-chen-zhengyao"}
+  - {id: "chen-guixue", name: "Chen Guixue", alsoKnownAs: ["陈桂学"]}
+  - {id: "lu-yongcheng", name: "Lu Yongcheng", alsoKnownAs: ["卢永城"]}
+  - {id: "zhang-yongqing", name: "Zhang Yongqing", alsoKnownAs: ["张永清"]}
+  - {id: "xu-chongwu", name: "Xu Chongwu", alsoKnownAs: ["徐崇武"]}
+  - {id: "wang-yanming", name: "Wang Yanming", alsoKnownAs: ["王延明"]}
+  - {id: "niu-fengming", name: "Niu Fengming", alsoKnownAs: ["钮凤鸣"]}
+  - {id: "niu-fengshan", name: "Niu Fengshan", alsoKnownAs: ["钮凤山"]}
+  - {id: "niu-chaochen", name: "Niu Chaochen", alsoKnownAs: ["钮朝宸"]}
+  - {id: "niu-wanjin", name: "Niu Wanjin", alsoKnownAs: ["钮万金"]}
+  - {id: "jia-shufu", name: "Jia Shufu", alsoKnownAs: ["贾书府"]}
+  - {id: "jia-bosheng", name: "Jia Bosheng", alsoKnownAs: ["贾勃生"]}
+  - {id: "kong-lingchun", name: "Kong Lingchun", alsoKnownAs: ["孔令春"]}
+  - {id: "wang-wengeng", name: "Wang Wengeng", alsoKnownAs: ["王文耕"]}
+  - {id: "zhang-runqi", name: "Zhang Runqi", alsoKnownAs: ["张润歧"]}
+  - {id: "li-henian", name: "Li Henian", alsoKnownAs: ["李鹤年"]}
+  - {id: "li-fengzao", name: "Li Fengzao", alsoKnownAs: ["李凤澡", "李凤藻"]}
+  - {id: "wang-zhenpeng", name: "Wang Zhenpeng", alsoKnownAs: ["王振鹏"]}
+  - {id: "zhang-baoan", name: "Zhang Bao'an", alsoKnownAs: ["张宝安"]}
+  - {id: "wang-yuanxiang", name: "Wang Yuanxiang", alsoKnownAs: ["王元祥"]}
+  - {id: "yang-qisheng", name: "Yang Qisheng", alsoKnownAs: ["杨其生"]}
+  - {id: "pan-siju", name: "Pan Siju", alsoKnownAs: ["潘思举"]}
   - {id: "chen-zhaoxu", name: "Chen Zhaoxu", alsoKnownAs: ["陈照旭"]}
   - {id: "chen-bin", name: "Chen Bin", alsoKnownAs: ["陈斌", "陈小斌"]}
   - {id: "chen-junling", name: "Chen Junling", alsoKnownAs: ["陈俊凌"]}
@@ -2720,7 +2767,7 @@ people:
   - {id: "xia-zhixi", name: "Xia Zhixi", alsoKnownAs: ["夏枝溪"]}
   - {id: "xiang-huiqun", name: "Xiang Huiqun", alsoKnownAs: ["向辉群"]}
   - {id: "xiang-runtian", name: "Xiang Runtian", alsoKnownAs: ["项润田"]}
-  - {id: "xiao-gongzhuo", name: "Xiao Gongzhuo", alsoKnownAs: ["萧公卓", "Сяо Гунчжо"]}
+  - {id: "xiao-gongzhuo", name: "Xiao Gongzhuo", alsoKnownAs: ["萧公卓", "Сяо Гунчжо", "萧功卓", "Xiao Di", "萧砥"], born: 1886, died: 1979, yearsSource: "taijiquan/bdbk-xiao-gongzhuo"}
   - {id: "xiao-haibo", name: "Xiao Haibo", born: 1863, died: 1954, yearsSource: "baguazhang/cfi-bapanzhang"}
   - {id: "xiao-jinpo", name: "Xiao Jinpo", alsoKnownAs: ["肖金坡"]}
   - {id: "xiao-yaowan", name: "Xiao Yaowan"}

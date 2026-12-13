@@ -96,6 +96,15 @@ sources:
     title: "Nick Scrima, A Brief Introduction to Cha Quan, Kung Fu Today (26 July 2025)"
     foundAt: "https://www.kungfutoday.com/a-brief-introduction-to-cha-quan/"
     changes: "Read in full on 2026-12-09 in a browser. Facts only; the text stays on the site. School blog."
+  - id: "bdbk-wang-yuanxiang"
+    title: "\"王元祥\" (沧州市武协原副主席), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E5%85%83%E7%A5%A5/5493389"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-pan-siju"
+    title: "\"潘思举\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%BD%98%E6%80%9D%E4%B8%BE/68819912"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -175,6 +184,12 @@ people:
   - {id: "li-mao-ching"}
   - {id: "john-wang"}
   - {id: "huo-endi"}
+  - {id: "wang-zhenpeng"}
+  - {id: "zhang-baoan"}
+  - {id: "wang-yuanxiang"}
+  - {id: "yang-qisheng"}
+  - {id: "pan-siju"}
+
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -226,3 +241,6 @@ links:
   - {teacher: "ma-jinbiao", student: "zhang-xiaocai", kind: "student", source: "bdbk-ma-jinbiao"}
   - {teacher: "ma-jinbiao", student: "xu-zhibin", kind: "student", source: "bdbk-ma-jinbiao"}
   - {teacher: "ma-jinbiao", student: "chen-enyi", kind: "student", source: "bdbk-ma-jinbiao"}
+  - {teacher: "wang-zhenpeng", student: "zhang-baoan", kind: "disciple", source: "bdbk-wang-yuanxiang", note: "Chahua boxing of Cangzhou."}
+  - {teacher: "zhang-baoan", student: "wang-yuanxiang", kind: "student", source: "bdbk-wang-yuanxiang", note: "Chahua boxing, from 1963; Wang Zhenpeng was his grandfather."}
+  - {teacher: "yang-qisheng", student: "pan-siju", kind: "disciple", source: "bdbk-pan-siju", note: "Chaquan of Xingtai, from 1980; named the fourteenth generation."}

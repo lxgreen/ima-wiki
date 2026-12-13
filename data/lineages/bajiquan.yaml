@@ -190,6 +190,23 @@ sources:
     published: "Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E5%90%B4%E5%A4%A7%E4%BC%9F"
     changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-wu-hao-baji"
+    title: "\"吴昊\" (孟村八极拳传承人), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%90%B4%E6%98%8A/59322682"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-jing-xuecai"
+    title: "\"敬学才\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%95%AC%E5%AD%A6%E6%89%8D/59322897"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-wang-zhihai"
+    title: "\"王志海\" (沧县), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E5%BF%97%E6%B5%B7/3099969"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-guo-ruixiang"
+    title: "\"郭瑞祥\" (沧州市武术家), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%83%AD%E7%91%9E%E7%A5%A5/6049036"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -277,6 +294,11 @@ people:
   - {id: "liu-dianshi"}
   - {id: "wang-shiquan"}
   - {id: "wu-dawei"}
+  - {id: "wu-hao-baji"}
+  - {id: "guo-ruixiang"}
+  - {id: "wang-zhihai"}
+  - {id: "jing-xuecai"}
+
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -354,3 +376,9 @@ links:
   - {teacher: "liu-dianshi", student: "wang-shiquan", kind: "student", source: "sport-gov-wang-shiquan", note: "From 1965; Liu is called the senior brother of the school."}
   - {teacher: "bao-yousheng", student: "wang-shiquan", kind: "student", source: "sport-gov-wang-shiquan", note: "Visited and was taught by Bao; brought him to live in his Beijing home in 1978. Also: bdbk-wang-shiquan."}
   - {teacher: "wu-lianzhi", student: "wu-dawei", kind: "student", source: "bdbk-wu-dawei", note: "Family. Eldest son."}
+  - {teacher: "wu-dawei", student: "wu-hao-baji", kind: "student", source: "bdbk-wu-hao-baji", note: "Family. Son. Trained with his father and grandfather from about three; formal study from six."}
+  - {teacher: "wu-lianzhi", student: "wu-hao-baji", kind: "student", source: "bdbk-wu-hao-baji", note: "Family. Grandson. Trained with his grandfather and father from about three."}
+  - {teacher: "guo-changsheng", student: "guo-ruixiang", kind: "student", source: "bdbk-guo-ruixiang", note: "Family. Son, from the age of six: Tongbei, Piguazhang, Miao Dao and the Fengmo staff."}
+  - {teacher: "ma-yingtu", student: "guo-ruixiang", kind: "student", source: "bdbk-guo-ruixiang", note: "His father had him study under Ma Yingtu."}
+  - {teacher: "guo-ruixiang", student: "wang-zhihai", kind: "student", source: "bdbk-wang-zhihai", note: "Piguazhang, from the age of twenty; earlier he learned Yanqing boxing from Xiao Yufeng 肖玉峰."}
+  - {teacher: "wang-zhihai", student: "jing-xuecai", kind: "student", source: "bdbk-jing-xuecai", note: "From childhood: Piguazhang, Tongbei, the Fengmo staff and Miao Dao; he teaches at Wang's school."}

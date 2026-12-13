@@ -68,6 +68,29 @@ sources:
     published: "Shanti School of Taijiquan website (susanamatthews.com), 2003-2025"
     foundAt: "https://www.susanamatthews.com/Tong_Bei_DVD.htm"
     changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
+  - id: "bdbk-xiao-gongzhuo"
+    title: "\"萧功卓\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E8%90%A7%E5%8A%9F%E5%8D%93/10232958"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "bdbk-xu-chongwu"
+    title: "\"徐崇武\" (五行通臂拳传承人), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%BE%90%E5%B4%87%E6%AD%A6/59322901"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "sina-baiyuan-tongbei"
+    title: "白猿通臂拳：内外兼修绽神韵"
+    published: "Cangzhou Evening News (沧州晚报), reposted on Sina, 2022-01-18"
+    foundAt: "https://k.sina.cn/article_7517400647_1c0126e4705902g9vp.html"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "hebnews-wang-wengeng"
+    title: "沧州武术传人王文耕：收徒著书传承白猿通臂拳"
+    published: "Hebei News (河北新闻网), reposted on shaoerwushu.org, 2018-04-25"
+    foundAt: "https://shaoerwushu.org/article/1105.html"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "hebccw-li-fengzao"
+    title: "河北霸州武术通臂拳师李凤澡喜收新徒"
+    published: "Hebei Great Wall Net (长城网), 2016-04-11"
+    foundAt: "https://news.hebccw.cn/system/2016/04/11/016795620.shtml"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -126,6 +149,22 @@ people:
   - {id: "zhao-yajun", note: "Living status unknown. Beijing; Wuxing Tongbei [sm-xu-camp-2010][sm-tong-bei]."}
   - {id: "wu-maogui", note: "Shanghai; He Yi Tongbei [sm-tong-bei]."}
   - {id: "michael-belliveau"}
+  - {id: "xiao-gongzhuo"}
+  - {id: "lu-yongcheng"}
+  - {id: "xu-chongwu"}
+  - {id: "zhang-yongqing"}
+  - {id: "wang-yanming"}
+  - {id: "niu-fengming"}
+  - {id: "niu-fengshan"}
+  - {id: "niu-chaochen"}
+  - {id: "niu-wanjin"}
+  - {id: "jia-shufu"}
+  - {id: "jia-bosheng"}
+  - {id: "kong-lingchun"}
+  - {id: "wang-wengeng"}
+  - {id: "zhang-runqi"}
+  - {id: "li-henian"}
+  - {id: "li-fengzao"}
 
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
@@ -167,3 +206,14 @@ links:
   - {teacher: "lu-yongche", student: "zhao-yajun", kind: "student", source: "sm-xu-camp-2010", note: "From youth; Wuxing Tongbei, Yang and Chen taiji."}
   - {teacher: "lu-baoxu", student: "zhao-yajun", kind: "student", source: "sm-xu-camp-2010", note: "Tongbei usage, fighting and weapons."}
   - {teacher: "wu-maogui", student: "michael-belliveau", kind: "disciple", source: "sm-tong-bei"}
+  - {teacher: "zhang-ce", student: "xiao-gongzhuo", kind: "student", source: "bdbk-xiao-gongzhuo"}
+  - {teacher: "lu-yongcheng", student: "xu-chongwu", kind: "disciple", source: "bdbk-xu-chongwu", note: "Wuxing Tongbei, from the age of fourteen; Lu is called a third-generation heir of Zhang Ce."}
+  - {teacher: "zhang-yongqing", student: "xu-chongwu", kind: "student", source: "bdbk-xu-chongwu", note: "From 1986; Zhang Yongqing was a nephew of Zhang Ce's clan."}
+  - {teacher: "wang-yanming", student: "niu-fengming", kind: "disciple", source: "sina-baiyuan-tongbei", note: "Baiyuan Tongbei of Huanghua: five years."}
+  - {teacher: "wang-yanming", student: "niu-fengshan", kind: "disciple", source: "sina-baiyuan-tongbei", note: "Baiyuan Tongbei of Huanghua: five years."}
+  - {teacher: "niu-chaochen", student: "niu-wanjin", kind: "student", source: "sina-baiyuan-tongbei", note: "Baiyuan Tongbei of Huanghua."}
+  - {teacher: "niu-chaochen", student: "jia-shufu", kind: "disciple", source: "sina-baiyuan-tongbei", note: "Baiyuan Tongbei of Huanghua."}
+  - {teacher: "jia-bosheng", student: "kong-lingchun", kind: "disciple", source: "sina-baiyuan-tongbei", note: "Baiyuan Tongbei of Huanghua; Jia is called its ninth-generation heir. Kong is also his son-in-law."}
+  - {teacher: "jia-bosheng", student: "wang-wengeng", kind: "disciple", source: "hebnews-wang-wengeng", note: "About four years. Also: sina-baiyuan-tongbei."}
+  - {teacher: "zhang-runqi", student: "wang-wengeng", kind: "student", source: "hebnews-wang-wengeng", note: "Family. His maternal uncle, from the age of twelve, for about three years."}
+  - {teacher: "li-henian", student: "li-fengzao", kind: "student", source: "hebccw-li-fengzao", note: "Family. Son, from the age of five. Xinju Liuhe soft-hand Tongbei of Bazhou; Li Henian is called its sixth-generation master."}
