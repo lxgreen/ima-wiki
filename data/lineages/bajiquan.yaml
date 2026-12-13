@@ -175,6 +175,21 @@ sources:
     published: "China Intangible Cultural Heritage Network (ihchina.cn)"
     foundAt: "https://www.ihchina.cn/ccr_detail/2527.html"
     changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "sport-gov-wang-shiquan"
+    title: "体育文化：《八极拳珍传续》新书在京首发 (2018-02-05)"
+    published: "General Administration of Sport of China"
+    foundAt: "https://www.sport.gov.cn/n20001280/n20745751/n20767635/c21063695/content.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-wang-shiquan"
+    title: "王世泉 (Baidu Baike entry)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E4%B8%96%E6%B3%89/2851836"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-wu-dawei"
+    title: "吴大伟 (Baidu Baike entry, Mengcun Bajiquan)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%90%B4%E5%A4%A7%E4%BC%9F"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -258,6 +273,10 @@ people:
   - {id: "fu-wingfay", note: "Fu Zhensong's son [vm-fu-yonghui]."}
   - {id: "guo-guizeng"}
   - {id: "liu-xiuping"}
+  - {id: "bao-yousheng"}
+  - {id: "liu-dianshi"}
+  - {id: "wang-shiquan"}
+  - {id: "wu-dawei"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -332,3 +351,6 @@ links:
   - {teacher: "guo-changsheng", student: "guo-guizeng", kind: "student", source: "ihchina-guo-guizeng", note: "Family. His grandfather. Piguaquan."}
   - {teacher: "wu-lianzhi", student: "liu-xiuping", kind: "disciple", source: "ihchina-wu-lianzhi"}
   - {teacher: "wu-huiqing", student: "wu-lianzhi", kind: "student", source: "ihchina-wu-lianzhi", note: "Family. His grandfather, from childhood."}
+  - {teacher: "liu-dianshi", student: "wang-shiquan", kind: "student", source: "sport-gov-wang-shiquan", note: "From 1965; Liu is called the senior brother of the school."}
+  - {teacher: "bao-yousheng", student: "wang-shiquan", kind: "student", source: "sport-gov-wang-shiquan", note: "Visited and was taught by Bao; brought him to live in his Beijing home in 1978. Also: bdbk-wang-shiquan."}
+  - {teacher: "wu-lianzhi", student: "wu-dawei", kind: "student", source: "bdbk-wu-dawei", note: "Family. Eldest son."}

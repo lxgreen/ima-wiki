@@ -622,6 +622,31 @@ sources:
     published: "China Intangible Cultural Heritage Network (ihchina.cn)"
     foundAt: "https://www.ihchina.cn/ccr_detail/13824/"
     changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "bdbk-guo-zhenya"
+    title: "郭振亚 (Baidu Baike entry, head of the Liu style Bagua)"
+    published: "Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%83%AD%E6%8C%AF%E4%BA%9A"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "visitbeijing-guo-hao"
+    title: "郭氏八卦掌——对武术遗产的继承和发展 (2021-03-24, from Hebei News)"
+    published: "visitbeijing.com.cn"
+    foundAt: "https://www.visitbeijing.com.cn/article/47QtY1JsoxX"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "thepaper-li-xiuren"
+    title: "北京八卦掌博物馆馆长李秀人：我与八卦掌的不解情缘 (2024-12-26, from China Women's News 2024-12-04)"
+    published: "The Paper (澎湃新闻)"
+    foundAt: "https://www.thepaper.cn/newsDetail_forward_29764801"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "netease-bapanzhang"
+    title: "任丘市非物质文化遗产名录——阴阳八盘掌 (2019-07-28)"
+    published: "NetEase"
+    foundAt: "https://www.163.com/dy/article/EL5SKUEV05417CTJ.html"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
+  - id: "gmrb-ren-wenzhu"
+    title: "任文柱：神掌八卦, by 罗旭 and 汪国会 (Guangming Daily, 2012-05-16, p. 15)"
+    published: "Guangming Daily"
+    foundAt: "https://epaper.gmw.cn/gmrb/html/2012-05/16/nw.D110000gmrb_20120516_4-15.htm"
+    changes: "Read on 2026-12-13. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -904,6 +929,10 @@ people:
   - {id: "sun-huixiang"}
   - {id: "wang-deming"}
   - {id: "ge-chunyan"}
+  - {id: "guo-zhenya"}
+  - {id: "guo-hao"}
+  - {id: "li-xiuren"}
+  - {id: "fang-guodong"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -1020,8 +1049,8 @@ links:
   - {teacher: "li-zhenqing", student: "ren-zhicheng", kind: "student", source: "cfi-bapanzhang", note: "One of his three best-known students."}
   - {teacher: "xiao-haibo", student: "lu-zhongren", kind: "student", source: "cfi-bapanzhang", note: "his best-known student; Lu also wrote as Zheng Wen Also: rsf-lu-zhongren."}
   - {teacher: "ren-zhicheng", student: "gao-junkui", kind: "student", source: "cfi-bapanzhang", note: "Wrote down Ren's dictated book."}
-  - {teacher: "gao-junkui", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Ren Wenzhu is called Ren Zhicheng's grand-disciple. Also: bdbk-ren-wenzhu. Also: ihchina-ren-wenzhu."}
-  - {teacher: "liu-hushan", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Also: bdbk-ren-wenzhu. Also: ihchina-ren-wenzhu."}
+  - {teacher: "gao-junkui", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Ren Wenzhu is called Ren Zhicheng's grand-disciple. Also: bdbk-ren-wenzhu. Also: ihchina-ren-wenzhu. Also: gmrb-ren-wenzhu."}
+  - {teacher: "liu-hushan", student: "ren-wenzhu", kind: "student", source: "cfi-bapanzhang", note: "Also: bdbk-ren-wenzhu. Also: ihchina-ren-wenzhu. Also: gmrb-ren-wenzhu."}
   - {teacher: "liu-baozhen", student: "guo-mengshen", kind: "disciple", source: "cfi-bapanzhang"}
   - {teacher: "li-ziming", student: "dan-vercammen", kind: "student", source: "tl-li-ziming", note: "In Li's last teaching years. Also: tl-vercammen, tl-tradition."}
   - {teacher: "li-ziming", student: "an-woestenborghs", kind: "informal", source: "tl-woestenborghs", note: "Seminars and meetings; the tradition page calls it an encounter, not formal training [tl-tradition]."}
@@ -1202,3 +1231,7 @@ links:
   - {teacher: "sun-zhijun", student: "sun-huixiang", kind: "disciple", source: "ihchina-sun-zhijun", note: "Named among his representative formal disciples."}
   - {teacher: "sun-zhijun", student: "wang-deming", kind: "disciple", source: "ihchina-sun-zhijun", note: "Named among his representative formal disciples."}
   - {teacher: "sun-zhijun", student: "ge-chunyan", kind: "disciple", source: "ihchina-sun-zhijun", note: "Named among his representative formal disciples."}
+  - {teacher: "guo-mengshen", student: "guo-zhenya", kind: "student", source: "bdbk-guo-zhenya", note: "The page draws the line Liu Baozhen, Guo Mengshen, Guo Zhenya."}
+  - {teacher: "guo-zhenya", student: "guo-hao", kind: "student", source: "visitbeijing-guo-hao", note: "Family. Son; from the age of seven."}
+  - {teacher: "li-ziming", student: "li-xiuren", kind: "student", source: "thepaper-li-xiuren", note: "Family. Daughter."}
+  - {teacher: "gao-junkui", student: "fang-guodong", kind: "student", source: "netease-bapanzhang", note: "Yin Yang Ba Pan Zhang; the page writes the teacher's name 高植楷."}
