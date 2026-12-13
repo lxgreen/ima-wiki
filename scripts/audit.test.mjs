@@ -129,7 +129,7 @@ test("the data file: format 1 keeps its shape, format 2 names every source", () 
   const v2 = makeBundle(d, "https://example.org", 2);
   const linkKeys = new Set(["teacher", "student", "kind", "confidence", "source", "note"]);
   for (const l of v1.lineages) for (const k of l.links) for (const key of Object.keys(k)) assert.ok(linkKeys.has(key), `v1 link field ${key}`);
-  for (const p of v1.people.people) assert.ok(!("otherYears" in p) && !("distinctFrom" in p));
+  for (const p of v1.people.people) assert.ok(!("otherYears" in p) && !("distinctFrom" in p) && !("bornSource" in p));
   for (const l of v2.lineages) {
     const ids = new Set(l.sources.map((s) => s.id));
     for (const k of l.links) {
@@ -143,5 +143,5 @@ test("the data file: format 1 keeps its shape, format 2 names every source", () 
   assert.equal(xy.license, "CC-BY-SA-4.0");
   assert.deepEqual(xy.sources[0].creators, ["Nitzan Oren", "Jonathan Bluestein"]);
   assert.equal(xy.links.find((k) => k.teacher === "cao-jiwu" && k.student === "dai-erlu").doubt, "chronology");
-  assert.equal(v2.people.people.find((p) => p.id === "cao-jiwu").otherYears.length, 2);
+  assert.equal(v2.people.people.find((p) => p.id === "cao-jiwu").otherYears.length, 3);
 });

@@ -599,7 +599,7 @@ ${curr.length ? `<h2>Curricula taught in this ${kindOf(x)}</h2><ul>${curr.map((c
 // The person's own English Wikipedia article, when their years, facts or bio cite it.
 function wikipediaOf(p, bio) {
   const names = new Set([p.name, ...(p.alsoKnownAs ?? [])].map((n) => n.toLowerCase()));
-  const keys = [p.yearsSource, ...(p.otherYears ?? []).flatMap((o) => o.sources ?? []), ...(p.facts ?? []).flatMap((f) => f.sources ?? []), ...(bio?.bio ?? []).flatMap((b) => b.sources ?? [])].filter(Boolean);
+  const keys = [p.bornSource, p.yearsSource, ...(p.otherYears ?? []).flatMap((o) => o.sources ?? []), ...(p.facts ?? []).flatMap((f) => f.sources ?? []), ...(bio?.bio ?? []).flatMap((b) => b.sources ?? [])].filter(Boolean);
   const local = new Map((bio?.sources ?? []).map((s) => [s.id, s]));
   const out = new Set();
   for (const k of keys) {
@@ -650,7 +650,7 @@ ${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", 
     return list.length ? `<sup class="fn">${list.map((sid) => `<a href="#bio-${num(sid)}">${num(sid)}</a>`).join(",")}</sup>` : "";
   };
   const yrs = span(p);
-  const mainFn = yrs ? fn([p.yearsSource]) : "";
+  const mainFn = yrs ? fn([p.bornSource, p.yearsSource]) : "";
   const other = (p.otherYears ?? []).map((o) => `${o.precision === "circa" ? "about " : ""}${span(o)}${o.precision === "estimate" ? " (an estimate)" : ""}${fn(o.sources ?? [])}`);
   const yrsHtml = yrs ? `<p>${yrs}${mainFn}${other.length ? `. Other sources give ${other.join(", ")}.` : ""}</p>` : "";
   const facts = (bio?.bio?.length ? [] : p.facts ?? []).map((f) => `<li>${esc(f.text)}${fn(f.sources ?? [])}</li>`).join("");
