@@ -748,6 +748,11 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "guo-guocheng", name: "Guo Guocheng", alsoKnownAs: ["郭国成"]}
+  - {id: "liu-zhenwu", name: "Liu Zhenwu", alsoKnownAs: ["刘振武"]}
+  - {id: "li-bingtian", name: "Li Bingtian", alsoKnownAs: ["李冰天"]}
+  - {id: "wang-hanzhi", name: "Wang Hanzhi", alsoKnownAs: ["王翰之"]}
+  - {id: "han-jianzhong", name: "Han Jianzhong", alsoKnownAs: ["韩建中"]}
   - {id: "wang-guangde-yao", name: "Wang Guangde", alsoKnownAs: ["汪广德"]}
   - {id: "wu-hao-baji", name: "Wu Hao", alsoKnownAs: ["吴昊"]}
   - {id: "jing-xuecai", name: "Jing Xuecai", alsoKnownAs: ["敬学才"]}
@@ -2147,7 +2152,7 @@ people:
   - {id: "ma-chai", name: "Ma Chai"}
   - {id: "ma-chaodong", name: "Ma Chaodong", alsoKnownAs: ["马朝东"]}
   - {id: "ma-chengxin", name: "Ma Chengxin"}
-  - {id: "ma-chuanxu", name: "Ma Chuanxu", born: 1933, bornSource: "baguazhang/cfi-ma-chuanxu", died: 2020, yearsSource: "baguazhang/rsf-ma-chuanxu"}
+  - {id: "ma-chuanxu", name: "Ma Chuanxu", alsoKnownAs: ["马传旭"], born: 1933, bornSource: "baguazhang/cfi-ma-chuanxu", died: 2020, yearsSource: "baguazhang/rsf-ma-chuanxu"}
   - {id: "ma-dayi", name: "Ma Dayi"}
   - {id: "ma-dehan", name: "Ma Dehan"}
   - {id: "ma-erniu", name: "Ma Erniu"}
