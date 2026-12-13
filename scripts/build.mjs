@@ -10,6 +10,7 @@ import { readHistory } from "./history.mjs";
 import { groupSources } from "./sources.mjs";
 import { writeHanFont } from "./fonts.mjs";
 import { KINDS, FIELDS, WHO, WHO_ME, ABOUT, MAX } from "../worker/suggest.js";
+import { EGG_PATH, EGG_SITE, FACTS } from "./easter-egg.mjs";
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const REPO = "https://github.com/lxgreen/ima-wiki";
@@ -1086,6 +1087,19 @@ page("", {
 <h2>Classic texts</h2>${bookList}`,
 });
 
+// The hidden joke page (see scripts/easter-egg.mjs): quoted jokes with links, not wiki data, not
+// under the wiki's licences, not indexed, not in the sitemap or the search file.
+page(EGG_PATH, {
+  title: "Chuck Norris facts",
+  noindex: true,
+  body: `<div class="egg"><p class="egg-mark">Easter egg · jokes</p>
+<h1 class="title">Chuck Norris facts</h1>
+<p class="lead">You found the wiki's one page with no sources worth trusting. These are internet jokes, not facts and not a biography: the wiki keeps no life story of Chuck Norris, and nothing here is a lineage claim.</p>
+<ol class="facts">${FACTS.map(([id, text]) => `<li><blockquote cite="${EGG_SITE}/fact/${id}"><p>${esc(text)}</p></blockquote><a class="sub" href="${EGG_SITE}/fact/${id}" rel="noopener">chucknorrisfacts.net ↗</a></li>`).join("")}</ol>
+<p class="sub">The jokes are quoted from <a href="${EGG_SITE}/" rel="noopener">chucknorrisfacts.net</a>, each with a link to its page there; they belong to that site and their authors and are not covered by the wiki's CC0 or CC BY-SA licences.</p>
+<p><a href="/">Back to the serious records</a></p></div>`,
+});
+pageCount--; // not one of the wiki's pages in stats.json
 page("", { title: "Not found", noindex: true, file: "404.html", body: '<h1 class="title">Not found</h1><p>No page lives at this address. Try the search above, or go <a href="/">back to the start</a>.</p>' });
 
 // ---- Recently added and the Atom feed ------------------------------------------------------
@@ -1235,6 +1249,16 @@ for (const f of [...BUNDLE_FORMATS.map(bundlePath), "search.json"]) {
   const out = readFileSync(join(OUT, f), "utf8");
   for (const { doc: c } of charts) if (out.includes(JSON.stringify(c.summary)) || (c.history ?? []).some((h) => out.includes(JSON.stringify(h.text)))) {
     console.error(`${f}: holds the unverified chart "${c.title}"; it must stay out of the data file.`);
+    process.exit(1);
+  }
+}
+// The joke page stays out of everything a reader or reuser gets as data: the data files, the search
+// file, the stats, the sitemap and the /recent/ list and feed (which read only data/ history).
+for (const f of [...BUNDLE_FORMATS.map(bundlePath), "search.json", "stats.json", "sitemap.xml", "recent.xml", "recent/index.html"]) {
+  if (!existsSync(join(OUT, f))) continue;
+  const out = readFileSync(join(OUT, f), "utf8");
+  if (out.includes(`/${EGG_PATH}/`) || FACTS.some(([, text]) => out.includes(text))) {
+    console.error(`${f}: mentions the hidden joke page; it must stay out of the data, search, stats, sitemap and recent list.`);
     process.exit(1);
   }
 }

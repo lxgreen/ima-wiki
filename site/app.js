@@ -45,6 +45,8 @@ const glide = () => (calm() ? "auto" : "smooth");
     const q = norm(input.value);
     if (!q) { showList(false); if (status) status.textContent = ""; return; }
     const rows = (await load()).filter((r) => r.key.includes(q)).slice(0, 30);
+    // The hidden joke page answers one name only; it is not in the search file.
+    if (q === "chucknorris") rows.unshift({ n: "Chuck Norris facts", u: "/chuck-norris/", k: "a joke" });
     out.innerHTML = rows.length
       ? rows.map((r) => `<li><a href="${r.u}">${r.n.replace(/[<>&]/g, "")}<span class="k">, ${r.k}</span></a></li>`).join("")
       : `<li class="sub none">Nothing found</li>`;
@@ -379,4 +381,16 @@ const glide = () => (calm() ? "auto" : "smooth");
     if (!(await open(a))) location.href = a.href;
   }, true);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && card) close(); });
+})();
+
+// Easter egg: the Konami code (up up down down left right left right B A) opens the joke page.
+(() => {
+  const code = ["ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight", "b", "a"];
+  let at = 0;
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest?.("input, textarea, select, [contenteditable]")) { at = 0; return; }
+    const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    at = key === code[at] ? at + 1 : key === code[0] ? 1 : 0;
+    if (at === code.length) { at = 0; location.href = "/chuck-norris/"; }
+  });
 })();
