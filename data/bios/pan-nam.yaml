@@ -1,0 +1,9 @@
+# Bio of pan-nam: CC0 1.0 (see LICENSE.md). Every sentence names its sources; written in our own words.
+id: pan-nam
+bio:
+  - {text: "Born on 24 December 1911 and lived in Foshan; he learned several southern styles in his youth.", sources: [enwp-pan-nam, zhwp-pan-nam]}
+  - {text: "He learned Wing Chun from Jiu Chiu from 1947 and, after 1957, took guidance from Lai Hip-chi; his account of the art's origin is not accepted by the heirs of those teachers.", sources: [zhwp-pan-nam, enwp-pan-nam]}
+  - {text: "He helped found the Foshan Jingwu and Wing Chun research associations and died in Foshan on 28 October 1995.", sources: [enwp-pan-nam]}
+sources:
+  - {id: enwp-pan-nam, title: "\"Pan Nam\", English Wikipedia", url: "https://en.wikipedia.org/wiki/Pan_Nam", read: "Read in full on 2026-12-13 for this bio. Facts only, in our own words."}
+  - {id: zhwp-pan-nam, title: "\"彭南\", Chinese Wikipedia", url: "https://zh.wikipedia.org/wiki/%E5%BD%AD%E5%8D%97", read: "Read in full on 2026-12-13 for this bio. Facts only, in our own words."}
