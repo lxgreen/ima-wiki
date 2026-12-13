@@ -1,5 +1,6 @@
-// The hidden joke page (/chuck-norris/): a few "Chuck Norris facts", quoted word for word from
-// chucknorrisfacts.net, each linked to its own page there. They are jokes, not records: they are not
+// The hidden page /chuck-norris/ (an Easter egg laid out like an ordinary article): a few "Chuck
+// Norris facts", quoted word for word from chucknorrisfacts.net, each with a numbered ref to its own
+// page there. They are jokes, not records: they are not
 // wiki data, not CC0 and not CC BY-SA, and stay out of the data file, the name search, the sitemap
 // and Gong. The page is reached by the Konami code or by typing "chuck norris" in the name search
 // (site/app.js), and asks search engines not to index it.

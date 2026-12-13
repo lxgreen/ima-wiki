@@ -46,7 +46,7 @@ const glide = () => (calm() ? "auto" : "smooth");
     if (!q) { showList(false); if (status) status.textContent = ""; return; }
     const rows = (await load()).filter((r) => r.key.includes(q)).slice(0, 30);
     // The hidden joke page answers one name only; it is not in the search file.
-    if (q === "chucknorris") rows.unshift({ n: "Chuck Norris facts", u: "/chuck-norris/", k: "a joke" });
+    if (q === "chucknorris") rows.unshift({ n: "Chuck Norris", u: "/chuck-norris/", k: "article" });
     out.innerHTML = rows.length
       ? rows.map((r) => `<li><a href="${r.u}">${r.n.replace(/[<>&]/g, "")}<span class="k">, ${r.k}</span></a></li>`).join("")
       : `<li class="sub none">Nothing found</li>`;
