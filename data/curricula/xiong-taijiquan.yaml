@@ -1,0 +1,32 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: xiong-taijiquan
+name: Xiong style Taijiquan
+alsoKnownAs: [Xiong Yanghe's Taijiquan]
+family: Internal arts
+summary: Xiong Yanghe's branch of Yang family taiji as taught in Taiwan, with a long routine, push-hands, partner work and weapons.
+taughtIn:
+  - {lineage: taijiquan, line: xiong}
+sources:
+  - {kind: book, title: "Grandmaster Xiong Yanghe's Taijiquan System (table of contents)", by: Michael A. DeMarco, url: "https://www.viamediapublishing.com/product-page/grandmaster-xiong-yanghes-taijiquan-system"}
+  - {kind: book, title: "Xiong Yanghe: Family, Military Career and Taijiquan Legacy (table of contents)", by: Michael A. DeMarco, url: "https://www.viamediapublishing.com/product-page/xiong-yanghe-family-military-career-and-taijiquan-legacy-paperback"}
+sections:
+  - name: Empty hand
+    items:
+      - Long Routine
+      - Push-hand methods
+      - {name: Dispersing Hands routine, note: "Solo and paired."}
+  - name: Free fighting
+    sources: [2]
+    items:
+      - Sanshou
+  - name: Weapons
+    note: "Each practised solo and paired."
+    items:
+      - Straight sword routines
+      - Broadsword routines
+      - Staff and spear routines
+  - name: Health
+    sources: [1]
+    items:
+      - Five Animal Frolics

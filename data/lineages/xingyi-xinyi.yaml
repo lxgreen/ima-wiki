@@ -858,6 +858,18 @@ sources:
     foundAt: "https://ja.wikipedia.org/wiki/%E6%BE%A4%E4%BA%95%E5%81%A5%E4%B8%80"
     changes: "Read in full on 2026-12-10 in a browser. Facts only."
 
+  - id: "vm-fu-yonghui"
+    title: "One Source, Four Images: Fu Yonghui's Sixiang Boxing"
+    creators: [Shannon Kawika Phelps]
+    published: "Chapter 2 of Chinese Combatives: An Anthology (Via Media Publishing)"
+    foundAt: "https://www.viamediapublishing.com/product-page/chinese-combatives-an-anthology"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Fu Yonghui (Fu Wing Fei) born 1911 in Mapo village, Henan; studied with his father in Beijing under Jia Fengming (Jia Qishen), a student of Dong Haichuan; sword with Li Jinglin and Guo Qifeng; bajiquan and spear with Li Shuwen; bajiquan with Huo Diange; taijiquan and xingyiquan with Sun Lutang; most influenced, after his father, by Yang Chengfu; sixiangquan (four images fist) is part of the Fu system. Facts only."
+  - id: "vm-wu-chaoxiang"
+    title: "Che Style Xingyiquan in Taiwan as Taught by Dr. Wu Chaoxiang"
+    creators: [Stanley E. Henning]
+    published: "Chapter 9 of Bagua and Xingyi: An Intersection of the Straight and Curved (Via Media Publishing); also in Henning's Scholarly Works on Chinese Combative Traditions"
+    foundAt: "https://www.viamediapublishing.com/product-page/bagua-and-xingyi-an-intersection-of-the-straight-and-curved"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Wu Chaoxiang (Wu Chaohsiang, 1917-2000) from Shanxi, student of Bu Xuekuan (1876-1971) of Taigu, who studied under Che Yizhai (1833-1914); taught Che style in Taipei; to Rio de Janeiro in 1972; his students include Nelson Ferreira; Ju Hao had studied Hebei style under Sun Lutang in the Central Martial Arts Institute. Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1278,7 +1290,7 @@ people:
   - {id: "sun-deyi"}
   - {id: "zhang-yongyi"}
   - {id: "yan-yuewu"}
-  - {id: "wu-chaoxiang"}
+  - {id: "wu-chaoxiang", note: "Wu Chaohsiang, from Shanxi; taught Che style in Taipei, then from 1972 in Rio de Janeiro [vm-wu-chaoxiang]."}
   - {id: "li-yingang"}
   - {id: "che-caizao"}
   - {id: "che-xiangqian"}
@@ -1522,6 +1534,9 @@ people:
   - {id: "jan-kallenbach", note: "Called one of the notable teachers of Taikiken [wp-kenichi-sawai]."}
   - {id: "anton-geesink", note: "Olympic judo champion of 1964; learned Taikiken from Sawai [wp-kenichi-sawai][jawp-sawai]."}
 
+  - {id: "fu-wingfay", note: "Fu Zhensong's son [vm-fu-yonghui]."}
+  - {id: "ju-hao", note: "Hebei style [vm-wu-chaoxiang]."}
+  - {id: "nelson-ferreira", note: "Head of the Zhong Yi Kung Fu Association, Madison, Wisconsin [vm-wu-chaoxiang]."}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -2250,3 +2265,6 @@ links:
   - {teacher: "kenichi-sawai", student: "royama-hatsuo", kind: "student", source: "wp-kenichi-sawai",}
   - {teacher: "kenichi-sawai", student: "jan-kallenbach", kind: "student", source: "wp-kenichi-sawai",}
   - {teacher: "kenichi-sawai", student: "anton-geesink", kind: "student", source: "wp-kenichi-sawai", note: "Also: jawp-sawai."}
+  - {teacher: sun-lutang, student: fu-wingfay, kind: student, source: vm-fu-yonghui, note: Xingyiquan.}
+  - {teacher: sun-lutang, student: ju-hao, kind: student, source: vm-wu-chaoxiang, note: Hebei style at the Central Martial Arts Institute.}
+  - {teacher: wu-chaoxiang, student: nelson-ferreira, kind: student, source: vm-wu-chaoxiang}

@@ -159,6 +159,12 @@ sources:
     foundAt: "http://www.susanamatthews.com/China%20Camp%202010/George_Xu_China_Camp_2010.htm"
     changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
 
+  - id: "vm-fu-yonghui"
+    title: "One Source, Four Images: Fu Yonghui's Sixiang Boxing"
+    creators: [Shannon Kawika Phelps]
+    published: "Chapter 2 of Chinese Combatives: An Anthology (Via Media Publishing)"
+    foundAt: "https://www.viamediapublishing.com/product-page/chinese-combatives-an-anthology"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Fu Yonghui (Fu Wing Fei) born 1911 in Mapo village, Henan; studied with his father in Beijing under Jia Fengming (Jia Qishen), a student of Dong Haichuan; sword with Li Jinglin and Guo Qifeng; bajiquan and spear with Li Shuwen; bajiquan with Huo Diange; taijiquan and xingyiquan with Sun Lutang; most influenced, after his father, by Yang Chengfu; sixiangquan (four images fist) is part of the Fu system. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -239,6 +245,7 @@ people:
   - {id: "an-shubao", note: "President of China's Taijiquan Martial Arts Association before the revolution [sm-xu-camp-2010]."}
   - {id: "shi-shenlin", note: "Living status unknown."}
 
+  - {id: "fu-wingfay", note: "Fu Zhensong's son [vm-fu-yonghui]."}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -308,3 +315,5 @@ links:
   - {teacher: "wu-xiufeng", student: "wu-lianzhi", kind: "student", source: "bdbk-wu-xiufeng", note: "Family. His second son, to whom he passed the headship [bdbk-wu-xiufeng]."}
   - {teacher: "guo-jinwu", student: "guo-shupu", kind: "student", source: "sm-xu-camp-2010", note: "Pigua, from a young age."}
   - {teacher: "an-shubao", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Taiji and Baji; the page does not say which art he gave."}
+  - {teacher: "li-shuwen", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui", note: "Bajiquan and spear."}
+  - {teacher: "huo-diange", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui"}
