@@ -1079,6 +1079,12 @@ sources:
     title: "\"傅振嵩\", Chinese Wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/%E5%82%85%E6%8C%AF%E5%B5%A9"
     changes: "Read in full on 2026-12-10 in a browser. Facts only."
+  - id: "plumpub-onehand"
+    title: "One Hand Video: China's Living Treasures Series"
+    creators: ["Plum Publications"]
+    published: "Plum Publications DVD catalogue (plumpub.com), quoting the One Hand Video descriptions"
+    foundAt: "https://www.plumpub.com/sales/dvd/dvdcoll_onehand1.htm"
+    changes: "Read in full on 2026-12-13 in the maintainer's browser (the site is not reachable from the agent's network). Catalogue of instructional videos by George Xu and teachers he brought from Shanghai; teacher ties only, in our own words."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -1480,6 +1486,9 @@ people:
   - {id: "ren-gang"}
   - {id: "yu-xiaolin", note: "Living status unknown. Taught Wu (Wu Yuxiang), Chen and Yang styles and the Yang Banhou and Yang Jianhou forms at George Xu's camp [sm-taichi-secrets]."}
   - {id: "george-xu", note: "Living."}
+  - {id: "ye-xiaolong", note: "Living status unknown. Yang style, Shanghai; known for push hands [plumpub-onehand]."}
+  - {id: "hou-bingquan", note: "Living status unknown. Fighting coach in Shanghai; trained push hands and free fighting with Ye Xiao Long, his kung fu brother [plumpub-onehand]."}
+  - {id: "xu-xiaofong", note: "Living status unknown. Shanghai [plumpub-onehand]."}
   - {id: "susan-matthews", note: "Living."}
   - {id: "shuong-guangren"}
   - {id: "shi-wende"}
@@ -1999,6 +2008,11 @@ links:
   - {teacher: "zhou-yuanlong", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Chen style."}
   - {teacher: "shi-wende", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "Yang style. George Xu's own account names Zhang Ming De as his Yang-style teacher instead; neither is marked right."}
   - {teacher: "zhang-mingde", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Yang style. The camp biography names Shi Wen Deu instead; neither is marked right."}
+  - {teacher: "ma-hong", student: "george-xu", kind: "student", source: "plumpub-onehand", note: "Chen style broadsword of Chen Zhaokui's line."}
+  - {teacher: "fu-zhongwen", student: "ye-xiaolong", kind: "student", source: "plumpub-onehand", note: "Yang style."}
+  - {teacher: "chen-zhaokui", student: "hou-bingquan", kind: "student", source: "plumpub-onehand", note: "Chen style."}
+  - {teacher: "tian-zhaolin", student: "xu-xiaofong", kind: "disciple", source: "plumpub-onehand", note: "Indoor student; Yang style."}
+  - {teacher: "xu-xiaofong", student: "yu-xiaolin", kind: "student", source: "plumpub-onehand", note: "Yang style, including the Yang Banhou and Yang Jianhou forms."}
   - {teacher: "wang-peisheng", student: "yu-peikuan", kind: "student", source: "sm-xu-camp-2010", note: "Wu style, from 1984."}
   - {teacher: "yang-banhou", student: "wang-jiaoyu", kind: "disciple", source: "wp-guang-ping-yang", note: "Guang Ping Yang. Also: wp-kuo-lien-ying (one of two inner-door students)."}
   - {teacher: "wang-jiaoyu", student: "kuo-lien-ying", kind: "disciple", source: "wp-kuo-lien-ying", note: "At 23; one of four inner-door disciples. Also: wp-guang-ping-yang."}
