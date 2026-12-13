@@ -1080,6 +1080,42 @@ sources:
     foundAt: "https://zh.wikipedia.org/wiki/%E5%82%85%E6%8C%AF%E5%B5%A9"
     changes: "Read in full on 2026-12-10 in a browser. Facts only."
 
+  - id: "vm-xiong-family"
+    title: "Xiong Yanghe: Family, Military Career and Taijiquan Legacy"
+    creators: [Michael A. DeMarco]
+    published: "Via Media Publishing, Santa Fe; 311 pages"
+    foundAt: "https://www.viamediapublishing.com/product-page/xiong-yanghe-family-military-career-and-taijiquan-legacy-paperback"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used: born in Jiangsu on 29 September 1889, the Xiong family estate at Sanjiegou, to Taiwan after the civil war of 1949 (chapter 1, first page); chapter 3 'Perspectives from First-Generation Students' names Lin Qingzhi, Lin Chaolai, Chen Deyang, Chen Xiaoyin, Huang Guozhi, Huang Qinglin, Huang Shumei, Zhang Hongqi, Lin Shengyian, Wu Songxing; chapter 4 'Xiong's Extensive Taijiquan System': Long Routine, Push Hands, Sanshou, Straight Sword, Broadsword, Spear/Staff (table of contents). Facts only."
+  - id: "vm-xiong-system"
+    title: "Grandmaster Xiong Yanghe's Taijiquan System"
+    creators: [Michael A. DeMarco]
+    published: "Via Media Publishing, Santa Fe; 128 pages"
+    foundAt: "https://www.viamediapublishing.com/product-page/grandmaster-xiong-yanghes-taijiquan-system"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used: the chapters on the system (Xiong Style Taijiquan Long Routine; Push-Hand Methods; Dispersing Hands Routine, solo and paired; Taiji Straight Sword, Broadsword and Staff/Spear Routines, solo and paired; Five Animal Frolics). Facts only."
+  - id: "vm-xiong-lin"
+    title: "Xiong Style Taiji in Taiwan: Historical Development and a Photographic Exposé Featuring Master Lin Jianhong"
+    creators: [Michael A. DeMarco]
+    published: "Chapter 4 of Lesser-Known Tai Chi Lineages: Li, Wu, Sun, Xiong (Via Media Publishing, 2016); first in the Journal of Asian Martial Arts"
+    foundAt: "https://www.viamediapublishing.com/product-page/lesser-known-tai-chi-lineages-li-wu-sun-xiong"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Xiong Yanghe (1888-1981), a branch of the Yang family tradition now called the Xiong style; the cover of a commemorative book for his 100th birthday (1987) printed with 熊公養和. Facts only."
+  - id: "vm-wu-daxin"
+    title: "In Memory of Wu Daxin: Wu Family Taiji Boxing Gatekeeper"
+    creators: [Cai Naibiao, Y. L. Yip (translator), Leroy Clark (translator)]
+    published: "Chapter 2 of Lesser-Known Tai Chi Lineages: Li, Wu, Sun, Xiong (Via Media Publishing, 2016)"
+    foundAt: "https://www.viamediapublishing.com/product-page/lesser-known-tai-chi-lineages-li-wu-sun-xiong"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Wu Daxin (Wu Tai-sin, Cantonese Ng Dai Sun), born in mainland China on 26 November 1933, died in Hong Kong on 16 January 2005; fourth generation of the Wu family art and its gatekeeper (a newspaper notice of 14 July 2001 announced his taking the post); his father Wu Gongzao (1903-1983), second son of Wu Jianquan (1870-1942). Facts only."
+  - id: "vm-li-curriculum"
+    title: "From a Small Village to the Capital: The Li Family's Early Taijiquan Curriculum"
+    creators: [Wong Yuen Ming]
+    published: "Chapter 1 of Lesser-Known Tai Chi Lineages: Li, Wu, Sun, Xiong (Via Media Publishing, 2016)"
+    foundAt: "https://www.viamediapublishing.com/product-page/lesser-known-tai-chi-lineages-li-wu-sun-xiong"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page, photo caption): Zhang Shaotang, fourth-generation Li style master. Born 1952 per the caption: not shown, he may be alive. Facts only."
+  - id: "vm-fu-yonghui"
+    title: "One Source, Four Images: Fu Yonghui's Sixiang Boxing"
+    creators: [Shannon Kawika Phelps]
+    published: "Chapter 2 of Chinese Combatives: An Anthology (Via Media Publishing)"
+    foundAt: "https://www.viamediapublishing.com/product-page/chinese-combatives-an-anthology"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Fu Yonghui (Fu Wing Fei) born 1911 in Mapo village, Henan; studied with his father in Beijing under Jia Fengming (Jia Qishen), a student of Dong Haichuan; sword with Li Jinglin and Guo Qifeng; bajiquan and spear with Li Shuwen; bajiquan with Huo Diange; taijiquan and xingyiquan with Sun Lutang; most influenced, after his father, by Yang Chengfu; sixiangquan (four images fist) is part of the Fu system. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1110,6 +1146,7 @@ lines:
   - {id: "wang-qihe", name: "Wang Qihe style", within: "wu-hao", startsAt: ["wang-qihe"]}
   - {id: "fu", name: "Fu style", startsAt: ["fu-zhensong"]}
   - {id: "wang-yongquan", name: "Wang Yongquan's line (Wang mai)", within: "yang", startsAt: ["wang-yongquan"]}
+  - {id: "xiong", name: "Xiong style", kind: style, within: "yang", startsAt: ["xiong-yanghe"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. LEGEND. Daoist immortal of Wudang said to have created taiji; dated to the Song (Yang Chengfu preface, per zh.wiki) [S2] or the Yuan (Sun Lutang 1919) [S17] ✔. Mainstream in Republican-era prefaces [S19] ✔. Historians treat it as myth: earliest martial link is Huang Zongxi's 1669 epitaph [S1]; Tang Hao calls the attribution a later addition [S15] ✔; see also [S8] ✔."}
@@ -1365,7 +1402,7 @@ people:
   - {id: "you-zhixue"}
   - {id: "dong-runfang"}
   - {id: "liu-xizhe"}
-  - {id: "xiong-yanghe"}
+  - {id: "xiong-yanghe", years: "1888 or 1889–1981", died: 1981, yearsNote: "1888–1981 [vm-xiong-lin]; born 29 September 1889 [vm-xiong-family]", note: "From Jiangsu; went to Taiwan after 1949 and taught there [vm-xiong-family]. His branch of the Yang family tradition is called the Xiong style [vm-xiong-lin]."}
   - {id: "li-shouqian"}
   - {id: "miao-lian"}
   - {id: "gu-lisheng"}
@@ -1579,6 +1616,18 @@ people:
   - {id: "wei-shuren"}
   - {id: "lu-zhiming"}
 
+  - {id: "lin-qingzhi"}
+  - {id: "lin-chaolai"}
+  - {id: "chen-deyang"}
+  - {id: "chen-xiaoyin"}
+  - {id: "huang-guozhi"}
+  - {id: "huang-qinglin"}
+  - {id: "huang-shumei"}
+  - {id: "zhang-hongqi"}
+  - {id: "lin-shengyian"}
+  - {id: "wu-songxing"}
+  - {id: "wu-daxin", note: "Wu Tai-sin, Cantonese Ng Dai Sun. Fourth generation of the Wu family art and its gatekeeper from 2001; son of Wu Gongzao [vm-wu-daxin]."}
+  - {id: "zhang-shaotang", note: "Called a fourth-generation Li style master [vm-li-curriculum]."}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -2098,3 +2147,16 @@ links:
   - {teacher: "wang-yongquan", student: "peng-cheng", kind: "disciple", source: "bdbk-wang-yongquan", note: "Second group of inner-door disciples, 1980."}
   - {teacher: "wang-yongquan", student: "wei-shuren", kind: "student", source: "bdbk-wang-yongquan", note: "From 1977, at the Chinese Academy of Social Sciences."}
   - {teacher: "wang-yongquan", student: "lu-zhiming", kind: "student", source: "bdbk-wang-yongquan", note: "From 1977, at the Chinese Academy of Social Sciences."}
+  - {teacher: "xiong-yanghe", student: "lin-qingzhi", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "lin-chaolai", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "chen-deyang", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "chen-xiaoyin", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "huang-guozhi", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "huang-qinglin", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "huang-shumei", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "zhang-hongqi", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "lin-shengyian", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "xiong-yanghe", student: "wu-songxing", kind: "student", source: "vm-xiong-family", note: "One of the first-generation students interviewed in the book."}
+  - {teacher: "wu-gongzao", student: "wu-daxin", kind: "student", source: "vm-wu-daxin", confidence: low, note: "Family: his father. The source makes him the fourth generation of the family art; it does not say who taught him."}
+  - {teacher: "sun-lutang", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui", note: "Taijiquan."}
+  - {teacher: "yang-chengfu", student: "fu-wingfay", kind: "informal", source: "vm-fu-yonghui", note: "After his father, the strongest influence on him; not called his teacher."}

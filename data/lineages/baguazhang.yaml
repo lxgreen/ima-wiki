@@ -596,6 +596,12 @@ sources:
     foundAt: "https://baike.baidu.com/item/%E5%BD%A2%E6%84%8F%E5%85%AB%E5%8D%A6%E6%8E%8C"
     changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
 
+  - id: "vm-fu-yonghui"
+    title: "One Source, Four Images: Fu Yonghui's Sixiang Boxing"
+    creators: [Shannon Kawika Phelps]
+    published: "Chapter 2 of Chinese Combatives: An Anthology (Via Media Publishing)"
+    foundAt: "https://www.viamediapublishing.com/product-page/chinese-combatives-an-anthology"
+    changes: "Read on 2026-12-13 in the maintainer's browser: the publisher's book page, which shows the table of contents and the first page of chapters as images. Used (chapter first page): Fu Yonghui (Fu Wing Fei) born 1911 in Mapo village, Henan; studied with his father in Beijing under Jia Fengming (Jia Qishen), a student of Dong Haichuan; sword with Li Jinglin and Guo Qifeng; bajiquan and spear with Li Shuwen; bajiquan with Huo Diange; taijiquan and xingyiquan with Sun Lutang; most influenced, after his father, by Yang Chengfu; sixiangquan (four images fist) is part of the Fu system. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1161,3 +1167,4 @@ links:
   - {teacher: "hong-yixiang", student: "xu-hongji", kind: "student", source: "wp-tang-shou-tao", note: "Tang Shou Tao."}
   - {teacher: "xu-liansheng", student: "zheng-yunpeng", kind: "student", source: "bdbk-xingyi-baguazhang"}
   - {teacher: "zheng-yunpeng", student: "guo-zhaohui", kind: "student", source: "bdbk-xingyi-baguazhang", note: "From 1996."}
+  - {teacher: "jia-qishan", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui", note: "With his father, in Beijing; the source calls the teacher Jia Fengming (Jia Qishen), a student of Dong Haichuan."}
