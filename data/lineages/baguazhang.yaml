@@ -662,6 +662,18 @@ sources:
     foundAt: "https://baike.baidu.com/item/%E8%90%A7%E5%8A%9F%E5%8D%93/10232958"
     changes: "Read on 2026-12-14. Facts only; the text stays on the site."
 
+  - id: "bdbk-ma-chuanxu"
+    title: "\"马传旭\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%A9%AC%E4%BC%A0%E6%97%AD/6650269"
+    changes: "Read in full on 2026-12-14 while checking Beijing heritage bearers. Facts only; the text stays on the site."
+  - id: "bdbk-wang-hanzhi"
+    title: "\"王翰之\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E7%BF%B0%E4%B9%8B/13839342"
+    changes: "Read in full on 2026-12-14 while checking Shanghai heritage bearers. Facts only; the text stays on the site."
+  - id: "bdbk-han-jianzhong"
+    title: "\"韩建中\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%9F%A9%E5%BB%BA%E4%B8%AD/42913"
+    changes: "Read in full on 2026-12-14 while checking Beijing heritage bearers. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -954,6 +966,11 @@ people:
   - {id: "liu-jialin"}
   - {id: "xiao-gongzhuo"}
 
+  - {id: "guo-guocheng"}
+  - {id: "liu-zhenwu"}
+  - {id: "li-bingtian"}
+  - {id: "wang-hanzhi"}
+  - {id: "han-jianzhong"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -1023,8 +1040,8 @@ links:
   - {teacher: "guo-gumin", student: "su-shen", kind: "disciple", source: "cfi-ma-chuanxu"}
   - {teacher: "guo-gumin", student: "liu-jiemin", kind: "disciple", source: "cfi-ma-chuanxu"}
   - {teacher: "guo-gumin", student: "wang-qichang", kind: "disciple", source: "cfi-ma-chuanxu"}
-  - {teacher: "li-ziming", student: "ma-chuanxu", kind: "disciple", source: "cfi-ma-chuanxu", note: "Learned from 1961, indoor disciple from 1976."}
-  - {teacher: "guo-gumin", student: "ma-chuanxu", kind: "student", source: "cfi-ma-chuanxu", note: "Learned many techniques and methods from him."}
+  - {teacher: "li-ziming", student: "ma-chuanxu", kind: "disciple", source: "cfi-ma-chuanxu", note: "Learned from 1961, indoor disciple from 1976. Also: bdbk-ma-chuanxu (from age 24)."}
+  - {teacher: "guo-gumin", student: "ma-chuanxu", kind: "student", source: "cfi-ma-chuanxu", note: "Learned many techniques and methods from him. Also: bdbk-ma-chuanxu (guidance while he learned from Li Ziming)."}
   - {teacher: "ma-chuanxu", student: "chen-xiangxian", kind: "student", source: "cfi-ma-chuanxu"}
   - {teacher: "li-ziming", student: "wang-shitong", kind: "disciple", source: "cfi-ma-chuanxu", note: "In Li's first group of indoor disciples (from 1976). Also: cfi-di-guoyong-1."}
   - {teacher: "li-ziming", student: "sun-hongyan", kind: "disciple", source: "cfi-ma-chuanxu", note: "In Li's first group of indoor disciples (from 1976). Also: cfi-di-guoyong-1."}
@@ -1261,3 +1278,9 @@ links:
   - {teacher: "liu-hongzun", student: "liu-jialin", kind: "student", source: "bdbk-liu-jialin", note: "Family. Uncle; Taizu Changquan and Baguazhang."}
   - {teacher: "liu-xiting", student: "liu-jialin", kind: "student", source: "bdbk-liu-jialin", note: "His first teacher; Taizu Changquan and Baguazhang."}
   - {teacher: "li-wenbiao", student: "xiao-gongzhuo", kind: "student", source: "bdbk-xiao-gongzhuo"}
+  - {teacher: "gao-ziying", student: "ma-chuanxu", kind: "informal", source: "bdbk-ma-chuanxu", note: "Guidance while he learned from Li Ziming."}
+  - {teacher: "ma-chuanxu", student: "guo-guocheng", kind: "disciple", source: "bdbk-ma-chuanxu"}
+  - {teacher: "ma-chuanxu", student: "liu-zhenwu", kind: "disciple", source: "bdbk-ma-chuanxu", note: "Liang style; he had first learned from Zhao Mingyuan in Anyang."}
+  - {teacher: "ma-chuanxu", student: "li-bingtian", kind: "disciple", source: "bdbk-ma-chuanxu"}
+  - {teacher: "wang-zhuangfei", student: "wang-hanzhi", kind: "student", source: "bdbk-wang-hanzhi", note: "Family. Son. From age six."}
+  - {teacher: "han-qichang", student: "han-jianzhong", kind: "student", source: "bdbk-han-jianzhong", note: "Family. Son. Meihuazhuang."}
