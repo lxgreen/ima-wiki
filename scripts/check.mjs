@@ -209,6 +209,8 @@ for (const g of d.bibliography) {
 // Bios and photos: one file per person in data/bios/. Only for people known to be dead (a year of
 // death in people.yaml, or `deceased` naming a source that says so), or a living teacher's own opt-in
 // recorded as `consent`. Photos only from open sources.
+const NON_FREE = "Non-free (fair use)";
+const NON_FREE_MAX = 300;
 const PHOTO_LICENCES = new Set(["Public domain", "CC0 1.0", "CC BY 4.0", "CC BY-SA 4.0", "CC BY 3.0", "CC BY-SA 3.0", "CC BY 2.0", "CC BY-SA 2.0"]);
 for (const { file, slug, doc } of d.bios) {
   const p = people.get(doc.id);
@@ -232,8 +234,19 @@ for (const { file, slug, doc } of d.bios) {
   if (doc.photo) {
     const ph = doc.photo;
     for (const k of ["file", "width", "height", "caption", "author", "license", "source"]) if (ph[k] == null) err(file, `photo: missing ${k}`);
-    if (ph.license && !PHOTO_LICENCES.has(ph.license)) err(file, `photo: licence "${ph.license}" is not an open licence this wiki accepts`);
-    if (ph.license && ph.license !== "Public domain" && !ph.licenseUrl) err(file, "photo: a CC licence needs licenseUrl");
+    if (ph.nonFree) {
+      // A non-free portrait (fair use, Alex 2026-12-13): only of someone dead with no free photo, small,
+      // kept in photos/nonfree/, shown on the site only and never put into the data files.
+      if (ph.license !== NON_FREE) err(file, `photo: a non-free photo has license "${NON_FREE}"`);
+      if (!ph.nonFree.rationale || !ph.nonFree.from) err(file, "photo: nonFree needs rationale and from");
+      if (!String(ph.file).startsWith("nonfree/")) err(file, "photo: a non-free photo lives in data/photos/nonfree/");
+      if (Math.max(ph.width, ph.height) > NON_FREE_MAX) err(file, `photo: a non-free photo is at most ${NON_FREE_MAX} px on its long side`);
+      if (!p.died && !doc.deceased) err(file, "photo: a non-free photo only of someone known to be dead");
+    } else {
+      if (String(ph.file).startsWith("nonfree/")) err(file, "photo: a file in nonfree/ must be marked nonFree");
+      if (ph.license && !PHOTO_LICENCES.has(ph.license)) err(file, `photo: licence "${ph.license}" is not an open licence this wiki accepts`);
+      if (ph.license && ph.license !== "Public domain" && !ph.licenseUrl) err(file, "photo: a CC licence needs licenseUrl");
+    }
     if (ph.file && !existsSync(join(ROOT, "data/photos", ph.file))) err(file, `photo: data/photos/${ph.file} does not exist`);
   }
 }

@@ -2,7 +2,8 @@
 // `format` is the shape of a file (a new shape gets a new file name and the old one stays);
 // `version` is a hash of the data, so it changes exactly when the data changes. The records are the
 // YAML files as they are (comments left out), each lineage with its licence spelled out. Bios come
-// with their photo's address on the site (`photo.url`); a photo keeps the licence its source gives it.
+// with their photo's address on the site (`photo.url`); a photo keeps the licence its source gives it. A
+// non-free photo (fair use) is left out: it is shown on the site only.
 //
 // Format 1 is frozen: readers check it strictly, so fields added to the data later are left out of it.
 // Format 2 carries everything, and says outright what format 1 leaves to be worked out: every link
@@ -45,9 +46,10 @@ export function makeBundle(d, site, format = BUNDLE_FORMAT) {
     lineages: d.lineages.map(({ doc }) => lineage(doc)),
     curricula: d.curricula.map(({ doc }) => doc),
     books: d.books.map(({ doc }) => doc).filter((b) => b.id),
-    bios: d.bios.map(({ doc }) =>
-      doc.photo ? { ...doc, photo: { ...doc.photo, url: `${site}/photos/${doc.photo.file}` } } : doc,
-    ),
+    // A non-free photo (fair use) is shown on the site only and never goes into the data files.
+    bios: d.bios.map(({ doc: { photo, ...doc } }) =>
+      photo && !photo.nonFree ? { ...doc, photo: { ...photo, url: `${site}/photos/${photo.file}` } } : doc,
+    ).filter((doc) => doc.bio?.length || doc.photo),
   };
   const version = createHash("sha256").update(JSON.stringify(data)).digest("hex").slice(0, 16);
   return {

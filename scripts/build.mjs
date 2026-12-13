@@ -664,7 +664,9 @@ ${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", 
     const ph = bio.photo;
     const photo = ph
       ? `<figure class="portrait"><img src="/photos/${esc(ph.file)}" alt="${esc(ph.alt ?? p.name)}" width="${esc(ph.width)}" height="${esc(ph.height)}" decoding="async">
-<figcaption>${esc(ph.caption)}<br><span class="credit">${esc(ph.author)}, ${ph.licenseUrl ? `<a href="${esc(ph.licenseUrl)}" rel="license nofollow">${esc(ph.license)}</a>` : esc(ph.license)}, via <a href="${esc(ph.source)}" rel="nofollow">Wikimedia Commons</a></span></figcaption></figure>`
+<figcaption>${esc(ph.caption)}<br><span class="credit">${ph.nonFree
+          ? `${esc(ph.author)}, non-free, shown under fair use (${esc(ph.nonFree.rationale)}), via <a href="${esc(ph.source)}" rel="nofollow">${esc(ph.nonFree.from)}</a>; not part of the wiki's open data`
+          : `${esc(ph.author)}, ${ph.licenseUrl ? `<a href="${esc(ph.licenseUrl)}" rel="license nofollow">${esc(ph.license)}</a>` : esc(ph.license)}, via <a href="${esc(ph.source)}" rel="nofollow">Wikimedia Commons</a>`}</span></figcaption></figure>`
       : "";
     lifeHtml = `<section class="life">${photo}
 ${text ? `<h2>Life${sectionLink(`people/${p.id}`, p.name, "life", "Life")}</h2><p class="bio">${text}</p>
