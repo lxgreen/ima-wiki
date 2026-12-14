@@ -1363,6 +1363,16 @@ sources:
     published: "Sohu, 2024-06-16"
     foundAt: "https://www.sohu.com/a/786309929_120006290"
     changes: "Read on 2026-12-14 while checking Hebei heritage bearers. Facts only; the text stays on the site."
+  - id: "chinanews-chen-lizhu"
+    title: "专访李雅轩太极拳传承人陈骊珠"
+    published: "China News Service, Sichuan (中新网四川), 2025-08-27"
+    foundAt: "https://www.sc.chinanews.com.cn/shouye/2025-08-27/233381.html"
+    changes: "Read on 2026-12-14 while checking Sichuan heritage bearers. Facts only; the text stays on the site."
+  - id: "china-shi-chong"
+    title: "记南通市陈氏太极拳非遗传承人"
+    published: "china.com, 2026-08-30"
+    foundAt: "https://digi.china.com/articles/20260830/202608301953755.html"
+    changes: "Read on 2026-12-14 while checking Jiangsu heritage bearers. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1946,6 +1956,11 @@ people:
   - {id: "lu-shuhui"}
   - {id: "huang-qingkui"}
   - {id: "tian-jianhua"}
+  - {id: "chen-lizhu"}
+  - {id: "chen-longxiang"}
+  - {id: "li-mindi"}
+  - {id: "shi-chong"}
+  - {id: "sheng-jisheng"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -2561,3 +2576,7 @@ links:
   - {teacher: "xiao-gongzhuo", student: "lu-shuhui", kind: "student", source: "sohu-lu-shuhui", note: "Fu Nei style taiji."}
   - {teacher: "tian-jianhua", student: "lu-shuhui", kind: "student", source: "sohu-lu-shuhui"}
   - {teacher: "zhai-wenzhang", student: "hu-liping", kind: "student", source: "sohu-hu-liping", note: "From 1978: Yongnian Yang and Wu (Hao) style."}
+  - {teacher: "chen-longxiang", student: "chen-lizhu", kind: "student", source: "chinanews-chen-lizhu", note: "Family. Daughter. From age four; Li Yaxuan taiji. She is called Li Yaxuan's granddaughter through her mother."}
+  - {teacher: "li-mindi", student: "chen-lizhu", kind: "student", source: "chinanews-chen-lizhu", note: "Family. Daughter. From age four."}
+  - {teacher: "sheng-jisheng", student: "shi-chong", kind: "student", source: "china-shi-chong", note: "Chen style, Nantong."}
+  - {teacher: "chen-yu", student: "shi-chong", kind: "student", source: "china-shi-chong", note: "Chen style, Nantong."}

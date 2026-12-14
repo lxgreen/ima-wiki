@@ -966,6 +966,11 @@ sources:
     foundAt: "https://baike.baidu.com/item/%E5%A7%9A%E9%A6%A5%E6%98%A5/283599"
     changes: "Read on 2026-12-14. Facts only; the text stays on the site."
 
+  - id: "sohu-xiong-shounian"
+    title: "徐州津门形意八卦名家熊守年"
+    published: "Global Kung Fu Net (全球功夫网), reposted on Sohu, 2021-12-22"
+    foundAt: "https://www.sohu.com/a/510615771_486060"
+    changes: "Read on 2026-12-14 while checking Jiangsu heritage bearers. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1658,6 +1663,9 @@ people:
   - {id: "zhang-cong"}
   - {id: "yao-fuchun"}
 
+  - {id: "xiong-shounian"}
+  - {id: "qian-shuqiao"}
+  - {id: "qiu-zhihe"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -2414,3 +2422,8 @@ links:
   - {teacher: "zhang-zhankui", student: "yao-fuchun", kind: "student", source: "bdbk-yao-fuchun", note: "Xingyi and Bagua, in Tianjin."}
   - {teacher: "li-cunyi", student: "yao-fuchun", kind: "student", source: "bdbk-yao-fuchun"}
   - {teacher: "liu-xiaolan", student: "yao-fuchun", kind: "student", source: "bdbk-yao-fuchun"}
+  - {teacher: "zhang-zhankui", student: "qian-shuqiao", kind: "student", source: "sohu-xiong-shounian", note: "Called a senior disciple."}
+  - {teacher: "qian-shuqiao", student: "xiong-shounian", kind: "disciple", source: "sohu-xiong-shounian", note: "From 1960."}
+  - {teacher: "jiang-rongqiao", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "In Shanghai in the 1960s, on Qian Shuqiao's recommendation."}
+  - {teacher: "zhao-daoxin", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}
+  - {teacher: "qiu-zhihe", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}

@@ -29,6 +29,11 @@ sources:
     foundAt: "https://www.susanamatthews.com/Yun_Yin_Sen_Videos.htm"
     changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
 
+  - id: "sohu-xiong-shounian-lhbf"
+    title: "徐州津门形意八卦名家熊守年"
+    published: "Global Kung Fu Net (全球功夫网), reposted on Sohu, 2021-12-22"
+    foundAt: "https://www.sohu.com/a/510615771_486060"
+    changes: "Read on 2026-12-14 while checking Jiangsu heritage bearers. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -73,6 +78,7 @@ people:
   - {id: "han-qiao"}
   - {id: "liang-qizhong"}
 
+  - {id: "xiong-shounian"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -99,3 +105,4 @@ links:
   - {teacher: "han-qiao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
   - {teacher: "lu-guiyao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "As Lu Gui Yao."}
   - {teacher: "liang-qizhong", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
+  - {teacher: "li-daoli", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian-lhbf", note: "Li Daoli is called a favoured disciple of Wu Yihui."}
