@@ -74,6 +74,14 @@ sources:
     title: "\"谭三\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E8%B0%AD%E4%B8%89/60778232"
     changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "bdbk-chen-zhongjie"
+    title: "\"陈忠杰\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%99%88%E5%BF%A0%E6%9D%B0/13978855"
+    changes: "Read on 2026-12-14 while checking Guangdong heritage bearers. Facts only; the text stays on the site."
+  - id: "bdbk-fang-shengtang"
+    title: "\"房胜棠\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%88%BF%E8%83%9C%E6%A3%A0/60881777"
+    changes: "Read on 2026-12-14 while checking Guangdong heritage bearers. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -116,6 +124,11 @@ people:
   - {id: "tam-lap"}
   - {id: "wu-kam-chuen"}
   - {id: "lung-tze-choi", note: "Chan Heung's first student [bdbk-chan-koon-pak]."}
+  - {id: "chen-huacan"}
+  - {id: "chen-fuhao"}
+  - {id: "chen-zhongjie"}
+  - {id: "li-yaoshan"}
+  - {id: "fang-shengtang"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -145,3 +158,6 @@ links:
   - {teacher: "chan-on-pak", student: "chan-koon-pak", kind: "student", source: "bdbk-chan-koon-pak", note: "Family. His elder brother, from childhood [bdbk-chan-koon-pak]."}
   - {teacher: "ching-cho", student: "chan-heung", kind: "uncertain", source: "zhwp-choy-li-fut", note: "Disputed. Chinese Wikipedia names the monk Ching Cho as Chan Heung's teacher of Buddhist palm; the Hung Sing side names him as Jeong Yim's teacher instead [S19], and Baidu Baike does not name him."}
   - {teacher: "chan-heung", student: "lung-tze-choi", kind: "student", source: "bdbk-chan-koon-pak", note: "Also: zhwp-choy-li-fut."}
+  - {teacher: "chen-huacan", student: "chen-zhongjie", kind: "student", source: "bdbk-chen-zhongjie", note: "From age eight, at King Mui; the teacher is called a fourth-generation heir."}
+  - {teacher: "chen-fuhao", student: "chen-zhongjie", kind: "student", source: "bdbk-chen-zhongjie", note: "At King Mui; called a fourth-generation heir."}
+  - {teacher: "li-yaoshan", student: "fang-shengtang", kind: "student", source: "bdbk-fang-shengtang", note: "Buk Sing Choy Li Fut, from childhood."}
