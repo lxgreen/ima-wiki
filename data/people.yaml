@@ -748,6 +748,10 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "ren-zhigang", name: "Ren Zhigang", alsoKnownAs: ["任志刚"]}
+  - {id: "lu-shuhui", name: "Lu Shuhui", alsoKnownAs: ["卢淑惠"]}
+  - {id: "huang-qingkui", name: "Huang Qingkui", alsoKnownAs: ["黄庆奎"]}
+  - {id: "tian-jianhua", name: "Tian Jianhua", alsoKnownAs: ["田剑华"]}
   - {id: "guo-guocheng", name: "Guo Guocheng", alsoKnownAs: ["郭国成"]}
   - {id: "liu-zhenwu", name: "Liu Zhenwu", alsoKnownAs: ["刘振武"]}
   - {id: "li-bingtian", name: "Li Bingtian", alsoKnownAs: ["李冰天"]}
@@ -3075,7 +3079,7 @@ people:
   - {id: "zhang-xiangwu", name: "Zhang Xiangwu", alsoKnownAs: ["张骧伍", "Zhang Xian"], born: 1873, died: 1959, yearsSource: "bajiquan/bdbk-zhang-xiangwu"}
   - {id: "zhang-xiaocai", name: "Zhang Xiaocai", alsoKnownAs: ["张孝才"]}
   - {id: "zhang-xiaoda", name: "Zhang Xiaoda", alsoKnownAs: ["张孝达"]}
-  - {id: "zhang-xitai", name: "Zhang Xitai", alsoKnownAs: ["张锡太"]}
+  - {id: "zhang-xitai", name: "Zhang Xitai", alsoKnownAs: ["张锡太", "张锡泰"]}
   - {id: "zhang-yan", name: "Zhang Yan", alsoKnownAs: ["张彦"]}
   - {id: "zhang-yanghua", name: "Zhang Yanghua", alsoKnownAs: ["張楊華", "Shang Shi"], died: 1944, yearsSource: "white-crane/bdbk-yongchun-white-crane"}
   - {id: "zhang-yaoting", name: "Zhang Yaoting"}
