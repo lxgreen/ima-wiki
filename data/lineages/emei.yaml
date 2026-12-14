@@ -46,6 +46,21 @@ sources:
     published: "Sohu (self-published account), 2025-12-10"
     foundAt: "https://www.sohu.com/a/963786983_120007827"
     changes: "Read on 2026-12-14. One writer's account of the Sengmen school; facts only, the text stays on the site."
+  - id: "netease-luomen"
+    title: "峨眉山市：武林精英汇集 大展罗门“非遗”风采"
+    published: "Sichuan Economic Network (四川经济网), on NetEase, 2020-11-09"
+    foundAt: "https://www.163.com/dy/article/FR0463Q70550A2NP.html"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "sohu-yang-liehong"
+    title: "峨眉武术省级“非遗”传承人杨烈洪携弟子南山亮剑"
+    published: "Sohu, 2022-07-11"
+    foundAt: "https://www.sohu.com/a/566315938_120364846"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: "fjdh-zhang-shizhong"
+    title: "张世忠老师将在峨眉山佛学院举办“峨眉十二庄”主题讲座"
+    published: "Emei Shan Buddhist Network, 2019-03-12"
+    foundAt: "https://www.fjdh.cn/bnznews/2019/03/082719354215.html"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -59,6 +74,7 @@ linkKinds:
 lines:
   - {id: "sengmen", name: "Sengmen (僧门) of Chengdu", kind: style, startsAt: ["ma-chaozhu"]}
   - {id: "yuemen", name: "Yuemen (岳门) of Leshan", kind: style, startsAt: ["wu-zhicheng"]}
+  - {id: "luomen", name: "Luomen (罗门) of Emei", kind: style, startsAt: ["luo-wenhua"]}
   - {id: "tongyong", name: "Heritage bearers around the monk Tongyong", kind: line, startsAt: ["shi-tongyong"]}
 
 people:
@@ -96,15 +112,16 @@ people:
   - {id: "xia-baihua"}
   - {id: "li-haibing"}
   - {id: "yang-liehong"}
-  - {id: "zhang-shizhong"}
+  - {id: "zhang-shizhong", note: "Called the fourteenth heir of the Emei Baiyun school and head of a Twelve Zhuang society [fjdh-zhang-shizhong]."}
   - {id: "jiang-dezhong", note: "Leshan city representative bearer from 2022 [sohu-jiang-dezhong]."}
   - {id: "zhang-lin"}
   - {id: "shen-guihua"}
   - {id: "li-baoming"}
-  - {id: "luo-wenhua"}
+  - {id: "luo-wenhua", note: "Emei native; the Luo school of Emei martial arts is named after him [netease-luomen], which writes his name 罗蕴华; other pages write 罗温华 [sohu-yang-liehong][sohu-jiang-dezhong]."}
   - {id: "zhou-defa", note: "Called a professor at the Chengdu Sport Institute [sohu-jiang-dezhong]."}
   - {id: "duan-ling"}
 
+  - {id: "ding-yuanhong"}
 links:
   - {teacher: "situ-xuankong", student: "yue-nu", kind: "legendary", source: "bdbk-emei-pai"}
   - {teacher: "ma-chaozhu", student: "wei-dengyun", kind: "student", source: "sohu-sengmen"}
@@ -143,6 +160,9 @@ links:
   - {teacher: "zeng-qingzong", student: "wang-chao", kind: "student", source: "bdbk-wang-chao-emei"}
   - {teacher: "xia-baihua", student: "wang-chao", kind: "student", source: "ihchina-wang-chao", note: "Called a noted martial artist. Also: bdbk-wang-chao-emei."}
   - {teacher: "wang-chao", student: "li-haibing", kind: "disciple", source: "bdbk-wang-chao-emei", note: "Indoor disciple for life, from 2022."}
-  - {teacher: "luo-wenhua", student: "jiang-dezhong", kind: "student", source: "sohu-jiang-dezhong"}
+  - {teacher: "luo-wenhua", student: "jiang-dezhong", kind: "student", source: "sohu-jiang-dezhong", note: "Also: netease-luomen."}
   - {teacher: "zhou-defa", student: "jiang-dezhong", kind: "student", source: "sohu-jiang-dezhong"}
   - {teacher: "jiang-dezhong", student: "duan-ling", kind: "disciple", source: "sohu-jiang-dezhong", note: "From 2024."}
+  - {teacher: "luo-wenhua", student: "yang-liehong", kind: "student", source: "sohu-yang-liehong", note: "From childhood. Also: netease-luomen."}
+  - {teacher: "luo-wenhua", student: "zhang-shizhong", kind: "student", source: "netease-luomen"}
+  - {teacher: "luo-wenhua", student: "ding-yuanhong", kind: "student", source: "netease-luomen"}
