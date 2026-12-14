@@ -748,6 +748,49 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "yong-yan", name: "Yongyan", alsoKnownAs: ["永严"]}
+  - {id: "situ-xuankong", name: "Situ Xuankong", alsoKnownAs: ["司徒玄空", "动灵子", "白猿祖师"]}
+  - {id: "yue-nu", name: "Yue Nü", alsoKnownAs: ["越女"]}
+  - {id: "ma-chaozhu", name: "Ma Chaozhu", alsoKnownAs: ["马朝柱", "赵麻布"]}
+  - {id: "wei-dengyun", name: "Wei Dengyun", alsoKnownAs: ["魏登云"]}
+  - {id: "liu-queba", name: "Liu Queba", alsoKnownAs: ["刘阙巴"]}
+  - {id: "jue-dengwu", name: "Jue Dengwu", alsoKnownAs: ["觉登武"]}
+  - {id: "hou-shifu", name: "Hou Shifu", alsoKnownAs: ["侯仕福"]}
+  - {id: "zhou-tengjiao", name: "Zhou Tengjiao", alsoKnownAs: ["周腾蛟"]}
+  - {id: "hou-tan", name: "Hou Tan", alsoKnownAs: ["侯坦"]}
+  - {id: "song-yaoshan", name: "Song Yaoshan", alsoKnownAs: ["宋鹞山"]}
+  - {id: "wang-jingping", name: "Wang Jingping", alsoKnownAs: ["王镜屏"]}
+  - {id: "zhong-zhian", name: "Zhong Zhian", alsoKnownAs: ["钟志安"]}
+  - {id: "yang-xianfa", name: "Yang Xianfa", alsoKnownAs: ["杨先发"]}
+  - {id: "lan-boxi", name: "Lan Boxi", alsoKnownAs: ["蓝伯熙"]}
+  - {id: "peng-dongliang", name: "Peng Dongliang", alsoKnownAs: ["彭栋梁", "彭元植"]}
+  - {id: "liu-wenhua-emei", name: "Liu Wenhua", alsoKnownAs: ["刘文华"]}
+  - {id: "hou-zhongyue", name: "Hou Zhongyue", alsoKnownAs: ["侯仲约"]}
+  - {id: "zhang-zhiqing", name: "Zhang Zhiqing", alsoKnownAs: ["张志清"]}
+  - {id: "yan-xingwu", name: "Yan Xingwu", alsoKnownAs: ["晏星五"]}
+  - {id: "du-ziming", name: "Du Ziming", alsoKnownAs: ["杜子明"]}
+  - {id: "wu-zhicheng", name: "Wu Zhicheng", alsoKnownAs: ["武志成"]}
+  - {id: "wang-yu", name: "Wang Yu", alsoKnownAs: ["王煜"]}
+  - {id: "chen-desheng", name: "Chen Desheng", alsoKnownAs: ["陈德胜"]}
+  - {id: "wang-chao", name: "Wang Chao", alsoKnownAs: ["王超"]}
+  - {id: "wang-shutian", name: "Wang Shutian", alsoKnownAs: ["王树田"]}
+  - {id: "zou-defa", name: "Zou Defa", alsoKnownAs: ["邹德发"]}
+  - {id: "hu-xianrong", name: "Hu Xianrong", alsoKnownAs: ["胡先荣"]}
+  - {id: "xiao-xianrong", name: "Xiao Xianrong", alsoKnownAs: ["肖显容"]}
+  - {id: "zeng-qingzong", name: "Zeng Qingzong", alsoKnownAs: ["曾庆宗"]}
+  - {id: "xia-baihua", name: "Xia Baihua", alsoKnownAs: ["夏柏华"]}
+  - {id: "li-haibing", name: "Li Haibing", alsoKnownAs: ["李海兵"]}
+  - {id: "yang-liehong", name: "Yang Liehong", alsoKnownAs: ["杨烈洪"]}
+  - {id: "zhang-shizhong", name: "Zhang Shizhong", alsoKnownAs: ["张世忠"]}
+  - {id: "jiang-dezhong", name: "Jiang Dezhong", alsoKnownAs: ["江德忠"]}
+  - {id: "zhang-lin", name: "Zhang Lin", alsoKnownAs: ["张林"]}
+  - {id: "shen-guihua", name: "Shen Guihua", alsoKnownAs: ["沈贵华"]}
+  - {id: "li-baoming", name: "Li Baoming", alsoKnownAs: ["李保明"]}
+  - {id: "luo-wenhua", name: "Luo Wenhua", alsoKnownAs: ["罗温华"]}
+  - {id: "zhou-defa", name: "Zhou Defa", alsoKnownAs: ["周德发"]}
+  - {id: "duan-ling", name: "Duan Ling", alsoKnownAs: ["段灵", "段玲"]}
+  - {id: "shi-tongyong", name: "Shi Tongyong", alsoKnownAs: ["释通永", "Tongyong", "通永", "Dong Mingkai", "董明开"], born: 1899, died: 2010, yearsSource: "emei/bdbk-shi-tongyong"}
+  - {id: "wang-xu", name: "Wang Xu", alsoKnownAs: ["王旭"], born: 1913, yearsSource: "emei/bdbk-emei-pai"}
   - {id: "xiong-shounian", name: "Xiong Shounian", alsoKnownAs: ["熊守年"]}
   - {id: "qian-shuqiao", name: "Qian Shuqiao", alsoKnownAs: ["钱树桥", "松龄 (style name)", "大桥先生"]}
   - {id: "chen-lizhu", name: "Chen Lizhu", alsoKnownAs: ["陈骊珠"]}
@@ -3203,7 +3246,7 @@ people:
   - {id: "zhou-minde", name: "Zhou Minde", alsoKnownAs: ["周敏德"]}
   - {id: "zhou-mingtai", name: "Zhou Mingtai"}
   - {id: "zhou-qi", name: "Zhou Qi", alsoKnownAs: ["周琦"]}
-  - {id: "zhou-qianchuan", name: "Zhou Qianchuan", alsoKnownAs: ["周潜川"]}
+  - {id: "zhou-qianchuan", name: "Zhou Qianchuan", alsoKnownAs: ["周潜川"], born: 1908, died: 1971, yearsSource: "emei-linji/bdbk-zhou-qianchuan"}
   - {id: "zhou-yuanlong", name: "Zhou Yuan Long"}
   - {id: "zhou-yunquan", name: "Zhou Yunquan", alsoKnownAs: ["周雲泉"]}
   - {id: "zhou-yuxiang", name: "Zhou Yuxiang", alsoKnownAs: ["周玉祥"]}

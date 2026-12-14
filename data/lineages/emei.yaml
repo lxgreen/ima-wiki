@@ -1,0 +1,148 @@
+# Emei martial arts (峨眉武术) of Sichuan: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+#
+# Emei martial arts is a regional family of more than eighty schools, not one art. This file
+# holds the teacher ties the pages read name: the Sengmen school of Chengdu, the Yue school of
+# Leshan, and the heritage bearers around the monk Tongyong. The Emei Twelve Zhuang has its own
+# lineage (Emei Linji school).
+
+schema: 1
+id: emei
+title: "Emei martial arts (Sichuan)"
+
+sources:
+  - id: bdbk-emei-wushu
+    title: "\"峨眉武术\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%B3%A8%E7%9C%89%E6%AD%A6%E6%9C%AF/226642"
+    changes: "Read on 2026-12-14 in a browser. Facts only; the text stays on the site."
+  - id: bdbk-emei-pai
+    title: "\"峨眉派\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%B3%A8%E7%9C%89%E6%B4%BE/3550099"
+    changes: "Read on 2026-12-14 in a browser. Facts only; the text stays on the site."
+  - id: bdbk-shi-tongyong
+    title: "\"释通永\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%87%8A%E9%80%9A%E6%B0%B8/4623203"
+    changes: "Read on 2026-12-14 in a browser. Facts only; the text stays on the site."
+  - id: bdbk-wang-chao-emei
+    title: "\"王超\" (Emei martial arts bearer), Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%8E%8B%E8%B6%85/60700323"
+    changes: "Read on 2026-12-14 in a browser. Facts only; the text stays on the site."
+  - id: ihchina-wang-chao
+    title: "王超, representative bearer of Emei martial arts"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2569.html"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: sohu-jiang-dezhong
+    title: "四川武术名家“双非遗”传承人江德忠喜收新徒"
+    published: "Sohu, 2024-03-26"
+    foundAt: "https://www.sohu.com/a/766940135_120364846"
+    changes: "Read on 2026-12-14. Facts only; the text stays on the site."
+  - id: sohu-sengmen
+    title: "峨眉武术中坚力量僧门功夫"
+    creators: ["缠门燕山客"]
+    published: "Sohu (self-published account), 2025-12-10"
+    foundAt: "https://www.sohu.com/a/963786983_120007827"
+    changes: "Read on 2026-12-14. One writer's account of the Sengmen school; facts only, the text stays on the site."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "sengmen", name: "Sengmen (僧门) of Chengdu", kind: style, startsAt: ["ma-chaozhu"]}
+  - {id: "yuemen", name: "Yuemen (岳门) of Leshan", kind: style, startsAt: ["wu-zhicheng"]}
+  - {id: "tongyong", name: "Heritage bearers around the monk Tongyong", kind: line, startsAt: ["shi-tongyong"]}
+
+people:
+  - {id: "situ-xuankong", note: "Legendary figure. Called the founder of the Emei school, said to have made Emei Tongbi boxing and the Yuangong sword from the ways of mountain monkeys; honoured as the White Ape Patriarch [bdbk-emei-pai]."}
+  - {id: "yue-nu", note: "Legendary figure. The Maiden of Yue, said to have learned the sword from Situ Xuankong [bdbk-emei-pai]."}
+  - {id: "ma-chaozhu", note: "Also called Zhao Mabu. Taught Sengmen in Sichuan in the middle Qing, taking students where he went [sohu-sengmen]."}
+  - {id: "wei-dengyun", note: "Called the student who best received Ma Chaozhu's art; credited with the seventy-two seizing methods and the sixty-four trigram hands [sohu-sengmen]."}
+  - {id: "liu-queba"}
+  - {id: "jue-dengwu"}
+  - {id: "hou-shifu"}
+  - {id: "zhou-tengjiao", note: "Taught at the Weituo Hall in Chengdu [sohu-sengmen]."}
+  - {id: "hou-tan", note: "Taught in Chengdu from 1919 [sohu-sengmen]."}
+  - {id: "song-yaoshan"}
+  - {id: "wang-jingping"}
+  - {id: "zhong-zhian"}
+  - {id: "yang-xianfa"}
+  - {id: "lan-boxi"}
+  - {id: "peng-dongliang"}
+  - {id: "liu-wenhua-emei"}
+  - {id: "hou-zhongyue"}
+  - {id: "zhang-zhiqing"}
+  - {id: "yan-xingwu"}
+  - {id: "du-ziming"}
+  - {id: "wu-zhicheng", note: "Called a noted martial artist of the late Qing [bdbk-emei-pai]."}
+  - {id: "wang-yu"}
+  - {id: "chen-desheng"}
+  - {id: "wang-xu", note: "Of Leshan; an heir of the Emei Yue school, still living at 88 in 2001 [bdbk-emei-pai]."}
+  - {id: "shi-tongyong", note: "Monk of Mount Emei, born Dong Mingkai, of the Miao people, from Dafang, Guizhou; became a monk in 1942. Heir of Emei monkey boxing and Luohan boxing; named a representative bearer of Emei martial arts in 2008 [bdbk-shi-tongyong]."}
+  - {id: "wang-chao", note: "National representative bearer of Emei martial arts from 2018 (provincial from 2008) [bdbk-wang-chao-emei][ihchina-wang-chao]."}
+  - {id: "wang-shutian"}
+  - {id: "zou-defa"}
+  - {id: "hu-xianrong"}
+  - {id: "xiao-xianrong"}
+  - {id: "zeng-qingzong"}
+  - {id: "xia-baihua"}
+  - {id: "li-haibing"}
+  - {id: "yang-liehong"}
+  - {id: "zhang-shizhong"}
+  - {id: "jiang-dezhong", note: "Leshan city representative bearer from 2022 [sohu-jiang-dezhong]."}
+  - {id: "zhang-lin"}
+  - {id: "shen-guihua"}
+  - {id: "li-baoming"}
+  - {id: "luo-wenhua"}
+  - {id: "zhou-defa", note: "Called a professor at the Chengdu Sport Institute [sohu-jiang-dezhong]."}
+  - {id: "duan-ling"}
+
+links:
+  - {teacher: "situ-xuankong", student: "yue-nu", kind: "legendary", source: "bdbk-emei-pai"}
+  - {teacher: "ma-chaozhu", student: "wei-dengyun", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "ma-chaozhu", student: "liu-queba", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "ma-chaozhu", student: "jue-dengwu", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "ma-chaozhu", student: "hou-shifu", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "liu-queba", student: "zhou-tengjiao", kind: "student", source: "sohu-sengmen", note: "First teacher, with Jue Dengwu."}
+  - {teacher: "jue-dengwu", student: "zhou-tengjiao", kind: "student", source: "sohu-sengmen", note: "First teacher, with Liu Queba."}
+  - {teacher: "wei-dengyun", student: "zhou-tengjiao", kind: "student", source: "sohu-sengmen", note: "Afterwards; internal and external work."}
+  - {teacher: "zhou-tengjiao", student: "hou-tan", kind: "student", source: "sohu-sengmen", note: "Family. Taken in as an adopted son."}
+  - {teacher: "zhou-tengjiao", student: "song-yaoshan", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "zhou-tengjiao", student: "wang-jingping", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "zhou-tengjiao", student: "zhong-zhian", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "zhou-tengjiao", student: "yang-xianfa", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "hou-tan", student: "hou-zhongyue", kind: "student", source: "sohu-sengmen", note: "Family. Son."}
+  - {teacher: "hou-tan", student: "lan-boxi", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "hou-tan", student: "peng-dongliang", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "hou-tan", student: "liu-wenhua-emei", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "hou-tan", student: "zhang-zhiqing", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "hou-tan", student: "yan-xingwu", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "hou-tan", student: "du-ziming", kind: "student", source: "sohu-sengmen"}
+  - {teacher: "wu-zhicheng", student: "wang-xu", kind: "student", source: "bdbk-emei-pai", note: "From age eleven: Yue boxing, Sanxing stance work, Emei broadsword."}
+  - {teacher: "wang-yu", student: "wang-xu", kind: "student", source: "bdbk-emei-pai", note: "Later."}
+  - {teacher: "chen-desheng", student: "wang-xu", kind: "student", source: "bdbk-emei-pai", note: "Later."}
+  - {teacher: "shi-tongyong", student: "wang-chao", kind: "disciple", source: "bdbk-shi-tongyong", note: "One of seven Emei disciples taken in 2007, each given a dharma name. Also: bdbk-wang-chao-emei, ihchina-wang-chao."}
+  - {teacher: "shi-tongyong", student: "yang-liehong", kind: "disciple", source: "bdbk-shi-tongyong", note: "One of seven taken in 2007."}
+  - {teacher: "shi-tongyong", student: "zhang-shizhong", kind: "disciple", source: "bdbk-shi-tongyong", note: "One of seven taken in 2007."}
+  - {teacher: "shi-tongyong", student: "jiang-dezhong", kind: "disciple", source: "bdbk-shi-tongyong", note: "One of seven taken in 2007. Also: sohu-jiang-dezhong."}
+  - {teacher: "shi-tongyong", student: "zhang-lin", kind: "disciple", source: "bdbk-shi-tongyong", note: "One of seven taken in 2007."}
+  - {teacher: "shi-tongyong", student: "shen-guihua", kind: "disciple", source: "bdbk-shi-tongyong", note: "One of seven taken in 2007."}
+  - {teacher: "shi-tongyong", student: "li-baoming", kind: "disciple", source: "bdbk-shi-tongyong", note: "One of seven taken in 2007."}
+  - {teacher: "wang-shutian", student: "wang-chao", kind: "student", source: "ihchina-wang-chao", note: "Also: bdbk-wang-chao-emei."}
+  - {teacher: "zou-defa", student: "wang-chao", kind: "student", source: "ihchina-wang-chao", note: "Also: bdbk-wang-chao-emei."}
+  - {teacher: "hu-xianrong", student: "wang-chao", kind: "student", source: "ihchina-wang-chao", note: "Also: bdbk-wang-chao-emei."}
+  - {teacher: "xiao-xianrong", student: "wang-chao", kind: "student", source: "ihchina-wang-chao", note: "Also: bdbk-wang-chao-emei."}
+  - {teacher: "zeng-qingzong", student: "wang-chao", kind: "student", source: "bdbk-wang-chao-emei"}
+  - {teacher: "xia-baihua", student: "wang-chao", kind: "student", source: "ihchina-wang-chao", note: "Called a noted martial artist. Also: bdbk-wang-chao-emei."}
+  - {teacher: "wang-chao", student: "li-haibing", kind: "disciple", source: "bdbk-wang-chao-emei", note: "Indoor disciple for life, from 2022."}
+  - {teacher: "luo-wenhua", student: "jiang-dezhong", kind: "student", source: "sohu-jiang-dezhong"}
+  - {teacher: "zhou-defa", student: "jiang-dezhong", kind: "student", source: "sohu-jiang-dezhong"}
+  - {teacher: "jiang-dezhong", student: "duan-ling", kind: "disciple", source: "sohu-jiang-dezhong", note: "From 2024."}
