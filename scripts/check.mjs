@@ -46,6 +46,9 @@ for (const p of d.people) {
   // bornSource: the source of the birth year when another source than yearsSource gives it.
   if (p.bornSource && !p.born) err(d.peopleFile, `${p.id}: bornSource without born`);
   if (p.bornSource && !sourceKeys.has(p.bornSource)) err(d.peopleFile, `${p.id}: unknown bornSource ${p.bornSource}`);
+  // bornPrecision: the source gives the birth year as about (circa) or as its own estimate.
+  if (p.bornPrecision && !p.born) err(d.peopleFile, `${p.id}: bornPrecision without born`);
+  if (p.bornPrecision && !["circa", "estimate"].includes(p.bornPrecision)) err(d.peopleFile, `${p.id}: bornPrecision must be circa or estimate`);
   // Other readings of the years: each with the sources that give it.
   for (const o of p.otherYears ?? []) {
     checkDates(d.peopleFile, { id: p.id, born: o.born, died: o.died });

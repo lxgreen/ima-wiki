@@ -84,8 +84,9 @@ const ICON = {
 
 const personUrl = (id) => `/people/${id}/`;
 const personLink = (id) => `<a href="${personUrl(id)}">${esc(people.get(id)?.name ?? id)}</a>`;
-// A year span: "1821–1901", "?–1882". Dates only; refs and readings never go into it.
-const span = (x) => (x?.born || x?.died ? `${x.born ?? "?"}–${x.died ?? ""}` : "");
+// A year span: "1821–1901", "?–1882", "c. 1964–2000" (a birth year the source gives as about or
+// an estimate, `bornPrecision`). Dates only; refs and readings never go into it.
+const span = (x) => (x?.born || x?.died ? `${x.born && x.bornPrecision ? "c. " : ""}${x.born ?? "?"}–${x.died ?? ""}` : "");
 // The years shown beside a name on a lineage chart: the person's own record first (the same years as
 // their page), else what this lineage gives. Plain text: the person's page carries the sources.
 const datesOf = (id, m = {}) => span(people.get(id)) || (m.years ? String(m.years) : span(m));
@@ -657,7 +658,7 @@ ${students.length ? `<h3>Students${sectionLink(`people/${p.id}`, p.name, "add", 
   const yrs = span(p);
   const mainFn = yrs ? fn([p.bornSource, p.yearsSource]) : "";
   const other = (p.otherYears ?? []).map((o) => `${o.precision === "circa" ? "about " : ""}${span(o)}${o.precision === "estimate" ? " (an estimate)" : ""}${fn(o.sources ?? [])}`);
-  const yrsHtml = yrs ? `<p>${yrs}${mainFn}${other.length ? `. Other sources give ${other.join(", ")}.` : ""}</p>` : "";
+  const yrsHtml = yrs ? `<p>${yrs}${p.born && p.bornPrecision === "estimate" ? " (the birth year an estimate)" : ""}${mainFn}${other.length ? `. Other sources give ${other.join(", ")}.` : ""}</p>` : "";
   const facts = (bio?.bio?.length ? [] : p.facts ?? []).map((f) => `<li>${esc(f.text)}${fn(f.sources ?? [])}</li>`).join("");
   const sourceList = () => `<ol class="sources bio-sources">${order.map((sid, i) => `<li id="bio-${i + 1}">${sourceCite(local.get(sid) ?? sourceOf(sid))}</li>`).join("")}</ol>`;
   let lifeHtml = "";
@@ -715,7 +716,7 @@ ${order.length && !lifeHtml.includes("bio-sources") ? `<h2>Sources</h2>${sourceL
       "@type": "Person",
       name: p.name,
       ...(p.alsoKnownAs?.length ? { alternateName: p.alsoKnownAs } : {}),
-      ...(p.born ? { birthDate: String(p.born) } : {}),
+      ...(p.born && !p.bornPrecision ? { birthDate: String(p.born) } : {}),
       ...(p.died ? { deathDate: String(p.died) } : {}),
       description,
       url: `${SITE}${personUrl(p.id)}`,

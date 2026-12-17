@@ -12,6 +12,7 @@ their ids.
 | `alsoKnownAs` | other spellings, Chinese characters, titles |
 | `kind` | `institution` for a temple, school or association; absent for a person |
 | `born`, `died`, `yearsSource` | years, with the source that states them (only for people known to be dead) |
+| `bornPrecision` | `circa` or `estimate` when the source gives the birth year as about or as its own estimate (shown "c. 1964–2000") |
 | `bornSource` | the source of `born` when a different source than `yearsSource` gives it (`yearsSource` then covers `died`) |
 | `otherYears` | `[{born?, died?, precision?, sources: [ids]}]`: every other reading of the years, each with the sources that give it; `precision` is `circa` or `estimate` when the source says so |
 | `distinctFrom` | `[ids]`: people of the same Chinese name who are someone else (each lists the other); the reason goes in a lineage note |
