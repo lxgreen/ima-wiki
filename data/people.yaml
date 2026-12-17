@@ -1116,6 +1116,7 @@ people:
   - {id: "chen-jingxian", name: "Chen Jingxian", alsoKnownAs: ["陈景贤"]}
   - {id: "chen-jingyang", name: "Chen Jingyang", alsoKnownAs: ["陈景阳", "陳景陽"]}
   - {id: "chen-jingyi", name: "Chen Jingyi"}
+  - {id: "chen-jinlong", name: "Chen Jinlong", alsoKnownAs: ["陈金龙"]}
   - {id: "chen-jinpo", name: "Chen Jinpo", alsoKnownAs: ["陈金坡"]}
   - {id: "chen-jinzhun", name: "Chen Jinzhun", alsoKnownAs: ["Чень Цзынжун"]}
   - {id: "chen-jishen", name: "Chen Jishen", born: 1809, died: 1865, yearsSource: "taijiquan/mt-chen-lineage"}
@@ -1731,6 +1732,7 @@ people:
       - {text: "Widely considered the originator of Xingyiquan; he created Xinyiquan, its precursor.", sources: [wp-ji-jike]}
       - {text: "Based the art's fundamentals on the spear techniques for which he was known.", sources: [wp-ji-jike]}
   - {id: "ji-yulin", name: "Ji Yulin", alsoKnownAs: ["季玉林"]}
+  - {id: "jia-baoshou", name: "Jia Baoshou", alsoKnownAs: ["贾保寿"]}
   - {id: "jia-chunyuan", name: "Jia Chunyuan"}
   - {id: "jia-chunyuen", name: "Jia Chunyuen"}
   - {id: "jia-dajun", name: "Jia Dajun"}
@@ -1952,6 +1954,7 @@ people:
   - {id: "li-huoran", name: "Li Huoran", alsoKnownAs: ["李豁然"]}
   - {id: "li-jianyu", name: "Li Jianyu", alsoKnownAs: ["李见宇"]}
   - {id: "li-jiaqi", name: "Li Jiaqi", alsoKnownAs: ["李家齐"]}
+  - {id: "li-jin", name: "Li Jin", alsoKnownAs: ["李进"]}
   - {id: "li-jinfan", name: "Li Jinfan"}
   - {id: "li-jing", name: "Li Jing"}
   - {id: "li-jinglin", name: "Li Jinglin", alsoKnownAs: ["李景林"], born: 1885, died: 1931, yearsSource: "taijiquan/kft-li-jinglin"}
@@ -2667,6 +2670,7 @@ people:
   - {id: "wang-qihe", name: "Wang Qihe", alsoKnownAs: ["王其和", "Wang Chunshan"], born: 1885, died: 1932, yearsSource: "taijiquan/bdbk-wang-qihe"}
   - {id: "wang-qingyan", name: "Wang Qingyan"}
   - {id: "wang-rongbiao", name: "Wang Rongbiao", alsoKnownAs: ["王荣标"]}
+  - {id: "wang-rugui", name: "Wang Rugui", alsoKnownAs: ["王儒贵"]}
   - {id: "wang-shangwen", name: "Wang Shangwen", alsoKnownAs: ["王尚文"]}
   - {id: "wang-shaode", name: "Wang Shaode", alsoKnownAs: ["王绍德"]}
   - {id: "wang-shibo", name: "Wang Shibo", alsoKnownAs: ["王实博"]}
@@ -2831,6 +2835,7 @@ people:
   - {id: "wu-tai-sin", name: "Wu Tai Sin"}
   - {id: "wu-taikwei", name: "Wu Tai Kwei", born: 1923, died: 1970, yearsSource: "taijiquan/tf-wu-style", otherYears: [{born: 1923, died: 1972, sources: ["taijiquan/cdk-wu-documentary"]}]}
   - {id: "wu-tunan", name: "Wu Tunan", alsoKnownAs: ["吴图南"], born: 1884, died: 1989, yearsSource: "wd-Q9096313"}
+  - {id: "wu-xingming", name: "Wu Xingming", alsoKnownAs: ["武星明"]}
   - {id: "wu-xinjian", name: "Wu Xinjian", alsoKnownAs: ["吴新建"]}
   - {id: "wu-xiufeng", name: "Wu Xiufeng", alsoKnownAs: ["吴秀峰"], born: 1908, died: 1976, yearsSource: "bajiquan/bdbk-wu-xiufeng"}
   - {id: "wu-yihui", name: "Wu Yihui", alsoKnownAs: ["吴翼翚", "吳翼翬", "吴翼辉"], born: 1887, died: 1961, yearsSource: "liuhebafa/zhwp-liuhebafa"}
@@ -3188,7 +3193,7 @@ people:
   - {id: "zhang-ziying", name: "Zhang Ziying", alsoKnownAs: ["张子英"]}
   - {id: "zhang-zongyu", name: "Zhang Zongyu", alsoKnownAs: ["张宗禹"]}
   - {id: "zhao-bin", name: "Zhao Bin", alsoKnownAs: ["赵斌"]}
-  - {id: "zhao-chuanhui", name: "Zhao Chuanhui"}
+  - {id: "zhao-chuanhui", name: "Zhao Chuanhui", alsoKnownAs: ["赵川辉"]}
   - {id: "zhao-daoxin", name: "Zhao Daoxin", alsoKnownAs: ["Zhao Enqing", "赵道新"], born: 1908, died: 1990, yearsSource: "xingyi-xinyi/bdbk-zhao-daoxin"}
   - {id: "zhao-dayuan", name: "Zhao Dayuan", alsoKnownAs: ["赵大元"]}
   - {id: "zhao-depu", name: "Zhao Depu", alsoKnownAs: ["赵德朴"]}
@@ -3209,7 +3214,7 @@ people:
   - {id: "zhao-tiean", name: "Zhao Tiean", alsoKnownAs: ["赵铁庵"]}
   - {id: "zhao-xinzhou", name: "Zhao Xinzhou", alsoKnownAs: ["赵鑫洲"]}
   - {id: "zhao-yajun", name: "Zhao Ya Jun"}
-  - {id: "zhao-yongchang", name: "Zhao Yongchang"}
+  - {id: "zhao-yongchang", name: "Zhao Yongchang", alsoKnownAs: ["赵永昌", "趙永昌"], born: 1921, died: 1993, yearsSource: "xingyi-xinyi/sohu-zhao-yongchang"}
   - {id: "zhao-youbin", name: "Zhao Youbin", alsoKnownAs: ["赵幼斌"]}
   - {id: "zhao-yu", name: "Zhao Yu", alsoKnownAs: ["赵玉"]}
   - {id: "zhao-yu-xiang", name: "Zhao Yu Xiang"}

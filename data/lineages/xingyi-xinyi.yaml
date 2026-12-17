@@ -971,6 +971,17 @@ sources:
     published: "Global Kung Fu Net (全球功夫网), reposted on Sohu, 2021-12-22"
     foundAt: "https://www.sohu.com/a/510615771_486060"
     changes: "Read on 2026-12-14 while checking Jiangsu heritage bearers. Facts only; the text stays on the site."
+  - id: "sohu-zhao-yongchang"
+    title: "宋氏形意拳名家赵永昌先生演练的五行连环和心意合一，堪称经典！"
+    published: "武术人 (Wushu Ren), on Sohu, 2019-04-11"
+    foundAt: "https://www.sohu.com/a/307189540_100152317"
+    changes: "Read on 2026-12-17. Facts only; the text stays on the site."
+  - id: "zhao-yongchang-yi-xianshi"
+    title: "忆先师-宋铁麟先生"
+    creators: [Zhao Yongchang]
+    published: "Written November 1982; reposted by 武术人 (Wushu Ren) on a-site.cn, 2017-04-05"
+    foundAt: "https://www.a-site.cn/article/902331.html"
+    changes: "Read on 2026-12-17. Zhao Yongchang's own memoir of his teacher. Facts only; the text stays on the site."
   - id: "pc-instructors"
     title: "Our Instructors, Piercing Cloud"
     published: "Piercing Cloud (piercingcloud.com), a sword school whose instructors include Kevin Wallbridge, Jason Deatherage and Neil Ripski"
@@ -1122,7 +1133,7 @@ people:
   - {id: "li-guoliang", generation: 3}
   - {id: "lu-zhongren", generation: 3}
   - {id: "zhang-guiliang", generation: 3}
-  - {id: "zhao-yongchang", generation: 3}
+  - {id: "zhao-yongchang", generation: 3, note: "Song family Xingyi. Born 2 February 1921 in Qi county, Shanxi, died 5 March 1993; began martial arts at 19 and became a disciple of Song Tielin; from 1957 to 1990 placed in provincial and national contests, and from 1959 coached, among others for the Shanxi provincial sports team, and taught in Taiyuan, Taigu, Qi county and other towns; nearly a hundred disciples [sohu-zhao-yongchang]. His own memoir of Song Tielin (1982) says he became Song's student in childhood and calls himself one of his disciples [zhao-yongchang-yi-xianshi]."}
   - {id: "tian-zhonglan", generation: 3}
   - {id: "song-guanghua", generation: 3, note: "The chart shows one student of his as \"???\"; that box is left out of the data."}
   - {id: "hao-zhaoru", generation: 3}
@@ -1673,6 +1684,11 @@ people:
   - {id: "qiu-zhihe"}
   - {id: "xu-gongwei", note: "Deceased; a graduate of the Nanjing Guoshu institute [pc-instructors]. Kevin Wallbridge's teacher; what he taught is not stated."}
   - {id: "kevin-wallbridge", note: "Trains Henan and Hebei xingyi, among other arts; professor of Chinese medicine [pc-instructors]."}
+  - {id: "wang-rugui"}
+  - {id: "jia-baoshou"}
+  - {id: "wu-xingming"}
+  - {id: "li-jin"}
+  - {id: "chen-jinlong"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -2027,11 +2043,16 @@ links:
   - {teacher: vince-black, student: tom-bisio, kind: disciple}
   - {teacher: martin-laplatney, student: jake-burroughs, kind: disciple}
   - {teacher: mao-mingchun, student: tim-cartmell, kind: informal, note: Joins the long arrow from Liang Kequan.}
-  - {teacher: song-tielin, student: zhao-yongchang, kind: disciple}
+  - {teacher: song-tielin, student: zhao-yongchang, kind: disciple, note: "Also: sohu-zhao-yongchang (disciple). Also: zhao-yongchang-yi-xianshi (his own words: one of Song's disciples, from childhood; the Sohu profile says he began martial arts at 19)."}
   - {teacher: song-tielin, student: tian-zhonglan, kind: disciple}
   - {teacher: song-tielin, student: song-guanghua, kind: disciple, note: "Also: bdbk-song-tielin (his son)."}
   - {teacher: song-tielin, student: hao-zhaoru, kind: disciple}
-  - {teacher: zhao-yongchang, student: zhao-chuanhui, kind: disciple}
+  - {teacher: zhao-yongchang, student: zhao-chuanhui, kind: disciple, note: "Also: sohu-zhao-yongchang (first named among his more skilled disciples)."}
+  - {teacher: "zhao-yongchang", student: "wang-rugui", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
+  - {teacher: "zhao-yongchang", student: "jia-baoshou", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
+  - {teacher: "zhao-yongchang", student: "wu-xingming", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
+  - {teacher: "zhao-yongchang", student: "li-jin", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
+  - {teacher: "zhao-yongchang", student: "chen-jinlong", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
   - {teacher: tian-zhonglan, student: li-jinsheng, kind: disciple}
   - {teacher: li-jinsheng, student: tadzio-golgewicht, kind: disciple}
   - {teacher: hao-zhaoru, student: feng-zhengbao, kind: disciple}
