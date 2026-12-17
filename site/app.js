@@ -19,9 +19,14 @@ const glide = () => (calm() ? "auto" : "smooth");
   const toggle = document.querySelector(".theme-toggle");
   const syncToggle = () => toggle?.setAttribute("aria-pressed", String(root.dataset.theme === "yin"));
   syncToggle();
+  // Half turns only grow, so the taijitu always turns clockwise, also from Yin back to Yang.
+  let turns = root.dataset.theme === "yin" ? 1 : 0;
   toggle?.addEventListener("click", () => {
     const next = root.dataset.theme === "yin" ? "yang" : "yin";
     root.dataset.theme = next;
+    turns += 1;
+    const svg = toggle.querySelector("svg");
+    if (svg) svg.style.transform = `rotate(${turns * 180}deg)`;
     try { localStorage.setItem("theme", next); } catch (e) {}
     syncToggle();
     drawArt();
