@@ -1373,6 +1373,11 @@ sources:
     published: "china.com, 2026-08-30"
     foundAt: "https://digi.china.com/articles/20260830/202608301953755.html"
     changes: "Read on 2026-12-14 while checking Jiangsu heritage bearers. Facts only; the text stays on the site."
+  - id: "pc-instructors"
+    title: "Our Instructors, Piercing Cloud"
+    published: "Piercing Cloud (piercingcloud.com), a sword school whose instructors include Kevin Wallbridge, Jason Deatherage and Neil Ripski"
+    foundAt: "https://www.piercingcloud.com/our-instructors.html"
+    changes: "Read on 2026-12-17. The school's own account of its instructors: attributed, not asserted. Used: Kevin Wallbridge has trained since 1985 (Northern Shaolin, Zhaquan, Yang and Chen taijiquan, Henan and Hebei xingyi, several baguazhang styles, qigong); his teachers are the late Xu Gongwei, a graduate of the Nanjing Guoshu institute, and Sam Masich, with whom he trained the complete Yang taijiquan curriculum; he co-founded the Academy of Classical Oriental Sciences (Chinese medicine). Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1961,6 +1966,8 @@ people:
   - {id: "li-mindi"}
   - {id: "shi-chong"}
   - {id: "sheng-jisheng"}
+  - {id: "sam-masich"}
+  - {id: "kevin-wallbridge", note: "Yang and Chen taijiquan among other arts [pc-instructors]."}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -2580,3 +2587,4 @@ links:
   - {teacher: "li-mindi", student: "chen-lizhu", kind: "student", source: "chinanews-chen-lizhu", note: "Family. Daughter. From age four."}
   - {teacher: "sheng-jisheng", student: "shi-chong", kind: "student", source: "china-shi-chong", note: "Chen style, Nantong."}
   - {teacher: "chen-yu", student: "shi-chong", kind: "student", source: "china-shi-chong", note: "Chen style, Nantong."}
+  - {teacher: "sam-masich", student: "kevin-wallbridge", kind: "student", source: "pc-instructors", note: "The complete Yang taijiquan curriculum."}

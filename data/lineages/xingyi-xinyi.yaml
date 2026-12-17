@@ -971,6 +971,11 @@ sources:
     published: "Global Kung Fu Net (全球功夫网), reposted on Sohu, 2021-12-22"
     foundAt: "https://www.sohu.com/a/510615771_486060"
     changes: "Read on 2026-12-14 while checking Jiangsu heritage bearers. Facts only; the text stays on the site."
+  - id: "pc-instructors"
+    title: "Our Instructors, Piercing Cloud"
+    published: "Piercing Cloud (piercingcloud.com), a sword school whose instructors include Kevin Wallbridge, Jason Deatherage and Neil Ripski"
+    foundAt: "https://www.piercingcloud.com/our-instructors.html"
+    changes: "Read on 2026-12-17. The school's own account of its instructors: attributed, not asserted. Used: Kevin Wallbridge has trained since 1985 (Northern Shaolin, Zhaquan, Yang and Chen taijiquan, Henan and Hebei xingyi, several baguazhang styles, qigong); his teachers are the late Xu Gongwei, a graduate of the Nanjing Guoshu institute, and Sam Masich, with whom he trained the complete Yang taijiquan curriculum; he co-founded the Academy of Classical Oriental Sciences (Chinese medicine). Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1666,6 +1671,8 @@ people:
   - {id: "xiong-shounian"}
   - {id: "qian-shuqiao"}
   - {id: "qiu-zhihe"}
+  - {id: "xu-gongwei", note: "Deceased; a graduate of the Nanjing Guoshu institute [pc-instructors]. Kevin Wallbridge's teacher; what he taught is not stated."}
+  - {id: "kevin-wallbridge", note: "Trains Henan and Hebei xingyi, among other arts; professor of Chinese medicine [pc-instructors]."}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -2427,3 +2434,4 @@ links:
   - {teacher: "jiang-rongqiao", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "In Shanghai in the 1960s, on Qian Shuqiao's recommendation."}
   - {teacher: "zhao-daoxin", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}
   - {teacher: "qiu-zhihe", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}
+  - {teacher: "xu-gongwei", student: "kevin-wallbridge", kind: "student", source: "pc-instructors", note: "The page names Xu Gongwei among his teachers without saying which art."}
