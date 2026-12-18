@@ -15,6 +15,7 @@ sources:
   - {kind: school, title: Xin Yi Liu He Quan, by: "Zhou Minde, Shanghai Chin Woo"}
   - {kind: school, title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
   - {kind: forum, title: "Xinyiliuhequan curriculum (forum thread, posts by nicklinjm)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=28059", year: 2019}
+  - {kind: book, title: "拳道薪传丛书：心意传薪――心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), summary and table of contents on Baidu Baike", by: "Shi Xiaowu; 北京科学技术出版社, ISBN 978-7-5714-4798-4", year: 2026, url: "https://baike.baidu.com/item/%E6%8B%B3%E9%81%93%E8%96%AA%E4%BC%A0%E4%B8%9B%E4%B9%A6%EF%BC%9A%E5%BF%83%E6%84%8F%E4%BC%A0%E8%96%AA%E2%80%95%E2%80%95%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3%E5%AE%9E%E5%BD%95/67752045"}
 sections:
   - name: Standing and stepping
     items:
@@ -56,3 +57,20 @@ sections:
   - name: Weapons
     items:
       - Xin Yi saber
+  - name: Zhoukou methods
+    sources: [7]
+    note: "Named in Shi Xiaowu's book on Zhoukou Xinyi Liuhe Quan, which describes the two Zhoukou banks: the quick-step small frame (疾步小架) of the south bank and the passing-step big frame (过步大架) of the west bank. Only names not listed above; English names are ours."
+    items:
+      - {name: Beng Jin Guan Jin, hanzi: 崩筋灌劲, note: "Taught with the Yijin Jing Guan Qi Jue (易筋经·贯气诀)."}
+      - Ten middle-joint skills | 十大中节功夫
+      - Kun Shenzi | 捆身子
+      - Ning Mahua Jin | 拧麻花劲
+      - Tou Ba | 头把
+      - Cuo Ba | 搓把
+      - He Ba | 合把
+      - Mo Shen Ba | 磨身把
+      - Xie Jian Zhu | 斜牮柱
+      - Ying Men Tie Bi | 迎门贴臂
+      - Laohu Dao Zuo Wo | 老虎倒坐窝
+      - Two and a half ba | 两把半
+      - Panlong Gun | 盘龙棍

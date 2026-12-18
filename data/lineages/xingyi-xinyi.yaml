@@ -987,6 +987,11 @@ sources:
     published: "Piercing Cloud (piercingcloud.com), a sword school whose instructors include Kevin Wallbridge, Jason Deatherage and Neil Ripski"
     foundAt: "https://www.piercingcloud.com/our-instructors.html"
     changes: "Read on 2026-12-17. The school's own account of its instructors: attributed, not asserted. Used: Kevin Wallbridge has trained since 1985 (Northern Shaolin, Zhaquan, Yang and Chen taijiquan, Henan and Hebei xingyi, several baguazhang styles, qigong); his teachers are the late Xu Gongwei, a graduate of the Nanjing Guoshu institute, and Sam Masich, with whom he trained the complete Yang taijiquan curriculum; he co-founded the Academy of Classical Oriental Sciences (Chinese medicine). Facts only."
+  - id: "bdbk-xinyi-chuanxin"
+    title: "\"拳道薪传丛书：心意传薪――心意六合拳实录\", Baidu Baike"
+    published: "Baidu Baike entry on Shi Xiaowu's book (北京科学技术出版社, 2026, ISBN 9787571447984), citing Dangdang"
+    foundAt: "https://baike.baidu.com/item/%E6%8B%B3%E9%81%93%E8%96%AA%E4%BC%A0%E4%B8%9B%E4%B9%A6%EF%BC%9A%E5%BF%83%E6%84%8F%E4%BC%A0%E8%96%AA%E2%80%95%E2%80%95%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3%E5%AE%9E%E5%BD%95/67752045"
+    changes: "Read on 2026-12-18. Used: the author 时小武 has practised for over thirty years and learned from several masters of the Zhoukou Xinyi school; the book covers the two Zhoukou banks (south bank quick-step small frame, west bank passing-step big frame), traces the line from Mai Zhuangtu and Li Haishen to today, and records interviews with Yang Yantao, Ma Xiaoliang, Wang Shaoren, Yu Hualong and Li Zunsi; the table of contents. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1297,7 +1302,7 @@ people:
   - {id: "jonathan-bluestein", generation: 6, note: "One of the two creators of the chart."}
   - {id: "tom-bisio", generation: 6}
   - {id: "hu-xiuqun", generation: 6}
-  - {id: "shi-xiaowu", generation: 6}
+  - {id: "shi-xiaowu", generation: 6, note: "Most likely the 时小武 who wrote a 2026 book on Zhoukou Xinyi Liuhe Quan: he has practised for over thirty years, learned from several Zhoukou masters, and interviewed Yang Yantao and Li Zunsi for it [bdbk-xinyi-chuanxin]. The book page does not name his teachers."}
   - {id: "yang-yantao", generation: 6}
   - {id: "george-xu", generation: 6, note: "Named Xu Guming among Yu Hualong's students and called the one who brought Xinyi Liuhe to the United States [mn-yu-hualong]."}
   # Seventh Generation
