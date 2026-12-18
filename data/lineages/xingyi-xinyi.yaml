@@ -1489,7 +1489,7 @@ people:
   - {id: "zhang-dingrong"}
   - {id: "gu-dandong"}
   - {id: "li-zunxian", died: 1968, note: "Possibly Li Zunsi (li-zunsi); kept apart. Stephen Yan writes of them as two men: Li Zunxian was Lu Songgao's top disciple, the only one who learned his whole art, and died in the Cultural Revolution in 1968 [yan-li-zunsi]. Shi Xiaowu's book names Li Zunxian and Li Zunsi side by side among Lu Songgao's students [xy-chuanxin]."}
-  - {id: "jie-xingbang", note: "The site's Yu Hualong page names a Xie XingBang among his peers; possibly the same man. Chen Maxi writes the name 解兴邦 (the surname read Xie) and calls him one of Lu Songgao's top students [chen-maxi-li-zunsi]."}
+  - {id: "jie-xingbang", note: "The site's Yu Hualong page names a Xie XingBang among his peers; possibly the same man. Possibly also Xie Xingbang 解兴邦 (xie-xingbang), named under Lu Songgao in Shi Xiaowu's book; kept apart."}
   - {id: "ma-yifang"}
   - {id: "ma-xiaohai"}
   - {id: "wang-shouxian"}
@@ -1826,7 +1826,7 @@ people:
   - {id: "ma-baojian"}
   - {id: "mai-zhigang"}
   - {id: "mai-ziyuan"}
-  - {id: "xie-xingbang"}
+  - {id: "xie-xingbang", note: "Chen Maxi calls 解兴邦 one of Lu Songgao's top students in Shanghai [chen-maxi-li-zunsi]."}
   - {id: "lu-yanzhi"}
   - {id: "shan-liang"}
   - {id: "shan-bin"}
@@ -2477,7 +2477,7 @@ links:
   - {teacher: "yu-hualong", student: "zhang-dingrong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "gu-dandong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "lu-songgao", student: "li-zunxian", kind: "student", source: "xyq-lineage", note: "Listed among his internal students. Also: zhwp-xinyi-liuhe. Also: chen-maxi-li-zunsi (a top student)."}
-  - {teacher: "lu-songgao", student: "jie-xingbang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao. Also: chen-maxi-li-zunsi (a top student)."}
+  - {teacher: "lu-songgao", student: "jie-xingbang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao."}
   - {teacher: "lu-songgao", student: "ma-yifang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "ma-xiaohai", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "wang-shouxian", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
@@ -3027,7 +3027,7 @@ links:
   - {teacher: "mu-hongxun", student: "yang-yantao", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
   - {teacher: "mu-hongxun", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
   - {teacher: "an-daqing", student: "bao-ding", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
-  - {teacher: "lu-songgao", student: "xie-xingbang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Xie Xingbang, Li Zunsi, Sun Shaofu and others."}
+  - {teacher: "lu-songgao", student: "xie-xingbang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Xie Xingbang, Li Zunsi, Sun Shaofu and others. Also: chen-maxi-li-zunsi (a top student)."}
   - {teacher: "shang-xueli", student: "lu-ruifang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
   - {teacher: "lu-ruifang", student: "lu-yanzhi", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
   - {teacher: "lu-ruifang", student: "li-rubo", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
