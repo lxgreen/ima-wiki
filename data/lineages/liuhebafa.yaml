@@ -46,6 +46,24 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2016"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=24935"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p421133 (Yeung, 16 June 2016); p421311 (Yeung, 18 June 2016). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-old-man-2"
+    title: "The Old Man (forum thread)"
+    creators: [jjy5016]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2009"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=5113"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p87190 (jjy5016, 15 June 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-wang-shu-jin-question"
+    title: "Wang Shu Jin question (forum thread)"
+    creators: [RobT]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=9525"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p162380 (RobT, 8 July 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-lu-hong-ba-shi"
+    title: "Lu Hong Ba Shi? (forum thread)"
+    creators: [drifting]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2012"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=16945"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p285328 (drifting, 12 June 2012). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -94,6 +112,9 @@ people:
   - {id: "zhao-daoxin"}
   - {id: "kam-tung"}
   - {id: "lung-wah"}
+  - {id: "tao-bingxiang"}
+  - {id: "jiang-rongqiao"}
+  - {id: "gum-tung"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -124,3 +145,6 @@ links:
   - {teacher: "wu-yihui", student: "zhao-daoxin", kind: "student", source: "rsf-interview-zhao-daoxin", note: "marvin8: Xinhui zhang."}
   - {teacher: "chen-yiren", student: "kam-tung", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung: Chan Yik Yan."}
   - {teacher: "chen-yiren", student: "lung-wah", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung."}
+  - {teacher: "wu-yihui", student: "tao-bingxiang", kind: "student", source: "rsf-old-man-2", note: "jjy5016: Written Tao."}
+  - {teacher: "wu-yihui", student: "jiang-rongqiao", kind: "student", source: "rsf-wang-shu-jin-question", note: "RobT."}
+  - {teacher: "lung-wah", student: "gum-tung", kind: "student", source: "rsf-lu-hong-ba-shi", note: "drifting."}

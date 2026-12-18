@@ -40,6 +40,18 @@ sources:
     foundAt: "https://baike.baidu.com/item/%E9%99%88%E6%A1%82%E5%AD%A6/23495817"
     changes: "Read on 2026-12-14. Facts only; the text stays on the site."
 
+  - id: "rsf-does-shanxi-xy-tan"
+    title: "Does Shanxi XY do a Tan Toi set? (forum thread)"
+    creators: [salcanzonieri]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2008"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=830"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p13461 (salcanzonieri, 1 July 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-taijiquan-group-picture-historical"
+    title: "Taijiquan Group Picture (Historical) (forum thread)"
+    creators: [stephen yan]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), October 2008"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=2082"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p34359 (stephen yan, 16 October 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -73,6 +85,7 @@ people:
   - {id: "chen-zhengyao"}
   - {id: "chen-guixue"}
 
+  - {id: "ji-zixiu"}
 links:
   - {teacher: "fa-cheng", student: "liu-shijun", kind: "student", source: "s3"}
   - {teacher: "dao-ji-seng", student: "liu-shijun", kind: "student", source: "s3"}
@@ -90,3 +103,5 @@ links:
   - {teacher: "chen-guoqing", student: "chen-zhengyao", kind: "student", source: "bdbk-chen-zhengyao", note: "Family. Son, from childhood. Also: sohu-chen-guoqing."}
   - {teacher: "chen-guoqing", student: "chen-guixue", kind: "student", source: "bdbk-chen-guixue", note: "Family. Grandson, from the age of seven; over twenty years. Also: sohu-chen-guoqing."}
   - {teacher: "chen-zhengyao", student: "chen-guixue", kind: "student", source: "bdbk-chen-guixue", note: "Family. Son, from the age of seven."}
+  - {teacher: "liu-shijun", student: "ji-zixiu", kind: "student", source: "rsf-does-shanxi-xy-tan", note: "salcanzonieri: Eagle claw (Ba Fan Shou)."}
+  - {teacher: "liu-dekuan-eagle-claw", student: "ji-zixiu", kind: "disciple", source: "rsf-taijiquan-group-picture-historical", note: "stephen yan."}
