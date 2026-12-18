@@ -1,0 +1,34 @@
+# Lau Gar (Lau family fist): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: lau-gar
+title: "Lau Gar (Lau family fist)"
+
+sources:
+
+  - id: "mt-legitimacy-of-lau-gar-kuen"
+    title: "Legitimacy of Lau Gar Kuen"
+    published: "MartialTalk forum (martialtalk.com), thread started by ronki23, 29 November 2022"
+    foundAt: "https://www.martialtalk.com/threads/legitimacy-of-lau-gar-kuen.135982/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (28 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2095193 by ronki23: Lam Sam Ngan taught Yau Luk Sau, Yau Luk Sau taught Jeremy Yau."
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Not used in this lineage."
+  legendary: "Not used in this lineage."
+  uncertain: "Disputed: sources disagree whether this link existed, or the source leaves it unclear (said in the note)."
+  exchange: "Not used in this lineage."
+  other-art: "Taught him another art, not Lau Gar."
+
+people:
+
+  - {id: "lam-sam-ngan"}
+  - {id: "yau-luk-sau"}
+  - {id: "jeremy-yau"}
+links:
+  - {teacher: "lam-sam-ngan", student: "yau-luk-sau", kind: "student", source: "mt-legitimacy-of-lau-gar-kuen"}
+  - {teacher: "yau-luk-sau", student: "jeremy-yau", kind: "student", source: "mt-legitimacy-of-lau-gar-kuen", note: "Family. Grandfather."}

@@ -134,6 +134,7 @@ Readers and teachers without GitHub send changes through "Suggest a change" (`/s
 Seeded 2026-12-06 from Gong's sourced lineage research and base curricula: Chinese arts only. Left out
 on purpose: non-Chinese arts (karate, kendo, BJJ, systema, KEPAP, western boxing, Tong Bu Dao
 lineage) and the Eighteen Luohan Palm curriculum, which came from a living teacher's school material
-and needs his consent. Classic texts (`data/books/`) are planned: Qi Jiguang (1561), Huang Zongxi and
+and needs his consent. Kuntao (the Chinese arts of Southeast Asian communities, often mixed with
+silat) is in scope by the maintainer's decision of 2026-12-18. Classic texts (`data/books/`) are planned: Qi Jiguang (1561), Huang Zongxi and
 Huang Baijia (1669, 1676), Sun Lutang (1915), each to be checked against the original text before it
 is added.

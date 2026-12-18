@@ -1,0 +1,70 @@
+# Tibetan White Crane (Lama Pai, Hop Gar, Bak Hok Pai): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: tibetan-white-crane
+title: "Tibetan White Crane (Lama Pai, Hop Gar, Bak Hok Pai)"
+
+sources:
+  - id: "wp-tibetan-white-crane"
+    title: "\"Tibetan White Crane\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Tibetan_White_Crane"
+    changes: "Read on 2026-12-18. Facts only; the text stays on the site."
+  - id: "mt-tibetan-white-crane-and-related"
+    title: "Tibetan White Crane and Related Arts"
+    published: "MartialTalk forum (martialtalk.com), thread started by dlcox, 29 January 2015"
+    foundAt: "https://www.martialtalk.com/threads/tibetan-white-crane-and-related-arts.117360/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (31 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1686315 by Flying Crane: Ng Siu Jung taught Luk Chi Fu, Ng Siu Jung taught Tang Ja Meng, Luk Chi Fu taught Quentin Fong, Tang Ja Meng taught Quentin Fong."
+  - id: "mt-the-essence-of-your-kung"
+    title: "The Essence of your kung fu"
+    published: "MartialTalk forum (martialtalk.com), thread started by DaveB, 25 July 2017"
+    foundAt: "https://www.martialtalk.com/threads/the-essence-of-your-kung-fu.125082/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (81 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1857095 by Nobody Important: Wong Lam Hoi taught Ng Chien Ho."
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Not used in this lineage."
+  legendary: "Not used in this lineage."
+  uncertain: "Disputed: sources disagree whether this link existed, or the source leaves it unclear (said in the note)."
+  exchange: "Not used in this lineage."
+  other-art: "Taught him another art, not Tibetan White Crane."
+
+people:
+
+  - {id: "wong-lam-hoi"}
+  - {id: "ng-chien-ho"}
+  - {id: "ng-siu-chung"}
+  - {id: "luk-chi-fu"}
+  - {id: "tang-ja-meng"}
+  - {id: "quentin-fong"}
+  - {id: "sing-lung"}
+  - {id: "wong-yan-lam"}
+  - {id: "choi-yit-gung"}
+  - {id: "jyu-chyuhn"}
+  - {id: "wong-hong-wing"}
+  - {id: "chan-hak-fu"}
+  - {id: "kwong-poon-fu"}
+  - {id: "chan-tai-san"}
+  - {id: "ng-yim-ming"}
+  - {id: "david-chin"}
+links:
+  - {teacher: "wong-lam-hoi", student: "ng-chien-ho", kind: "student", source: "mt-the-essence-of-your-kung", note: "A lesser-known student; training brother of Ng Siu Chung."}
+  - {teacher: "ng-siu-chung", student: "luk-chi-fu", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Named one of the \"Three Fus\", his senior disciples [wp-tibetan-white-crane]."}
+  - {teacher: "ng-siu-chung", student: "tang-ja-meng", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Family. Adopted son."}
+  - {teacher: "luk-chi-fu", student: "quentin-fong", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "From about 1950."}
+  - {teacher: "tang-ja-meng", student: "quentin-fong", kind: "student", source: "mt-tibetan-white-crane-and-related"}
+  - {teacher: "sing-lung", student: "wong-yan-lam", kind: "disciple", source: "wp-tibetan-white-crane", note: "One of his last two lay disciples."}
+  - {teacher: "sing-lung", student: "wong-lam-hoi", kind: "disciple", source: "wp-tibetan-white-crane", note: "One of his last two lay disciples; stayed in Guangdong after his death."}
+  - {teacher: "wong-yan-lam", student: "choi-yit-gung", kind: "disciple", source: "wp-tibetan-white-crane", note: "Lama Pai."}
+  - {teacher: "wong-yan-lam", student: "jyu-chyuhn", kind: "disciple", source: "wp-tibetan-white-crane", note: "Lama Pai."}
+  - {teacher: "wong-yan-lam", student: "wong-hong-wing", kind: "disciple", source: "wp-tibetan-white-crane", note: "Founded Hop Gar."}
+  - {teacher: "wong-lam-hoi", student: "ng-siu-chung", kind: "disciple", source: "wp-tibetan-white-crane", note: "Founded Bak Hok Pai."}
+  - {teacher: "ng-siu-chung", student: "chan-hak-fu", kind: "disciple", source: "wp-tibetan-white-crane", note: "One of the \"Three Fus\", his senior disciples."}
+  - {teacher: "ng-siu-chung", student: "kwong-poon-fu", kind: "disciple", source: "wp-tibetan-white-crane", note: "One of the \"Three Fus\", his senior disciples."}
+  - {teacher: "jyu-chyuhn", student: "chan-tai-san", kind: "disciple", source: "wp-tibetan-white-crane"}
+  - {teacher: "wong-yan-lam", student: "ng-yim-ming", kind: "student", source: "wp-tibetan-white-crane", note: "Hop Gar."}
+  - {teacher: "wong-hong-wing", student: "ng-yim-ming", kind: "disciple", source: "wp-tibetan-white-crane", note: "Hop Gar; brought it outside mainland China."}
+  - {teacher: "ng-yim-ming", student: "david-chin", kind: "disciple", source: "wp-tibetan-white-crane", note: "Chosen by Ng as the official US representative of Hop Gar."}

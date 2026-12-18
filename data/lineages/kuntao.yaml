@@ -1,0 +1,44 @@
+# Kuntao: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: kuntao
+title: "Kuntao"
+
+sources:
+  - id: "wp-kuntao"
+    title: "\"Kuntao\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Kuntao"
+    changes: "Read on 2026-12-18. Facts only; the text stays on the site."
+  - id: "wp-liu-seong-kuntao"
+    title: "\"Liu Seong Kuntao\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Liu_Seong_Kuntao"
+    changes: "Read on 2026-12-18. Facts only; the text stays on the site."
+  - id: "mt-jiulong-bagua"
+    title: "jiulong bagua"
+    published: "MartialTalk forum (martialtalk.com), thread started by jarrod, 13 January 2009"
+    foundAt: "https://www.martialtalk.com/threads/jiulong-bagua.71790/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (13 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1164222 by ebozzz: Willem de Thouars taught Keith Moffett, Willem de Thouars taught Stewart Lauper."
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Not used in this lineage."
+  legendary: "Not used in this lineage."
+  uncertain: "Disputed: sources disagree whether this link existed, or the source leaves it unclear (said in the note)."
+  exchange: "Not used in this lineage."
+  other-art: "Taught him another art, not Kuntao."
+
+people:
+
+  - {id: "willem-de-thouars"}
+  - {id: "keith-moffett"}
+  - {id: "stewart-lauper"}
+  - {id: "liu-seong"}
+  - {id: "willem-reeders"}
+links:
+  - {teacher: "willem-de-thouars", student: "keith-moffett", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
+  - {teacher: "willem-de-thouars", student: "stewart-lauper", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
+  - {teacher: "liu-seong", student: "willem-reeders", kind: "student", source: "wp-liu-seong-kuntao", note: "Family. His great-uncle and main teacher; the family kuntao."}

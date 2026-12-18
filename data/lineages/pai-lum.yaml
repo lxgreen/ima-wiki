@@ -1,0 +1,43 @@
+# Pai Lum (White Dragon): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: pai-lum
+title: "Pai Lum (White Dragon)"
+
+sources:
+  - id: "usadojo-pai-lum"
+    title: "\"Daniel K Pai: Pai Lum Kung Fu\", USAdojo.com"
+    foundAt: "https://usadojo.com/?p=98663"
+    changes: "Read on 2026-12-18. Facts only; the text stays on the site."
+  - id: "mt-daniel-k-pai"
+    title: "Daniel K Pai"
+    published: "MartialTalk forum (martialtalk.com), thread started by ppko, 24 August 2007"
+    foundAt: "https://www.martialtalk.com/threads/daniel-k-pai.53840/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (33 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 841919 by ppko: Daniel K. Pai taught Pai Li Lung; post 1339507 by Stonehorn: Daniel K. Pai taught David Everett, Daniel K. Pai taught Marcia Pickands."
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Not used in this lineage."
+  legendary: "Not used in this lineage."
+  uncertain: "Disputed: sources disagree whether this link existed, or the source leaves it unclear (said in the note)."
+  exchange: "Not used in this lineage."
+  other-art: "Taught him another art, not Pai Lum."
+
+people:
+
+  - {id: "daniel-k-pai"}
+  - {id: "pai-li-lung"}
+  - {id: "david-everett"}
+  - {id: "marcia-pickands"}
+  - {id: "pai-po-fong"}
+  - {id: "lum-tai-yung"}
+links:
+  - {teacher: "daniel-k-pai", student: "pai-li-lung", kind: "student", source: "mt-daniel-k-pai", note: "Senior student."}
+  - {teacher: "daniel-k-pai", student: "david-everett", kind: "student", source: "mt-daniel-k-pai", note: "Live-in student."}
+  - {teacher: "daniel-k-pai", student: "marcia-pickands", kind: "student", source: "mt-daniel-k-pai", note: "Direct student."}
+  - {teacher: "pai-po-fong", student: "daniel-k-pai", kind: "student", source: "usadojo-pai-lum", note: "Family. His grandfather; the Pai family system."}
+  - {teacher: "lum-tai-yung", student: "daniel-k-pai", kind: "other-art", source: "usadojo-pai-lum", note: "Fut Gar."}
