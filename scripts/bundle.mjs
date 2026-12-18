@@ -9,7 +9,7 @@
 // Format 2 carries everything, and says outright what format 1 leaves to be worked out: every link
 // names its `source` (never "the first listed") and the sources its note cites (`cited`), a link
 // whose dates do not fit says so (`doubt`), a person carries every reading of their years
-// (`otherYears`, each with its sources; `bornSource` when the birth year has its own source) and the namesakes they are not (`distinctFrom`), a source
+// (`otherYears`, each with its sources; `bornSource` when the birth year has its own source; `bornPrecision` when it is about or an estimate) and the namesakes they are not (`distinctFrom`), a source
 // names the sources it repeats (`derivedFrom`), and a line its `kind` and the line it is `within`.
 // A link also says what each source does with it (`stance`), whether a source names the student the
 // teacher's successor (`succession`), and whether the two are family (`family`, from a note that opens "Family.").
@@ -52,7 +52,7 @@ export function makeBundle(d, site, format = BUNDLE_FORMAT) {
     license: doc.license ?? "CC0-1.0",
   });
   const data = {
-    people: { schema: 1, sources: d.peopleSources, people: full ? d.people : d.people.map(({ otherYears, distinctFrom, bornSource, ...p }) => p) },
+    people: { schema: 1, sources: d.peopleSources, people: full ? d.people : d.people.map(({ otherYears, distinctFrom, bornSource, bornPrecision, ...p }) => p) },
     lineages: d.lineages.map(({ doc }) => lineage(doc)),
     curricula: d.curricula.map(({ doc }) => doc),
     books: d.books.map(({ doc }) => doc).filter((b) => b.id),
