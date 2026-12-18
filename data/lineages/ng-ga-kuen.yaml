@@ -31,6 +31,21 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by yamabushi, 25 July 2003"
     foundAt: "https://www.martialtalk.com/threads/splashing-hands.9269/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (183 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 569085 by chris lomas: Ark Yuey Wong taught Haumea Lefiti, Haumea Lefiti taught Douglas Wong; post 854902 by chris lomas: Ark Yuey Wong taught Ralph Shun, Haumea Lefiti taught James McNeil; post 2114972 by Doc: Haumea Lefiti taught Wilson Quon, Haumea Lefiti taught Carl Totten; post 275500 by punisher73: Ark Yuey Wong taught Ed Parker."
+  - id: "kfm-ark-yuey-wong-list-of"
+    title: "Ark Yuey Wong- list of lineage/style holders?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by zhangxihuan, 14 May 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/ark-yuey-wong-list-of-lineage-style-holders/39869"
+    changes: "Read in full on 2026-12-18 with the whole forum (565 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #45 by kal: Ark Yuey Wong taught Ed Parker; post #483 by Mike_Sheng: Ark Yuey Wong taught Louis Mo."
+  - id: "kfm-ng-ga-kuen"
+    title: "Ng Ga Kuen"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by shaolin_allan, 14 January 2012"
+    foundAt: "https://forum.kungfumagazine.com/t/ng-ga-kuen/52742"
+    changes: "Read in full on 2026-12-18 with the whole forum (8 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #2 by kfman5F: Ark Yuey Wong taught Gary Steuer."
+  - id: "kfm-"
+    title: ""
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by kfman5F, 16 July 2010"
+    foundAt: "https://forum.kungfumagazine.com/t//61798"
+    changes: "Read in full on 2026-12-18 with the whole forum (1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by kfman5F: Ark Yuey Wong taught Gary Steuer."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -56,6 +71,8 @@ people:
   - {id: "ho-yeng"}
   - {id: "ron-shewmaker"}
   - {id: "jim-anestasi"}
+  - {id: "gary-steuer"}
+  - {id: "louis-mo"}
 links:
   - {teacher: "ark-yuey-wong", student: "haumea-lefiti", kind: "student", source: "mt-splashing-hands", note: "He knew the \"Splashing Hands\" system from Taiwan before. Also: mt-question-of-lineag."}
   - {teacher: "haumea-lefiti", student: "douglas-wong", kind: "student", source: "mt-splashing-hands", note: "\"For a time.\""}
@@ -71,3 +88,5 @@ links:
   - {teacher: "ho-yeng", student: "ark-yuey-wong", kind: "other-art", source: "kft-ark-yuey-wong", note: "Mok Gar; the other of his two main teachers."}
   - {teacher: "ark-yuey-wong", student: "ron-shewmaker", kind: "student", source: "kft-ark-yuey-wong", note: "Accepted in 1958."}
   - {teacher: "ark-yuey-wong", student: "jim-anestasi", kind: "student", source: "kft-ark-yuey-wong", note: "Accepted in 1958."}
+  - {teacher: "ark-yuey-wong", student: "gary-steuer", kind: "student", source: "kfm-ng-ga-kuen", note: "An indoor student with a teaching certificate. Also: kfm-."}
+  - {teacher: "ark-yuey-wong", student: "louis-mo", kind: "student", source: "kfm-ark-yuey-wong-list-of"}

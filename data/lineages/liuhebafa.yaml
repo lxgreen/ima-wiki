@@ -142,6 +142,11 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by DaPoets, 15 April 2008"
     foundAt: "https://www.martialtalk.com/threads/lok-hup-ba-fa-luihebafa.62236/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (65 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 998549 by DaPoets: Leung Tse Peng taught John Chung Li, Leung Tse Peng taught Moy Lin Shin."
+  - id: "kfm-truth-and-lies-regarding-the"
+    title: "Truth and lies regarding the so-called \"Lineage Holder of LHBF\""
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by fukien_guy, 17 July 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/truth-and-lies-regarding-the-so-called-lineage-holder-of-lhbf/40493"
+    changes: "Read in full on 2026-12-18 with the whole forum (30 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #21 by BCLL: Chan Yik Yan taught Mok Ki Fai, Mok Ki Fai taught Francis Locke."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -210,6 +215,7 @@ people:
   - {id: "jiang-xinshan"}
   - {id: "john-chung-li"}
   - {id: "moy-lin-shin"}
+  - {id: "francis-locke"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -263,3 +269,4 @@ links:
   - {teacher: "jiang-xinshan", student: "liang-zipeng", kind: "student", source: "mt-adding-a-little-more-yang", note: "The poster cites Kwan 2013."}
   - {teacher: "liang-zipeng", student: "john-chung-li", kind: "student", source: "mt-lok-hup-ba-fa-luihebafa", note: "Liuhebafa (Lok Hup Ba Fa); spelled Liang Tzu-peng in the post."}
   - {teacher: "liang-zipeng", student: "moy-lin-shin", kind: "student", source: "mt-lok-hup-ba-fa-luihebafa", note: "Liuhebafa (Lok Hup Ba Fa); spelled Liang Tzu-peng in the post."}
+  - {teacher: "mok-kei-fai", student: "francis-locke", kind: "student", source: "kfm-truth-and-lies-regarding-the"}

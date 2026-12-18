@@ -104,6 +104,11 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2015"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=23806"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p399602 (nicklinjm, 29 July 2015). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "kfm-ma-style-tongbei-baji"
+    title: "Ma Style Tongbei Baji"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by taiji1, 31 December 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/ma-style-tongbei-baji/38373"
+    changes: "Read in full on 2026-12-18 with the whole forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by taiji1: Ma Xianda taught Narcyz Latecki."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -181,6 +186,8 @@ people:
   - {id: "xiao-hecheng"}
   - {id: "ma-yingtu"}
   - {id: "guo-naihui"}
+  - {id: "ma-xianda"}
+  - {id: "narcyz-latecki"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -235,3 +242,4 @@ links:
   - {teacher: "xiao-hecheng", student: "huang-linbiao", kind: "student", source: "rsf-pigua-huo-diange-line", note: "Bob: Quoting a published account."}
   - {teacher: "huang-linbiao", student: "ma-yingtu", kind: "student", source: "rsf-pigua-huo-diange-line", note: "Bob: Quoting a published account."}
   - {teacher: "ma-mingda", student: "guo-naihui", kind: "student", source: "rsf-pigua-combat-scenes-cangzhou", note: "nicklinjm: The poster writes \"Ma Mingda / Ma Xianda\"."}
+  - {teacher: "ma-xianda", student: "narcyz-latecki", kind: "student", source: "kfm-ma-style-tongbei-baji", note: "Tongbei."}

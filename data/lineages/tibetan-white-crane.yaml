@@ -23,6 +23,41 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by DaveB, 25 July 2017"
     foundAt: "https://www.martialtalk.com/threads/the-essence-of-your-kung-fu.125082/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (81 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1857095 by Nobody Important: Wong Lam Hoi taught Ng Chien Ho."
+  - id: "kfm-ng-yim-ming-famous-tibetan"
+    title: "Ng Yim Ming - famous Tibetan Hop Gar leader and Chinese Army General"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), 21 May 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/ng-yim-ming-famous-tibetan-hop-gar-leader-and-chinese-army-general/1333"
+    changes: "Read in full on 2026-12-18 with the whole forum (67 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #35 by htowndragon: David Chin taught Jason Liao."
+  - id: "kfm-chan-tai-san-stories"
+    title: "Chan Tai San stories"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by lkfmdc, 12 December 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/chan-tai-san-stories/30314"
+    changes: "Read in full on 2026-12-18 with the whole forum (1567 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #363 by lkfmdc: Chan Koon Pak taught Jyu Chyuhn; post #927 by fesone: Yip Man taught Koo Sang; post #48 by lkfmdc: Wong Lam Hoi taught Dang Ho, Wong Yan Lam taught Ma Yi Po, Dang Ho taught Chan Tai San, Ma Yi Po taught Chan Tai San."
+  - id: "kfm-bak-fu-pai-white-tiger"
+    title: "Bak Fu Pai ( White Tiger Kung Fu )"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Dr.Harut, 2 November 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/bak-fu-pai-white-tiger-kung-fu/37863"
+    changes: "Read in full on 2026-12-18 with the whole forum (59 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #22 by Sui: Ng Yim Ming taught Tony Galvin, Ng Yim Ming taught Jack Hoey."
+  - id: "kfm-who-is-ironman-lunghushan-neilhytholt"
+    title: "Who Is Ironman, Lunghushan, Neilhytholt?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Lama_Pai_Sifu, 10 January 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/who-is-ironman-lunghushan-neilhytholt/38476"
+    changes: "Read in full on 2026-12-18 with the whole forum (74 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #19 by CFT: Chan Tai San taught Robert Chu."
+  - id: "kfm-the-end-to-the-real"
+    title: "the End to the \"Real\" Tai Shing Pek Kwar Controversy"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by iron_silk, 4 April 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/the-end-to-the-real-tai-shing-pek-kwar-controversy/39391"
+    changes: "Read in full on 2026-12-18 with the whole forum (103 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #28 by Sang_Feng_Fan: Chan Tai San taught David Ross."
+  - id: "kfm-pak-hok-vs-choy-lee"
+    title: "Pak Hok vs Choy Lee Fut"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Joe_McGinty, 30 July 2008"
+    foundAt: "https://forum.kungfumagazine.com/t/pak-hok-vs-choy-lee-fut/43940"
+    changes: "Read in full on 2026-12-18 with the whole forum (41 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #5 by lkfmdc: Sing Lung taught Tit Kiu Saam."
+  - id: "kfm-hop-ga-history-confusion-deng"
+    title: "Hop Ga History Confusion (Deng lineage?)"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by htowndragon, 31 August 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/hop-ga-history-confusion-deng-lineage/46570"
+    changes: "Read in full on 2026-12-18 with the whole forum (30 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by htowndragon: Wong Yan Lam taught Wong Lun, Wong Lun taught Deng Gum Tao; post #17 by jdhowland: Ng Siu Chung taught Cheuk Tse."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -50,6 +85,17 @@ people:
   - {id: "chan-tai-san"}
   - {id: "ng-yim-ming"}
   - {id: "david-chin"}
+  - {id: "robert-chu"}
+  - {id: "dang-ho"}
+  - {id: "ma-yi-po"}
+  - {id: "david-ross"}
+  - {id: "jason-liao"}
+  - {id: "wong-lun"}
+  - {id: "deng-gum-tao"}
+  - {id: "cheuk-tse"}
+  - {id: "tit-kiu-saam"}
+  - {id: "tony-galvin"}
+  - {id: "jack-hoey"}
 links:
   - {teacher: "wong-lam-hoi", student: "ng-chien-ho", kind: "student", source: "mt-the-essence-of-your-kung", note: "A lesser-known student; training brother of Ng Siu Chung."}
   - {teacher: "ng-siu-chung", student: "luk-chi-fu", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Named one of the \"Three Fus\", his senior disciples [wp-tibetan-white-crane]."}
@@ -68,3 +114,16 @@ links:
   - {teacher: "wong-yan-lam", student: "ng-yim-ming", kind: "student", source: "wp-tibetan-white-crane", note: "Hop Gar."}
   - {teacher: "wong-hong-wing", student: "ng-yim-ming", kind: "disciple", source: "wp-tibetan-white-crane", note: "Hop Gar; brought it outside mainland China."}
   - {teacher: "ng-yim-ming", student: "david-chin", kind: "disciple", source: "wp-tibetan-white-crane", note: "Chosen by Ng as the official US representative of Hop Gar."}
+  - {teacher: "chan-tai-san", student: "robert-chu", kind: "student", source: "kfm-who-is-ironman-lunghushan-neilhytholt", note: "Lama Pai; David Ross vouched for him on the forum, the poster says."}
+  - {teacher: "wong-lam-hoi", student: "dang-ho", kind: "student", source: "kfm-chan-tai-san-stories"}
+  - {teacher: "wong-yan-lam", student: "ma-yi-po", kind: "student", source: "kfm-chan-tai-san-stories"}
+  - {teacher: "dang-ho", student: "chan-tai-san", kind: "student", source: "kfm-chan-tai-san-stories", note: "To further his Lama Pai."}
+  - {teacher: "ma-yi-po", student: "chan-tai-san", kind: "student", source: "kfm-chan-tai-san-stories", note: "To further his Lama Pai."}
+  - {teacher: "chan-tai-san", student: "david-ross", kind: "disciple", source: "kfm-the-end-to-the-real", note: "Called Coach Ross."}
+  - {teacher: "david-chin", student: "jason-liao", kind: "student", source: "kfm-ng-yim-ming-famous-tibetan", note: "Hop Gar."}
+  - {teacher: "wong-yan-lam", student: "wong-lun", kind: "uncertain", source: "kfm-hop-ga-history-confusion-deng", note: "As his lineage tells it; he may be Wong Lam Hoi, the poster says."}
+  - {teacher: "wong-lun", student: "deng-gum-tao", kind: "uncertain", source: "kfm-hop-ga-history-confusion-deng", note: "\"I have heard.\""}
+  - {teacher: "ng-siu-chung", student: "cheuk-tse", kind: "student", source: "kfm-hop-ga-history-confusion-deng"}
+  - {teacher: "sing-lung", student: "tit-kiu-saam", kind: "student", source: "kfm-pak-hok-vs-choy-lee"}
+  - {teacher: "ng-yim-ming", student: "tony-galvin", kind: "student", source: "kfm-bak-fu-pai-white-tiger"}
+  - {teacher: "ng-yim-ming", student: "jack-hoey", kind: "student", source: "kfm-bak-fu-pai-white-tiger"}
