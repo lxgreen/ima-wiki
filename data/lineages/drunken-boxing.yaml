@@ -75,12 +75,6 @@ sources:
     title: "Neil Ripski, message to the wiki's maintainer, 17 December 2026"
     published: "A private message from Neil Ripski, Ma Qinglong's student, answering the maintainer's question; kept by the maintainer"
     changes: "Received on 2026-12-17 and passed on by the maintainer. Ripski's own words, attributed: Ma Qinglong was about eleven years older than him, so born around 1964 ('I believe'), and died in 2000; his teacher was Ma Heilong, a kung fu family name; Shug Puto and Dominic Valee are Ripski's gongfu brothers under Ma. Ripski adds that Ma did not give out much about himself."
-  - id: "rsf-chris-ray-s-chappel"
-    title: "Chris Ray's (chappel) Channel (forum thread)"
-    creators: [Daniel]
-    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2010"
-    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=7800"
-    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p134777 (Daniel, 12 February 2010); p134881 (Daniel, 13 February 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "rsf-funny-pek-kuar-self"
     title: "funny Pek Kuar self defense instructional (forum thread)"
     creators: [drifting]
@@ -123,8 +117,6 @@ people:
   - {id: "kou-si", note: "A Shaanxi boxer said to have made the five monkey sets while in prison [bdbk-geng-dehai]."}
   - {id: "du-xinwu"}
   - {id: "chen-kwan-tai"}
-  - {id: "shang-ji"}
-  - {id: "ferris-jerjis"}
   - {id: "geng-ronggui"}
 links:
   - {teacher: "su-can", student: "wong-fei-hung", kind: "legendary", source: "s1", note: "Also: S2. Hung Ga lines from Wong Fei-hung attribute their drunken boxing to So Chan (en.wiki, citation needed) [S1]; zh.wiki calls Su Can's drunken boxing a legend, with sources hard to verify [S2]. Not a stated personal teacher tie."}
@@ -140,6 +132,4 @@ links:
   - {teacher: "kou-si", student: "geng-dehai", kind: "student", source: "bdbk-geng-dehai", note: "Monkey boxing."}
   - {teacher: "du-xinwu", student: "geng-dehai", kind: "disciple", source: "bdbk-geng-dehai", note: "Ziran boxing."}
   - {teacher: "chen-xiuzhong", student: "chen-kwan-tai", kind: "student", source: "bdbk-geng-dehai"}
-  - {teacher: "shang-ji", student: "ma-qinglong", kind: "disciple", source: "rsf-chris-ray-s-chappel", note: "Daniel."}
-  - {teacher: "ma-qinglong", student: "ferris-jerjis", kind: "disciple", source: "rsf-chris-ray-s-chappel", note: "Daniel."}
   - {teacher: "geng-ronggui", student: "geng-dehai", kind: "student", source: "rsf-funny-pek-kuar-self", note: "drifting: Family. His father, in Pigua, as the post says."}
