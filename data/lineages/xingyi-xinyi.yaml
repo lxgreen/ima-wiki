@@ -1032,6 +1032,17 @@ sources:
     published: "Xinmin Net (新民网), 2016-06-29, reposted on kknews.cc"
     foundAt: "https://kknews.cc/culture/4kl5rq.html"
     changes: "Read in full on 2026-12-18 through the maintainer's browser. A news report of a memorial meeting on the second anniversary of his death. Used: Li Zunsi, called a fourth-generation heir of Henan Chaquan and an eighth-generation heir of Xinyi Liuhe Quan, was born in Shenqiu, Zhoukou, Henan; he took Ma Zhongqi, one of the three Chaquan brothers Ma Zhongqing, Ma Zhongqi and Ma Zhongli, as his teacher, then Mai Jinkui; he died on 26 June 2014 aged 97. His students named: Li Chuanxiang (李传乡) and Liu Qincai (刘勤才), who performed a Chaquan partner set, Li Xinjian (李新建), Ding Chunsheng (丁春生), Lu Yaoliang (陆耀亮), Xue Hong'en (薛鸿恩) and Ma Fugen (马福根), called fifth-generation heirs of Henan Chaquan. Facts only."
+  - id: "xy-chuanxin"
+    title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), the free preview: three prefaces (by Qiao Fengjie, Yang Xiangquan and Li Zijian), the author's preface, chapter 1 (section 2, 薪火相传), chapter 2 sections 1-3, and figures 1-3 (马兴一脉传承图, the line of Ma Xing), 1-4 (张志诚一脉传承图, the line of Zhang Zhicheng) and 1-5 (周口两岸心意拳传承图, Xinyi on both banks of Zhoukou)"
+    creators: ["Shi Xiaowu"]
+    published: "北京科学技术出版社 (Beijing Science and Technology Press), 2026, ISBN 978-7-5714-4798-4"
+    foundAt: "https://weread.qq.com/web/reader/bc0322a0813abc32bg0117b3k45c322601945c48cce2e120"
+    changes: "Read on 2026-12-18. Figure 1-3 counts generations from Ma Xueli (first) down to an eighth. Figure 1-5 runs from the fifth generation (Li Haishen, Mai Zhuangtu) to Shi Xiaowu, the author, in the tenth, and lists 104 of his students below. Section 2 of chapter 1 (薪火相传) gives the same lines in prose with more names, and the author's own teachers branch by branch; it relies on Wang Jing's 2006 master's thesis (Henan University) and the author's own master's thesis on the oral history of Zhoukou Xinyi. Several boxes name more than one person under one arrow; links from such a box are drawn to each person named in it. The author's own line: attributed, not asserted. The prefaces and chapter 2 (sections 1-3) were read on the same day; facts from a preface are the preface writer's, cited by preface."
+  - id: "bdbk-xinyi-chuanxin"
+    title: "\"拳道薪传丛书：心意传薪――心意六合拳实录\", Baidu Baike"
+    published: "Baidu Baike entry on Shi Xiaowu's book (北京科学技术出版社, 2026, ISBN 9787571447984), citing Dangdang"
+    foundAt: "https://baike.baidu.com/item/%E6%8B%B3%E9%81%93%E8%96%AA%E4%BC%A0%E4%B8%9B%E4%B9%A6%EF%BC%9A%E5%BF%83%E6%84%8F%E4%BC%A0%E8%96%AA%E2%80%95%E2%80%95%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3%E5%AE%9E%E5%BD%95/67752045"
+    changes: "Read on 2026-12-18. Used: the author 时小武 has practised for over thirty years and learned from several masters of the Zhoukou Xinyi school; the book covers the two Zhoukou banks (south bank quick-step small frame, west bank passing-step big frame), traces the line from Mai Zhuangtu and Li Haishen to today, and records interviews with Yang Yantao, Ma Xiaoliang, Wang Shaoren, Yu Hualong and Li Zunsi; the table of contents. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1343,7 +1354,7 @@ people:
   - {id: "jonathan-bluestein", generation: 6, note: "One of the two creators of the chart."}
   - {id: "tom-bisio", generation: 6}
   - {id: "hu-xiuqun", generation: 6}
-  - {id: "shi-xiaowu", generation: 6}
+  - {id: "shi-xiaowu", generation: 6, note: "Author of a 2026 book on Zhoukou Xinyi Liuhe Quan; he has practised for over thirty years and learned from several Zhoukou masters [bdbk-xinyi-chuanxin]. In the book he names Yang Yantao as his main teacher, who sent him to the others, and learned the three Zhoukou branches: quick step, passing step and dianbu [xy-chuanxin]."}
   - {id: "yang-yantao", generation: 6}
   - {id: "george-xu", generation: 6, note: "Named Xu Guming among Yu Hualong's students and called the one who brought Xinyi Liuhe to the United States [mn-yu-hualong]."}
   # Seventh Generation
@@ -1477,7 +1488,7 @@ people:
   - {id: "tao-guangwen", note: "From Shanghai, called the strongman of Jiangnan [mn-yu-hualong]."}
   - {id: "zhang-dingrong"}
   - {id: "gu-dandong"}
-  - {id: "li-zunxian", died: 1968, note: "Possibly Li Zunsi (li-zunsi); kept apart. Stephen Yan writes of them as two men: Li Zunxian was Lu Songgao's top disciple, the only one who learned his whole art, and died in the Cultural Revolution in 1968 [yan-li-zunsi]."}
+  - {id: "li-zunxian", died: 1968, note: "Possibly Li Zunsi (li-zunsi); kept apart. Stephen Yan writes of them as two men: Li Zunxian was Lu Songgao's top disciple, the only one who learned his whole art, and died in the Cultural Revolution in 1968 [yan-li-zunsi]. Shi Xiaowu's book names Li Zunxian and Li Zunsi side by side among Lu Songgao's students [xy-chuanxin]."}
   - {id: "jie-xingbang", note: "The site's Yu Hualong page names a Xie XingBang among his peers; possibly the same man. Chen Maxi writes the name 解兴邦 (the surname read Xie) and calls him one of Lu Songgao's top students [chen-maxi-li-zunsi]."}
   - {id: "ma-yifang"}
   - {id: "ma-xiaohai"}
@@ -1731,6 +1742,219 @@ people:
   - {id: "mu-jinqiao"}
   - {id: "duan-xian"}
   - {id: "mai-xishan"}
+  - {id: "chen-jinju"}
+  - {id: "mai-laozhi"}
+  - {id: "chen-xiantang"}
+  - {id: "chen-bin-zhoukou"}
+  - {id: "mu-hongxun"}
+  - {id: "ma-yancai"}
+  - {id: "ma-cundian"}
+  - {id: "li-haoyou"}
+  - {id: "li-daofu"}
+  - {id: "yang-xianglin"}
+  - {id: "yang-baotai"}
+  - {id: "ma-xiaoliang"}
+  - {id: "ma-tingyang"}
+  - {id: "song-ju"}
+  - {id: "wang-shaoren"}
+  - {id: "yang-qinghai"}
+  - {id: "yang-guosheng"}
+  - {id: "mai-yong"}
+  - {id: "mai-wei"}
+  - {id: "gai-guocheng", note: "The author's preface names him a teacher who taught the author the systems of both Zhoukou banks, Henan and Hexi [xy-chuanxin]."}
+  - {id: "yang-shaotong", note: "Taught Song Guobin Tantui and Shaolin boxing at the Wansheng escort agency in Zhoukou, says Yang Xiangquan's preface to Shi Xiaowu's book [xy-chuanxin]."}
+  - {id: "yao-jinsong", note: "Doctor of biology in Shanghai, a student of Li Zunsi; studied Tibetan Buddhism in Sichuan and Tibet [xy-chuanxin]."}
+  - {id: "ma-renshan", note: "Hui. His grandfather, an imam surnamed Ma, learned Xinyi from Ma Meihu in Luoyang and from Mai Zhuangtu in Lushan, and left a hand-copied boxing manual; he gave Shi Xiaowu pointers [xy-chuanxin]."}
+  - {id: "yang-shixian", note: "Shi Xiaowu calls him his grand-teacher (师爷); the source of a story about Yang Xianglin [xy-chuanxin]."}
+  - {id: "ma-si-longzi"}
+  - {id: "ma-xiaoliang-2"}
+  - {id: "ma-xiaolin"}
+  - {id: "ma-rentang"}
+  - {id: "ma-renwei"}
+  - {id: "ma-jianjun"}
+  - {id: "chen-qiang"}
+  - {id: "ma-rentao"}
+  - {id: "li-baoguang"}
+  - {id: "ma-renfei"}
+  - {id: "ma-renkun"}
+  - {id: "wang-xuesi"}
+  - {id: "ma-yihai"}
+  - {id: "shang-qinghai"}
+  - {id: "he-youzeng"}
+  - {id: "ma-yingzhao"}
+  - {id: "jin-yuetang"}
+  - {id: "ma-liyan"}
+  - {id: "hai-huitong"}
+  - {id: "xia-zuozhou"}
+  - {id: "sun-xianghua"}
+  - {id: "li-chunshen"}
+  - {id: "lu-huazhou"}
+  - {id: "shi-jian"}
+  - {id: "lu-shigun"}
+  - {id: "li-dianchen"}
+  - {id: "hai-hu"}
+  - {id: "ma-shuan"}
+  - {id: "shi-shuzhi"}
+  - {id: "yang-xinyue"}
+  - {id: "li-shengli"}
+  - {id: "li-guoxian"}
+  - {id: "ma-jinfu"}
+  - {id: "ma-yixiu"}
+  - {id: "you-wenming"}
+  - {id: "lu-zhide"}
+  - {id: "lu-zhiwen"}
+  - {id: "lu-zhishan"}
+  - {id: "deng-hongyi"}
+  - {id: "tie-ziqiang"}
+  - {id: "wan-along"}
+  - {id: "wan-adong"}
+  - {id: "gong-dapeng-zhoukou"}
+  - {id: "wang-dong"}
+  - {id: "ma-yiyong"}
+  - {id: "liu-zhiqi-zhoukou", note: "Possibly Liu Zhiqi (liu-zhiqi, 刘志齐), named as a teacher of Mai Xishan; kept apart."}
+  - {id: "shi-yaozu"}
+  - {id: "ma-guanglin"}
+  - {id: "fang-laowen"}
+  - {id: "liu-tongyong"}
+  - {id: "ma-fuxian"}
+  - {id: "meng-xianbin"}
+  - {id: "zhang-xuemeng"}
+  - {id: "zhang-fu"}
+  - {id: "yang-junlu"}
+  - {id: "tie-zhihao"}
+  - {id: "mai-jingli"}
+  - {id: "ma-baojian"}
+  - {id: "mai-zhigang"}
+  - {id: "mai-ziyuan"}
+  - {id: "xie-xingbang"}
+  - {id: "lu-yanzhi"}
+  - {id: "shan-liang"}
+  - {id: "shan-bin"}
+  - {id: "chen-gang"}
+  - {id: "hai-shengli"}
+  - {id: "sun-dalai"}
+  - {id: "sun-fusheng"}
+  - {id: "jin-le"}
+  - {id: "quan-tiancai"}
+  - {id: "jin-heiyan"}
+  - {id: "sun-shunfu"}
+  - {id: "ma-jieshan"}
+  - {id: "jin-lai"}
+  - {id: "xia-zhichen"}
+  - {id: "ma-shixian"}
+  - {id: "sun-youheng"}
+  - {id: "ling-jiangang"}
+  - {id: "cao-wenqing"}
+  - {id: "yang-demin"}
+  - {id: "ma-jibiao"}
+  - {id: "zhang-xibin"}
+  - {id: "sun-hengxian"}
+  - {id: "ma-zhenliang"}
+  - {id: "ma-pengfei"}
+  - {id: "lu-zhonghuang"}
+  - {id: "fang-chudao"}
+  - {id: "qi-shitao"}
+  - {id: "guo-yingzhou"}
+  - {id: "zeng-zhipeng"}
+  - {id: "lu-hui-zhoukou"}
+  - {id: "li-ming"}
+  - {id: "fu-qiushi"}
+  - {id: "qiu-yu"}
+  - {id: "dong-jian"}
+  - {id: "yu-chaozhou"}
+  - {id: "ma-hongyi"}
+  - {id: "gu-zhenghui"}
+  - {id: "xue-zhigang"}
+  - {id: "ding-kai"}
+  - {id: "wu-zedong"}
+  - {id: "li-haoyuan"}
+  - {id: "duan-pengwei"}
+  - {id: "qiao-pengcheng"}
+  - {id: "kang-jilin"}
+  - {id: "li-fei"}
+  - {id: "zhang-jiageng"}
+  - {id: "li-dusen"}
+  - {id: "qiao-penghui"}
+  - {id: "hu-jianyao"}
+  - {id: "mu-sheng"}
+  - {id: "cao-liwen"}
+  - {id: "xia-zhiyou"}
+  - {id: "wang-peiyu"}
+  - {id: "zhu-bin"}
+  - {id: "wang-tongtong"}
+  - {id: "duan-mingkun"}
+  - {id: "liu-encheng"}
+  - {id: "wang-shilu"}
+  - {id: "fan-ruiqin"}
+  - {id: "li-feng"}
+  - {id: "liang-yuezhong"}
+  - {id: "he-mingsheng"}
+  - {id: "ren-junli"}
+  - {id: "zhong-lei"}
+  - {id: "wang-jian"}
+  - {id: "wang-gang-zhoukou"}
+  - {id: "sun-yingbo"}
+  - {id: "bai-yanhua"}
+  - {id: "liang-hongsheng"}
+  - {id: "liang-ping"}
+  - {id: "zhang-tao-zhoukou"}
+  - {id: "mao-yajian"}
+  - {id: "cai-shengli"}
+  - {id: "song-guanrun"}
+  - {id: "wang-yijiu"}
+  - {id: "li-guodong"}
+  - {id: "wang-yongqiang"}
+  - {id: "sun-zhiyuan"}
+  - {id: "du-yunpeng"}
+  - {id: "da-yizhi"}
+  - {id: "ye-jun"}
+  - {id: "li-yuzi"}
+  - {id: "huang-qianrui"}
+  - {id: "xiao-sheng"}
+  - {id: "wang-yangming"}
+  - {id: "chen-zhumin"}
+  - {id: "lin-hongzhuang"}
+  - {id: "yang-luji"}
+  - {id: "huang-xibin"}
+  - {id: "zheng-zhenying"}
+  - {id: "liu-gaopeng"}
+  - {id: "wang-yan"}
+  - {id: "wang-nongchuan"}
+  - {id: "xu-wenbo"}
+  - {id: "wang-huan"}
+  - {id: "yao-fengyuan"}
+  - {id: "dong-dongdong"}
+  - {id: "jia-huabing"}
+  - {id: "chen-jun"}
+  - {id: "chen-wen"}
+  - {id: "chen-yuhui"}
+  - {id: "yu-lei"}
+  - {id: "zhang-huaicheng"}
+  - {id: "gu-song"}
+  - {id: "yang-feng"}
+  - {id: "wu-wenzhong"}
+  - {id: "qian-yongjia"}
+  - {id: "hu-xiang"}
+  - {id: "lu-jingxing"}
+  - {id: "zhao-peiye"}
+  - {id: "wang-muping"}
+  - {id: "he-tao"}
+  - {id: "dai-dongrong"}
+  - {id: "zhu-yicheng"}
+  - {id: "huang-yi"}
+  - {id: "liu-zhibin"}
+  - {id: "wu-junbiao"}
+  - {id: "gao-zhen"}
+  - {id: "ji-jian"}
+  - {id: "zhang-gen-zhoukou"}
+  - {id: "wen-dong"}
+  - {id: "tang-zhengshan"}
+  - {id: "liu-mingqi"}
+  - {id: "huang-xiaoan"}
+  - {id: "lan-wei"}
+  - {id: "li-xingchen"}
+  - {id: "li-jingze"}
+  - {id: "dang-zheng"}
   - {id: "mai-wenzeng"}
   - {id: "liu-zhiqi"}
   - {id: "chen-jingxian"}
@@ -1830,7 +2054,7 @@ links:
   - {teacher: hu-yumei, student: hu-xiuqun, kind: disciple}
   - {teacher: shang-xueli, student: lu-ruifa, kind: disciple}
   - {teacher: lu-qingkui, student: lu-ruifa, kind: disciple}
-  - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple}
+  - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple, note: "Shi Xiaowu's book names Chen Bin, Zhang Zibin's maternal grandfather, as his teacher, and Chen Bin a student of Yuan Changqing [xy-chuanxin]."}
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple, note: "Also: yan-li-zunsi (in Hankou)."}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple, note: "Disputed: Jarek says Li Zunsi learned from Lu Song'gao in Shanghai but was not his disciple, as far as he knows [rsf-li-zunsi]. Stephen Yan writes that besides his own teachers he humbly learned from Lu Songgao [yan-li-zunsi]."}
   - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong, xyq-lu-songgao (met him in Shanghai at 19), xyq-lineage. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao. Disputed: Stephen Yan writes that Yu may have watched Lu's classes but was never admitted as his disciple, and that Lu's son and students he asked denied Lu taught Yu directly [yan-li-zunsi]."}
@@ -1839,7 +2063,7 @@ links:
   - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
   - {teacher: bao-ding, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: zhang-zibin, student: shi-xiaowu, kind: disciple}
-  - {teacher: yang-yantao, student: shi-xiaowu, kind: informal}
+  - {teacher: yang-yantao, student: shi-xiaowu, kind: informal, note: "Shi Xiaowu's book calls Yang Yantao his main teacher [xy-chuanxin]."}
   - {teacher: yu-hualong, student: yang-yantao, kind: disciple}
   - {teacher: yu-hualong, student: george-xu, kind: disciple}
   - {teacher: george-xu, student: neil-ripsky, kind: disciple}
@@ -2552,3 +2776,334 @@ links:
   - {teacher: "zhao-daoxin", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}
   - {teacher: "qiu-zhihe", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}
   - {teacher: "xu-gongwei", student: "kevin-wallbridge", kind: "student", source: "pc-instructors", note: "The page names Xu Gongwei among his teachers without saying which art."}
+  - {teacher: "li-haisen", student: "yuan-changqing", kind: "student", source: "xy-chuanxin", note: "The chart prints his name 李海深 and draws Yuan Changqing under both him and Mai Zhuangtu."}
+  - {teacher: "mai-zhuangtu", student: "yuan-changqing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-zhuangtu", student: "yuan-fengyi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "yuan-hongliang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "mai-jinkui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "chen-jinpo", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "chen-jinju", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "mai-laozhi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "shang-xueli", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "yang-dianqing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "lu-songgao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "song-guobin", kind: "student", source: "xy-chuanxin", note: "Yang Xiangquan's preface: his sworn brother Lu Songgao introduced him to Yuan Fengyi."}
+  - {teacher: "yuan-hongliang", student: "ma-yancai", kind: "student", source: "xy-chuanxin", note: "One box names Ma Yancai and Ma Cundian."}
+  - {teacher: "yuan-hongliang", student: "ma-cundian", kind: "student", source: "xy-chuanxin", note: "One box names Ma Yancai and Ma Cundian."}
+  - {teacher: "yuan-hongliang", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "yuan-hongliang", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "yuan-hongliang", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "mai-jinkui", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "mai-jinkui", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "mai-jinkui", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinpo", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinpo", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinpo", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinju", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinju", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinju", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "shang-xueli", student: "li-haoyou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shang-xueli", student: "li-daofu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-dianqing", student: "li-daofu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-dianqing", student: "yang-xianglin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "lu-songgao", student: "yu-hualong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "lu-songgao", student: "li-zunsi", kind: "student", source: "xy-chuanxin", note: "One box names Li Zunsi and Sun Shaofu."}
+  - {teacher: "lu-songgao", student: "sun-shaofu", kind: "student", source: "xy-chuanxin", note: "One box names Li Zunsi and Sun Shaofu."}
+  - {teacher: "ma-yancai", student: "yang-baotai", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "ma-yancai", student: "ma-xiaoliang", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "ma-cundian", student: "yang-baotai", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "ma-cundian", student: "ma-xiaoliang", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "chen-xiantang", student: "mai-xishan", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-xiantang", student: "ma-tingyang", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-xiantang", student: "song-ju", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-xiantang", student: "zhang-zibin", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "mai-xishan", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "ma-tingyang", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "song-ju", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "zhang-zibin", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "mai-xishan", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "ma-tingyang", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "song-ju", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "zhang-zibin", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "li-daofu", student: "wang-shaoren", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-xianglin", student: "yang-qinghai", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yu-hualong", student: "yang-yantao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yu-hualong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-xishan", student: "mai-yong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-xishan", student: "mai-wei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-baotai", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Chapter 1, section 2: he passed on Ma Yancai's system; the author's preface calls him 师伯."}
+  - {teacher: "ma-xiaoliang", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-xishan", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "zhang-zibin", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "One of the eight ninth-generation teachers the chart draws above him."}
+  - {teacher: "wang-shaoren", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-qinghai", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-yantao", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-guosheng", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lu-zhonghuang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "fang-chudao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qi-shitao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "guo-yingzhou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zeng-zhipeng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lu-hui-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-ming", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "fu-qiushi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qiu-yu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dong-jian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yu-chaozhou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ma-hongyi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "gu-zhenghui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xue-zhigang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ding-kai", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wu-zedong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-haoyuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "duan-pengwei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qiao-pengcheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "kang-jilin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-fei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-jiageng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-dusen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qiao-penghui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "hu-jianyao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "mu-sheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "cao-liwen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xia-zhiyou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-peiyu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhu-bin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-tongtong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "duan-mingkun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-encheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-shilu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "fan-ruiqin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-feng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liang-yuezhong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "he-mingsheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ren-junli", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhong-lei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-jian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-gang-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "sun-yingbo", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "bai-yanhua", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liang-hongsheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liang-ping", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-tao-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "mao-yajian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "cai-shengli", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "song-guanrun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yijiu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-guodong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yongqiang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "sun-zhiyuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "du-yunpeng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "da-yizhi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ye-jun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-yuzi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-qianrui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xiao-sheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yangming", kind: "student", source: "xy-chuanxin", note: "The chart adds 王建 in brackets after his name."}
+  - {teacher: "shi-xiaowu", student: "chen-zhumin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lin-hongzhuang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yang-luji", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-xibin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zheng-zhenying", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-gaopeng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-nongchuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xu-wenbo", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-huan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yao-fengyuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dong-dongdong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "jia-huabing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "chen-jun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "chen-wen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "chen-yuhui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yu-lei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-huaicheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "gu-song", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yang-feng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wu-wenzhong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qian-yongjia", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "hu-xiang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lu-jingxing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhao-peiye", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-muping", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "he-tao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dai-dongrong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhu-yicheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-yi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-zhibin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wu-junbiao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "gao-zhen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ji-jian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-gen-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wen-dong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "tang-zhengshan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-mingqi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-xiaoan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lan-wei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-xingchen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-jingze", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dang-zheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "ma-xueli", student: "ma-xing", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing)."}
+  - {teacher: "ma-xing", student: "me-meihu", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing)."}
+  - {teacher: "me-meihu", student: "liu-wanyi", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). The figure draws Liu Wanyi under Ma Meihu, not under Ma Xing."}
+  - {teacher: "me-meihu", student: "sun-dalai", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Sun Dalai, Sun Fusheng, Jin Le, Quan Tiancai and others."}
+  - {teacher: "me-meihu", student: "sun-fusheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Sun Dalai, Sun Fusheng, Jin Le, Quan Tiancai and others."}
+  - {teacher: "me-meihu", student: "jin-le", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Sun Dalai, Sun Fusheng, Jin Le, Quan Tiancai and others."}
+  - {teacher: "me-meihu", student: "quan-tiancai", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Sun Dalai, Sun Fusheng, Jin Le, Quan Tiancai and others."}
+  - {teacher: "liu-wanyi", student: "ma-mengle", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing)."}
+  - {teacher: "ma-mengle", student: "jin-heiyan", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Jin Heiyan, Sun Shunfu, Ma Jieshan, Jin Lai, Xia Zhichen and others."}
+  - {teacher: "ma-mengle", student: "sun-shunfu", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Jin Heiyan, Sun Shunfu, Ma Jieshan, Jin Lai, Xia Zhichen and others."}
+  - {teacher: "ma-mengle", student: "ma-jieshan", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Jin Heiyan, Sun Shunfu, Ma Jieshan, Jin Lai, Xia Zhichen and others."}
+  - {teacher: "ma-mengle", student: "jin-lai", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Jin Heiyan, Sun Shunfu, Ma Jieshan, Jin Lai, Xia Zhichen and others."}
+  - {teacher: "ma-mengle", student: "xia-zhichen", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). One box: Jin Heiyan, Sun Shunfu, Ma Jieshan, Jin Lai, Xia Zhichen and others."}
+  - {teacher: "jin-heiyan", student: "ma-shixian", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "jin-heiyan", student: "sun-youheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "jin-heiyan", student: "ling-jiangang", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "jin-heiyan", student: "cao-wenqing", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "sun-shunfu", student: "ma-shixian", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "sun-shunfu", student: "sun-youheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "sun-shunfu", student: "ling-jiangang", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "sun-shunfu", student: "cao-wenqing", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "ma-jieshan", student: "ma-shixian", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "ma-jieshan", student: "sun-youheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "ma-jieshan", student: "ling-jiangang", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "ma-jieshan", student: "cao-wenqing", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "jin-lai", student: "ma-shixian", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "jin-lai", student: "sun-youheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "jin-lai", student: "ling-jiangang", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "jin-lai", student: "cao-wenqing", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "xia-zhichen", student: "ma-shixian", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "xia-zhichen", student: "sun-youheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "xia-zhichen", student: "ling-jiangang", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "xia-zhichen", student: "cao-wenqing", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of the sixth generation; who taught whom inside it is not drawn."}
+  - {teacher: "ma-shixian", student: "yang-demin", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "ma-shixian", student: "ma-jibiao", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "ma-shixian", student: "zhang-xibin", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "ma-shixian", student: "sun-hengxian", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "ma-shixian", student: "ma-zhenliang", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "ma-shixian", student: "ma-pengfei", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "sun-youheng", student: "yang-demin", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "sun-youheng", student: "ma-jibiao", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "sun-youheng", student: "zhang-xibin", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "sun-youheng", student: "sun-hengxian", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "sun-youheng", student: "ma-zhenliang", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "sun-youheng", student: "ma-pengfei", kind: "student", source: "xy-chuanxin", note: "Figure 1-3 (the line of Ma Xing). From the box of Ma Shixian and Sun Youheng to the box of Yang Demin, Ma Jibiao, Zhang Xibin, Sun Hengxian, Ma Zhenliang, Ma Pengfei and others."}
+  - {teacher: "ma-xueli", student: "zhang-zhicheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "zhang-zhicheng", student: "li-zheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "li-zheng", student: "zhang-ju", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "zhang-ju", student: "zhang-gen", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "zhang-ju", student: "mai-zhuangtu", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "mai-zhuangtu", student: "mai-xueli", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "mai-zhuangtu", student: "an-daqing", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "mai-zhuangtu", student: "ding-zhaoxiang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "mai-xueli", student: "mai-qingxuan", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Mai Qingxuan, Tie Zhihao, Mai Jingli, Ma Baojian and others."}
+  - {teacher: "mai-xueli", student: "tie-zhihao", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Mai Qingxuan, Tie Zhihao, Mai Jingli, Ma Baojian and others."}
+  - {teacher: "mai-xueli", student: "mai-jingli", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Mai Qingxuan, Tie Zhihao, Mai Jingli, Ma Baojian and others."}
+  - {teacher: "mai-xueli", student: "ma-baojian", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Mai Qingxuan, Tie Zhihao, Mai Jingli, Ma Baojian and others."}
+  - {teacher: "mai-qingxuan", student: "mai-guisheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-qingxuan", student: "mai-zhigang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-qingxuan", student: "mai-zhiqiang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-qingxuan", student: "mai-ziyuan", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "tie-zhihao", student: "mai-guisheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "tie-zhihao", student: "mai-zhigang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "tie-zhihao", student: "mai-zhiqiang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "tie-zhihao", student: "mai-ziyuan", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-jingli", student: "mai-guisheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-jingli", student: "mai-zhigang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-jingli", student: "mai-zhiqiang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-jingli", student: "mai-ziyuan", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "ma-baojian", student: "mai-guisheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "ma-baojian", student: "mai-zhigang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "ma-baojian", student: "mai-zhiqiang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "ma-baojian", student: "mai-ziyuan", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From that box to one naming Mai Guisheng, Mai Zhigang, Mai Zhiqiang, Mai Ziyuan and others."}
+  - {teacher: "mai-guisheng", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). The figure draws a line from that box of the Mai family straight down to Shi Xiaowu."}
+  - {teacher: "mai-zhigang", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). The figure draws a line from that box of the Mai family straight down to Shi Xiaowu."}
+  - {teacher: "mai-zhiqiang", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). The figure draws a line from that box of the Mai family straight down to Shi Xiaowu."}
+  - {teacher: "mai-ziyuan", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). The figure draws a line from that box of the Mai family straight down to Shi Xiaowu."}
+  - {teacher: "chen-xiantang", student: "yang-yantao", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
+  - {teacher: "chen-xiantang", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
+  - {teacher: "chen-bin-zhoukou", student: "yang-yantao", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
+  - {teacher: "chen-bin-zhoukou", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
+  - {teacher: "mu-hongxun", student: "yang-yantao", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
+  - {teacher: "mu-hongxun", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
+  - {teacher: "an-daqing", student: "bao-ding", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "lu-songgao", student: "xie-xingbang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Xie Xingbang, Li Zunsi, Sun Shaofu and others."}
+  - {teacher: "shang-xueli", student: "lu-ruifang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "lu-ruifang", student: "lu-yanzhi", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "lu-ruifang", student: "li-rubo", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "lu-yanzhi", student: "shan-liang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Shan Liang, Shan Bin, Chen Gang and others."}
+  - {teacher: "lu-yanzhi", student: "shan-bin", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Shan Liang, Shan Bin, Chen Gang and others."}
+  - {teacher: "lu-yanzhi", student: "chen-gang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Shan Liang, Shan Bin, Chen Gang and others."}
+  - {teacher: "yang-yantao", student: "hai-shengli", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "yang-guosheng", student: "hai-shengli", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "ma-mengle", student: "ma-yingzhao", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "ma-mengle", student: "jin-yuetang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "ma-mengle", student: "ma-liyan", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "ma-mengle", student: "hai-huitong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "mai-xueli", student: "li-chunshen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "lu-huazhou", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "shi-jian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "lu-shigun", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "li-dianchen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "hai-hu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "yuan-hongliang", student: "ma-jinfu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "yuan-hongliang", student: "ma-yixiu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "yuan-hongliang", student: "you-wenming", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Later settled in Wuhan."}
+  - {teacher: "yuan-changqing", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Chen Bin learned directly from Yuan Changqing, skipping a generation."}
+  - {teacher: "lu-songgao", student: "li-zunxian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named beside Li Zunsi as a separate person."}
+  - {teacher: "lu-songgao", student: "ling-hanxing", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-songgao", student: "wang-lantian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-songgao", student: "zhang-zhaoyuan", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-songgao", student: "luo-shimao", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-ruifang", student: "lu-zhide", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-ruifang", student: "lu-zhiwen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-ruifang", student: "lu-zhishan", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "deng-hongyi", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "tie-ziqiang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "wan-along", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "wan-adong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "gong-dapeng-zhoukou", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "wang-shaoren", student: "wang-dong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "ma-yancai", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "ma-yiyong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "liu-zhiqi-zhoukou", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "shi-yaozu", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The west-bank passing-step big frame."}
+  - {teacher: "li-zunsi", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. He often went to learn from them."}
+  - {teacher: "yu-hualong", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. He often went to learn from them."}
+  - {teacher: "zhang-zibin", student: "qiu-yu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His senior classmate under Zhang Zibin, whom Zhang asked Shi Xiaowu to teach."}
+  - {teacher: "yuan-changqing", student: "fang-laowen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu (踮步) line of Jiepai Street; the text writes Yuan Changqing and Ma Guanglin above Fang Laowen."}
+  - {teacher: "ma-guanglin", student: "fang-laowen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line of Jiepai Street."}
+  - {teacher: "fang-laowen", student: "liu-tongyong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "fang-laowen", student: "ma-fuxian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "fang-laowen", student: "meng-xianbin", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "fang-laowen", student: "zhang-xuemeng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "liu-tongyong", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "ma-fuxian", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "meng-xianbin", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "zhang-xuemeng", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "zhang-fu", student: "yang-junlu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "yang-junlu", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line of Jiepai Street."}
+  - {teacher: "liu-tongyong", student: "yu-hualong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Liu Tongyong passed the dianbu line back to Yu Hualong in Shanghai; Yu taught him the Five Tigers Herding Sheep broadsword."}
+  - {teacher: "liu-tongyong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu Si Ba."}
+  - {teacher: "chen-xiantang", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Chen Xiantang gave him pointers (指点过)."}
+  - {teacher: "ma-si-longzi", student: "ma-cundian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-cundian", student: "ma-xiaoliang-2", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Ma Xiaoliang (马孝良), Ma Xiaoliang (马孝亮) and Ma Xiaolin are written in the same place under Ma Cundian."}
+  - {teacher: "ma-cundian", student: "ma-xiaolin", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Ma Xiaoliang (马孝良), Ma Xiaoliang (马孝亮) and Ma Xiaolin are written in the same place under Ma Cundian."}
+  - {teacher: "ma-xiaoliang-2", student: "ma-rentang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang-2", student: "ma-renwei", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang-2", student: "ma-jianjun", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang-2", student: "chen-qiang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang", student: "ma-rentao", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang", student: "li-baoguang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaolin", student: "ma-renfei", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaolin", student: "ma-renkun", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "yuan-changqing", student: "wang-xuesi", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "yuan-changqing", student: "ma-yihai", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "yuan-changqing", student: "shang-qinghai", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "yuan-changqing", student: "he-youzeng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "gai-guocheng", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "The author's preface: taught him the boxing of both Zhoukou banks, Henan and Hexi, holding nothing back."}
+  - {teacher: "yang-shaotong", student: "song-guobin", kind: "other-art", source: "xy-chuanxin", note: "Yang Xiangquan's preface: Tantui and Shaolin boxing, at the Wansheng escort agency in Zhoukou, before Xinyi."}
+  - {teacher: "li-zunsi", student: "yao-jinsong", kind: "student", source: "xy-chuanxin", note: "Chapter 1, section 1."}
+  - {teacher: "ma-xueli", student: "ma-sanyuan", kind: "student", source: "xy-chuanxin", note: "Chapter 2, section 2: Ma Xueli taught Ma Xing, Ma Sanyuan, Zhang Zhicheng and others; Ma Sanyuan died young."}
+  - {teacher: "ma-renshan", student: "shi-xiaowu", kind: "informal", source: "xy-chuanxin", note: "Chapter 2, section 2: he gave the author pointers and recited his grandfather's manual."}
+  - {teacher: "li-zheng", student: "dai-longbang", kind: "uncertain", source: "xy-chuanxin", note: "Chapter 2, section 2 says the Dai boxing manual has the Dai father and son learning at Shangshui, Henan, from Li Zheng, a student of Zhang Zhicheng, and calls a preface by Ma Xueli to Dai Longbang's manual a forgery. The book does not say which father and son; Dai Longbang is the Dai it names in that passage."}
