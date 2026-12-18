@@ -64,6 +64,48 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2012"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=16945"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p285328 (drifting, 12 June 2012). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-yiquan-jianwu-dance-han"
+    title: "Yiquan jianwu dance by Han Xingqiao (forum thread)"
+    creators: [dacheng]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2009"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=6884"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p115572 (dacheng, 2 November 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-lhbf-master-mo"
+    title: "LHBF by Master Mo (forum thread)"
+    creators: [drifting]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=7798"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p135208 (drifting, 15 February 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-lhbf"
+    title: "LHBF (forum thread)"
+    creators: [drifting]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), September 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=10469"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p181912 (drifting, 27 September 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-vancouver-lhbf-12-animal"
+    title: "Vancouver-LHBF 12 Animal Forms Seminar (forum thread)"
+    creators: [heel_no_up]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), May 2011"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=12785"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p221130 (heel_no_up, 16 May 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-general-zhang-zhijiang-his"
+    title: "General Zhang Zhijiang and his Taijiquan (forum thread)"
+    creators: [drifting]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), May 2012"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=16672"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p281508 (drifting, 21 May 2012). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-sun-peng-liu-he"
+    title: "Sun Peng Liu He Ba Fa & Other Stuff (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), August 2013"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=19982"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p332518 (Bob, 15 August 2013). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-liuhebafa-seminar-sifu-paul"
+    title: "Liuhebafa seminar with Sifu Paul Roberts in Los Angeles (forum thread)"
+    creators: [grasshopper]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), September 2014"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=22230"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p372472 (grasshopper, 3 September 2014). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -115,6 +157,14 @@ people:
   - {id: "tao-bingxiang"}
   - {id: "jiang-rongqiao"}
   - {id: "gum-tung"}
+  - {id: "han-xingqiao"}
+  - {id: "liang-qizong"}
+  - {id: "lau-saam-mok"}
+  - {id: "mok-kei-fai"}
+  - {id: "zhang-zhijiang"}
+  - {id: "wai-lunchoi"}
+  - {id: "ma-cheung-ying"}
+  - {id: "paul-roberts"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -148,3 +198,12 @@ links:
   - {teacher: "wu-yihui", student: "tao-bingxiang", kind: "student", source: "rsf-old-man-2", note: "jjy5016: Written Tao."}
   - {teacher: "wu-yihui", student: "jiang-rongqiao", kind: "student", source: "rsf-wang-shu-jin-question", note: "RobT."}
   - {teacher: "lung-wah", student: "gum-tung", kind: "student", source: "rsf-lu-hong-ba-shi", note: "drifting."}
+  - {teacher: "wu-yihui", student: "han-xingqiao", kind: "student", source: "rsf-yiquan-jianwu-dance-han", note: "dacheng: Liuhebafa, as the post says."}
+  - {teacher: "liang-qizong", student: "yun-yinsen", kind: "student", source: "rsf-lhbf-master-mo", note: "drifting: Liuhebafa, from his late forties, as the post says."}
+  - {teacher: "chen-yiren", student: "lau-saam-mok", kind: "student", source: "rsf-lhbf", note: "drifting: His first student, as the post says."}
+  - {teacher: "chen-yiren", student: "mok-kei-fai", kind: "student", source: "rsf-lhbf", note: "drifting: His last student, as the post says."}
+  - {teacher: "wu-yihui", student: "liang-qizhong", kind: "student", source: "rsf-vancouver-lhbf-12-animal", note: "heel_no_up."}
+  - {teacher: "wu-yihui", student: "zhang-zhijiang", kind: "student", source: "rsf-general-zhang-zhijiang-his", note: "drifting: Liuhebafa, as the post says."}
+  - {teacher: "chen-yiren", student: "wai-lunchoi", kind: "student", source: "rsf-sun-peng-liu-he", note: "Bob: Quoting an article: Chen Yiren named him his successor in Liuhebafa."}
+  - {teacher: "mok-kei-fai", student: "ma-cheung-ying", kind: "student", source: "rsf-liuhebafa-seminar-sifu-paul", note: "grasshopper: A lineage given in a seminar announcement."}
+  - {teacher: "ma-cheung-ying", student: "paul-roberts", kind: "student", source: "rsf-liuhebafa-seminar-sifu-paul", note: "grasshopper: A lineage given in a seminar announcement."}

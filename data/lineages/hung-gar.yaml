@@ -144,6 +144,24 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2010"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=9390"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p161517 (D_Glenn, 3 July 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-david-chin-1959"
+    title: "David Chin 1959 (forum thread)"
+    creators: [lamiania]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=9276"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p158414 (lamiania, 16 June 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-hung-gar-bridge-hand"
+    title: "Hung Gar Bridge Hand (forum thread)"
+    creators: [phil b]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2017"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=25855"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p439247 (phil b, 31 March 2017). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-yang-2-person-sanshou"
+    title: "Yang 2 Person Sanshou Set (forum thread)"
+    creators: [marvin8]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2017"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=26605"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p452074 (marvin8, 29 November 2017). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -197,6 +215,10 @@ people:
   - {id: "jue-yin"}
   - {id: "li-suicheng-nanhai"}
   - {id: "jim-uglow"}
+  - {id: "mar-sik"}
+  - {id: "david-chin"}
+  - {id: "cheung-yee-keung"}
+  - {id: "yeung-ma-lee"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -237,3 +259,6 @@ links:
   - {teacher: "jue-yin", student: "tit-kiu-saam", kind: "student", source: "zhwp-leung-kwan"}
   - {teacher: "li-suicheng-nanhai", student: "tit-kiu-saam", kind: "student", source: "zhwp-leung-kwan"}
   - {teacher: "chan-hon-chung", student: "jim-uglow", kind: "student", source: "rsf-hung-gar-bodybuilding", note: "jarvis."}
+  - {teacher: "mar-sik", student: "david-chin", kind: "disciple", source: "rsf-david-chin-1959", note: "lamiania: From 1955 to 1962, as the post says."}
+  - {teacher: "chan-hon-chung", student: "cheung-yee-keung", kind: "student", source: "rsf-hung-gar-bridge-hand", note: "phil b."}
+  - {teacher: "yeung-ma-lee", student: "jim-uglow", kind: "student", source: "rsf-yang-2-person-sanshou", note: "marvin8: Quoting a video description."}

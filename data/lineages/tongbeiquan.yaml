@@ -92,6 +92,18 @@ sources:
     foundAt: "https://news.hebccw.cn/system/2016/04/11/016795620.shtml"
     changes: "Read on 2026-12-14. Facts only; the text stays on the site."
 
+  - id: "rsf-pigua-huo-diange-line"
+    title: "Pigua [Huo Diange line/Li Shu Wen] & Other Nice Staff Work (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), May 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=8872"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p150100 (Bob, 4 May 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-pigua-combat-scenes-cangzhou"
+    title: "Pigua Combat, Scenes in Cangzhou, Porker Chopping (forum thread)"
+    creators: [nicklinjm]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2015"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=23806"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p399602 (nicklinjm, 29 July 2015). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -166,6 +178,9 @@ people:
   - {id: "li-henian"}
   - {id: "li-fengzao"}
 
+  - {id: "xiao-hecheng"}
+  - {id: "ma-yingtu"}
+  - {id: "guo-naihui"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -217,3 +232,6 @@ links:
   - {teacher: "jia-bosheng", student: "wang-wengeng", kind: "disciple", source: "hebnews-wang-wengeng", note: "About four years. Also: sina-baiyuan-tongbei."}
   - {teacher: "zhang-runqi", student: "wang-wengeng", kind: "student", source: "hebnews-wang-wengeng", note: "Family. His maternal uncle, from the age of twelve, for about three years."}
   - {teacher: "li-henian", student: "li-fengzao", kind: "student", source: "hebccw-li-fengzao", note: "Family. Son, from the age of five. Xinju Liuhe soft-hand Tongbei of Bazhou; Li Henian is called its sixth-generation master."}
+  - {teacher: "xiao-hecheng", student: "huang-linbiao", kind: "student", source: "rsf-pigua-huo-diange-line", note: "Bob: Quoting a published account."}
+  - {teacher: "huang-linbiao", student: "ma-yingtu", kind: "student", source: "rsf-pigua-huo-diange-line", note: "Bob: Quoting a published account."}
+  - {teacher: "ma-mingda", student: "guo-naihui", kind: "student", source: "rsf-pigua-combat-scenes-cangzhou", note: "nicklinjm: The poster writes \"Ma Mingda / Ma Xianda\"."}
