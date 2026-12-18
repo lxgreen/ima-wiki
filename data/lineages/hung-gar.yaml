@@ -132,6 +132,18 @@ sources:
     title: "\"刘家良\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E5%88%98%E5%AE%B6%E8%89%AF/59565"
     changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "rsf-hung-gar-bodybuilding"
+    title: "Hung gar and bodybuilding? (forum thread)"
+    creators: [jarvis]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2009"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=3249"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p56585 (jarvis, 25 January 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-working-ima-fighter-hall-4"
+    title: "working on a IMA fighter Hall of Fame (forum thread)"
+    creators: [D_Glenn]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=9390"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p161517 (D_Glenn, 3 July 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -184,6 +196,7 @@ people:
   - {id: "song-huitang"}
   - {id: "jue-yin"}
   - {id: "li-suicheng-nanhai"}
+  - {id: "jim-uglow"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -223,3 +236,4 @@ links:
   - {teacher: "song-huitang", student: "wong-fei-hung", kind: "student", source: "zhwp-wong-fei-hung", note: "The no-shadow kick [zhwp-wong-fei-hung]."}
   - {teacher: "jue-yin", student: "tit-kiu-saam", kind: "student", source: "zhwp-leung-kwan"}
   - {teacher: "li-suicheng-nanhai", student: "tit-kiu-saam", kind: "student", source: "zhwp-leung-kwan"}
+  - {teacher: "chan-hon-chung", student: "jim-uglow", kind: "student", source: "rsf-hung-gar-bodybuilding", note: "jarvis."}

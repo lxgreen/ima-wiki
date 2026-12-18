@@ -244,6 +244,24 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2014"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=21994"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p368221 (SCMT, 17 July 2014). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-wing-chun-originally-bigger"
+    title: "Wing Chun originally a bigger, internal system? (forum thread)"
+    creators: [WongYing]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2008"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=1131"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p17037 (WongYing, 22 July 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-does-or-did-some"
+    title: "Who does or did some Wing Chun in here? (forum thread)"
+    creators: [neijia_boxer]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2009"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=6912"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p116058 (neijia_boxer, 4 November 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-another-wushu-brother-passes"
+    title: "Another Wushu brother passes (forum thread)"
+    creators: [Ba-men]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), February 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=8133"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p137412 (Ba-men, 24 February 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -338,6 +356,11 @@ people:
   - {id: "huang-lang"}
   - {id: "liang-ziquan"}
   - {id: "james-sinclair"}
+  - {id: "henry-leung"}
+  - {id: "moy-tung"}
+  - {id: "mike-shea"}
+  - {id: "duncan-leung"}
+  - {id: "garner-train"}
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
   - {teacher: "yim-wing-chun", student: "leung-bok-chao", kind: "legendary", source: "s2", note: "Also: S3, S6. Taught her husband."}
@@ -415,3 +438,8 @@ links:
   - {teacher: "lun-jia", student: "liang-ziquan", kind: "student", source: "bdbk-liang-ziquan", note: "From 1995."}
   - {teacher: "huang-lang", student: "liang-ziquan", kind: "disciple", source: "bdbk-liang-ziquan", note: "Formally from 2015."}
   - {teacher: "ip-chun", student: "james-sinclair", kind: "student", source: "rsf-2-different-wing-chun", note: "SCMT."}
+  - {teacher: "henry-leung", student: "james-cama", kind: "student", source: "rsf-wing-chun-originally-bigger", note: "WongYing: Fut Sao Wing Chun."}
+  - {teacher: "moy-yat", student: "moy-tung", kind: "disciple", source: "rsf-does-or-did-some", note: "neijia_boxer."}
+  - {teacher: "lo-man-kam", student: "mike-shea", kind: "student", source: "rsf-does-or-did-some", note: "neijia_boxer."}
+  - {teacher: "duncan-leung", student: "mike-shea", kind: "student", source: "rsf-does-or-did-some", note: "neijia_boxer."}
+  - {teacher: "ip-ching", student: "garner-train", kind: "student", source: "rsf-another-wushu-brother-passes", note: "Ba-men: Personal student."}

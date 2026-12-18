@@ -116,7 +116,7 @@ sources:
     title: "Li Ying'ang, Lee Ying Arng, 李英昂, History, and Taijiquan"
     published: "The Rum Soaked Fist forum (rumsoakedfist.org), thread started August 2010"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=9940"
-    changes: "Read in full on 2026-12-06 in a browser (logged-in session). Member posts, not a published source: each claim is attributed to its poster and post id. Facts only. Used: GrahamB (p171074, 18 August 2010): his teacher's teacher Lung Chi Cheung was a student of Ku Yu Cheung (Gu Ruzhang)."
+    changes: "Read in full on 2026-12-06 in a browser (logged-in session). Member posts, not a published source: each claim is attributed to its poster and post id. Facts only. Used: GrahamB (p171074, 18 August 2010): his teacher's teacher Lung Chi Cheung was a student of Ku Yu Cheung (Gu Ruzhang). Read again in full on 2026-12-18; also used: p170722 (WongYing, 17 August 2010)."
   - id: "wikidata"
     title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
     foundAt: "https://www.wikidata.org/wiki/Property:P1066"
@@ -228,6 +228,8 @@ people:
   - {id: "su-guang"}
   - {id: "de-bao"}
   - {id: "rick-wing"}
+  - {id: "yen-shang-wo"}
+  - {id: "lung-kai-ming"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -257,3 +259,5 @@ links:
   - {teacher: "su-guang", student: "shi-dechan", kind: "disciple", source: "zhwp-shi-dechan", note: "Also: bdbk-shi-dechan."}
   - {teacher: "de-bao", student: "shi-xingzheng", kind: "disciple", source: "bdbk-shi-xingzheng"}
   - {teacher: "wong-jack-man", student: "rick-wing", kind: "disciple", source: "rsf-wing-chun-shaolin-sf", note: "JessOBrien."}
+  - {teacher: "gu-ruzhang", student: "yen-shang-wo", kind: "disciple", source: "rsf-li-yingang", note: "GrahamB: Direct disciple."}
+  - {teacher: "lung-chi-cheung", student: "lung-kai-ming", kind: "student", source: "rsf-li-yingang", note: "WongYing: Son."}
