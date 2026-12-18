@@ -1,0 +1,73 @@
+# Ark Yuey Wong's line: lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+
+schema: 1
+id: ng-ga-kuen
+title: "Ark Yuey Wong's line (Ng Ga Kuen, Five Family)"
+
+sources:
+  - id: "kft-ark-yuey-wong"
+    title: "Lives of Chinese Martial Artists (14): Ark Yuey Wong, Envisioning the Future of the Chinese Martial Arts"
+    creators: [Benjamin Judkins]
+    published: "Kung Fu Tea (chinesemartialstudies.com), 17 November 2014"
+    foundAt: "https://chinesemartialstudies.com/2014/11/17/lives-of-chinese-martial-artists-14-ark-yuey-wong-envisioning-the-future-of-the-chinese-martial-arts/"
+    changes: "Read on 2026-12-18. Facts only; the text stays on the site."
+
+  - id: "mt-a-question-from-an-ignorant"
+    title: "a question from an ignorant brother"
+    published: "MartialTalk forum (martialtalk.com), thread started by Brother John, 5 October 2002"
+    foundAt: "https://www.martialtalk.com/threads/a-question-from-an-ignorant-brother.4014/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (103 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 100637 by Doc: Ark Wong taught Dan Inosanto."
+  - id: "mt-question-of-lineag"
+    title: "Question of Lineag"
+    published: "MartialTalk forum (martialtalk.com), thread started by Mider1985, 6 October 2010"
+    foundAt: "https://www.martialtalk.com/threads/question-of-lineag.90767/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (8 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1328029 by Mider1985: Ark Yuey Wong taught Steve Steuer; post 1328113 by Mider1985: Ark Yuey Wong taught Douglas Wong; post 1328103 by Flying Crane: Ark Yuey Wong taught Haumea Lefiti."
+  - id: "mt-splashing-hands"
+    title: "Splashing Hands"
+    published: "MartialTalk forum (martialtalk.com), thread started by yamabushi, 25 July 2003"
+    foundAt: "https://www.martialtalk.com/threads/splashing-hands.9269/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (183 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 569085 by chris lomas: Ark Yuey Wong taught Haumea Lefiti, Haumea Lefiti taught Douglas Wong; post 854902 by chris lomas: Ark Yuey Wong taught Ralph Shun, Haumea Lefiti taught James McNeil; post 2114972 by Doc: Haumea Lefiti taught Wilson Quon, Haumea Lefiti taught Carl Totten; post 275500 by punisher73: Ark Yuey Wong taught Ed Parker."
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Not used in this lineage."
+  legendary: "Not used in this lineage."
+  uncertain: "Disputed: sources disagree whether this link existed, or the source leaves it unclear (said in the note)."
+  exchange: "Not used in this lineage."
+  other-art: "Taught him another art, not his own kung fu."
+
+people:
+
+  - {id: "ark-yuey-wong"}
+  - {id: "haumea-lefiti"}
+  - {id: "douglas-wong"}
+  - {id: "ralph-shun"}
+  - {id: "james-mcneil"}
+  - {id: "wilson-quon"}
+  - {id: "carl-totten"}
+  - {id: "ed-parker"}
+  - {id: "steve-steuer"}
+  - {id: "dan-inosanto"}
+  - {id: "lam-ark-fun"}
+  - {id: "ho-yeng"}
+  - {id: "ron-shewmaker"}
+  - {id: "jim-anestasi"}
+links:
+  - {teacher: "ark-yuey-wong", student: "haumea-lefiti", kind: "student", source: "mt-splashing-hands", note: "He knew the \"Splashing Hands\" system from Taiwan before. Also: mt-question-of-lineag."}
+  - {teacher: "haumea-lefiti", student: "douglas-wong", kind: "student", source: "mt-splashing-hands", note: "\"For a time.\""}
+  - {teacher: "ark-yuey-wong", student: "ralph-shun", kind: "student", source: "mt-splashing-hands"}
+  - {teacher: "haumea-lefiti", student: "james-mcneil", kind: "student", source: "mt-splashing-hands", note: "Black sash, as Doug Wong and Ralph Shun acknowledged."}
+  - {teacher: "haumea-lefiti", student: "wilson-quon", kind: "student", source: "mt-splashing-hands", note: "Direct student."}
+  - {teacher: "haumea-lefiti", student: "carl-totten", kind: "student", source: "mt-splashing-hands", note: "Direct student."}
+  - {teacher: "ark-yuey-wong", student: "ed-parker", kind: "student", source: "mt-splashing-hands"}
+  - {teacher: "ark-yuey-wong", student: "steve-steuer", kind: "uncertain", source: "mt-question-of-lineag", note: "\"Claims to have studied\"; Choy Li Fut Mok Hung."}
+  - {teacher: "ark-yuey-wong", student: "douglas-wong", kind: "student", source: "mt-question-of-lineag", note: "He says he trained with Ark Wong and Tiny Lefiti."}
+  - {teacher: "ark-yuey-wong", student: "dan-inosanto", kind: "student", source: "mt-a-question-from-an-ignorant"}
+  - {teacher: "lam-ark-fun", student: "ark-yuey-wong", kind: "other-art", source: "kft-ark-yuey-wong", note: "Choy Li Fut, from about the age of seven; one of the two teachers who most shaped him of the fourteen he named."}
+  - {teacher: "ho-yeng", student: "ark-yuey-wong", kind: "other-art", source: "kft-ark-yuey-wong", note: "Mok Gar; the other of his two main teachers."}
+  - {teacher: "ark-yuey-wong", student: "ron-shewmaker", kind: "student", source: "kft-ark-yuey-wong", note: "Accepted in 1958."}
+  - {teacher: "ark-yuey-wong", student: "jim-anestasi", kind: "student", source: "kft-ark-yuey-wong", note: "Accepted in 1958."}

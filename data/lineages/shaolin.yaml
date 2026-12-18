@@ -242,6 +242,26 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by Jade Dragon Alaska, 4 August 2011"
     foundAt: "https://www.martialtalk.com/threads/wong-jack-man-and-bruce-lee-s-private-match.97846/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (71 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1418916 by Jade Dragon Alaska: Wong Jack Man taught Peter Ralston."
+  - id: "mt-what-forms-are-in-your"
+    title: "What forms are in your Style?"
+    published: "MartialTalk forum (martialtalk.com), thread started by bowser666, 3 July 2008"
+    foundAt: "https://www.martialtalk.com/threads/what-forms-are-in-your-style.65149/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (64 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1681443 by kuniggety: Ken Hui taught Steven Baugh."
+  - id: "mt-what-cma-do-you-practice"
+    title: "What CMA do you Practice?"
+    published: "MartialTalk forum (martialtalk.com), thread started by Nitedragon89, 23 August 2008"
+    foundAt: "https://www.martialtalk.com/threads/what-cma-do-you-practice.66755/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (70 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1030674 by Ninebird8: Wang Fui Yen taught Ricky Anderson."
+  - id: "mt-what-is-sil-lum-gung"
+    title: "What is Sil Lum Gung Fu?"
+    published: "MartialTalk forum (martialtalk.com), thread started by DoubleZ711, 18 March 2009"
+    foundAt: "https://www.martialtalk.com/threads/what-is-sil-lum-gung-fu.74344/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (36 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1141862 by punisher73: Gan Fong Chin taught Nick Cerio."
+  - id: "mt-tao-miao-cho-chiao-kung"
+    title: "Tao Miao Cho Chiao Kung fu - Does Someone Know Of this Art???"
+    published: "MartialTalk forum (martialtalk.com), thread started by happyjock, 12 April 2009"
+    foundAt: "https://www.martialtalk.com/threads/tao-miao-cho-chiao-kung-fu-does-someone-know-of-this-art.75297/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (21 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1155014 by happyjock: Wei Shienyuan taught Wei Hsiao Fai."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -329,6 +349,14 @@ people:
   - {id: "tai-yim"}
   - {id: "i-chan-ming"}
   - {id: "sin-kwang-the"}
+  - {id: "ken-hui"}
+  - {id: "steven-baugh"}
+  - {id: "wei-shienyuan"}
+  - {id: "wei-hsiao-fai"}
+  - {id: "wang-fui-yen"}
+  - {id: "ricky-anderson"}
+  - {id: "gan-fong-chin"}
+  - {id: "nick-cerio"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -381,3 +409,7 @@ links:
   - {teacher: "hung-ju-sing", student: "hung-yu-chung", kind: "disciple", source: "mt-hung-fut-system-shaolin-hung", note: "Family. Third son; took over from his father.", succession: true}
   - {teacher: "hung-yu-chung", student: "tai-yim", kind: "disciple", source: "mt-hung-fut-system-shaolin-hung", note: "Favourite student and adopted son; had the lineage title from him.", succession: true}
   - {teacher: "i-chan-ming", student: "sin-kwang-the", kind: "student", source: "mt-shaolin-do", note: "Shaolin-Do; 15 years. Another poster (post 105094) calls the teacher his grandfather."}
+  - {teacher: "ken-hui", student: "steven-baugh", kind: "student", source: "mt-what-forms-are-in-your", note: "Bak Sil Lum."}
+  - {teacher: "wei-shienyuan", student: "wei-hsiao-fai", kind: "student", source: "mt-tao-miao-cho-chiao-kung", note: "Tao Miao Cho Chiao."}
+  - {teacher: "wang-fui-yen", student: "ricky-anderson", kind: "student", source: "mt-what-cma-do-you-practice", note: "Age 3 to 15, Hong Kong."}
+  - {teacher: "gan-fong-chin", student: "nick-cerio", kind: "student", source: "mt-what-is-sil-lum-gung", note: "Sil Lum kung fu, per Cerio's website."}
