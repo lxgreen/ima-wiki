@@ -1739,6 +1739,18 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 22 September 2011; quotes a note by Dan Miller, editor of the Pa Kua Chang Journal"
     foundAt: "https://cookdingskitchen.blogspot.com/2011/09/important-resource-for-internal-martial.html"
     changes: "Read in full on 2026-12-18 with the whole blog (all 2,743 posts of 2005-2026, from the blog's own feed, through the maintainer's browser; the blog is not reachable from the agent's network). Facts only; the text stays on the site."
+  - id: "tf-interview-baguazhang"
+    title: "Interview on Baguazhang"
+    creators: [Luigi Zanini]
+    published: "Taiji Forum (taiji-forum.com), 4 September 2014"
+    foundAt: "https://taiji-forum.com/other-chinese-internal-arts/interview-baguazhang/"
+    changes: "Read in full on 2026-12-18 with the whole site (all 603 posts and pages). Facts only; the text stays on the site."
+  - id: "tf-yiquan"
+    title: "Yiquan"
+    creators: [Martin Godfrey]
+    published: "Taiji Forum (taiji-forum.com), 4 September 2014"
+    foundAt: "https://taiji-forum.com/other-chinese-internal-arts/yiquan/"
+    changes: "Read in full on 2026-12-18 with the whole site (all 603 posts and pages). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -2785,6 +2797,14 @@ people:
   - {id: "kent-howard"}
   - {id: "dan-miller"}
   - {id: "kenneth-cohen"}
+  - {id: "xue-siqi"}
+  - {id: "wang-zhangjie"}
+  - {id: "li-yuanyu"}
+  - {id: "jan-voormeij"}
+  - {id: "martin-godfrey"}
+  - {id: "xia-bohua"}
+  - {id: "andrea-falk"}
+  - {id: "men-huifeng"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4054,3 +4074,13 @@ links:
   - {teacher: "kenneth-fish", student: "dan-miller", kind: "student", source: "cdk-pa-kua-chang-journal", note: "His first Xingyi teacher, from about 1990."}
   - {teacher: "vince-black", student: "dan-miller", kind: "student", source: "cdk-pa-kua-chang-journal", note: "Xingyi, from about a year after he met Park Bok Nam."}
   - {teacher: "bp-chan", student: "kenneth-cohen", kind: "student", source: "cdk-bp-chan", note: "Cohen calls Chan one of his teachers and his first qigong teacher; the post does not say which of Chan's martial arts he learned."}
+  - {teacher: "yao-zongxun", student: "xue-siqi", kind: "student", source: "tf-yiquan"}
+  - {teacher: "wang-xiangzhai", student: "wang-zhangjie", kind: "student", source: "tf-yiquan", note: "Youngest student."}
+  - {teacher: "wang-xiangzhai", student: "li-yuanyu", kind: "student", source: "tf-yiquan"}
+  - {teacher: "jan-voormeij", student: "martin-godfrey", kind: "student", source: "tf-yiquan", note: "Taiki-ken."}
+  - {teacher: "xue-siqi", student: "martin-godfrey", kind: "student", source: "tf-yiquan"}
+  - {teacher: "wang-zhangjie", student: "martin-godfrey", kind: "student", source: "tf-yiquan"}
+  - {teacher: "li-yuanyu", student: "martin-godfrey", kind: "student", source: "tf-yiquan"}
+  - {teacher: "xia-bohua", student: "andrea-falk", kind: "student", source: "tf-interview-baguazhang", note: "Beijing Sports University from 1980; xingyi too."}
+  - {teacher: "men-huifeng", student: "andrea-falk", kind: "student", source: "tf-interview-baguazhang", note: "Xingyi."}
+  - {teacher: "di-guoyong", student: "andrea-falk", kind: "student", source: "tf-interview-baguazhang", note: "Xingyi."}

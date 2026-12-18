@@ -228,6 +228,11 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), April 2014"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=21432"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p357712 (Bob, 12 April 2014). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tf-taiji-praying-mantis"
+    title: "Taiji Praying Mantis"
+    published: "Taiji Forum (taiji-forum.com), 27 July 2016"
+    foundAt: "https://taiji-forum.com/taiji-praying-mantis/"
+    changes: "Read in full on 2026-12-18 with the whole site (all 603 posts and pages). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -345,6 +350,8 @@ people:
   - {id: "ji-chunting"}
   - {id: "lin-pinzhang"}
   - {id: "hang-ng"}
+  - {id: "zhou-zhendong"}
+  - {id: "nikolaus-deistler"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
@@ -433,3 +440,4 @@ links:
   - {teacher: "ip-shui", student: "hang-ng", kind: "student", source: "rsf-master-hang-ng-chow", note: "marvin8: Chow Gar Southern Mantis, as the post says."}
   - {teacher: "shan-xiangling", student: "ma-hanqing", kind: "student", source: "rsf-summary-seven-stars-liuhe", note: "zrm: Liu He Tanglang, as the post says."}
   - {teacher: "shan-xiangling", student: "liu-jingnru", kind: "student", source: "rsf-summary-seven-stars-liuhe", note: "zrm."}
+  - {teacher: "zhou-zhendong", student: "nikolaus-deistler", kind: "disciple", source: "tf-taiji-praying-mantis", note: "Taiji Tanglang."}
