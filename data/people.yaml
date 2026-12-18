@@ -1685,7 +1685,7 @@ people:
   - {id: "chen-zijiang", name: "Chen Zijiang", alsoKnownAs: ["陈子江"]}
   - {id: "chen-ziming", name: "Chen Ziming", alsoKnownAs: ["陈子明"], born: 1872, died: 1951, yearsSource: "taijiquan/rsf-groin-protective-stance"}
   - {id: "chen-ziqiang", name: "Chen Ziqiang", alsoKnownAs: ["陈自强", "Чэнь Цзыцян"]}
-  - {id: "chen-zizheng", name: "Chen Zizheng", alsoKnownAs: ["陳子正", "陈子正", "Chen Jiping", "陈纪平"], born: 1878, died: 1933, yearsSource: "wd-Q3667114"}
+  - {id: "chen-zizheng", name: "Chen Zizheng", alsoKnownAs: ["陳子正", "陈子正", "Chen Jiping", "陈纪平"], born: 1878, died: 1933, yearsSource: "wd-Q3667114", otherYears: [{born: 1873, sources: ["praying-mantis/rsf-does-shanxi-xy-tan-2"]}]}
   - {id: "chen-zouzhang", name: "Chen Zouzhang", alsoKnownAs: ["陈奏章"]}
   - {id: "cheng-an", name: "Cheng'an", alsoKnownAs: ["程安和尚"]}
   - {id: "cheng-chuanrui", name: "Cheng Chuanrui", alsoKnownAs: ["成传锐"]}
@@ -1826,6 +1826,7 @@ people:
     born: 1797
     died: 1882
     yearsSource: "wd-Q2556850"
+    otherYears: [{born: 1804, sources: ["baguazhang/rsf-origins-bagua-xin-yi"]}, {born: 1816, sources: ["baguazhang/rsf-connection-between-yy-bgz"]}]
     facts:
       - {text: "Chinese martial artist widely credited as the founder of Baguazhang.", sources: [wp-dong-haichuan]}
       - {text: "Born in Zhu village in Wen'an County, Hebei.", sources: [wp-dong-haichuan]}
@@ -1913,11 +1914,12 @@ people:
     born: 1872
     died: 1953
     yearsSource: "wp-fu-zhensong"
+    otherYears: [{born: 1881, sources: ["baguazhang/rsf-working-ima-fighter-hall-2"]}]
     facts:
       - {text: "Chinese martial artist, courtesy name Fu Qiankun, born in Mapo village, Biyang County, Henan.", sources: [wp-fu-zhensong]}
       - {text: "Third-generation baguazhang master who founded Fu Style Baguazhang; known as one of the \"Five Northern Tigers\".", sources: [wp-fu-zhensong]}
       - {text: "His listed teachers include Chen Yanxi, Ma Gui, Cheng Tinghua, Sun Lutang and Yang Chengfu.", sources: [wp-fu-zhensong]}
-  - {id: "fu-zhongwen", name: "Fu Zhongwen", alsoKnownAs: ["傅鍾文"], born: 1903, died: 1994, yearsSource: "wd-Q3753899"}
+  - {id: "fu-zhongwen", name: "Fu Zhongwen", alsoKnownAs: ["傅鍾文"], born: 1903, died: 1994, yearsSource: "wd-Q3753899", otherYears: [{born: 1908, sources: ["taijiquan/rsf-need-biographical-information-yang"]}, {born: 1900, sources: ["taijiquan/rsf-working-ima-fighter-hall"]}]}
   - {id: "fung-siu-ching", name: "Fung Siu-ching"}
   - {id: "gan-danran", name: "Gan Danran", alsoKnownAs: ["甘淡然"]}
   - {id: "gao-baodong", name: "Gao Baodong"}
@@ -1962,7 +1964,7 @@ people:
   - {id: "giuliano-bisconti", name: "Giuliano Bisconti"}
   - {id: "go-bing", name: "Go Bing"}
   - {id: "gong-baoshan", name: "Gong Baoshan", alsoKnownAs: ["宫宝山", "宮寶山"]}
-  - {id: "gong-baotian", name: "Gong Baotian", alsoKnownAs: ["宫宝田", "宮寶田", "Gong Shaoluan"], born: 1870, died: 1943, yearsSource: "baguazhang/zhwp-gong-baotian"}
+  - {id: "gong-baotian", name: "Gong Baotian", alsoKnownAs: ["宫宝田", "宮寶田", "Gong Shaoluan"], born: 1870, died: 1943, yearsSource: "baguazhang/zhwp-gong-baotian", otherYears: [{born: 1871, sources: ["baguazhang/rsf-where-did-all-dong"]}]}
   - {id: "gong-baozhai", name: "Gong Baozhai", alsoKnownAs: ["宫宝斋", "宮寶齋"], born: 1906, died: 2000, yearsSource: "baguazhang/zhwp-gong-baozhai"}
   - {id: "gong-dapeng", name: "Gong Dapeng", distinctFrom: ["gong-dapeng-zhoukou"]}
   - {id: "gong-guanyi", name: "Gong Guanyi", alsoKnownAs: ["宮冠一", "宫冠一"]}
@@ -2012,7 +2014,7 @@ people:
     born: 1829
     died: 1898
     yearsSource: "wp-guo-yunshen"
-    otherYears: [{born: 1839, died: 1911, sources: ["xingyi-xinyi/rsf-paul-andrews-xingyi-academy"]}]
+    otherYears: [{born: 1820, died: 1901, sources: ["xingyi-xinyi/rsf-doing-lot-pondering-about"]}, {born: 1839, died: 1911, sources: ["xingyi-xinyi/rsf-paul-andrews-xingyi-academy"]}]
     facts:
       - {text: "19th-century Chinese xingyiquan master of the Hebei school, trained under Li Luoneng.", sources: [wp-guo-yunshen]}
       - {text: "His signature technique was Beng Quan.", sources: [wp-guo-yunshen]}
@@ -2027,7 +2029,7 @@ people:
   - {id: "han-baoshun", name: "Han Baoshun", alsoKnownAs: ["韩宝顺"]}
   - {id: "han-dexian", name: "Han Dexian", alsoKnownAs: ["韓德鮮"]}
   - {id: "han-fushun", name: "Han Fushun", alsoKnownAs: ["韩福顺"]}
-  - {id: "han-huachen", name: "Han Huachen", alsoKnownAs: ["韩化臣", "Han Huiqing", "韩惠卿"], born: 1886, died: 1937, yearsSource: "bajiquan/bdbk-han-huachen"}
+  - {id: "han-huachen", name: "Han Huachen", alsoKnownAs: ["韩化臣", "Han Huiqing", "韩惠卿"], born: 1886, died: 1937, yearsSource: "bajiquan/bdbk-han-huachen", otherYears: [{born: 1887, sources: ["bajiquan/rsf-most-complete-tcma-striking"]}]}
   - {id: "han-huiming", name: "Han Huiming", alsoKnownAs: ["韩会明"]}
   - {id: "han-jijiu", name: "Han Jijiu", alsoKnownAs: ["韩吉久"]}
   - {id: "han-jingchen", name: "Han Jingchen"}
@@ -2086,7 +2088,7 @@ people:
   - {id: "he-xuexin", name: "He Xuexin", alsoKnownAs: ["和学信", "和學信"]}
   - {id: "he-youlu", name: "He Youlu", alsoKnownAs: ["和有禄"]}
   - {id: "he-yunheng", name: "He Yunheng", alsoKnownAs: ["贺运亨", "贺运恒"]}
-  - {id: "he-zhaoyuan", name: "He Zhaoyuan", alsoKnownAs: ["和兆元"], born: 1810, died: 1890, yearsSource: "taijiquan/ihchina-taijiquan-2021"}
+  - {id: "he-zhaoyuan", name: "He Zhaoyuan", alsoKnownAs: ["和兆元"], born: 1810, died: 1890, yearsSource: "taijiquan/ihchina-taijiquan-2021", otherYears: [{born: 1811, died: 1891, sources: ["taijiquan/rsf-zhaobao-taijiquan"]}]}
   - {id: "he-zhenjiang", name: "He Zhenjiang", alsoKnownAs: ["何振江"]}
   - {id: "he-zhongqi", name: "He Zhongqi"}
   - {id: "hector-ojeda", name: "Hector Ojeda"}
@@ -2414,7 +2416,7 @@ people:
   - {id: "li-chengyu", name: "Li Chengyu"}
   - {id: "li-chenwu", name: "Li Chenwu"}
   - {id: "li-chuanxiang", name: "Li Chuanxiang", alsoKnownAs: ["李传乡", "李傳鄉"]}
-  - {id: "li-cunyi", name: "Li Cunyi", alsoKnownAs: ["李存义"], born: 1847, died: 1922, yearsSource: "xingyi-xinyi/won-li-zhongxuan-1"}
+  - {id: "li-cunyi", name: "Li Cunyi", alsoKnownAs: ["李存义"], born: 1847, died: 1922, yearsSource: "xingyi-xinyi/won-li-zhongxuan-1", otherYears: [{died: 1921, sources: ["xingyi-xinyi/rsf-working-ima-fighter-hall-3"]}]}
   - {id: "li-daoli", name: "Li Daoli", alsoKnownAs: ["李道立"]}
   - {id: "li-dengshan", name: "Li Dengshan"}
   - {id: "li-deyin", name: "Li Deyin"}
@@ -2446,7 +2448,7 @@ people:
   - {id: "li-jin", name: "Li Jin", alsoKnownAs: ["李进"]}
   - {id: "li-jinfan", name: "Li Jinfan"}
   - {id: "li-jing", name: "Li Jing"}
-  - {id: "li-jinglin", name: "Li Jinglin", alsoKnownAs: ["李景林"], born: 1885, died: 1931, yearsSource: "taijiquan/kft-li-jinglin"}
+  - {id: "li-jinglin", name: "Li Jinglin", alsoKnownAs: ["李景林"], born: 1885, died: 1931, yearsSource: "taijiquan/kft-li-jinglin", otherYears: [{born: 1884, sources: ["taijiquan/rsf-li-jinglin-s-taiji"]}]}
   - {id: "li-jingwu", name: "Li Jingwu", alsoKnownAs: ["李经梧"], born: 1912, died: 1997, yearsSource: "taijiquan/bdbk-li-jingwu"}
   - {id: "li-jingyan", name: "Li Jingyan", alsoKnownAs: ["李景炎", "李景延"], born: 1825, died: 1898, yearsSource: "taijiquan/rsf-du-yi-ze"}
   - {id: "li-jingzhai", name: "Li Jingzhai"}
@@ -2466,6 +2468,7 @@ people:
     born: 1807
     died: 1888
     yearsSource: "wp-li-luoneng"
+    otherYears: [{born: 1803, sources: ["xingyi-xinyi/rsf-dai-xin-yi-quan-2"]}]
     facts:
       - {text: "Martial artist from Shen County, Hebei, who learned Xinyi in Shanxi from Dai Wenxiong, training with him for about ten years.", sources: [wp-li-luoneng]}
       - {text: "Modified the style he learned and renamed the art from Xinyi to Xingyi.", sources: [wp-li-luoneng]}
@@ -2592,7 +2595,7 @@ people:
   - {id: "ling-wan-kai", name: "Ling Wan-kai"}
   - {id: "liou-wanfu", name: "Liou Wan Fu"}
   - {id: "liu-baochang", name: "Liu Baochang", alsoKnownAs: ["Лю Баочан", "Zi Xushei", "Цзы Сюйшей"]}
-  - {id: "liu-baozhen", name: "Liu Baozhen", alsoKnownAs: ["劉寶珍"], born: 1870, died: 1944, yearsSource: "baguazhang/cfi-bapanzhang"}
+  - {id: "liu-baozhen", name: "Liu Baozhen", alsoKnownAs: ["劉寶珍"], born: 1870, died: 1944, yearsSource: "baguazhang/cfi-bapanzhang", otherYears: [{born: 1861, died: 1922, sources: ["baguazhang/rsf-origins-bagua-xin-yi"]}]}
   - {id: "liu-beiqing", name: "Liu Beiqing"}
   - {id: "liu-caichen", name: "Liu Caichen", alsoKnownAs: ["刘彩臣"]}
   - {id: "liu-changhai", name: "Liu Changhai", alsoKnownAs: ["刘长海"]}
@@ -2959,7 +2962,7 @@ people:
   - {id: "shi-dejian", name: "Shi Dejian", alsoKnownAs: ["Master Dejian"]}
   - {id: "shi-deyang", name: "Shi Deyang", alsoKnownAs: ["释德扬"]}
   - {id: "shi-hongsheng", name: "Shi Hongsheng", alsoKnownAs: ["石鸿胜"]}
-  - {id: "shi-jidong", name: "Shi Jidong", alsoKnownAs: ["史計棟", "史计栋", "Shi Zhenbang"], born: 1835, died: 1908, yearsSource: "wd-Q3959436"}
+  - {id: "shi-jidong", name: "Shi Jidong", alsoKnownAs: ["史計棟", "史计栋", "Shi Zhenbang"], born: 1835, died: 1908, yearsSource: "wd-Q3959436", otherYears: [{born: 1837, died: 1909, sources: ["baguazhang/rsf-pre-bagua-martial-art"]}]}
   - {id: "shi-lei", name: "Shi Lei"}
   - {id: "shi-qingsheng", name: "Shi Qingsheng", alsoKnownAs: ["石庆生"]}
   - {id: "shi-ronghua", name: "Shi Ronghua", alsoKnownAs: ["Shi Rong Hua"]}
@@ -3033,7 +3036,7 @@ people:
     born: 1860
     died: 1933
     yearsSource: "wp-sun-lutang"
-    otherYears: [{born: 1861, died: 1932, sources: ["taijiquan/s5"]}]
+    otherYears: [{born: 1859, sources: ["baguazhang/rsf-three-palms-bagua-question"]}, {born: 1861, died: 1932, sources: ["taijiquan/s5"]}]
     facts:
       - {text: "Chinese neijia martial arts master and founder of the syncretic Sun-style tai chi.", sources: [wp-sun-lutang]}
       - {text: "Born in Hebei as Sun Fuquan; his baguazhang teacher Cheng Tinghua gave him the name Sun Lutang.", sources: [wp-sun-lutang]}
@@ -3082,7 +3085,7 @@ people:
   - {id: "tian-xiuchen", name: "Tian Xiuchen", alsoKnownAs: ["田秀臣"], born: 1917, died: 1984, yearsSource: "wd-Q16640153"}
   - {id: "tian-ye", name: "Tian Ye", alsoKnownAs: ["田野"]}
   - {id: "tian-yingjia", name: "Tian Yingjia", alsoKnownAs: ["田英家", "田颖嘉"], died: 2008, yearsSource: "taijiquan/rsf-when-did-it-go"}
-  - {id: "tian-zhaolin", name: "Tian Zhaolin", alsoKnownAs: ["田兆麟"], born: 1891, died: 1960, yearsSource: "taijiquan/tl-tian-zhaolin", otherYears: [{died: 1959, sources: ["taijiquan/rsf-dave-chesser"]}]}
+  - {id: "tian-zhaolin", name: "Tian Zhaolin", alsoKnownAs: ["田兆麟"], born: 1891, died: 1960, yearsSource: "taijiquan/tl-tian-zhaolin", otherYears: [{born: 1871, died: 1959, sources: ["taijiquan/rsf-everyone-doing-single-whip"]}, {died: 1959, sources: ["taijiquan/rsf-dave-chesser"]}]}
   - {id: "tian-zhonglan", name: "Tian Zhonglan"}
   - {id: "tian-ziqian", name: "Tian Ziqian", alsoKnownAs: ["田子乾"]}
   - {id: "tim-cartmell", name: "Tim Cartmell"}
@@ -3110,7 +3113,7 @@ people:
   - {id: "wai-lunchoi", name: "Wai Lunchoi"}
   - {id: "wan-changsheng", name: "Wan Changsheng", alsoKnownAs: ["宛长胜"]}
   - {id: "wan-chun", name: "Wan Chun"}
-  - {id: "wan-laisheng", name: "Wan Laishen", alsoKnownAs: ["Wan Laisheng", "萬籟聲"], born: 1902, died: 1992, yearsSource: "taijiquan/cfi-store", facts: [{text: "Wikidata gives 1903–1992.", sources: [wd-Q18208246]}], otherYears: [{born: 1903, died: 1992, sources: ["zhwp-wan-laisheng", "enwp-wan-laisheng"]}]}
+  - {id: "wan-laisheng", name: "Wan Laishen", alsoKnownAs: ["Wan Laisheng", "萬籟聲"], born: 1902, died: 1992, yearsSource: "taijiquan/cfi-store", facts: [{text: "Wikidata gives 1903–1992.", sources: [wd-Q18208246]}], otherYears: [{born: 1903, died: 1995, sources: ["baguazhang/rsf-working-ima-fighter-hall-2"]}, {born: 1903, died: 1992, sources: ["zhwp-wan-laisheng", "enwp-wan-laisheng"]}]}
   - {id: "wang-binkui", name: "Wang Binkui", alsoKnownAs: ["王斌魁"]}
   - {id: "wang-boqing", name: "Wang Boqing", alsoKnownAs: ["王柏青"]}
   - {id: "wang-buchang", name: "Wang Buchang"}
@@ -3198,7 +3201,7 @@ people:
   - {id: "wang-xugen", name: "Wang Xugen"}
   - {id: "wang-yennian", name: "Wang Yen-nien", alsoKnownAs: ["Wang Yannian"], born: 1914, died: 2008, yearsSource: "taijiquan/rsf-michuan-yangjia-tai-chi"}
   - {id: "wang-yinghai", name: "Wang Yinghai", alsoKnownAs: ["王映海"], died: 2012, yearsSource: "xingyi-xinyi/rsf-wang-yinghai"}
-  - {id: "wang-yongquan", name: "Wang Yongquan", alsoKnownAs: ["汪永泉"], born: 1904, died: 1987, yearsSource: "taijiquan/bdbk-wang-yongquan"}
+  - {id: "wang-yongquan", name: "Wang Yongquan", alsoKnownAs: ["汪永泉"], born: 1904, died: 1987, yearsSource: "taijiquan/bdbk-wang-yongquan", otherYears: [{born: 1903, sources: ["taijiquan/rsf-8-jin-yang-style"]}]}
   - {id: "wang-yuan", name: "Wang Yuan"}
   - {id: "wang-yufang", name: "Wang Yufang", alsoKnownAs: ["Wang Yu Fang", "王玉芳"], born: 1921, died: 2012, yearsSource: "xingyi-xinyi/rsf-wang-yufang"}
   - {id: "wang-yunsheng", name: "Wang Yunsheng", alsoKnownAs: ["Wang Rongsheng"]}
@@ -3247,6 +3250,7 @@ people:
     born: 1847
     died: 1925
     yearsSource: "wp-wong-fei-hung"
+    otherYears: [{died: 1924, sources: ["hung-gar/rsf-working-ima-fighter-hall-4"]}]
     facts:
       - {text: "19th-century Chinese martial artist and physician, born Wong Sek-cheung, who practised in Guangzhou; considered an expert in Hung Ga kung fu.", sources: [wp-wong-fei-hung]}
       - {text: "Practised and taught acupuncture, Dit Da and other traditional Chinese medicine at his family's Po Chi Lam clinic.", sources: [wp-wong-fei-hung]}
@@ -3415,7 +3419,7 @@ people:
   - {id: "yan-shengdao", name: "Yan Shengdao", alsoKnownAs: ["闫圣道", "阎圣道"]}
   - {id: "yan-yuanxing", name: "Yan Yuanxing", alsoKnownAs: ["阎圆兴"]}
   - {id: "yan-yuewu", name: "Yan Yuewu"}
-  - {id: "yang-banhou", name: "Yang Banhou", alsoKnownAs: ["楊班侯"], born: 1837, died: 1892, yearsSource: "taijiquan/cdk-wu-quanyou"}
+  - {id: "yang-banhou", name: "Yang Banhou", alsoKnownAs: ["楊班侯"], born: 1837, died: 1892, yearsSource: "taijiquan/cdk-wu-quanyou", otherYears: [{died: 1890, sources: ["taijiquan/rsf-li-jinglin-s-taiji"]}]}
   - id: yang-chengfu
     name: "Yang Chengfu"
     alsoKnownAs: ["杨澄甫", "Yang Zhaoqing"]
@@ -3466,7 +3470,7 @@ people:
   - {id: "yang-shaohou", name: "Yang Shaohou", alsoKnownAs: ["楊少侯", "楊兆熊"], born: 1862, died: 1930, yearsSource: "wd-Q2246578"}
   - {id: "yang-shaoyu", name: "Yang Shaoyu", alsoKnownAs: ["杨绍虞"]}
   - {id: "yang-shen", name: "Yang Shen", alsoKnownAs: ["杨沈"]}
-  - {id: "yang-shouzhong", name: "Yang Shouzhong", alsoKnownAs: ["杨守中"], born: 1910, died: 1985, yearsSource: "wd-Q325815"}
+  - {id: "yang-shouzhong", name: "Yang Shouzhong", alsoKnownAs: ["杨守中"], born: 1910, died: 1985, yearsSource: "wd-Q325815", otherYears: [{born: 1911, died: 1986, sources: ["taijiquan/rsf-made-1st-2nd-generation"]}]}
   - {id: "yang-wabu", name: "Yang WaBu", alsoKnownAs: ["Young Wabu", "Wabu Young"], died: 2005, yearsSource: "taijiquan/cdk-deep"}
   - {id: "yang-weixin", name: "Yang Weixin"}
   - {id: "yang-xiuting", name: "Yang Xiuting", alsoKnownAs: ["杨秀亭"]}
@@ -3516,6 +3520,7 @@ people:
     born: 1840
     died: 1909
     yearsSource: "wp-yin-fu"
+    otherYears: [{born: 1841, died: 1911, sources: ["baguazhang/rsf-anecdotes-dong-hai-chuan"]}]
     facts:
       - {text: "Chinese baguazhang practitioner, disciple of Dong Haichuan, and founder of Yin Style Baguazhang.", sources: [wp-yin-fu]}
       - {text: "Was Dong's earliest student in Prince Duan's palace and later supervised security guards serving the emperor in the Forbidden City.", sources: [wp-yin-fu]}
@@ -3683,7 +3688,7 @@ people:
   - {id: "zhang-zongyu", name: "Zhang Zongyu", alsoKnownAs: ["张宗禹"]}
   - {id: "zhao-bin", name: "Zhao Bin", alsoKnownAs: ["赵斌"]}
   - {id: "zhao-chuanhui", name: "Zhao Chuanhui", alsoKnownAs: ["赵川辉"]}
-  - {id: "zhao-daoxin", name: "Zhao Daoxin", alsoKnownAs: ["Zhao Enqing", "赵道新"], born: 1908, died: 1990, yearsSource: "xingyi-xinyi/bdbk-zhao-daoxin"}
+  - {id: "zhao-daoxin", name: "Zhao Daoxin", alsoKnownAs: ["Zhao Enqing", "赵道新"], born: 1908, died: 1990, yearsSource: "xingyi-xinyi/bdbk-zhao-daoxin", otherYears: [{died: 1987, sources: ["xingyi-xinyi/rsf-naughtiness-nanjing"]}]}
   - {id: "zhao-dayuan", name: "Zhao Dayuan", alsoKnownAs: ["赵大元"]}
   - {id: "zhao-depu", name: "Zhao Depu", alsoKnownAs: ["赵德朴"]}
   - {id: "zhao-dexiang", name: "Zhao Dexiang", alsoKnownAs: ["赵德祥"]}
@@ -3723,11 +3728,11 @@ people:
   - {id: "zheng-jun", name: "Zheng Jun", alsoKnownAs: ["郑钧", "鄭鈞"]}
   - {id: "zheng-li", name: "Zheng Li", alsoKnownAs: ["鄭禮"]}
   - {id: "zheng-lishu", name: "Zheng Lishu", alsoKnownAs: ["鄭禮叔"]}
-  - {id: "zheng-manqing", name: "Cheng Man-ch'ing", alsoKnownAs: ["Zheng Manqing", "鄭曼青"], born: 1902, died: 1975, yearsSource: "wd-Q197629"}
+  - {id: "zheng-manqing", name: "Cheng Man-ch'ing", alsoKnownAs: ["Zheng Manqing", "鄭曼青"], born: 1902, died: 1975, yearsSource: "wd-Q197629", otherYears: [{born: 1900, sources: ["taijiquan/rsf-liu-dong-han"]}]}
   - {id: "zheng-qiaoling", name: "Zheng Qiaoling", alsoKnownAs: ["鄭樵陵"]}
   - {id: "zheng-wen", name: "Zheng Wen", alsoKnownAs: ["鄭文"]}
   - {id: "zheng-wenlong", name: "Zheng Wenlong", alsoKnownAs: ["鄭文龍"]}
-  - {id: "zheng-wuqing", name: "Zheng Wuqing", alsoKnownAs: ["郑悟清", "鄭悟清"], born: 1895, died: 1984, yearsSource: "taijiquan/dewp-he-stil"}
+  - {id: "zheng-wuqing", name: "Zheng Wuqing", alsoKnownAs: ["郑悟清", "鄭悟清"], born: 1895, died: 1984, yearsSource: "taijiquan/dewp-he-stil", otherYears: [{born: 1894, sources: ["taijiquan/rsf-zhaobao-taijiquan"]}]}
   - {id: "zheng-yunpeng", name: "Zheng Yunpeng", alsoKnownAs: ["郑云鹏"]}
   - {id: "zheng-zhichong", name: "Zheng Zhichong", alsoKnownAs: ["鄭志寵"]}
   - {id: "zheng-zhongzhi", name: "Zheng Zhongzhi", alsoKnownAs: ["郑仲直"]}
