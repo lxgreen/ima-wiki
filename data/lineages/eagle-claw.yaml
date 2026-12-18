@@ -52,6 +52,26 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), October 2008"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=2082"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p34359 (stephen yan, 16 October 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "mt-eagle-claw-schools"
+    title: "Eagle Claw Schools"
+    published: "MartialTalk forum (martialtalk.com), thread started by r6racer, 10 August 2004"
+    foundAt: "https://www.martialtalk.com/threads/eagle-claw-schools.16477/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (8 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 260629 by 7starmantis: Lilly Lau taught Jeff Hughes."
+  - id: "mt-eagle-claw-locking-sets"
+    title: "Eagle Claw Locking Sets"
+    published: "MartialTalk forum (martialtalk.com), thread started by dmax999, 17 February 2005"
+    foundAt: "https://www.martialtalk.com/threads/eagle-claw-locking-sets.21812/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (59 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1048426 by Ninebird8: Ng Wei taught Shum Lock, Lau Fat Mang taught Ng Wei; post 1060329 by ngokfei: Lau Kai Man taught Lau Fat Mang, Chan Tzi Cheng taught Ng Wei."
+  - id: "mt-what-cma-do-you-practice"
+    title: "What CMA do you Practice?"
+    published: "MartialTalk forum (martialtalk.com), thread started by Nitedragon89, 23 August 2008"
+    foundAt: "https://www.martialtalk.com/threads/what-cma-do-you-practice.66755/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (70 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1030674 by Ninebird8: Ng Wei taught Leung Shum, Lau Fat Mang taught Ng Wei, Chan Tzi Cheng taught Lau Fat Mang; post 1030073 by masherdong: Chan Poi taught Arthur D'Agostino."
+  - id: "mt-ok-minor-rant-time"
+    title: "OK... minor rant time"
+    published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 8 May 2009"
+    foundAt: "https://www.martialtalk.com/threads/ok-minor-rant-time.76247/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (49 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1190278 by Ninebird8: Ng Wei taught Leung Shum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -86,6 +106,14 @@ people:
   - {id: "chen-guixue"}
 
   - {id: "ji-zixiu"}
+  - {id: "ng-wei"}
+  - {id: "leung-shum"}
+  - {id: "lau-fat-mang"}
+  - {id: "chan-tzi-cheng"}
+  - {id: "shum-lock"}
+  - {id: "lau-kai-man"}
+  - {id: "lilly-lau"}
+  - {id: "jeff-hughes"}
 links:
   - {teacher: "fa-cheng", student: "liu-shijun", kind: "student", source: "s3"}
   - {teacher: "dao-ji-seng", student: "liu-shijun", kind: "student", source: "s3"}
@@ -105,3 +133,10 @@ links:
   - {teacher: "chen-zhengyao", student: "chen-guixue", kind: "student", source: "bdbk-chen-guixue", note: "Family. Son, from the age of seven."}
   - {teacher: "liu-shijun", student: "ji-zixiu", kind: "student", source: "rsf-does-shanxi-xy-tan", note: "salcanzonieri: Eagle claw (Ba Fan Shou)."}
   - {teacher: "liu-dekuan-eagle-claw", student: "ji-zixiu", kind: "disciple", source: "rsf-taijiquan-group-picture-historical", note: "stephen yan."}
+  - {teacher: "ng-wei", student: "leung-shum", kind: "student", source: "mt-ok-minor-rant-time", note: "His master. Also: mt-what-cma-do-you-practice."}
+  - {teacher: "lau-fat-mang", student: "ng-wei", kind: "student", source: "mt-what-cma-do-you-practice", note: "Eagle claw. Also: mt-eagle-claw-locking-sets."}
+  - {teacher: "chan-tzi-cheng", student: "lau-fat-mang", kind: "student", source: "mt-what-cma-do-you-practice", note: "Eagle claw."}
+  - {teacher: "ng-wei", student: "shum-lock", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Elder student with Leung Shum."}
+  - {teacher: "lau-kai-man", student: "lau-fat-mang", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Primarily."}
+  - {teacher: "chan-tzi-cheng", student: "ng-wei", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Five years."}
+  - {teacher: "lilly-lau", student: "jeff-hughes", kind: "student", source: "mt-eagle-claw-schools", note: "Eagle claw."}
