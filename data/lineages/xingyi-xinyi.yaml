@@ -982,6 +982,28 @@ sources:
     published: "Written November 1982; reposted by 武术人 (Wushu Ren) on a-site.cn, 2017-04-05"
     foundAt: "https://www.a-site.cn/article/902331.html"
     changes: "Read on 2026-12-17. Zhao Yongchang's own memoir of his teacher. Facts only; the text stays on the site."
+  - id: "sohu-jia-baoshou"
+    title: "大师陨落：贾保寿对形意武术的永恒影响"
+    published: "球场观察者2024, on Sohu, 2025-02-20"
+    foundAt: "https://m.sohu.com/a/861387942_121924582"
+    changes: "Read on 2026-12-18. An account's repost, not a news outlet; facts only, the text stays on the site."
+  - id: "jia-baoshou-book"
+    title: "形意八卦拳"
+    creators: [Jia Baoshou]
+    published: "Beijing Science and Technology Press, 2017, ISBN 978-7-5304-8707-5"
+    foundAt: "https://www.abebooks.com/9787530487075/7530487078/plp"
+    changes: "The publisher's blurb on the bookseller's page, read on 2026-12-18; the book itself was not opened."
+  - id: "hu-zhongzhi-jia-baoshou"
+    title: "深切缅怀贾保寿老师"
+    creators: [Hu Zhongzhi]
+    published: "Jianshu, 2023-06-10"
+    foundAt: "https://www.jianshu.com/p/0f9248934597"
+    changes: "Read in full on 2026-12-18. A memorial by a fellow villager and student of his coaching. Facts only; the text stays on the site."
+  - id: "yt-zhao-chuanhui"
+    title: "Pi Quan and Zuan Quan, Song Style Xingyi Quan (宋氏形意拳), Zhao Chuanhui (赵川辉)"
+    published: "YouTube channel svv, 2013-02-13"
+    foundAt: "https://www.youtube.com/watch?v=dV-1GzSDb0s"
+    changes: "The video's description, read on 2026-12-18. Facts only."
   - id: "pc-instructors"
     title: "Our Instructors, Piercing Cloud"
     published: "Piercing Cloud (piercingcloud.com), a sword school whose instructors include Kevin Wallbridge, Jason Deatherage and Neil Ripski"
@@ -1685,7 +1707,7 @@ people:
   - {id: "xu-gongwei", note: "Deceased; a graduate of the Nanjing Guoshu institute [pc-instructors]. Kevin Wallbridge's teacher; what he taught is not stated."}
   - {id: "kevin-wallbridge", note: "Trains Henan and Hebei xingyi, among other arts; professor of Chinese medicine [pc-instructors]."}
   - {id: "wang-rugui"}
-  - {id: "jia-baoshou"}
+  - {id: "jia-baoshou", note: "Born 1936 in Jiexiu, Shanxi; joined the Shanxi provincial wushu team in 1958; named a provincial heritage bearer of Xingyi Bagua boxing in 2015; a profile of February 2025 reports his death without a date [sohu-jia-baoshou]; a memorial of 10 June 2023 mourns him as just dead. It adds that he went to Taiyuan to learn martial arts at about ten, studied wushu at Shanxi University's PE department, was on the provincial team, and in the early 1970s moved from Yuci back to Jiexiu as a PE teacher at Zhanglan high school, where he set up children's wushu teams; Chen Denghua, a Jinzhong coach, was his senior martial brother [hu-zhongzhi-jia-baoshou]. His book (2017) presents his own Xingyi system, built on the Song school's Xingyi and Bagua and what he took from other teachers [jia-baoshou-book]."}
   - {id: "wu-xingming"}
   - {id: "li-jin"}
   - {id: "chen-jinlong"}
@@ -2047,9 +2069,10 @@ links:
   - {teacher: song-tielin, student: tian-zhonglan, kind: disciple}
   - {teacher: song-tielin, student: song-guanghua, kind: disciple, note: "Also: bdbk-song-tielin (his son)."}
   - {teacher: song-tielin, student: hao-zhaoru, kind: disciple}
-  - {teacher: zhao-yongchang, student: zhao-chuanhui, kind: disciple, note: "Also: sohu-zhao-yongchang (first named among his more skilled disciples)."}
+  - {teacher: zhao-yongchang, student: zhao-chuanhui, kind: disciple, note: "Family. Also: sohu-zhao-yongchang (first named among his more skilled disciples). Also: yt-zhao-chuanhui (his disciple and son)."}
   - {teacher: "zhao-yongchang", student: "wang-rugui", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
-  - {teacher: "zhao-yongchang", student: "jia-baoshou", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
+  - {teacher: "zhao-yongchang", student: "jia-baoshou", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples. His own profile does not name Zhao among his teachers [sohu-jia-baoshou]."}
+  - {teacher: "gao-shengzhen", student: "jia-baoshou", kind: "student", source: "sohu-jia-baoshou", note: "Dai family Xinyi."}
   - {teacher: "zhao-yongchang", student: "wu-xingming", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
   - {teacher: "zhao-yongchang", student: "li-jin", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
   - {teacher: "zhao-yongchang", student: "chen-jinlong", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
