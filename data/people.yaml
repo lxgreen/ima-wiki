@@ -1704,11 +1704,13 @@ people:
   - {id: "jake-burroughs", name: "Jake Burroughs"}
   - {id: "jake-pinnick", name: "Jake Pinnick", alsoKnownAs: ["Zi Gen"]}
   - {id: "james-cama", name: "James Cama", died: 2014, yearsSource: "wing-chun/mt-james-cama"}
+  - {id: "james-counsilman", name: "James J. Counsilman"}
   - {id: "james-mcneil", name: "James McNeil"}
   - {id: "jan-kallenbach", name: "Jan Kallenbach", alsoKnownAs: ["ヤン・カレンバッハ"]}
   - {id: "jan-leminsky", name: "Jan Leminsky"}
   - {id: "jan-silberstorff", name: "Jan Silberstorff"}
   - {id: "jarek-jodzis", name: "Jarek Jodzis"}
+  - {id: "jarek-szymanski", name: "Jarek Szymanski", alsoKnownAs: ["Jaroslaw Szymanski"]}
   - {id: "jason-argos", name: "Jason Argos", alsoKnownAs: ["Kip Athan"]}
   - {id: "jee-shim", name: "Jee Shim"}
   - {id: "jee-sin", name: "Jee Sin", alsoKnownAs: ["至善", "至善禪師"]}
@@ -2059,7 +2061,7 @@ people:
   - {id: "li-ziming", name: "Li Ziming", alsoKnownAs: ["Li Zhiming", "李子鳴", "李子鸣", "Li Yong"], born: 1904, died: 1993, yearsSource: "baguazhang/cfi-ma-chuanxu", facts: [{text: "Wikidata gives 1903–1993.", sources: [wd-Q10317829]}]}
   - {id: "li-ziqin", name: "Li Ziqin"}
   - {id: "li-ziyan", name: "Li Ziyan", alsoKnownAs: ["李子燕"]}
-  - {id: "li-zunsi", name: "Li Zunsi", died: 2014, yearsSource: "xingyi-xinyi/rsf-li-zunsi"}
+  - {id: "li-zunsi", name: "Li Zunsi", alsoKnownAs: ["Li Zun Si", "李尊思"], born: 1918, died: 2014, yearsSource: "xingyi-xinyi/tak-counsilman"}
   - {id: "li-zunxian", name: "Li Zunxian"}
   - {id: "li-zuozhi", name: "Li Zuozhi", alsoKnownAs: ["李作智"]}
   - {id: "lian-dak-fung", name: "Lian Dak Fung"}

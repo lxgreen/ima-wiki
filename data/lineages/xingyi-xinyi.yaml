@@ -1009,6 +1009,11 @@ sources:
     published: "Piercing Cloud (piercingcloud.com), a sword school whose instructors include Kevin Wallbridge, Jason Deatherage and Neil Ripski"
     foundAt: "https://www.piercingcloud.com/our-instructors.html"
     changes: "Read on 2026-12-17. The school's own account of its instructors: attributed, not asserted. Used: Kevin Wallbridge has trained since 1985 (Northern Shaolin, Zhaquan, Yang and Chen taijiquan, Henan and Hebei xingyi, several baguazhang styles, qigong); his teachers are the late Xu Gongwei, a graduate of the Nanjing Guoshu institute, and Sam Masich, with whom he trained the complete Yang taijiquan curriculum; he co-founded the Academy of Classical Oriental Sciences (Chinese medicine). Facts only."
+  - id: "tak-counsilman"
+    title: "Ten Animals Kung Fu: Xin Yi Liu He Quan. Descriptions and Analyses of 106 Routines, Short Forms, and Variations (fourth edition)"
+    creators: ["James J. Counsilman"]
+    published: "Gadfly Books, Glastonbury, CT, 2024, ISBN 978-1-943570-26-3"
+    changes: "Read from the maintainer's copy on 2026-12-18: the page on Li Zun Si (p. 9), the Introduction (pp. 10-11), the Terms and Mini-routines (pp. 12-14) and the contents (pp. 4-7). The author's own account of his teacher: attributed, not asserted. Used: Li Zun Si (28 May 1918 to 26 June 2014) is called fifth-generation heir of Cha Quan and seventh-generation heir of Mai style Xin Yi Liu He Quan; the author studied under him in Shanghai from May 1996 to June 2000 (235 sessions); he and Jaroslaw (Jarek) Szymanski, who brought him to Li and demonstrated and translated for him, became Li's disciples on 21 November 1998. Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -1027,6 +1032,7 @@ lines:
   - {id: da-cheng-quan, name: Da Cheng Quan, kind: art, startsAt: [wang-xiangzhai]}
   # Lines inside an art (`within`), drawn from its founder down. Not printed on the chart.
   - {id: lu-songgao, name: "Lu Songgao's line", kind: line, within: xin-yi-liu-he-quan, startsAt: [lu-songgao]}
+  - {id: li-zunsi, name: "Li Zunsi's line", kind: line, within: xin-yi-liu-he-quan, startsAt: [li-zunsi]}
   # Xingyi's two provincial branches, as Chinese Wikipedia and Baidu Baike (形意拳, 深州形意拳) name
   # Li Luoneng's Shanxi and Hebei students, and the styles inside each.
   - {id: shanxi-xingyi, name: Shanxi Xingyi, kind: branch, within: xing-yi-quan, startsAt: [che-yizhai, song-shirong, song-shide, li-guangheng]}
@@ -1507,6 +1513,8 @@ people:
   - {id: "jia-chunyuan", note: "Classmate of Xue Dian under Li Zhenbang; Deng Fuxing's main teacher (Josealb) [rsf-xy-chart-online]."}
   - {id: "li-zhenbang", note: "Teacher of Jia Chunyuan and Xue Dian (Josealb) [rsf-xy-chart-online]."}
   - {id: "deng-fuxing", note: "Main teacher Jia Chunyuan (Josealb) [rsf-xy-chart-online]."}
+  - {id: "jarek-szymanski", note: "Jaroslaw Szymanski, author of China From Inside; a disciple of Li Zunsi with James J. Counsilman [tak-counsilman]."}
+  - {id: "james-counsilman", note: "Studied under Li Zunsi in Shanghai from 1996 to 2000 and wrote Ten Animals Kung Fu on what he was taught [tak-counsilman]."}
   - {id: "li-chuanxiang", note: "Helped Li Zunsi teach Xinyi Liuhe Quan (Jarek) [rsf-li-zunsi]."}
   - {id: "he-shouqi", note: "A top disciple of Wang Jiwu, per a video description Bob quotes [rsf-zhang-baoyang]."}
   - {id: "wang-deli", note: "Living. Disciple of He Shouqi, Beijing, per a video description Bob quotes [rsf-zhang-baoyang]."}
@@ -2271,6 +2279,8 @@ links:
   - {teacher: "xue-dian", student: "zhang-junfeng", kind: "informal", source: "rsf-zhang-junfeng", note: "kenneth fish: with Gao Yisheng's leave, from Xue Dian and other first-generation students of Li Cunyi."}
   - {teacher: "mai-jinkui", student: "li-zunsi", kind: "disciple", source: "rsf-li-zunsi", note: "Jarek. In Wuhan."}
   - {teacher: "li-zunsi", student: "li-chuanxiang", kind: "student", source: "rsf-li-zunsi", note: "Jarek's older classmate under Li Zunsi."}
+  - {teacher: "li-zunsi", student: "jarek-szymanski", kind: "disciple", source: "tak-counsilman", note: "In Shanghai, with James J. Counsilman."}
+  - {teacher: "li-zunsi", student: "james-counsilman", kind: "disciple", source: "tak-counsilman", note: "In Shanghai; he learned from 1996 to 2000 and became a disciple, with Jarek Szymanski, in 1998."}
   - {teacher: "hu-yaozhen", student: "zhang-baoyang", kind: "other-art", source: "rsf-zhang-baoyang", note: "Daoist neigong; Wang Jiwu sent him."}
   - {teacher: "wang-jiwu", student: "he-shouqi", kind: "disciple", source: "rsf-zhang-baoyang"}
   - {teacher: "he-shouqi", student: "wang-deli", kind: "disciple", source: "rsf-zhang-baoyang"}

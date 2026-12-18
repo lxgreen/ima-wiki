@@ -1,0 +1,157 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: li-zunsi-xinyi-liuhe-quan
+name: Li Zunsi's Xinyi Liuhe Quan
+alsoKnownAs: [Ten Animals Kung Fu, Mai style Xin Yi Liu He Quan]
+family: Internal arts
+summary: "The Xin Yi Liu He Quan that Li Zunsi taught in Shanghai in the late 1990s, as his disciple James J. Counsilman recorded it: seven barehand routines and short forms grouped by animal, with their variations, the mini-routines that open, link and close them, and four weapon routines. The book calls the art Ten Animals Kung Fu, from the ten animals whose qualities it is said to have."
+taughtIn:
+  - {lineage: xingyi-xinyi, line: li-zunsi}
+sources:
+  - {kind: book, title: "Ten Animals Kung Fu: Xin Yi Liu He Quan (fourth edition), contents and pages 9-14", by: "James J. Counsilman; Gadfly Books, ISBN 978-1-943570-26-3", year: 2024}
+sections:
+  - name: Steps and stances
+    note: "From the book's list of terms. The chicken step is also the first chicken short form."
+    items:
+      - {name: Gongbu, note: "Bow stance; a low gongbu is used for dodging with the head."}
+      - {name: Ma Bu, note: "Horse step."}
+      - {name: San Bu, note: "Stepping forward with the rear leg."}
+      - {name: Huo Bu, note: "Stepping forward with the front leg."}
+  - name: Mini-routines
+    note: "Short actions that begin and end the routines and short forms and link their parts and turns. Bo Shou is also a snake short form. English names are the book's."
+    items:
+      - {name: Qin Pu Zhan, note: "Encroaching, Pouncing Stance; the standard beginning."}
+      - {name: Ta Ba Shou Shi, note: "Collapsing Grasp; the standard finish, also done exaggerated or high."}
+      - {name: Ren Jin, note: "Chops with both hands, in gongbu or in chicken step; also shortened."}
+      - {name: Mao Xi Lian, note: "With Mo Jian, a smaller version."}
+      - Da Tui
+      - {name: Gua Di Feng, note: "A low kick to the shin; also high."}
+      - Ji Bu Ta Ba
+  - name: Routines
+    note: "The seven barehand routines (tao lu), in the book's order. English names are the book's."
+    items:
+      - {name: Si Ba Quan Tao Lu, note: "Four Grass Routine."}
+      - {name: Ji Bu Tao Lu, note: "Chicken Step Routine."}
+      - {name: Xiong Fan Bang Tao Lu, note: "Bear Turning Shoulder Routine."}
+      - {name: Ying Xing Tao Lu, note: "Eagle Shape Routine."}
+      - {name: Houzi Tao Lu, note: "Monkey Routine."}
+      - {name: Pan Ba Tao Lu, note: "Coiling Grasp Routine."}
+      - Transition Routine
+  - name: Short forms
+    note: "The short forms by animal and kind, in the book's order, each with the variations the book teaches (in the notes). English names are the book's."
+    items:
+      - name: Chicken forms
+        items:
+          - {name: Ji Bu, note: "Chicken Step. Variations: with Yao Shan Ba; Ying Zhua Ba on both sides; Ying Zhua Ba with Ma Xing Chong Quan; with Tiao Ling; Ji Diao Bu."}
+          - {name: Ji Fan Bang, note: "Chicken Turning Shoulder."}
+          - {name: Ji Bu Ren Jin, note: "Chicken Step Knife Edge Advance."}
+          - {name: Ji Bu Chuan Quan, note: "Chicken Step Series Fist."}
+          - {name: Ji Dao Shi, note: "Chicken Pecking Food."}
+          - {name: Zhui Ji Bu, note: "Pursuing Chicken Step."}
+          - {name: Ji Bu Tui Dang, note: "Chicken Step Pushing Block."}
+          - {name: Ji Bu Dan Quan, note: "Chicken Step Single Fist."}
+          - {name: Ji Bu Guan Quan, note: "Chicken Step Closed Fist."}
+          - {name: Yao Shan Ba, note: "Swinging Dodging Grasp."}
+      - name: Bear forms
+        items:
+          - {name: Dan Ba, note: "Single Grasp. Variations: Mo Jian Dan Ba (Brushing Shoulder Single Grasp); Yi Ba Yi Quan (One Grasp One Fist), in two versions."}
+          - {name: Xiong Pan Qiu, note: "Bear Rolling Ball."}
+          - {name: Xiong Huai Bao Wan Shi, note: "Bear Gathering Stones."}
+          - {name: Xiong Yao Ba, note: "Bear Swinging Grasp."}
+          - {name: Xiong He Ba, note: "Bear Connecting Grasp."}
+          - {name: Xiong Gai Ba, note: "Bear Covering Grasp."}
+          - {name: Shuang Tui Ba, note: "Double Pushing Grasp."}
+          - {name: Dan Tui Ba, note: "Single Pushing Grasp. Variations: with Mo Jian; with the same arm and leg forward."}
+          - {name: Ji Bu Tui Ba, note: "Chicken Step Pushing Grasp."}
+          - {name: Zuo You Tui Ba, note: "Left Right Pushing Grasp, in two versions."}
+          - {name: Lian Huan Ba, note: "Chain of Rings Grasp."}
+          - {name: Shizi Ba, note: "Crossing Grasp."}
+          - {name: Wan Shi Ba, note: "Playing Stones Grasp."}
+      - name: Snake forms
+        items:
+          - {name: She Tu Xin, note: "Snake Spitting Tongue."}
+          - {name: She Bai Wei, note: "Snake Waving Tail."}
+          - {name: She Pan Gen, note: "Snake Coiling Root."}
+          - {name: She Xing Zhou, note: "Snake Shape Elbow."}
+          - {name: She Diao Bu Tui Ba, note: "Snake Dodging Step Pushing Grasp."}
+          - {name: Bo Shou, note: "Blocking/Grabbing Hand; also a mini-routine."}
+          - {name: She Xing San Jiao Bu, note: "Snake Shape Triangle Step."}
+      - name: Horse forms
+        items:
+          - {name: Ma Ben Ti, note: "Horse Galloping Hoof."}
+          - {name: Ma Xing Chong Quan, note: "Horse Form Rushing Fist."}
+          - {name: Ma Ta Ti, note: "Horse Stomping Hoof."}
+          - {name: Ma Bu Zha Quan, note: "Horse Step Expanding Fist."}
+          - {name: Peng Ba Gun Zhou, note: "Two-hand Strike, Rolling Elbow."}
+      - name: Eagle forms
+        items:
+          - {name: Ying Pu Yu, note: "Eagle Pouncing on Fish."}
+          - {name: Ying Pu Shi, note: "Eagle Pouncing on Food."}
+          - {name: Ying Zhua Ba, note: "Eagle Catching Grasp. Variations: with Ma Ta Ti; with Shuang Tui Ba."}
+          - {name: Ying Dou Chi, note: "Eagle Trembling Wing."}
+      - name: Swallow forms
+        items:
+          - {name: Yanzi Chao Shui, note: "Swallow Swooping over Water."}
+          - {name: Yanzi Qi Shui, note: "Swallow Rising over Water."}
+          - {name: Qi Luo, note: "Ascend Descend."}
+          - {name: Kai Gong Fang Jian, note: "Open Bow Shoots Arrow."}
+      - name: Tiger forms
+        items:
+          - {name: Shuang Hu Pu Ba, note: "Double Tiger Pouncing Grasp."}
+          - {name: Dan Hu Bai Wei, note: "Single Tiger Waving Tail."}
+          - {name: Dan Hu Bao Tou, note: "Single Tiger Protecting Head."}
+      - name: Dragon forms
+        items:
+          - {name: Long Diao Bang, note: "Dragon Shifting Shoulder. Variation: Long Fan Bang (Dragon Turning Shoulder)."}
+          - {name: Long Bai Tou, note: "Dragon Swinging Head."}
+          - {name: Shizi Guo Heng, note: "Crossing Horizontal Wrap."}
+          - {name: Long Fan Zhua Ren Jin, note: "Dragon Turning Grab, Knife Edge Advance."}
+      - name: Hawk form
+        items:
+          - {name: Yaozi Zuan Tian, note: "Hawk Drills Sky."}
+      - name: Fist forms
+        items:
+          - {name: Zuo You Chong Quan, note: "Left Right Rushing Fist."}
+          - {name: Ren Jin Chong Quan, note: "Knife Edge Advance Rushing Fist."}
+          - {name: Tao Quan, note: "Pulling Out Fist."}
+          - {name: Bai Quan, note: "Waving Fist."}
+          - {name: Fan Zha Quan, note: "Turning Expanding Fist."}
+          - {name: La Quan, note: "Pulling Fist."}
+          - {name: Jia Chao Quan, note: "Supporting Fist; with a straight punch or an uppercut."}
+          - {name: Tao Xin Quan, note: "Pulling Out Heart Fist."}
+          - {name: Ta Ba Gun Quan, note: "Collapsing Grasp Rolling Fist."}
+          - {name: Ying Mian Wo Xin Quan, note: "Facing Heart Fist."}
+          - {name: Gou Quan, note: "Hooking Fist."}
+          - {name: Gou Quan Ren Jin, note: "Hooking Fist Knife Edge Advance."}
+          - {name: Ren Jin Guan Quan, note: "Knife Edge Advance Side Fist."}
+          - {name: Bo Da Quan, note: "Blocking Striking Fist."}
+          - {name: Ding Quan Tan Zhang, note: "Rising Fist Slapping Palm."}
+          - {name: Liao Yin Quan, note: "Raising Genitals Fist."}
+          - {name: Tan Quan, note: "Hammering Fist."}
+          - {name: Zuo You Ti Xi, note: "Left Right Rising Knee."}
+          - {name: Tiao Bo, note: "Rising Block."}
+          - {name: Ti Kua Quan, note: "Rising Hip Fist."}
+          - {name: Ta La Quan, note: "Collapsing Pulling Fist; also an alternative form."}
+          - {name: Jie Quan, note: "Separate Fist."}
+      - name: Elbow forms
+        items:
+          - {name: Shizi Zhou, note: "Crossing Elbow."}
+          - {name: Yi Bo Er Zhou, note: "One Block Two Elbows."}
+          - {name: Guai Zhou, note: "Turning Elbow."}
+          - {name: Mao Qi Zhou, note: "Cat Ascending Elbow."}
+          - {name: Xiao Guo, note: "Little Wrap."}
+      - name: Chopping forms
+        items:
+          - {name: Ji Bu Da Pi, note: "Chicken Step Big Chop."}
+          - {name: Zuo You Da Pi, note: "Left Right Big Chop."}
+          - {name: Mo Jian Da Pi, note: "Brushing Shoulder Big Chop."}
+      - name: Collapsing grasp form
+        items:
+          - {name: Xiao Ta Ba, note: "Little Collapsing Grasp, as a breath form and a practice form."}
+  - name: Weapons
+    note: "The four weapon routines Li Zunsi also taught the author, as a footnote to the Introduction names them; the book does not describe them."
+    items:
+      - {name: Two-section staff, note: "Shuang jie gun."}
+      - {name: Two-handed sword, note: "Shuang shou jian."}
+      - {name: Paired short sticks, note: "Shou shao gun."}
+      - {name: Long staff, note: "Chang gun, a Cha Quan routine."}
