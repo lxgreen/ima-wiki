@@ -748,6 +748,21 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "ma-si-longzi", name: "Ma Si Longzi", alsoKnownAs: ["马四聋子", "“豁鼻子”马四", "Huo Bizi Ma Si"]}
+  - {id: "ma-xiaoliang-2", name: "Ma Xiaoliang", alsoKnownAs: ["马孝良"], distinctFrom: ["ma-xiaoliang"]}
+  - {id: "ma-xiaolin", name: "Ma Xiaolin", alsoKnownAs: ["马孝林"]}
+  - {id: "ma-rentang", name: "Ma Rentang", alsoKnownAs: ["马仁堂"]}
+  - {id: "ma-renwei", name: "Ma Renwei", alsoKnownAs: ["马仁伟"]}
+  - {id: "ma-jianjun", name: "Ma Jianjun", alsoKnownAs: ["马建军"]}
+  - {id: "chen-qiang", name: "Chen Qiang", alsoKnownAs: ["陈强"]}
+  - {id: "ma-rentao", name: "Ma Rentao", alsoKnownAs: ["马仁涛"]}
+  - {id: "li-baoguang", name: "Li Baoguang", alsoKnownAs: ["李保光"]}
+  - {id: "ma-renfei", name: "Ma Renfei", alsoKnownAs: ["马仁飞"]}
+  - {id: "ma-renkun", name: "Ma Renkun", alsoKnownAs: ["马仁坤"]}
+  - {id: "wang-xuesi", name: "Wang Xuesi", alsoKnownAs: ["王学思"]}
+  - {id: "ma-yihai", name: "Ma Yihai", alsoKnownAs: ["马义海"]}
+  - {id: "shang-qinghai", name: "Shang Qinghai", alsoKnownAs: ["尚青海"]}
+  - {id: "he-youzeng", name: "He Youzeng", alsoKnownAs: ["赫友增"]}
   - {id: "ma-yingzhao", name: "Ma Yingzhao", alsoKnownAs: ["马应照"]}
   - {id: "jin-yuetang", name: "Jin Yuetang", alsoKnownAs: ["金跃堂"]}
   - {id: "ma-liyan", name: "Ma Liyan", alsoKnownAs: ["马利彦"]}
@@ -934,7 +949,7 @@ people:
   - {id: "li-daofu", name: "Li Daofu", alsoKnownAs: ["李道夫"]}
   - {id: "yang-xianglin", name: "Yang Xianglin", alsoKnownAs: ["杨祥麟"]}
   - {id: "yang-baotai", name: "Yang Baotai", alsoKnownAs: ["杨保太"]}
-  - {id: "ma-xiaoliang", name: "Ma Xiaoliang", alsoKnownAs: ["马孝亮"]}
+  - {id: "ma-xiaoliang", name: "Ma Xiaoliang", alsoKnownAs: ["马孝亮"], distinctFrom: ["ma-xiaoliang-2"]}
   - {id: "ma-tingyang", name: "Ma Tingyang", alsoKnownAs: ["马廷扬"]}
   - {id: "song-ju", name: "Song Ju", alsoKnownAs: ["宋具"]}
   - {id: "wang-shaoren", name: "Wang Shaoren", alsoKnownAs: ["王绍仁"]}

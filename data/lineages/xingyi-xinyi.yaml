@@ -1692,6 +1692,21 @@ people:
   - {id: "yang-guosheng"}
   - {id: "mai-yong"}
   - {id: "mai-wei"}
+  - {id: "ma-si-longzi"}
+  - {id: "ma-xiaoliang-2"}
+  - {id: "ma-xiaolin"}
+  - {id: "ma-rentang"}
+  - {id: "ma-renwei"}
+  - {id: "ma-jianjun"}
+  - {id: "chen-qiang"}
+  - {id: "ma-rentao"}
+  - {id: "li-baoguang"}
+  - {id: "ma-renfei"}
+  - {id: "ma-renkun"}
+  - {id: "wang-xuesi"}
+  - {id: "ma-yihai"}
+  - {id: "shang-qinghai"}
+  - {id: "he-youzeng"}
   - {id: "ma-yingzhao"}
   - {id: "jin-yuetang"}
   - {id: "ma-liyan"}
@@ -2970,3 +2985,19 @@ links:
   - {teacher: "yang-junlu", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line of Jiepai Street."}
   - {teacher: "liu-tongyong", student: "yu-hualong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Liu Tongyong passed the dianbu line back to Yu Hualong in Shanghai; Yu taught him the Five Tigers Herding Sheep broadsword."}
   - {teacher: "liu-tongyong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu Si Ba."}
+  - {teacher: "chen-xiantang", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Chen Xiantang gave him pointers (指点过)."}
+  - {teacher: "ma-si-longzi", student: "ma-cundian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-cundian", student: "ma-xiaoliang-2", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Ma Xiaoliang (马孝良), Ma Xiaoliang (马孝亮) and Ma Xiaolin are written in the same place under Ma Cundian."}
+  - {teacher: "ma-cundian", student: "ma-xiaolin", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Ma Xiaoliang (马孝良), Ma Xiaoliang (马孝亮) and Ma Xiaolin are written in the same place under Ma Cundian."}
+  - {teacher: "ma-xiaoliang-2", student: "ma-rentang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang-2", student: "ma-renwei", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang-2", student: "ma-jianjun", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang-2", student: "chen-qiang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang", student: "ma-rentao", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaoliang", student: "li-baoguang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaolin", student: "ma-renfei", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "ma-xiaolin", student: "ma-renkun", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author."}
+  - {teacher: "yuan-changqing", student: "wang-xuesi", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "yuan-changqing", student: "ma-yihai", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "yuan-changqing", student: "shang-qinghai", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "yuan-changqing", student: "he-youzeng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
