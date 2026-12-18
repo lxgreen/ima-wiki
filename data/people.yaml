@@ -748,6 +748,36 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "tie-zhihao", name: "Tie Zhihao", alsoKnownAs: ["铁志豪"]}
+  - {id: "mai-jingli", name: "Mai Jingli", alsoKnownAs: ["买景力"]}
+  - {id: "ma-baojian", name: "Ma Baojian", alsoKnownAs: ["马保剑"]}
+  - {id: "mai-zhigang", name: "Mai Zhigang", alsoKnownAs: ["买志刚"]}
+  - {id: "mai-ziyuan", name: "Mai Ziyuan", alsoKnownAs: ["买自远"]}
+  - {id: "xie-xingbang", name: "Xie Xingbang", alsoKnownAs: ["解兴邦"]}
+  - {id: "lu-yanzhi", name: "Lü Yanzhi", alsoKnownAs: ["吕延芝"]}
+  - {id: "shan-liang", name: "Shan Liang", alsoKnownAs: ["单良"]}
+  - {id: "shan-bin", name: "Shan Bin", alsoKnownAs: ["单斌"]}
+  - {id: "chen-gang", name: "Chen Gang", alsoKnownAs: ["陈刚"]}
+  - {id: "hai-shengli", name: "Hai Shengli", alsoKnownAs: ["海胜利"]}
+  - {id: "sun-dalai", name: "Sun Dalai", alsoKnownAs: ["孙大来"]}
+  - {id: "sun-fusheng", name: "Sun Fusheng", alsoKnownAs: ["孙福生"]}
+  - {id: "jin-le", name: "Jin Le", alsoKnownAs: ["金乐"]}
+  - {id: "quan-tiancai", name: "Quan Tiancai", alsoKnownAs: ["权天才"]}
+  - {id: "jin-heiyan", name: "Jin Heiyan", alsoKnownAs: ["金黑彦"]}
+  - {id: "sun-shunfu", name: "Sun Shunfu", alsoKnownAs: ["孙顺福"]}
+  - {id: "ma-jieshan", name: "Ma Jieshan", alsoKnownAs: ["马杰山"]}
+  - {id: "jin-lai", name: "Jin Lai", alsoKnownAs: ["金赖"]}
+  - {id: "xia-zhichen", name: "Xia Zhichen", alsoKnownAs: ["夏志臣"]}
+  - {id: "ma-shixian", name: "Ma Shixian", alsoKnownAs: ["马世贤"]}
+  - {id: "sun-youheng", name: "Sun Youheng", alsoKnownAs: ["孙友恒"]}
+  - {id: "ling-jiangang", name: "Ling Jiangang", alsoKnownAs: ["凌建刚"]}
+  - {id: "cao-wenqing", name: "Cao Wenqing", alsoKnownAs: ["曹文庆"]}
+  - {id: "yang-demin", name: "Yang Demin", alsoKnownAs: ["杨德民"]}
+  - {id: "ma-jibiao", name: "Ma Jibiao", alsoKnownAs: ["马继彪"]}
+  - {id: "zhang-xibin", name: "Zhang Xibin", alsoKnownAs: ["张西斌"]}
+  - {id: "sun-hengxian", name: "Sun Hengxian", alsoKnownAs: ["孙恒献"]}
+  - {id: "ma-zhenliang", name: "Ma Zhenliang", alsoKnownAs: ["马振亮"]}
+  - {id: "ma-pengfei", name: "Ma Pengfei", alsoKnownAs: ["马鹏飞"]}
   - {id: "lu-zhonghuang", name: "Lu Zhonghuang", alsoKnownAs: ["陆忠黄"]}
   - {id: "fang-chudao", name: "Fang Chudao", alsoKnownAs: ["方楚道"]}
   - {id: "qi-shitao", name: "Qi Shitao", alsoKnownAs: ["戚世涛"]}
@@ -1074,7 +1104,7 @@ people:
   - {id: "alfonso-sailinas", name: "Alfonso Sailinas"}
   - {id: "alfonzo-ang-hua-kun", name: "Alfonzo Ang Hua Kun", alsoKnownAs: ["洪樺群"]}
   - {id: "alvin-chew", name: "Alvin Chew"}
-  - {id: "an-daqing", name: "An Daqing"}
+  - {id: "an-daqing", name: "An Daqing", alsoKnownAs: ["安大庆"]}
   - {id: "an-jihai", name: "An Jihai", alsoKnownAs: ["安继海"]}
   - {id: "an-shubao", name: "An Shu Bao"}
   - {id: "an-tianrong", name: "An Tianrong"}
@@ -1096,7 +1126,7 @@ people:
   - {id: "bai-zijing", name: "Bai Zijing"}
   - {id: "baiyun-chanshi", name: "Baiyun Chanshi", alsoKnownAs: ["白云禅师", "Chan Master Baiyun"]}
   - {id: "bak-mei-monk", name: "Bak Mei", alsoKnownAs: ["白眉", "Pak Mei", "White Eyebrow"]}
-  - {id: "bao-ding", name: "Bao Ding", alsoKnownAs: ["Bao Xianting"], born: 1865, died: 1942, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
+  - {id: "bao-ding", name: "Bao Ding", alsoKnownAs: ["Bao Xianting", "宝鼎"], born: 1865, died: 1942, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
   - {id: "batuo", name: "Batuo", alsoKnownAs: ["Buddhabhadra"]}
   - {id: "ben-bar", name: "Ben Bar"}
   - {id: "ben-lo", name: "Ben Lo", alsoKnownAs: ["Benjamin Lo"], born: 1927, died: 2018, yearsSource: "taijiquan/mt-ben-lo"}
@@ -1450,7 +1480,7 @@ people:
   - {id: "ding-qinsun", name: "Ding Qinsun", alsoKnownAs: ["丁芹孫"]}
   - {id: "ding-si", name: "Ding Si"}
   - {id: "ding-yushan", name: "Ding Yushan"}
-  - {id: "ding-zhaoxiang", name: "Ding Zhaoxiang"}
+  - {id: "ding-zhaoxiang", name: "Ding Zhaoxiang", alsoKnownAs: ["丁兆祥"]}
   - {id: "ding-zhitao", name: "Ding Zhitao"}
   - {id: "ding-zicheng", name: "Ding Zicheng", alsoKnownAs: ["丁子成"]}
   - {id: "dmitry-mishchenko", name: "Dmitry Mishchenko", alsoKnownAs: ["Дмитрий Николаевич Мищенко"]}
@@ -2170,7 +2200,7 @@ people:
   - {id: "li-zhaoxin", name: "Li Zhao Xin"}
   - {id: "li-zhaoyin", name: "Li Zhaoyin"}
   - {id: "li-zhenbang", name: "Li Zhenbang", alsoKnownAs: ["李振邦"]}
-  - {id: "li-zheng", name: "Li Zheng"}
+  - {id: "li-zheng", name: "Li Zheng", alsoKnownAs: ["李政"]}
   - {id: "li-zhengbeng", name: "Li Zhengbeng"}
   - {id: "li-zhenji", name: "Li Zhenji", alsoKnownAs: ["李振基"]}
   - {id: "li-zhenqing", name: "Li Zhenqing"}
@@ -2275,7 +2305,7 @@ people:
   - {id: "liu-tongli", name: "Liu Tongli", alsoKnownAs: ["刘通理", "Liu Wenguo", "刘文国"]}
   - {id: "liu-wanchun", name: "Liu Wanchun"}
   - {id: "liu-wanfu", name: "Liu Wanfu", alsoKnownAs: ["刘万福"]}
-  - {id: "liu-wanyi", name: "Liu Wanyi"}
+  - {id: "liu-wanyi", name: "Liu Wanyi", alsoKnownAs: ["刘万义"]}
   - {id: "liu-weishan", name: "Liu Weishan", alsoKnownAs: ["刘维山"]}
   - {id: "liu-wenhua", name: "Liu Wenhua"}
   - {id: "liu-xiaolan", name: "Liu Xiaolan", alsoKnownAs: ["刘晓兰"], born: 1819, died: 1909, yearsSource: "xingyi-xinyi/zhwp-liu-xiaolan"}
@@ -2377,7 +2407,7 @@ people:
   - {id: "ma-lei", name: "Ma Lei", died: 2009, yearsSource: "praying-mantis/rsf-ma-lei"}
   - {id: "ma-ling", name: "Ma Ling"}
   - {id: "ma-lingxiao", name: "Ma Lingxiao", alsoKnownAs: ["马凌霄"]}
-  - {id: "ma-mengle", name: "Ma Mengle", alsoKnownAs: ["Ma Mengluo"]}
+  - {id: "ma-mengle", name: "Ma Mengle", alsoKnownAs: ["Ma Mengluo", "马梦乐"]}
   - {id: "ma-mingda", name: "Ma Mingda", alsoKnownAs: ["馬明達"]}
   - {id: "ma-qinglong", name: "Ma Qinglong", alsoKnownAs: ["馬青龍", "Ma Qing Long", "Master Ma"]}
   - {id: "ma-riqing", name: "Ma Riqing", alsoKnownAs: ["马日清"]}
@@ -2392,9 +2422,9 @@ people:
   - {id: "ma-xiaoquan", name: "Ma Xiaoquan", alsoKnownAs: ["马孝全"]}
   - {id: "ma-xichang", name: "Ma Xichang"}
   - {id: "ma-xichun", name: "Ma Xichun", alsoKnownAs: ["马熙春"]}
-  - {id: "ma-xing", name: "Ma Xing"}
+  - {id: "ma-xing", name: "Ma Xing", alsoKnownAs: ["马兴"]}
   - {id: "ma-xueguang", name: "Ma Xueguang"}
-  - {id: "ma-xueli", name: "Ma Xueli", born: 1714, died: 1790, yearsSource: "xingyi-xinyi/cdk-kennedy-xingyi-manuals"}
+  - {id: "ma-xueli", name: "Ma Xueli", alsoKnownAs: ["马学礼"], born: 1714, died: 1790, yearsSource: "xingyi-xinyi/cdk-kennedy-xingyi-manuals"}
   - {id: "ma-yifang", name: "Ma Yifang"}
   - {id: "ma-yingtu", name: "Ma Yingtu", alsoKnownAs: ["馬英圖", "Ma Yintu"], born: 1898, died: 1956, yearsSource: "wd-Q11668054"}
   - {id: "ma-yongkui", name: "Ma Yongkui", alsoKnownAs: ["马永奎", "马永魁"]}
@@ -2405,7 +2435,7 @@ people:
   - {id: "mai-jinkui", name: "Mai Jinkui", alsoKnownAs: ["买金奎"]}
   - {id: "mai-wenzeng", name: "Mai Wenzeng", alsoKnownAs: ["买文增"]}
   - {id: "mai-xishan", name: "Mai Xishan", alsoKnownAs: ["买西山"]}
-  - {id: "mai-xueli", name: "Mai Xueli"}
+  - {id: "mai-xueli", name: "Mai Xueli", alsoKnownAs: ["买学礼"]}
   - {id: "mai-zhuangtu", name: "Mai Zhuangtu", alsoKnownAs: ["买壮图"], born: 1829, died: 1892, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
   - {id: "manfred-rottman", name: "Manfred Rottman"}
   - {id: "mao-mingchun", name: "Mao Mingchun"}
@@ -3239,7 +3269,7 @@ people:
   - {id: "zhang-dingrong", name: "Zhang Dingrong", alsoKnownAs: ["章定荣"]}
   - {id: "zhang-dingyi", name: "Zhang Dingyi", alsoKnownAs: ["张定一"]}
   - {id: "zhang-entong", name: "Zhang Entong", alsoKnownAs: ["Zhang Daode", "张恩桐"]}
-  - {id: "zhang-gen", name: "Zhang Gen", distinctFrom: ["zhang-gen-zhoukou"]}
+  - {id: "zhang-gen", name: "Zhang Gen", alsoKnownAs: ["张根"], distinctFrom: ["zhang-gen-zhoukou"]}
   - {id: "zhang-guangling", name: "Zhang Guangling", alsoKnownAs: ["张广龄"]}
   - {id: "zhang-guiliang", name: "Zhang Guiliang"}
   - {id: "zhang-guodong", name: "Zhang Guodong", alsoKnownAs: ["张国栋"]}
@@ -3253,7 +3283,7 @@ people:
   - {id: "zhang-jingzhi", name: "Zhang Jingzhi", alsoKnownAs: ["张敬芝"]}
   - {id: "zhang-jinmei", name: "Zhang Jinmei", alsoKnownAs: ["张金梅"]}
   - {id: "zhang-jintang", name: "Zhang Jintang", alsoKnownAs: ["张金堂"]}
-  - {id: "zhang-ju", name: "Zhang Ju"}
+  - {id: "zhang-ju", name: "Zhang Ju", alsoKnownAs: ["张聚"]}
   - {id: "zhang-juchuan", name: "Zhang Juchuan", alsoKnownAs: ["张聚川"]}
   - {id: "zhang-junfeng", name: "Zhang Junfeng", alsoKnownAs: ["張俊峰"], born: 1902, died: 1974, yearsSource: "baguazhang/mt-zhang-junfeng"}
   - {id: "zhang-kefa", name: "Zhang Kefa", alsoKnownAs: ["ג'אנג קי פה"]}
@@ -3311,7 +3341,7 @@ people:
   - {id: "zhang-zhengbai", name: "Zhang Zhengbai", alsoKnownAs: ["张正柏"]}
   - {id: "zhang-zhenling", name: "Zhang Zhenling", alsoKnownAs: ["张震领"]}
   - {id: "zhang-zhenzong", name: "Zhang Zhenzong", alsoKnownAs: ["张振宗"]}
-  - {id: "zhang-zhicheng", name: "Zhang Zhicheng"}
+  - {id: "zhang-zhicheng", name: "Zhang Zhicheng", alsoKnownAs: ["张志诚"]}
   - {id: "zhang-zibin", name: "Zhang Zibin", alsoKnownAs: ["张子斌"]}
   - {id: "zhang-ziying", name: "Zhang Ziying", alsoKnownAs: ["张子英"]}
   - {id: "zhang-zongyu", name: "Zhang Zongyu", alsoKnownAs: ["张宗禹"]}
