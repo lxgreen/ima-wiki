@@ -22,6 +22,11 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by jarrod, 13 January 2009"
     foundAt: "https://www.martialtalk.com/threads/jiulong-bagua.71790/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (13 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1164222 by ebozzz: Willem de Thouars taught Keith Moffett, Willem de Thouars taught Stewart Lauper."
+  - id: "kfm-up-coming-knife-fighting-seminar"
+    title: "Up coming Knife fighting seminar!!"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by RD_S_Alias_1A, 14 January 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/up-coming-knife-fighting-seminar/45020"
+    changes: "Read in full on 2026-12-18 with the whole forum (1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by RD_S_Alias_1A: Steve Gartin taught Joe Judt."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -38,7 +43,10 @@ people:
   - {id: "stewart-lauper"}
   - {id: "liu-seong"}
   - {id: "willem-reeders"}
+  - {id: "steve-gartin"}
+  - {id: "joe-judt"}
 links:
   - {teacher: "willem-de-thouars", student: "keith-moffett", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
   - {teacher: "willem-de-thouars", student: "stewart-lauper", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
   - {teacher: "liu-seong", student: "willem-reeders", kind: "student", source: "wp-liu-seong-kuntao", note: "Family. His great-uncle and main teacher; the family kuntao."}
+  - {teacher: "steve-gartin", student: "joe-judt", kind: "student", source: "kfm-up-coming-knife-fighting-seminar", note: "His senior student; American Kuntao Silat (de Thouars)."}

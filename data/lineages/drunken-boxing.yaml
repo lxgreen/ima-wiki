@@ -86,6 +86,16 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by bowser666, 3 July 2008"
     foundAt: "https://www.martialtalk.com/threads/what-forms-are-in-your-style.65149/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (64 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1005523 by LanJie: Liu Shao Liang taught Lee Yun Jian, Lee Yun Jian taught Eddie Chong; post 1005544 by LanJie: Fung Ping Wai taught Wong Cheung, Wong Fei Hung taught Wong Cheung; post 1005554 by LanJie: Jow Hung taught Jow Lung, Choy Kau taught Jow Lung; post 1681443 by kuniggety: Kam Yuen taught Steven Baugh."
+  - id: "kfm-buck-sing-choy-lay-fut"
+    title: "Buck Sing Choy Lay Fut is different to other branches of Choy Lay Fut."
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), 29 June 2000"
+    foundAt: "https://forum.kungfumagazine.com/t/buck-sing-choy-lay-fut-is-different-to-other-branches-of-choy-lay-fut/45313"
+    changes: "Read in full on 2026-12-18 with the whole forum (228 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #85 by jmd161: Wong Cheung taught Fred Woo; post #211 by Buck_Sing_Gwoon: Lui Chan taught Tam Sam."
+  - id: "kfm-hung-fut-and-hung-ga"
+    title: "Hung Fut and Hung Ga relation"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by soulfist, 21 July 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/hung-fut-and-hung-ga-relation/48720"
+    changes: "Read in full on 2026-12-18 with the whole forum (30 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #19 by jmd161: Baak Mou Jiu taught Wong Cheung."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -124,6 +134,8 @@ people:
   - {id: "chen-kwan-tai"}
   - {id: "geng-ronggui"}
   - {id: "fung-ping-wai"}
+  - {id: "fred-woo"}
+  - {id: "baak-mou-jiu"}
 links:
   - {teacher: "su-can", student: "wong-fei-hung", kind: "legendary", source: "s1", note: "Also: S2. Hung Ga lines from Wong Fei-hung attribute their drunken boxing to So Chan (en.wiki, citation needed) [S1]; zh.wiki calls Su Can's drunken boxing a legend, with sources hard to verify [S2]. Not a stated personal teacher tie."}
   - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s9", note: "Drunken Luohan Boxing 'as taught by Luo Guangyu of Penglai, Shandong' (book, 1959)."}
@@ -140,3 +152,5 @@ links:
   - {teacher: "chen-xiuzhong", student: "chen-kwan-tai", kind: "student", source: "bdbk-geng-dehai"}
   - {teacher: "geng-ronggui", student: "geng-dehai", kind: "student", source: "rsf-funny-pek-kuar-self", note: "drifting: Family. His father, in Pigua, as the post says."}
   - {teacher: "fung-ping-wai", student: "wong-cheung", kind: "student", source: "mt-what-forms-are-in-your", note: "Hak Fu Mun; quoting Carisi."}
+  - {teacher: "wong-cheung", student: "fred-woo", kind: "student", source: "kfm-buck-sing-choy-lay-fut", note: "Black Tiger."}
+  - {teacher: "baak-mou-jiu", student: "wong-cheung", kind: "student", source: "kfm-hung-fut-and-hung-ga", note: "Hung Fut."}

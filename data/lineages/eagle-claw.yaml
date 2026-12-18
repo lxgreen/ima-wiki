@@ -72,6 +72,36 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 8 May 2009"
     foundAt: "https://www.martialtalk.com/threads/ok-minor-rant-time.76247/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (49 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1190278 by Ninebird8: Ng Wei taught Leung Shum."
+  - id: "kfm-leung-shum-s-secrets-of"
+    title: "Leung Shum's \"Secrets of Eagle Claw kung fu\" book"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Crimson_Phoenix, 23 October 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/leung-shums-secrets-of-eagle-claw-kung-fu-book/15853"
+    changes: "Read in full on 2026-12-18 with the whole forum (8 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #8 by dsn: Lau Fat Man taught Lilly Lau, Lau Fat Man taught Leung Shum, Lau Fat Man taught Ng Wai Nung."
+  - id: "kfm-tai-chi-for-my-wife"
+    title: "Tai Chi for my wife"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by RedSkaNite, 29 June 2003"
+    foundAt: "https://forum.kungfumagazine.com/t/tai-chi-for-my-wife/21386"
+    changes: "Read in full on 2026-12-18 with the whole forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #2 by Cody: Leung Shum taught Joel Rodriguez."
+  - id: "kfm-new-kung-fu-magazine-issue"
+    title: "new kung fu magazine issue...."
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Pk_StyLeZ, 3 December 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/new-kung-fu-magazine-issue/30163"
+    changes: "Read in full on 2026-12-18 with the whole forum (31 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #28 by GeneChing: Lilly Lau taught James Yu."
+  - id: "kfm-whf-drunken-sets"
+    title: "WHF Drunken Sets"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by bungbukuen, 7 February 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/whf-drunken-sets/38767"
+    changes: "Read in full on 2026-12-18 with the whole forum (16 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #11 by a member (name not kept when the forum moved in 2025): Wong Hon Fan taught Chung Ho Yin, Lau Fat Mang taught Chung Ho Yin."
+  - id: "kfm-eagle-claw"
+    title: "Eagle Claw?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by thewutangmonk, 27 September 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/eagle-claw/41236"
+    changes: "Read in full on 2026-12-18 with the whole forum (15 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #11 by ngokfei: Chan Tzi Ching taught Ng Wai Nung."
+  - id: "kfm-rip-master-joel-rodgriguez"
+    title: "RIP Master Joel Rodgriguez"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by ngokfei, 27 November 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/rip-master-joel-rodgriguez/49779"
+    changes: "Read in full on 2026-12-18 with the whole forum (18 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #17 by GeneChing: Joel Rodriguez 1959-2010."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -114,6 +144,10 @@ people:
   - {id: "lau-kai-man"}
   - {id: "lilly-lau"}
   - {id: "jeff-hughes"}
+  - {id: "joel-rodriguez"}
+  - {id: "ng-wai-nung"}
+  - {id: "james-yu"}
+  - {id: "chung-ho-yin"}
 links:
   - {teacher: "fa-cheng", student: "liu-shijun", kind: "student", source: "s3"}
   - {teacher: "dao-ji-seng", student: "liu-shijun", kind: "student", source: "s3"}
@@ -140,3 +174,10 @@ links:
   - {teacher: "lau-kai-man", student: "lau-fat-mang", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Primarily."}
   - {teacher: "chan-tzi-cheng", student: "ng-wei", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Five years."}
   - {teacher: "lilly-lau", student: "jeff-hughes", kind: "student", source: "mt-eagle-claw-schools", note: "Eagle claw."}
+  - {teacher: "leung-shum", student: "joel-rodriguez", kind: "student", source: "kfm-tai-chi-for-my-wife"}
+  - {teacher: "chan-tzi-cheng", student: "ng-wai-nung", kind: "student", source: "kfm-eagle-claw", note: "Five years; also called Wu Weineng."}
+  - {teacher: "lau-fat-mang", student: "lilly-lau", kind: "student", source: "kfm-leung-shum-s-secrets-of"}
+  - {teacher: "lau-fat-mang", student: "leung-shum", kind: "student", source: "kfm-leung-shum-s-secrets-of"}
+  - {teacher: "lau-fat-mang", student: "ng-wai-nung", kind: "student", source: "kfm-leung-shum-s-secrets-of", note: "Exclusively, after Chan Tzi Ching."}
+  - {teacher: "lilly-lau", student: "james-yu", kind: "student", source: "kfm-new-kung-fu-magazine-issue"}
+  - {teacher: "lau-fat-mang", student: "chung-ho-yin", kind: "student", source: "kfm-whf-drunken-sets", note: "Eagle claw."}

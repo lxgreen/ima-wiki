@@ -66,6 +66,21 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by Clark Kent, 5 March 2008"
     foundAt: "https://www.martialtalk.com/threads/df-ngo-cho-kun-5-ancestor-fist-1966-video.60778/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 940034 by Clark Kent: Lo King Hui taught Henry Lo."
+  - id: "kfm-shifu-patterson-quotes"
+    title: "Shifu Patterson Quotes"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by sanjuro_ronin, 2 September 2011"
+    foundAt: "https://forum.kungfumagazine.com/t/shifu-patterson-quotes/51858"
+    changes: "Read in full on 2026-12-18 with the whole forum (57 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #30 by Hardwork108: Chee Kim Thong taught Chan See Meng."
+  - id: "kfm-north-or-south-kungfu"
+    title: "NORTH or SOUTH   KUNGFU"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), 16 February 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/north-or-south-kungfu/6033"
+    changes: "Read in full on 2026-12-18 with the whole forum (248 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #17 by a member (name not kept when the forum moved in 2025): Chee Kim Thong taught Han Kim Sen."
+  - id: "kfm-kung-fu-ranks"
+    title: "Kung Fu ranks"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by nightwing_38116, 16 January 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/kung-fu-ranks/8602"
+    changes: "Read in full on 2026-12-18 with the whole forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #4 by nightwing_38116: Chee Kim Thong taught John Graham, John Graham taught Tom Strong."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -130,6 +145,11 @@ people:
   - {id: "shi-changxue"}
   - {id: "lo-king-hui"}
   - {id: "henry-lo"}
+  - {id: "chee-kim-thong"}
+  - {id: "chan-see-meng"}
+  - {id: "john-graham"}
+  - {id: "tom-strong"}
+  - {id: "han-kim-sen"}
 links:
   - {teacher: "fengyang-po", student: "chua-giok-beng", kind: "student", source: "s11"}
   - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang (also his adoptive father; from Shandong)."}
@@ -173,3 +193,7 @@ links:
   - {teacher: "zhou-kunmin", student: "shi-changxin", kind: "student", source: "mnw-zhou-kunmin"}
   - {teacher: "zhou-kunmin", student: "shi-changxue", kind: "student", source: "mnw-zhou-kunmin"}
   - {teacher: "lo-king-hui", student: "henry-lo", kind: "disciple", source: "mt-df-ngo-cho-kun-5", note: "Family. Son and successor.", succession: true}
+  - {teacher: "chee-kim-thong", student: "chan-see-meng", kind: "disciple", source: "kfm-shifu-patterson-quotes", note: "\"Reputedly the most advanced disciple.\""}
+  - {teacher: "chee-kim-thong", student: "john-graham", kind: "disciple", source: "kfm-kung-fu-ranks"}
+  - {teacher: "john-graham", student: "tom-strong", kind: "disciple", source: "kfm-kung-fu-ranks", note: "The poster's teacher."}
+  - {teacher: "chee-kim-thong", student: "han-kim-sen", kind: "disciple", source: "kfm-north-or-south-kungfu"}
