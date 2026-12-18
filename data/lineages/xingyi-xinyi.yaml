@@ -988,10 +988,11 @@ sources:
     foundAt: "https://www.piercingcloud.com/our-instructors.html"
     changes: "Read on 2026-12-17. The school's own account of its instructors: attributed, not asserted. Used: Kevin Wallbridge has trained since 1985 (Northern Shaolin, Zhaquan, Yang and Chen taijiquan, Henan and Hebei xingyi, several baguazhang styles, qigong); his teachers are the late Xu Gongwei, a graduate of the Nanjing Guoshu institute, and Sam Masich, with whom he trained the complete Yang taijiquan curriculum; he co-founded the Academy of Classical Oriental Sciences (Chinese medicine). Facts only."
   - id: "xy-chuanxin"
-    title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), figures 1-3 (马兴一脉传承图, the line of Ma Xing), 1-4 (张志诚一脉传承图, the line of Zhang Zhicheng) and 1-5 (周口两岸心意拳传承图, Xinyi on both banks of Zhoukou)"
+    title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), chapter 1, section 2 (薪火相传) and figures 1-3 (马兴一脉传承图, the line of Ma Xing), 1-4 (张志诚一脉传承图, the line of Zhang Zhicheng) and 1-5 (周口两岸心意拳传承图, Xinyi on both banks of Zhoukou)"
     creators: ["Shi Xiaowu"]
     published: "北京科学技术出版社 (Beijing Science and Technology Press), 2026, ISBN 978-7-5714-4798-4"
-    changes: "Read on 2026-12-18. Figure 1-3 counts generations from Ma Xueli (first) down to an eighth. Figure 1-5 runs from the fifth generation (Li Haishen, Mai Zhuangtu) to Shi Xiaowu, the author, in the tenth, and lists 104 of his students below. Several boxes name more than one person under one arrow; links from such a box are drawn to each person named in it. The author's own line: attributed, not asserted."
+    foundAt: "https://weread.qq.com/web/reader/bc0322a0813abc32bg0117b3k45c322601945c48cce2e120"
+    changes: "Read on 2026-12-18. Figure 1-3 counts generations from Ma Xueli (first) down to an eighth. Figure 1-5 runs from the fifth generation (Li Haishen, Mai Zhuangtu) to Shi Xiaowu, the author, in the tenth, and lists 104 of his students below. Section 2 of chapter 1 (薪火相传) gives the same lines in prose with more names, and the author's own teachers branch by branch; it relies on Wang Jing's 2006 master's thesis (Henan University) and the author's own master's thesis on the oral history of Zhoukou Xinyi. Several boxes name more than one person under one arrow; links from such a box are drawn to each person named in it. The author's own line: attributed, not asserted."
   - id: "bdbk-xinyi-chuanxin"
     title: "\"拳道薪传丛书：心意传薪――心意六合拳实录\", Baidu Baike"
     published: "Baidu Baike entry on Shi Xiaowu's book (北京科学技术出版社, 2026, ISBN 9787571447984), citing Dangdang"
@@ -1307,7 +1308,7 @@ people:
   - {id: "jonathan-bluestein", generation: 6, note: "One of the two creators of the chart."}
   - {id: "tom-bisio", generation: 6}
   - {id: "hu-xiuqun", generation: 6}
-  - {id: "shi-xiaowu", generation: 6, note: "Author of a 2026 book on Zhoukou Xinyi Liuhe Quan; he has practised for over thirty years and learned from several Zhoukou masters [bdbk-xinyi-chuanxin]. His book's chart draws eight teachers above him [xy-chuanxin]."}
+  - {id: "shi-xiaowu", generation: 6, note: "Author of a 2026 book on Zhoukou Xinyi Liuhe Quan; he has practised for over thirty years and learned from several Zhoukou masters [bdbk-xinyi-chuanxin]. In the book he names Yang Yantao as his main teacher, who sent him to the others, and learned the three Zhoukou branches: quick step, passing step and dianbu [xy-chuanxin]."}
   - {id: "yang-yantao", generation: 6}
   - {id: "george-xu", generation: 6, note: "Named Xu Guming among Yu Hualong's students and called the one who brought Xinyi Liuhe to the United States [mn-yu-hualong]."}
   # Seventh Generation
@@ -1441,7 +1442,7 @@ people:
   - {id: "tao-guangwen", note: "From Shanghai, called the strongman of Jiangnan [mn-yu-hualong]."}
   - {id: "zhang-dingrong"}
   - {id: "gu-dandong"}
-  - {id: "li-zunxian", note: "Possibly Li Zunsi (li-zunsi); kept apart."}
+  - {id: "li-zunxian", note: "Possibly Li Zunsi (li-zunsi); kept apart. Shi Xiaowu's book names Li Zunxian and Li Zunsi side by side among Lu Songgao's students [xy-chuanxin]."}
   - {id: "jie-xingbang", note: "The site's Yu Hualong page names a Xie XingBang among his peers; possibly the same man."}
   - {id: "ma-yifang"}
   - {id: "ma-xiaohai"}
@@ -1691,6 +1692,47 @@ people:
   - {id: "yang-guosheng"}
   - {id: "mai-yong"}
   - {id: "mai-wei"}
+  - {id: "ma-yingzhao"}
+  - {id: "jin-yuetang"}
+  - {id: "ma-liyan"}
+  - {id: "hai-huitong"}
+  - {id: "ma-hongxian"}
+  - {id: "xia-zuozhou"}
+  - {id: "sun-xianghua"}
+  - {id: "li-chunshen"}
+  - {id: "lu-huazhou"}
+  - {id: "shi-jian"}
+  - {id: "lu-shigun"}
+  - {id: "li-dianchen"}
+  - {id: "hai-hu"}
+  - {id: "ma-shuan"}
+  - {id: "shi-shuzhi"}
+  - {id: "yang-xinyue"}
+  - {id: "li-shengli"}
+  - {id: "li-guoxian"}
+  - {id: "ma-jinfu"}
+  - {id: "ma-yixiu"}
+  - {id: "you-wenming"}
+  - {id: "lu-zhide"}
+  - {id: "lu-zhiwen"}
+  - {id: "lu-zhishan"}
+  - {id: "deng-hongyi"}
+  - {id: "tie-ziqiang"}
+  - {id: "wan-along"}
+  - {id: "wan-adong"}
+  - {id: "gong-dapeng-zhoukou"}
+  - {id: "wang-dong"}
+  - {id: "ma-yiyong"}
+  - {id: "liu-zhiqi-zhoukou", note: "Possibly Liu Zhiqi (liu-zhiqi, 刘志齐), named as a teacher of Mai Xishan; kept apart."}
+  - {id: "shi-yaozu"}
+  - {id: "ma-guanglin"}
+  - {id: "fang-laowen"}
+  - {id: "liu-tongyong"}
+  - {id: "ma-fuxian"}
+  - {id: "meng-xianbin"}
+  - {id: "zhang-xuemeng"}
+  - {id: "zhang-fu"}
+  - {id: "yang-junlu"}
   - {id: "tie-zhihao"}
   - {id: "mai-jingli"}
   - {id: "ma-baojian"}
@@ -1924,7 +1966,7 @@ links:
   - {teacher: hu-yumei, student: hu-xiuqun, kind: disciple}
   - {teacher: shang-xueli, student: lu-ruifa, kind: disciple}
   - {teacher: lu-qingkui, student: lu-ruifa, kind: disciple}
-  - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple, note: "Shi Xiaowu's book draws a generation between them: Mai Jinkui is one of four teachers over the box of Chen Xiantang, Chen Bin and Mu Hongxun, who are drawn over Zhang Zibin [xy-chuanxin]."}
+  - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple, note: "Shi Xiaowu's book names Chen Bin, Zhang Zibin's maternal grandfather, as his teacher, and Chen Bin a student of Yuan Changqing [xy-chuanxin]."}
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple, note: "Disputed: Jarek says Li Zunsi learned from Lu Song'gao in Shanghai but was not his disciple, as far as he knows [rsf-li-zunsi]."}
   - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong, xyq-lu-songgao (met him in Shanghai at 19), xyq-lineage. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao."}
@@ -1933,7 +1975,7 @@ links:
   - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
   - {teacher: bao-ding, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: zhang-zibin, student: shi-xiaowu, kind: disciple}
-  - {teacher: yang-yantao, student: shi-xiaowu, kind: informal, note: "Shi Xiaowu's book draws Yang Yantao as one of his teachers [xy-chuanxin]."}
+  - {teacher: yang-yantao, student: shi-xiaowu, kind: informal, note: "Shi Xiaowu's book calls Yang Yantao his main teacher [xy-chuanxin]."}
   - {teacher: yu-hualong, student: yang-yantao, kind: disciple}
   - {teacher: yu-hualong, student: george-xu, kind: disciple}
   - {teacher: george-xu, student: neil-ripsky, kind: disciple}
@@ -2879,3 +2921,52 @@ links:
   - {teacher: "lu-yanzhi", student: "chen-gang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Shan Liang, Shan Bin, Chen Gang and others."}
   - {teacher: "yang-yantao", student: "hai-shengli", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
   - {teacher: "yang-guosheng", student: "hai-shengli", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
+  - {teacher: "ma-mengle", student: "ma-yingzhao", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "ma-mengle", student: "jin-yuetang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "ma-mengle", student: "ma-liyan", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "ma-mengle", student: "hai-huitong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named among the sixth generation of the Ma Xing line; the text does not name his teacher."}
+  - {teacher: "mai-xueli", student: "li-chunshen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "lu-huazhou", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "shi-jian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "lu-shigun", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "li-dianchen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "mai-xueli", student: "hai-hu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His seventh-generation student in Lushan."}
+  - {teacher: "yuan-hongliang", student: "ma-jinfu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "yuan-hongliang", student: "ma-yixiu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "yuan-hongliang", student: "you-wenming", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Later settled in Wuhan."}
+  - {teacher: "yuan-changqing", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Chen Bin learned directly from Yuan Changqing, skipping a generation."}
+  - {teacher: "lu-songgao", student: "li-zunxian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Named beside Li Zunsi as a separate person."}
+  - {teacher: "lu-songgao", student: "ling-hanxing", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-songgao", student: "wang-lantian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-songgao", student: "zhang-zhaoyuan", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-songgao", student: "luo-shimao", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-ruifang", student: "lu-zhide", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-ruifang", student: "lu-zhiwen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-ruifang", student: "lu-zhishan", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "deng-hongyi", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "tie-ziqiang", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "wan-along", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "wan-adong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "lu-yanzhi", student: "gong-dapeng-zhoukou", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "wang-shaoren", student: "wang-dong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "ma-yancai", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "ma-yiyong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "liu-zhiqi-zhoukou", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "shi-yaozu", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The west-bank passing-step big frame."}
+  - {teacher: "li-zunsi", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. He often went to learn from them."}
+  - {teacher: "yu-hualong", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. He often went to learn from them."}
+  - {teacher: "zhang-zibin", student: "qiu-yu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. His senior classmate under Zhang Zibin, whom Zhang asked Shi Xiaowu to teach."}
+  - {teacher: "yuan-changqing", student: "fang-laowen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu (踮步) line of Jiepai Street; the text writes Yuan Changqing and Ma Guanglin above Fang Laowen."}
+  - {teacher: "ma-guanglin", student: "fang-laowen", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line of Jiepai Street."}
+  - {teacher: "fang-laowen", student: "liu-tongyong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "fang-laowen", student: "ma-fuxian", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "fang-laowen", student: "meng-xianbin", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "fang-laowen", student: "zhang-xuemeng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line."}
+  - {teacher: "liu-tongyong", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "ma-fuxian", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "meng-xianbin", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "zhang-xuemeng", student: "zhang-fu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The text writes the four of them above Zhang Fu."}
+  - {teacher: "zhang-fu", student: "yang-junlu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1."}
+  - {teacher: "yang-junlu", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu line of Jiepai Street."}
+  - {teacher: "liu-tongyong", student: "yu-hualong", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. Liu Tongyong passed the dianbu line back to Yu Hualong in Shanghai; Yu taught him the Five Tigers Herding Sheep broadsword."}
+  - {teacher: "liu-tongyong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1. The dianbu Si Ba."}
