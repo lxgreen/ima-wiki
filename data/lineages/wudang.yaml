@@ -52,6 +52,12 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), February 2017"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=25713"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p436583 (Yeung, 7 February 2017). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-can-say-about-this"
+    title: "what can you say about this taiji for me? (forum thread)"
+    creators: [JoseFreitas]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=9354"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p159939 (JoseFreitas, 24 June 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -126,6 +132,7 @@ people:
   - {id: "yuan-weixin", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
   - {id: "xiong-weizheng", note: "Living. Sixteenth generation [bdbk-xuanwu-pai]."}
 
+  - {id: "wang-ping"}
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
   - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
@@ -182,3 +189,4 @@ links:
   - {teacher: "yuan-limin", student: "zhang-weihai", kind: "student", source: "bdbk-xuanwu-pai"}
   - {teacher: "yuan-limin", student: "yuan-weixin", kind: "student", source: "bdbk-xuanwu-pai"}
   - {teacher: "yuan-limin", student: "xiong-weizheng", kind: "student", source: "bdbk-xuanwu-pai"}
+  - {teacher: "you-xuande", student: "wang-ping", kind: "student", source: "rsf-can-say-about-this", note: "JoseFreitas."}
