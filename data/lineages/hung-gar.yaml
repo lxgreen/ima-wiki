@@ -387,6 +387,12 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), 1 January 2001"
     foundAt: "https://forum.kungfumagazine.com/t/ha-say-fu/979"
     changes: "Read in full on 2026-12-18 with the whole forum (10 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #4 by a member (name not kept when the forum moved in 2025): Chiu Kau taught Kwong Wing Lam."
+  - id: "tdb-zhengyi-or-quanzhen"
+    title: "Zhengyi or Quanzhen (forum thread)"
+    creators: [Tosti]
+    published: "The Dao Bums forum (thedaobums.com), October 2024"
+    foundAt: "https://www.thedaobums.com/topic/56278-zhengyi-or-quanzhen/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 1042632 (Tosti, 7 October 2024). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -489,6 +495,8 @@ people:
   - {id: "tse-ah-fook"}
   - {id: "ng-shiu-hong"}
   - {id: "raymond-wong"}
+  - {id: "cheung-shiu-pui"}
+  - {id: "michael-dillard"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -580,3 +588,5 @@ links:
   - {teacher: "chiu-kau", student: "kwong-wing-lam", kind: "student", source: "kfm-ha-say-fu"}
   - {teacher: "yc-wong", student: "raymond-wong", kind: "student", source: "kfm-molum-jr-william-fong", note: "Family. Son."}
   - {teacher: "wong-kei-ying", student: "wong-bil-hong", kind: "student", source: "kfm-attn-gwa-sow-chop", note: "Born 1841 by the post; later Wong Fei Hung."}
+  - {teacher: "ho-lap-tin", student: "cheung-shiu-pui", kind: "student", source: "tdb-zhengyi-or-quanzhen", note: "Tosti: Lineage chain."}
+  - {teacher: "cheung-shiu-pui", student: "michael-dillard", kind: "student", source: "tdb-zhengyi-or-quanzhen", note: "Tosti: The poster's teacher."}

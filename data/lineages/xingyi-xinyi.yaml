@@ -1866,6 +1866,30 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by NafAnal, 24 January 2002"
     foundAt: "https://forum.kungfumagazine.com/t/xingyi-in-london/8900"
     changes: "Read in full on 2026-12-18 with the whole forum (24 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #11 by Wong_Ying_Home: Ji Jian Cheng taught Paul Whitrod."
+  - id: "tdb-there-good-qigong-books"
+    title: "Are there any good Qigong books for beginners? (forum thread)"
+    creators: [Brian]
+    published: "The Dao Bums forum (thedaobums.com), January 2017"
+    foundAt: "https://www.thedaobums.com/topic/43162-are-there-any-good-qigong-books-for-beginners/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 733184 (Brian, 25 January 2017). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-spiritual-value-bagua-vs"
+    title: "Spiritual value Bagua.vs Tajiquan? (forum thread)"
+    creators: [Gerard]
+    published: "The Dao Bums forum (thedaobums.com), January 2015"
+    foundAt: "https://www.thedaobums.com/topic/37388-spiritual-value-baguavs-tajiquan/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 830623 (Gerard, 16 July 2018). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-lower-dantian-theory-damo"
+    title: "lower dantian theory by Damo Mitchell (forum thread)"
+    creators: [mjjbecker]
+    published: "The Dao Bums forum (thedaobums.com), October 2011"
+    foundAt: "https://www.thedaobums.com/topic/21190-lower-dantian-theory-by-damo-mitchell/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 301950 (mjjbecker, 30 October 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-damo-bodhidharma-s-xian"
+    title: "达摩先天功 Damo/Bodhidharma's Xian Tian Gong (forum thread)"
+    creators: [寒月 Hanyue]
+    published: "The Dao Bums forum (thedaobums.com), May 2012"
+    foundAt: "https://www.thedaobums.com/topic/23696-%E8%BE%BE%E6%91%A9%E5%85%88%E5%A4%A9%E5%8A%9F-damobodhidharmas-xian-tian-gong/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 340654 (寒月 Hanyue, 22 May 2012). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -2944,6 +2968,10 @@ people:
   - {id: "paul-whitrod"}
   - {id: "shi-henglin"}
   - {id: "han-jingyu"}
+  - {id: "michael-lomax"}
+  - {id: "roy-jenzen"}
+  - {id: "geoff-sweeting"}
+  - {id: "huo-cheng-guang"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4247,3 +4275,6 @@ links:
   - {teacher: "ji-jiancheng", student: "paul-whitrod", kind: "student", source: "kfm-xingyi-in-london", note: "Xingyi; Zhejiang."}
   - {teacher: "shi-henglin", student: "wang-xiangzhai", kind: "student", source: "kfm-shaolin-zhan-zhaung", note: "Xinyi ba."}
   - {teacher: "han-xingqiao", student: "han-jingyu", kind: "student", source: "kfm-zhang-zhuang", note: "Family. Son."}
+  - {teacher: "wang-juemin", student: "michael-lomax", kind: "student", source: "tdb-there-good-qigong-books", note: "Brian. Also: tdb-lower-dantian-theory-damo."}
+  - {teacher: "roy-jenzen", student: "geoff-sweeting", kind: "student", source: "tdb-spiritual-value-bagua-vs", note: "Gerard: Family: his uncle; Xingyi."}
+  - {teacher: "huo-cheng-guang", student: "wang-jiwu", kind: "other-art", source: "tdb-damo-bodhidharma-s-xian", note: "寒月 Hanyue: Daoist recluse; Wang Jiwu was his disciple in xiantian gong cultivation."}
