@@ -54,6 +54,12 @@ sources:
     published: "Quanzhou Evening News (泉州晚报), 2026-05-27"
     foundAt: "https://www.qzwb.com/gb/content/2026-05/27/content_9232990.htm"
     changes: "Read on 2026-12-14 while checking Fujian heritage bearers. Facts only; the text stays on the site."
+  - id: "cdk-yang-jwing-ming"
+    title: "Interview with Yang Jwing Ming"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 26 April 2022; an excerpt of an interview with Yang Jwing-Ming"
+    foundAt: "https://cookdingskitchen.blogspot.com/2022/04/interview-with-yang-jwing-ming.html"
+    changes: "Read in full on 2026-12-18 with the whole blog (all 2,743 posts of 2005-2026, from the blog's own feed, through the maintainer's browser; the blog is not reachable from the agent's network). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -113,6 +119,8 @@ people:
   - {id: "hong-ming"}
   - {id: "pan-chengmiao"}
   - {id: "pan-qiongqi"}
+  - {id: "cheng-gin-gsao"}
+  - {id: "yang-jwing-ming"}
 links:
   - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公). Also: bdbk-fang-qiniang."}
   - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
@@ -151,3 +159,4 @@ links:
   - {teacher: "zhang-yanghua", student: "zheng-wenlong", kind: "student", source: "bdbk-yongchun-white-crane"}
   - {teacher: "zhang-yanghua", student: "hong-ming", kind: "student", source: "bdbk-yongchun-white-crane"}
   - {teacher: "pan-chengmiao", student: "pan-qiongqi", kind: "student", source: "mnw-pan-qiongqi", note: "Family. Son. Yongchun White Crane, from 1978. Also: qzwb-pan-qiongqi (father and son; called the eleventh generation)."}
+  - {teacher: "cheng-gin-gsao", student: "yang-jwing-ming", kind: "student", source: "cdk-yang-jwing-ming", note: "From the age of fifteen."}
