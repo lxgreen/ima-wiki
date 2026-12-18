@@ -3569,6 +3569,36 @@ sources:
     published: "The Dao Bums forum (thedaobums.com), July 2015"
     foundAt: "https://www.thedaobums.com/topic/38937-temple-style-taiji-quan/"
     changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 665013 (Samoobramba, 3 January 2016). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-types-tai-chi-taiji"
+    title: "Types of Tai Chi/taiji (updated) (forum thread)"
+    creators: [steve]
+    published: "The Dao Bums forum (thedaobums.com), February 2009"
+    foundAt: "https://www.thedaobums.com/topic/8774-types-of-tai-chitaiji-updated/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 103646 (steve, 8 February 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-some-info-hu-yaozhen-2"
+    title: "Some Info on Hu Yaozhen (forum thread)"
+    creators: [oat1239]
+    published: "The Dao Bums forum (thedaobums.com), July 2011"
+    foundAt: "https://www.thedaobums.com/topic/19484-some-info-on-hu-yaozhen/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 274465 (oat1239, 16 July 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-anybody-tai-chi-understanding"
+    title: "Anybody with Tai Chi understanding, please check this out. (forum thread)"
+    creators: [Andrei]
+    published: "The Dao Bums forum (thedaobums.com), December 2009"
+    foundAt: "https://www.thedaobums.com/topic/12675-anybody-with-tai-chi-understanding-please-check-this-out/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 160952 (Andrei, 10 December 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-flying-phoenix-chi-kung"
+    title: "Flying Phoenix Chi Kung (forum thread)"
+    creators: [zen-bear]
+    published: "The Dao Bums forum (thedaobums.com), December 2009"
+    foundAt: "https://www.thedaobums.com/topic/12639-flying-phoenix-chi-kung/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 1013428 (zen-bear, 14 September 2023); 208558 (zen-bear, 20 August 2010); 222507 (zen-bear, 14 November 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-macau-wuji-qigong-association"
+    title: "Macau Wuji Qigong association (forum thread)"
+    creators: [Iskote]
+    published: "The Dao Bums forum (thedaobums.com), November 2009"
+    foundAt: "https://www.thedaobums.com/topic/12287-macau-wuji-qigong-association/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 154407 (Iskote, 8 November 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -4596,6 +4626,13 @@ people:
   - {id: "gao-fu"}
   - {id: "li-jinyan"}
   - {id: "eli-montaigue"}
+  - {id: "chen-jin-bao"}
+  - {id: "yuan-xiuchen"}
+  - {id: "chen-xian"}
+  - {id: "terry-dunn"}
+  - {id: "mary-chu"}
+  - {id: "roger-hirsh"}
+  - {id: "jan-diepersloot"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -5775,3 +5812,12 @@ links:
   - {teacher: "ben-lo", student: "steve-rose", kind: "student", source: "tdb-should-training-go-from", note: "Mark Foote."}
   - {teacher: "feng-zhiqiang", student: "zhang-maozhen", kind: "student", source: "tdb-discovering-internal-principles-through", note: "FluffyGuardian: Citing Zhang Maozhen's book."}
   - {teacher: "zheng-manqing", student: "waysun-liao", kind: "student", source: "tdb-temple-style-taiji-quan", note: "Samoobramba."}
+  - {teacher: "chen-panling", student: "chen-jin-bao", kind: "student", source: "tdb-types-tai-chi-taiji", note: "steve: One of Chen Pan Ling's senior students, in Taiwan."}
+  - {teacher: "yuan-xiuchen", student: "hu-yaozhen", kind: "student", source: "tdb-some-info-hu-yaozhen-2", note: "oat1239: Zi Lu style Taijiquan, in the account the post quotes."}
+  - {teacher: "feng-zhiqiang", student: "chen-xian", kind: "disciple", source: "tdb-anybody-tai-chi-understanding", note: "Andrei: Called his top disciple."}
+  - {teacher: "abraham-liu", student: "terry-dunn", kind: "student", source: "tdb-flying-phoenix-chi-kung", note: "zen-bear: 1980 to 1992; the poster, who signs as Terry Dunn."}
+  - {teacher: "ben-lo", student: "terry-dunn", kind: "student", source: "tdb-flying-phoenix-chi-kung", note: "zen-bear: 13 summer retreats; the poster."}
+  - {teacher: "william-cc-chen", student: "terry-dunn", kind: "student", source: "tdb-flying-phoenix-chi-kung", note: "zen-bear: His current teacher; the poster."}
+  - {teacher: "dong-yingjie", student: "mary-chu", kind: "student", source: "tdb-flying-phoenix-chi-kung", note: "zen-bear: Yang style; also written Mary Chou."}
+  - {teacher: "tung-kai-ying", student: "roger-hirsh", kind: "student", source: "tdb-flying-phoenix-chi-kung", note: "zen-bear: Advanced student."}
+  - {teacher: "cai-songfang", student: "jan-diepersloot", kind: "informal", source: "tdb-macau-wuji-qigong-association", note: "Iskote: Studied under him to some extent."}

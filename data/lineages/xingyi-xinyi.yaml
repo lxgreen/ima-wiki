@@ -1890,6 +1890,36 @@ sources:
     published: "The Dao Bums forum (thedaobums.com), May 2012"
     foundAt: "https://www.thedaobums.com/topic/23696-%E8%BE%BE%E6%91%A9%E5%85%88%E5%A4%A9%E5%8A%9F-damobodhidharmas-xian-tian-gong/"
     changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 340654 (寒月 Hanyue, 22 May 2012). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-authentic-xingyiquan-master-gong"
+    title: "Authentic Xingyiquan by Master Gong Zhong Xiang (forum thread)"
+    creators: [Franklin]
+    published: "The Dao Bums forum (thedaobums.com), January 2012"
+    foundAt: "https://www.thedaobums.com/topic/22227-authentic-xingyiquan-by-master-gong-zhong-xiang/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 316562 (Franklin, 12 January 2012). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-some-info-hu-yaozhen"
+    title: "Some Info on Hu Yaozhen (forum thread)"
+    creators: [oat1239]
+    published: "The Dao Bums forum (thedaobums.com), July 2011"
+    foundAt: "https://www.thedaobums.com/topic/19484-some-info-on-hu-yaozhen/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 274465 (oat1239, 16 July 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-hsing-ba-gua-bk"
+    title: "Hsing-I and Ba Gua of BK Frantzis (forum thread)"
+    creators: [JessOBrien]
+    published: "The Dao Bums forum (thedaobums.com), March 2011"
+    foundAt: "https://www.thedaobums.com/topic/17651-hsing-i-and-ba-gua-of-bk-frantzis/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 250246 (JessOBrien, 21 March 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-flying-phoenix-chi-kung-2"
+    title: "Flying Phoenix Chi Kung (forum thread)"
+    creators: [zen-bear]
+    published: "The Dao Bums forum (thedaobums.com), December 2009"
+    foundAt: "https://www.thedaobums.com/topic/12639-flying-phoenix-chi-kung/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 211555 (zen-bear, 4 September 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tdb-martial-motivation-link-rare"
+    title: "Martial Motivation and link to rare Zhan Zhuang information. (forum thread)"
+    creators: [Pranaman]
+    published: "The Dao Bums forum (thedaobums.com), January 2009"
+    foundAt: "https://www.thedaobums.com/topic/8598-martial-motivation-and-link-to-rare-zhan-zhuang-information/"
+    changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 100113 (Pranaman, 18 January 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -2972,6 +3002,11 @@ people:
   - {id: "roy-jenzen"}
   - {id: "geoff-sweeting"}
   - {id: "huo-cheng-guang"}
+  - {id: "gong-zong-xiang"}
+  - {id: "dai-wenjun"}
+  - {id: "stu-charno"}
+  - {id: "jeff-pfeiffer"}
+  - {id: "gregory-fong"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4278,3 +4313,11 @@ links:
   - {teacher: "wang-juemin", student: "michael-lomax", kind: "student", source: "tdb-there-good-qigong-books", note: "Brian. Also: tdb-lower-dantian-theory-damo."}
   - {teacher: "roy-jenzen", student: "geoff-sweeting", kind: "student", source: "tdb-spiritual-value-bagua-vs", note: "Gerard: Family: his uncle; Xingyi."}
   - {teacher: "huo-cheng-guang", student: "wang-jiwu", kind: "other-art", source: "tdb-damo-bodhidharma-s-xian", note: "寒月 Hanyue: Daoist recluse; Wang Jiwu was his disciple in xiantian gong cultivation."}
+  - {teacher: "chu-guiting", student: "gong-zong-xiang", kind: "student", source: "tdb-authentic-xingyiquan-master-gong", note: "Franklin: Xing Yi, Taiji and Xing Yi Ba Gua for 20 to 30 years; the poster's teacher."}
+  - {teacher: "huo-cheng-guang", student: "peng-tingjun", kind: "disciple", source: "tdb-some-info-hu-yaozhen", note: "oat1239: The post quotes Hu Yaozhen's 1959 preface: Peng Tingjun was a disciple of the old Daoist recluse Huo Chengguang."}
+  - {teacher: "dai-wenjun", student: "hu-yaozhen", kind: "student", source: "tdb-some-info-hu-yaozhen", note: "oat1239: Xin Yi master, in the account the post quotes."}
+  - {teacher: "hu-yaozhen", student: "qin-zhongsan", kind: "disciple", source: "tdb-some-info-hu-yaozhen", note: "oat1239: Named among his most accomplished disciples, in the account the post quotes."}
+  - {teacher: "li-yunshan", student: "liu-hungchieh", kind: "student", source: "tdb-hsing-ba-gua-bk", note: "JessOBrien: His Hsing-I teacher, as the post says."}
+  - {teacher: "kenny-gong", student: "stu-charno", kind: "student", source: "tdb-flying-phoenix-chi-kung-2", note: "zen-bear: One of Kenny Gong's senior students; taught Hsing-Yi in Venice, California."}
+  - {teacher: "stu-charno", student: "jeff-pfeiffer", kind: "student", source: "tdb-flying-phoenix-chi-kung-2", note: "zen-bear."}
+  - {teacher: "yu-yongnian", student: "gregory-fong", kind: "student", source: "tdb-martial-motivation-link-rare", note: "Pranaman: Learned from Yu Yong Nian for some time."}
