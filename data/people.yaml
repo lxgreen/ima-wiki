@@ -1732,7 +1732,7 @@ people:
       - {text: "Widely considered the originator of Xingyiquan; he created Xinyiquan, its precursor.", sources: [wp-ji-jike]}
       - {text: "Based the art's fundamentals on the spear techniques for which he was known.", sources: [wp-ji-jike]}
   - {id: "ji-yulin", name: "Ji Yulin", alsoKnownAs: ["季玉林"]}
-  - {id: "jia-baoshou", name: "Jia Baoshou", alsoKnownAs: ["贾保寿"]}
+  - {id: "jia-baoshou", name: "Jia Baoshou", alsoKnownAs: ["贾保寿"], born: 1936, died: 2023, yearsSource: "xingyi-xinyi/hu-zhongzhi-jia-baoshou", bornSource: "xingyi-xinyi/sohu-jia-baoshou"}
   - {id: "jia-chunyuan", name: "Jia Chunyuan"}
   - {id: "jia-chunyuen", name: "Jia Chunyuen"}
   - {id: "jia-dajun", name: "Jia Dajun"}
