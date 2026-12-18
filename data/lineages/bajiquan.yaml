@@ -387,6 +387,21 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2025"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=31350"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p538772 (Bob, 15 December 2025). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "mt-baguazhang-fighting-techniques"
+    title: "Baguazhang Fighting Techniques?"
+    published: "MartialTalk forum (martialtalk.com), thread started by lianxi, 18 May 2018"
+    foundAt: "https://www.martialtalk.com/threads/baguazhang-fighting-techniques.126932/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (53 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1902934 by lianxi: Ge Chunyan taught Zhang Ziyi; post 1950557 by Kung Fu Wang: Ma Yingtu taught Cao Yanhai, Guo Changsheng taught Cao Yanhai, Sun Lutang taught Cao Yanhai, Tang Shilin taught Hu Fengshan, Sun Lutang taught Hu Fengshan, Sun Lutang taught Ma Chengzhi, Yang Mingzhai taught Zhu Zhenglin, Ma Jinbiao taught Wan Changsheng."
+  - id: "mt-chen-style-basics-series-zuoyou"
+    title: "Chen Style Basics Series -- Zuǒyòu chājiǎo (left and right rub with heel)"
+    published: "MartialTalk forum (martialtalk.com), thread started by Appledog, 2 November 2024"
+    foundAt: "https://www.martialtalk.com/threads/chen-style-basics-series-zuoyou-chajiao-left-and-right-rub-with-heel.139224/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (90 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2167560 by Kung Fu Wang: Wei Shaotang taught Su Quanming, Liu Yuanchao taught Su Quanming."
+  - id: "mt-df-analize-elbows"
+    title: "DF: Analize ELBOWS..."
+    published: "MartialTalk forum (martialtalk.com), thread started by Clark Kent, 17 January 2009"
+    foundAt: "https://www.martialtalk.com/threads/df-analize-elbows.71931/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (11 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1145563 by Xue Sheng: Han Longquan taught Lu Baochun, Han Longquan 1917-1985."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -528,6 +543,9 @@ people:
   - {id: "vincent-mei"}
   - {id: "yang-kuishan"}
   - {id: "jorge-perez"}
+  - {id: "sun-lutang"}
+  - {id: "liu-yuanchao"}
+  - {id: "su-quanming"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -665,3 +683,7 @@ links:
   - {teacher: "chen-changlin", student: "vincent-mei", kind: "student", source: "rsf-drunken-boxing-podcast-038", note: "wushutiger."}
   - {teacher: "li-shuwen", student: "yang-kuishan", kind: "student", source: "rsf-chen-yang-tai-chi-3", note: "zrm."}
   - {teacher: "xu-ji", student: "jorge-perez", kind: "disciple", source: "rsf-adam-hsu-applications", note: "Bob: Quoting a video description; the post names no art."}
+  - {teacher: "ma-yingtu", student: "cao-yanhai", kind: "student", source: "mt-baguazhang-fighting-techniques", note: "Tongbei."}
+  - {teacher: "sun-lutang", student: "cao-yanhai", kind: "student", source: "mt-baguazhang-fighting-techniques", note: "Later."}
+  - {teacher: "han-longquan", student: "lu-baochun", kind: "student", source: "mt-df-analize-elbows", note: "Bajiquan."}
+  - {teacher: "liu-yuanchao", student: "su-quanming", kind: "student", source: "mt-chen-style-basics-series-zuoyou", note: "Bajiquan."}

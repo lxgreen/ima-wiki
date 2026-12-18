@@ -112,6 +112,36 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 15 June 2012; quotes \"A Brief Discussion of Liu He Ba Fa\" by Xiaoling Liu on wudanglongmen.com"
     foundAt: "https://cookdingskitchen.blogspot.com/2012/06/six-harmonies-and-eight-methods-boxing.html"
     changes: "Read in full on 2026-12-18 with the whole blog (all 2,743 posts of 2005-2026, from the blog's own feed, through the maintainer's browser; the blog is not reachable from the agent's network). Facts only; the text stays on the site."
+  - id: "mt-liuhebafa-grandmaster"
+    title: "Liuhebafa Grandmaster"
+    published: "MartialTalk forum (martialtalk.com), thread started by blindsage, 3 December 2012"
+    foundAt: "https://www.martialtalk.com/threads/liuhebafa-grandmaster.106542/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (2 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1533641 by Xue Sheng: Chan Yik Yan taught Mok Kei Fai, Yan Guoxing taught Wu Yihui, Chen Guangdi taught Wu Yihui."
+  - id: "mt-adding-a-little-more-yang"
+    title: "Adding a little more Yang to the Moy Taoist Style"
+    published: "MartialTalk forum (martialtalk.com), thread started by JusThis, 8 June 2018"
+    foundAt: "https://www.martialtalk.com/threads/adding-a-little-more-yang-to-the-moy-taoist-style.127107/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (26 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1975734 by Ching Chung Kwai: Wu Yihui taught Leung Tse Peng, Yu Pengshi taught Leung Tse Peng, Jiang Xinshan taught Leung Tse Peng, Dong Yingjie taught Sun Di, Chen Weiming taught Sun Di."
+  - id: "mt-taijiquan-t-ai-chi-ch"
+    title: "Taijiquan (T'ai Chi Ch'u\"an)"
+    published: "MartialTalk forum (martialtalk.com), thread started by Bob Hubbard, 12 August 2001"
+    foundAt: "https://www.martialtalk.com/threads/taijiquan-tai-chi-chu-an.18/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (33 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 6661 by Chiduce: Wu Yihui 1887-1961."
+  - id: "mt-liu-he-ba-fa"
+    title: "Liu He Ba Fa"
+    published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 11 March 2006"
+    foundAt: "https://www.martialtalk.com/threads/liu-he-ba-fa.31771/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (160 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 670553 by oxy: Wu Yihui taught Chan Yik Yan; post 1437484 by arashikage1: Chan Yik Yan taught Choi Wai Lun."
+  - id: "mt-taoist-tai-chi-society-new"
+    title: "Taoist Tai Chi Society New April Class for Beginners (Buffalo NY)"
+    published: "MartialTalk forum (martialtalk.com), thread started by DaPoets, 13 March 2008"
+    foundAt: "https://www.martialtalk.com/threads/taoist-tai-chi-society-new-april-class-for-beginners-buffalo-ny.61077/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (52 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 944867 by DaPoets: Sun Di taught Moy Lin Shin, Leung Tse Peng 1900-1974."
+  - id: "mt-lok-hup-ba-fa-luihebafa"
+    title: "Lok Hup Ba Fa (luihebafa)"
+    published: "MartialTalk forum (martialtalk.com), thread started by DaPoets, 15 April 2008"
+    foundAt: "https://www.martialtalk.com/threads/lok-hup-ba-fa-luihebafa.62236/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (65 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 998549 by DaPoets: Leung Tse Peng taught John Chung Li, Leung Tse Peng taught Moy Lin Shin."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -174,6 +204,12 @@ people:
   - {id: "zhang-wenguang"}
   - {id: "he-fusheng"}
   - {id: "jiang-haoquan"}
+  - {id: "chen-yik-yan"}
+  - {id: "yan-guoxing"}
+  - {id: "yu-pengshi"}
+  - {id: "jiang-xinshan"}
+  - {id: "john-chung-li"}
+  - {id: "moy-lin-shin"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -220,3 +256,10 @@ links:
   - {teacher: "wu-yihui", student: "zhang-wenguang", kind: "student", source: "cdk-liuhebafa", note: "Named among his top students."}
   - {teacher: "wu-yihui", student: "he-fusheng", kind: "student", source: "cdk-liuhebafa", note: "Named among his top students."}
   - {teacher: "wu-yihui", student: "jiang-haoquan", kind: "student", source: "cdk-liuhebafa", note: "Named among his top students."}
+  - {teacher: "wu-yihui", student: "chen-yik-yan", kind: "student", source: "mt-liu-he-ba-fa", note: "Longest time with Wu Yihui."}
+  - {teacher: "chen-yik-yan", student: "mok-kei-fai", kind: "student", source: "mt-liuhebafa-grandmaster"}
+  - {teacher: "yan-guoxing", student: "wu-yihui", kind: "student", source: "mt-liuhebafa-grandmaster"}
+  - {teacher: "yu-pengshi", student: "liang-zipeng", kind: "student", source: "mt-adding-a-little-more-yang", note: "The poster cites Kwan 2013."}
+  - {teacher: "jiang-xinshan", student: "liang-zipeng", kind: "student", source: "mt-adding-a-little-more-yang", note: "The poster cites Kwan 2013."}
+  - {teacher: "liang-zipeng", student: "john-chung-li", kind: "student", source: "mt-lok-hup-ba-fa-luihebafa", note: "Liuhebafa (Lok Hup Ba Fa); spelled Liang Tzu-peng in the post."}
+  - {teacher: "liang-zipeng", student: "moy-lin-shin", kind: "student", source: "mt-lok-hup-ba-fa-luihebafa", note: "Liuhebafa (Lok Hup Ba Fa); spelled Liang Tzu-peng in the post."}

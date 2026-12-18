@@ -162,6 +162,46 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2017"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=26605"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p452074 (marvin8, 29 November 2017). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "mt-looking-for-kung-fu-in"
+    title: "Looking for Kung fu in the Federal Way/Kent, Washington area."
+    published: "MartialTalk forum (martialtalk.com), thread started by shadowfox, 23 January 2014"
+    foundAt: "https://www.martialtalk.com/threads/looking-for-kung-fu-in-the-federal-way-kent-washington-area.113517/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (14 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1621256 by Flying Crane: Lam Sai Wing taught Ng Siu Chun."
+  - id: "mt-yip-man-s-curriculum-changes"
+    title: "Yip Man's curriculum changes"
+    published: "MartialTalk forum (martialtalk.com), thread started by DanT, 20 January 2017"
+    foundAt: "https://www.martialtalk.com/threads/yip-mans-curriculum-changes.123360/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (681 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1813891 by Nobody Important: Wong Fei Hung taught Choy Fung Loong, Chan Wah Shun taught Choy Fung Loong."
+  - id: "mt-looking-at-schools-locally"
+    title: "Looking at schools locally"
+    published: "MartialTalk forum (martialtalk.com), thread started by MetalBoar, 25 April 2021"
+    foundAt: "https://www.martialtalk.com/threads/looking-at-schools-locally.132734/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (30 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2036026 by Flying Crane: Bucksam Kong taught Peter Pena."
+  - id: "mt-how-much-has-been-lost"
+    title: "How much has been lost"
+    published: "MartialTalk forum (martialtalk.com), thread started by lonecoyote, 10 September 2004"
+    foundAt: "https://www.martialtalk.com/threads/how-much-has-been-lost.17227/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (46 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 289148 by Black Tiger Fist: Wong Fei Hung taught Wong Cheung."
+  - id: "mt-need-advice-on-choosing-a"
+    title: "Need advice on choosing a school"
+    published: "MartialTalk forum (martialtalk.com), thread started by HandsOfStone, 28 April 2005"
+    foundAt: "https://www.martialtalk.com/threads/need-advice-on-choosing-a-school.23782/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (10 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 385802 by HandsOfStone: Paul Vizzio taught Peter Pena, Yee Chi Wai taught Peter Pena, Chan Wai Gung taught Peter Pena; post 385807 by HandsOfStone: Ruhu Zhu taught Quang Lam."
+  - id: "mt-hung-gar-move-point-at"
+    title: "Hung Gar move; Point at Central Plain"
+    published: "MartialTalk forum (martialtalk.com), thread started by brianlkennedy, 26 June 2007"
+    foundAt: "https://www.martialtalk.com/threads/hung-gar-move-point-at-central-plain.51741/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (3 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 813008 by brianlkennedy: Lam Sai Wing 1861-1942."
+  - id: "mt-sifu-shaif-hung-ga-tiger"
+    title: "Sifu Shaif Hung Ga tiger crane form."
+    published: "MartialTalk forum (martialtalk.com), thread started by Brian R. VanCise, 19 February 2008"
+    foundAt: "https://www.martialtalk.com/threads/sifu-shaif-hung-ga-tiger-crane-form.60263/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (23 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 933138 by Nebuchadnezzar: Yee Chi Wai taught Sharif Bey."
+  - id: "mt-what-forms-are-in-your"
+    title: "What forms are in your Style?"
+    published: "MartialTalk forum (martialtalk.com), thread started by bowser666, 3 July 2008"
+    foundAt: "https://www.martialtalk.com/threads/what-forms-are-in-your-style.65149/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (64 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1005523 by LanJie: Liu Shao Liang taught Lee Yun Jian, Lee Yun Jian taught Eddie Chong; post 1005544 by LanJie: Fung Ping Wai taught Wong Cheung, Wong Fei Hung taught Wong Cheung; post 1005554 by LanJie: Jow Hung taught Jow Lung, Choy Kau taught Jow Lung; post 1681443 by kuniggety: Kam Yuen taught Steven Baugh."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -219,6 +259,16 @@ people:
   - {id: "david-chin"}
   - {id: "cheung-yee-keung"}
   - {id: "yeung-ma-lee"}
+  - {id: "bucksam-kong"}
+  - {id: "peter-pena"}
+  - {id: "wong-cheung"}
+  - {id: "jow-hung"}
+  - {id: "jow-lung"}
+  - {id: "choy-kau"}
+  - {id: "ng-siu-chun"}
+  - {id: "yee-chi-wai"}
+  - {id: "sharif-bey"}
+  - {id: "choy-fung-loong"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -262,3 +312,11 @@ links:
   - {teacher: "mar-sik", student: "david-chin", kind: "disciple", source: "rsf-david-chin-1959", note: "lamiania: From 1955 to 1962, as the post says."}
   - {teacher: "chan-hon-chung", student: "cheung-yee-keung", kind: "student", source: "rsf-hung-gar-bridge-hand", note: "phil b."}
   - {teacher: "yeung-ma-lee", student: "jim-uglow", kind: "student", source: "rsf-yang-2-person-sanshou", note: "marvin8: Quoting a video description."}
+  - {teacher: "bucksam-kong", student: "peter-pena", kind: "student", source: "mt-looking-at-schools-locally", note: "\"If I remember correctly\"."}
+  - {teacher: "wong-fei-hung", student: "wong-cheung", kind: "student", source: "mt-what-forms-are-in-your", note: "Quoting Carisi. Also: mt-how-much-has-been-lost."}
+  - {teacher: "jow-hung", student: "jow-lung", kind: "student", source: "mt-what-forms-are-in-your", note: "Family. Uncle; Hung Gar."}
+  - {teacher: "choy-kau", student: "jow-lung", kind: "student", source: "mt-what-forms-are-in-your", note: "Choy Gar."}
+  - {teacher: "lam-sai-wing", student: "ng-siu-chun", kind: "student", source: "mt-looking-for-kung-fu-in"}
+  - {teacher: "yee-chi-wai", student: "sharif-bey", kind: "disciple", source: "mt-sifu-shaif-hung-ga-tiger", note: "Hung Ga."}
+  - {teacher: "yee-chi-wai", student: "peter-pena", kind: "disciple", source: "mt-need-advice-on-choosing-a", note: "Hung Ga, from 1987; made a disciple in 1992."}
+  - {teacher: "wong-fei-hung", student: "choy-fung-loong", kind: "disciple", source: "mt-yip-man-s-curriculum-changes", note: "Hung Gar."}

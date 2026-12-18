@@ -70,6 +70,11 @@ sources:
     published: "Taiji Forum (taiji-forum.com), 9 February 2017"
     foundAt: "https://taiji-forum.com/taiji-forum-2017/gordon-faulkner/"
     changes: "Read in full on 2026-12-18 with the whole site (all 603 posts and pages). Facts only; the text stays on the site."
+  - id: "mt-fu-style-baguazhang"
+    title: "Fu style Baguazhang"
+    published: "MartialTalk forum (martialtalk.com), thread started by oaktree, 6 September 2010"
+    foundAt: "https://www.martialtalk.com/threads/fu-style-baguazhang.90142/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (3 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1321350 by oaktree: Song Weiyi taught Fu Zhensong."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -148,6 +153,8 @@ people:
   - {id: "guo-shenghai"}
   - {id: "ma-baoguo"}
   - {id: "gordon-faulkner"}
+  - {id: "song-weiyi"}
+  - {id: "fu-zhensong"}
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
   - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
@@ -207,3 +214,4 @@ links:
   - {teacher: "you-xuande", student: "wang-ping", kind: "student", source: "rsf-can-say-about-this", note: "JoseFreitas."}
   - {teacher: "guo-shenghai", student: "ma-baoguo", kind: "student", source: "rsf-master-ma-baoguo-hunyuan", note: "Bob: Quoting a video description, which says Wudang and Emei arts."}
   - {teacher: "you-xuande", student: "gordon-faulkner", kind: "disciple", source: "tf-gordon-faulkner", note: "Wudang boxing, 15th generation."}
+  - {teacher: "song-weiyi", student: "fu-zhensong", kind: "student", source: "mt-fu-style-baguazhang", note: "Wudang sword."}
