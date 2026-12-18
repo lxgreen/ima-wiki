@@ -793,12 +793,6 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), December 2024"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=31121"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p536356 (D_Glenn, 8 December 2024). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
-  - id: "rsf-greatest-taiji-skill-i"
-    title: "greatest taiji skill i've felt (forum thread)"
-    creators: [escrima]
-    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), May 2008"
-    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=423"
-    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p44302 (escrima, 29 November 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "rsf-connection-between-yy-bgz"
     title: "The Connection Between YY BGZ, BGZ and XYLHQ (forum thread)"
     creators: [Dai Zhi Qiang, salcanzonieri]
@@ -1123,12 +1117,6 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), May 2011"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=12851"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p221871 (dacheng, 20 May 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
-  - id: "rsf-gao-style-bgz-new"
-    title: "Gao style BGZ new clips (forum thread)"
-    creators: [Hanan]
-    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2011"
-    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=13122"
-    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p226429 (Hanan, 15 June 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "rsf-bagua-from-gong-baotian"
     title: "Bagua from Gong BaoTian/Wang Zhuangfei  line in Fremont,CA. (forum thread)"
     creators: [thebaguakid]
@@ -1586,7 +1574,6 @@ people:
   - {id: "marcus-brinkman"}
   - {id: "li-yuanzhi"}
   - {id: "liu-xinghan"}
-  - {id: "bernie-langan"}
   - {id: "ren-zhizhong"}
   - {id: "ren-zhihe"}
   - {id: "ren-shunan"}
@@ -1646,7 +1633,6 @@ people:
   - {id: "tian-keyan"}
   - {id: "wang-fengming"}
   - {id: "zhang-yunlong"}
-  - {id: "aarvo-tacker"}
   - {id: "peng-xinyuan"}
   - {id: "zou-zenghua"}
   - {id: "zhang-shouheng"}
@@ -1993,9 +1979,9 @@ links:
   - {teacher: "rose-li", student: "alan-peatfield", kind: "student", source: "rsf-yin-style-baguazhang-dublin", note: "Alan Peatfield: his own post; also Bruce Frantzis, Dr Xie (Yin bagua qigong)."}
   - {teacher: "bruce-frantzis", student: "alan-peatfield", kind: "student", source: "rsf-yin-style-baguazhang-dublin", note: "Alan Peatfield."}
   - {teacher: "tim-cartmell", student: "shane-lindsay", kind: "student", source: "rsf-baguazhang-nm-or-el", note: "Shane_Lindsay: his own post, about 8 years."}
-  - {teacher: "wang-wenkui", student: "wang-zhengting", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui."}
+  - {teacher: "wang-wenkui", student: "wang-zhengting", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm."}
   - {teacher: "wang-wenkui", student: "bai-yucai", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm."}
-  - {teacher: "liu-bin", student: "wang-wenkui", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui."}
+  - {teacher: "liu-bin", student: "wang-wenkui", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm."}
   - {teacher: "liu-bin", student: "xu-zhenbiao", kind: "student", source: "rsf-s-this-baguazhang-master", note: "meeks: \"Xu Zhen Biu (or perhaps Xu Zhen Biao)\"."}
   - {teacher: "xu-zhenbiao", student: "yang-guotai", kind: "student", source: "rsf-s-this-baguazhang-master", note: "meeks."}
   - {teacher: "li-ziming", student: "gu-jianqiang", kind: "student", source: "rsf-bagua-zhang-xian", note: "edededed: From a web search; earlier Cheng Tinghua and Liu Fengchun lines."}
@@ -2006,10 +1992,8 @@ links:
   - {teacher: "hong-yixiang", student: "marcus-brinkman", kind: "student", source: "rsf-recommend-taiwan-2", note: "bandoeagle."}
   - {teacher: "luo-dexiu", student: "marcus-brinkman", kind: "student", source: "rsf-recommend-taiwan-2", note: "bandoeagle."}
   - {teacher: "liu-dekuan", student: "li-yuanzhi", kind: "student", source: "rsf-ba-gua-taiji-quan", note: "Bao: Bagua taiji."}
-  - {teacher: "cheng-tinghua", student: "liu-bin", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui."}
   - {teacher: "liu-bin", student: "liu-xinghan", kind: "disciple", source: "rsf-which-masters-wrote-books", note: "edededed: Cheng style."}
   - {teacher: "liu-bin", student: "sun-lutang", kind: "student", source: "rsf-chuan-zhang-piercing-palm", note: "neijia_boxer: Under both Cheng and Liu Bin."}
-  - {teacher: "bruce-frantzis", student: "bernie-langan", kind: "student", source: "rsf-greatest-taiji-skill-i", note: "escrima: \"Former student of BKF\"; the post names no art."}
   - {teacher: "xiao-haibo", student: "cheng-yougong", kind: "student", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Quoting a translated article."}
   - {teacher: "li-zhenqing", student: "ren-zhizhong", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Ren Zhicheng's brother; quoting a translated article."}
   - {teacher: "li-zhenqing", student: "ren-zhihe", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Ren Zhicheng's brother; quoting a translated article."}
@@ -2089,7 +2073,6 @@ links:
   - {teacher: "tian-hui", student: "tian-keyan", kind: "student", source: "rsf-make-introductory-clip-art", note: "D_Glenn: Family. His son, as the post says."}
   - {teacher: "liu-xinghan", student: "wang-fengming", kind: "disciple", source: "rsf-chen-style-taijiquan-silk", note: "charles: Quoting a teacher's profile."}
   - {teacher: "yang-hongchen", student: "zhang-yunlong", kind: "student", source: "rsf-xin-yi-liu-he-2", note: "dacheng: Wang Xuanjie from 1990, Yang Hongchen from 2004, as the post says."}
-  - {teacher: "luo-dexiu", student: "aarvo-tacker", kind: "student", source: "rsf-gao-style-bgz-new", note: "Hanan: One of his first-generation students in Taiwan, as the post says."}
   - {teacher: "wang-zhuangfei", student: "peng-xinyuan", kind: "student", source: "rsf-bagua-from-gong-baotian", note: "thebaguakid: A lineage the poster gives."}
   - {teacher: "wang-hanzhi", student: "zou-zenghua", kind: "student", source: "rsf-bagua-from-gong-baotian", note: "thebaguakid: A lineage the poster gives."}
   - {teacher: "peng-xinyuan", student: "zou-zenghua", kind: "student", source: "rsf-bagua-from-gong-baotian", note: "thebaguakid: A lineage the poster gives."}
