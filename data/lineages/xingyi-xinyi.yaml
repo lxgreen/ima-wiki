@@ -988,11 +988,11 @@ sources:
     foundAt: "https://www.piercingcloud.com/our-instructors.html"
     changes: "Read on 2026-12-17. The school's own account of its instructors: attributed, not asserted. Used: Kevin Wallbridge has trained since 1985 (Northern Shaolin, Zhaquan, Yang and Chen taijiquan, Henan and Hebei xingyi, several baguazhang styles, qigong); his teachers are the late Xu Gongwei, a graduate of the Nanjing Guoshu institute, and Sam Masich, with whom he trained the complete Yang taijiquan curriculum; he co-founded the Academy of Classical Oriental Sciences (Chinese medicine). Facts only."
   - id: "xy-chuanxin"
-    title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), chapter 1, section 2 (薪火相传) and figures 1-3 (马兴一脉传承图, the line of Ma Xing), 1-4 (张志诚一脉传承图, the line of Zhang Zhicheng) and 1-5 (周口两岸心意拳传承图, Xinyi on both banks of Zhoukou)"
+    title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), the free preview: three prefaces (by Qiao Fengjie, Yang Xiangquan and Li Zijian), the author's preface, chapter 1 (section 2, 薪火相传), chapter 2 sections 1-3, and figures 1-3 (马兴一脉传承图, the line of Ma Xing), 1-4 (张志诚一脉传承图, the line of Zhang Zhicheng) and 1-5 (周口两岸心意拳传承图, Xinyi on both banks of Zhoukou)"
     creators: ["Shi Xiaowu"]
     published: "北京科学技术出版社 (Beijing Science and Technology Press), 2026, ISBN 978-7-5714-4798-4"
     foundAt: "https://weread.qq.com/web/reader/bc0322a0813abc32bg0117b3k45c322601945c48cce2e120"
-    changes: "Read on 2026-12-18. Figure 1-3 counts generations from Ma Xueli (first) down to an eighth. Figure 1-5 runs from the fifth generation (Li Haishen, Mai Zhuangtu) to Shi Xiaowu, the author, in the tenth, and lists 104 of his students below. Section 2 of chapter 1 (薪火相传) gives the same lines in prose with more names, and the author's own teachers branch by branch; it relies on Wang Jing's 2006 master's thesis (Henan University) and the author's own master's thesis on the oral history of Zhoukou Xinyi. Several boxes name more than one person under one arrow; links from such a box are drawn to each person named in it. The author's own line: attributed, not asserted."
+    changes: "Read on 2026-12-18. Figure 1-3 counts generations from Ma Xueli (first) down to an eighth. Figure 1-5 runs from the fifth generation (Li Haishen, Mai Zhuangtu) to Shi Xiaowu, the author, in the tenth, and lists 104 of his students below. Section 2 of chapter 1 (薪火相传) gives the same lines in prose with more names, and the author's own teachers branch by branch; it relies on Wang Jing's 2006 master's thesis (Henan University) and the author's own master's thesis on the oral history of Zhoukou Xinyi. Several boxes name more than one person under one arrow; links from such a box are drawn to each person named in it. The author's own line: attributed, not asserted. The prefaces and chapter 2 (sections 1-3) were read on the same day; facts from a preface are the preface writer's, cited by preface."
   - id: "bdbk-xinyi-chuanxin"
     title: "\"拳道薪传丛书：心意传薪――心意六合拳实录\", Baidu Baike"
     published: "Baidu Baike entry on Shi Xiaowu's book (北京科学技术出版社, 2026, ISBN 9787571447984), citing Dangdang"
@@ -1692,6 +1692,11 @@ people:
   - {id: "yang-guosheng"}
   - {id: "mai-yong"}
   - {id: "mai-wei"}
+  - {id: "gai-guocheng", note: "The author's preface names him a teacher who taught the author the systems of both Zhoukou banks, Henan and Hexi [xy-chuanxin]."}
+  - {id: "yang-shaotong", note: "Taught Song Guobin Tantui and Shaolin boxing at the Wansheng escort agency in Zhoukou, says Yang Xiangquan's preface to Shi Xiaowu's book [xy-chuanxin]."}
+  - {id: "yao-jinsong", note: "Doctor of biology in Shanghai, a student of Li Zunsi; studied Tibetan Buddhism in Sichuan and Tibet [xy-chuanxin]."}
+  - {id: "ma-renshan", note: "Hui. His grandfather, an imam surnamed Ma, learned Xinyi from Ma Meihu in Luoyang and from Mai Zhuangtu in Lushan, and left a hand-copied boxing manual; he gave Shi Xiaowu pointers [xy-chuanxin]."}
+  - {id: "yang-shixian", note: "Shi Xiaowu calls him his grand-teacher (师爷); the source of a story about Yang Xianglin [xy-chuanxin]."}
   - {id: "ma-si-longzi"}
   - {id: "ma-xiaoliang-2"}
   - {id: "ma-xiaolin"}
@@ -2687,7 +2692,7 @@ links:
   - {teacher: "yuan-fengyi", student: "shang-xueli", kind: "student", source: "xy-chuanxin"}
   - {teacher: "yuan-fengyi", student: "yang-dianqing", kind: "student", source: "xy-chuanxin"}
   - {teacher: "yuan-fengyi", student: "lu-songgao", kind: "student", source: "xy-chuanxin"}
-  - {teacher: "yuan-fengyi", student: "song-guobin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "song-guobin", kind: "student", source: "xy-chuanxin", note: "Yang Xiangquan's preface: his sworn brother Lu Songgao introduced him to Yuan Fengyi."}
   - {teacher: "yuan-hongliang", student: "ma-yancai", kind: "student", source: "xy-chuanxin", note: "One box names Ma Yancai and Ma Cundian."}
   - {teacher: "yuan-hongliang", student: "ma-cundian", kind: "student", source: "xy-chuanxin", note: "One box names Ma Yancai and Ma Cundian."}
   - {teacher: "yuan-hongliang", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
@@ -2731,7 +2736,7 @@ links:
   - {teacher: "yu-hualong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin"}
   - {teacher: "mai-xishan", student: "mai-yong", kind: "student", source: "xy-chuanxin"}
   - {teacher: "mai-xishan", student: "mai-wei", kind: "student", source: "xy-chuanxin"}
-  - {teacher: "yang-baotai", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-baotai", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "Chapter 1, section 2: he passed on Ma Yancai's system; the author's preface calls him 师伯."}
   - {teacher: "ma-xiaoliang", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
   - {teacher: "mai-xishan", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
   - {teacher: "zhang-zibin", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "One of the eight ninth-generation teachers the chart draws above him."}
@@ -3001,3 +3006,9 @@ links:
   - {teacher: "yuan-changqing", student: "ma-yihai", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
   - {teacher: "yuan-changqing", student: "shang-qinghai", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
   - {teacher: "yuan-changqing", student: "he-youzeng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
+  - {teacher: "gai-guocheng", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "The author's preface: taught him the boxing of both Zhoukou banks, Henan and Hexi, holding nothing back."}
+  - {teacher: "yang-shaotong", student: "song-guobin", kind: "other-art", source: "xy-chuanxin", note: "Yang Xiangquan's preface: Tantui and Shaolin boxing, at the Wansheng escort agency in Zhoukou, before Xinyi."}
+  - {teacher: "li-zunsi", student: "yao-jinsong", kind: "student", source: "xy-chuanxin", note: "Chapter 1, section 1."}
+  - {teacher: "ma-xueli", student: "ma-sanyuan", kind: "student", source: "xy-chuanxin", note: "Chapter 2, section 2: Ma Xueli taught Ma Xing, Ma Sanyuan, Zhang Zhicheng and others; Ma Sanyuan died young."}
+  - {teacher: "ma-renshan", student: "shi-xiaowu", kind: "informal", source: "xy-chuanxin", note: "Chapter 2, section 2: he gave the author pointers and recited his grandfather's manual."}
+  - {teacher: "li-zheng", student: "dai-longbang", kind: "uncertain", source: "xy-chuanxin", note: "Chapter 2, section 2 says the Dai boxing manual has the Dai father and son learning at Shangshui, Henan, from Li Zheng, a student of Zhang Zhicheng, and calls a preface by Ma Xueli to Dai Longbang's manual a forgery. The book does not say which father and son; Dai Longbang is the Dai it names in that passage."}

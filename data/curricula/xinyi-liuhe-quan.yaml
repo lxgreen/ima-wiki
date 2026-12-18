@@ -16,6 +16,7 @@ sources:
   - {kind: school, title: Forms (curriculum), by: SanCai fellowship, url: "https://sancai.se/wiki/forms-curriculum/"}
   - {kind: forum, title: "Xinyiliuhequan curriculum (forum thread, posts by nicklinjm)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=28059", year: 2019}
   - {kind: book, title: "拳道薪传丛书：心意传薪――心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), summary and table of contents on Baidu Baike", by: "Shi Xiaowu; 北京科学技术出版社, ISBN 978-7-5714-4798-4", year: 2026, url: "https://baike.baidu.com/item/%E6%8B%B3%E9%81%93%E8%96%AA%E4%BC%A0%E4%B8%9B%E4%B9%A6%EF%BC%9A%E5%BF%83%E6%84%8F%E4%BC%A0%E8%96%AA%E2%80%95%E2%80%95%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3%E5%AE%9E%E5%BD%95/67752045"}
+  - {kind: book, title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi), free preview on WeRead: prefaces, chapter 1, chapter 2 sections 1-3", by: "Shi Xiaowu; 北京科学技术出版社, ISBN 978-7-5714-4798-4", year: 2026, url: "https://weread.qq.com/web/reader/bc0322a0813abc32bg0117b3k45c322601945c48cce2e120"}
 sections:
   - name: Standing and stepping
     items:
@@ -74,3 +75,30 @@ sections:
       - Laohu Dao Zuo Wo | 老虎倒坐窝
       - Two and a half ba | 两把半
       - Panlong Gun | 盘龙棍
+  - name: Zhoukou methods in the free chapters
+    sources: [8]
+    note: "Named in the free chapters of Shi Xiaowu's book; only names not listed above. English names are ours."
+    items:
+      - Luo Shan Pi | 落山劈
+      - {name: Yaozi Ru Lin, hanzi: 鹞子入林, note: "A move of Si Ba Chui, the book says."}
+      - Yaozi Zai Bang Yan Dian Shui | 鹞子栽膀燕点水
+      - Hou Suo Dun | 猴缩蹲
+      - Zhan Shou | 斩手
+      - Ji Bu Si Ba | 疾步四把
+      - {name: Cai Ta Yi, hanzi: 踩塌艺, note: "Of the dianbu (踮步) branch of Jiepai Street, the book says."}
+      - {name: Xie Dantian, hanzi: 泄丹田, note: "Of the dianbu (踮步) branch of Jiepai Street, the book says."}
+      - Two-section staff | 二节棍
+      - {name: Wu Hu Qun Yang Dao, hanzi: 五虎群羊刀, note: "A saber set Yu Hualong taught Liu Tongyong, the book says."}
+  - name: Sets of Ma Xing (Luoyang)
+    sources: [8]
+    note: "Sets the book says Ma Xing created."
+    items:
+      - Lou Men Qi Zong | 楼门起纵
+      - Bai Hua Dian Jiang | 百花点将
+  - name: Boxing manuals
+    sources: [8]
+    note: "The three manuals the book says the Hui Xinyi school keeps."
+    items:
+      - Ten methods in brief | 十法摘要
+      - Songs of the seven fists | 七拳歌诀
+      - Sixteen-character formula | 十六字诀

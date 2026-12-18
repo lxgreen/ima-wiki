@@ -748,6 +748,11 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "gai-guocheng", name: "Gai Guocheng", alsoKnownAs: ["盖国成"]}
+  - {id: "yang-shaotong", name: "Yang Shaotong", alsoKnownAs: ["杨少同"]}
+  - {id: "yao-jinsong", name: "Yao Jinsong", alsoKnownAs: ["姚劲松"]}
+  - {id: "ma-renshan", name: "Ma Renshan", alsoKnownAs: ["马仁山"]}
+  - {id: "yang-shixian", name: "Yang Shixian", alsoKnownAs: ["杨世贤"]}
   - {id: "ma-si-longzi", name: "Ma Si Longzi", alsoKnownAs: ["马四聋子", "“豁鼻子”马四", "Huo Bizi Ma Si"]}
   - {id: "ma-xiaoliang-2", name: "Ma Xiaoliang", alsoKnownAs: ["马孝良"], distinctFrom: ["ma-xiaoliang"]}
   - {id: "ma-xiaolin", name: "Ma Xiaolin", alsoKnownAs: ["马孝林"]}
@@ -2468,7 +2473,7 @@ people:
   - {id: "ma-qinglong", name: "Ma Qinglong", alsoKnownAs: ["馬青龍", "Ma Qing Long", "Master Ma"]}
   - {id: "ma-riqing", name: "Ma Riqing", alsoKnownAs: ["马日清"]}
   - {id: "ma-runzhi", name: "Ma Runzhi"}
-  - {id: "ma-sanyuan", name: "Ma Sanyuan"}
+  - {id: "ma-sanyuan", name: "Ma Sanyuan", alsoKnownAs: ["马三元"]}
   - {id: "ma-shengli", name: "Ma Shengli", alsoKnownAs: ["马胜利"]}
   - {id: "ma-shiqing", name: "Ma Shiqing", alsoKnownAs: ["馬世清", "马世清"]}
   - {id: "ma-tongwen", name: "Ma Tongwen", alsoKnownAs: ["马同文"]}
@@ -2688,7 +2693,7 @@ people:
   - {id: "shi-shenlin", name: "Shi Shen Lin"}
   - {id: "shi-suxi", name: "Shi Suxi", alsoKnownAs: ["释素喜", "Geng Jinzhu 耿金柱", "Geng Shuanzhu (Baidu Baike)"], born: 1926, died: 2006, yearsSource: "shaolin/kfm-shi-suxi", otherYears: [{born: 1924, died: 2006, sources: ["shaolin/s13", "wd-Q7495919"]}], facts: [{text: "Wikidata gives 1924–2006.", sources: [wd-Q7495919]}]}
   - {id: "shi-wende", name: "Shi Wen Deu"}
-  - {id: "shi-xiaowu", name: "Shi Xiaowu", alsoKnownAs: ["时小武"]}
+  - {id: "shi-xiaowu", name: "Shi Xiaowu", alsoKnownAs: ["时小武", "时晓武"]}
   - {id: "shi-xingxiao", name: "Shi Xingxiao", died: 2009, yearsSource: "shaolin/rsf-shi-xingxiao"}
   - {id: "shi-xingzheng", name: "Shi Xingzheng", alsoKnownAs: ["释行正", "释正行 (as English Wikipedia's Shaolin Monastery article writes it)", "Li Taibao", "李太寶"], born: 1914, died: 1987, yearsSource: "wd-Q16907620"}
   - {id: "shi-xiongba", name: "Shi Xiongba", alsoKnownAs: ["史雄霸"]}
