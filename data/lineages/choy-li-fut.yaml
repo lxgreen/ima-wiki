@@ -100,6 +100,11 @@ sources:
     published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 6 September 2020; an excerpt of a post on the Be Not Defeated by the Rain blog"
     foundAt: "https://cookdingskitchen.blogspot.com/2020/09/bruce-lee-and-yiquan.html"
     changes: "Read in full on 2026-12-18 with the whole blog (all 2,743 posts of 2005-2026, from the blog's own feed, through the maintainer's browser; the blog is not reachable from the agent's network). Facts only; the text stays on the site."
+  - id: "tf-hugo-cardenas-hannover-germany"
+    title: "Hugo Cardenás (Hannover, Germany) – Qigong"
+    published: "Taiji Forum (taiji-forum.com), 19 March 2018"
+    foundAt: "https://taiji-forum.com/tuition/hugo-cardenas-hannover-germany-qigong/"
+    changes: "Read in full on 2026-12-18 with the whole site (all 603 posts and pages). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -151,6 +156,8 @@ people:
   - {id: "cheung-hung-sing"}
   - {id: "chen-nianbo"}
   - {id: "bruce-lee"}
+  - {id: "wong-cam-piu"}
+  - {id: "hugo-cardenas"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -186,3 +193,4 @@ links:
   - {teacher: "hu-yuen-chou", student: "ho-pui-lam", kind: "student", source: "rsf-kung-fu-masters-hk", note: "kungfumastersinhk: Also Wong Gong, eagle claw Tang Kim Fung."}
   - {teacher: "chan-heung", student: "cheung-hung-sing", kind: "student", source: "rsf-choy-lee-fut-thread", note: "HungSing: Founder of the Foshan branch."}
   - {teacher: "chen-nianbo", student: "bruce-lee", kind: "student", source: "cdk-bruce-lee-yiquan", note: "In Hong Kong."}
+  - {teacher: "wong-cam-piu", student: "hugo-cardenas", kind: "disciple", source: "tf-hugo-cardenas-hannover-germany", note: "Closed-door student since 1988; Choy Li Fut."}

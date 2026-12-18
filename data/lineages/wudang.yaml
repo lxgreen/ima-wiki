@@ -64,6 +64,12 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2015"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=24249"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p408120 (Bob, 22 November 2015). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "tf-gordon-faulkner"
+    title: "Gordon Faulkner"
+    creators: [Gordon Faulkner]
+    published: "Taiji Forum (taiji-forum.com), 9 February 2017"
+    foundAt: "https://taiji-forum.com/taiji-forum-2017/gordon-faulkner/"
+    changes: "Read in full on 2026-12-18 with the whole site (all 603 posts and pages). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -141,6 +147,7 @@ people:
   - {id: "wang-ping"}
   - {id: "guo-shenghai"}
   - {id: "ma-baoguo"}
+  - {id: "gordon-faulkner"}
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
   - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
@@ -199,3 +206,4 @@ links:
   - {teacher: "yuan-limin", student: "xiong-weizheng", kind: "student", source: "bdbk-xuanwu-pai"}
   - {teacher: "you-xuande", student: "wang-ping", kind: "student", source: "rsf-can-say-about-this", note: "JoseFreitas."}
   - {teacher: "guo-shenghai", student: "ma-baoguo", kind: "student", source: "rsf-master-ma-baoguo-hunyuan", note: "Bob: Quoting a video description, which says Wudang and Emei arts."}
+  - {teacher: "you-xuande", student: "gordon-faulkner", kind: "disciple", source: "tf-gordon-faulkner", note: "Wudang boxing, 15th generation."}
