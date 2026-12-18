@@ -987,6 +987,11 @@ sources:
     published: "Piercing Cloud (piercingcloud.com), a sword school whose instructors include Kevin Wallbridge, Jason Deatherage and Neil Ripski"
     foundAt: "https://www.piercingcloud.com/our-instructors.html"
     changes: "Read on 2026-12-17. The school's own account of its instructors: attributed, not asserted. Used: Kevin Wallbridge has trained since 1985 (Northern Shaolin, Zhaquan, Yang and Chen taijiquan, Henan and Hebei xingyi, several baguazhang styles, qigong); his teachers are the late Xu Gongwei, a graduate of the Nanjing Guoshu institute, and Sam Masich, with whom he trained the complete Yang taijiquan curriculum; he co-founded the Academy of Classical Oriental Sciences (Chinese medicine). Facts only."
+  - id: "xy-chuanxin"
+    title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), figure 1-5: 周口两岸心意拳传承图 (transmission chart of Xinyi on both banks of Zhoukou)"
+    creators: ["Shi Xiaowu"]
+    published: "北京科学技术出版社 (Beijing Science and Technology Press), 2026, ISBN 978-7-5714-4798-4"
+    changes: "Read on 2026-12-18. The chart runs from the fifth generation (Li Haishen, Mai Zhuangtu) to Shi Xiaowu, the author, in the tenth, and lists 104 of his students below. Several boxes name more than one person under one arrow; links from such a box are drawn to each person named in it. The author's own line: attributed, not asserted."
   - id: "bdbk-xinyi-chuanxin"
     title: "\"拳道薪传丛书：心意传薪――心意六合拳实录\", Baidu Baike"
     published: "Baidu Baike entry on Shi Xiaowu's book (北京科学技术出版社, 2026, ISBN 9787571447984), citing Dangdang"
@@ -1302,7 +1307,7 @@ people:
   - {id: "jonathan-bluestein", generation: 6, note: "One of the two creators of the chart."}
   - {id: "tom-bisio", generation: 6}
   - {id: "hu-xiuqun", generation: 6}
-  - {id: "shi-xiaowu", generation: 6, note: "Most likely the 时小武 who wrote a 2026 book on Zhoukou Xinyi Liuhe Quan: he has practised for over thirty years, learned from several Zhoukou masters, and interviewed Yang Yantao and Li Zunsi for it [bdbk-xinyi-chuanxin]. The book page does not name his teachers."}
+  - {id: "shi-xiaowu", generation: 6, note: "Author of a 2026 book on Zhoukou Xinyi Liuhe Quan; he has practised for over thirty years and learned from several Zhoukou masters [bdbk-xinyi-chuanxin]. His book's chart draws eight teachers above him [xy-chuanxin]."}
   - {id: "yang-yantao", generation: 6}
   - {id: "george-xu", generation: 6, note: "Named Xu Guming among Yu Hualong's students and called the one who brought Xinyi Liuhe to the United States [mn-yu-hualong]."}
   # Seventh Generation
@@ -1667,6 +1672,129 @@ people:
   - {id: "mu-jinqiao"}
   - {id: "duan-xian"}
   - {id: "mai-xishan"}
+  - {id: "chen-jinju"}
+  - {id: "mai-laozhi"}
+  - {id: "chen-xiantang"}
+  - {id: "chen-bin-zhoukou"}
+  - {id: "mu-hongxun"}
+  - {id: "ma-yancai"}
+  - {id: "ma-cundian"}
+  - {id: "li-haoyou"}
+  - {id: "li-daofu"}
+  - {id: "yang-xianglin"}
+  - {id: "yang-baotai"}
+  - {id: "ma-xiaoliang"}
+  - {id: "ma-tingyang"}
+  - {id: "song-ju"}
+  - {id: "wang-shaoren"}
+  - {id: "yang-qinghai"}
+  - {id: "yang-guosheng"}
+  - {id: "mai-yong"}
+  - {id: "mai-wei"}
+  - {id: "lu-zhonghuang"}
+  - {id: "fang-chudao"}
+  - {id: "qi-shitao"}
+  - {id: "guo-yingzhou"}
+  - {id: "zeng-zhipeng"}
+  - {id: "lu-hui-zhoukou"}
+  - {id: "li-ming"}
+  - {id: "fu-qiushi"}
+  - {id: "qiu-yu"}
+  - {id: "dong-jian"}
+  - {id: "yu-chaozhou"}
+  - {id: "ma-hongyi"}
+  - {id: "gu-zhenghui"}
+  - {id: "xue-zhigang"}
+  - {id: "ding-kai"}
+  - {id: "wu-zedong"}
+  - {id: "li-haoyuan"}
+  - {id: "duan-pengwei"}
+  - {id: "qiao-pengcheng"}
+  - {id: "kang-jilin"}
+  - {id: "li-fei"}
+  - {id: "zhang-jiageng"}
+  - {id: "li-dusen"}
+  - {id: "qiao-penghui"}
+  - {id: "hu-jianyao"}
+  - {id: "mu-sheng"}
+  - {id: "cao-liwen"}
+  - {id: "xia-zhiyou"}
+  - {id: "wang-peiyu"}
+  - {id: "zhu-bin"}
+  - {id: "wang-tongtong"}
+  - {id: "duan-mingkun"}
+  - {id: "liu-encheng"}
+  - {id: "wang-shilu"}
+  - {id: "fan-ruiqin"}
+  - {id: "li-feng"}
+  - {id: "liang-yuezhong"}
+  - {id: "he-mingsheng"}
+  - {id: "ren-junli"}
+  - {id: "zhong-lei"}
+  - {id: "wang-jian"}
+  - {id: "wang-gang-zhoukou"}
+  - {id: "sun-yingbo"}
+  - {id: "bai-yanhua"}
+  - {id: "liang-hongsheng"}
+  - {id: "liang-ping"}
+  - {id: "zhang-tao-zhoukou"}
+  - {id: "mao-yajian"}
+  - {id: "cai-shengli"}
+  - {id: "song-guanrun"}
+  - {id: "wang-yijiu"}
+  - {id: "li-guodong"}
+  - {id: "wang-yongqiang"}
+  - {id: "sun-zhiyuan"}
+  - {id: "du-yunpeng"}
+  - {id: "da-yizhi"}
+  - {id: "ye-jun"}
+  - {id: "li-yuzi"}
+  - {id: "huang-qianrui"}
+  - {id: "xiao-sheng"}
+  - {id: "wang-yangming"}
+  - {id: "chen-zhumin"}
+  - {id: "lin-hongzhuang"}
+  - {id: "yang-luji"}
+  - {id: "huang-xibin"}
+  - {id: "zheng-zhenying"}
+  - {id: "liu-gaopeng"}
+  - {id: "wang-yan"}
+  - {id: "wang-nongchuan"}
+  - {id: "xu-wenbo"}
+  - {id: "wang-huan"}
+  - {id: "yao-fengyuan"}
+  - {id: "dong-dongdong"}
+  - {id: "jia-huabing"}
+  - {id: "chen-jun"}
+  - {id: "chen-wen"}
+  - {id: "chen-yuhui"}
+  - {id: "yu-lei"}
+  - {id: "zhang-huaicheng"}
+  - {id: "gu-song"}
+  - {id: "yang-feng"}
+  - {id: "wu-wenzhong"}
+  - {id: "qian-yongjia"}
+  - {id: "hu-xiang"}
+  - {id: "lu-jingxing"}
+  - {id: "zhao-peiye"}
+  - {id: "wang-muping"}
+  - {id: "he-tao"}
+  - {id: "dai-dongrong"}
+  - {id: "zhu-yicheng"}
+  - {id: "huang-yi"}
+  - {id: "liu-zhibin"}
+  - {id: "wu-junbiao"}
+  - {id: "gao-zhen"}
+  - {id: "ji-jian"}
+  - {id: "zhang-gen-zhoukou"}
+  - {id: "wen-dong"}
+  - {id: "tang-zhengshan"}
+  - {id: "liu-mingqi"}
+  - {id: "huang-xiaoan"}
+  - {id: "lan-wei"}
+  - {id: "li-xingchen"}
+  - {id: "li-jingze"}
+  - {id: "dang-zheng"}
   - {id: "mai-wenzeng"}
   - {id: "liu-zhiqi"}
   - {id: "chen-jingxian"}
@@ -1766,7 +1894,7 @@ links:
   - {teacher: hu-yumei, student: hu-xiuqun, kind: disciple}
   - {teacher: shang-xueli, student: lu-ruifa, kind: disciple}
   - {teacher: lu-qingkui, student: lu-ruifa, kind: disciple}
-  - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple}
+  - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple, note: "Shi Xiaowu's book draws a generation between them: Mai Jinkui is one of four teachers over the box of Chen Xiantang, Chen Bin and Mu Hongxun, who are drawn over Zhang Zibin [xy-chuanxin]."}
   - {teacher: mai-jinkui, student: li-zunsi, kind: disciple}
   - {teacher: lu-songgao, student: li-zunsi, kind: disciple, note: "Disputed: Jarek says Li Zunsi learned from Lu Song'gao in Shanghai but was not his disciple, as far as he knows [rsf-li-zunsi]."}
   - {teacher: lu-songgao, student: yu-hualong, kind: disciple, note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong, xyq-lu-songgao (met him in Shanghai at 19), xyq-lineage. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao."}
@@ -1775,7 +1903,7 @@ links:
   - {teacher: an-daqing, student: bao-ding, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
   - {teacher: bao-ding, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
   - {teacher: zhang-zibin, student: shi-xiaowu, kind: disciple}
-  - {teacher: yang-yantao, student: shi-xiaowu, kind: informal}
+  - {teacher: yang-yantao, student: shi-xiaowu, kind: informal, note: "Shi Xiaowu's book draws Yang Yantao as one of his teachers [xy-chuanxin]."}
   - {teacher: yu-hualong, student: yang-yantao, kind: disciple}
   - {teacher: yu-hualong, student: george-xu, kind: disciple}
   - {teacher: george-xu, student: neil-ripsky, kind: disciple}
@@ -2461,3 +2589,170 @@ links:
   - {teacher: "zhao-daoxin", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}
   - {teacher: "qiu-zhihe", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian", note: "Xingyi and Bagua, in the 1980s, introduced by Zhang Hongjun."}
   - {teacher: "xu-gongwei", student: "kevin-wallbridge", kind: "student", source: "pc-instructors", note: "The page names Xu Gongwei among his teachers without saying which art."}
+  - {teacher: "li-haisen", student: "yuan-changqing", kind: "student", source: "xy-chuanxin", note: "The chart prints his name 李海深 and draws Yuan Changqing under both him and Mai Zhuangtu."}
+  - {teacher: "mai-zhuangtu", student: "yuan-changqing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-zhuangtu", student: "yuan-fengyi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "yuan-hongliang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "mai-jinkui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "chen-jinpo", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "chen-jinju", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-changqing", student: "mai-laozhi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "shang-xueli", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "yang-dianqing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "lu-songgao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-fengyi", student: "song-guobin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yuan-hongliang", student: "ma-yancai", kind: "student", source: "xy-chuanxin", note: "One box names Ma Yancai and Ma Cundian."}
+  - {teacher: "yuan-hongliang", student: "ma-cundian", kind: "student", source: "xy-chuanxin", note: "One box names Ma Yancai and Ma Cundian."}
+  - {teacher: "yuan-hongliang", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "yuan-hongliang", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "yuan-hongliang", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "mai-jinkui", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "mai-jinkui", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "mai-jinkui", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinpo", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinpo", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinpo", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinju", student: "chen-xiantang", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinju", student: "chen-bin-zhoukou", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "chen-jinju", student: "mu-hongxun", kind: "student", source: "xy-chuanxin", note: "Four teachers point to one box naming Chen Xiantang, Chen Bin and Mu Hongxun; who taught whom inside it is not drawn."}
+  - {teacher: "shang-xueli", student: "li-haoyou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shang-xueli", student: "li-daofu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-dianqing", student: "li-daofu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-dianqing", student: "yang-xianglin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "lu-songgao", student: "yu-hualong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "lu-songgao", student: "li-zunsi", kind: "student", source: "xy-chuanxin", note: "One box names Li Zunsi and Sun Shaofu."}
+  - {teacher: "lu-songgao", student: "sun-shaofu", kind: "student", source: "xy-chuanxin", note: "One box names Li Zunsi and Sun Shaofu."}
+  - {teacher: "ma-yancai", student: "yang-baotai", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "ma-yancai", student: "ma-xiaoliang", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "ma-cundian", student: "yang-baotai", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "ma-cundian", student: "ma-xiaoliang", kind: "student", source: "xy-chuanxin", note: "From a box naming Ma Yancai and Ma Cundian to a box naming Yang Baotai and Ma Xiaoliang."}
+  - {teacher: "chen-xiantang", student: "mai-xishan", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-xiantang", student: "ma-tingyang", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-xiantang", student: "song-ju", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-xiantang", student: "zhang-zibin", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "mai-xishan", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "ma-tingyang", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "song-ju", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "chen-bin-zhoukou", student: "zhang-zibin", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "mai-xishan", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "ma-tingyang", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "song-ju", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "mu-hongxun", student: "zhang-zibin", kind: "student", source: "xy-chuanxin", note: "From the box naming Chen Xiantang, Chen Bin and Mu Hongxun."}
+  - {teacher: "li-daofu", student: "wang-shaoren", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-xianglin", student: "yang-qinghai", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yu-hualong", student: "yang-yantao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yu-hualong", student: "yang-guosheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-xishan", student: "mai-yong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-xishan", student: "mai-wei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-baotai", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "ma-xiaoliang", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "mai-xishan", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "zhang-zibin", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "One of the eight ninth-generation teachers the chart draws above him."}
+  - {teacher: "wang-shaoren", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-qinghai", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-yantao", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "yang-guosheng", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lu-zhonghuang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "fang-chudao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qi-shitao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "guo-yingzhou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zeng-zhipeng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lu-hui-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-ming", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "fu-qiushi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qiu-yu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dong-jian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yu-chaozhou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ma-hongyi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "gu-zhenghui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xue-zhigang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ding-kai", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wu-zedong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-haoyuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "duan-pengwei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qiao-pengcheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "kang-jilin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-fei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-jiageng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-dusen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qiao-penghui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "hu-jianyao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "mu-sheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "cao-liwen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xia-zhiyou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-peiyu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhu-bin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-tongtong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "duan-mingkun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-encheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-shilu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "fan-ruiqin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-feng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liang-yuezhong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "he-mingsheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ren-junli", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhong-lei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-jian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-gang-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "sun-yingbo", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "bai-yanhua", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liang-hongsheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liang-ping", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-tao-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "mao-yajian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "cai-shengli", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "song-guanrun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yijiu", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-guodong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yongqiang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "sun-zhiyuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "du-yunpeng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "da-yizhi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ye-jun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-yuzi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-qianrui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xiao-sheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yangming", kind: "student", source: "xy-chuanxin", note: "The chart adds 王建 in brackets after his name."}
+  - {teacher: "shi-xiaowu", student: "chen-zhumin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lin-hongzhuang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yang-luji", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-xibin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zheng-zhenying", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-gaopeng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-yan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-nongchuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "xu-wenbo", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-huan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yao-fengyuan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dong-dongdong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "jia-huabing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "chen-jun", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "chen-wen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "chen-yuhui", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yu-lei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-huaicheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "gu-song", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "yang-feng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wu-wenzhong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "qian-yongjia", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "hu-xiang", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lu-jingxing", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhao-peiye", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wang-muping", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "he-tao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dai-dongrong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhu-yicheng", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-yi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-zhibin", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wu-junbiao", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "gao-zhen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "ji-jian", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "zhang-gen-zhoukou", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "wen-dong", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "tang-zhengshan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "liu-mingqi", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "huang-xiaoan", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "lan-wei", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-xingchen", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "li-jingze", kind: "student", source: "xy-chuanxin"}
+  - {teacher: "shi-xiaowu", student: "dang-zheng", kind: "student", source: "xy-chuanxin"}
