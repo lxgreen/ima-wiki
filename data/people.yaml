@@ -748,9 +748,30 @@ sources:
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
 
 people:
+  - {id: "bai-wenyi", name: "Bai Wenyi"}
+  - {id: "chen-maxi", name: "Chen Maxi", alsoKnownAs: ["陈马喜"]}
+  - {id: "ding-chunsheng", name: "Ding Chunsheng", alsoKnownAs: ["丁春生"]}
   - {id: "ding-yuanhong", name: "Ding Yuanhong", alsoKnownAs: ["丁元洪"]}
+  - {id: "er-mao", name: "Er Mao"}
+  - {id: "guo-wenzhi", name: "Guo Wenzhi", alsoKnownAs: ["郭文志"]}
+  - {id: "hai-zaoxiang", name: "Hai Zaoxiang"}
+  - {id: "han-haihua", name: "Han Haihua"}
+  - {id: "ji-jinsan", name: "Ji Jinsan", died: 1987, yearsSource: "xingyi-xinyi/yan-li-zunsi"}
+  - {id: "li-xinjian", name: "Li Xinjian", alsoKnownAs: ["李新建"]}
+  - {id: "liu-qincai", name: "Liu Qincai", alsoKnownAs: ["刘勤才"]}
+  - {id: "lu-yaoliang", name: "Lu Yaoliang", alsoKnownAs: ["陆耀亮"]}
+  - {id: "ma-fugen", name: "Ma Fugen", alsoKnownAs: ["马福根"]}
+  - {id: "ma-hongxian", name: "Ma Hongxian"}
+  - {id: "ma-zhongqi", name: "Ma Zhongqi", alsoKnownAs: ["马忠启", "馬忠啟"]}
+  - {id: "stephen-yan", name: "Stephen Yan", alsoKnownAs: ["Yan Ziyuan", "Zi Yuan Yan"]}
+  - {id: "sun-shuangxi", name: "Sun Shuangxi"}
+  - {id: "tie-guocheng", name: "Tie Guocheng"}
+  - {id: "wan-xiaoxian", name: "Wan Xiaoxian"}
+  - {id: "wang-qizhong", name: "Wang Qizhong", alsoKnownAs: ["王琪中"]}
+  - {id: "xue-hongen", name: "Xue Hong'en", alsoKnownAs: ["薛鸿恩"]}
   - {id: "yong-yan", name: "Yongyan", alsoKnownAs: ["永严"]}
   - {id: "situ-xuankong", name: "Situ Xuankong", alsoKnownAs: ["司徒玄空", "动灵子", "白猿祖师"]}
+  - {id: "yu-quanjin", name: "Yu Quanjin"}
   - {id: "yue-nu", name: "Yue Nü", alsoKnownAs: ["越女"]}
   - {id: "ma-chaozhu", name: "Ma Chaozhu", alsoKnownAs: ["马朝柱", "赵麻布"]}
   - {id: "wei-dengyun", name: "Wei Dengyun", alsoKnownAs: ["魏登云"]}
@@ -1761,7 +1782,7 @@ people:
   - {id: "jiang-yuhe", name: "Jiang Yuhe", alsoKnownAs: ["姜玉和"]}
   - {id: "jiao-huanrong", name: "Jiao Huanrong"}
   - {id: "jie-kon-sieuw", name: "Jie Kon Sieuw", alsoKnownAs: ["余官秀"]}
-  - {id: "jie-xingbang", name: "Jie Xingbang"}
+  - {id: "jie-xingbang", name: "Jie Xingbang", alsoKnownAs: ["Xie Xingbang", "解兴邦"]}
   - {id: "jim-criscimagna", name: "Jim Criscimagna"}
   - {id: "jim-roach", name: "Jim Roach"}
   - {id: "jim-russo", name: "Jim Russo"}
@@ -1926,7 +1947,7 @@ people:
   - {id: "li-chaoqun", name: "Li Chaoqun", alsoKnownAs: ["李超群"]}
   - {id: "li-chengyu", name: "Li Chengyu"}
   - {id: "li-chenwu", name: "Li Chenwu"}
-  - {id: "li-chuanxiang", name: "Li Chuanxiang"}
+  - {id: "li-chuanxiang", name: "Li Chuanxiang", alsoKnownAs: ["李传乡", "李傳鄉"]}
   - {id: "li-cunyi", name: "Li Cunyi", alsoKnownAs: ["李存义"], born: 1847, died: 1922, yearsSource: "xingyi-xinyi/won-li-zhongxuan-1"}
   - {id: "li-daoli", name: "Li Daoli", alsoKnownAs: ["李道立"]}
   - {id: "li-dengshan", name: "Li Dengshan"}
@@ -2061,8 +2082,8 @@ people:
   - {id: "li-ziming", name: "Li Ziming", alsoKnownAs: ["Li Zhiming", "李子鳴", "李子鸣", "Li Yong"], born: 1904, died: 1993, yearsSource: "baguazhang/cfi-ma-chuanxu", facts: [{text: "Wikidata gives 1903–1993.", sources: [wd-Q10317829]}]}
   - {id: "li-ziqin", name: "Li Ziqin"}
   - {id: "li-ziyan", name: "Li Ziyan", alsoKnownAs: ["李子燕"]}
-  - {id: "li-zunsi", name: "Li Zunsi", alsoKnownAs: ["Li Zun Si", "李尊思"], born: 1918, died: 2014, yearsSource: "xingyi-xinyi/tak-counsilman"}
-  - {id: "li-zunxian", name: "Li Zunxian"}
+  - {id: "li-zunsi", name: "Li Zunsi", alsoKnownAs: ["Li Zun Si", "Li Zen Si", "李尊思"], born: 1918, died: 2014, yearsSource: "xingyi-xinyi/tak-counsilman"}
+  - {id: "li-zunxian", name: "Li Zunxian", alsoKnownAs: ["李尊贤"], died: 1968, yearsSource: "xingyi-xinyi/yan-li-zunsi"}
   - {id: "li-zuozhi", name: "Li Zuozhi", alsoKnownAs: ["李作智"]}
   - {id: "lian-dak-fung", name: "Lian Dak Fung"}
   - {id: "liang-dao", name: "Liang Dao", alsoKnownAs: ["梁道"]}
@@ -2281,7 +2302,7 @@ people:
   - {id: "ma-yueh-liang", name: "Ma Yueh-liang", alsoKnownAs: ["馬岳樑", "Ma Yueliang", "馬岳梁"], born: 1901, died: 1998, yearsSource: "taijiquan/tf-wu-style"}
   - {id: "ma-yufu", name: "Ma Yufu", alsoKnownAs: ["马裕甫"]}
   - {id: "ma-yuhai", name: "Ma Yuhai", alsoKnownAs: ["马玉海"]}
-  - {id: "mai-jinkui", name: "Mai Jinkui", alsoKnownAs: ["买金奎"]}
+  - {id: "mai-jinkui", name: "Mai Jinkui", alsoKnownAs: ["买金奎", "买金魁"]}
   - {id: "mai-wenzeng", name: "Mai Wenzeng", alsoKnownAs: ["买文增"]}
   - {id: "mai-xishan", name: "Mai Xishan", alsoKnownAs: ["买西山"]}
   - {id: "mai-xueli", name: "Mai Xueli"}

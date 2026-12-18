@@ -4,13 +4,16 @@ id: li-zunsi-xinyi-liuhe-quan
 name: Li Zunsi's Xinyi Liuhe Quan
 alsoKnownAs: [Ten Animals Kung Fu, Mai style Xin Yi Liu He Quan]
 family: Internal arts
-summary: "The Xin Yi Liu He Quan that Li Zunsi taught in Shanghai in the late 1990s, as his disciple James J. Counsilman recorded it: seven barehand routines and short forms grouped by animal, with their variations, the mini-routines that open, link and close them, and four weapon routines. The book calls the art Ten Animals Kung Fu, from the ten animals whose qualities it is said to have."
+summary: "The Mai style Xin Yi Liu He Quan that Li Zunsi taught in Shanghai in the late 1990s, as his disciple James J. Counsilman recorded it: seven barehand routines and short forms grouped by animal, with their variations, the mini-routines that open, link and close them, and four weapon routines; with the two-man set and the further weapons his students Stephen Yan and Chen Maxi name. The book calls the art Ten Animals Kung Fu, from the ten animals whose qualities it is said to have."
 taughtIn:
   - {lineage: xingyi-xinyi, line: li-zunsi}
 sources:
   - {kind: book, title: "Ten Animals Kung Fu: Xin Yi Liu He Quan (fourth edition), contents and pages 9-14", by: "James J. Counsilman; Gadfly Books, ISBN 978-1-943570-26-3", year: 2024}
+  - {kind: article, title: "Xin Yi Liu He Chuan Great Grand Master Li Zen Si", by: "Stephen Yan, his disciple (International Wu Tao Federation)", year: 2006, url: "https://www.tai-chi.co.nz/EnglishArticleText1.html"}
+  - {kind: article, title: "缅怀心意拳一代宗师李尊思先生 (In memory of Li Zunsi)", by: "Chen Maxi, his student (reposted on Sina blog)", url: "https://blog.sina.com.cn/s/blog_e1376f9a0102xzf4.html"}
 sections:
   - name: Steps and stances
+    sources: [1]
     note: "From the book's list of terms. The chicken step is also the first chicken short form."
     items:
       - {name: Gongbu, note: "Bow stance; a low gongbu is used for dodging with the head."}
@@ -18,6 +21,7 @@ sections:
       - {name: San Bu, note: "Stepping forward with the rear leg."}
       - {name: Huo Bu, note: "Stepping forward with the front leg."}
   - name: Mini-routines
+    sources: [1]
     note: "Short actions that begin and end the routines and short forms and link their parts and turns. Bo Shou is also a snake short form. English names are the book's."
     items:
       - {name: Qin Pu Zhan, note: "Encroaching, Pouncing Stance; the standard beginning."}
@@ -28,7 +32,8 @@ sections:
       - {name: Gua Di Feng, note: "A low kick to the shin; also high."}
       - Ji Bu Ta Ba
   - name: Routines
-    note: "The seven barehand routines (tao lu), in the book's order. English names are the book's."
+    sources: [1, 3]
+    note: "The seven barehand routines (tao lu) of Counsilman's book, in its order, with English names as the book prints them; then the routine Chen Maxi names."
     items:
       - {name: Si Ba Quan Tao Lu, note: "Four Grass Routine."}
       - {name: Ji Bu Tao Lu, note: "Chicken Step Routine."}
@@ -37,7 +42,9 @@ sections:
       - {name: Houzi Tao Lu, note: "Monkey Routine."}
       - {name: Pan Ba Tao Lu, note: "Coiling Grasp Routine."}
       - Transition Routine
+      - {name: Si Ba Chui, hanzi: 四把捶, note: "Chen Maxi; possibly the routine Counsilman calls Si Ba Quan."}
   - name: Short forms
+    sources: [1]
     note: "The short forms by animal and kind, in the book's order, each with the variations the book teaches (in the notes). English names are the book's."
     items:
       - name: Chicken forms
@@ -148,10 +155,23 @@ sections:
       - name: Collapsing grasp form
         items:
           - {name: Xiao Ta Ba, note: "Little Collapsing Grasp, as a breath form and a practice form."}
-  - name: Weapons
-    note: "The four weapon routines Li Zunsi also taught the author, as a footnote to the Introduction names them; the book does not describe them."
+  - name: Partner work
+    sources: [2]
     items:
-      - {name: Two-section staff, note: "Shuang jie gun."}
-      - {name: Two-handed sword, note: "Shuang shou jian."}
+      - {name: Xin Yi Liu He Da Zhuang, note: "A two-man body conditioning set; Stephen Yan writes that Li Zunsi taught it only to Han Haihua."}
+  - name: Weapons
+    sources: [1, 2, 3]
+    note: "The four weapon routines Li Zunsi taught Counsilman, as a footnote to his Introduction names them (the book does not describe them), then the weapons Stephen Yan and Chen Maxi name."
+    items:
+      - {name: Two-section staff, note: "Shuang jie gun (Counsilman); Liang Jie Gun, the weapon Mai Jinkui was known for (Yan); 心意六合二节棍 (Chen Maxi)."}
+      - {name: Two-handed sword, note: "Shuang shou jian (Counsilman); 心意六合剑, held with both hands (Chen Maxi)."}
       - {name: Paired short sticks, note: "Shou shao gun."}
       - {name: Long staff, note: "Chang gun, a Cha Quan routine."}
+      - {name: Eyebrow-high staff, note: "Chi Mei Gun, the staff Li used against a Japanese swordsman (Yan)."}
+      - Xinyi Liuhe broadsword | 心意六合刀
+      - Xinyi Liuhe spear | 心意六合枪
+      - Xinyi Liuhe staff | 心意六合棍
+      - Small sickle | 小镰
+      - Big sickle | 大镰
+      - {name: Chicken-claw sword sickle, hanzi: 鸡爪剑镰, note: "Chen Maxi: made after the one in Lu Songgao's photograph."}
+      - Three-section staff | 三节棍
