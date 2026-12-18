@@ -2680,6 +2680,12 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), October 2011"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=14210"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p243285 (taiwandeutscher, 2 October 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-chris-ray-s-chappel"
+    title: "Chris Ray's (chappel) Channel (forum thread)"
+    creators: [Daniel, xbl]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=7800"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p131916 (Daniel, 28 January 2010); p131935 (Daniel, 28 January 2010); p134469 (Daniel, 11 February 2010); p134881 (Daniel, 13 February 2010); p134909 (xbl, 13 February 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -3500,6 +3506,11 @@ people:
   - {id: "robert-amacker"}
   - {id: "chu-chufang"}
   - {id: "jiang-yukun"}
+  - {id: "ma-baoguo"}
+  - {id: "shang-ji"}
+  - {id: "ferris-jerjis"}
+  - {id: "daniel-skyle"}
+  - {id: "chris-chappel"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -4450,3 +4461,8 @@ links:
   - {teacher: "chu-chufang", student: "robert-amacker", kind: "student", source: "rsf-zhen-manqing-chansijing", note: "Bob: Quoting a video description."}
   - {teacher: "yang-chengfu", student: "chu-chufang", kind: "student", source: "rsf-zhen-manqing-chansijing", note: "Bob: Quoting a video description."}
   - {teacher: "yang-chengfu", student: "jiang-yukun", kind: "disciple", source: "rsf-interesting-wu", note: "nicklinjm: \"Officially\", as the post says."}
+  - {teacher: "wang-changhai", student: "ma-baoguo", kind: "student", source: "rsf-chris-ray-s-chappel", note: "Daniel: Wang Changhai is \"Master Ma's teacher\" for Chen taiji. Also: rsf-master-ma-baoguo-hunyuan."}
+  - {teacher: "chen-fake", student: "shang-ji", kind: "student", source: "rsf-master-ma-baoguo-hunyuan", note: "Bob: Quoting a video description."}
+  - {teacher: "ma-baoguo", student: "ferris-jerjis", kind: "disciple", source: "rsf-chris-ray-s-chappel", note: "Daniel: His senior disciple in the West, who heads his organisation there; the posts name no single art (Ma teaches his own mix)."}
+  - {teacher: "ma-baoguo", student: "daniel-skyle", kind: "disciple", source: "rsf-chris-ray-s-chappel", note: "Daniel: His own post, one of the inner-door students; the posts name no single art (Ma teaches his own mix)."}
+  - {teacher: "ma-baoguo", student: "chris-chappel", kind: "student", source: "rsf-chris-ray-s-chappel", note: "Daniel: Occasional private lessons, outside the organisation; xbl calls him an indoor student; the posts name no single art (Ma teaches his own mix)."}

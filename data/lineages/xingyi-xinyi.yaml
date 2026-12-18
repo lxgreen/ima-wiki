@@ -1715,6 +1715,18 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2011"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=11704"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p203559 (lazyboxer, 1 February 2011). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-chris-ray-s-chappel"
+    title: "Chris Ray's (chappel) Channel (forum thread)"
+    creators: [Daniel]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=7800"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p131927 (Daniel, 28 January 2010); p134777 (Daniel, 12 February 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-master-ma-baoguo-hunyuan"
+    title: "Master Ma Baoguo Hunyuan Xingyi (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), November 2015"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=24249"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p408120 (Bob, 22 November 2015). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -2754,6 +2766,9 @@ people:
   - {id: "hui-kit-wah"}
   - {id: "yang-kuishan"}
   - {id: "zhao-runting"}
+  - {id: "ma-litang"}
+  - {id: "shang-ji"}
+  - {id: "ma-baoguo"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4017,3 +4032,5 @@ links:
   - {teacher: "shang-yunxiang", student: "yang-kuishan", kind: "student", source: "rsf-chen-yang-tai-chi-2", note: "zrm."}
   - {teacher: "sun-lutang", student: "yang-kuishan", kind: "student", source: "rsf-chen-yang-tai-chi-2", note: "zrm."}
   - {teacher: "bu-xuekuan", student: "zhao-runting", kind: "student", source: "rsf-wang-pei-sheng-tribute", note: "nicklinjm."}
+  - {teacher: "ma-litang", student: "shang-ji", kind: "student", source: "rsf-master-ma-baoguo-hunyuan", note: "Bob: Quoting a video description."}
+  - {teacher: "shang-ji", student: "ma-baoguo", kind: "disciple", source: "rsf-chris-ray-s-chappel", note: "Daniel: A lineage disciple of Shang Ji of Xi'an for decades. Also: rsf-master-ma-baoguo-hunyuan."}
