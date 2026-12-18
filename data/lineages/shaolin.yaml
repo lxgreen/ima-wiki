@@ -171,6 +171,12 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), August 2008"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=1462"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p23048 (JessOBrien, 26 August 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "cdk-lohan-bagua"
+    title: "Lohan Baguazhang Lineage"
+    creators: [Rick Matz]
+    published: "Cook Ding's Kitchen (cookdingskitchen.blogspot.com), Rick Matz's blog, 17 December 2026; an excerpt of a post on the Zen's Sekai Japan 2.0 blog"
+    foundAt: "https://cookdingskitchen.blogspot.com/2026/12/lohan-baguazhang-lineage.html"
+    changes: "Read in full on 2026-12-18 with the whole blog (all 2,743 posts of 2005-2026, from the blog's own feed, through the maintainer's browser; the blog is not reachable from the agent's network). Facts only; the text stays on the site. The excerpt keeps the records it calls confirmed apart from an oral account; the oral chain is kept as uncertain."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -230,6 +236,8 @@ people:
   - {id: "rick-wing"}
   - {id: "yen-shang-wo"}
   - {id: "lung-kai-ming"}
+  - {id: "wang-de-qing"}
+  - {id: "ling-yet"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -261,3 +269,6 @@ links:
   - {teacher: "wong-jack-man", student: "rick-wing", kind: "disciple", source: "rsf-wing-chun-shaolin-sf", note: "JessOBrien."}
   - {teacher: "gu-ruzhang", student: "yen-shang-wo", kind: "disciple", source: "rsf-li-yingang", note: "GrahamB: Direct disciple."}
   - {teacher: "lung-chi-cheung", student: "lung-kai-ming", kind: "student", source: "rsf-li-yingang", note: "WongYing: Son."}
+  - {teacher: "yim-shang-mo", student: "wong-jack-man", kind: "student", source: "cdk-lohan-bagua", note: "Trained under him in Hong Kong and Guangzhou; Yim is called a senior disciple of Gu Ruzhang."}
+  - {teacher: "wang-de-qing", student: "ma-kin-fung", kind: "uncertain", source: "cdk-lohan-bagua", note: "Disputed. Only oral accounts of the Lohan Bagua set have Ma learn it from Wang De Qing; the public records name Sun Yu Fung as his Luohan teacher."}
+  - {teacher: "ling-yet", student: "wang-de-qing", kind: "uncertain", source: "cdk-lohan-bagua", note: "Disputed. Oral account only: Wang is said to have learned from a nineteenth-century Daoist monk called Ling Yet."}
