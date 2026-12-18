@@ -165,6 +165,12 @@ sources:
     title: "\"福裕法师\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E7%A6%8F%E8%A3%95%E6%B3%95%E5%B8%88/6050606"
     changes: "Read in full on 2026-12-09 for the cross-check against Chinese encyclopedias. Facts only; the text stays on the site."
+  - id: "rsf-wing-chun-shaolin-sf"
+    title: "Wing Chun/Shaolin in SF (forum thread)"
+    creators: [JessOBrien]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), August 2008"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=1462"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p23048 (JessOBrien, 26 August 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -221,6 +227,7 @@ people:
   - {id: "li-kefu"}
   - {id: "su-guang"}
   - {id: "de-bao"}
+  - {id: "rick-wing"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -249,3 +256,4 @@ links:
   - {teacher: "li-kefu", student: "cheng-zongyou", kind: "other-art", source: "zhwp-cheng-zongyou", note: "Spear. Also: bdbk-cheng-zongyou."}
   - {teacher: "su-guang", student: "shi-dechan", kind: "disciple", source: "zhwp-shi-dechan", note: "Also: bdbk-shi-dechan."}
   - {teacher: "de-bao", student: "shi-xingzheng", kind: "disciple", source: "bdbk-shi-xingzheng"}
+  - {teacher: "wong-jack-man", student: "rick-wing", kind: "disciple", source: "rsf-wing-chun-shaolin-sf", note: "JessOBrien."}

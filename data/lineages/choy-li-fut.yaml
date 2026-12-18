@@ -82,6 +82,12 @@ sources:
     title: "\"房胜棠\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E6%88%BF%E8%83%9C%E6%A3%A0/60881777"
     changes: "Read on 2026-12-14 while checking Guangdong heritage bearers. Facts only; the text stays on the site."
+  - id: "rsf-kung-fu-masters-hk"
+    title: "Kung fu masters in HK (forum thread)"
+    creators: [kungfumastersinhk]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2017"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=26125"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p443778 (kungfumastersinhk, 19 June 2017). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -129,6 +135,7 @@ people:
   - {id: "chen-zhongjie"}
   - {id: "li-yaoshan"}
   - {id: "fang-shengtang"}
+  - {id: "ho-pui-lam"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -161,3 +168,4 @@ links:
   - {teacher: "chen-huacan", student: "chen-zhongjie", kind: "student", source: "bdbk-chen-zhongjie", note: "From age eight, at King Mui; the teacher is called a fourth-generation heir."}
   - {teacher: "chen-fuhao", student: "chen-zhongjie", kind: "student", source: "bdbk-chen-zhongjie", note: "At King Mui; called a fourth-generation heir."}
   - {teacher: "li-yaoshan", student: "fang-shengtang", kind: "student", source: "bdbk-fang-shengtang", note: "Buk Sing Choy Li Fut, from childhood."}
+  - {teacher: "hu-yuen-chou", student: "ho-pui-lam", kind: "student", source: "rsf-kung-fu-masters-hk", note: "kungfumastersinhk: Also Wong Gong, eagle claw Tang Kim Fung."}

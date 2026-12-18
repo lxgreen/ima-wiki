@@ -34,6 +34,18 @@ sources:
     published: "Global Kung Fu Net (全球功夫网), reposted on Sohu, 2021-12-22"
     foundAt: "https://www.sohu.com/a/510615771_486060"
     changes: "Read on 2026-12-14 while checking Jiangsu heritage bearers. Facts only; the text stays on the site."
+  - id: "rsf-interview-zhao-daoxin"
+    title: "Interview with Zhao Daoxin! (forum thread)"
+    creators: [marvin8]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), July 2008"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=1094"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p421669 (marvin8, 23 June 2016). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-lhpf-training-methodology"
+    title: "LHPF - training methodology? (forum thread)"
+    creators: [Yeung]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), June 2016"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=24935"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p421133 (Yeung, 16 June 2016); p421311 (Yeung, 18 June 2016). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -79,6 +91,9 @@ people:
   - {id: "liang-qizhong"}
 
   - {id: "xiong-shounian"}
+  - {id: "zhao-daoxin"}
+  - {id: "kam-tung"}
+  - {id: "lung-wah"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -106,3 +121,6 @@ links:
   - {teacher: "lu-guiyao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "As Lu Gui Yao."}
   - {teacher: "liang-qizhong", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
   - {teacher: "li-daoli", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian-lhbf", note: "Li Daoli is called a favoured disciple of Wu Yihui."}
+  - {teacher: "wu-yihui", student: "zhao-daoxin", kind: "student", source: "rsf-interview-zhao-daoxin", note: "marvin8: Xinhui zhang."}
+  - {teacher: "chen-yiren", student: "kam-tung", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung: Chan Yik Yan."}
+  - {teacher: "chen-yiren", student: "lung-wah", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung."}
