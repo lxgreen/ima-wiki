@@ -1343,7 +1343,7 @@ lines:
   - {id: "gulao", name: "Gulao (Pin Sun Wing Chun)", startsAt: ["wong-wah-sam"]}
   - {id: "pao-fa-lien", name: "Pao Fa Lien", startsAt: ["dai-dong-fong"]}
   - {id: "hung-fa-yi", name: "Hung Suen / Hung Fa Yi", startsAt: ["yat-chum-dai-si"]}
-  - {id: "jee-shim-weng-chun", name: "Jee Shim Weng Chun", startsAt: ["jee-shim"]}
+  - {id: "jee-shim-weng-chun", name: "Jee Shim Weng Chun", startsAt: ["jee-sin"]}
   - {id: "cho-family", name: "Cho family / Nanyang", startsAt: ["cho-duk-sang"]}
   - {id: "ewto-wing-tsun", name: "Wing Tsun (EWTO)", startsAt: ["keith-r-kernspecht"]}
   - {id: "vietnamese-wing-chun", name: "Vietnamese Wing Chun", startsAt: ["igor-zakashenski"]}
@@ -1390,7 +1390,7 @@ people:
   - {id: "yat-chum-dai-si", note: "Head of the Hung Suen / Hung Fa Yi lineage claim; lineage-internal, no independent evidence found."}
   - {id: "cheung-ng", note: "DISPUTED alternative origin (from Ip Chun): a Hubei opera performer who taught in Foshan in the Yongzheng era [S6]. Hung Fa Yi centres him and says the Ng Mui story was invented to hide him [S1][S3]; the Ving Tsun Museum asserts records 'universally attest' to him but cites no documents [S9]."}
   - {id: "hung-gun-biu", note: "In the Hung Fa Yi lineage claim; the chain continues '... → Garrett Gee' [S3]."}
-  - {id: "jee-shim", note: "Head of the Jee Shim Weng Chun chain; Leung Ting regards it as a separate art [S3]."}
+  - {id: "jee-sin", note: "Head of the Jee Shim Weng Chun chain; Leung Ting regards it as a separate art [S3]."}
   - {id: "painted-face-kam", note: "In both the Jee Shim Weng Chun and Cho family chains."}
   - {id: "cho-duk-sang"}
   - {id: "cao-dean", years: "died 1980s"}
@@ -1433,7 +1433,6 @@ people:
   - {id: "augustine-fong"}
   - {id: "lee-yuen-tim"}
   - {id: "carl-dechiara"}
-  - {id: "lu-wen-jin"}
   - {id: "zeng-xiang-bo"}
   - {id: "brian-lewadny"}
   - {id: "felix-leong"}
@@ -1448,7 +1447,6 @@ people:
   - {id: "john-wahnish"}
   - {id: "eddie-chong"}
   - {id: "ben-der"}
-  - {id: "yiu-kei"}
   - {id: "leung-ngau"}
   - {id: "victor-parlati"}
   - {id: "feng-xiaoli"}
@@ -1485,10 +1483,8 @@ people:
   - {id: "gam-cheung"}
   - {id: "allan-fong"}
   - {id: "tam-yiu-ming"}
-  - {id: "fung-chun"}
   - {id: "henry-mui"}
   - {id: "tracy-banks"}
-  - {id: "lun-gai"}
   - {id: "kwok-fu"}
   - {id: "mai-gei-wong"}
   - {id: "dan-inosanto"}
@@ -1625,7 +1621,6 @@ people:
   - {id: "jimmy-chan"}
   - {id: "huie-wing-keung"}
   - {id: "duane-harper"}
-  - {id: "chi-sim"}
   - {id: "leung-lee-dai"}
   - {id: "emin-boztepe"}
   - {id: "eric-oram"}
@@ -1644,12 +1639,9 @@ people:
   - {id: "cho-yin-on"}
   - {id: "ku-cho-wah"}
   - {id: "lau-soon-yeun"}
-  - {id: "ruan-ji-yun"}
   - {id: "nguyen-duy-hai"}
   - {id: "chan-gar-lim"}
   - {id: "tam-won-biu"}
-  - {id: "leung-lon-gwai"}
-  - {id: "yui-choi"}
   - {id: "wong-siu"}
   - {id: "fok-chiu"}
   - {id: "dunn-wah"}
@@ -1674,7 +1666,7 @@ people:
   - {id: "leung-jan-sing"}
   - {id: "vingrove-thomas"}
   - {id: "bradley-temple"}
-  - {id: "cho-soon"}
+  - {id: "cho-shun"}
   - {id: "cho-dak-sing"}
   - {id: "michael-tse"}
   - {id: "lai-yip-chi"}
@@ -1693,7 +1685,6 @@ people:
   - {id: "steve-faulkner"}
   - {id: "wong-ming"}
   - {id: "garrett-gee"}
-  - {id: "cho-shun"}
   - {id: "deborah-peart"}
   - {id: "pete-pajil"}
   - {id: "francis-fong"}
@@ -1718,7 +1709,7 @@ links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
   - {teacher: "yim-wing-chun", student: "leung-bok-chao", kind: "legendary", source: "s2", note: "Also: S3, S6. Taught her husband."}
   - {teacher: "leung-bok-chao", student: "leung-lan-kwai", kind: "legendary", source: "s2", note: "Also: S3, S6."}
-  - {teacher: "leung-lan-kwai", student: "wong-wah-bo", kind: "legendary", source: "s2", note: "Also: S3, S6."}
+  - {teacher: "leung-lan-kwai", student: "wong-wah-bo", kind: "legendary", source: "s2", note: "Also: S3, S6. Also: kfm-new-video-master-sifu-fung (Leung Lon Gwai was Yim Wing Chun's godson by the post)."}
   - {teacher: "wong-wah-bo", student: "leung-jan", kind: "student", source: "s2", note: "Also: S4, S6. Judkins: 'reasonable to assume' / plausible but not independently documented [S2][S4]. zh.wikipedia: Leung Jan learned Wing Chun secretly from Wong Wah-bo [S6]."}
   - {teacher: "leung-yee-tai", student: "leung-jan", kind: "student", source: "s2", note: "Also: S4, S6. zh.wikipedia: Leung Jan first learned Qinzhou snake-style hung kuen 欽州蛇形洪拳 from Leung Yee-tai [S6]; Judkins: plausible but not independently documented [S2][S4]."}
   - {teacher: "leung-jan", student: "chan-wah-shun", kind: "student", source: "s2", note: "Also: S6. Also: cdk-first-wc-school, cdk-wc-history. Also: zhwp-chan-wah-shun, bdbk-chan-wah-shun."}
@@ -1744,7 +1735,7 @@ links:
   - {teacher: "ip-man", student: "jiu-wan", kind: "disciple", source: "s3", note: "Also: S5. Also: bdbk-jiu-wan, zhwp-ip-man (his only indoor disciple, by Chinese Wikipedia)."}
   - {teacher: "ip-man", student: "ip-chun", kind: "student", source: "s2", note: "Family. Also: S3, S5. Eldest son; joined him in Hong Kong in 1962 [S2][S5]."}
   - {teacher: "ip-man", student: "ip-ching", kind: "student", source: "s2", note: "Family. Also: S3, S5. Son; joined him in Hong Kong in 1962 [S2][S5]. Family. Also: bdbk-ip-ching (from 1943)."}
-  - {teacher: "ng-chung-so", student: "yiu-choi", kind: "student", source: "s6", note: "Also: kfm-yiu-choi (for a decade). Also: zhwp-yiu-choi, bdbk-yiu-choi."}
+  - {teacher: "ng-chung-so", student: "yiu-choi", kind: "student", source: "s6", note: "Also: kfm-yiu-choi (for a decade). Also: zhwp-yiu-choi, bdbk-yiu-choi. Also: kfm-nice-version-of-vinh-xuan (Chum Kiu)."}
   - {teacher: "ng-chung-so", student: "yuen-kay-san", kind: "uncertain", source: "s6", note: "Disputed. Differing accounts: zh.wikipedia has him learn from Ng Chung-so and also names Fok Bo-chuen and Fung Siu-ching [S6]; en.wikipedia names only those two as his teachers [S3]."}
   - {teacher: "fok-bo-chuen", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]. zh.wikipedia has both: Fok Bo-chuen passed the art to Yuen, and in another passage Yuen and Yiu Choi learn from Ng Chung-so [S6]. Also: bdbk-yuen-kay-san, zhwp-wing-chun."}
   - {teacher: "fung-siu-ching", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]. zh.wikipedia has both: Yuen studied for a time with the constable Fung Siu-ching in his old age, and in another passage learns from Ng Chung-so [S6]. Also: bdbk-yuen-kay-san."}
@@ -1755,7 +1746,7 @@ links:
   - {teacher: "tse-brothers", student: "lao-dat-sang", kind: "student", source: "s3", note: "Pao Fa Lien chain as claimed (lineage-internal)."}
   - {teacher: "yat-chum-dai-si", student: "cheung-ng", kind: "uncertain", source: "s3", note: "Disputed. Also: S10. Hung Fa Yi lineage claim; it is lineage-internal, and no independent evidence was found. A 2002 forum thread: Rene Ritchie says its origin stories contradict each other and lack specific references; a Hung Fa Yi member defended the history as museum-verified [S10]."}
   - {teacher: "cheung-ng", student: "hung-gun-biu", kind: "uncertain", source: "s3", note: "Disputed. Hung Fa Yi lineage claim, DISPUTED (see above)."}
-  - {teacher: "jee-shim", student: "painted-face-kam", kind: "student", source: "s3", note: "Lineage claim as reported; no independent evidence found."}
+  - {teacher: "jee-sin", student: "painted-face-kam", kind: "student", source: "s3", note: "Lineage claim as reported; no independent evidence found."}
   - {teacher: "painted-face-kam", student: "fung-siu-ching", kind: "student", source: "s3", note: "Jee Shim Weng Chun chain as reported."}
   - {teacher: "painted-face-kam", student: "cho-duk-sang", kind: "student", source: "s3", note: "Cho family / Nanyang chain as reported."}
   - {teacher: "cho-duk-sang", student: "cao-dean", kind: "student", source: "s3"}
@@ -1776,17 +1767,17 @@ links:
   - {teacher: "yuen-kay-san", student: "sum-nung", kind: "student", source: "kfm-cheung-bo", note: "Also: bdbk-sum-nung, zhwp-wing-chun."}
   - {teacher: "ip-man", student: "woo-fai-ching", kind: "student", source: "kfm-wc-lineage", note: "Two years."}
   - {teacher: "leung-sheung", student: "woo-fai-ching", kind: "student", source: "kfm-wc-lineage", note: "Over ten years, after Yip Man."}
-  - {teacher: "yuen-chai-wan", student: "yiu-choi", kind: "student", source: "kfm-yiu-choi", note: "His first Wing Chun teacher, until Yuen left for Vietnam. Also: zhwp-yiu-choi, bdbk-yiu-choi (ten years)."}
-  - {teacher: "yiu-choi", student: "yiu-kay", kind: "student", source: "kfm-yiu-choi", note: "His son. Family. Also: zhwp-yiu-choi (his son)."}
+  - {teacher: "yuen-chai-wan", student: "yiu-choi", kind: "student", source: "kfm-yiu-choi", note: "His first Wing Chun teacher, until Yuen left for Vietnam. Also: zhwp-yiu-choi, bdbk-yiu-choi (ten years). Also: kfm-the-lineage-of-yip-man (First teacher)."}
+  - {teacher: "yiu-choi", student: "yiu-kay", kind: "student", source: "kfm-yiu-choi", note: "His son. Family. Also: zhwp-yiu-choi (his son). Also: mt-old-ma-mag-article (Family; Son)."}
   - {teacher: "yiu-choi", student: "go-bing", kind: "student", source: "kfm-yiu-choi"}
   - {teacher: "yiu-choi", student: "fok-joy", kind: "student", source: "kfm-yiu-choi"}
-  - {teacher: "chan-wah-shun", student: "yiu-choi", kind: "student", source: "wikidata", note: "Wikidata: Q10943329 \"student of\" Q700991; Q700991 \"student\" Q10943329."}
+  - {teacher: "chan-wah-shun", student: "yiu-choi", kind: "student", source: "wikidata", note: "Wikidata: Q10943329 \"student of\" Q700991; Q700991 \"student\" Q10943329. Also: kfm-wai-po-tang-look-at."}
   - {teacher: "leung-sheung", student: "leung-ting", kind: "student", source: "wikidata", note: "Wikidata: Q206128 \"student of\" Q3237116; Q3237116 \"student\" Q206128. Also: bdbk-leung-ting (from the age of 13)."}
   - {teacher: "yuen-kay-san", student: "ip-man", kind: "uncertain", source: "zhwp-yuen-kay-san", note: "Disputed. The article says Yuen Kay-san taught the young Ip Man chi sau at his father's request, and cites a 1970s family record placing Ip Man among those who trained under him; it also says this does not make Ip Man his student."}
   - {teacher: "jiu-chow", student: "jiu-wan", kind: "student", source: "bdbk-jiu-wan", note: "Family. His cousin, from the age of eight [bdbk-jiu-wan]."}
-  - {teacher: "wong-wah-sam", student: "feng-zhen", kind: "student", source: "bdbk-feng-zhen", note: "Heshan (Pin Sun) Wing Chun, from about age 17; Wong Wah-sam is called Leung Jan's direct student."}
+  - {teacher: "wong-wah-sam", student: "feng-zhen", kind: "student", source: "bdbk-feng-zhen", note: "Heshan (Pin Sun) Wing Chun, from about age 17; Wong Wah-sam is called Leung Jan's direct student. Also: mt-pin-sun-wing-chun-level."}
   - {teacher: "feng-zhen", student: "feng-genzhu", kind: "student", source: "bdbk-feng-zhen"}
-  - {teacher: "ip-man", student: "lun-jia", kind: "student", source: "bdbk-liang-ziquan"}
+  - {teacher: "ip-man", student: "lun-jia", kind: "student", source: "bdbk-liang-ziquan", note: "Also: mt-plum-flower-symbol (In Foshan). Also: mt-a-chronicle-of-the-life."}
   - {teacher: "ip-man", student: "huang-lang", kind: "student", source: "bdbk-liang-ziquan", note: "Called a Hong Kong student of Ip Man."}
   - {teacher: "lun-jia", student: "liang-ziquan", kind: "student", source: "bdbk-liang-ziquan", note: "From 1995."}
   - {teacher: "huang-lang", student: "liang-ziquan", kind: "disciple", source: "bdbk-liang-ziquan", note: "Formally from 2015."}
@@ -1803,7 +1794,7 @@ links:
   - {teacher: "ho-kam-ming", student: "augustine-fong", kind: "student", source: "mt-opinions-please", note: "Also: mt-wc-punch."}
   - {teacher: "leung-ting", student: "lee-yuen-tim", kind: "student", source: "mt-new-official-sifu-of-ving", note: "His master student. Also: mt-new-official-sifu-of-ving-2."}
   - {teacher: "kenneth-chung", student: "carl-dechiara", kind: "student", source: "mt-martial-arts-interests-in-america", note: "Wing chun."}
-  - {teacher: "lu-wen-jin", student: "zeng-xiang-bo", kind: "student", source: "mt-sacramento-ca-zeng-xiang-bo", note: "Wing chun, first; from a workshop notice the poster shared."}
+  - {teacher: "lo-man-kam", student: "zeng-xiang-bo", kind: "student", source: "mt-sacramento-ca-zeng-xiang-bo", note: "Wing chun, first; from a workshop notice the poster shared."}
   - {teacher: "william-cheung", student: "brian-lewadny", kind: "student", source: "mt-df-brian-lewadney", note: "Also: mt-please-help-me-choose-a."}
   - {teacher: "ip-chun", student: "felix-leong", kind: "student", source: "mt-wing-chun-forum"}
   - {teacher: "chu-shong-tin", student: "jim-fung", kind: "student", source: "mt-wing-chun-video-library", note: "His most senior student."}
@@ -1815,7 +1806,6 @@ links:
   - {teacher: "philip-holder", student: "john-wahnish", kind: "student", source: "mt-where-have-all-the-chunners"}
   - {teacher: "kenneth-chung", student: "eddie-chong", kind: "student", source: "mt-jeet-fa-wing-chun-lessons"}
   - {teacher: "kenneth-chung", student: "ben-der", kind: "student", source: "mt-elmond-leung-ben-der", note: "Long-time student and training partner. Also: mt-10th-wing-chun-camp."}
-  - {teacher: "yiu-choi", student: "yiu-kei", kind: "student", source: "mt-old-ma-mag-article", note: "Family. Son."}
   - {teacher: "yuen-kay-san", student: "leung-ngau", kind: "student", source: "mt-old-ma-mag-article", note: "Was the oldest living student until he died at 98."}
   - {teacher: "moy-yat", student: "victor-parlati", kind: "student", source: "mt-75-videos-ip-on-you", note: "1973-1983, as he wrote himself."}
   - {teacher: "william-cheung", student: "victor-parlati", kind: "student", source: "mt-75-videos-ip-on-you", note: "1983-2011, as he wrote himself."}
@@ -1854,9 +1844,7 @@ links:
   - {teacher: "gam-cheung", student: "chu-chung-man", kind: "student", source: "mt-sum-nung-article", note: "The six and a half point pole."}
   - {teacher: "leung-ting", student: "allan-fong", kind: "student", source: "mt-differences-in-lt-wt"}
   - {teacher: "leung-ting", student: "tam-yiu-ming", kind: "student", source: "mt-differences-in-lt-wt"}
-  - {teacher: "wong-wah-sam", student: "fung-chun", kind: "student", source: "mt-pin-sun-wing-chun-level"}
   - {teacher: "henry-mui", student: "tracy-banks", kind: "student", source: "mt-pin-sun-wing-chun-wing", note: "Pin Sun wing chun."}
-  - {teacher: "ip-man", student: "lun-gai", kind: "student", source: "mt-plum-flower-symbol", note: "In Foshan. Also: mt-a-chronicle-of-the-life."}
   - {teacher: "ip-man", student: "kwok-fu", kind: "student", source: "mt-plum-flower-symbol", note: "In Foshan. Also: mt-a-chronicle-of-the-life."}
   - {teacher: "yuen-kay-san", student: "mai-gei-wong", kind: "uncertain", source: "mt-wing-chun-as-an-art", note: "Not a disciple, the poster adds; a student of his son (ivanr, #121390) says he learned from Kwok Wan Ping and Sum Nung instead."}
   - {teacher: "yim-wing-chun", student: "leung-jan", kind: "legendary", source: "mt-wing-chun-article", note: "Three years, as the stone tablet in Leung Jan Cultural Park in Gulao tells it (quoted from an article)."}
@@ -2002,7 +1990,7 @@ links:
   - {teacher: "jimmy-chan", student: "huie-wing-keung", kind: "student", source: "mt-chu-shong-tin-method", note: "The poster's first teacher."}
   - {teacher: "alan-orr", student: "duane-harper", kind: "student", source: "mt-alan-orr-fighter"}
   - {teacher: "fung-siu-ching", student: "tung-jik", kind: "student", source: "mt-what-is-weng-chun", note: "Spelled Tung Dik in the post."}
-  - {teacher: "chi-sim", student: "dai-fa-min-kam", kind: "uncertain", source: "mt-ba-gua-and-wing-chun", note: "According to Weng Chun histories, the poster says, not Leung Bok Chao."}
+  - {teacher: "jee-sin", student: "dai-fa-min-kam", kind: "uncertain", source: "mt-ba-gua-and-wing-chun", note: "According to Weng Chun histories, the poster says, not Leung Bok Chao."}
   - {teacher: "leung-bok-chao", student: "dai-fa-min-kam", kind: "legendary", source: "mt-siu-bot-gwa", note: "The traditional account as the poster gives it; another member (KPM, post 1816385) says Weng Chun histories name Chi Sim instead."}
   - {teacher: "leung-bok-chao", student: "wong-wah-bo", kind: "legendary", source: "mt-siu-bot-gwa", note: "The traditional account as the poster gives it."}
   - {teacher: "leung-bok-chao", student: "leung-lee-dai", kind: "legendary", source: "mt-siu-bot-gwa", note: "The traditional account as the poster gives it."}
@@ -2022,12 +2010,10 @@ links:
   - {teacher: "philipp-bayer", student: "jochen-bentlage", kind: "student", source: "kfm-new-book-by-michael-kurth", note: "Spelled Philipp Bayers in the post."}
   - {teacher: "cho-yin-on", student: "ku-cho-wah", kind: "student", source: "kfm-inside-the-yik-kam-cho", note: "From 1972 until Cho Yin On died in 1993."}
   - {teacher: "lau-soon-yeun", student: "ku-cho-wah", kind: "student", source: "kfm-inside-the-yik-kam-cho", note: "Family. Uncle. From 1968."}
-  - {teacher: "ruan-ji-yun", student: "nguyen-duy-hai", kind: "disciple", source: "kfm-the-pole-dummy-or-kwun"}
+  - {teacher: "yuen-chai-wan", student: "nguyen-duy-hai", kind: "disciple", source: "kfm-the-pole-dummy-or-kwun"}
   - {teacher: "chan-yiu-min", student: "chan-gar-lim", kind: "student", source: "kfm-pure-chan-wah-shun-wck", note: "Family. Son."}
   - {teacher: "chan-gar-lim", student: "tam-won-biu", kind: "student", source: "kfm-pure-chan-wah-shun-wck"}
-  - {teacher: "leung-lon-gwai", student: "wong-wah-bo", kind: "student", source: "kfm-new-video-master-sifu-fung", note: "Leung Lon Gwai was Yim Wing Chun's godson by the post."}
   - {teacher: "moy-yat", student: "richard-chen", kind: "student", source: "kfm-fung-wah-leung-bik", note: "One of his early disciples."}
-  - {teacher: "ng-chung-so", student: "yui-choi", kind: "student", source: "kfm-nice-version-of-vinh-xuan", note: "Chum Kiu."}
   - {teacher: "leung-sheung", student: "wong-siu", kind: "student", source: "kfm-two-teachers-at-once"}
   - {teacher: "yiu-choi", student: "fok-chiu", kind: "student", source: "kfm-would-slt-be-of-any", note: "His last student."}
   - {teacher: "moy-yat", student: "dunn-wah", kind: "disciple", source: "kfm-wc-lineage"}
@@ -2048,11 +2034,10 @@ links:
   - {teacher: "lao-dat-sang", student: "gwok-gai", kind: "student", source: "kfm-another-look-at-wing-chun"}
   - {teacher: "lao-dat-sang", student: "gwok-siu", kind: "student", source: "kfm-another-look-at-wing-chun"}
   - {teacher: "sum-nung", student: "cheung-yung", kind: "student", source: "kfm-interview-with-yks-practitioner-dr", note: "Top student."}
-  - {teacher: "yuen-chai-wan", student: "yui-choi", kind: "student", source: "kfm-the-lineage-of-yip-man", note: "First teacher."}
   - {teacher: "yuen-kay-san", student: "leung-jan-sing", kind: "disciple", source: "kfm-profound-respect-for-si-kwok"}
   - {teacher: "lee-moy-shan", student: "vingrove-thomas", kind: "student", source: "kfm-who-s-the-best-wing"}
   - {teacher: "lo-man-kam", student: "bradley-temple", kind: "student", source: "kfm-wing-chun-schools-in-las"}
-  - {teacher: "cho-soon", student: "cho-dak-sing", kind: "student", source: "kfm-reply-to-hfy-meng-from", note: "Family. Son."}
+  - {teacher: "cho-shun", student: "cho-dak-sing", kind: "student", source: "kfm-reply-to-hfy-meng-from", note: "Family. Son."}
   - {teacher: "ip-chun", student: "michael-tse", kind: "student", source: "kfm-wing-chun-on-maui"}
   - {teacher: "lai-yip-chi", student: "pan-nam", kind: "student", source: "kfm-the-original-wing-chun", note: "Later."}
   - {teacher: "wai-yuk-sang", student: "cheung-bo", kind: "student", source: "kfm-san-sik"}
@@ -2091,8 +2076,7 @@ links:
   - {teacher: "parish-sedghizadeh", student: "ben-eller", kind: "student", source: "kfm-i-just-found-this-article"}
   - {teacher: "leung-ting", student: "william-parker", kind: "student", source: "kfm-i-m-thinking-of-converting"}
   - {teacher: "leung-ting", student: "sergio-iadarola", kind: "student", source: "kfm-alan-fong", note: "Private student for several years."}
-  - {teacher: "chan-wah-shun", student: "yui-choi", kind: "student", source: "kfm-wai-po-tang-look-at"}
-  - {teacher: "yui-choi", student: "yui-kei", kind: "student", source: "kfm-wai-po-tang-look-at", note: "Family. Son."}
+  - {teacher: "yiu-choi", student: "yui-kei", kind: "student", source: "kfm-wai-po-tang-look-at", note: "Family. Son."}
   - {teacher: "yui-kei", student: "wai-po-tang", kind: "disciple", succession: true, source: "kfm-wai-po-tang-look-at", note: "Accepted as his successor."}
   - {teacher: "leung-ting", student: "richard-guerro", kind: "student", source: "kfm-william-cheung", note: "Early student."}
   - {teacher: "wong-shun-leung", student: "lin-hailong", kind: "student", source: "ptt-smcre2000-2011-08", note: "smcre2000: The poster's teacher's teacher."}

@@ -543,7 +543,6 @@ people:
   - {id: "li-yaoshan"}
   - {id: "fang-shengtang"}
   - {id: "ho-pui-lam"}
-  - {id: "cheung-hung-sing"}
   - {id: "chen-nianbo"}
   - {id: "bruce-lee"}
   - {id: "wong-cam-piu"}
@@ -569,13 +568,11 @@ people:
   - {id: "wong-ha"}
   - {id: "hilbert-yiu"}
   - {id: "nip-chee-fei"}
-  - {id: "jeung-hung-sing"}
   - {id: "salvatera"}
   - {id: "wing-cheung"}
   - {id: "chan-siu-dek"}
   - {id: "tam-fei-pang"}
   - {id: "rose-chan"}
-  - {id: "lee-yau-san"}
   - {id: "cao-he-shun"}
   - {id: "cao-de-sheng"}
   - {id: "shek-kin"}
@@ -587,8 +584,7 @@ people:
   - {id: "ou-han-quan"}
   - {id: "loong-gee-choy"}
   - {id: "chen-yilin"}
-  - {id: "woo-van-cheuk"}
-  - {id: "chui-jeung"}
+  - {id: "chui-cheung"}
   - {id: "jeh-wing-bun"}
   - {id: "kong-on"}
   - {id: "kong-hing"}
@@ -600,7 +596,6 @@ people:
   - {id: "tam-sing"}
   - {id: "ray-chan"}
   - {id: "bosco-young"}
-  - {id: "jeung-yim"}
   - {id: "leung-kwai"}
   - {id: "poon-dik"}
   - {id: "wong-fook"}
@@ -610,7 +605,6 @@ people:
   - {id: "woo-yeun"}
   - {id: "woo-sun-bik"}
   - {id: "woo-fai-ching"}
-  - {id: "chui-cheung"}
   - {id: "hung-duk-gwong"}
   - {id: "poon-sing"}
   - {id: "chiu-mun-on"}
@@ -642,11 +636,9 @@ people:
   - {id: "wong-fuk-wing"}
   - {id: "chan-kam-dong"}
   - {id: "gu-yi-jeung"}
-  - {id: "woo-wan-chek"}
   - {id: "tat-mau-wong"}
   - {id: "chan-on"}
   - {id: "chan-kit-fong"}
-  - {id: "lung-gee-choy"}
   - {id: "chui-kwang-yuan"}
   - {id: "chan-yiu-wun"}
   - {id: "chan-yik-yiu"}
@@ -662,13 +654,13 @@ links:
   - {teacher: "chan-on-pak", student: "chan-yiu-chi", kind: "student", source: "s18", note: "The source names sons Chan On-pak and Chan Koon-pak before Chan Yiu-chi without saying which son taught him; recorded from both."}
   - {teacher: "chan-koon-pak", student: "chan-yiu-chi", kind: "student", source: "s18", note: "See the Chan On-pak link. Family. Also: bdbk-chan-yiu-chi, bdbk-chan-koon-pak (his son)."}
   - {teacher: "chan-yiu-chi", student: "chan-sun-chiu", kind: "student", source: "s18"}
-  - {teacher: "hu-yuen-chou", student: "doc-fai-wong", kind: "student", source: "s18"}
-  - {teacher: "chan-heung", student: "jeong-yim", kind: "student", source: "s19", note: "Also: S21. Both sides name Chan Heung as a teacher. King Mui side: Jeong Yim was Chan Heung's student, appointed by him in 1867 to head the Fut San Hung Sing studio (founded 1848 by Chan Din-yao and Chan Din-fune); the 'co-founder' story comes from a fictional storybook by 'Nim Fut San Yen' [S21]. Hung Sing side: he learned from Chan Heung from c.1836 [S19] (the date is ⚠ not in the current S19 text). Also: zhwp-choy-li-fut (named among his second generation)."}
+  - {teacher: "hu-yuen-chou", student: "doc-fai-wong", kind: "student", source: "s18", note: "Also: kfm-clf-peng-zheng-ting (In Hong Kong). Also: kfm-more-on-clf-history."}
+  - {teacher: "chan-heung", student: "jeong-yim", kind: "student", source: "s19", note: "Also: S21. Both sides name Chan Heung as a teacher. King Mui side: Jeong Yim was Chan Heung's student, appointed by him in 1867 to head the Fut San Hung Sing studio (founded 1848 by Chan Din-yao and Chan Din-fune); the 'co-founder' story comes from a fictional storybook by 'Nim Fut San Yen' [S21]. Hung Sing side: he learned from Chan Heung from c.1836 [S19] (the date is ⚠ not in the current S19 text). Also: zhwp-choy-li-fut (named among his second generation). Also: rsf-choy-lee-fut-thread (HungSing: Founder of the Foshan branch). Also: kfm-cheung-hung-sing-founder-of (From 1836 to 1841)."}
   - {teacher: "ching-cho", student: "jeong-yim", kind: "uncertain", source: "s19", note: "Disputed. Hung Sing side: 1841–1849 with the monk Ching Cho, who sent him to Foshan and named him Hung-sing [S19]; S19 still names Ching Cho as a teacher, but the dates and narrative are ⚠ not in the current text. King Mui side treats him as Chan Heung's student only [S21]."}
-  - {teacher: "li-yau-san", student: "jeong-yim", kind: "uncertain", source: "s19", note: "Disputed. Hung Sing side: learned from Li Yau-san as a child [S19]; S19 still names Li Yau-san as a teacher. Not part of the King Mui account [S21]."}
+  - {teacher: "li-yau-san", student: "jeong-yim", kind: "uncertain", source: "s19", note: "Disputed. Hung Sing side: learned from Li Yau-san as a child [S19]; S19 still names Li Yau-san as a teacher. Not part of the King Mui account [S21]. Also: kfm-skill-of-stone-throwing-of (As the Foshan direct line version says; other members dispute it). Also: kfm-monk-ching-cho-woe-serng."}
   - {teacher: "jeong-yim", student: "chan-heung", kind: "exchange", confidence: "low", source: "s19", note: "Told as jeong-yim teaching chan-heung. Disputed. Hung Sing side: Jeong Yim, as 'co-founder', shared Ching Cho's Fut Gar with Chan Heung in Hong Kong (1864–67) [S19] ⚠ not in source text. King Mui side calls the co-founder story fiction [S21]."}
   - {teacher: "jeong-yim", student: "chan-ngau-sing", kind: "student", succession: true, source: "s18", note: "Also: S19. Named as a successor."}
-  - {teacher: "jeong-yim", student: "yuen-hai", kind: "student", succession: true, source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
+  - {teacher: "jeong-yim", student: "yuen-hai", kind: "student", source: "s18", succession: true, note: "Also: S19. Named as a successor (see Chan Ngau-sing). Also: kfm-choy-lee-fut-style (One of his three original students)."}
   - {teacher: "jeong-yim", student: "lui-charn", kind: "student", succession: true, source: "s18", note: "Also: S19. Named as a successor (see Chan Ngau-sing)."}
   - {teacher: "lui-charn", student: "tam-sam", kind: "student", source: "s18", note: "en.wikipedia warns that accounts of Tam Sam's training and split from Lui Charn vary and should be treated with caution [S18]. Also: bdbk-tam-sam."}
   - {teacher: "yuen-hai", student: "lau-bun", kind: "student", succession: true, source: "cdk-lau-bun", note: "Became his teacher's successor."}
@@ -686,7 +678,6 @@ links:
   - {teacher: "chen-fuhao", student: "chen-zhongjie", kind: "student", source: "bdbk-chen-zhongjie", note: "At King Mui; called a fourth-generation heir."}
   - {teacher: "li-yaoshan", student: "fang-shengtang", kind: "student", source: "bdbk-fang-shengtang", note: "Buk Sing Choy Li Fut, from childhood."}
   - {teacher: "hu-yuen-chou", student: "ho-pui-lam", kind: "student", source: "rsf-kung-fu-masters-hk", note: "kungfumastersinhk: Also Wong Gong, eagle claw Tang Kim Fung."}
-  - {teacher: "chan-heung", student: "cheung-hung-sing", kind: "student", source: "rsf-choy-lee-fut-thread", note: "HungSing: Founder of the Foshan branch."}
   - {teacher: "chen-nianbo", student: "bruce-lee", kind: "student", source: "cdk-bruce-lee-yiquan", note: "In Hong Kong."}
   - {teacher: "wong-cam-piu", student: "hugo-cardenas", kind: "disciple", source: "tf-hugo-cardenas-hannover-germany", note: "Closed-door student since 1988; Choy Li Fut."}
   - {teacher: "lau-bun", student: "james-wing-woo", kind: "student", source: "mt-happy-new-year", note: "San Francisco, 1950s. Also: mt-the-essence-of-tai-chi."}
@@ -706,13 +697,11 @@ links:
   - {teacher: "wong-ha", student: "hilbert-yiu", kind: "student", source: "kfm-looking-for-good-vancouver-school", note: "Spelled Hilbert Yu in the post. Also: kfm-is-this-a-pure-chan."}
   - {teacher: "chan-heung", student: "tam-sam", kind: "disciple", source: "kfm-nanjing-s-central-kuosho-institute"}
   - {teacher: "tam-sam", student: "nip-chee-fei", kind: "disciple", source: "kfm-chasing-techniques-of-pok-kik"}
-  - {teacher: "chan-heung", student: "jeung-hung-sing", kind: "student", source: "kfm-cheung-hung-sing-founder-of", note: "From 1836 to 1841."}
   - {teacher: "bing-chan", student: "salvatera", kind: "student", source: "kfm-for-sifu-frank-and-anyone"}
   - {teacher: "chan-siu-hung", student: "wing-cheung", kind: "student", source: "kfm-san-soo-and-five-families", note: "From an interview with Chan Sai Mo, 2003."}
   - {teacher: "wing-cheung", student: "chan-siu-dek", kind: "student", source: "kfm-san-soo-and-five-families", note: "His first trainer; from an interview with Chan Sai Mo, 2003."}
   - {teacher: "tam-fei-pang", student: "rose-chan", kind: "student", source: "kfm-buk-sing-choy-lay-fut"}
   - {teacher: "jeong-yim", student: "chan-koon-pak", kind: "student", source: "kfm-hi-clfnole"}
-  - {teacher: "lee-yau-san", student: "jeong-yim", kind: "uncertain", source: "kfm-skill-of-stone-throwing-of", note: "As the Foshan direct line version says; other members dispute it. Also: kfm-monk-ching-cho-woe-serng."}
   - {teacher: "chan-heung", student: "cao-he-shun", kind: "student", source: "kfm-from-victory-to-the-hung"}
   - {teacher: "cao-he-shun", student: "cao-de-sheng", kind: "student", source: "kfm-from-victory-to-the-hung", note: "Family. Son; also learned wing chun and made Wing Chun Choy Lee Fut."}
   - {teacher: "shek-kin", student: "lee-koon-hung", kind: "other-art", source: "kfm-ng-long-bat-gwa-gwun", note: "Northern weapon sets."}
@@ -724,15 +713,14 @@ links:
   - {teacher: "fong-yuk-su", student: "ou-han-quan", kind: "student", source: "kfm-clf-peng-zheng-ting"}
   - {teacher: "yuen-hai", student: "fong-yuk-su", kind: "student", source: "kfm-clf-peng-zheng-ting"}
   - {teacher: "loong-gee-choy", student: "yuen-hai", kind: "uncertain", source: "kfm-clf-peng-zheng-ting", note: "Disputed by another member (hskwarrior, topic 35584)."}
-  - {teacher: "chan-heung", student: "loong-gee-choy", kind: "student", source: "kfm-clf-peng-zheng-ting"}
+  - {teacher: "chan-heung", student: "loong-gee-choy", kind: "student", source: "kfm-clf-peng-zheng-ting", note: "Also: kfm-my-webpage (Eldest disciple)."}
   - {teacher: "chan-yiu-chi", student: "ou-han-quan", kind: "student", source: "kfm-clf-peng-zheng-ting"}
   - {teacher: "chan-ngau-sing", student: "chen-yilin", kind: "disciple", source: "kfm-clf-peng-zheng-ting"}
-  - {teacher: "chan-ngau-sing", student: "woo-van-cheuk", kind: "student", source: "kfm-clf-peng-zheng-ting", note: "In Foshan, 1915."}
-  - {teacher: "woo-van-cheuk", student: "doc-fai-wong", kind: "student", source: "kfm-clf-peng-zheng-ting", note: "In Hong Kong."}
-  - {teacher: "chui-jeung", student: "jeh-wing-bun", kind: "disciple", source: "kfm-choy-li-fut-wooden-dummy", note: "Also his adopted son (soulfist, topic 51701)."}
+  - {teacher: "chan-ngau-sing", student: "hu-yuen-chou", kind: "disciple", source: "kfm-clf-peng-zheng-ting", note: "In Foshan, 1915. Also: kfm-grand-master-hu-yuen-chou. Also: kfm-green-grass-monk (Spelled Woo Wan-Chak in the post)."}
+  - {teacher: "chui-cheung", student: "jeh-wing-bun", kind: "disciple", source: "kfm-choy-li-fut-wooden-dummy", note: "Also his adopted son (soulfist, topic 51701)."}
   - {teacher: "tam-sam", student: "kong-on", kind: "student", source: "kfm-new-branch-opening", note: "One of five exchange students between Tam Sam's and Ku Yu Cheung's schools."}
   - {teacher: "kong-on", student: "kong-hing", kind: "student", source: "kfm-new-branch-opening", note: "Family. Son; Buck Sil Lum."}
-  - {teacher: "jeung-hung-sing", student: "tham-lup", kind: "student", source: "kfm-question-for-hskwarrior"}
+  - {teacher: "jeong-yim", student: "tham-lup", kind: "student", source: "kfm-question-for-hskwarrior"}
   - {teacher: "tham-lup", student: "kwan-mun-keng", kind: "student", source: "kfm-question-for-hskwarrior", note: "Founded Singapore Hung Sing."}
   - {teacher: "lun-chee", student: "tsang-chiu-yu", kind: "student", source: "kfm-choy-lay-fut-versus-wing"}
   - {teacher: "tsang-chiu-yu", student: "tsang-hin-kuen", kind: "student", source: "kfm-choy-lay-fut-versus-wing", note: "Family. Son."}
@@ -740,15 +728,13 @@ links:
   - {teacher: "lun-chee", student: "ray-chan", kind: "student", source: "kfm-la-clf"}
   - {teacher: "tam-fei-pang", student: "bosco-young", kind: "student", source: "kfm-la-clf", note: "\"I believe.\""}
   - {teacher: "tam-sam", student: "tam-fei-pang", kind: "student", source: "kfm-la-clf", note: "Family. Son."}
-  - {teacher: "jeung-yim", student: "leung-kwai", kind: "student", source: "kfm-choy-lee-fut-style"}
+  - {teacher: "jeong-yim", student: "leung-kwai", kind: "student", source: "kfm-choy-lee-fut-style", note: "Also: kfm-question-on-lee-koon-hung. Also: kfm-question-about-some-clf-books."}
   - {teacher: "chan-koon-pak", student: "leung-kwai", kind: "student", source: "kfm-choy-lee-fut-style", note: "Also: kfm-question-about-some-clf-books."}
   - {teacher: "leung-kwai", student: "poon-dik", kind: "student", source: "kfm-xj-question"}
   - {teacher: "wong-fook", student: "poon-dik", kind: "student", source: "kfm-xj-question"}
   - {teacher: "chan-koon-pak", student: "wong-fook", kind: "student", source: "kfm-xj-question"}
-  - {teacher: "jeung-hung-sing", student: "yuen-hai", kind: "student", source: "kfm-choy-lee-fut-style", note: "One of his three original students."}
   - {teacher: "chan-koon-pak", student: "ngan-yiu-ting", kind: "disciple", source: "kfm-choy-li-fut-wooden-dummy", note: "Also: kfm-clf-stylings."}
   - {teacher: "ngan-yiu-ting", student: "ho-ngau", kind: "student", source: "kfm-choy-li-fut-wooden-dummy", note: "Also: kfm-clf-stylings."}
-  - {teacher: "chan-ngau-sing", student: "hu-yuen-chou", kind: "disciple", source: "kfm-grand-master-hu-yuen-chou"}
   - {teacher: "lau-bun", student: "john-lem", kind: "student", source: "kfm-my-recent-video-s"}
   - {teacher: "chan-on-pak", student: "chen-chang-mao", kind: "student", source: "kfm-lau-bun-elephant-form", note: "First teacher."}
   - {teacher: "chan-koon-pak", student: "chen-chang-mao", kind: "student", source: "kfm-lau-bun-elephant-form", note: "After Chan On Pak died."}
@@ -757,7 +743,6 @@ links:
   - {teacher: "chan-ngau-sing", student: "chui-cheung", kind: "student", source: "kfm-what-line-of-clf-is"}
   - {teacher: "hung-duk-gwong", student: "chui-cheung", kind: "student", source: "kfm-what-line-of-clf-is"}
   - {teacher: "tam-sam", student: "chui-cheung", kind: "student", source: "kfm-what-line-of-clf-is", note: "Spelled Tarm Sarm in the post. Also: kfm-clf-grandmaster-chui-kwong-yuen."}
-  - {teacher: "jeong-yim", student: "leung-kwai", kind: "student", source: "kfm-question-on-lee-koon-hung", note: "Also: kfm-question-about-some-clf-books."}
   - {teacher: "poon-sing", student: "chiu-mun-on", kind: "student", source: "kfm-question-on-lee-koon-hung"}
   - {teacher: "tam-sam", student: "lun-chee", kind: "student", source: "kfm-i-was-just-thinking", note: "His top disciple."}
   - {teacher: "chan-koon-pak", student: "tam-sam", kind: "student", source: "kfm-i-was-just-thinking"}
@@ -785,7 +770,7 @@ links:
   - {teacher: "chan-yiu-chi", student: "chan-leung", kind: "student", source: "kfm-hands-sets-and-fighting-techniques"}
   - {teacher: "chan-leung", student: "choy-siu-ming", kind: "student", source: "kfm-hands-sets-and-fighting-techniques"}
   - {teacher: "lau-bun", student: "leo-fong", kind: "student", source: "kfm-leo-fong-choy-lay-fut"}
-  - {teacher: "chan-yiu-chi", student: "hu-yuen-chou", kind: "student", source: "kfm-videos-from-germany"}
+  - {teacher: "chan-yiu-chi", student: "hu-yuen-chou", kind: "student", source: "kfm-videos-from-germany", note: "Also: kfm-more-on-clf-history."}
   - {teacher: "yim-shang-mo", student: "li-chun-hung", kind: "student", source: "kfm-clf-umbrella-form"}
   - {teacher: "chan-koon-pak", student: "chan-cheong-mo", kind: "student", source: "kfm-anyone-know-the-choy-lay"}
   - {teacher: "chan-on-pak", student: "chan-cheong-mo", kind: "student", source: "kfm-anyone-know-the-choy-lay"}
@@ -794,17 +779,13 @@ links:
   - {teacher: "chan-koon-pak", student: "wong-fuk-wing", kind: "disciple", source: "kfm-pak-mei-question"}
   - {teacher: "tam-sam", student: "chan-kam-dong", kind: "student", source: "kfm-clf-history-here-we-go"}
   - {teacher: "gu-yi-jeung", student: "chan-kam-dong", kind: "student", source: "kfm-clf-history-here-we-go"}
-  - {teacher: "chan-yiu-chi", student: "woo-wan-chek", kind: "student", source: "kfm-more-on-clf-history"}
-  - {teacher: "woo-wan-chek", student: "doc-fai-wong", kind: "student", source: "kfm-more-on-clf-history"}
   - {teacher: "lee-koon-hung", student: "tat-mau-wong", kind: "student", source: "kfm-new-master-li-siu-hung"}
   - {teacher: "lun-chee", student: "chan-on", kind: "student", source: "kfm-first-mention-of-green-grass", note: "Spelled Lun Ji in the post."}
   - {teacher: "tam-sam", student: "chan-on", kind: "student", source: "kfm-first-mention-of-green-grass"}
   - {teacher: "chan-yiu-chi", student: "chan-kit-fong", kind: "student", source: "kfm-first-mention-of-green-grass", note: "Family. Daughter."}
-  - {teacher: "chan-heung", student: "lung-gee-choy", kind: "student", source: "kfm-my-webpage", note: "Eldest disciple."}
   - {teacher: "chui-cheung", student: "chui-kwang-yuan", kind: "student", source: "kfm-my-webpage", note: "Family. Son."}
   - {teacher: "chan-yiu-chi", student: "chan-yiu-wun", kind: "student", source: "kfm-rare-choy-lee-fut-book"}
   - {teacher: "chan-yik-yiu", student: "chan-yiu-wun", kind: "student", source: "kfm-rare-choy-lee-fut-book"}
-  - {teacher: "chan-ngau-sing", student: "woo-wan-chek", kind: "student", source: "kfm-green-grass-monk", note: "Spelled Woo Wan-Chak in the post."}
   - {teacher: "lee-koon-hung", student: "mak-hin-fai", kind: "student", source: "kfm-green-grass-monk"}
   - {teacher: "ngan-yiu-ting", student: "ngan-cho-keong", kind: "student", source: "kfm-master-ngwn-cho-keong-clf", note: "Family. Grandson."}
   - {teacher: "tat-mau-wong", student: "daniel-tomazaki", kind: "student", source: "kfm-suilam-fut-ga-kuen-videos", note: "Top student."}
