@@ -1745,9 +1745,9 @@ links:
   - {teacher: "ip-man", student: "ip-chun", kind: "student", source: "s2", note: "Family. Also: S3, S5. Eldest son; joined him in Hong Kong in 1962 [S2][S5]."}
   - {teacher: "ip-man", student: "ip-ching", kind: "student", source: "s2", note: "Family. Also: S3, S5. Son; joined him in Hong Kong in 1962 [S2][S5]. Family. Also: bdbk-ip-ching (from 1943)."}
   - {teacher: "ng-chung-so", student: "yiu-choi", kind: "student", source: "s6", note: "Also: kfm-yiu-choi (for a decade). Also: zhwp-yiu-choi, bdbk-yiu-choi."}
-  - {teacher: "ng-chung-so", student: "yuen-kay-san", kind: "uncertain", source: "s6", note: "Disputed. DISPUTED / differing accounts: zh.wikipedia lists him as a student of Ng Chung-so [S6]; en.wikipedia names Fok Bo-chuen and Fung Siu-ching as his teachers [S3]."}
-  - {teacher: "fok-bo-chuen", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]; zh.wikipedia gives Ng Chung-so instead [S6]. Also: bdbk-yuen-kay-san, zhwp-wing-chun."}
-  - {teacher: "fung-siu-ching", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]; zh.wikipedia gives Ng Chung-so instead [S6]. Also: bdbk-yuen-kay-san."}
+  - {teacher: "ng-chung-so", student: "yuen-kay-san", kind: "uncertain", source: "s6", note: "Disputed. Differing accounts: zh.wikipedia has him learn from Ng Chung-so and also names Fok Bo-chuen and Fung Siu-ching [S6]; en.wikipedia names only those two as his teachers [S3]."}
+  - {teacher: "fok-bo-chuen", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]. zh.wikipedia has both: Fok Bo-chuen passed the art to Yuen, and in another passage Yuen and Yiu Choi learn from Ng Chung-so [S6]. Also: bdbk-yuen-kay-san, zhwp-wing-chun."}
+  - {teacher: "fung-siu-ching", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]. zh.wikipedia has both: Yuen studied for a time with the constable Fung Siu-ching in his old age, and in another passage learns from Ng Chung-so [S6]. Also: bdbk-yuen-kay-san."}
   - {teacher: "chan-yiu-min", student: "jiu-chow", kind: "student", source: "s3"}
   - {teacher: "jiu-chow", student: "pan-nam", kind: "student", source: "s3"}
   - {teacher: "leung-jan", student: "wong-wah-sam", kind: "uncertain", source: "s3", note: "Disputed. Also: S6, S7. Gulao: Leung Jan is said to have retired to Gulao and taught four youths incl. his nephew Wong Wah-sam [S6][S7]. Only lineage material and Leung Ting state it; no independent documentation was found."}
