@@ -109,6 +109,24 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by taiji1, 31 December 2006"
     foundAt: "https://forum.kungfumagazine.com/t/ma-style-tongbei-baji/38373"
     changes: "Read in full on 2026-12-18 with the whole forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by taiji1: Ma Xianda taught Narcyz Latecki."
+  - id: "ptt-angusj-2011-02"
+    title: "Re: [討論]大家看過大陸陳式太極拳嗎?跟其他太極流 … (forum post quoting Guo Yingzhe's article \"Taijiquan in Taiwan\" (2005))"
+    creators: [angusj]
+    published: "PTT MartialArts board (ptt.cc), 27 February 2011"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1298819459.A.52C.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is Guo Yingzhe's article \"Taijiquan in Taiwan\" (2005), reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-badu-2002-10-3"
+    title: "活把棍與死把棍 (forum post quoting Ma Mingda's essay on his father Ma Fengtu)"
+    creators: [badu]
+    published: "PTT MartialArts board (ptt.cc), 17 October 2002"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1034829010.A.A2F.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is Ma Mingda's essay on his father Ma Fengtu, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-peicheng-2011-02"
+    title: "Re: [討論]大家看過大陸陳式太極拳嗎?跟其他太極流 … (forum post quoting Guo Yingzhe's report on Tian Qiuxin's 2010 visit to Taiwan)"
+    creators: [peicheng]
+    published: "PTT MartialArts board (ptt.cc), 24 February 2011"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1298559699.A.432.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is Guo Yingzhe's report on Tian Qiuxin's 2010 visit to Taiwan, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -188,6 +206,14 @@ people:
   - {id: "guo-naihui"}
   - {id: "ma-xianda"}
   - {id: "narcyz-latecki"}
+  - {id: "zhang-dunxi"}
+  - {id: "kang-guoliang"}
+  - {id: "kang-wensheng"}
+  - {id: "hong-tusheng"}
+  - {id: "wang-tianpeng"}
+  - {id: "luo-wenyuan"}
+  - {id: "di-shili"}
+  - {id: "guan-qitai"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -243,3 +269,11 @@ links:
   - {teacher: "huang-linbiao", student: "ma-yingtu", kind: "student", source: "rsf-pigua-huo-diange-line", note: "Bob: Quoting a published account."}
   - {teacher: "ma-mingda", student: "guo-naihui", kind: "student", source: "rsf-pigua-combat-scenes-cangzhou", note: "nicklinjm: The poster writes \"Ma Mingda / Ma Xianda\"."}
   - {teacher: "ma-xianda", student: "narcyz-latecki", kind: "student", source: "kfm-ma-style-tongbei-baji", note: "Tongbei."}
+  - {teacher: "zhou-jinghai", student: "zhang-dunxi", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Tongbei, in Tianjin, 1930; Guo calls Zhou the second student of Zhang Ce."}
+  - {teacher: "zhang-ce", student: "kang-guoliang", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Tongbei; Guo says he trained beside his father Kang Wensheng."}
+  - {teacher: "zhang-ce", student: "kang-wensheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Tongbei; Kang Guoliang's father."}
+  - {teacher: "kang-guoliang", student: "hong-tusheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Tongbei, for many years."}
+  - {teacher: "ma-fengtu", student: "wang-tianpeng", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff; Ma Mingda writing of his father."}
+  - {teacher: "ma-fengtu", student: "luo-wenyuan", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff; Ma Mingda writing of his father."}
+  - {teacher: "ma-fengtu", student: "di-shili", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff, a later student."}
+  - {teacher: "ma-fengtu", student: "guan-qitai", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff, a later student."}

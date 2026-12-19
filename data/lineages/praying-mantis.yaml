@@ -708,6 +708,30 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Shane_Madigan, 16 January 2002"
     foundAt: "https://forum.kungfumagazine.com/t/wang-yuanqian/8569"
     changes: "Read in full on 2026-12-18 with the whole forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #3 by Old_Mantis: Ma Hanqing 1920-1997."
+  - id: "ptt-xxzdx-2010-06"
+    title: "[舊新聞]]台灣本土大學教授 散播武學種子（92/5/4） (forum post quoting a 2003 news report)"
+    creators: [XXZDX]
+    published: "PTT MartialArts board (ptt.cc), 6 June 2010"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1275780477.A.5DE.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is a 2003 news report, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-badu-2002-12"
+    title: "一 代 宗 師 趙 竹 溪 宗 師 (forum post quoting an article on Zhao Zhuxi)"
+    creators: [badu]
+    published: "PTT MartialArts board (ptt.cc), 26 December 2002"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1040906172.A.311.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is an article on Zhao Zhuxi, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-ralphhsu-2006-08"
+    title: "Re: [請益] 請問正式磕頭拜師的禮節 (forum post)"
+    creators: [RalphHsu]
+    published: "PTT MartialArts board (ptt.cc), 21 August 2006"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1156104067.A.0AC.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-jokker-2009-09"
+    title: "[轉錄][新聞] 螳螂拳門人內訌 (forum post quoting a 2009 news report)"
+    creators: [jokker]
+    published: "PTT MartialArts board (ptt.cc), 20 September 2009"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1253419055.A.038.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is a 2009 news report, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -950,6 +974,19 @@ people:
   - {id: "lee-sim-see"}
   - {id: "feeman-ong"}
   - {id: "david-ip"}
+  - {id: "jiang-miling"}
+  - {id: "liu-jintian"}
+  - {id: "zhang-piyan"}
+  - {id: "wu-erli"}
+  - {id: "lang-xianping"}
+  - {id: "yan-jinfu"}
+  - {id: "xun-guanglong"}
+  - {id: "zhang-jiahuang"}
+  - {id: "chen-guoqin"}
+  - {id: "wu-meijin"}
+  - {id: "zuo-xianfu"}
+  - {id: "chen-weishen"}
+  - {id: "guo-yingzhe"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
@@ -1156,3 +1193,19 @@ links:
   - {teacher: "lee-sim-see", student: "cheung-yiu-chung", kind: "student", source: "kfm-s-mantis-sifu-lee-kok"}
   - {teacher: "wang-songting", student: "feeman-ong", kind: "student", source: "kfm-anybody-know-about-green-dragon", note: "The poster cites Fernando Blanco Dopazo for this; Ong's main teacher was another."}
   - {teacher: "ip-shui", student: "david-ip", kind: "student", source: "kfm-traditonal-versus-progressive-arts", note: "Family. Son."}
+  - {teacher: "zhao-zhuxi", student: "jiang-miling", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai; went south with him."}
+  - {teacher: "zhao-zhuxi", student: "liu-jintian", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
+  - {teacher: "zhao-zhuxi", student: "zhang-piyan", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
+  - {teacher: "chi-shoujin", student: "zhao-zhuxi", kind: "student", source: "ptt-badu-2002-12", note: "badu: Named him seventh head of Taiji Mantis on his deathbed."}
+  - {teacher: "zhang-dekui", student: "su-yuzhang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Mantis."}
+  - {teacher: "li-kunshan", student: "su-yuzhang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Meihua mantis."}
+  - {teacher: "wei-xiaotang", student: "wu-erli", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Lives in the United States (Houston)."}
+  - {teacher: "wei-xiaotang", student: "lang-xianping", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named in a 2009 news report."}
+  - {teacher: "wei-xiaotang", student: "yan-jinfu", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named in a 2009 news report."}
+  - {teacher: "wei-xiaotang", student: "xun-guanglong", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: San Francisco; named as a senior fellow student in a 2009 news report."}
+  - {teacher: "wei-xiaotang", student: "zhang-jiahuang", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: San Jose; named as one taught by Wei himself."}
+  - {teacher: "wei-xiaotang", student: "chen-guoqin", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student in a 2009 news report."}
+  - {teacher: "wei-xiaotang", student: "wu-meijin", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student in a 2009 news report."}
+  - {teacher: "wei-xiaotang", student: "zuo-xianfu", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student; teaches in Taiwan."}
+  - {teacher: "wei-xiaotang", student: "su-yuzhang", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student in a 2009 news report."}
+  - {teacher: "chen-weishen", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Liuhe mantis."}

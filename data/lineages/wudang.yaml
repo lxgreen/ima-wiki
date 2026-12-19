@@ -92,6 +92,12 @@ sources:
     published: "The Dao Bums forum (thedaobums.com), August 2017"
     foundAt: "https://www.thedaobums.com/topic/45072-grandmaster-wang-li-ping-december-intensive-2017/"
     changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 780344 (Wu Ming Jen, 30 August 2017). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "ptt-dabaca-2012-10"
+    title: "[情報] 與霍元甲齊名　「長江大俠」(轉PO) (forum post quoting a 2012 ETtoday obituary)"
+    creators: [dabaca]
+    published: "PTT MartialArts board (ptt.cc), 23 October 2012"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1350963135.A.140.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is a 2012 ETtoday obituary, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -176,6 +182,8 @@ people:
   - {id: "zhang-hedao"}
   - {id: "wang-jiaoming"}
   - {id: "jia-jiaoyi"}
+  - {id: "li-guocao"}
+  - {id: "lu-zijian"}
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
   - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
@@ -240,3 +248,4 @@ links:
   - {teacher: "zhang-hedao", student: "wang-liping", kind: "student", source: "tdb-grandmaster-wang-li-ping", note: "Wu Ming Jen: Dragon Gate, Mount Lao."}
   - {teacher: "wang-jiaoming", student: "wang-liping", kind: "student", source: "tdb-grandmaster-wang-li-ping", note: "Wu Ming Jen: Dragon Gate, Mount Lao."}
   - {teacher: "jia-jiaoyi", student: "wang-liping", kind: "student", source: "tdb-grandmaster-wang-li-ping", note: "Wu Ming Jen: Dragon Gate, Mount Lao."}
+  - {teacher: "li-guocao", student: "lu-zijian", kind: "disciple", source: "ptt-dabaca-2012-10", note: "dabaca: From age twelve, in a 2012 obituary."}

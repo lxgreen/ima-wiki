@@ -402,6 +402,42 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by Clark Kent, 17 January 2009"
     foundAt: "https://www.martialtalk.com/threads/df-analize-elbows.71931/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (11 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1145563 by Xue Sheng: Han Longquan taught Lu Baochun, Han Longquan 1917-1985."
+  - id: "ptt-clouddeep-2004-12"
+    title: "Re: [問題] 請各位推薦書籍. (forum post quoting an article on Cao Jianying)"
+    creators: [clouddeep]
+    published: "PTT MartialArts board (ptt.cc), 5 December 2004"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1102260464.A.92C.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is an article on Cao Jianying, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-xxzdx-2010-06"
+    title: "[舊新聞]]台灣本土大學教授 散播武學種子（92/5/4） (forum post quoting a 2003 news report)"
+    creators: [XXZDX]
+    published: "PTT MartialArts board (ptt.cc), 6 June 2010"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1275780477.A.5DE.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is a 2003 news report, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-kitsu-2009-02"
+    title: "[問題] 八極之套路到底是....? (forum post quoting an article on bajiquan branches)"
+    creators: [Kitsu]
+    published: "PTT MartialArts board (ptt.cc), 21 February 2009"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1235148760.A.E62.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is an article on bajiquan branches, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-pf775-2008-02"
+    title: "中國八極拳一代宗師譚吉堂長春病逝 享年91歲 (forum post quoting a 2008 Xinhua report)"
+    creators: [pf775]
+    published: "PTT MartialArts board (ptt.cc), 11 February 2008"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1202660766.A.08E.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is a 2008 Xinhua report, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-taxidk-2007-04"
+    title: "[閒聊]我在另一端點起的戰火... (forum post)"
+    creators: [taxidk]
+    published: "PTT MartialArts board (ptt.cc), 24 April 2007"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1177406770.A.E3E.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-tassatul-2003-06"
+    title: "Re: [問題] 請問有人知道台南的清山嗎？ (forum post)"
+    creators: [Tassatul]
+    published: "PTT MartialArts board (ptt.cc), 19 June 2003"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1055952276.A.6E3.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -546,6 +582,17 @@ people:
   - {id: "sun-lutang"}
   - {id: "liu-yuanchao"}
   - {id: "su-quanming"}
+  - {id: "zhou-gaoshan"}
+  - {id: "huang-yinan"}
+  - {id: "su-yuzhang"}
+  - {id: "huang-weizhe"}
+  - {id: "guo-xiaobo"}
+  - {id: "wang-changxi"}
+  - {id: "cao-jingtian"}
+  - {id: "qiang-ruiqing"}
+  - {id: "cao-jianying"}
+  - {id: "zhou-xinwu"}
+  - {id: "guo-yingzhe"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -687,3 +734,13 @@ links:
   - {teacher: "sun-lutang", student: "cao-yanhai", kind: "student", source: "mt-baguazhang-fighting-techniques", note: "Later."}
   - {teacher: "han-longquan", student: "lu-baochun", kind: "student", source: "mt-df-analize-elbows", note: "Bajiquan."}
   - {teacher: "liu-yuanchao", student: "su-quanming", kind: "student", source: "mt-chen-style-basics-series-zuoyou", note: "Bajiquan."}
+  - {teacher: "liu-yunqiao", student: "zhou-gaoshan", kind: "disciple", source: "ptt-tassatul-2003-06", note: "Tassatul: Teaches university clubs in Tainan."}
+  - {teacher: "liu-yunqiao", student: "huang-yinan", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: One of four early students of the Wutan \"wu\" generation."}
+  - {teacher: "liu-yunqiao", student: "su-yuzhang", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: One of four early students; the post writes 蘇煜章."}
+  - {teacher: "liu-yunqiao", student: "huang-weizhe", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: A slightly later student."}
+  - {teacher: "liu-yunqiao", student: "guo-xiaobo", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: A slightly later student."}
+  - {teacher: "wang-changxi", student: "cao-jingtian", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: His senior student; trained beside Yin Liangtian."}
+  - {teacher: "cao-jingtian", student: "qiang-ruiqing", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: His best student; later married Cao's granddaughter."}
+  - {teacher: "cao-jingtian", student: "cao-jianying", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: Family. His granddaughter."}
+  - {teacher: "zhou-xinwu", student: "tan-jitang", kind: "disciple", source: "ptt-pf775-2008-02", note: "pf775: From 1938, bajiquan."}
+  - {teacher: "liu-yunqiao", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Bajiquan and piguazhang, in a 2003 news report."}
