@@ -2134,7 +2134,7 @@ people:
   - {id: "fu-jianqiu", generation: 3}
   - {id: "dong-xiusheng", generation: 3, note: "Has two boxes in the chart: one under Liu Wenhua and Geng Jishan, one under Song Huchen. Merged here into one person."}
   - {id: "geng-xiaguang", generation: 3}
-  - {id: "deng-yunfeng", generation: 3}
+  - {id: "teng-yun-feng", generation: 3, note: "Teacher of Rose Li (lazyboxer) [rsf-rose-li]."}
   - {id: "xue-dian", generation: 3}
   - {id: "li-bintang", generation: 3}
   - {id: "zhang-junfeng", generation: 3}
@@ -2151,10 +2151,10 @@ people:
   - {id: "yao-zongxun", generation: 3}
   - {id: "kenichi-sawai", generation: 3, note: "Founded Taikiken in Japan in 1947; Wang Xiangzhai allowed him to teach under a name of his own [jawp-taikiken][jawp-sawai]. Since his death his son-in-law Sato Yoshimichi and other instructors teach it [jawp-taikiken]."}
   - {id: "han-xingyuan", generation: 3}
-  - {id: "lee-ying-arng", generation: 3}
+  - {id: "lee-ying-ang", generation: 3}
   - {id: "zhang-entong", born: 1910, died: 1968, generation: 3}
   - {id: "wei-meiru", generation: 3}
-  - {id: "jia-chunyuen", generation: 3}
+  - {id: "jia-chunyuen", generation: 3, note: "Classmate of Xue Dian under Li Zhenbang; Deng Fuxing's main teacher (Josealb) [rsf-xy-chart-online]."}
   - {id: "dong-ziying", generation: 3}
   - {id: "yuan-weibin", generation: 3}
   - {id: "qian-yusheng", generation: 3}
@@ -2213,7 +2213,7 @@ people:
   - {id: "wu-mengxia", generation: 4}
   - {id: "wang-peisheng", generation: 4}
   - {id: "wang-fulai", generation: 4}
-  - {id: "chen-yik-yan", generation: 4}
+  - {id: "chen-yiren", generation: 4}
   - {id: "han-jingchen", generation: 4}
   - {id: "sha-guozheng", generation: 4}
   - {id: "david-chin", generation: 4}
@@ -2266,7 +2266,7 @@ people:
   - {id: "liu-shuchun", generation: 5}
   - {id: "per-nyfelt", generation: 5}
   - {id: "dave-martin", generation: 5}
-  - {id: "song-zhiyong", generation: 5, note: "Possibly the same person as Song Ziyong; the chart prints both names."}
+  - {id: "song-zhiyong", generation: 5, note: "Possibly the same person as Song Ziyong; the chart prints both names. Possibly the same person as Song Zhiyong; see there."}
   - {id: "pei-wujun", generation: 5}
   - {id: "gao-tieniao", generation: 5}
   - {id: "liu-xiaoling", generation: 5}
@@ -2294,7 +2294,6 @@ people:
   - {id: "mao-mingchun", generation: 5}
   - {id: "vince-black", generation: 5}
   - {id: "martin-laplatney", generation: 5}
-  - {id: "song-ziyong", generation: 5, note: "Possibly the same person as Song Zhiyong; see there."}
   - {id: "tadzio-golgewicht", generation: 5}
   - {id: "yang-hongshen", generation: 5}
   - {id: "chen-zhongquan", generation: 5}
@@ -2302,7 +2301,7 @@ people:
   - {id: "hu-yumei", generation: 5, note: "Shares one box with Hu Yibing (\"Hu Yibing and Hu Yumei\")."}
   - {id: "lu-ruifa", generation: 5}
   - {id: "zhang-zibin", generation: 5}
-  - {id: "li-zunsi", generation: 5}
+  - {id: "li-zunsi", generation: 5, note: "Possibly Li Zunsi (li-zunsi), whom the site's Shanghai page spells Li ZunSi; kept apart."}
   - {id: "yu-hualong", generation: 5, note: "Met Lu Songgao in Shanghai at 19 and became his student [xyq-lu-songgao]; the grand master of the Yu HuaLong XinYiLiuHeQuan Association [xyq-yu-hualong]. Earlier, Chaquan as a child and Xinyi Liuhe in Zhoukou, Henan [mn-yu-hualong]."}
   - {id: "qian-zhahong", generation: 5, note: "Spelled as printed; probably \"Qian Zhaohong\". Called ninth generation of Xin Yi Liu He Quan (Ten Animal) and a vice chairman of the Shanghai Bagua institute [sm-xingyi]. Bob Lau: a Shanghai Xin Yi teacher who started martial arts at eight and learned from Lu Songgao among others [bl-qian-zhaohong]."}
   # Sixth Generation
@@ -2439,13 +2438,12 @@ people:
   - {id: "zhang-yongyi"}
   - {id: "yan-yuewu"}
   - {id: "wu-chaoxiang", note: "Wu Chaohsiang, from Shanxi; taught Che style in Taipei, then from 1972 in Rio de Janeiro [vm-wu-chaoxiang]."}
-  - {id: "li-yingang"}
   - {id: "che-caizao"}
   - {id: "che-xiangqian"}
 
 # Every link states its kind. confidence is given only when it is not high.
   - {id: "tao-zihong", born: 1897, died: 1984, note: "1897–1984 [tl-tao-zihong][tl-lu-songgao]; the Fu Qinglong page gives 1897–1959 [tl-fu-qinglong]. Hui; also learned Tantui, Chaquan and weapons; entered the Central Martial Arts Academy in 1933 [tl-tao-zihong]."}
-  - {id: "sun-shaofu", born: 1914, died: 1980, note: "Studied at the Zhoukou mosque 1922–1933; taught the big broadsword (dadao) in wartime [tl-sun-shaofu]."}
+  - {id: "sun-shaofu", born: 1914, died: 1980, note: "Studied at the Zhoukou mosque 1922–1933; taught the big broadsword (dadao) in wartime [tl-sun-shaofu]. Possibly Sun Shaofu (sun-shaofu); kept apart until a source joins them."}
   - {id: "fu-qinglong", note: "Also learned Hebei Xingyiquan from teachers the page does not name [tl-fu-qinglong]."}
   - {id: "dan-vercammen", note: "First learned Xinyiliuhequan at the Shanghai Jingwu association, teacher not named [tl-sun-shaofu]."}
   - {id: "cai-longyun"}
@@ -2463,7 +2461,7 @@ people:
   - {id: "zhang-dingrong"}
   - {id: "gu-dandong"}
   - {id: "li-zunxian", died: 1968, note: "Possibly Li Zunsi (li-zunsi); kept apart. Stephen Yan writes of them as two men: Li Zunxian was Lu Songgao's top disciple, the only one who learned his whole art, and died in the Cultural Revolution in 1968 [yan-li-zunsi]. Shi Xiaowu's book names Li Zunxian and Li Zunsi side by side among Lu Songgao's students [xy-chuanxin]."}
-  - {id: "jie-xingbang", note: "The site's Yu Hualong page names a Xie XingBang among his peers; possibly the same man. Possibly also Xie Xingbang 解兴邦 (xie-xingbang), named under Lu Songgao in Shi Xiaowu's book; kept apart."}
+  - {id: "xie-xingbang", note: "The site's Yu Hualong page names a Xie XingBang among his peers; possibly the same man. Possibly also Xie Xingbang 解兴邦 (xie-xingbang), named under Lu Songgao in Shi Xiaowu's book; kept apart. Chen Maxi calls 解兴邦 one of Lu Songgao's top students in Shanghai [chen-maxi-li-zunsi]."}
   - {id: "ma-yifang"}
   - {id: "ma-xiaohai"}
   - {id: "wang-shouxian"}
@@ -2479,10 +2477,9 @@ people:
   - {id: "sa-mingqi"}
   - {id: "chen-weizhi"}
   - {id: "ou-yang", note: "Printed so; probably the surname Ouyang with the given name missing."}
-  - {id: "wang-xugen"}
+  - {id: "wang-shugen"}
   - {id: "chen-zhiyi"}
   - {id: "ling-hanxing"}
-  - {id: "ling-hanqing"}
   - {id: "tang-zhaodi"}
   - {id: "chen-hongmei"}
   - {id: "zhao-huanzhang"}
@@ -2495,8 +2492,6 @@ people:
   - {id: "bai-hengyang"}
   - {id: "ding-changfu"}
   - {id: "wang-xiaorong"}
-  - {id: "sun-shaopu", note: "Possibly Sun Shaofu (sun-shaofu); kept apart until a source joins them."}
-  - {id: "li-zhunshi", note: "Possibly Li Zunsi (li-zunsi), whom the site's Shanghai page spells Li ZunSi; kept apart."}
   - {id: "bai-yunfei"}
   - {id: "hou-changqing"}
   - {id: "lu-shaojun", note: "Lu Songgao's son; approved the list in 2007 [xyq-lineage]."}
@@ -2513,7 +2508,6 @@ people:
   - {id: "cui-fushan"}
   - {id: "bp-chan", born: 1922, died: 2002, note: "Born 30 May 1922 in Fujian; died 17 March 2002 [cdk-bp-chan]. Taught taiji, bagua, xingyi, Yunnan boxing and Daoist meditation in New York in the 1970s [cdk-bp-chan]."}
   - {id: "chow-chang-hoon"}
-  - {id: "jia-chunyuan", note: "Classmate of Xue Dian under Li Zhenbang; Deng Fuxing's main teacher (Josealb) [rsf-xy-chart-online]."}
   - {id: "li-zhenbang", note: "Teacher of Jia Chunyuan and Xue Dian (Josealb) [rsf-xy-chart-online]."}
   - {id: "deng-fuxing", note: "Main teacher Jia Chunyuan (Josealb) [rsf-xy-chart-online]."}
   - {id: "ma-zhongqi", note: "Chaquan master from Henan, living in Shenqiu; once a bodyguard of Yuan Shikai [yan-li-zunsi]. One of three Chaquan brothers, with Ma Zhongqing and Ma Zhongli [xinmin-li-zunsi]."}
@@ -2544,7 +2538,6 @@ people:
   - {id: "wang-deli", note: "Living. Disciple of He Shouqi, Beijing, per a video description Bob quotes [rsf-zhang-baoyang]."}
   - {id: "wang-guoliang", note: "Dai Xinyi master; disciple of Wang Yinghai; died 2012 [rsf-wang-guoliang]."}
   - {id: "chang-tung-sheng", note: "Shuai jiao master; learned Xingyi from Liu Erbiao (johnwang) [rsf-chang-tung-sheng]."}
-  - {id: "teng-yun-feng", note: "Teacher of Rose Li (lazyboxer) [rsf-rose-li]."}
   - {id: "rose-li", note: "Teng Yunfeng's Xingyi disciple; deceased by 2009 (lazyboxer) [rsf-rose-li]."}
   - {id: "gao-yisheng", note: "Learned Xingyi from Zhou Yuxiang but was accepted at Li Cunyi's door (kenneth fish) [rsf-zhang-junfeng]. See the Bagua lineage."}
   - {id: "tang-weilu"}
@@ -2799,7 +2792,6 @@ people:
   - {id: "ma-baojian"}
   - {id: "mai-zhigang"}
   - {id: "mai-ziyuan"}
-  - {id: "xie-xingbang", note: "Chen Maxi calls 解兴邦 one of Lu Songgao's top students in Shanghai [chen-maxi-li-zunsi]."}
   - {id: "lu-yanzhi"}
   - {id: "shan-liang"}
   - {id: "shan-bin"}
@@ -2996,9 +2988,7 @@ people:
   - {id: "jia-chunyue"}
   - {id: "xing-guobiao"}
   - {id: "yuan-yuan"}
-  - {id: "wang-yinhai"}
   - {id: "liang-tung-tsai"}
-  - {id: "lee-ying-ang"}
   - {id: "chat-yuet-sun"}
   - {id: "chris-bates"}
   - {id: "paul-ramos"}
@@ -3020,7 +3010,6 @@ people:
   - {id: "li-zhenxiang"}
   - {id: "li-zhongyin"}
   - {id: "wang-juemin"}
-  - {id: "wang-shugen"}
   - {id: "lu-anguang"}
   - {id: "liu-junfeng"}
   - {id: "hong-zehan"}
@@ -3081,12 +3070,10 @@ people:
   - {id: "yuan-tao"}
   - {id: "tchoung-ta-tchen"}
   - {id: "wang-xujin"}
-  - {id: "li-binci"}
+  - {id: "li-bingci"}
   - {id: "dong-yuanpei"}
   - {id: "henry-look"}
-  - {id: "wang-go-an"}
   - {id: "john-price"}
-  - {id: "yan-zhi-yuan"}
   - {id: "peter-kwok"}
   - {id: "shane-kutow"}
   - {id: "wang-lisheng"}
@@ -3098,7 +3085,6 @@ people:
   - {id: "roy-jenzen"}
   - {id: "geoff-sweeting"}
   - {id: "huo-cheng-guang"}
-  - {id: "gong-zong-xiang"}
   - {id: "dai-wenjun"}
   - {id: "stu-charno"}
   - {id: "jeff-pfeiffer"}
@@ -3150,14 +3136,14 @@ links:
   - {teacher: dai-erlu, student: che-yizhai, kind: uncertain, note: "The chart itself marks this line \"???\"."}
   - {teacher: dai-liangdong, student: dai-kui, kind: disciple, note: "Also: dxy-baotou (Ren Dahua's account: Dai Liangdong was Dai Kui's father, who had learned from Dai Erlu in his old age; the China From Inside history names Dai Wuchang as the father). Also: bdbk-dai-kui (his father)."}
   - {teacher: dai-wuchang, student: dai-kui, kind: disciple, note: "Also: cfi-dai-history (to his only son)."}
-  - {teacher: dai-kui, student: wang-yinghai, kind: disciple, note: "Also: cfi-three-fists (Wang Zhonglian is called Dai Kui's grandstudent). Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
+  - {teacher: "dai-kui", student: "wang-yinghai", kind: "disciple", note: "Also: cfi-three-fists (Wang Zhonglian is called Dai Kui's grandstudent). Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: rsf-interview-ren-da-hua (Dai Zhi Qiang)."}
   - {teacher: dai-kui, student: wang-guoan, kind: disciple}
   - {teacher: dai-kui, student: peng-tingjun, kind: disciple}
   - {teacher: dai-kui, student: yue-guining, kind: disciple, confidence: medium, note: "One of the two lines that reach Dai Kui from above runs on through his box to Yue Guining; it may instead come from Dai Liangdong."}
   - {teacher: yue-guining, student: yan-longchang, kind: disciple}
-  - {teacher: wang-guoan, student: yan-longchang, kind: disciple, note: "Also: rsf-wang-guoan (his only student)."}
+  - {teacher: "wang-guoan", student: "yan-longchang", kind: "disciple", note: "Also: rsf-wang-guoan (his only student). Also: mt-df-dai-xin-yi-quan (His only disciple)."}
   - {teacher: yan-longchang, student: jon-dyer, kind: disciple}
-  - {teacher: wang-yinghai, student: li-tailiang, kind: disciple}
+  - {teacher: "wang-yinghai", student: "li-tailiang", kind: "disciple", note: "Also: rsf-dai-shi-xin-yi (Dai Zhi Qiang). Also: rsf-li-tailiang-seminar-la."}
   - {teacher: peng-tingjun, student: wang-jiwu, kind: informal}
   - {teacher: "ma-xueli", student: "zhang-zhicheng", kind: "disciple", note: "Also: cfi-xinyi-liuhe. Also: xy-chuanxin (Figure 1-4, the line of Zhang Zhicheng)."}
   - {teacher: "zhang-zhicheng", student: "li-zheng", kind: "disciple", note: "Also: cfi-xinyi-liuhe (his nephew). Also: xy-chuanxin (Figure 1-4, the line of Zhang Zhicheng)."}
@@ -3200,7 +3186,7 @@ links:
   - {teacher: lu-qingkui, student: lu-ruifa, kind: disciple}
   - {teacher: mai-jinkui, student: zhang-zibin, kind: disciple, note: "Shi Xiaowu's book names Chen Bin, Zhang Zibin's maternal grandfather, as his teacher, and Chen Bin a student of Yuan Changqing [xy-chuanxin]."}
   - {teacher: "mai-jinkui", student: "li-zunsi", kind: "disciple", note: "Also: yan-li-zunsi (in Hankou). Also: rsf-li-zunsi (Jarek; In Wuhan). Also: chen-maxi-li-zunsi (his top student), xinmin-li-zunsi."}
-  - {teacher: "lu-songgao", student: "li-zunsi", kind: "disciple", note: "Disputed: Jarek says Li Zunsi learned from Lu Song'gao in Shanghai but was not his disciple, as far as he knows [rsf-li-zunsi]. Stephen Yan writes that besides his own teachers he humbly learned from Lu Songgao [yan-li-zunsi]. Also: xy-chuanxin (One box names Li Zunsi and Sun Shaofu)."}
+  - {teacher: "lu-songgao", student: "li-zunsi", kind: "disciple", note: "Disputed: Jarek says Li Zunsi learned from Lu Song'gao in Shanghai but was not his disciple, as far as he knows [rsf-li-zunsi]. Stephen Yan writes that besides his own teachers he humbly learned from Lu Songgao [yan-li-zunsi]. Also: xy-chuanxin (One box names Li Zunsi and Sun Shaofu). Also: xyq-lineage (Listed among family members and indoor students)."}
   - {teacher: "lu-songgao", student: "yu-hualong", kind: "disciple", note: "Also: cfi-three-fists. Also: tl-lu-songgao. Also: mn-yu-hualong, xyq-yu-hualong, xyq-lu-songgao (met him in Shanghai at 19), xyq-lineage. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao. Disputed: Stephen Yan writes that Yu may have watched Lu's classes but was never admitted as his disciple, and that Lu's son and students he asked denied Lu taught Yu directly [yan-li-zunsi]. Also: xy-chuanxin."}
   - {teacher: lu-songgao, student: qian-zhahong, kind: disciple, note: "Also: bl-qian-zhaohong (learned from Lu Songgao; no word on discipleship)."}
   - {teacher: lu-songgao, student: pei-xirong, kind: disciple, note: "Also: cfi-three-fists."}
@@ -3304,11 +3290,11 @@ links:
   - {teacher: liu-wenhua, student: dong-xiusheng, kind: disciple}
   - {teacher: geng-jishan, student: dong-xiusheng, kind: disciple, note: "Also: bdbk-geng-jishan."}
   - {teacher: geng-jishan, student: geng-xiaguang, kind: disciple, note: "Also: bdbk-geng-jishan."}
-  - {teacher: geng-jishan, student: deng-yunfeng, kind: disciple, note: "Also: bdbk-geng-jishan."}
+  - {teacher: geng-jishan, student: teng-yun-feng, kind: disciple, note: "Also: bdbk-geng-jishan."}
   - {teacher: dong-xiusheng, student: li-guicheng, kind: disciple}
   - {teacher: li-guicheng, student: song-zhiyong, kind: disciple}
   - {teacher: geng-xiaguang, student: chen-xiangyi, kind: disciple}
-  - {teacher: deng-yunfeng, student: wu-zizhen, kind: disciple}
+  - {teacher: teng-yun-feng, student: wu-zizhen, kind: disciple}
   - {teacher: xue-dian, student: zhang-songlin, kind: disciple, note: "Also: blitz-yang-hai (Xue Dian taught him Xiang Xing Shu himself)."}
   - {teacher: zhang-songlin, student: yang-hai, kind: informal, note: "Also: blitz-yang-hai: a friend of his grandfather, who taught him most of what he knows of the Xue Dian style."}
   - {teacher: li-bintang, student: zhang-junfeng, kind: informal}
@@ -3400,7 +3386,7 @@ links:
   - {teacher: tim-cartmell, student: c-fritz-froehlich, kind: disciple}
   - {teacher: tim-cartmell, student: troy-schott, kind: disciple}
   - {teacher: tim-cartmell, student: jake-burroughs, kind: disciple}
-  - {teacher: jiang-rongqiao, student: chen-yik-yan, kind: disciple}
+  - {teacher: jiang-rongqiao, student: chen-yiren, kind: disciple}
   - {teacher: jiang-rongqiao, student: sha-guozheng, kind: disciple}
   - {teacher: sha-guozheng, student: luo-jinhua, kind: disciple}
   - {teacher: sha-guozheng, student: wen-linjun, kind: disciple}
@@ -3440,13 +3426,13 @@ links:
   - {teacher: wang-xiangzhai, student: yao-zongxun, kind: disciple, note: "Also: zhwp-yiquan, bdbk-yiquan."}
   - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple, note: "cdk-xingyi-yiquan: accepted as his student, but taught mostly by Yao Zongxun. Also: bdbk-yiquan."}
   - {teacher: wang-xiangzhai, student: han-xingyuan, kind: disciple, note: "Also: zhwp-yiquan, bdbk-yiquan."}
-  - {teacher: wang-xiangzhai, student: lee-ying-arng, kind: disciple}
+  - {teacher: wang-xiangzhai, student: lee-ying-ang, kind: disciple}
   - {teacher: wang-xiangzhai, student: zhang-entong, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-yiquan."}
   - {teacher: kuo-lien-ying, student: david-chin, kind: disciple}
   - {teacher: kuo-lien-ying, student: yc-chiang, kind: disciple}
-  - {teacher: han-xingqiao, student: chen-yik-yan, kind: disciple}
+  - {teacher: han-xingqiao, student: chen-yiren, kind: disciple}
   - {teacher: han-xingqiao, student: han-jingchen, kind: disciple}
-  - {teacher: chen-yik-yan, student: wai-lunchoi, kind: disciple}
+  - {teacher: chen-yiren, student: wai-lunchoi, kind: disciple}
   - {teacher: wai-lunchoi, student: ray-howard, kind: disciple}
   - {teacher: wai-lunchoi, student: nik-ogura, kind: disciple, confidence: medium, note: "Two parallel lines run down to Nik Ogura, one of them through Ray Howard."}
   - {teacher: ray-howard, student: nik-ogura, kind: disciple, confidence: medium}
@@ -3454,7 +3440,7 @@ links:
   - {teacher: yao-zongxun, student: yao-chengguang, kind: disciple}
   - {teacher: yao-zongxun, student: cui-ruibin, kind: disciple, note: "Also: myiq-cui-ruibin (from October 1972)."}
   - {teacher: han-xingyuan, student: fong-ha, kind: disciple}
-  - {teacher: lee-ying-arng, student: wu-ahn-ming, kind: disciple}
+  - {teacher: lee-ying-ang, student: wu-ahn-ming, kind: disciple}
   - {teacher: wu-ahn-ming, student: tyrone-jackson, kind: disciple}
   - {teacher: tyrone-jackson, student: richard-clear, kind: disciple}
   - {teacher: song-shirong, student: li-xuzhou, kind: disciple, note: "iaw-li-xuzhou: taught by Song Shirong in person but accepted as a student by his son Song Huchen (see that link)."}
@@ -3475,8 +3461,8 @@ links:
   - {teacher: li-guichang, student: mao-mingchun, kind: disciple}
   - {teacher: li-guichang, student: vince-black, kind: disciple}
   - {teacher: li-guichang, student: martin-laplatney, kind: disciple}
-  - {teacher: li-guichang, student: song-ziyong, kind: disciple}
-  - {teacher: song-ziyong, student: martin-laplatney, kind: informal}
+  - {teacher: "li-guichang", student: "song-zhiyong", kind: "disciple", note: "Also: rsf-strength-training-internal-martial (Observer)."}
+  - {teacher: "song-zhiyong", student: "martin-laplatney", kind: "student", note: "Also: rsf-xing-yi-seminar-seattle (JAB)."}
   - {teacher: vince-black, student: tom-bisio, kind: disciple}
   - {teacher: martin-laplatney, student: jake-burroughs, kind: disciple}
   - {teacher: mao-mingchun, student: tim-cartmell, kind: informal, note: Joins the long arrow from Liang Kequan.}
@@ -3595,7 +3581,7 @@ links:
   - {teacher: bu-xuekuan, student: zhang-yongyi, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
   - {teacher: bu-xuekuan, student: yan-yuewu, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
   - {teacher: bu-xuekuan, student: wu-chaoxiang, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
-  - {teacher: bu-xuekuan, student: li-yingang, kind: student, source: cfi-che-xingyi, note: Named among his best-known students.}
+  - {teacher: "bu-xuekuan", student: "lee-ying-ang", kind: "student", source: "cfi-che-xingyi", note: "Named among his best-known students. Also: rsf-c-s-tsang-s (tanglang)."}
   - {teacher: bu-xuekuan, student: che-caizao, kind: disciple, source: cfi-che-xingyi}
   - {teacher: che-caizao, student: che-xiangqian, kind: student, source: cfi-che-xingyi, note: from 1950}
   - {teacher: peng-tingjun, student: hu-yaozhen, kind: student, source: cfi-feng-zhiqiang, note: "The interview: Hu studied from Wang Fuyuan and his disciple Peng Tingjuan."}
@@ -3620,7 +3606,7 @@ links:
   - {teacher: "yu-hualong", student: "zhang-dingrong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "yu-hualong", student: "gu-dandong", kind: "student", source: "mn-yu-hualong", note: "Named among his students in 1999."}
   - {teacher: "lu-songgao", student: "li-zunxian", kind: "student", source: "xyq-lineage", note: "Listed among his internal students. Also: zhwp-xinyi-liuhe. Also: chen-maxi-li-zunsi (a top student). Also: xy-chuanxin (Section 2 of chapter 1; Named beside Li Zunsi as a separate person)."}
-  - {teacher: "lu-songgao", student: "jie-xingbang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao."}
+  - {teacher: "lu-songgao", student: "xie-xingbang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao. Also: xy-chuanxin (Figure 1-4, the line of Zhang Zhicheng; One box: Xie Xingbang, Li Zunsi, Sun Shaofu and others). Also: chen-maxi-li-zunsi (a top student)."}
   - {teacher: "lu-songgao", student: "ma-yifang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "ma-xiaohai", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "wang-shouxian", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
@@ -3636,10 +3622,9 @@ links:
   - {teacher: "lu-songgao", student: "sa-mingqi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "chen-weizhi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "ou-yang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
-  - {teacher: "lu-songgao", student: "wang-xugen", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
+  - {teacher: "lu-songgao", student: "wang-shugen", kind: "disciple", source: "xyq-lineage", note: "Listed among his internal students. Also: rsf-xin-yi-unknown (JonathanArthur)."}
   - {teacher: "lu-songgao", student: "chen-zhiyi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "ling-hanxing", kind: "student", source: "xyq-lineage", note: "Listed among his internal students. Also: zhwp-xinyi-liuhe, bdbk-lu-songgao. Also: xy-chuanxin (Section 2 of chapter 1)."}
-  - {teacher: "lu-songgao", student: "ling-hanqing", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "tang-zhaodi", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "chen-hongmei", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "zhao-huanzhang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
@@ -3652,8 +3637,7 @@ links:
   - {teacher: "lu-songgao", student: "bai-hengyang", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "ding-changfu", kind: "student", source: "xyq-lineage", note: "Listed among his internal students."}
   - {teacher: "lu-songgao", student: "wang-xiaorong", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
-  - {teacher: "lu-songgao", student: "sun-shaopu", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
-  - {teacher: "lu-songgao", student: "li-zhunshi", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
+  - {teacher: "lu-songgao", student: "sun-shaofu", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students. Also: zhwp-xinyi-liuhe (Listed first among Lu Songgao's students, as Sun Shaofu of Zhoukou, Henan). Also: bdbk-lu-songgao. Also: xy-chuanxin (One box names Li Zunsi and Sun Shaofu)."}
   - {teacher: "lu-songgao", student: "bai-yunfei", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
   - {teacher: "lu-songgao", student: "hou-changqing", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students."}
   - {teacher: "lu-songgao", student: "lu-shaojun", kind: "student", source: "xyq-lineage", note: "Listed among family members and indoor students; his son."}
@@ -3676,9 +3660,9 @@ links:
   - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "cdk-lost-art", note: "Zhou was his grand-teacher, but he learned most of his Pigua and some of his Xingyi from him directly. Also: cdk-master-zhou (studied under him on two occasions), iaw-about (a month of daily training at Zhou's workshop in Israel; later Xingyi and Pigua with Zhou in China)."}
   - {teacher: "zheng-huaixian", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Training in various arts, the author thinks most likely xingyi."}
   - {teacher: "chow-chang-hoon", student: "bp-chan", kind: "uncertain", source: "cdk-bp-chan", note: "Disputed. Chan may have learned xingyi from him; the author could not confirm it."}
-  - {teacher: "li-zhenbang", student: "jia-chunyuan", kind: "student", source: "rsf-xy-chart-online"}
+  - {teacher: "li-zhenbang", student: "jia-chunyuen", kind: "student", source: "rsf-xy-chart-online"}
   - {teacher: "li-zhenbang", student: "xue-dian", kind: "student", source: "rsf-xy-chart-online", note: "Josealb. The chart draws Xue Dian under Li Cunyi. Also: zhwp-xue-dian, bdbk-xue-dian."}
-  - {teacher: "jia-chunyuan", student: "deng-fuxing", kind: "student", source: "rsf-xy-chart-online", note: "Main teacher."}
+  - {teacher: "jia-chunyuen", student: "deng-fuxing", kind: "student", source: "rsf-xy-chart-online", note: "Main teacher. Josealb: Main teacher."}
   - {teacher: "gao-yisheng", student: "zhang-junfeng", kind: "student", source: "rsf-zhang-junfeng", note: "kenneth fish: most of his Xingyi."}
   - {teacher: "zhang-zhankui", student: "zhang-junfeng", kind: "student", source: "rsf-zhang-junfeng", note: "kenneth fish."}
   - {teacher: "xue-dian", student: "zhang-junfeng", kind: "informal", source: "rsf-zhang-junfeng", note: "kenneth fish: with Gao Yisheng's leave, from Xue Dian and other first-generation students of Li Cunyi."}
@@ -3696,7 +3680,7 @@ links:
   - {teacher: "li-zunsi", student: "wan-xiaoxian", kind: "student", source: "yan-li-zunsi", note: "Wrote down two volumes of Xinyi Liuhe sutras at Li's direction in the 1970s."}
   - {teacher: "tie-guocheng", student: "yu-quanjin", kind: "student", source: "yan-li-zunsi"}
   - {teacher: "li-zunsi", student: "yu-quanjin", kind: "student", source: "yan-li-zunsi", note: "Before he died, Tie Guocheng sent his students to follow Li."}
-  - {teacher: "yan-longchang", student: "stephen-yan", kind: "disciple", source: "yan-li-zunsi", note: "Dai Xinyi."}
+  - {teacher: "yan-longchang", student: "stephen-yan", kind: "disciple", source: "yan-li-zunsi", note: "Dai Xinyi. Also: kfm-xin-yi-liu-he-my (His leading student, the poster's teacher; Dai family Xinyi Liuhe)."}
   - {teacher: "ma-hongxian", student: "stephen-yan", kind: "disciple", source: "yan-li-zunsi", note: "Luoyang Xinyi Liuhe Quan."}
   - {teacher: "bai-wenyi", student: "stephen-yan", kind: "disciple", source: "yan-li-zunsi", note: "Called the last disciple of a Yan Xianglin."}
   - {teacher: "wang-qizhong", student: "chen-maxi", kind: "student", source: "chen-maxi-li-zunsi", note: "In the 1980s; the art is not named."}
@@ -3724,7 +3708,7 @@ links:
   - {teacher: "tang-weilu", student: "ding-zhitao", kind: "student", source: "cdk-li-zhongxuan", note: "Also: won-li-zhongxuan-1, iaw-li-zhongxuan-1, iaw-li-zhongxuan-2."}
   - {teacher: "zhang-junfeng", student: "hong-yimian", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with her siblings."}
   - {teacher: "zhang-junfeng", student: "hong-yiwen", kind: "student", source: "cdk-tang-shou-dao", note: "Xingyi, bagua and taiji, with his siblings."}
-  - {teacher: "chu-guiting", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi", note: "Taiji, xingyi and weapons."}
+  - {teacher: "chu-guiting", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi", note: "Taiji, xingyi and weapons. Also: tdb-authentic-xingyiquan-master-gong (Franklin: Xing Yi, Taiji and Xing Yi Ba Gua for 20 to 30 years; the poster's teacher)."}
   - {teacher: "gong-zhongxiang", student: "franklin-fick", kind: "student", source: "cdk-authentic-xingyi", note: "Fick translated his teacher's book."}
   - {teacher: "wang-shujin", student: "ellis-amdur", kind: "student", source: "cdk-reminiscing", note: "From 1977."}
   - {teacher: "yu-yongnian", student: "lam-kam-chuen", kind: "uncertain", source: "cdk-yiquan-essentials", note: "Disputed. The post calls him a student or a grand-student of Yu Yongnian."}
@@ -3762,7 +3746,6 @@ links:
   - {teacher: "li-bingchen", student: "zhang-wanru", kind: "student", source: "rsf-xue-dian-article", note: "[kenneth fish p43396]."}
   - {teacher: "li-cunyi", student: "dong-xiusheng", kind: "student", source: "rsf-xue-dian-article", note: "When Li went to Shanxi; Dong was already a master [xingyijuan p43670]."}
   - {teacher: "guo-yunshen", student: "guo-yuan", kind: "student", source: "zhwp-guo-yunshen", note: "Family. His son, listed among his students."}
-  - {teacher: "lu-songgao", student: "sun-shaofu", kind: "student", source: "zhwp-xinyi-liuhe", note: "Listed first among Lu Songgao's students, as Sun Shaofu of Zhoukou, Henan. Also: bdbk-lu-songgao. Also: xy-chuanxin (One box names Li Zunsi and Sun Shaofu)."}
   - {teacher: "wu-zizhen", student: "sun-xu", kind: "student", source: "baidu-sun-xu", note: "Xingyi, Bagua and Taiji, in Beijing."}
   - {teacher: "li-guichang", student: "sun-xu", kind: "disciple", source: "baidu-sun-xu", note: "From 1969 in Shanxi: the Liu Qilan and Song Shirong branches."}
   - {teacher: "xie-kui", student: "sun-xu", kind: "disciple", source: "baidu-sun-xu", note: "Later, after Li Guichang. Also: npr-fedorov."}
@@ -4138,7 +4121,6 @@ links:
   - {teacher: "chen-bin-zhoukou", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
   - {teacher: "mu-hongxun", student: "yang-yantao", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
   - {teacher: "mu-hongxun", student: "yang-guosheng", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). From the box of Chen Xiantang, Chen Bin and Mu Hongxun to the box of Yang Yantao and Yang Guosheng, which Yu Hualong is also drawn over."}
-  - {teacher: "lu-songgao", student: "xie-xingbang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Xie Xingbang, Li Zunsi, Sun Shaofu and others. Also: chen-maxi-li-zunsi (a top student)."}
   - {teacher: "shang-xueli", student: "lu-ruifang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
   - {teacher: "lu-ruifang", student: "lu-yanzhi", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng)."}
   - {teacher: "lu-yanzhi", student: "shan-liang", kind: "student", source: "xy-chuanxin", note: "Figure 1-4 (the line of Zhang Zhicheng). One box: Shan Liang, Shan Bin, Chen Gang and others."}
@@ -4241,7 +4223,6 @@ links:
   - {teacher: "gao-liude", student: "tim-cartmell", kind: "student", source: "rsf-recommend-taiwan", note: "monkeymind: \"I remember reading\"."}
   - {teacher: "yu-yongnian", student: "zhang-yongmou", kind: "student", source: "rsf-recommend-taiwan", note: "nicklinjm."}
   - {teacher: "zhang-yongmou", student: "song-gao", kind: "student", source: "rsf-recommend-taiwan", note: "nicklinjm."}
-  - {teacher: "li-guichang", student: "song-zhiyong", kind: "disciple", source: "rsf-strength-training-internal-martial", note: "Observer."}
   - {teacher: "vince-black", student: "ethan-murchie", kind: "student", source: "rsf-new-podcast-ethan-murchie", note: "GrahamB: Quoting a podcast description."}
   - {teacher: "yuan-peichao", student: "liu-jingang", kind: "student", source: "rsf-dai-xin-yi-quan", note: "Dai Zhi Qiang."}
   - {teacher: "li-cunyi", student: "li-dong-yuan", kind: "student", source: "rsf-xingyi-variants-shanxi-hebei", note: "C.J.Wang: Direct student; Hebei Xinyi line in Taiwan."}
@@ -4264,18 +4245,14 @@ links:
   - {teacher: "li-zhenbang", student: "jia-chunyue", kind: "student", source: "rsf-original-3-fists-taiji", note: "Josealb."}
   - {teacher: "guo-yunshen", student: "xing-guobiao", kind: "student", source: "rsf-studying-martial-arts-taiwan", note: "bailewen."}
   - {teacher: "zhou-jingxuan", student: "yuan-yuan", kind: "student", source: "rsf-spear", note: "jonathan.bluestein."}
-  - {teacher: "dai-kui", student: "wang-yinhai", kind: "disciple", source: "rsf-interview-ren-da-hua", note: "Dai Zhi Qiang."}
   - {teacher: "yang-shen", student: "liang-tung-tsai", kind: "student", source: "rsf-nine-dragon-bagua-zhang", note: "D_Glenn: Daoist meditation."}
-  - {teacher: "bu-xuekuan", student: "lee-ying-ang", kind: "student", source: "rsf-c-s-tsang-s", note: "tanglang."}
   - {teacher: "lee-ying-ang", student: "chat-yuet-sun", kind: "student", source: "rsf-c-s-tsang-s", note: "tanglang."}
-  - {teacher: "jia-chunyuen", student: "deng-fuxing", kind: "student", source: "rsf-xy-chart-online", note: "Josealb: Main teacher."}
   - {teacher: "hong-yixiang", student: "chris-bates", kind: "student", source: "rsf-hiyaa-podcast-update", note: "Cryptohominid: Long-time student; the post names no art."}
   - {teacher: "liu-xiaoling", student: "paul-ramos", kind: "student", source: "rsf-bridging-gap-between-push", note: "daniel pfister: Senior student."}
   - {teacher: "hu-yaozhen", student: "jiao-guorui", kind: "student", source: "rsf-zhanzhuang-chen-taijiquan", note: "Deadmonki."}
   - {teacher: "wang-xiangzhai", student: "jiao-guorui", kind: "student", source: "rsf-zhanzhuang-chen-taijiquan", note: "Deadmonki."}
   - {teacher: "shang-yunxiang", student: "han-boyan", kind: "student", source: "rsf-materials-shang-yunxiang", note: "jonathan.bluestein: As Chen Zhonghua told the poster."}
   - {teacher: "su-mengchun", student: "zhang-yaoxi", kind: "student", source: "rsf-liu-qilan-zhou-mingtai", note: "jonathan.bluestein: Line found by the poster."}
-  - {teacher: "song-zhiyong", student: "martin-laplatney", kind: "student", source: "rsf-xing-yi-seminar-seattle", note: "JAB."}
   - {teacher: "deng-fuxing", student: "liu-xiaoling", kind: "disciple", source: "rsf-new-master-su-dongchen", note: "bruce."}
   - {teacher: "hong-yiwen", student: "luo-dexiu", kind: "student", source: "rsf-master-luo-de-xiu", note: "MTCup."}
   - {teacher: "li-jianqiu", student: "wang-qi", kind: "student", source: "rsf-wang-qi-cheng-bagua-2", note: "josh."}
@@ -4284,8 +4261,7 @@ links:
   - {teacher: "yan-xianlin", student: "shi-yaozu", kind: "student", source: "rsf-xylh-clips-from-countryside", note: "Dai Zhi Qiang: The poster says Shi Yaozu told him so."}
   - {teacher: "yao-zongxun", student: "cui-fushan", kind: "student", source: "rsf-yiquan-cui-fushan", note: "dacheng."}
   - {teacher: "li-zhenbang", student: "li-yunlong", kind: "student", source: "rsf-ba-fan-shou-strong", note: "Josealb."}
-  - {teacher: "gao-shengzhen", student: "wang-yinhai", kind: "student", source: "rsf-dai-shi-xin-yi", note: "Dai Zhi Qiang."}
-  - {teacher: "wang-yinhai", student: "li-tailiang", kind: "student", source: "rsf-dai-shi-xin-yi", note: "Dai Zhi Qiang. Also: rsf-li-tailiang-seminar-la."}
+  - {teacher: "gao-shengzhen", student: "wang-yinghai", kind: "student", source: "rsf-dai-shi-xin-yi", note: "Dai Zhi Qiang."}
   - {teacher: "sun-jianyun", student: "tim-cartmell", kind: "student", source: "rsf-bagua-jian-intensive", note: "JAB: A seminar announcement. Also: rsf-traditional-vs-functional-martial."}
   - {teacher: "yan-xianlin", student: "han-haihua", kind: "student", source: "rsf-xinyiliuhe-iron-body-training", note: "Dai Zhi Qiang: Some tuition, as the post says."}
   - {teacher: "huang-muqiao", student: "wang-xiangzhai", kind: "student", source: "rsf-yiquan-jianwu-dance-han-2", note: "dacheng: Jianwu, as the post says."}
@@ -4304,7 +4280,6 @@ links:
   - {teacher: "lu-songgao", student: "li-zhenxiang", kind: "student", source: "rsf-great-xinyi", note: "Martin: Reputedly his best student, as the poster writes (\"sp?\")."}
   - {teacher: "wang-jiwu", student: "li-zhongyin", kind: "student", source: "rsf-two-unknown-disciple-chen-2", note: "Shi Xingbao: The poster calls Wang Jiwu his great-grandmaster through Li Zhongyin."}
   - {teacher: "hu-yaozhen", student: "wang-juemin", kind: "student", source: "rsf-stillness-movement-medical-qigong", note: "Deadmonki."}
-  - {teacher: "lu-songgao", student: "wang-shugen", kind: "disciple", source: "rsf-xin-yi-unknown", note: "JonathanArthur."}
   - {teacher: "wang-shugen", student: "qian-zhahong", kind: "disciple", source: "rsf-xin-yi-unknown", note: "JonathanArthur."}
   - {teacher: "lu-songgao", student: "lu-anguang", kind: "disciple", source: "rsf-ma-xing", note: "JonathanArthur."}
   - {teacher: "xu-wenzhong", student: "su-dongchen", kind: "student", source: "rsf-xu-wenzhong-at-80", note: "Martin: Xinyi Liuhe, as the post says."}
@@ -4373,13 +4348,11 @@ links:
   - {teacher: "chang-tung-sheng", student: "gene-chicoine", kind: "student", source: "mt-green-dragon-kung-fu"}
   - {teacher: "yuan-tao", student: "tchoung-ta-tchen", kind: "student", source: "mt-finally", note: "Xingyi."}
   - {teacher: "wang-xujin", student: "tchoung-ta-tchen", kind: "student", source: "mt-finally", note: "Xingyi."}
-  - {teacher: "wang-xiangzhai", student: "li-binci", kind: "student", source: "mt-taiji-legs", note: "Yiquan, with his teacher's leave."}
+  - {teacher: "wang-xiangzhai", student: "li-bingci", kind: "student", source: "mt-taiji-legs", note: "Yiquan, with his teacher's leave."}
   - {teacher: "yu-pengshi", student: "dong-yuanpei", kind: "student", source: "mt-qi-chi-masters-why-when", note: "Yiquan."}
   - {teacher: "han-xingyuan", student: "henry-look", kind: "student", source: "mt-standing-bones-and-breath", note: "Yiquan."}
   - {teacher: "liu-dianchen", student: "yang-tong", kind: "student", source: "mt-xingyiquan-at-70", note: "Some study."}
-  - {teacher: "wang-go-an", student: "yan-longchang", kind: "disciple", source: "mt-df-dai-xin-yi-quan", note: "His only disciple."}
   - {teacher: "xu-hongji", student: "john-price", kind: "student", source: "kfm-masters-manual-of-hsing-i", note: "Xingyi from 1967."}
-  - {teacher: "yan-longchang", student: "yan-zhi-yuan", kind: "student", source: "kfm-xin-yi-liu-he-my", note: "His leading student, the poster's teacher; Dai family Xinyi Liuhe."}
   - {teacher: "peter-kwok", student: "shane-kutow", kind: "student", source: "kfm-xingyi-wooden-fist", note: "Xingyi."}
   - {teacher: "hong-yixiang", student: "mike-patterson", kind: "student", source: "kfm-of-crabs-and-men"}
   - {teacher: "xu-hongji", student: "vince-black", kind: "student", source: "kfm-spaztaztic-southern-mantis-maybe", note: "Also: mt-traditional-chinese-training-in-denver."}
@@ -4390,7 +4363,6 @@ links:
   - {teacher: "wang-juemin", student: "michael-lomax", kind: "student", source: "tdb-there-good-qigong-books", note: "Brian. Also: tdb-lower-dantian-theory-damo."}
   - {teacher: "roy-jenzen", student: "geoff-sweeting", kind: "student", source: "tdb-spiritual-value-bagua-vs", note: "Gerard: Family: his uncle; Xingyi."}
   - {teacher: "huo-cheng-guang", student: "wang-jiwu", kind: "other-art", source: "tdb-damo-bodhidharma-s-xian", note: "寒月 Hanyue: Daoist recluse; Wang Jiwu was his disciple in xiantian gong cultivation."}
-  - {teacher: "chu-guiting", student: "gong-zong-xiang", kind: "student", source: "tdb-authentic-xingyiquan-master-gong", note: "Franklin: Xing Yi, Taiji and Xing Yi Ba Gua for 20 to 30 years; the poster's teacher."}
   - {teacher: "huo-cheng-guang", student: "peng-tingjun", kind: "disciple", source: "tdb-some-info-hu-yaozhen", note: "oat1239: The post quotes Hu Yaozhen's 1959 preface: Peng Tingjun was a disciple of the old Daoist recluse Huo Chengguang."}
   - {teacher: "dai-wenjun", student: "hu-yaozhen", kind: "student", source: "tdb-some-info-hu-yaozhen", note: "oat1239: Xin Yi master, in the account the post quotes."}
   - {teacher: "hu-yaozhen", student: "qin-zhongsan", kind: "disciple", source: "tdb-some-info-hu-yaozhen", note: "oat1239: Named among his most accomplished disciples, in the account the post quotes."}

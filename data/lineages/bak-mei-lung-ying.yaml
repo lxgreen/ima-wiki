@@ -262,20 +262,14 @@ people:
   - {id: "wong-lam-yan"}
   - {id: "lin-sang"}
   - {id: "chan-dik-seung"}
-  - {id: "ng-yiu"}
   - {id: "kok-chi-cheung"}
   - {id: "kok-chun-yau"}
-  - {id: "chang-ping-lin"}
   - {id: "yen-chien-kuang"}
   - {id: "chau-phu"}
   - {id: "jack-moi"}
   - {id: "manuel-rodriguez"}
-  - {id: "chan-tak"}
   - {id: "un-ho-bun"}
   - {id: "afie-kk-wan"}
-  - {id: "ho-lei"}
-  - {id: "tai-yuk"}
-  - {id: "leung-sui-hoy"}
   - {id: "leung-yuk-seng"}
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
@@ -287,19 +281,19 @@ links:
   - {teacher: "lam-hap", student: "cheung-lai-chuen", kind: "student", source: "s18", note: "Also: S21 (Cheung joined his school in 1902). Dragon form. Also: bdbk-cheung-lai-chuen."}
   - {teacher: "gwong-zeon", student: "lam-hap", kind: "student", source: "s21", note: "Character corrected in research (禪 → 禅, as S21 writes it)."}
   - {teacher: "cheung-lai-chuen", student: "cheung-bing-sum", kind: "student", source: "s21", note: "Family. Son, listed under branches; teaching implied, not described."}
-  - {teacher: "cheung-lai-chuen", student: "cheung-ping-lam", kind: "student", source: "s21", note: "Family. Son, listed under branches; teaching implied, not described."}
+  - {teacher: "cheung-lai-chuen", student: "cheung-ping-lam", kind: "student", source: "s21", note: "Family. Son, listed under branches; teaching implied, not described. Also: kfm-pak-mei-white-eyebrow-forms (Family; Eldest son)."}
   - {teacher: "cheung-lai-chuen", student: "cheung-bing-fat", kind: "student", source: "s21", note: "Family. Son, listed under branches; teaching implied, not described."}
   - {teacher: "cheung-lai-chuen", student: "cheung-bing-keung", kind: "student", source: "s21", note: "Family. Son, listed under branches; teaching implied, not described."}
   - {teacher: "cheung-lai-chuen", student: "zang-wai-bok", kind: "student", source: "s21"}
   - {teacher: "cheung-lai-chuen", student: "ha-hon-hung", kind: "student", source: "s21", note: "Also: S22."}
   - {teacher: "cheung-lai-chuen", student: "lee-sai-keung", kind: "student", source: "s21"}
-  - {teacher: "cheung-lai-chuen", student: "ng-jiu", kind: "student", source: "s21"}
+  - {teacher: "cheung-lai-chuen", student: "ng-jiu", kind: "disciple", source: "s21", note: "Also: kfm-this-is-pak-mei-master. Also: kfm-palms-how-many-of-you."}
   - {teacher: "cheung-lai-chuen", student: "chan-tai-san", kind: "student", source: "s21"}
   - {teacher: "cheung-lai-chuen", student: "kot-siu-wong", kind: "student", source: "s18"}
-  - {teacher: "cheung-lai-chuen", student: "leung-siu-hoi", kind: "student", source: "s22"}
+  - {teacher: "cheung-lai-chuen", student: "leung-siu-hoi", kind: "student", source: "s22", note: "Also: kfm-read-it-and-weep-pak."}
   - {teacher: "lam-yiu-gwai", student: "leung-siu-hoi", kind: "student", source: "s22"}
   - {teacher: "ha-hon-hung", student: "leung-siu-hoi", kind: "student", source: "s22"}
-  - {teacher: "daai-yuk", student: "lam-yiu-gwai", kind: "legendary", source: "s25", note: "Also: S26. Section marked LEGEND / not documented: the Daai Yuk transmission (c. 1900 per [S26]) is the style's own account, not independently documented [S25][S26]. Baidu Baike states the tie as fact [bdbk-lam-yiu-gwai]."}
+  - {teacher: "daai-yuk", student: "lam-yiu-gwai", kind: "legendary", source: "s25", note: "Also: S26. Section marked LEGEND / not documented: the Daai Yuk transmission (c. 1900 per [S26]) is the style's own account, not independently documented [S25][S26]. Baidu Baike states the tie as fact [bdbk-lam-yiu-gwai]. Also: kfm-luo-fu-shan (Dragon style, two years at a Buddhist temple)."}
   - {teacher: "lam-hao-hing", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Grandfather."}
   - {teacher: "lam-qing-yun", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Father. Also: bdbk-lam-yiu-gwai."}
   - {teacher: "lam-hap", student: "lam-yiu-gwai", kind: "student", source: "s25", note: "Family. Uncle."}
@@ -315,12 +309,12 @@ links:
   - {teacher: "lam-yiu-gwai", student: "tsui-yiu-cheung", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "yip-ho-sing", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "tsang-gan", kind: "student", source: "s25"}
-  - {teacher: "lam-yiu-gwai", student: "ho-lai", kind: "student", source: "s25"}
+  - {teacher: "lam-yiu-gwai", student: "ho-lai", kind: "student", source: "s25", note: "Also: kfm-what-pak-mei-form-is."}
   - {teacher: "lam-yiu-gwai", student: "cho-sam", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "lau-hong", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "mao-yim", kind: "student", source: "s25"}
   - {teacher: "lam-yiu-gwai", student: "lee-fat", kind: "student", source: "s25"}
-  - {teacher: "lam-yiu-gwai", student: "chan-dak", kind: "student", source: "s25"}
+  - {teacher: "lam-yiu-gwai", student: "chan-dak", kind: "disciple", source: "s25", note: "Also: kfm-vancouver-folks."}
   - {teacher: "jie-kon-sieuw", student: "dan-vercammen", kind: "student", source: "tl-vercammen", note: "Bak Mei and other southern arts."}
   - {teacher: "jun-gen", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Long Ying (Dragon), from 1957."}
   - {teacher: "lao-siu-leung", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Bak Mei, from 1960."}
@@ -338,16 +332,10 @@ links:
   - {teacher: "juk-faat-wan", student: "lin-sang", kind: "disciple", source: "mt-chinese-styles"}
   - {teacher: "cheung-lai-chuen", student: "chan-dik-seung", kind: "student", source: "kfm-chan-tai-san", note: "A senior student."}
   - {teacher: "chan-dik-seung", student: "chan-tai-san", kind: "student", source: "kfm-chan-tai-san", note: "Bak Mei."}
-  - {teacher: "cheung-lai-chuen", student: "ng-yiu", kind: "disciple", source: "kfm-this-is-pak-mei-master", note: "Also: kfm-palms-how-many-of-you."}
   - {teacher: "cheung-lai-chuen", student: "kok-chi-cheung", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms"}
   - {teacher: "kok-chi-cheung", student: "kok-chun-yau", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms", note: "Family. Son."}
-  - {teacher: "cheung-lai-chuen", student: "chang-ping-lin", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms", note: "Family. Eldest son."}
-  - {teacher: "chang-ping-lin", student: "yen-chien-kuang", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms"}
-  - {teacher: "chang-ping-lin", student: "chau-phu", kind: "student", source: "kfm-bak-mei-sifus-around-the", note: "Spelled Cheung Bing Lum."}
+  - {teacher: "cheung-ping-lam", student: "yen-chien-kuang", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms"}
+  - {teacher: "cheung-ping-lam", student: "chau-phu", kind: "student", source: "kfm-bak-mei-sifus-around-the", note: "Spelled Cheung Bing Lum."}
   - {teacher: "jack-moi", student: "manuel-rodriguez", kind: "student", source: "kfm-inside-kung-fu-bak-mei", note: "Butterfly hand."}
-  - {teacher: "lam-yiu-gwai", student: "chan-tak", kind: "disciple", source: "kfm-vancouver-folks"}
   - {teacher: "un-ho-bun", student: "afie-kk-wan", kind: "student", source: "kfm-pak-mei-in-england"}
-  - {teacher: "lam-yiu-gwai", student: "ho-lei", kind: "student", source: "kfm-what-pak-mei-form-is"}
-  - {teacher: "tai-yuk", student: "lam-yiu-gwai", kind: "student", source: "kfm-luo-fu-shan", note: "Dragon style, two years at a Buddhist temple."}
-  - {teacher: "cheung-lai-chuen", student: "leung-sui-hoy", kind: "student", source: "kfm-read-it-and-weep-pak"}
-  - {teacher: "leung-sui-hoy", student: "leung-yuk-seng", kind: "student", source: "kfm-5-animals-and-southern-styles"}
+  - {teacher: "leung-siu-hoi", student: "leung-yuk-seng", kind: "student", source: "kfm-5-animals-and-southern-styles"}

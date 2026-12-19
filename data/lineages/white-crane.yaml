@@ -150,7 +150,6 @@ people:
   - {id: "yang-jwing-ming"}
   - {id: "huang-sheng-shyan"}
   - {id: "chen-shiting"}
-  - {id: "fang-hui-shi"}
   - {id: "ruhu-zhu"}
   - {id: "quang-lam"}
   - {id: "lin-guozhong"}
@@ -158,7 +157,7 @@ people:
   - {id: "hong-tusheng"}
   - {id: "huang-jinzhong"}
 links:
-  - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公). Also: bdbk-fang-qiniang."}
+  - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公). Also: bdbk-fang-qiniang. Also: mt-white-crane-an-overview-part (Family; Daughter)."}
   - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
   - {teacher: "fang-qiniang", student: "zheng-li", kind: "student", source: "s4", note: "Also: S3, S8. Chief of 24 disciples per the gazetteer as read by Judkins [S4]; Zhou Kunmin cites a Chuan Quan-pu giving 28 disciples [S8]. Also: cdk-white-crane. Also: bdbk-fang-qiniang, bdbk-yongchun-white-crane (the Yongchun gazetteer as quoted there: his father Zheng Ming lost a bout to her and told his son to study with her)."}
   - {teacher: "fang-qiniang", student: "zeng-si", kind: "student", source: "s1", note: "Pan family list 方掌光 → 方七娘 → 曾四 → 潘賢 → 潘堆金 → … (lineage-internal). In the gazetteer the two are husband and wife who taught together [S3]. Also: bdbk-fang-qiniang (as husband and fellow teacher)."}
@@ -199,7 +198,6 @@ links:
   - {teacher: "xie-zhongxiang", student: "huang-sheng-shyan", kind: "student", source: "tf-james-lau-k-king", note: "White Crane / Luohan in youth."}
   - {teacher: "chen-shiting", student: "huang-sheng-shyan", kind: "student", source: "tf-james-lau-k-king"}
   - {teacher: "xie-zhongxiang", student: "chen-shiting", kind: "disciple", source: "tf-james-lau-k-king"}
-  - {teacher: "fang-hui-shi", student: "fang-qiniang", kind: "student", source: "mt-white-crane-an-overview-part", note: "Family. Daughter."}
   - {teacher: "ruhu-zhu", student: "quang-lam", kind: "student", source: "mt-need-advice-on-choosing-a", note: "White Crane, from 1993."}
   - {teacher: "lin-guozhong", student: "huang-sheng-shyan", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: His adoptive father in Taiwan; bone-setting and Zonghe crane."}
   - {teacher: "lin-guozhong", student: "cai-pan", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: A top student, Xiluo, Yunlin."}

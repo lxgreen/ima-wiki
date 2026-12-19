@@ -468,7 +468,7 @@ people:
   - {id: "xie-yutang"}
   - {id: "liu-yushun"}
   - {id: "gu-fengming"}
-  - {id: "peng-zhiqi"}
+  - {id: "pang-zhiqi"}
   - {id: "wang-lianhe"}
   - {id: "zhou-jingxuan", born: 1964, died: 2014, note: "Also in the Xingyi chart [BJ]. cdk-master-zhou gives his death as January 2015, aged 50. Learned Pigua from two teachers and Baji and Jingang Bashi from two gongfu brothers [cdk-master-zhou]."}
   - {id: "jonathan-bluestein", note: "Living; head of Blue Jade Martial Arts International; name and role only [BJ]."}
@@ -525,7 +525,7 @@ people:
   - {id: "su-yuchang"}
   - {id: "li-suiyin"}
   - {id: "li-junyi"}
-  - {id: "guo-xiaopo"}
+  - {id: "guo-xiaobo"}
   - {id: "thomas-richter"}
   - {id: "han-longchuan"}
   - {id: "lu-baochun"}
@@ -555,7 +555,6 @@ people:
   - {id: "yang-qiang"}
   - {id: "tan-jitang"}
   - {id: "gao-xi-an"}
-  - {id: "pang-zhiqi"}
   - {id: "song-bishan"}
   - {id: "guo-naihui"}
   - {id: "niu-zenghua"}
@@ -570,9 +569,7 @@ people:
   - {id: "su-quanming"}
   - {id: "zhou-gaoshan"}
   - {id: "huang-yinan"}
-  - {id: "su-yuzhang"}
   - {id: "huang-weizhe"}
-  - {id: "guo-xiaobo"}
   - {id: "wang-changxi"}
   - {id: "cao-jingtian"}
   - {id: "qiang-ruiqing"}
@@ -598,9 +595,9 @@ links:
   - {teacher: "xie-yutang", student: "liu-yushun", kind: "student", source: "bj"}
   - {teacher: "liu-yushun", student: "guo-changsheng", kind: "student", source: "bj"}
   - {teacher: "guo-changsheng", student: "gu-fengming", kind: "student", source: "bj", note: "Also: cdk-versatile-whip, cdk-longsword (both print the name Guo Fengming)."}
-  - {teacher: "gu-fengming", student: "peng-zhiqi", kind: "student", source: "bj"}
+  - {teacher: "gu-fengming", student: "pang-zhiqi", kind: "student", source: "bj", note: "Also: rsf-style-this (jonathan.bluestein: A lineage the poster's teacher gave)."}
   - {teacher: "gu-fengming", student: "wang-lianhe", kind: "student", source: "bj"}
-  - {teacher: "peng-zhiqi", student: "zhou-jingxuan", kind: "student", source: "bj"}
+  - {teacher: "pang-zhiqi", student: "zhou-jingxuan", kind: "student", source: "bj", note: "Also: rsf-style-this (jonathan.bluestein: A lineage the poster's teacher gave)."}
   - {teacher: "wang-lianhe", student: "zhou-jingxuan", kind: "student", source: "bj"}
   - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-lost-art (most of his Pigua directly from Zhou, his grand-teacher)."}
   - {teacher: "shi-yushan", student: "tian-jinzhong", kind: "disciple", succession: true, source: "cdk-lost-art", note: "Shaolin Jingang Bashi, as a child. Also: iaw-jingang (named him the successor of the line)."}
@@ -666,10 +663,10 @@ links:
   - {teacher: "xu-ji", student: "ted-mancuso", kind: "student", source: "rsf-rudeness-plumpub", note: "shawnsegler:; the post names no art."}
   - {teacher: "liu-yunqiao", student: "tony-yang", kind: "student", source: "rsf-review-effortless-combat-throws", note: "Bob: Implied: formal student of Tony Yang and hence Liu Yunqiao. Also: rsf-chinese-swordmanship-3."}
   - {teacher: "liu-yunqiao", student: "damon-hwang", kind: "disciple", source: "rsf-this-at-end-baji", note: "Bob: Wutan Taiwan."}
-  - {teacher: "liu-yunqiao", student: "su-yuchang", kind: "student", source: "rsf-adam-hsu-complete-baji", note: "san5324."}
+  - {teacher: "liu-yunqiao", student: "su-yuchang", kind: "student", source: "rsf-adam-hsu-complete-baji", note: "san5324. Also: ptt-taxidk-2007-04 (taxidk: One of four early students; the post writes 蘇煜章)."}
   - {teacher: "zhang-xiangwu", student: "li-suiyin", kind: "student", source: "rsf-training-both-chen-style", note: "Bob."}
   - {teacher: "wu-xiufeng", student: "li-junyi", kind: "student", source: "rsf-recommendations-xian-shanghai", note: "nicklinjm: Senior student."}
-  - {teacher: "liu-yunqiao", student: "guo-xiaopo", kind: "disciple", source: "rsf-zhang-xiang-san-style-2", note: "Bob: James Guo."}
+  - {teacher: "liu-yunqiao", student: "guo-xiaobo", kind: "disciple", source: "rsf-zhang-xiang-san-style-2", note: "Bob: James Guo. Also: ptt-taxidk-2007-04 (taxidk: A slightly later student)."}
   - {teacher: "li-suiyin", student: "thomas-richter", kind: "student", source: "rsf-ba-gua-taiji-quan-2", note: "Miro: Main student in Germany."}
   - {teacher: "han-huachen", student: "han-longchuan", kind: "student", source: "rsf-why-so-little-baji", note: "BajiNooby: Son."}
   - {teacher: "han-longchuan", student: "lu-baochun", kind: "disciple", source: "rsf-why-so-little-baji", note: "BajiNooby: Indoor student."}
@@ -703,8 +700,6 @@ links:
   - {teacher: "shen-jiarui", student: "yang-qiang", kind: "student", source: "rsf-baji-yang-qiang-shen", note: "jonathan.bluestein."}
   - {teacher: "huo-diange", student: "tan-jitang", kind: "student", source: "rsf-buddhist-chant-baji", note: "bailewen: Disputed in another forum thread, where a poster says Huo Qingyun taught him, not Huo Diange. Also: rsf-huo-family-bajiquan-jin."}
   - {teacher: "ma-xianda", student: "gao-xi-an", kind: "student", source: "rsf-good-pigua-videos", note: "edededed."}
-  - {teacher: "gu-fengming", student: "pang-zhiqi", kind: "student", source: "rsf-style-this", note: "jonathan.bluestein: A lineage the poster's teacher gave."}
-  - {teacher: "pang-zhiqi", student: "zhou-jingxuan", kind: "student", source: "rsf-style-this", note: "jonathan.bluestein: A lineage the poster's teacher gave."}
   - {teacher: "huo-diange", student: "song-bishan", kind: "disciple", source: "rsf-huo-diange-s-disciple", note: "Bob: Quoting video titles."}
   - {teacher: "ma-xianda", student: "guo-naihui", kind: "student", source: "rsf-pigua-combat-scenes-cangzhou-2", note: "nicklinjm: The poster writes \"Ma Mingda / Ma Xianda\"."}
   - {teacher: "ma-yingtu", student: "niu-zenghua", kind: "student", source: "rsf-sydney-baji-quan-sunday", note: "kwong: A lineage given in a class announcement."}
@@ -720,9 +715,7 @@ links:
   - {teacher: "liu-yuanchao", student: "su-quanming", kind: "student", source: "mt-chen-style-basics-series-zuoyou", note: "Bajiquan."}
   - {teacher: "liu-yunqiao", student: "zhou-gaoshan", kind: "disciple", source: "ptt-tassatul-2003-06", note: "Tassatul: Teaches university clubs in Tainan."}
   - {teacher: "liu-yunqiao", student: "huang-yinan", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: One of four early students of the Wutan \"wu\" generation."}
-  - {teacher: "liu-yunqiao", student: "su-yuzhang", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: One of four early students; the post writes 蘇煜章."}
   - {teacher: "liu-yunqiao", student: "huang-weizhe", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: A slightly later student."}
-  - {teacher: "liu-yunqiao", student: "guo-xiaobo", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: A slightly later student."}
   - {teacher: "wang-changxi", student: "cao-jingtian", kind: "disciple", source: "ptt-clouddeep-2004-12", note: "clouddeep: His senior student; trained beside Yin Liangtian."}
   - {teacher: "cao-jingtian", student: "qiang-ruiqing", kind: "disciple", source: "ptt-clouddeep-2004-12", note: "clouddeep: His best student; later married Cao's granddaughter."}
   - {teacher: "cao-jingtian", student: "cao-jianying", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: Family. His granddaughter."}

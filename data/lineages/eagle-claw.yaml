@@ -138,14 +138,11 @@ people:
   - {id: "ji-zixiu"}
   - {id: "ng-wei"}
   - {id: "leung-shum"}
-  - {id: "lau-fat-mang"}
-  - {id: "chan-tzi-cheng"}
   - {id: "shum-lock"}
   - {id: "lau-kai-man"}
   - {id: "lilly-lau"}
   - {id: "jeff-hughes"}
   - {id: "joel-rodriguez"}
-  - {id: "ng-wai-nung"}
   - {id: "james-yu"}
   - {id: "chung-ho-yin"}
 links:
@@ -159,7 +156,7 @@ links:
   - {teacher: "chen-zizheng", student: "liu-zhixiang", kind: "disciple", source: "bdbk-chen-zizheng"}
   - {teacher: "chen-zizheng", student: "guo-chengyao", kind: "disciple", source: "bdbk-chen-zizheng"}
   - {teacher: "chen-zizheng", student: "sun-chengzhi", kind: "disciple", source: "bdbk-chen-zizheng"}
-  - {teacher: "chen-zizheng", student: "liu-fameng", kind: "disciple", source: "bdbk-chen-zizheng"}
+  - {teacher: "chen-zizheng", student: "liu-fameng", kind: "disciple", source: "bdbk-chen-zizheng", note: "Also: mt-what-cma-do-you-practice (Eagle claw)."}
   - {teacher: "chen-zizheng", student: "xiao-jinpo", kind: "disciple", source: "bdbk-chen-zizheng"}
   - {teacher: "chen-zizheng", student: "chen-guoqing", kind: "student", source: "sohu-chen-guoqing", note: "Family. His father's cousin (堂叔). Chen Guoqing taught at the Jingwu associations from 1921 and stayed home to teach from 1937."}
   - {teacher: "chen-guoqing", student: "chen-zhengyao", kind: "student", source: "bdbk-chen-zhengyao", note: "Family. Son, from childhood. Also: sohu-chen-guoqing."}
@@ -168,16 +165,13 @@ links:
   - {teacher: "liu-shijun", student: "ji-zixiu", kind: "student", source: "rsf-does-shanxi-xy-tan", note: "salcanzonieri: Eagle claw (Ba Fan Shou)."}
   - {teacher: "liu-dekuan-eagle-claw", student: "ji-zixiu", kind: "disciple", source: "rsf-taijiquan-group-picture-historical", note: "stephen yan."}
   - {teacher: "ng-wei", student: "leung-shum", kind: "student", source: "mt-ok-minor-rant-time", note: "His master. Also: mt-what-cma-do-you-practice."}
-  - {teacher: "lau-fat-mang", student: "ng-wei", kind: "student", source: "mt-what-cma-do-you-practice", note: "Eagle claw. Also: mt-eagle-claw-locking-sets."}
-  - {teacher: "chan-tzi-cheng", student: "lau-fat-mang", kind: "student", source: "mt-what-cma-do-you-practice", note: "Eagle claw."}
+  - {teacher: "liu-fameng", student: "ng-wei", kind: "student", source: "mt-what-cma-do-you-practice", note: "Eagle claw. Also: mt-eagle-claw-locking-sets. Also: kfm-leung-shum-s-secrets-of (Exclusively, after Chan Tzi Ching)."}
   - {teacher: "ng-wei", student: "shum-lock", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Elder student with Leung Shum."}
-  - {teacher: "lau-kai-man", student: "lau-fat-mang", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Primarily."}
-  - {teacher: "chan-tzi-cheng", student: "ng-wei", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Five years."}
+  - {teacher: "lau-kai-man", student: "liu-fameng", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Primarily."}
+  - {teacher: "chen-zizheng", student: "ng-wei", kind: "student", source: "mt-eagle-claw-locking-sets", note: "Five years. Also: kfm-eagle-claw (Five years; also called Wu Weineng)."}
   - {teacher: "lilly-lau", student: "jeff-hughes", kind: "student", source: "mt-eagle-claw-schools", note: "Eagle claw."}
   - {teacher: "leung-shum", student: "joel-rodriguez", kind: "student", source: "kfm-tai-chi-for-my-wife"}
-  - {teacher: "chan-tzi-cheng", student: "ng-wai-nung", kind: "student", source: "kfm-eagle-claw", note: "Five years; also called Wu Weineng."}
-  - {teacher: "lau-fat-mang", student: "lilly-lau", kind: "student", source: "kfm-leung-shum-s-secrets-of"}
-  - {teacher: "lau-fat-mang", student: "leung-shum", kind: "student", source: "kfm-leung-shum-s-secrets-of"}
-  - {teacher: "lau-fat-mang", student: "ng-wai-nung", kind: "student", source: "kfm-leung-shum-s-secrets-of", note: "Exclusively, after Chan Tzi Ching."}
+  - {teacher: "liu-fameng", student: "lilly-lau", kind: "student", source: "kfm-leung-shum-s-secrets-of"}
+  - {teacher: "liu-fameng", student: "leung-shum", kind: "student", source: "kfm-leung-shum-s-secrets-of"}
   - {teacher: "lilly-lau", student: "james-yu", kind: "student", source: "kfm-new-kung-fu-magazine-issue"}
-  - {teacher: "lau-fat-mang", student: "chung-ho-yin", kind: "student", source: "kfm-whf-drunken-sets", note: "Eagle claw."}
+  - {teacher: "liu-fameng", student: "chung-ho-yin", kind: "student", source: "kfm-whf-drunken-sets", note: "Eagle claw."}
