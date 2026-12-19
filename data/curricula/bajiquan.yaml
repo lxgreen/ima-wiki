@@ -52,7 +52,7 @@ sections:
       - Soft-hand Pa Ji | 软手耙击
   - name: Paired
     items:
-      - Baji Duida | 対打
+      - {name: Baji Duijie, hanzi: 八极对接, note: "The two-person form of the Baji Quan set; also called Baji Duida."}
   - name: Weapons
     items:
       - Liu He Da Qiang | 六合大枪
