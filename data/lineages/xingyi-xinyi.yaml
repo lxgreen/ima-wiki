@@ -3546,7 +3546,7 @@ links:
   - {teacher: jia-dajun, student: gao-jiangheng, kind: student, source: cfi-guo-weihan}
   - {teacher: lu-haigen, student: guo-he, kind: student, source: cfi-guo-weihan, note: "Also: cfi-guo-weihan-2."}
   - {teacher: guo-he, student: fan-jiayuan, kind: student, source: cfi-guo-weihan, note: "Also: cfi-guo-weihan-2."}
-  - {teacher: fan-jiayuan, student: yang-runsheng, kind: student, source: cfi-guo-weihan}
+  - {teacher: fan-jiayuan, student: yang-runsheng, kind: disciple, source: cfi-guo-weihan}
   - {teacher: fan-jiayuan, student: yang-liren, kind: student, source: cfi-guo-weihan}
   - {teacher: fan-jiayuan, student: fan-zhengming, kind: student, source: cfi-guo-weihan}
   - {teacher: fan-jiayuan, student: lu-hui, kind: student, source: cfi-guo-weihan}
@@ -4422,14 +4422,14 @@ links:
   - {teacher: "wang-fuyuan", student: "qi-zixian", kind: "student", source: "ptt-babur-2002-03", note: "babur: Xingyi."}
   - {teacher: "qi-zixian", student: "li-lixun", kind: "disciple", source: "ptt-babur-2002-03", note: "babur: Before he went to Dong Xiusheng."}
   - {teacher: "dong-xiusheng", student: "li-lixun", kind: "student", source: "ptt-babur-2002-03", note: "babur: From 1923."}
-  - {teacher: "lu-songgao", student: "man-xibao", kind: "student", source: "ptt-badu-2002-10", note: "badu: Xinyi liuhe, Shanghai. Also: [ptt-badu-2002-10-2]."}
+  - {teacher: "lu-songgao", student: "man-xibao", kind: "disciple", source: "ptt-badu-2002-10", note: "badu: Xinyi liuhe, Shanghai. Also: [ptt-badu-2002-10-2]."}
   - {teacher: "lu-songgao", student: "hai-zhaoxiang", kind: "student", source: "ptt-badu-2002-10-2", note: "badu: Xinyi liuhe, Shanghai, 1930s."}
-  - {teacher: "xie-xingbang", student: "wang-rendao", kind: "student", source: "ptt-badu-2002-10", note: "badu: The writer's own first teacher."}
+  - {teacher: "xie-xingbang", student: "wang-rendao", kind: "disciple", source: "ptt-badu-2002-10", note: "badu: The writer's own first teacher."}
   - {teacher: "li-dong-yuan", student: "li-mengxiong", kind: "student", source: "ptt-lancers-2007-04", note: "lancers: Family. His father."}
   - {teacher: "li-mengxiong", student: "wang-tunan", kind: "student", source: "ptt-uoiea-2009-05", note: "uoiea: Xingyi."}
   - {teacher: "zhang-junfeng", student: "zhang-yongliang", kind: "student", source: "ptt-yizungmartia-2012-07", note: "YIZUNGMARTIA: A late student; carries on Zhang Junfeng's Yizong school."}
   - {teacher: "tang-fengting", student: "li-hesheng", kind: "student", source: "ptt-chang101w-2012-10", note: "chang101w: Xingyi and bagua."}
-  - {teacher: "ding-shirong", student: "lu-zijian", kind: "student", source: "ptt-dabaca-2012-10", note: "dabaca: Xingyi, at eighteen, in a 2012 obituary."}
+  - {teacher: "ding-shirong", student: "lu-zijian", kind: "disciple", source: "ptt-dabaca-2012-10", note: "dabaca: Xingyi, at eighteen, in a 2012 obituary."}
   - {teacher: "ling-hanxing", student: "xiao-lixing", kind: "student", source: "lsquanyi-38", note: "wyzhiyong: Family. Ling Hanxing's son."}
   - {teacher: "lu-songgao", student: "xiao-lixing", kind: "student", source: "lsquanyi-38", note: "wyzhiyong: Ten great forms, from age six."}
   - {teacher: "xiao-lixing", student: "wang-guoyan", kind: "student", source: "lsquanyi-555", note: "晓舟: Named a second-generation heir of the Ling school; took students in 2023."}

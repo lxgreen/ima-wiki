@@ -326,8 +326,8 @@ links:
   - {teacher: "lao-siu-leung", student: "luo-rongqiang", kind: "student", source: "cdk-white-eyebrow", note: "Bak Mei, from 1960."}
   - {teacher: "lam-yiu-gwai", student: "chow-fook", kind: "student", source: "kfm-chow-fook", note: "Lung Ying."}
   - {teacher: "cheung-lai-chuen", student: "chow-fook", kind: "student", source: "kfm-chow-fook", note: "Bak Mei."}
-  - {teacher: "huang-lianjiao", student: "lam-qing-yun", kind: "student", source: "bdbk-lung-ying"}
-  - {teacher: "huang-lianjiao", student: "lam-hap", kind: "student", source: "bdbk-lung-ying"}
+  - {teacher: "huang-lianjiao", student: "lam-qing-yun", kind: "disciple", source: "bdbk-lung-ying"}
+  - {teacher: "huang-lianjiao", student: "lam-hap", kind: "disciple", source: "bdbk-lung-ying"}
   - {teacher: "simon-lui-long-chun", student: "ruston-aaker", kind: "student", source: "cdk-lam-hung-pak-mei", note: "Lam Hung Pak Mei; the author calls Lui his sigung and Aaker his sifu."}
   - {teacher: "ruston-aaker", student: "jeremy-thomas", kind: "student", source: "cdk-lam-hung-pak-mei", note: "Lam Hung Pak Mei."}
   - {teacher: "jyu-chyuhn", student: "chan-tai-san", kind: "student", source: "cdk-traditional-martial-art", note: "Lama Pai; his primary teacher, though he also studied other versions of Lama Pai."}
@@ -338,7 +338,7 @@ links:
   - {teacher: "juk-faat-wan", student: "lin-sang", kind: "disciple", source: "mt-chinese-styles"}
   - {teacher: "cheung-lai-chuen", student: "chan-dik-seung", kind: "student", source: "kfm-chan-tai-san", note: "A senior student."}
   - {teacher: "chan-dik-seung", student: "chan-tai-san", kind: "student", source: "kfm-chan-tai-san", note: "Bak Mei."}
-  - {teacher: "cheung-lai-chuen", student: "ng-yiu", kind: "student", source: "kfm-this-is-pak-mei-master", note: "Also: kfm-palms-how-many-of-you."}
+  - {teacher: "cheung-lai-chuen", student: "ng-yiu", kind: "disciple", source: "kfm-this-is-pak-mei-master", note: "Also: kfm-palms-how-many-of-you."}
   - {teacher: "cheung-lai-chuen", student: "kok-chi-cheung", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms"}
   - {teacher: "kok-chi-cheung", student: "kok-chun-yau", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms", note: "Family. Son."}
   - {teacher: "cheung-lai-chuen", student: "chang-ping-lin", kind: "student", source: "kfm-pak-mei-white-eyebrow-forms", note: "Family. Eldest son."}

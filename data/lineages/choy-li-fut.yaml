@@ -655,7 +655,7 @@ people:
   - {id: "daniel-tomazaki"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
-  - {teacher: "li-yau-san", student: "chan-heung", kind: "student", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
+  - {teacher: "li-yau-san", student: "chan-heung", kind: "disciple", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "choy-fook", student: "chan-heung", kind: "student", source: "s18", note: "Choy Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "chan-heung", student: "chan-on-pak", kind: "student", source: "s18", note: "Family. Son. Also: zhwp-choy-li-fut."}
   - {teacher: "chan-heung", student: "chan-koon-pak", kind: "student", source: "s18", note: "Family. Son. Family. Also: zhwp-choy-li-fut, bdbk-chan-koon-pak."}
@@ -746,7 +746,7 @@ links:
   - {teacher: "wong-fook", student: "poon-dik", kind: "student", source: "kfm-xj-question"}
   - {teacher: "chan-koon-pak", student: "wong-fook", kind: "student", source: "kfm-xj-question"}
   - {teacher: "jeung-hung-sing", student: "yuen-hai", kind: "student", source: "kfm-choy-lee-fut-style", note: "One of his three original students."}
-  - {teacher: "chan-koon-pak", student: "ngan-yiu-ting", kind: "student", source: "kfm-choy-li-fut-wooden-dummy", note: "Also: kfm-clf-stylings."}
+  - {teacher: "chan-koon-pak", student: "ngan-yiu-ting", kind: "disciple", source: "kfm-choy-li-fut-wooden-dummy", note: "Also: kfm-clf-stylings."}
   - {teacher: "ngan-yiu-ting", student: "ho-ngau", kind: "student", source: "kfm-choy-li-fut-wooden-dummy", note: "Also: kfm-clf-stylings."}
   - {teacher: "chan-ngau-sing", student: "hu-yuen-chou", kind: "disciple", source: "kfm-grand-master-hu-yuen-chou"}
   - {teacher: "lau-bun", student: "john-lem", kind: "student", source: "kfm-my-recent-video-s"}
@@ -762,7 +762,7 @@ links:
   - {teacher: "tam-sam", student: "lun-chee", kind: "student", source: "kfm-i-was-just-thinking", note: "His top disciple."}
   - {teacher: "chan-koon-pak", student: "tam-sam", kind: "student", source: "kfm-i-was-just-thinking"}
   - {teacher: "poon-dik", student: "poon-sing", kind: "student", source: "kfm-poon-sing", note: "Family. Son."}
-  - {teacher: "chui-cheung", student: "lui-lit", kind: "student", source: "kfm-choy-lee-fut-role-call", note: "Senior disciple."}
+  - {teacher: "chui-cheung", student: "lui-lit", kind: "disciple", source: "kfm-choy-lee-fut-role-call", note: "Senior disciple."}
   - {teacher: "lui-lit", student: "lui-tak-wing", kind: "student", source: "kfm-choy-lee-fut-role-call", note: "Family. Son."}
   - {teacher: "chan-yiu-chi", student: "wong-ha", kind: "student", source: "kfm-is-this-a-pure-chan", note: "First teacher."}
   - {teacher: "chan-yiu-chi", student: "tong-shek", kind: "student", source: "kfm-is-this-a-pure-chan"}
@@ -777,10 +777,10 @@ links:
   - {teacher: "yan-yin-so", student: "yan-you-chin", kind: "student", source: "kfm-choy-lay-fat-buk-sing", note: "Family. Son."}
   - {teacher: "tam-fei-pang", student: "stan-mak", kind: "student", source: "kfm-clf-in-hk"}
   - {teacher: "wai-sing", student: "wai-lap-kei", kind: "student", source: "kfm-can-somebody-help-me-out", note: "Family. Son."}
-  - {teacher: "chan-yiu-chi", student: "li-iu-ling", kind: "student", source: "kfm-clf-in-sydney-li-iu", note: "Top disciple."}
-  - {teacher: "lau-bun", student: "chan-bing", kind: "student", source: "kfm-just-a-question"}
+  - {teacher: "chan-yiu-chi", student: "li-iu-ling", kind: "disciple", source: "kfm-clf-in-sydney-li-iu", note: "Top disciple."}
+  - {teacher: "lau-bun", student: "chan-bing", kind: "disciple", source: "kfm-just-a-question"}
   - {teacher: "cheung-ah-yim", student: "lui-charn", kind: "student", source: "kfm-contest-between-ngan-yiu-ting"}
-  - {teacher: "chan-shing", student: "tong-shek", kind: "student", source: "kfm-loop-holes-farewell"}
+  - {teacher: "chan-shing", student: "tong-shek", kind: "disciple", source: "kfm-loop-holes-farewell"}
   - {teacher: "lee-koon-hung", student: "bucksam-kong", kind: "student", source: "kfm-clf-compared-to-hung-gar", note: "For a time."}
   - {teacher: "chan-yiu-chi", student: "chan-leung", kind: "student", source: "kfm-hands-sets-and-fighting-techniques"}
   - {teacher: "chan-leung", student: "choy-siu-ming", kind: "student", source: "kfm-hands-sets-and-fighting-techniques"}
@@ -791,7 +791,7 @@ links:
   - {teacher: "chan-on-pak", student: "chan-cheong-mo", kind: "student", source: "kfm-anyone-know-the-choy-lay"}
   - {teacher: "choy-kau", student: "chow-lung", kind: "student", source: "kfm-jow-gar-and-hung-gar", note: "In Siu Hing County."}
   - {teacher: "fong-yuk-su", student: "chan-hon-hueng", kind: "student", source: "kfm-question-about-some-clf-books"}
-  - {teacher: "chan-koon-pak", student: "wong-fuk-wing", kind: "student", source: "kfm-pak-mei-question"}
+  - {teacher: "chan-koon-pak", student: "wong-fuk-wing", kind: "disciple", source: "kfm-pak-mei-question"}
   - {teacher: "tam-sam", student: "chan-kam-dong", kind: "student", source: "kfm-clf-history-here-we-go"}
   - {teacher: "gu-yi-jeung", student: "chan-kam-dong", kind: "student", source: "kfm-clf-history-here-we-go"}
   - {teacher: "chan-yiu-chi", student: "woo-wan-chek", kind: "student", source: "kfm-more-on-clf-history"}

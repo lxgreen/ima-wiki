@@ -1896,7 +1896,7 @@ links:
   - {teacher: "bi-chengxia", student: "dong-haichuan", kind: "legendary", source: "s8", note: "Also: S21. ✔ on [S8] only. Held by the Han Muxia and Gao Yisheng lines, rejected by other sources [S8]; YMAA version names Dong Menglin [S21]. Also: cfi-bapanzhang (the third of Dong Linmeng's disciples, Dong Hanqing, is said to be another name of Dong Haichuan)."}
   - {teacher: "guo-yuanji", student: "dong-haichuan", kind: "legendary", source: "s11", note: "Low-reliability aggregate site, unsourced."}
   - {teacher: "quanzhen-longmen", student: "dong-haichuan", kind: "uncertain", source: "s9", note: "Disputed. Also: S17. Kang Gewu's field research (1979–81 [S7] / 1980–82 [S9]): Dong may have joined the school; called the most widely accepted reconstruction [S17], \"not without gaps\" [S17]; Kang could not determine where Dong went [S9]."}
-  - {teacher: "dong-haichuan", student: "yin-fu", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: ihchina-baguazhang."}
+  - {teacher: "dong-haichuan", student: "yin-fu", kind: "disciple", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-cheng-tinghua. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]. Also: cfi-ma-chuanxu. Also: tl-liang-zhenpu, tl-tradition. Also: bdbk-liang-zhenpu, bdbk-liang-style. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "ma-weiqi", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-ma-weiqi."}
@@ -2051,7 +2051,7 @@ links:
   - {teacher: "cheng-youxin", student: "liu-jingnru", kind: "student", source: "rsf-bagua-chart", note: "kenneth fish: a direct student."}
   - {teacher: "sun-ruwen", student: "huang-zhicheng", kind: "student", source: "rsf-huang-zhicheng", note: "Thirty years."}
   - {teacher: "gong-baotian", student: "gong-baozhai", kind: "student", source: "rsf-gong-baozhai", note: "Family. Gong Baotian, his uncle, adopted him."}
-  - {teacher: "gong-baozhai", student: "he-jinghan", kind: "student", source: "rsf-gong-baozhai"}
+  - {teacher: "gong-baozhai", student: "he-jinghan", kind: "disciple", source: "rsf-gong-baozhai"}
   - {teacher: "li-ziming", student: "zhang-huasen", kind: "student", source: "rsf-gong-baozhai"}
   - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", succession: true, source: "cdk-fu-progression", note: "Family. Studied under his father for 40 years and inherited the system. Also: cdk-fu-biography (the elder son inherited the lineage)."}
   - {teacher: "fu-wingfay", student: "bow-sim-mark", kind: "student", source: "cdk-fu-progression", note: "Also: cdk-fu-biography."}
@@ -2234,7 +2234,7 @@ links:
   - {teacher: "li-zhenqing", student: "ren-zhihe", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Ren Zhicheng's brother; quoting a translated article."}
   - {teacher: "li-zhenqing", student: "ren-shunan", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Quoting a translated article."}
   - {teacher: "cui-zhendong", student: "ji-jinshan", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Quoting a translated article."}
-  - {teacher: "men-baozhen", student: "shi-junjie", kind: "student", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri: Senior student; written Shih Chin Chieh. Also: rsf-tian-style-yin-yang."}
+  - {teacher: "men-baozhen", student: "shi-junjie", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri: Senior student; written Shih Chin Chieh. Also: rsf-tian-style-yin-yang."}
   - {teacher: "shi-junjie", student: "tian-hui", kind: "student", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri. Also: rsf-tian-style-yin-yang."}
   - {teacher: "liu-bin", student: "liu-shikui-bagua", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: Son. Also: rsf-treat-circle-walk-as."}
   - {teacher: "liu-shikui-bagua", student: "xu-zhenbiao", kind: "disciple", source: "rsf-treat-circle-walk-as", note: "edededed: a disciple of Liu Bin's son. Also: rsf-bagua-tree."}
@@ -2344,7 +2344,7 @@ links:
   - {teacher: "qiao-hongru", student: "tan-guichang", kind: "student", source: "rsf-bagua-taiji-quan", note: "Bob: A lineage given with a video."}
   - {teacher: "fu-wingfay", student: "lai-shenhong", kind: "student", source: "rsf-seminar-zhan-zhuang-east", note: "Yeung: His student and son-in-law, as the post says."}
   - {teacher: "wen-dasheng", student: "phil-morrell", kind: "student", source: "rsf-drunken-boxing-podcast-023", note: "wushutiger."}
-  - {teacher: "liu-yunqiao", student: "liang-jici", kind: "student", source: "rsf-chen-yanxi-du-yuze-2", note: "salcanzonieri. Also: rsf-young-adam-hsu-long."}
+  - {teacher: "liu-yunqiao", student: "liang-jici", kind: "disciple", source: "rsf-chen-yanxi-du-yuze-2", note: "salcanzonieri. Also: rsf-young-adam-hsu-long."}
   - {teacher: "liu-fengcai", student: "liu-shuhang", kind: "student", source: "rsf-drunken-boxing-podcast-046", note: "JOG: A lineage the poster gives."}
   - {teacher: "park-bok-nam", student: "dan-miller", kind: "student", source: "cdk-pa-kua-chang-journal", note: "Bagua; Kenneth Fish introduced him about a year after Miller began with Fish."}
   - {teacher: "li-baohua", student: "andrea-falk", kind: "student", source: "tf-ma-gui"}

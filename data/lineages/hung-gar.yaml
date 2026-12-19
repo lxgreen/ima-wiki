@@ -503,8 +503,8 @@ links:
   - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia. Luk Ah-choi is semi-legendary (not marked LEGEND)."}
   - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found'). Also: cdk-wfh-legacy (the author's view)."}
   - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5. Also: zhwp-wong-fei-hung."}
-  - {teacher: "tit-kiu-saam", student: "lam-fuk-sing", kind: "student", source: "s12", note: "Also: S13. Also: zhwp-leung-kwan, bdbk-lam-fuk-sing."}
-  - {teacher: "lam-fuk-sing", student: "wong-fei-hung", kind: "student", source: "s12", note: "Also: S13, S14. Iron Wire form at age 13 [S14]. Also: zhwp-wong-fei-hung, bdbk-lam-fuk-sing (in 1871, in thanks for being rescued)."}
+  - {teacher: "tit-kiu-saam", student: "lam-fuk-sing", kind: "disciple", source: "s12", note: "Also: S13. Also: zhwp-leung-kwan, bdbk-lam-fuk-sing."}
+  - {teacher: "lam-fuk-sing", student: "wong-fei-hung", kind: "disciple", source: "s12", note: "Also: S13, S14. Iron Wire form at age 13 [S14]. Also: zhwp-wong-fei-hung, bdbk-lam-fuk-sing (in 1871, in thanks for being rescued)."}
   - {teacher: "wong-fei-hung", student: "lam-sai-wing", kind: "student", source: "s14", note: "Also: zhwp-lam-sai-wing."}
   - {teacher: "wong-fei-hung", student: "leung-foon", kind: "student", source: "s14", note: "Also: bdbk-leung-foon (his first student)."}
   - {teacher: "wong-fei-hung", student: "dang-fong", kind: "student", source: "s14", note: "Also: bdbk-dang-fong."}
@@ -534,7 +534,7 @@ links:
   - {teacher: "hung-hei-gun", student: "luk-ah-choi", kind: "legendary", source: "zhwp-hung-hei-gun", note: "The article gives this as tradition (\"相傳\")."}
   - {teacher: "cai-jiuyi", student: "hung-hei-gun", kind: "legendary", source: "bdbk-hung-hei-gun"}
   - {teacher: "song-huitang", student: "wong-fei-hung", kind: "student", source: "zhwp-wong-fei-hung", note: "The no-shadow kick [zhwp-wong-fei-hung]."}
-  - {teacher: "jue-yin", student: "tit-kiu-saam", kind: "student", source: "zhwp-leung-kwan"}
+  - {teacher: "jue-yin", student: "tit-kiu-saam", kind: "disciple", source: "zhwp-leung-kwan"}
   - {teacher: "li-suicheng-nanhai", student: "tit-kiu-saam", kind: "student", source: "zhwp-leung-kwan"}
   - {teacher: "chan-hon-chung", student: "jim-uglow", kind: "student", source: "rsf-hung-gar-bodybuilding", note: "jarvis."}
   - {teacher: "mar-sik", student: "david-chin", kind: "disciple", source: "rsf-david-chin-1959", note: "lamiania: From 1955 to 1962, as the post says."}
@@ -571,8 +571,8 @@ links:
   - {teacher: "lam-sai-wing", student: "leung-wing-haang", kind: "student", source: "kfm-hung-gar-diamond-meaning", note: "In the 1930s. Also: kfm-hung-gar-mui-fah-kuen."}
   - {teacher: "wong-yan-lam", student: "wong-kei-ying", kind: "uncertain", source: "kfm-how-much-hop-ga-is", note: "Another member (CLFNole) doubts it was formal learning."}
   - {teacher: "wong-fei-hung", student: "wong-biu-hung", kind: "student", source: "kfm-early-fu-jow-p-ai", note: "Hung Kyun and tiger claw; other sources say Wong Kei Ying."}
-  - {teacher: "wong-fei-hung", student: "tung-feng", kind: "student", source: "kfm-any-infor-on-hung-gar"}
-  - {teacher: "dang-fong", student: "chow-wing-tak", kind: "student", source: "kfm-hung-ga-grandmaster-chow-wing"}
+  - {teacher: "wong-fei-hung", student: "tung-feng", kind: "disciple", source: "kfm-any-infor-on-hung-gar"}
+  - {teacher: "dang-fong", student: "chow-wing-tak", kind: "disciple", source: "kfm-hung-ga-grandmaster-chow-wing"}
   - {teacher: "lau-jaam", student: "gordon-liu", kind: "student", source: "kfm-gordon-liu-and-hung-gar", note: "Also called Lau Kar Fei."}
   - {teacher: "lau-kar-leung", student: "gordon-liu", kind: "student", source: "kfm-gordon-liu-and-hung-gar", note: "Adopted into the Lau family."}
   - {teacher: "lai-ng-sam", student: "chiu-kau", kind: "student", source: "kfm-hung-gar-mui-fah-kuen"}

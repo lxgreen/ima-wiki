@@ -1725,7 +1725,7 @@ links:
   - {teacher: "leung-jan", student: "leung-bik", kind: "student", source: "s7", note: "Family. Son. Family. Also: bdbk-leung-bik (his eldest son)."}
   - {teacher: "chan-wah-shun", student: "ng-chung-so", kind: "student", source: "s5", note: "Senior student. Also: zhwp-chan-wah-shun, bdbk-ng-chung-so."}
   - {teacher: "chan-wah-shun", student: "chan-yiu-min", kind: "student", source: "s6", note: "Family. Son. Family. Also: zhwp-chan-wah-shun, bdbk-chan-wah-shun (his son)."}
-  - {teacher: "chan-wah-shun", student: "ip-man", kind: "student", source: "s2", note: "Also: S5. Started about age 9 or 13 [S5]. Also: cdk-wc-history (his final disciple). Also: zhwp-ip-man, zhwp-chan-wah-shun (from 1906, his last student)."}
+  - {teacher: "chan-wah-shun", student: "ip-man", kind: "disciple", source: "s2", note: "Also: S5. Started about age 9 or 13 [S5]. Also: cdk-wc-history (his final disciple). Also: zhwp-ip-man, zhwp-chan-wah-shun (from 1906, his last student)."}
   - {teacher: "ng-chung-so", student: "ip-man", kind: "student", source: "s5", note: "Ip Man learned most of his skill from him per en.wikipedia. Also: zhwp-ip-man, bdbk-ng-chung-so."}
   - {teacher: "leung-bik", student: "ip-man", kind: "student", source: "s5", note: "Also: S7. In Hong Kong. Also: bdbk-leung-bik (from 1908), zhwp-ip-man (from 1909, in Hong Kong)."}
   - {teacher: "ip-man", student: "leung-sheung", kind: "student", source: "s3", note: "Also: S5. Also: bdbk-leung-sheung (his first student in Hong Kong, 1950)."}
@@ -1741,7 +1741,7 @@ links:
   - {teacher: "ip-man", student: "hawkins-cheung", kind: "student", source: "s3", note: "Also: S5. Also: cdk-hawkins-cheung (about 1954-1959 and 1962-1972)."}
   - {teacher: "ip-man", student: "moy-yat", kind: "student", source: "s3", note: "Also: S5. Also: bdbk-moy-yat."}
   - {teacher: "ip-man", student: "leung-ting", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun. Also: bdbk-leung-ting (his closing disciple)."}
-  - {teacher: "ip-man", student: "jiu-wan", kind: "student", source: "s3", note: "Also: S5. Also: bdbk-jiu-wan, zhwp-ip-man (his only indoor disciple, by Chinese Wikipedia)."}
+  - {teacher: "ip-man", student: "jiu-wan", kind: "disciple", source: "s3", note: "Also: S5. Also: bdbk-jiu-wan, zhwp-ip-man (his only indoor disciple, by Chinese Wikipedia)."}
   - {teacher: "ip-man", student: "ip-chun", kind: "student", source: "s2", note: "Family. Also: S3, S5. Eldest son; joined him in Hong Kong in 1962 [S2][S5]."}
   - {teacher: "ip-man", student: "ip-ching", kind: "student", source: "s2", note: "Family. Also: S3, S5. Son; joined him in Hong Kong in 1962 [S2][S5]. Family. Also: bdbk-ip-ching (from 1943)."}
   - {teacher: "ng-chung-so", student: "yiu-choi", kind: "student", source: "s6", note: "Also: kfm-yiu-choi (for a decade). Also: zhwp-yiu-choi, bdbk-yiu-choi."}
@@ -1825,7 +1825,7 @@ links:
   - {teacher: "carson-lau", student: "gilbert-leal", kind: "student", source: "mt-looking-for-rogue-wt-people"}
   - {teacher: "william-cheung", student: "philip-holder", kind: "student", source: "mt-siu-lim-tau-comparison"}
   - {teacher: "moy-yat", student: "philip-holder", kind: "student", source: "mt-siu-lim-tau-comparison"}
-  - {teacher: "william-cheung", student: "keith-mazza", kind: "student", source: "mt-siu-lim-tau-comparison", note: "Closed-door student."}
+  - {teacher: "william-cheung", student: "keith-mazza", kind: "disciple", source: "mt-siu-lim-tau-comparison", note: "Closed-door student."}
   - {teacher: "ip-man", student: "jeffrey-law", kind: "student", source: "mt-wc-punch"}
   - {teacher: "ip-man", student: "jimmy-kao", kind: "student", source: "mt-wc-punch"}
   - {teacher: "ip-man", student: "albert-law", kind: "student", source: "mt-wc-punch"}
@@ -1840,7 +1840,7 @@ links:
   - {teacher: "ip-chun", student: "steve-lee-swift", kind: "student", source: "mt-the-lights-are-still-on"}
   - {teacher: "steve-lee-swift", student: "jack-roberts", kind: "student", source: "mt-the-lights-are-still-on"}
   - {teacher: "sum-nung", student: "tom-wong", kind: "student", source: "mt-jin-young-getting-beat-at"}
-  - {teacher: "ngo-si-qui", student: "phuong-nguyen-diep", kind: "student", source: "mt-vietnamese-wing-chun", note: "Closed-door student; Vietnamese wing chun."}
+  - {teacher: "ngo-si-qui", student: "phuong-nguyen-diep", kind: "disciple", source: "mt-vietnamese-wing-chun", note: "Closed-door student; Vietnamese wing chun."}
   - {teacher: "leung-ting", student: "jeff-webb", kind: "student", source: "mt-classical-footwork-and-practical-footwork"}
   - {teacher: "kwok-wan-ping", student: "chun-ming-lee", kind: "student", source: "mt-wing-chun-footwork", note: "Yuen Kay San wing chun, as the poster gave his line."}
   - {teacher: "chun-ming-lee", student: "alton-miller", kind: "student", source: "mt-wing-chun-footwork", note: "As the poster gave his line (spelled Anton there; Alton in post 1889976)."}
@@ -1876,7 +1876,7 @@ links:
   - {teacher: "wong-shun-leung", student: "wan-kam-leung", kind: "student", source: "mt-interesting-interview-with-wan-kam", note: "From 1962; one of his top students."}
   - {teacher: "moy-yat", student: "sunny-tang", kind: "student", source: "mt-anyone-recognize-this"}
   - {teacher: "ip-man", student: "chow-tze-chuen", kind: "student", source: "mt-wing-chun-online", note: "An early, long-time student. Also: mt-wing-chun-kicks."}
-  - {teacher: "chan-wah-shun", student: "choy-fung-loong", kind: "student", source: "mt-yip-man-s-curriculum-changes", note: "Wing chun."}
+  - {teacher: "chan-wah-shun", student: "choy-fung-loong", kind: "disciple", source: "mt-yip-man-s-curriculum-changes", note: "Wing chun."}
   - {teacher: "leung-tien-chiu", student: "wong-tim-yuen", kind: "student", source: "mt-ba-gua-and-wing-chun"}
   - {teacher: "ip-man", student: "stanley-chan", kind: "student", source: "mt-strange-dummy-form"}
   - {teacher: "lo-man-kam", student: "gordon-lu", kind: "student", source: "mt-lo-man-kam-gorden-lu", note: "Family. Son."}
@@ -2022,7 +2022,7 @@ links:
   - {teacher: "philipp-bayer", student: "jochen-bentlage", kind: "student", source: "kfm-new-book-by-michael-kurth", note: "Spelled Philipp Bayers in the post."}
   - {teacher: "cho-yin-on", student: "ku-cho-wah", kind: "student", source: "kfm-inside-the-yik-kam-cho", note: "From 1972 until Cho Yin On died in 1993."}
   - {teacher: "lau-soon-yeun", student: "ku-cho-wah", kind: "student", source: "kfm-inside-the-yik-kam-cho", note: "Family. Uncle. From 1968."}
-  - {teacher: "ruan-ji-yun", student: "nguyen-duy-hai", kind: "student", source: "kfm-the-pole-dummy-or-kwun"}
+  - {teacher: "ruan-ji-yun", student: "nguyen-duy-hai", kind: "disciple", source: "kfm-the-pole-dummy-or-kwun"}
   - {teacher: "chan-yiu-min", student: "chan-gar-lim", kind: "student", source: "kfm-pure-chan-wah-shun-wck", note: "Family. Son."}
   - {teacher: "chan-gar-lim", student: "tam-won-biu", kind: "student", source: "kfm-pure-chan-wah-shun-wck"}
   - {teacher: "leung-lon-gwai", student: "wong-wah-bo", kind: "student", source: "kfm-new-video-master-sifu-fung", note: "Leung Lon Gwai was Yim Wing Chun's godson by the post."}
@@ -2030,16 +2030,16 @@ links:
   - {teacher: "ng-chung-so", student: "yui-choi", kind: "student", source: "kfm-nice-version-of-vinh-xuan", note: "Chum Kiu."}
   - {teacher: "leung-sheung", student: "wong-siu", kind: "student", source: "kfm-two-teachers-at-once"}
   - {teacher: "yiu-choi", student: "fok-chiu", kind: "student", source: "kfm-would-slt-be-of-any", note: "His last student."}
-  - {teacher: "moy-yat", student: "dunn-wah", kind: "student", source: "kfm-wc-lineage"}
-  - {teacher: "moy-yat", student: "moy-yee", kind: "student", source: "kfm-wc-lineage"}
-  - {teacher: "moy-yee", student: "yee-yeung", kind: "student", source: "kfm-wc-lineage"}
+  - {teacher: "moy-yat", student: "dunn-wah", kind: "disciple", source: "kfm-wc-lineage"}
+  - {teacher: "moy-yat", student: "moy-yee", kind: "disciple", source: "kfm-wc-lineage"}
+  - {teacher: "moy-yee", student: "yee-yeung", kind: "disciple", source: "kfm-wc-lineage"}
   - {teacher: "victor-leow", student: "chung-che-man", kind: "student", source: "kfm-benny-meng"}
   - {teacher: "ip-chun", student: "austin-goh", kind: "student", source: "kfm-kicks-in-wck"}
   - {teacher: "william-cheung", student: "david-crook", kind: "student", source: "kfm-hardest-hitting-wc-guy-youve", note: "In the 1960s."}
   - {teacher: "bruce-chen", student: "tony-brookes", kind: "student", source: "kfm-wing-chun-in-japan", note: "New Zealand."}
   - {teacher: "william-cheung", student: "rick-spain", kind: "student", source: "kfm-hung-suen-wing-chun", note: "Until 1995."}
   - {teacher: "philipp-bayer", student: "michael-kurth", kind: "student", source: "kfm-training-clips", note: "Long-time student."}
-  - {teacher: "moy-yat", student: "moy-wo-tin", kind: "student", source: "kfm-kuen-kuit"}
+  - {teacher: "moy-yat", student: "moy-wo-tin", kind: "disciple", source: "kfm-kuen-kuit"}
   - {teacher: "ip-ching", student: "matt-johnson", kind: "student", source: "kfm-siu-lim-tao-and-chi"}
   - {teacher: "fung-sang", student: "lee-shing", kind: "student", source: "kfm-wing-chun-in-madison-wi", note: "Fung Sang was Fung Chun's nephew by the post."}
   - {teacher: "fong-ming-yee", student: "lee-shing", kind: "student", source: "kfm-wing-chun-in-madison-wi"}
@@ -2049,7 +2049,7 @@ links:
   - {teacher: "lao-dat-sang", student: "gwok-siu", kind: "student", source: "kfm-another-look-at-wing-chun"}
   - {teacher: "sum-nung", student: "cheung-yung", kind: "student", source: "kfm-interview-with-yks-practitioner-dr", note: "Top student."}
   - {teacher: "yuen-chai-wan", student: "yui-choi", kind: "student", source: "kfm-the-lineage-of-yip-man", note: "First teacher."}
-  - {teacher: "yuen-kay-san", student: "leung-jan-sing", kind: "student", source: "kfm-profound-respect-for-si-kwok"}
+  - {teacher: "yuen-kay-san", student: "leung-jan-sing", kind: "disciple", source: "kfm-profound-respect-for-si-kwok"}
   - {teacher: "lee-moy-shan", student: "vingrove-thomas", kind: "student", source: "kfm-who-s-the-best-wing"}
   - {teacher: "lo-man-kam", student: "bradley-temple", kind: "student", source: "kfm-wing-chun-schools-in-las"}
   - {teacher: "cho-soon", student: "cho-dak-sing", kind: "student", source: "kfm-reply-to-hfy-meng-from", note: "Family. Son."}
@@ -2064,7 +2064,7 @@ links:
   - {teacher: "lok-yiu", student: "chenk-kwong", kind: "student", source: "kfm-the-mysterious-cheng-kwong"}
   - {teacher: "pan-nam", student: "chenk-kwong", kind: "student", source: "kfm-the-mysterious-cheng-kwong"}
   - {teacher: "ip-man", student: "mak-po", kind: "student", source: "kfm-bruce-lee-doing-chi-sau"}
-  - {teacher: "mak-po", student: "lee-wing", kind: "student", source: "kfm-bruce-lee-doing-chi-sau"}
+  - {teacher: "mak-po", student: "lee-wing", kind: "disciple", source: "kfm-bruce-lee-doing-chi-sau"}
   - {teacher: "joseph-cheng", student: "alan-lamb", kind: "student", source: "kfm-elbow-locking-joint-pain-during"}
   - {teacher: "jiu-wan", student: "lee-hoi-sang", kind: "student", source: "kfm-upcoming-interview-with-master-benny"}
   - {teacher: "lee-hoi-sang", student: "benny-meng", kind: "student", source: "kfm-upcoming-interview-with-master-benny", note: "From 1982 in Hong Kong."}
