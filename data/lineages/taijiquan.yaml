@@ -5265,7 +5265,7 @@ links:
   - {teacher: "ma-hong", student: "shen-chaoqin", kind: "disciple", source: "rsf-ma-hong"}
   - {teacher: "du-yuze", student: "xu-ji", kind: "student", source: "rsf-taiwan-chen", note: "Chen style: a short form, yi lu and er lu."}
   - {teacher: "du-yuze", student: "wang-jiaxiang", kind: "student", source: "rsf-taiwan-chen"}
-  - {teacher: "wu-gongyi", student: "rock-ng", kind: "student", source: "rsf-rock-ng"}
+  - {teacher: "wu-gongyi", student: "rock-ng", kind: "disciple", source: "rsf-rock-ng", note: "Also: cdk-southern-wu (Called an inside student)."}
   - {teacher: "yang-chengfu", student: "harn-ching-tang", kind: "student", source: "rsf-kai-chi-leung"}
   - {teacher: "chen-panling", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "Taught in exchange for Xingyi and Bagua (D_Glenn citing Marnix Wells)."}
   - {teacher: "yang-luchan", student: "wan-chun", kind: "student", source: "cdk-wu-quanyou", note: "In the banner camp in Beijing."}
@@ -5293,7 +5293,6 @@ links:
   - {teacher: "wu-jianquan", student: "yang-wabu", kind: "student", source: "cdk-correct-posture", note: "Called a direct student."}
   - {teacher: "yang-wabu", student: "stephen-hwa", kind: "student", source: "cdk-correct-posture", note: "A senior student."}
   - {teacher: "stephen-hwa", student: "jim-roach", kind: "student", source: "cdk-correct-posture", note: "A senior student."}
-  - {teacher: "wu-gongyi", student: "rock-ng", kind: "disciple", source: "cdk-southern-wu", note: "Called an inside student."}
   - {teacher: "rock-ng", student: "david-lenkovitzki", kind: "student", source: "cdk-southern-wu"}
   - {teacher: "wu-jianquan", student: "yang-chengfu", kind: "informal", source: "cdk-one-taijiquan", note: "Yang Chengfu studied push hands with Wu Jianquan."}
   - {teacher: "chen-zhonghua", student: "mike-calandra", kind: "disciple", source: "cdk-art-among-clouds", note: "First a student."}
