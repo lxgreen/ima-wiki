@@ -143,6 +143,18 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), 19 May 2000"
     foundAt: "https://forum.kungfumagazine.com/t/hung-gar/42710"
     changes: "Read in full on 2026-12-18 with the whole forum (499 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #7 by a member (name not kept when the forum moved in 2025): Ho Lap Tin taught Cheung Shu Pui; post #31 by HuangKaiVun: Tang Fung taught Ho Lap Tin; post #149 by brianlkennedy: Dirk Johnson taught Brian Kennedy; post #242 by mok: Buck Sam Kong taught Jose Ramos; post #394 by TenTigers: Tang Fung taught Lao Ke Tong, Lao Ke Tong taught Shakespear Chan."
+  - id: "taijinet-12615-78738"
+    title: "杨澄浦弟子图谱 (forum post)"
+    creators: [洪洞移民]
+    published: "Taiji.net.cn forum, 6 May 2009"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=12615&pid=78738"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-356-2938"
+    title: "请问：马有清先生的太极拳传人都有哪些？ (forum post quoting an entry of a directory of Wu-style taijiquan practitioners)"
+    creators: [zbssl]
+    published: "Taiji.net.cn forum, 26 April 2004"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=356&pid=2938"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is an entry of a directory of Wu-style taijiquan practitioners, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -241,6 +253,8 @@ people:
   - {id: "liu-chunfang"}
   - {id: "dirk-johnson"}
   - {id: "brian-kennedy"}
+  - {id: "zhu-xiuping"}
+  - {id: "wu-zhiqing"}
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -305,3 +319,6 @@ links:
   - {teacher: "pang-lingtai", student: "zhang-lingmei", kind: "student", source: "kfm-cha-chuan-4", note: "Chaquan."}
   - {teacher: "liu-chunfang", student: "zhang-lingmei", kind: "student", source: "kfm-cha-chuan-4", note: "Chaquan."}
   - {teacher: "dirk-johnson", student: "brian-kennedy", kind: "student", source: "kfm-hung-gar", note: "The poster himself."}
+  - {teacher: "li-chaoqun", student: "zhu-xiuping", kind: "student", source: "taijinet-356-2938", note: "zbssl: Chaquan from age seven, for over 30 years; his last student."}
+  - {teacher: "yu-zhensheng", student: "wu-zhiqing", kind: "student", source: "taijinet-12615-78738", note: "洪洞移民: Before taijiquan with Yang Chengfu."}
+  - {teacher: "ma-jinbiao", student: "wu-zhiqing", kind: "student", source: "taijinet-12615-78738", note: "洪洞移民: Before taijiquan with Yang Chengfu."}
