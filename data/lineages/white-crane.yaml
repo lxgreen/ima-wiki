@@ -75,6 +75,18 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by shifu, 12 May 2006"
     foundAt: "https://www.martialtalk.com/threads/white-crane-an-overview-part-one.33885/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (30 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 540721 by shifu: Fang Hui Shi taught Fang Chi Niang."
+  - id: "ptt-angusj-2011-02"
+    title: "Re: [討論]大家看過大陸陳式太極拳嗎?跟其他太極流 … (forum post quoting Guo Yingzhe's article \"Taijiquan in Taiwan\" (2005))"
+    creators: [angusj]
+    published: "PTT MartialArts board (ptt.cc), 27 February 2011"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1298819459.A.52C.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is Guo Yingzhe's article \"Taijiquan in Taiwan\" (2005), reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-peicheng-2011-02"
+    title: "Re: [討論]大家看過大陸陳式太極拳嗎?跟其他太極流 … (forum post quoting Guo Yingzhe's report on Tian Qiuxin's 2010 visit to Taiwan)"
+    creators: [peicheng]
+    published: "PTT MartialArts board (ptt.cc), 24 February 2011"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1298559699.A.432.html"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is Guo Yingzhe's report on Tian Qiuxin's 2010 visit to Taiwan, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -141,6 +153,10 @@ people:
   - {id: "fang-hui-shi"}
   - {id: "ruhu-zhu"}
   - {id: "quang-lam"}
+  - {id: "lin-guozhong"}
+  - {id: "cai-pan"}
+  - {id: "hong-tusheng"}
+  - {id: "huang-jinzhong"}
 links:
   - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公). Also: bdbk-fang-qiniang."}
   - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
@@ -185,3 +201,7 @@ links:
   - {teacher: "xie-zhongxiang", student: "chen-shiting", kind: "disciple", source: "tf-james-lau-k-king"}
   - {teacher: "fang-hui-shi", student: "fang-qiniang", kind: "student", source: "mt-white-crane-an-overview-part", note: "Family. Daughter."}
   - {teacher: "ruhu-zhu", student: "quang-lam", kind: "student", source: "mt-need-advice-on-choosing-a", note: "White Crane, from 1993."}
+  - {teacher: "lin-guozhong", student: "huang-sheng-shyan", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: His adoptive father in Taiwan; bone-setting and Zonghe crane."}
+  - {teacher: "lin-guozhong", student: "cai-pan", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: A top student, Xiluo, Yunlin."}
+  - {teacher: "cai-pan", student: "hong-tusheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Zonghe crane, in Cai's school for a long time."}
+  - {teacher: "huang-jinzhong", student: "hong-tusheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Zonghe crane; Huang is Cai Pan's son-in-law."}

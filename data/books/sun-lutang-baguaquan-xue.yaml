@@ -31,7 +31,7 @@ claims:
   - {teacher: {id: li-cunyi}, student: {id: huang-bonian}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: li-cunyi}, student: {name: "Li Haiting", hanzi: "李海亭"}, kind: student, note: "with his brother Yaoting", source: brennan-sun-bagua}
   - {teacher: {id: li-cunyi}, student: {name: "Yaoting", hanzi: "耀亭"}, kind: student, note: "Li Haiting's brother", source: brennan-sun-bagua}
-  - {teacher: {id: zhang-zhankui}, student: {name: "Wang Junchen", hanzi: "王俊臣"}, kind: student, source: brennan-sun-bagua}
+  - {teacher: {id: zhang-zhankui}, student: {id: wang-junchen}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: zhang-zhankui}, student: {name: "Han Jinyong", hanzi: "韓金鏞"}, kind: student, source: brennan-sun-bagua}
   - {teacher: {id: cheng-tinghua}, student: {id: sun-lutang}, kind: student, note: "Sun came to Beijing and learned from him", source: brennan-sun-bagua}
   - {teacher: {id: cheng-tinghua}, student: {name: "Zhang Yukui", hanzi: "張玉魁"}, kind: student, source: brennan-sun-bagua}
