@@ -732,6 +732,12 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 20 September 2009"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1253419055.A.038.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is a 2009 news report, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-6654-50118"
+    title: "陈小旺老师有个亲传弟子叫刘玲玲吗 (forum post quoting a teacher's profile from chinataijiquan.cn)"
+    creators: [体育大学]
+    published: "Taiji.net.cn forum, 20 April 2006"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=6654&pid=50118"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is a teacher's profile from chinataijiquan.cn, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -987,6 +993,8 @@ people:
   - {id: "zuo-xianfu"}
   - {id: "chen-weishen"}
   - {id: "guo-yingzhe"}
+  - {id: "zhou-yongfu"}
+  - {id: "liu-lingling"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
@@ -1209,3 +1217,4 @@ links:
   - {teacher: "wei-xiaotang", student: "zuo-xianfu", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student; teaches in Taiwan."}
   - {teacher: "wei-xiaotang", student: "su-yuzhang", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student in a 2009 news report."}
   - {teacher: "chen-weishen", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Liuhe mantis."}
+  - {teacher: "zhou-yongfu", student: "liu-lingling", kind: "student", source: "taijinet-6654-50118", note: "体育大学: 1986; Zhou-style plum blossom mantis."}

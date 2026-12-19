@@ -412,6 +412,18 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Old_Mantis, 19 December 2001"
     foundAt: "https://forum.kungfumagazine.com/t/origins-of-8-step-mantis-according-to-plum-blossom-praying-mantis-tradition-n/7705"
     changes: "Read in full on 2026-12-18 with the whole forum (13 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #7 by buddhapalm: Sun Yufeng taught Ma Kin Fung, Wang Dak Hing taught Ma Kin Fung."
+  - id: "taijinet-12615-78736"
+    title: "杨澄浦弟子图谱 (forum post)"
+    creators: [洪洞移民]
+    published: "Taiji.net.cn forum, 6 May 2009"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=12615&pid=78736"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-28488-100438"
+    title: "冯志强大师融合陈氏太极创立陈式心意混元太极拳 (forum post quoting an article from chenjiagou.com.cn)"
+    creators: [陈氏太极拳]
+    published: "Taiji.net.cn forum, 9 February 2012"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=28488&pid=100438"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is an article from chenjiagou.com.cn, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -556,6 +568,10 @@ people:
   - {id: "leong-tin-chee"}
   - {id: "wong-tim-yuen"}
   - {id: "leo-fong"}
+  - {id: "han-qingtang"}
+  - {id: "jiang-yukun"}
+  - {id: "wang-yun"}
+  - {id: "feng-zhiqiang"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -660,3 +676,5 @@ links:
   - {teacher: "hue-lung-gong", student: "leong-tin-chee", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Nephew of the monk Leong Sil Jung."}
   - {teacher: "leong-tin-chee", student: "wong-tim-yuen", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "From Leo Fong's book, as the poster reports it."}
   - {teacher: "wong-tim-yuen", student: "leo-fong", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "From Leo Fong's book, as the poster reports it."}
+  - {teacher: "han-qingtang", student: "jiang-yukun", kind: "student", source: "taijinet-12615-78736", note: "洪洞移民: Shaolin boxing and wrestling, from age 14."}
+  - {teacher: "wang-yun", student: "feng-zhiqiang", kind: "student", source: "taijinet-28488-100438", note: "陈氏太极拳: His first teacher, from age eight: Shaolin boy's training and other boxing."}
