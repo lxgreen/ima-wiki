@@ -1616,6 +1616,7 @@ people:
   - {id: "lu-fengshan", name: "Lu Fengshan"}
   - {id: "lu-gonghan", name: "Lu Gonghan", alsoKnownAs: ["陆功翰"]}
   - {id: "lu-shuitian", name: "Lu Shuitian"}
+  - {id: "li-ching-wu", name: "Li Ching Wu"}
   - {id: "lu-shukui", name: "Lu Shukui"}
   - {id: "lu-tongbao", name: "Lu Tongbao"}
   - {id: "lu-wen-jin", name: "Lu Wen Jin"}
@@ -2196,7 +2197,7 @@ people:
   - {id: "wu-shanlin", name: "Wu Shanlin", born: 1875, died: 1970, yearsSource: "shaolin/kfm-bsl-lyrics-tom-toy"}
   - {id: "wu-shing", name: "Wu Shing", alsoKnownAs: ["胡勝"]}
   - {id: "wu-siu-po", name: "Wu Siu Po"}
-  - {id: "wu-taiqi", name: "Wu Taiqi", born: 1926, died: 1993, yearsSource: "taijiquan/tf-wu-style"}
+  - {id: "wu-taiqi", name: "Wu Taiqi", alsoKnownAs: ["Wu Tai Chi"], born: 1926, died: 1993, yearsSource: "taijiquan/tf-wu-style"}
   - {id: "wu-wenhan", name: "Wu Wenhan"}
   - {id: "wu-xiaonan", name: "Wu Xiaonan"}
   - {id: "wu-youde", name: "Wu Youde"}
@@ -3939,7 +3940,7 @@ people:
   - {id: "liang-xuexiang", name: "Liang Xuexiang", alsoKnownAs: ["梁學香", "梁学香"], born: 1810, died: 1895, yearsSource: "wd-Q70134469"}
   - id: liang-zhenpu
     name: "Liang Zhenpu"
-    alsoKnownAs: ["梁振蒲"]
+    alsoKnownAs: ["梁振蒲", "梁振甫"]
     born: 1863
     died: 1932
     yearsSource: "wp-liang-zhenpu"
@@ -4008,7 +4009,8 @@ people:
   - {id: "liu-rui", name: "Liu Rui", alsoKnownAs: ["刘瑞", "劉瑞"]}
   - {id: "liu-rushi", name: "Liu Rushi", alsoKnownAs: ["刘如世"]}
   - {id: "liu-shijun", name: "Liu Shijun", alsoKnownAs: ["劉士俊", "劉仕俊"], born: 1840, died: 1910, yearsSource: "wd-Q3835098"}
-  - {id: "liu-shikui", name: "Liu Shikui", alsoKnownAs: ["刘士奎"]}
+  - {id: "liu-shikui", name: "Liu Shikui", alsoKnownAs: ["刘士奎"], distinctFrom: ["liu-shikui-bagua"]}
+  - {id: "liu-shikui-bagua", name: "Liu Shikui", alsoKnownAs: ["Liu Shiku"], distinctFrom: ["liu-shikui"]}
   - {id: "liu-shiying", name: "Liu Shiying", alsoKnownAs: ["刘世英"]}
   - {id: "liu-shuchun", name: "Liu Shuchun", alsoKnownAs: ["刘树春"]}
   - {id: "liu-song-xuanwu", name: "Liu Song", alsoKnownAs: ["刘松"]}

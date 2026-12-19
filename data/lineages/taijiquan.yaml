@@ -3281,7 +3281,7 @@ sources:
     foundAt: "https://www.martialtalk.com/threads/any-wu-taiji-quan-in-san-francisco-ca.82436/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (9 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1698195 by WuStyleSanfrancisco: Wu Gongyi 1900-1970."
   - id: "mt-chen-xins-push-hand-36"
-    title: "Chen Xins Push Hand 36 Sicknesses"
+    title: "Chen Xin’s Push Hand 36 Sicknesses"
     published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 23 March 2010"
     foundAt: "https://www.martialtalk.com/threads/chen-xin-s-push-hand-36-sicknesses.85989/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1277619 by Xue Sheng: Chen Xin 1849-1929."
@@ -3665,6 +3665,12 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 17 June 2009"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1245219518.A.B47.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "rsf-very-rare-film-zheng"
+    title: "Very rare film of Zheng Man Qing doing Push-Hands (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2024"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=30693"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p527599 (Bob, 30 March 2024). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -5223,7 +5229,7 @@ links:
   - {teacher: "kuo-lien-ying", student: "gilles-messenger", kind: "student", source: "wp-guang-ping-yang", note: "Also: wp-kuo-lien-ying."}
   - {teacher: "yang-jianhou", student: "zhang-qinlin", kind: "student", source: "wp-yangjia-michuan", note: "Yangjia Michuan, taught privately [wp-zhang-qinlin]."}
   - {teacher: "yang-chengfu", student: "zhang-qinlin", kind: "student", source: "wp-zhang-qinlin", note: "Under his father Yang Jianhou's eye."}
-  - {teacher: "zhang-qinlin", student: "wang-yennian", kind: "student", source: "wp-zhang-qinlin", note: "Also: wp-yangjia-michuan."}
+  - {teacher: "zhang-qinlin", student: "wang-yennian", kind: "student", source: "wp-zhang-qinlin", note: "Also: wp-yangjia-michuan, rsf-very-rare-film-zheng. Bob writes the teacher Chang Ching Ling, a student of Yang Chengfu and Yang Banhou."}
   - {teacher: "wu-quanyou", student: "qi-gechen", kind: "student", source: "wp-wudang-taichi"}
   - {teacher: "qi-gechen", student: "qi-minxuan", kind: "student", source: "wp-wudang-taichi", note: "Family."}
   - {teacher: "wang-lanting", student: "jing-yi", kind: "student", source: "wp-wudang-taichi"}
