@@ -127,6 +127,12 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 24 February 2011"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1298559699.A.432.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is Guo Yingzhe's report on Tian Qiuxin's 2010 visit to Taiwan, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-31199-103891"
+    title: "深切缅怀著名武术家马有清恩师 (forum post)"
+    creators: [飞在天上的眼睛]
+    published: "Taiji.net.cn forum, 17 October 2012"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=31199&pid=103891"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -214,6 +220,7 @@ people:
   - {id: "luo-wenyuan"}
   - {id: "di-shili"}
   - {id: "guan-qitai"}
+  - {id: "cao-youfu"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -277,3 +284,4 @@ links:
   - {teacher: "ma-fengtu", student: "luo-wenyuan", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff; Ma Mingda writing of his father."}
   - {teacher: "ma-fengtu", student: "di-shili", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff, a later student."}
   - {teacher: "ma-fengtu", student: "guan-qitai", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff, a later student."}
+  - {teacher: "zhang-ce", student: "cao-youfu", kind: "student", source: "taijinet-31199-103891", note: "飞在天上的眼睛: Tongbeiquan."}

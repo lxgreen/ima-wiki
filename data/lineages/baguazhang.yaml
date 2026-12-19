@@ -1441,6 +1441,18 @@ sources:
     published: "The Dao Bums forum (thedaobums.com), September 2019"
     foundAt: "https://www.thedaobums.com/topic/49724-thoughts-on-energy-arts-bk-frantzis/"
     changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 899730 (Gerard, 15 September 2019). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "taijinet-30514-103061"
+    title: "陈式太极拳传人冯建军 (forum post quoting a teacher's profile)"
+    creators: [柳随风]
+    published: "Taiji.net.cn forum, 10 September 2012"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=30514&pid=103061"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is a teacher's profile, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-356-17991"
+    title: "请问：马有清先生的太极拳传人都有哪些？ (forum post quoting Li Guang's preface to Ma Youqing's book on taiji broadsword and sword)"
+    creators: [问天]
+    published: "Taiji.net.cn forum, 27 July 2004"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=356&pid=17991"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is Li Guang's preface to Ma Youqing's book on taiji broadsword and sword, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1890,6 +1902,9 @@ people:
   - {id: "liu-zhenlin"}
   - {id: "liu-yongqing"}
   - {id: "liang-zhaiwen"}
+  - {id: "ma-youqing"}
+  - {id: "su-yunguang"}
+  - {id: "feng-jianjun"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -1929,7 +1944,7 @@ links:
   - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: zhwp-gao-yisheng, bdbk-gao-yisheng."}
   - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]."}
   - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]."}
-  - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. Fourth son [S14]."}
+  - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. His son, taught the whole art [S14]."}
   - {teacher: "yin-fu", student: "ma-gui", kind: "student", source: "zhwp-ma-gui", note: "Began under Yin Fu at eighteen [zhwp-ma-gui][bdbk-ma-gui]. Also: S16. en.wikipedia lists him as Dong's student [S1][S3]."}
   - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself)."}
   - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
@@ -2395,3 +2410,5 @@ links:
   - {teacher: "liu-yongqing", student: "liu-zhenlin", kind: "student", source: "tdb-thoughts-energy-arts-b", note: "Gerard: First bagua teacher of Liu Zhenlin, in the account the post quotes."}
   - {teacher: "ma-gui", student: "liu-zhenlin", kind: "student", source: "tdb-thoughts-energy-arts-b", note: "Gerard: Liu Zhenlin learned his basic bagua from Liu Yongqing and Ma Gui, in the account the post quotes."}
   - {teacher: "liang-zhaiwen", student: "liu-zhenlin", kind: "disciple", source: "tdb-thoughts-energy-arts-b", note: "Gerard: Court minister; Liu Zhenlin's foundation teachers brought him to bow as Liang's disciple, in the account the post quotes."}
+  - {teacher: "luo-xingwu", student: "ma-youqing", kind: "student", source: "taijinet-356-17991", note: "问天: Xingyi and bagua, per Li Guang's preface."}
+  - {teacher: "su-yunguang", student: "feng-jianjun", kind: "student", source: "taijinet-30514-103061", note: "柳随风: Bagua, from age 21."}

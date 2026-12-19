@@ -41,6 +41,12 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by 0range, 7 May 2007"
     foundAt: "https://forum.kungfumagazine.com/t/six-harmony-kung-fu/39772"
     changes: "Read in full on 2026-12-18 with the whole forum (7 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #4 by Blacktiger: Wan Laisheng taught Liu Deming."
+  - id: "taijinet-12615-78736"
+    title: "杨澄浦弟子图谱 (forum post)"
+    creators: [洪洞移民]
+    published: "Taiji.net.cn forum, 6 May 2009"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=12615&pid=78736"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -77,6 +83,7 @@ people:
   - {id: "liu-deming"}
   - {id: "cai-ying-xia"}
   - {id: "chen-ying"}
+  - {id: "jiang-yukun"}
 links:
   - {teacher: "xu-aishi", student: "du-xinwu", kind: "disciple", source: "bdbk-ziranmen", note: "Eight years; said to be his last student. Also: bdbk-du-xinwu, bdbk-ziranquan."}
   - {teacher: "xu-qingxu", student: "du-xinwu", kind: "uncertain", source: "bdbk-du-xinwu", note: "The same article says he learned from this Wudang Daoist on Emei as a youth, and at sixteen went to Emei to study with Xu Aishi."}
@@ -97,3 +104,4 @@ links:
   - {teacher: "wan-laisheng", student: "liu-deming", kind: "student", source: "kfm-six-harmony-kung-fu", note: "Called an inheritor of his and Hong Shengfu's line."}
   - {teacher: "wan-laisheng", student: "cai-ying-xia", kind: "disciple", source: "kfm-natural-boxing-article", note: "A private disciple, in Fujian."}
   - {teacher: "wan-laisheng", student: "chen-ying", kind: "student", source: "kfm-wan-lai-sheng-and-1928"}
+  - {teacher: "du-xinwu", student: "jiang-yukun", kind: "student", source: "taijinet-12615-78736", note: "洪洞移民: Ziranmen."}

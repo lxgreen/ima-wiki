@@ -1998,6 +1998,24 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 30 July 2012"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1343625741.A.18D.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-12615-78740"
+    title: "杨澄浦弟子图谱 (forum post)"
+    creators: [洪洞移民]
+    published: "Taiji.net.cn forum, 6 May 2009"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=12615&pid=78740"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-356-17991"
+    title: "请问：马有清先生的太极拳传人都有哪些？ (forum post quoting Li Guang's preface to Ma Youqing's book on taiji broadsword and sword)"
+    creators: [问天]
+    published: "Taiji.net.cn forum, 27 July 2004"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=356&pid=17991"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is Li Guang's preface to Ma Youqing's book on taiji broadsword and sword, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "taijinet-6654-50118"
+    title: "陈小旺老师有个亲传弟子叫刘玲玲吗 (forum post quoting a teacher's profile from chinataijiquan.cn)"
+    creators: [体育大学]
+    published: "Taiji.net.cn forum, 20 April 2006"
+    foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=6654&pid=50118"
+    changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is a teacher's profile from chinataijiquan.cn, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3105,6 +3123,9 @@ people:
   - {id: "li-wenhua"}
   - {id: "wang-junchen"}
   - {id: "zhang-youlin"}
+  - {id: "ma-youqing"}
+  - {id: "tseng-ju-pai"}
+  - {id: "liu-lingling"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -3466,7 +3487,7 @@ links:
   - {teacher: zhao-yongchang, student: zhao-chuanhui, kind: disciple, note: "Family. Also: sohu-zhao-yongchang (first named among his more skilled disciples). Also: yt-zhao-chuanhui (his disciple and son)."}
   - {teacher: "zhao-yongchang", student: "wang-rugui", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
   - {teacher: "zhao-yongchang", student: "jia-baoshou", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples. His own profile does not name Zhao among his teachers [sohu-jia-baoshou]."}
-  - {teacher: "gao-shengzhen", student: "jia-baoshou", kind: "student", source: "sohu-jia-baoshou", note: "Dai family Xinyi."}
+  - {teacher: "gao-shengzhen", student: "jia-baoshou", kind: "disciple", source: "sohu-jia-baoshou", note: "Dai family Xinyi."}
   - {teacher: "zhao-yongchang", student: "wu-xingming", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
   - {teacher: "zhao-yongchang", student: "li-jin", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
   - {teacher: "zhao-yongchang", student: "chen-jinlong", kind: "disciple", source: "sohu-zhao-yongchang", note: "Named among his more skilled disciples."}
@@ -3756,7 +3777,8 @@ links:
   - {teacher: "xiao-gongzhuo", student: "lu-shiyang", kind: "student", source: "ru-zhendao", note: "In the school's line of transmission."}
   - {teacher: "lu-shiyang", student: "vitaly-lishchina", kind: "student", source: "ru-zhendao", note: "In the school's line of transmission."}
   - {teacher: "sun-xu", student: "natalia-grigorieva", kind: "student", source: "ru-knights-sun-xu", note: "His personal student."}
-  - {teacher: "mikhail-andreev", student: "andrei-fedorov", kind: "student", source: "npr-fedorov", note: "Also took part in Sun Xu's Moscow seminar."}
+  - {teacher: "mikhail-andreev", student: "andrei-fedorov", kind: "disciple", source: "npr-fedorov", note: "Called an official student of Sun Xu and of Mikhail Andreev."}
+  - {teacher: "sun-xu", student: "andrei-fedorov", kind: "disciple", source: "npr-fedorov", note: "Called an official student of Sun Xu and of Mikhail Andreev."}
   - {teacher: "li-cunyi", student: "han-ziheng", kind: "disciple", source: "chinadaily-ziheng", note: "His last disciple."}
   - {teacher: "han-ziheng", student: "du-xixian", kind: "student", source: "chinadaily-ziheng"}
   - {teacher: "han-ziheng", student: "hu-changhai", kind: "student", source: "chinadaily-ziheng"}
@@ -4440,3 +4462,6 @@ links:
   - {teacher: "wang-junchen", student: "wang-hong", kind: "student", source: "sxlhxyq-321", note: "太子: At the Shanxi Guomin Normal School."}
   - {teacher: "liu-dianchen", student: "wang-hong", kind: "student", source: "sxlhxyq-321", note: "太子: At the Shanxi Guomin Normal School; the article writes 劉文華, Liu Qilan's son, who taught there [ptt-babur-2002-03]."}
   - {teacher: "wang-hong", student: "zhang-youlin", kind: "disciple", source: "sxlhxyq-320", note: "太子: His own account."}
+  - {teacher: "wang-jiwu", student: "ma-youqing", kind: "student", source: "taijinet-356-17991", note: "问天: Xingyi and bagua, per Li Guang's preface."}
+  - {teacher: "liu-caichen", student: "tseng-ju-pai", kind: "student", source: "taijinet-12615-78740", note: "洪洞移民: Xingyi and other arts at Peking University; the poster writes 刘采臣."}
+  - {teacher: "sha-guozheng", student: "liu-lingling", kind: "student", source: "taijinet-6654-50118", note: "体育大学: 1986."}
