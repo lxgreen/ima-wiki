@@ -3599,7 +3599,7 @@ people:
   - {id: "hou-zhanguo", name: "Hou Zhanguo", alsoKnownAs: ["侯占国", "候战国"]}
   - {id: "hu-bo", name: "Hu Bo", alsoKnownAs: ["胡博"]}
   - {id: "hu-changhai", name: "Hu Changhai", alsoKnownAs: ["胡长海"]}
-  - {id: "hu-jingling", name: "Hu Jingling", alsoKnownAs: ["胡金岭"]}
+  - {id: "hu-jingling", name: "Hu Jingling", alsoKnownAs: ["胡金岭", "Hu Jinling"]}
   - {id: "hu-xingzhai", name: "Hu Xingzhai"}
   - {id: "hu-xiuqun", name: "Hu Xiuqun"}
   - {id: "hu-xuanxue", name: "Hu Xuanxue", alsoKnownAs: ["胡玄学"]}
@@ -4261,7 +4261,7 @@ people:
   - {id: "marnix-wells", name: "Marnix Wells"}
   - {id: "martin-boedicker", name: "Martin Boedicker"}
   - {id: "martin-laplatney", name: "Martin Laplatney"}
-  - {id: "me-meihu", name: "Me Meihu", alsoKnownAs: ["Ma Meihu", "马梅虎"], born: 1805, died: 1928, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
+  - {id: "me-meihu", name: "Ma Meihu", alsoKnownAs: ["Me Meihu", "马梅虎"], born: 1805, died: 1928, yearsSource: "xingyi-xinyi/cfi-xinyi-liuhe"}
   - {id: "men-baozhen", name: "Men Baozhen", alsoKnownAs: ["門寶珍", "门宝珍"], born: 1873, died: 1958, yearsSource: "baguazhang/rsf-key-points-xing-yi"}
   - {id: "meng-hongfu", name: "Meng Hongfu", alsoKnownAs: ["מנג הונג פו"]}
   - {id: "meng-laorong", name: "Meng Laorong"}
@@ -4586,7 +4586,7 @@ people:
   - {id: "wai-lunchoi", name: "Wai Lunchoi"}
   - {id: "wan-changsheng", name: "Wan Changsheng", alsoKnownAs: ["宛长胜"]}
   - {id: "wan-chun", name: "Wan Chun"}
-  - {id: "wan-laisheng", name: "Wan Laishen", alsoKnownAs: ["Wan Laisheng", "萬籟聲"], born: 1902, died: 1992, yearsSource: "taijiquan/cfi-store", facts: [{text: "Wikidata gives 1903–1992.", sources: [wd-Q18208246]}], otherYears: [{born: 1903, died: 1995, sources: ["baguazhang/rsf-working-ima-fighter-hall-2"]}, {born: 1903, died: 1992, sources: ["zhwp-wan-laisheng", "enwp-wan-laisheng"]}]}
+  - {id: "wan-laisheng", name: "Wan Laisheng", alsoKnownAs: ["Wan Laishen", "萬籟聲"], born: 1902, died: 1992, yearsSource: "taijiquan/cfi-store", facts: [{text: "Wikidata gives 1903–1992.", sources: [wd-Q18208246]}], otherYears: [{born: 1903, died: 1995, sources: ["baguazhang/rsf-working-ima-fighter-hall-2"]}, {born: 1903, died: 1992, sources: ["zhwp-wan-laisheng", "enwp-wan-laisheng"]}]}
   - {id: "wang-binkui", name: "Wang Binkui", alsoKnownAs: ["王斌魁"]}
   - {id: "wang-boqing", name: "Wang Boqing", alsoKnownAs: ["王柏青"]}
   - {id: "wang-buchang", name: "Wang Buchang"}
@@ -4856,7 +4856,7 @@ people:
   - {id: "xu-hai", name: "Xu Hai", alsoKnownAs: ["許海"]}
   - {id: "xu-hongji", name: "Xu Hongji"}
   - {id: "xu-ji", name: "Xu Ji", alsoKnownAs: ["Adam Hsu", "徐紀", "徐纪", "Hsu Chi"], facts: [{text: "Known in English as Adam Hsu: a forum post writes \"Master Xu Ji (Adam Hsu)\". English Wikipedia gives his Chinese name as 徐紀, Liu Yunqiao his principal teacher, teaching in San Francisco from 1978. Taken as the Xu Ji of San Francisco whom the 1999 article names among Yu Hualong's students; this joining is the wiki's reading of name and city, not a source's statement.", sources: [taijiquan/rsf-taiwan-chen, wp-adam-hsu, xingyi-xinyi/mn-yu-hualong]}]}
-  - {id: "xu-jianchi", name: "Xu Jianchi", alsoKnownAs: ["Xiu Jianchi", "Xiujianchi", "修剑痴", "修建池", "修全一"], born: 1883, died: 1959, yearsSource: "tongbeiquan/bdbk-xiu-jianchi"}
+  - {id: "xu-jianchi", name: "Xiu Jianchi", alsoKnownAs: ["Xu Jianchi", "Xiujianchi", "修剑痴", "修建池", "修全一"], born: 1883, died: 1959, yearsSource: "tongbeiquan/bdbk-xiu-jianchi"}
   - {id: "xu-lanzhou", name: "Xu Lanzhou", alsoKnownAs: ["許蘭洲", "许兰洲"]}
   - {id: "xu-liansheng", name: "Xu Liansheng", alsoKnownAs: ["徐連生"]}
   - {id: "xu-liwei", name: "Xu Liwei", alsoKnownAs: ["许理未"]}
@@ -5013,7 +5013,7 @@ people:
   - {id: "yu-jun", name: "Yu Jun", alsoKnownAs: ["俞军"]}
   - {id: "yu-lixiao", name: "Yu Lixiao", alsoKnownAs: ["于立孝"]}
   - {id: "yu-peikuan", name: "Yu Pei Kuan"}
-  - {id: "yu-pengshi", name: "Yu Pengshi", alsoKnownAs: ["尤彭熙", "Pengsi Yu", "You Pengxi"], born: 1902, died: 1983, yearsSource: "xingyi-xinyi/zhwp-you-pengxi"}
+  - {id: "yu-pengshi", name: "You Pengxi", alsoKnownAs: ["尤彭熙", "Pengsi Yu", "Yu Pengshi", "Yu Pengxi"], born: 1902, died: 1983, yearsSource: "xingyi-xinyi/zhwp-you-pengxi"}
   - {id: "yu-ping", name: "Yu Ping", alsoKnownAs: ["俞平"]}
   - {id: "yu-qingjin", name: "Yu Qingjin", alsoKnownAs: ["于庆进"]}
   - {id: "yu-rang", name: "Yu Rang", alsoKnownAs: ["禹让"]}
@@ -5072,7 +5072,7 @@ people:
   - {id: "zhang-ba", name: "Zhang Ba", alsoKnownAs: ["张八"]}
   - {id: "zhang-baoyang", name: "Zhang Baoyang", born: 1922, died: 2016, yearsSource: "xingyi-xinyi/rsf-zhang-baoyang"}
   - {id: "zhang-bin", name: "Zhang Bin", alsoKnownAs: ["张宾"]}
-  - {id: "zhang-canrong", name: "Zhang Canrong", alsoKnownAs: ["張蒼榮"]}
+  - {id: "zhang-canrong", name: "Zhang Cangrong", alsoKnownAs: ["Zhang Canrong", "张苍荣", "張蒼榮"]}
   - {id: "zhang-ce", name: "Zhang Ce", alsoKnownAs: ["张策"], born: 1866, died: 1934, yearsSource: "tongbeiquan/bdbk-wuxing-tongbei"}
   - {id: "zhang-changqiu", name: "Zhang Changqiu", alsoKnownAs: ["張常球"]}
   - {id: "zhang-changtai", name: "Zhang Changtai", alsoKnownAs: ["ג'אנג צ'אנג טאי"]}
