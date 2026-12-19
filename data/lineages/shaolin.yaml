@@ -238,7 +238,7 @@ sources:
     foundAt: "https://www.martialtalk.com/threads/good-kung-fu-in-l-a.8807/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (7 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 141369 by BEISHAOLIN: Chan Kowk Wai taught Dou Wanchun."
   - id: "mt-wong-jack-man-and-bruce"
-    title: "Wong Jack Man and Bruce Lees Private Match"
+    title: "Wong Jack Man and Bruce Lee’s Private Match"
     published: "MartialTalk forum (martialtalk.com), thread started by Jade Dragon Alaska, 4 August 2011"
     foundAt: "https://www.martialtalk.com/threads/wong-jack-man-and-bruce-lee-s-private-match.97846/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (71 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1418916 by Jade Dragon Alaska: Wong Jack Man taught Peter Ralston."
@@ -594,8 +594,8 @@ links:
   - {teacher: "shi-dejian", student: "shi-xingxiao", kind: "disciple", source: "rsf-shi-xingxiao"}
   - {teacher: "gu-ruzhang", student: "lung-chi-cheung", kind: "student", source: "rsf-li-yingang"}
   - {teacher: "shi-xingzheng", student: "shi-yongxin", kind: "student", source: "wikidata", note: "Wikidata: Q354544 \"student of\" Q16907620; Q16907620 \"student\" Q354544. Also: bdbk-shi-xingzheng."}
-  - {teacher: "hong-zhuan", student: "cheng-zongyou", kind: "student", source: "zhwp-cheng-zongyou", note: "Staff. Also: bdbk-cheng-zongyou."}
-  - {teacher: "guang-an", student: "cheng-zongyou", kind: "student", source: "zhwp-cheng-zongyou", note: "Also: bdbk-cheng-zongyou."}
+  - {teacher: "hong-zhuan", student: "cheng-zongyou", kind: "disciple", source: "zhwp-cheng-zongyou", note: "Staff. Also: bdbk-cheng-zongyou."}
+  - {teacher: "guang-an", student: "cheng-zongyou", kind: "disciple", source: "zhwp-cheng-zongyou", note: "Also: bdbk-cheng-zongyou."}
   - {teacher: "hong-ji", student: "cheng-zongyou", kind: "student", source: "bdbk-cheng-zongyou", note: "Staff."}
   - {teacher: "li-kefu", student: "cheng-zongyou", kind: "other-art", source: "zhwp-cheng-zongyou", note: "Spear. Also: bdbk-cheng-zongyou."}
   - {teacher: "su-guang", student: "shi-dechan", kind: "disciple", source: "zhwp-shi-dechan", note: "Also: bdbk-shi-dechan."}
@@ -661,7 +661,7 @@ links:
   - {teacher: "kuo-yu-chang", student: "yim-shan-wu", kind: "student", source: "kfm-northern-shaolin-and-changes-in"}
   - {teacher: "kuo-yu-chang", student: "lung-tzu-hsiang", kind: "student", source: "kfm-northern-shaolin-and-changes-in"}
   - {teacher: "shi-yongchen", student: "shi-yanming", kind: "student", source: "kfm-old-shaolin-monk-arrested", note: "Chan."}
-  - {teacher: "sun-yu-fung", student: "ma-ching-fung", kind: "student", source: "kfm-northern-shaolin-two-man-staff", note: "One of his youngest students."}
+  - {teacher: "sun-yu-fung", student: "ma-ching-fung", kind: "disciple", source: "kfm-northern-shaolin-two-man-staff", note: "One of his youngest students."}
   - {teacher: "sun-yu-fung", student: "lin-shao-li", kind: "student", source: "kfm-northern-shaolin-two-man-staff", note: "At the Jingwu school in Canton."}
   - {teacher: "sun-yu-fung", student: "li-hon-chia", kind: "disciple", source: "kfm-shek-kin", note: "One of the 13 disciples of his Lohan."}
   - {teacher: "sun-yu-fung", student: "shiu-hon-sang", kind: "disciple", source: "kfm-shek-kin", note: "One of the 13 disciples of his Lohan."}

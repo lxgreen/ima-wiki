@@ -267,18 +267,6 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), October 2025"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=31329"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p538564 (Miro, 3 November 2025). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
-  - id: "rsf-bagua-family-tree-little"
-    title: "Bagua Family Tree and a little help with a few practitioners (forum thread)"
-    creators: [tn-bagua]
-    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), August 2008"
-    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=1508"
-    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p23870 (tn-bagua, 30 August 2008). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
-  - id: "rsf-treat-circle-walk-as-2"
-    title: "Do you treat your circle walk as Qigong or purely physical? (forum thread)"
-    creators: [edededed]
-    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), August 2009"
-    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=5860"
-    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p101009 (edededed, 30 August 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "rsf-why-so-little-baji"
     title: "Why so little Baji talk. (forum thread)"
     creators: [BajiNooby]
@@ -494,7 +482,7 @@ people:
   - {id: "kai-chi-leung", note: "Died 10 July 2022 in Cambridge, Massachusetts, aged 85. Liu Yunqiao's top student and, by the obituary, inheritor of the Wutang system [rsf-kai-chi-leung]. The thread title calls him Liu Yunqiao's first disciple. First teacher Harn Ch'ing T'ang (Northern Shaolin), his father-in-law; see taijiquan.yaml."}
   - {id: "ren-xiangrong", born: 1852, died: 1930, note: "任向荣, 1852-1930 [cdk-versatile-whip]."}
   - {id: "liu-yuchun", note: "刘玉春 [cdk-versatile-whip]. The post names him where the Blue Jade chain has Liu Yushun; kept apart until a source joins them."}
-  - {id: "liu-shikui", note: "刘士奎 [cdk-versatile-whip]."}
+  - {id: "liu-shikui", note: "刘士奎 [cdk-versatile-whip]. Not Liu Bin's son of the same romanised name in the Baguazhang lineage: no source joins the two."}
   - {id: "xue-qifu", note: "Name romanised from the Hebrew of iaw-about (שואה צ'י פו); not checked against Chinese."}
 
   - {id: "jin-diansheng"}
@@ -539,8 +527,6 @@ people:
   - {id: "li-junyi"}
   - {id: "guo-xiaopo"}
   - {id: "thomas-richter"}
-  - {id: "xu-zhenbiao"}
-  - {id: "han-wu"}
   - {id: "han-longchuan"}
   - {id: "lu-baochun"}
   - {id: "li-xueyi"}
@@ -601,10 +587,10 @@ links:
   - {teacher: "li-shuwen", student: "huo-diange", kind: "student", source: "s22", note: "Also: zhwp-huo-diange, bdbk-huo-diange."}
   - {teacher: "li-shuwen", student: "li-chenwu", kind: "student", source: "s22"}
   - {teacher: "li-shuwen", student: "liu-yunqiao", kind: "disciple", source: "s22", note: "Also: S29, S31. Closed-door student from 1916 [S31]; called his last student [S29]. Also: zhwp-liu-yunqiao (his last disciple, from 1916)."}
-  - {teacher: "li-shuwen", student: "zhang-xiangwu", kind: "student", source: "s29", note: "Also: zhwp-li-shuwen, bdbk-zhang-xiangwu (indoor disciple)."}
+  - {teacher: "li-shuwen", student: "zhang-xiangwu", kind: "disciple", source: "s29", note: "Also: zhwp-li-shuwen, bdbk-zhang-xiangwu (indoor disciple)."}
   - {teacher: "li-shuwen", student: "li-etang", kind: "student", source: "s29", note: "Also: zhwp-li-shuwen."}
   - {teacher: "zhang-yaoting", student: "liu-yunqiao", kind: "student", source: "s31", note: "Mizong, 1914 [S31]. Also: zhwp-liu-yunqiao (a household servant who taught him Mizong from 1914)."}
-  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Bagua, 1933 [S31]. Also: bdbk-gong-baotian."}
+  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "disciple", source: "s31", note: "Bagua, 1933 [S31]. Also: bdbk-gong-baotian."}
   - {teacher: "ding-zicheng", student: "liu-yunqiao", kind: "student", source: "s31", note: "Liuhe tanglang [S31]."}
   - {teacher: "wang-yunzhang", student: "liu-yunqiao", kind: "student", source: "s31", note: "Bafan [S31]."}
   - {teacher: "zhang-xiangwu", student: "liu-yunqiao", kind: "student", source: "s31", note: "Yang taiji [S31]. Also: zhwp-liu-yunqiao."}
@@ -617,7 +603,7 @@ links:
   - {teacher: "peng-zhiqi", student: "zhou-jingxuan", kind: "student", source: "bj"}
   - {teacher: "wang-lianhe", student: "zhou-jingxuan", kind: "student", source: "bj"}
   - {teacher: "zhou-jingxuan", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-lost-art (most of his Pigua directly from Zhou, his grand-teacher)."}
-  - {teacher: "shi-yushan", student: "tian-jinzhong", kind: "student", succession: true, source: "cdk-lost-art", note: "Shaolin Jingang Bashi, as a child. Also: iaw-jingang (named him the successor of the line)."}
+  - {teacher: "shi-yushan", student: "tian-jinzhong", kind: "disciple", succession: true, source: "cdk-lost-art", note: "Shaolin Jingang Bashi, as a child. Also: iaw-jingang (named him the successor of the line)."}
   - {teacher: "wu-xiufeng", student: "tian-jinzhong", kind: "student", source: "cdk-lost-art", note: "Bajiquan. Also: iaw-jingang (Tian joined Baji power to Jingang Bashi)."}
   - {teacher: "wu-xiufeng", student: "zhao-fujiang", kind: "student", source: "cdk-lost-art", note: "Tian Jinzhong's gongfu brother under Wu Xiufeng."}
   - {teacher: "tian-jinzhong", student: "shen-jiarui", kind: "student", source: "cdk-lost-art", note: "One of two who learned his complete arts. Also: iaw-jingang (among his best students)."}
@@ -685,8 +671,6 @@ links:
   - {teacher: "wu-xiufeng", student: "li-junyi", kind: "student", source: "rsf-recommendations-xian-shanghai", note: "nicklinjm: Senior student."}
   - {teacher: "liu-yunqiao", student: "guo-xiaopo", kind: "disciple", source: "rsf-zhang-xiang-san-style-2", note: "Bob: James Guo."}
   - {teacher: "li-suiyin", student: "thomas-richter", kind: "student", source: "rsf-ba-gua-taiji-quan-2", note: "Miro: Main student in Germany."}
-  - {teacher: "liu-shikui", student: "xu-zhenbiao", kind: "student", source: "rsf-bagua-family-tree-little", note: "tn-bagua. Also: rsf-treat-circle-walk-as-2."}
-  - {teacher: "liu-shikui", student: "han-wu", kind: "student", source: "rsf-bagua-family-tree-little", note: "tn-bagua."}
   - {teacher: "han-huachen", student: "han-longchuan", kind: "student", source: "rsf-why-so-little-baji", note: "BajiNooby: Son."}
   - {teacher: "han-longchuan", student: "lu-baochun", kind: "disciple", source: "rsf-why-so-little-baji", note: "BajiNooby: Indoor student."}
   - {teacher: "han-huachen", student: "li-xueyi", kind: "disciple", source: "rsf-most-complete-tcma-striking", note: "wuwei sifu: In the 1920s; quoting a translated article."}
@@ -739,8 +723,8 @@ links:
   - {teacher: "liu-yunqiao", student: "su-yuzhang", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: One of four early students; the post writes 蘇煜章."}
   - {teacher: "liu-yunqiao", student: "huang-weizhe", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: A slightly later student."}
   - {teacher: "liu-yunqiao", student: "guo-xiaobo", kind: "student", source: "ptt-taxidk-2007-04", note: "taxidk: A slightly later student."}
-  - {teacher: "wang-changxi", student: "cao-jingtian", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: His senior student; trained beside Yin Liangtian."}
-  - {teacher: "cao-jingtian", student: "qiang-ruiqing", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: His best student; later married Cao's granddaughter."}
+  - {teacher: "wang-changxi", student: "cao-jingtian", kind: "disciple", source: "ptt-clouddeep-2004-12", note: "clouddeep: His senior student; trained beside Yin Liangtian."}
+  - {teacher: "cao-jingtian", student: "qiang-ruiqing", kind: "disciple", source: "ptt-clouddeep-2004-12", note: "clouddeep: His best student; later married Cao's granddaughter."}
   - {teacher: "cao-jingtian", student: "cao-jianying", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: Family. His granddaughter."}
   - {teacher: "zhou-xinwu", student: "tan-jitang", kind: "disciple", source: "ptt-pf775-2008-02", note: "pf775: From 1938, bajiquan."}
   - {teacher: "liu-yunqiao", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Bajiquan and piguazhang, in a 2003 news report."}

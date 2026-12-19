@@ -1036,7 +1036,7 @@ links:
   - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Sapir Tal is called Henry Poo Yee's disciple)."}
   - {teacher: "ma-hanqing", student: "ma-lei", kind: "student", source: "rsf-ma-lei", note: "Family. Father and son; that the son learned from his father is implied by the memorial, not stated."}
   - {teacher: "li-bingxiao", student: "zhao-zhu", kind: "disciple", source: "cdk-taiji-mantis", note: "Called his best disciple."}
-  - {teacher: "chiu-chuk-kai", student: "paul-eng", kind: "disciple", source: "rsf-paul-eng", note: "In Saigon during the Vietnam war; Eng later co-founded the Tai Mantis Kung Fu Association."}
+  - {teacher: "chiu-chuk-kai", student: "paul-eng", kind: "student", source: "rsf-paul-eng", note: "In Saigon during the Vietnam war; Eng later co-founded the Tai Mantis Kung Fu Association."}
   - {teacher: "chin-king-woon", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Choy Lee Fut and Fut styles, Hong Kong, 1947."}
   - {teacher: "wong-moon-toy", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Fu Jow Pai, New York; Eng became its chief instructor after Wong's death in 1959."}
   - {teacher: "wong-jack-man", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "San Jose, from 1965."}
@@ -1067,7 +1067,7 @@ links:
   - {teacher: "lin-shichun", student: "ding-huanqing", kind: "disciple", source: "rsf-zhang-xiang-san-style", note: "Bob: Younger brother of Ding Zicheng."}
   - {teacher: "ding-zicheng", student: "chen-yuntao", kind: "disciple", source: "rsf-zhang-xiang-san-style", note: "Bob: One of his best disciples."}
   - {teacher: "ding-zicheng", student: "zhao-qianyi", kind: "disciple", source: "rsf-zhang-xiang-san-style", note: "Bob."}
-  - {teacher: "ding-zicheng", student: "zhang-xiangsan", kind: "disciple", source: "rsf-zhang-xiang-san-style", note: "Bob."}
+  - {teacher: "ding-zicheng", student: "zhang-xiangsan", kind: "student", source: "rsf-zhang-xiang-san-style", note: "Bob."}
   - {teacher: "ding-zicheng", student: "shan-xiangling", kind: "disciple", source: "rsf-zhang-xiang-san-style", note: "Bob."}
   - {teacher: "wei-xiaotang", student: "xu-ji", kind: "student", source: "rsf-adam-hsu-traditional-martial", note: "Bob: Quoting a bio."}
   - {teacher: "chow-ah-naam", student: "wong-fook-go", kind: "student", source: "rsf-chow-gar-southern-praying", note: "Doc Stier: Best student and successor."}
@@ -1178,7 +1178,7 @@ links:
   - {teacher: "su-li-chang", student: "tony-yang", kind: "student", source: "kfm-non-mantis-of-two-famous", note: "Mantis."}
   - {teacher: "ma-hanqing", student: "hu-xilin", kind: "disciple", source: "kfm-three-harmonies", note: "Thirty years; Meihua."}
   - {teacher: "tony-yang", student: "andy-lianto", kind: "student", source: "kfm-finally-a-mantis-school-in"}
-  - {teacher: "mo-lam", student: "paul-drummond", kind: "student", source: "kfm-u-k-7-star-seminar", note: "His last closed-door student."}
+  - {teacher: "mo-lam", student: "paul-drummond", kind: "disciple", source: "kfm-u-k-7-star-seminar", note: "His last closed-door student."}
   - {teacher: "chiu-chuk-kai", student: "tom-ng", kind: "student", source: "kfm-7-alberta"}
   - {teacher: "sun-xuepo", student: "zhang-weifu", kind: "student", source: "kfm-qingdao-tournament", note: "Taiji Meihua mantis."}
   - {teacher: "chu-chi-man", student: "lam-wing-kit", kind: "student", source: "kfm-where-is-stealing-the-peach"}
@@ -1190,8 +1190,8 @@ links:
   - {teacher: "lee-kam-wing", student: "derek-freason", kind: "student", source: "kfm-several-questions-for-lawclansman"}
   - {teacher: "gin-foon-mark", student: "pete-robinson", kind: "student", source: "kfm-wite-crane-form-taught-by", note: "His Hung Kuen rather than his southern mantis."}
   - {teacher: "lao-sui", student: "chu-kwong-hua", kind: "student", source: "kfm-youtube-south-mantis", note: "His successor; Chu Gar southern mantis."}
-  - {teacher: "lum-sang", student: "donald-wong", kind: "student", source: "kfm-southern-mantis-a-few-questions", note: "One of his last disciples, in New York."}
-  - {teacher: "lum-wing-fai", student: "yu-guanpu", kind: "student", source: "kfm-master-gin-foon-mark-sets"}
+  - {teacher: "lum-sang", student: "donald-wong", kind: "disciple", source: "kfm-southern-mantis-a-few-questions", note: "One of his last disciples, in New York."}
+  - {teacher: "lum-wing-fai", student: "yu-guanpu", kind: "disciple", source: "kfm-master-gin-foon-mark-sets"}
   - {teacher: "chow-biu", student: "li-ngau", kind: "student", source: "kfm-jow-gar-info-needed-please", note: "Senior student."}
   - {teacher: "gin-foon-mark", student: "jack-spizale", kind: "student", source: "kfm-north-vs-south-mantis"}
   - {teacher: "cheung-yiu-chung", student: "wong-yuk-kong", kind: "student", source: "kfm-bamboo-temple"}

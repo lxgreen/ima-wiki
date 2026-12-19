@@ -1261,12 +1261,6 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2023"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=30127"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p518151 (JOG, 27 March 2023). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
-  - id: "rsf-very-rare-film-zheng"
-    title: "Very rare film of Zheng Man Qing doing Push-Hands (forum thread)"
-    creators: [Bob]
-    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2024"
-    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=30693"
-    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p527599 (Bob, 30 March 2024). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "cdk-pa-kua-chang-journal"
     title: "An Important Resource for Internal Martial Artists"
     creators: [Dan Miller]
@@ -1352,7 +1346,7 @@ sources:
     title: "calling all parks pa-kua chang schools"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Ma_Xu_Zha, 22 May 2002"
     foundAt: "https://forum.kungfumagazine.com/t/calling-all-parks-pa-kua-chang-schools/12183"
-    changes: "Read in full on 2026-12-18 with the whole forum (89 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #27 by maoshan: Yin Fu taught Lu Shuitian."
+    changes: "Read in full on 2026-12-18 with the whole forum (89 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: posts #25 (Ma_Xu_Zha), #27 and #44 (maoshan) and #33 (kyle) on who taught Lu Shuitian: Yin Fu, Li Ching Wu, He Jinkui or Lu Shukui."
   - id: "kfm-song-fan-shi-style-bagua"
     title: "song, fan, shi style bagua"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by htowndragon, 23 July 2004"
@@ -1785,7 +1779,8 @@ people:
   - {id: "ji-jinshan"}
   - {id: "shi-junjie"}
   - {id: "tian-hui"}
-  - {id: "liu-shikui"}
+  - {id: "liu-shikui-bagua", note: "Son of Liu Bin, Cheng style, Beijing; tn-bagua writes Liu Shiku [rsf-bagua-tree]. Not the Pigua teacher of the same romanised name in the Bajiquan lineage: no source joins the two."}
+  - {id: "han-wu"}
   - {id: "su-jinbeo"}
   - {id: "xiang-yucai"}
   - {id: "xu-lifang"}
@@ -1862,7 +1857,6 @@ people:
   - {id: "lai-shenhong"}
   - {id: "phil-morrell"}
   - {id: "liu-shuhang"}
-  - {id: "wang-yennian"}
   - {id: "park-bok-nam"}
   - {id: "dan-miller"}
   - {id: "andrea-falk"}
@@ -1871,6 +1865,7 @@ people:
   - {id: "zhu-zhenglin"}
   - {id: "lu-shuitian"}
   - {id: "lu-shukui"}
+  - {id: "li-ching-wu"}
   - {id: "shi-peiqi"}
   - {id: "ha-jinbao"}
   - {id: "pan-yue"}
@@ -1916,7 +1911,7 @@ links:
   - {teacher: "bi-chengxia", student: "dong-haichuan", kind: "legendary", source: "s8", note: "Also: S21. ✔ on [S8] only. Held by the Han Muxia and Gao Yisheng lines, rejected by other sources [S8]; YMAA version names Dong Menglin [S21]. Also: cfi-bapanzhang (the third of Dong Linmeng's disciples, Dong Hanqing, is said to be another name of Dong Haichuan)."}
   - {teacher: "guo-yuanji", student: "dong-haichuan", kind: "legendary", source: "s11", note: "Low-reliability aggregate site, unsourced."}
   - {teacher: "quanzhen-longmen", student: "dong-haichuan", kind: "uncertain", source: "s9", note: "Disputed. Also: S17. Kang Gewu's field research (1979–81 [S7] / 1980–82 [S9]): Dong may have joined the school; called the most widely accepted reconstruction [S17], \"not without gaps\" [S17]; Kang could not determine where Dong went [S9]."}
-  - {teacher: "dong-haichuan", student: "yin-fu", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: ihchina-baguazhang."}
+  - {teacher: "dong-haichuan", student: "yin-fu", kind: "disciple", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-cheng-tinghua. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]. Also: cfi-ma-chuanxu. Also: tl-liang-zhenpu, tl-tradition. Also: bdbk-liang-zhenpu, bdbk-liang-style. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "ma-weiqi", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-ma-weiqi."}
@@ -1949,7 +1944,7 @@ links:
   - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: zhwp-gao-yisheng, bdbk-gao-yisheng."}
   - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]."}
   - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]."}
-  - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. Fourth son [S14]."}
+  - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. His son, taught the whole art [S14]."}
   - {teacher: "yin-fu", student: "ma-gui", kind: "student", source: "zhwp-ma-gui", note: "Began under Yin Fu at eighteen [zhwp-ma-gui][bdbk-ma-gui]. Also: S16. en.wikipedia lists him as Dong's student [S1][S3]."}
   - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself)."}
   - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
@@ -2071,7 +2066,7 @@ links:
   - {teacher: "cheng-youxin", student: "liu-jingnru", kind: "student", source: "rsf-bagua-chart", note: "kenneth fish: a direct student."}
   - {teacher: "sun-ruwen", student: "huang-zhicheng", kind: "student", source: "rsf-huang-zhicheng", note: "Thirty years."}
   - {teacher: "gong-baotian", student: "gong-baozhai", kind: "student", source: "rsf-gong-baozhai", note: "Family. Gong Baotian, his uncle, adopted him."}
-  - {teacher: "gong-baozhai", student: "he-jinghan", kind: "student", source: "rsf-gong-baozhai"}
+  - {teacher: "gong-baozhai", student: "he-jinghan", kind: "disciple", source: "rsf-gong-baozhai"}
   - {teacher: "li-ziming", student: "zhang-huasen", kind: "student", source: "rsf-gong-baozhai"}
   - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", succession: true, source: "cdk-fu-progression", note: "Family. Studied under his father for 40 years and inherited the system. Also: cdk-fu-biography (the elder son inherited the lineage)."}
   - {teacher: "fu-wingfay", student: "bow-sim-mark", kind: "student", source: "cdk-fu-progression", note: "Also: cdk-fu-biography."}
@@ -2254,10 +2249,11 @@ links:
   - {teacher: "li-zhenqing", student: "ren-zhihe", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Ren Zhicheng's brother; quoting a translated article."}
   - {teacher: "li-zhenqing", student: "ren-shunan", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Quoting a translated article."}
   - {teacher: "cui-zhendong", student: "ji-jinshan", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Quoting a translated article."}
-  - {teacher: "men-baozhen", student: "shi-junjie", kind: "student", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri: Senior student; written Shih Chin Chieh. Also: rsf-tian-style-yin-yang."}
+  - {teacher: "men-baozhen", student: "shi-junjie", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri: Senior student; written Shih Chin Chieh. Also: rsf-tian-style-yin-yang."}
   - {teacher: "shi-junjie", student: "tian-hui", kind: "student", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri. Also: rsf-tian-style-yin-yang."}
-  - {teacher: "cheng-youlong", student: "sun-lutang", kind: "student", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri."}
-  - {teacher: "liu-bin", student: "liu-shikui", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: Son. Also: rsf-treat-circle-walk-as."}
+  - {teacher: "liu-bin", student: "liu-shikui-bagua", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: Son. Also: rsf-treat-circle-walk-as."}
+  - {teacher: "liu-shikui-bagua", student: "xu-zhenbiao", kind: "disciple", source: "rsf-treat-circle-walk-as", note: "edededed: a disciple of Liu Bin's son. Also: rsf-bagua-tree."}
+  - {teacher: "liu-shikui-bagua", student: "han-wu", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: one of his notable students, in Beijing."}
   - {teacher: "wang-wenkui", student: "su-jinbeo", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua."}
   - {teacher: "wang-wenkui", student: "xiang-yucai", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua."}
   - {teacher: "cheng-youxin", student: "xu-lifang", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua."}
@@ -2363,9 +2359,8 @@ links:
   - {teacher: "qiao-hongru", student: "tan-guichang", kind: "student", source: "rsf-bagua-taiji-quan", note: "Bob: A lineage given with a video."}
   - {teacher: "fu-wingfay", student: "lai-shenhong", kind: "student", source: "rsf-seminar-zhan-zhuang-east", note: "Yeung: His student and son-in-law, as the post says."}
   - {teacher: "wen-dasheng", student: "phil-morrell", kind: "student", source: "rsf-drunken-boxing-podcast-023", note: "wushutiger."}
-  - {teacher: "liu-yunqiao", student: "liang-jici", kind: "student", source: "rsf-chen-yanxi-du-yuze-2", note: "salcanzonieri. Also: rsf-young-adam-hsu-long."}
+  - {teacher: "liu-yunqiao", student: "liang-jici", kind: "disciple", source: "rsf-chen-yanxi-du-yuze-2", note: "salcanzonieri. Also: rsf-young-adam-hsu-long."}
   - {teacher: "liu-fengcai", student: "liu-shuhang", kind: "student", source: "rsf-drunken-boxing-podcast-046", note: "JOG: A lineage the poster gives."}
-  - {teacher: "zhang-qinglin", student: "wang-yennian", kind: "student", source: "rsf-very-rare-film-zheng", note: "Bob."}
   - {teacher: "park-bok-nam", student: "dan-miller", kind: "student", source: "cdk-pa-kua-chang-journal", note: "Bagua; Kenneth Fish introduced him about a year after Miller began with Fish."}
   - {teacher: "li-baohua", student: "andrea-falk", kind: "student", source: "tf-ma-gui"}
   - {teacher: "ge-chunyan", student: "zhang-ziyi", kind: "informal", source: "mt-baguazhang-fighting-techniques", note: "Taught her baguazhang for the film The Grandmaster."}
@@ -2388,7 +2383,9 @@ links:
   - {teacher: "xiong-wei", student: "tim-cartmell", kind: "student", source: "kfm-zhaobao-at-shenwu"}
   - {teacher: "liu-xinghan", student: "john-bracy", kind: "student", source: "kfm-ima-classes-near-sacramento"}
   - {teacher: "xie-peiqi", student: "he-jinbao", kind: "disciple", source: "kfm-bagua-linear-forms"}
-  - {teacher: "yin-fu", student: "lu-shuitian", kind: "student", source: "kfm-calling-all-parks-pa-kua", note: "Not He Jinkui, the poster says."}
+  - {teacher: "yin-fu", student: "lu-shuitian", kind: "uncertain", source: "kfm-calling-all-parks-pa-kua", note: "Disputed in the thread. maoshan first says the books and the Yin family have him as Yin Fu's student, not He Jinkui's; later the same poster says his own research makes Lu Shukui the teacher. Ma_Xu_Zha, of the Park school, says his main teacher was Li Ching Wu and that he also trained some Yin style with He Jinkui, Yin Fu's son-in-law."}
+  - {teacher: "li-ching-wu", student: "lu-shuitian", kind: "uncertain", source: "kfm-calling-all-parks-pa-kua", note: "Ma_Xu_Zha: his primary teacher. maoshan answers that no lineage knows a Li Ching Wu."}
+  - {teacher: "lu-shukui", student: "lu-shuitian", kind: "uncertain", source: "kfm-calling-all-parks-pa-kua", note: "maoshan: by his own research. Also: mt-park-bok-nam."}
   - {teacher: "gong-baoshan", student: "gong-tuzi", kind: "disciple", source: "kfm-bagua-quan-vs-tong-long", note: "From a book the poster summarises; all the Gongs were relatives."}
   - {teacher: "gong-baotian", student: "gong-tuzi", kind: "student", source: "kfm-bagua-quan-vs-tong-long"}
   - {teacher: "cao-zhongsheng", student: "shi-chixing", kind: "student", source: "kfm-denigrating-park-s-ba-gua"}

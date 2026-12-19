@@ -240,7 +240,7 @@ links:
   - {teacher: "zhang-ce", student: "wu-tunan", kind: "student", source: "bdbk-wuxing-tongbei"}
   - {teacher: "zhang-ce", student: "ma-xichun", kind: "student", source: "bdbk-wuxing-tongbei", note: "Also: bdbk-tongbei."}
   - {teacher: "zhang-ce", student: "zhou-jinghai", kind: "student", source: "bdbk-wuxing-tongbei"}
-  - {teacher: "zhang-zhe", student: "deng-hongzao", kind: "student", source: "bdbk-wuxing-tongbei"}
+  - {teacher: "zhang-zhe", student: "deng-hongzao", kind: "disciple", source: "bdbk-wuxing-tongbei"}
   - {teacher: "deng-hongzao", student: "han-baoshun", kind: "student", source: "bdbk-wuxing-tongbei"}
   - {teacher: "qi-taichang", student: "xu-tianhe", kind: "student", source: "zhwp-tongbei", note: "Also: bdbk-xiu-jianchi."}
   - {teacher: "xu-tianhe", student: "xu-jianchi", kind: "student", source: "zhwp-tongbei", note: "Also: bdbk-xiu-jianchi."}
@@ -253,7 +253,7 @@ links:
   - {teacher: "yang-guilin", student: "ji-yulin", kind: "disciple", source: "bdbk-tongbei"}
   - {teacher: "xu-jianchi", student: "sha-guozheng", kind: "student", source: "bdbk-xiu-jianchi"}
   - {teacher: "xu-jianchi", student: "cheng-chuanrui", kind: "student", source: "bdbk-xiu-jianchi"}
-  - {teacher: "xu-jianchi", student: "han-pengyao", kind: "student", source: "bdbk-xiu-jianchi"}
+  - {teacher: "xu-jianchi", student: "han-pengyao", kind: "disciple", source: "bdbk-xiu-jianchi"}
   - {teacher: "xu-jianchi", student: "xue-yiheng", kind: "student", source: "bdbk-xiu-jianchi"}
   - {teacher: "xu-jianchi", student: "wang-zhihe", kind: "student", source: "bdbk-xiu-jianchi"}
   - {teacher: "xu-jianchi", student: "zhao-zhensheng", kind: "student", source: "bdbk-wuxing-tongbei", note: "In Dalian [bdbk-wuxing-tongbei]."}
@@ -276,8 +276,8 @@ links:
   - {teacher: "huang-linbiao", student: "ma-yingtu", kind: "student", source: "rsf-pigua-huo-diange-line", note: "Bob: Quoting a published account."}
   - {teacher: "ma-mingda", student: "guo-naihui", kind: "student", source: "rsf-pigua-combat-scenes-cangzhou", note: "nicklinjm: The poster writes \"Ma Mingda / Ma Xianda\"."}
   - {teacher: "ma-xianda", student: "narcyz-latecki", kind: "student", source: "kfm-ma-style-tongbei-baji", note: "Tongbei."}
-  - {teacher: "zhou-jinghai", student: "zhang-dunxi", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Tongbei, in Tianjin, 1930; Guo calls Zhou the second student of Zhang Ce."}
-  - {teacher: "zhang-ce", student: "kang-guoliang", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Tongbei; Guo says he trained beside his father Kang Wensheng."}
+  - {teacher: "zhou-jinghai", student: "zhang-dunxi", kind: "disciple", source: "ptt-angusj-2011-02", note: "angusj: Tongbei, in Tianjin, 1930; Guo calls Zhou the second student of Zhang Ce."}
+  - {teacher: "zhang-ce", student: "kang-guoliang", kind: "disciple", source: "ptt-peicheng-2011-02", note: "peicheng: Tongbei; Guo says he trained beside his father Kang Wensheng."}
   - {teacher: "zhang-ce", student: "kang-wensheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Tongbei; Kang Guoliang's father."}
   - {teacher: "kang-guoliang", student: "hong-tusheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Tongbei, for many years."}
   - {teacher: "ma-fengtu", student: "wang-tianpeng", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff; Ma Mingda writing of his father."}

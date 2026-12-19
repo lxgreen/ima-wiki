@@ -3281,7 +3281,7 @@ sources:
     foundAt: "https://www.martialtalk.com/threads/any-wu-taiji-quan-in-san-francisco-ca.82436/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (9 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1698195 by WuStyleSanfrancisco: Wu Gongyi 1900-1970."
   - id: "mt-chen-xins-push-hand-36"
-    title: "Chen Xins Push Hand 36 Sicknesses"
+    title: "Chen Xin’s Push Hand 36 Sicknesses"
     published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 23 March 2010"
     foundAt: "https://www.martialtalk.com/threads/chen-xin-s-push-hand-36-sicknesses.85989/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1277619 by Xue Sheng: Chen Xin 1849-1929."
@@ -3665,6 +3665,12 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 17 June 2009"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1245219518.A.B47.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "rsf-very-rare-film-zheng"
+    title: "Very rare film of Zheng Man Qing doing Push-Hands (forum thread)"
+    creators: [Bob]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), March 2024"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=30693"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p527599 (Bob, 30 March 2024). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
   - id: "taijinet-12418-77592"
     title: "杨露禅长子杨凤侯传承参考（二） (forum post)"
     creators: [浴火凤凰]
@@ -5074,7 +5080,7 @@ links:
   - {teacher: "chen-jingbo", student: "zhang-zongyu", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
   - {teacher: "zhang-zongyu", student: "zhang-yan", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
   - {teacher: "zhang-yan", student: "chen-qingping", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage makes Chen Qingping 7th generation [S9]; another version makes him 5th, with Jiang Fa teaching in Zhaobao about 1644–1651 [S13] ✔. Rival version: Chen Youben as his teacher [S22] ✔. Also: zhwp-chen-qingping."}
-  - {teacher: "chen-qingping", student: "he-zhaoyuan", kind: "student", source: "s9", note: "Zhaobao's own lineage list [S9]. Also: cfi-small-frame, ihchina-he-style, ihchina-taijiquan-2021, zb-jiaozuo-2020, dewp-he-stil (from age 15). Also: bdbk-he-zhaoyuan (in 1825), bdbk-chen-qingping."}
+  - {teacher: "chen-qingping", student: "he-zhaoyuan", kind: "disciple", source: "s9", note: "Zhaobao's own lineage list [S9]. Also: cfi-small-frame, ihchina-he-style, ihchina-taijiquan-2021, zb-jiaozuo-2020, dewp-he-stil (from age 15). Also: bdbk-he-zhaoyuan (in 1825), bdbk-chen-qingping."}
   - {teacher: "zhang-chuchen", student: "wang-boqing", kind: "student", source: "zb-sohu-2017", note: "Also: sina-zhaobao-roll."}
   - {teacher: "zhang-zongyu", student: "yuan-fukong", kind: "student", source: "zb-sohu-2017", note: "Also: sina-zhaobao-roll."}
   - {teacher: "zhang-yan", student: "zhang-yingchang", kind: "student", source: "zb-sohu-2017", note: "Family. Son. Also: sina-zhaobao-roll."}
@@ -5169,8 +5175,8 @@ links:
   - {teacher: "chen-chunyuan", student: "chen-kezhong", kind: "student", source: "cfi-small-frame", note: "On the chart."}
   - {teacher: "chen-honglie", student: "chen-liqing", kind: "student", source: "cfi-small-frame", note: "On the chart."}
   - {teacher: "chen-honglie", student: "chen-lixian", kind: "student", source: "cfi-small-frame", note: "On the chart."}
-  - {teacher: "chen-kezhong", student: "chen-boxiang", kind: "disciple", source: "cfi-small-frame"}
-  - {teacher: "chen-kezhong", student: "chen-boxian", kind: "disciple", source: "cfi-small-frame"}
+  - {teacher: "chen-kezhong", student: "chen-boxiang", kind: "student", source: "cfi-small-frame"}
+  - {teacher: "chen-kezhong", student: "chen-boxian", kind: "student", source: "cfi-small-frame"}
   - {teacher: "chen-kedi", student: "shi-lei", kind: "disciple", source: "cfi-small-frame"}
   - {teacher: "chen-lixian", student: "chen-peilin", kind: "student", source: "cfi-small-frame", note: "On the chart."}
   - {teacher: "chen-lixian", student: "chen-peishan", kind: "student", source: "cfi-small-frame", note: "On the chart."}
@@ -5356,7 +5362,7 @@ links:
   - {teacher: "chen-yanxi", student: "du-yuze", kind: "disciple", source: "rsf-chen-yanxi", note: "From 1915; taught by Chen Mingbiao [Yeung p496361]. Also: rsf-yanxi-father."}
   - {teacher: "chen-mingbiao", student: "du-yuze", kind: "student", source: "rsf-chen-yanxi", note: "Sent by Chen Yanxi to teach him [Yeung]."}
   - {teacher: "chen-yanxi", student: "chen-xin", kind: "student", source: "rsf-chen-yanxi", note: "According to Fu Zhensong (1946), as cited by Yeung."}
-  - {teacher: "chen-fake", student: "chen-zhaopi", kind: "student", source: "rsf-chen-yanxi", note: "After learning from his father, in Chenjiagou [robert p486566]. Also: bdbk-chen-zhaopi (his third uncle)."}
+  - {teacher: "chen-fake", student: "chen-zhaopi", kind: "disciple", source: "rsf-chen-yanxi", note: "After learning from his father, in Chenjiagou [robert p486566]. Also: bdbk-chen-zhaopi (his third uncle)."}
   - {teacher: "yang-luchan", student: "li-rundong", kind: "student", source: "rsf-wu-tunan"}
   - {teacher: "li-cunyi", student: "li-yulin", kind: "student", source: "rsf-li-yingang", note: "Shaolin and xingyi, as quoted by GrahamB."}
   - {teacher: "hao-enguang", student: "li-yulin", kind: "student", source: "rsf-li-yingang", note: "Shaolin and xingyi, as quoted by GrahamB."}
@@ -5404,8 +5410,8 @@ links:
   - {teacher: "gu-lisheng", student: "shi-danqiu", kind: "student", source: "nfk-internal", note: "Yang Shaohou's art through Gu Lisheng."}
   - {teacher: "phoa-yantiong", student: "robert-jan-schippers", kind: "student", source: "tqa-docenten", note: "Main teacher in the internal styles, 1990 to 1996."}
   - {teacher: "marc-de-bruyn", student: "robert-jan-schippers", kind: "student", source: "tqa-docenten", note: "Main teacher since 2007."}
-  - {teacher: "fu-zhensong", student: "to-yu", kind: "student", source: "wudang-it-fu", note: "Inner student for more than twenty years."}
-  - {teacher: "to-yu", student: "severino-maistrello", kind: "student", succession: true, source: "wudang-it-fu", note: "Inner student, named his successor."}
+  - {teacher: "fu-zhensong", student: "to-yu", kind: "disciple", source: "wudang-it-fu", note: "Inner student for more than twenty years."}
+  - {teacher: "to-yu", student: "severino-maistrello", kind: "disciple", succession: true, source: "wudang-it-fu", note: "Inner student, named his successor."}
   - {teacher: "chen-weiming", student: "xie-jisheng", kind: "student", source: "zhirou-ding"}
   - {teacher: "xie-jisheng", student: "ding-qinsun", kind: "student", source: "zhirou-ding", note: "Family. His uncle; from 1974."}
   - {teacher: "yang-shouzhong", student: "zhu-zhenshun", kind: "student", source: "zhirou-ding"}
@@ -5416,7 +5422,7 @@ links:
   - {teacher: "yang-shouzhong", student: "ye-dade", kind: "student", source: "zhirou-ding", note: "His first student."}
   - {teacher: "yang-banhou", student: "niu-lianyuan", kind: "student", source: "zhwp-yang-banhou", note: "Also: masters-chart."}
   - {teacher: "yang-jianhou", student: "yang-zhaoyuan", kind: "student", source: "zhwp-yang-jianhou", note: "Family. Son; died young. Also: masters-chart."}
-  - {teacher: "yang-chengfu", student: "cui-yishi", kind: "student", source: "zhwp-yang-chengfu", note: "Also: masters-chart. Also: bdbk-cui-yishi (from 1909)."}
+  - {teacher: "yang-chengfu", student: "cui-yishi", kind: "disciple", source: "zhwp-yang-chengfu", note: "Also: masters-chart. Also: bdbk-cui-yishi (from 1909)."}
   - {teacher: "yang-chengfu", student: "yang-zhenji", kind: "student", source: "zhwp-yang-chengfu", note: "Family. Son. Also: masters-chart."}
   - {teacher: "chen-changxing", student: "chen-gengyun", kind: "student", source: "zhwp-chen-changxing", note: "Family. Son. Also: masters-chart. Also: bdbk-chen-changxing, zhwp-chen-changxing (his son)."}
   - {teacher: "chen-zhaopi", student: "wang-xian", kind: "student", source: "zhwp-wang-xian", note: "From 1958. Also: masters-chart. Also: ihchina-wang-xian."}
@@ -5493,7 +5499,7 @@ links:
   - {teacher: "kuo-lien-ying", student: "gilles-messenger", kind: "student", source: "wp-guang-ping-yang", note: "Also: wp-kuo-lien-ying."}
   - {teacher: "yang-jianhou", student: "zhang-qinlin", kind: "student", source: "wp-yangjia-michuan", note: "Yangjia Michuan, taught privately [wp-zhang-qinlin]."}
   - {teacher: "yang-chengfu", student: "zhang-qinlin", kind: "student", source: "wp-zhang-qinlin", note: "Under his father Yang Jianhou's eye."}
-  - {teacher: "zhang-qinlin", student: "wang-yennian", kind: "student", source: "wp-zhang-qinlin", note: "Also: wp-yangjia-michuan."}
+  - {teacher: "zhang-qinlin", student: "wang-yennian", kind: "student", source: "wp-zhang-qinlin", note: "Also: wp-yangjia-michuan, rsf-very-rare-film-zheng. Bob writes the teacher Chang Ching Ling, a student of Yang Chengfu and Yang Banhou."}
   - {teacher: "wu-quanyou", student: "qi-gechen", kind: "student", source: "wp-wudang-taichi"}
   - {teacher: "qi-gechen", student: "qi-minxuan", kind: "student", source: "wp-wudang-taichi", note: "Family."}
   - {teacher: "wang-lanting", student: "jing-yi", kind: "student", source: "wp-wudang-taichi"}
@@ -5531,9 +5537,9 @@ links:
   - {teacher: "li-ruidong", student: "li-zhongying", kind: "student", source: "bdbk-li-ruidong", note: "Family. Also: zhwp-li-ruidong."}
   - {teacher: "li-ruidong", student: "li-jiying", kind: "student", source: "bdbk-li-ruidong", note: "Family. Also: zhwp-li-ruidong."}
   - {teacher: "li-boying", student: "wang-rongbiao", kind: "student", source: "zhwp-li-ruidong", note: "After Li Ruidong's death; they became fellow disciples."}
-  - {teacher: "li-qiying", student: "wang-keling", kind: "student", source: "bdbk-li-ruidong"}
-  - {teacher: "li-qiying", student: "ma-yuhai", kind: "student", source: "bdbk-li-ruidong"}
-  - {teacher: "li-qiying", student: "zhou-qi", kind: "student", source: "bdbk-li-ruidong"}
+  - {teacher: "li-qiying", student: "wang-keling", kind: "disciple", source: "bdbk-li-ruidong"}
+  - {teacher: "li-qiying", student: "ma-yuhai", kind: "disciple", source: "bdbk-li-ruidong"}
+  - {teacher: "li-qiying", student: "zhou-qi", kind: "disciple", source: "bdbk-li-ruidong"}
   - {teacher: "he-zhaoyuan", student: "he-runzhi", kind: "student", source: "bdbk-he-style", note: "Family."}
   - {teacher: "he-zhaoyuan", student: "he-qingxi", kind: "student", source: "bdbk-he-style", note: "Family. His grandson. The other sources here put He Jingzhi between them."}
   - {teacher: "he-zhaoyuan", student: "miao-yansheng", kind: "student", source: "bdbk-he-style"}
@@ -5870,7 +5876,7 @@ links:
   - {teacher: "wu-jianquan", student: "chen-panling", kind: "student", source: "rsf-chen-pan-ling-style", note: "zhongnanmen: As Chen's student Lei Xiaotian wrote, per the poster: the form from Wu Jianquan, much of the push hands from Yang Shaohou."}
   - {teacher: "chen-panling", student: "lei-xiaotian", kind: "student", source: "rsf-chen-pan-ling-style", note: "zhongnanmen."}
   - {teacher: "liu-enshou", student: "wang-xinwu", kind: "student", source: "rsf-jin-gang-ba-shi", note: "salcanzonieri."}
-  - {teacher: "du-yuze", student: "tu-zongren", kind: "student", source: "rsf-du-ye-ze-s", note: "Hakkesho. Also: rsf-chen-taiji-ala-adam. Also: rsf-du-yuze-from-yanxi."}
+  - {teacher: "du-yuze", student: "tu-zongren", kind: "disciple", source: "rsf-du-ye-ze-s", note: "Hakkesho. Also: rsf-chen-taiji-ala-adam. Also: rsf-du-yuze-from-yanxi."}
   - {teacher: "zheng-manqing", student: "abraham-liu", kind: "student", source: "rsf-tai-chi-basic-application", note: "Michael Dasargo."}
   - {teacher: "xiong-yanghe", student: "abraham-liu", kind: "student", source: "rsf-tai-chi-basic-application", note: "Michael Dasargo."}
   - {teacher: "abraham-liu", student: "steve-martin", kind: "student", source: "rsf-tai-chi-basic-application", note: "Michael Dasargo."}
@@ -5996,7 +6002,7 @@ links:
   - {teacher: "yang-fenghou", student: "yang-zhenyuan", kind: "student", source: "rsf-four-generations-dong-family", note: "nicklinjm: Family. His son, as the post says."}
   - {teacher: "yang-banhou", student: "yang-zhenyuan", kind: "student", source: "rsf-four-generations-dong-family", note: "nicklinjm: Mostly taught by him, as the post says."}
   - {teacher: "yang-yuting", student: "li-binci", kind: "disciple", source: "rsf-wang-pei-sheng-tribute-2", note: "Trick."}
-  - {teacher: "yang-zhenyuan", student: "li-zengkui", kind: "disciple", source: "rsf-story-taijiquan-master-dong", note: "nicklinjm: Old Yang style, as the post says; Yang Zhenyuan was nicknamed Yang Laozhen."}
+  - {teacher: "yang-zhenyuan", student: "li-zengkui", kind: "student", source: "rsf-story-taijiquan-master-dong", note: "nicklinjm: Old Yang style, as the post says; Yang Zhenyuan was nicknamed Yang Laozhen."}
   - {teacher: "chen-zhenglei", student: "jack-yan", kind: "disciple", source: "rsf-chen-fa-jin", note: "Observer."}
   - {teacher: "yang-shaohou", student: "ye-dami", kind: "student", source: "rsf-cai-songfang-wuji-qigong", note: "robert: Quoting a book's postscript."}
   - {teacher: "yang-chengfu", student: "ye-dami", kind: "student", source: "rsf-cai-songfang-wuji-qigong", note: "robert: Quoting a book's postscript."}

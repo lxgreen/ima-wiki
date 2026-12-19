@@ -1665,6 +1665,7 @@ people:
   - {id: "lu-fengshan", name: "Lu Fengshan"}
   - {id: "lu-gonghan", name: "Lu Gonghan", alsoKnownAs: ["陆功翰"]}
   - {id: "lu-shuitian", name: "Lu Shuitian"}
+  - {id: "li-ching-wu", name: "Li Ching Wu"}
   - {id: "lu-shukui", name: "Lu Shukui"}
   - {id: "lu-tongbao", name: "Lu Tongbao"}
   - {id: "lu-wen-jin", name: "Lu Wen Jin"}
@@ -2266,7 +2267,7 @@ people:
   - {id: "wu-shanlin", name: "Wu Shanlin", born: 1875, died: 1970, yearsSource: "shaolin/kfm-bsl-lyrics-tom-toy"}
   - {id: "wu-shing", name: "Wu Shing", alsoKnownAs: ["胡勝"]}
   - {id: "wu-siu-po", name: "Wu Siu Po"}
-  - {id: "wu-taiqi", name: "Wu Taiqi", born: 1926, died: 1993, yearsSource: "taijiquan/tf-wu-style"}
+  - {id: "wu-taiqi", name: "Wu Taiqi", alsoKnownAs: ["Wu Tai Chi"], born: 1926, died: 1993, yearsSource: "taijiquan/tf-wu-style"}
   - {id: "wu-wenhan", name: "Wu Wenhan"}
   - {id: "wu-xiaonan", name: "Wu Xiaonan"}
   - {id: "wu-youde", name: "Wu Youde"}
@@ -2954,7 +2955,7 @@ people:
   - {id: "c-fritz-froehlich", name: "C. Fritz Froehlich"}
   - {id: "cai-gang", name: "Cai Gang"}
   - {id: "cai-gongjing", name: "Cai Gongjing", alsoKnownAs: ["蔡公頸", "蔡公頌 (zh.wikipedia)"]}
-  - {id: "cai-guiqin", name: "Cai Guiqin", alsoKnownAs: ["蔡桂勤"], born: 1877, died: 1956, yearsSource: "wd-Q3649816"}
+  - {id: "cai-guiqin", name: "Cai Guiqin", alsoKnownAs: ["蔡桂勤", "Cai Guigin"], born: 1877, died: 1956, yearsSource: "wd-Q3649816"}
   - {id: "cai-jiuyi", name: "Choi Gau-yee", alsoKnownAs: ["蔡九仪", "Cai Jiuyi"]}
   - {id: "cai-longyun", name: "Cai Longyun", alsoKnownAs: ["蔡龍雲"], born: 1928, died: 2015, yearsSource: "chaquan-huaquan-jingwu/kfm-cai-longyun"}
   - {id: "cai-mao", name: "Cai Mao"}
@@ -3005,7 +3006,7 @@ people:
       - {text: "Born in Shunde District, Foshan; ran a currency exchange near Leung Jan's herbal clinic.", sources: [wp-chan-wah-shun]}
       - {text: "Known for teaching Ip Man.", sources: [wp-chan-wah-shun]}
   - {id: "chan-yiu-chi", name: "Chan Yiu-chi", alsoKnownAs: ["陳耀墀"], born: 1888, died: 1965, yearsSource: "choy-li-fut/bdbk-chan-yiu-chi"}
-  - {id: "chan-yiu-min", name: "Chan Yiu-min", alsoKnownAs: ["陳汝棉"]}
+  - {id: "chan-yiu-min", name: "Chan Yiu-min", alsoKnownAs: ["陳汝棉", "陳汝錦"]}
   - {id: "chan-yuen-wu", name: "Chan Yuen-wu", alsoKnownAs: ["陳遠護"]}
   - {id: "chang-hongjun", name: "Chang Hongjun", alsoKnownAs: ["苌红军"]}
   - {id: "chang-jie", name: "Chang Jie", alsoKnownAs: ["常杰", "Чанг Цзе"]}
@@ -3217,7 +3218,7 @@ people:
   - {id: "chow-chang-hoon", name: "Chow Chang-Hoon"}
   - {id: "chow-fook", name: "Chow Fook"}
   - {id: "chow-tze-chuen", name: "Chow Tze Chuen", alsoKnownAs: ["Chow Tze Chun", "Chow Sze Chuen"]}
-  - {id: "choy-fook", name: "Choy Fook", alsoKnownAs: ["Monk with the wounded head (爛頭和尚)"]}
+  - {id: "choy-fook", name: "Choy Fook", alsoKnownAs: ["Monk with the wounded head (爛頭和尚)", "蔡福"]}
   - {id: "choy-hok-peng", name: "Choy Hok Peng", born: 1886, died: 1957, yearsSource: "taijiquan/mt-master-gilman-s-short-form"}
   - {id: "choy-kam-man", name: "Choy Kam Man", alsoKnownAs: ["蔡錦汶"], born: 1919, died: 1994, yearsSource: "wd-Q134710952"}
   - {id: "chris-marshall", name: "Chris Marshall"}
@@ -3356,7 +3357,7 @@ people:
   - {id: "fengyang-po", name: "Fengyang Po (master from Anhui)", alsoKnownAs: ["凤阳婆"]}
   - {id: "filipe-bido", name: "Filipe Bido"}
   - {id: "filippo-cuciuffo", name: "Filippo Cuciuffo"}
-  - {id: "fok-bo-chuen", name: "Fok Bo-chuen"}
+  - {id: "fok-bo-chuen", name: "Fok Bo-chuen", alsoKnownAs: ["霍保全"]}
   - {id: "fok-joy", name: "Fok Joy"}
   - {id: "fong-ha", name: "Fong Ha", died: 2019, yearsSource: "xingyi-xinyi/kfm-fong-ha"}
   - {id: "fong-wing-chun", name: "Fong Wing-chun", alsoKnownAs: ["Fang Qiniang"]}
@@ -3391,7 +3392,7 @@ people:
       - {text: "Third-generation baguazhang master who founded Fu Style Baguazhang; known as one of the \"Five Northern Tigers\".", sources: [wp-fu-zhensong]}
       - {text: "His listed teachers include Chen Yanxi, Ma Gui, Cheng Tinghua, Sun Lutang and Yang Chengfu.", sources: [wp-fu-zhensong]}
   - {id: "fu-zhongwen", name: "Fu Zhongwen", alsoKnownAs: ["傅鍾文"], born: 1903, died: 1994, yearsSource: "wd-Q3753899", otherYears: [{born: 1908, sources: ["taijiquan/rsf-need-biographical-information-yang"]}, {born: 1900, sources: ["taijiquan/rsf-working-ima-fighter-hall"]}]}
-  - {id: "fung-siu-ching", name: "Fung Siu-ching"}
+  - {id: "fung-siu-ching", name: "Fung Siu-ching", alsoKnownAs: ["馮少青"]}
   - {id: "gan-danran", name: "Gan Danran", alsoKnownAs: ["甘淡然"]}
   - {id: "gao-baodong", name: "Gao Baodong"}
   - {id: "gao-jian", name: "Gao Jian"}
@@ -4038,7 +4039,7 @@ people:
   - {id: "liang-xuexiang", name: "Liang Xuexiang", alsoKnownAs: ["梁學香", "梁学香"], born: 1810, died: 1895, yearsSource: "wd-Q70134469"}
   - id: liang-zhenpu
     name: "Liang Zhenpu"
-    alsoKnownAs: ["梁振蒲"]
+    alsoKnownAs: ["梁振蒲", "梁振甫"]
     born: 1863
     died: 1932
     yearsSource: "wp-liang-zhenpu"
@@ -4107,7 +4108,8 @@ people:
   - {id: "liu-rui", name: "Liu Rui", alsoKnownAs: ["刘瑞", "劉瑞"]}
   - {id: "liu-rushi", name: "Liu Rushi", alsoKnownAs: ["刘如世"]}
   - {id: "liu-shijun", name: "Liu Shijun", alsoKnownAs: ["劉士俊", "劉仕俊"], born: 1840, died: 1910, yearsSource: "wd-Q3835098"}
-  - {id: "liu-shikui", name: "Liu Shikui", alsoKnownAs: ["刘士奎"]}
+  - {id: "liu-shikui", name: "Liu Shikui", alsoKnownAs: ["刘士奎"], distinctFrom: ["liu-shikui-bagua"]}
+  - {id: "liu-shikui-bagua", name: "Liu Shikui", alsoKnownAs: ["Liu Shiku"], distinctFrom: ["liu-shikui"]}
   - {id: "liu-shiying", name: "Liu Shiying", alsoKnownAs: ["刘世英"]}
   - {id: "liu-shuchun", name: "Liu Shuchun", alsoKnownAs: ["刘树春"]}
   - {id: "liu-song-xuanwu", name: "Liu Song", alsoKnownAs: ["刘松"]}
@@ -4198,7 +4200,7 @@ people:
   - {id: "luo-ziming", name: "Luo Ziming", alsoKnownAs: ["罗子鸣"]}
   - {id: "ma-chai", name: "Ma Chai"}
   - {id: "ma-chaodong", name: "Ma Chaodong", alsoKnownAs: ["马朝东"]}
-  - {id: "ma-chengxin", name: "Ma Chengxin"}
+  - {id: "ma-chengxin", name: "Ma Chengxin", alsoKnownAs: ["Ma Chenxin"]}
   - {id: "ma-chuanxu", name: "Ma Chuanxu", alsoKnownAs: ["马传旭"], born: 1933, bornSource: "baguazhang/cfi-ma-chuanxu", died: 2020, yearsSource: "baguazhang/rsf-ma-chuanxu"}
   - {id: "ma-dayi", name: "Ma Dayi"}
   - {id: "ma-dehan", name: "Ma Dehan"}
@@ -4775,7 +4777,7 @@ people:
   - {id: "wu-jie", name: "Wu Jie", alsoKnownAs: ["武杰"]}
   - {id: "wu-junshan", name: "Wu Junshan", alsoKnownAs: ["吳俊山"]}
   - {id: "wu-kam-chuen", name: "Wu Kam Chuen", alsoKnownAs: ["Wu Kam Chun"]}
-  - {id: "wu-kam-sing", name: "Wu Kam-sing"}
+  - {id: "wu-kam-sing", name: "Wu Kam-sing", alsoKnownAs: ["胡金星"]}
   - {id: "wu-kunshan", name: "Wu Kunshan", alsoKnownAs: ["吳崑山"]}
   - {id: "wu-lianfu", name: "Wu Lianfu"}
   - {id: "wu-liangfa", name: "Wu Liangfa", died: 2013, yearsSource: "baguazhang/rsf-wu-liangfa"}
@@ -4902,7 +4904,7 @@ people:
       - {text: "Taught tai chi to the public at the Beijing Physical Culture Research Institute from 1914 to 1928, then moved to Shanghai in 1928.", sources: [wp-yang-chengfu]}
       - {text: "His large-frame form became the standard for Yang-style tai chi; he wrote two books on the style, in 1931 and 1934.", sources: [wp-yang-chengfu]}
   - {id: "yang-demao", name: "Yang Demao", alsoKnownAs: ["杨德茂"]}
-  - {id: "yang-dianqing", name: "Yang Dianqing", alsoKnownAs: ["杨殿卿"]}
+  - {id: "yang-dianqing", name: "Yang Dianqing", alsoKnownAs: ["杨殿卿", "楊殿興"]}
   - {id: "yang-fansheng", name: "Yang Fansheng", born: 1949, died: 2014, yearsSource: "xingyi-xinyi/rsf-yang-fansheng"}
   - {id: "yang-fenghou", name: "Yang Fenghou"}
   - {id: "yang-fengwu", name: "Yang Fengwu"}
@@ -4941,7 +4943,7 @@ people:
   - {id: "yang-shaohou", name: "Yang Shaohou", alsoKnownAs: ["楊少侯", "楊兆熊"], born: 1862, died: 1930, yearsSource: "wd-Q2246578"}
   - {id: "yang-shaoyu", name: "Yang Shaoyu", alsoKnownAs: ["杨绍虞"]}
   - {id: "yang-shen", name: "Yang Shen", alsoKnownAs: ["杨沈"]}
-  - {id: "yang-shouzhong", name: "Yang Shouzhong", alsoKnownAs: ["杨守中"], born: 1910, died: 1985, yearsSource: "wd-Q325815", otherYears: [{born: 1911, died: 1986, sources: ["taijiquan/rsf-made-1st-2nd-generation"]}]}
+  - {id: "yang-shouzhong", name: "Yang Shouzhong", alsoKnownAs: ["杨守中", "杨振铭"], born: 1910, died: 1985, yearsSource: "wd-Q325815", otherYears: [{born: 1911, died: 1986, sources: ["taijiquan/rsf-made-1st-2nd-generation"]}]}
   - {id: "yang-wabu", name: "Yang WaBu", alsoKnownAs: ["Young Wabu", "Wabu Young"], died: 2005, yearsSource: "taijiquan/cdk-deep"}
   - {id: "yang-weixin", name: "Yang Weixin"}
   - {id: "yang-xiuting", name: "Yang Xiuting", alsoKnownAs: ["杨秀亭"]}
@@ -4999,7 +5001,7 @@ people:
   - {id: "yin-yuzhang", name: "Yin Yuzhang", alsoKnownAs: ["尹玉章"], born: 1890, died: 1950, yearsSource: "taijiquan/mt-chinese-sword-arts"}
   - {id: "yip-ho-sing", name: "Yip Ho-sing"}
   - {id: "yiu-choi", name: "Yiu Choi", alsoKnownAs: ["姚才"], born: 1890, died: 1956, yearsSource: "wing-chun/s2"}
-  - {id: "yiu-kay", name: "Yiu Kay"}
+  - {id: "yiu-kay", name: "Yiu Kay", alsoKnownAs: ["姚祺"]}
   - {id: "yo-chiok-sam", name: "Yo Chiok Sam"}
   - {id: "you-xuande", name: "You Xuande", alsoKnownAs: ["游玄德"]}
   - {id: "you-zhixue", name: "You Zhixue"}
