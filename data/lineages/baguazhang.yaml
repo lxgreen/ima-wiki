@@ -1453,6 +1453,24 @@ sources:
     published: "Taiji.net.cn forum, 27 July 2004"
     foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=356&pid=17991"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is Li Guang's preface to Ma Youqing's book on taiji broadsword and sword, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "zgf-pan-xuezhi"
+    title: "Pan Xuezhi (Zhen Gongfu encyclopedia)"
+    foundAt: "https://www.zhengongfu.org/encyclopedia/panxuezhi/"
+    changes: "Read on 2026-12-19. Used: Pan Xuezhi 潘学植 of Shenzhen, Cheng style; lineage Dong Haichuan, Cheng Tinghua, Liu Bin, Liu Shikui, Xu Zhenbiao, Pan Xuezhi; from 1965 he and Mu Yuchun studied side by side in Beijing as disciples of Xu Zhenbiao."
+  - id: "zgf-shenzhen-disciples"
+    title: "Baguazhang school in Shenzhen: new disciples (Zhen Gongfu)"
+    creators: [Vladimir Fedortsov]
+    foundAt: "https://www.zhengongfu.org/culture/wushu/shkola-baguachzhan-v-shenchzhene-novye-ucheniki/"
+    changes: "Read on 2026-12-19. Used: in 2014 six representatives of the All-Ukrainian Association of Traditions and Culture of China, disciples of Mu Yuchun, became Pan Xuezhi's disciples in Shenzhen on Mu Yuchun's recommendation: Yurii Khodos, Vladimir Fedortsov, Zulfiya Khazheyeva, Igor Shchukin, Liliya Arnautova, Natalya Kisileva. Mu Yuchun founded the association."
+  - id: "ru-mu-yuchun-ukraine"
+    title: "Му Юйчунь - мастер, покинувший Китай, чтобы преподавать в Украине"
+    published: "Портал о спортивном и традиционном ушу (wushu.pp.ru)"
+    foundAt: "https://wushu.pp.ru/mastera-ushu/7232-mu-yujchun-master-pokinuvshij-kitaj-chtoby-prepodavat-v-ukraine.html"
+    changes: "Read on 2026-12-19. Used: Mu Yuchun's training was led by Го Гумин from his youth; his teacher of Shaolin boxing was У Биньлоу; later he trained in yiquan at Ли Юн Лян's school; he taught in Kyiv from 1995 and founded the Beijing Club there in 1999."
+  - id: "ua-vekua"
+    title: "Обо мне (David Vekua)"
+    foundAt: "https://david.vekua.com.ua/obo-mne/"
+    changes: "Read on 2026-12-19. Used: David Vekua of Kyiv is a student of Mu Yuchun (穆玉春), with whom he studied taijiquan and baguazhang."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1899,6 +1917,15 @@ people:
   - {id: "ma-youqing"}
   - {id: "su-yunguang"}
   - {id: "feng-jianjun"}
+  - {id: "pan-xuezhi", note: "Of Shenzhen [zgf-pan-xuezhi]."}
+  - {id: "mu-yuchun", note: "Teaches in Kyiv from 1995; founded the All-Ukrainian Association of Traditions and Culture of China [ru-mu-yuchun-ukraine] [zgf-shenzhen-disciples]."}
+  - {id: "yurii-khodos", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
+  - {id: "vladimir-fedortsov", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
+  - {id: "zulfiya-khazheyeva", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
+  - {id: "igor-shchukin", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
+  - {id: "liliya-arnautova", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
+  - {id: "natalya-kisileva", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
+  - {id: "david-vekua", note: "Kyiv [ua-vekua]."}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2399,3 +2426,19 @@ links:
   - {teacher: "liang-zhaiwen", student: "liu-zhenlin", kind: "disciple", source: "tdb-thoughts-energy-arts-b", note: "Gerard: Court minister; Liu Zhenlin's foundation teachers brought him to bow as Liang's disciple, in the account the post quotes."}
   - {teacher: "luo-xingwu", student: "ma-youqing", kind: "student", source: "taijinet-356-17991", note: "问天: Xingyi and bagua, per Li Guang's preface."}
   - {teacher: "su-yunguang", student: "feng-jianjun", kind: "student", source: "taijinet-30514-103061", note: "柳随风: Bagua, from age 21."}
+  - {teacher: "xu-zhenbiao", student: "pan-xuezhi", kind: "disciple", source: "zgf-pan-xuezhi", note: "In Beijing, from 1965."}
+  - {teacher: "xu-zhenbiao", student: "mu-yuchun", kind: "disciple", source: "zgf-pan-xuezhi", note: "In Beijing, from 1965, beside Pan Xuezhi."}
+  - {teacher: "guo-gumin", student: "mu-yuchun", kind: "uncertain", source: "ru-mu-yuchun-ukraine", note: "The source writes Го Гумин, who led his training from his youth, and names no art; reading him as Guo Gumin rests on the name alone."}
+  - {teacher: "pan-xuezhi", student: "yurii-khodos", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
+  - {teacher: "pan-xuezhi", student: "vladimir-fedortsov", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
+  - {teacher: "pan-xuezhi", student: "zulfiya-khazheyeva", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
+  - {teacher: "pan-xuezhi", student: "igor-shchukin", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
+  - {teacher: "pan-xuezhi", student: "liliya-arnautova", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
+  - {teacher: "pan-xuezhi", student: "natalya-kisileva", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
+  - {teacher: "mu-yuchun", student: "yurii-khodos", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
+  - {teacher: "mu-yuchun", student: "vladimir-fedortsov", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
+  - {teacher: "mu-yuchun", student: "zulfiya-khazheyeva", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
+  - {teacher: "mu-yuchun", student: "igor-shchukin", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
+  - {teacher: "mu-yuchun", student: "liliya-arnautova", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
+  - {teacher: "mu-yuchun", student: "natalya-kisileva", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
+  - {teacher: "mu-yuchun", student: "david-vekua", kind: "student", source: "ua-vekua", note: "Taijiquan and baguazhang."}

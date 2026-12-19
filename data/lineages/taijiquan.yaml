@@ -3845,6 +3845,30 @@ sources:
     published: "Taiji.net.cn forum, 16 October 2007"
     foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=8864&pid=67538"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "wustyle-barashyvets"
+    title: "Viktor Barashyvets (Wu's Tai Chi Chuan Academy, our federation)"
+    foundAt: "https://www.wustyle.com/index.php/our-federation/871-viktor-barashyvets"
+    changes: "Read on 2026-12-19. Used: Viktor Barashyvets of Kyiv, disciple of Grand Master Eddie Wu Kwong Yu (disciple year 2020); sent by him to study with Dionisis Tsetsellis and Jonathan Krehm. The Wu's Tai Chi Chuan Learning Center Kyiv was certified in 2019 (wustyle.com/learning/22-learning-centres/872)."
+  - id: "by-skornyakov"
+    title: "Тайцзицюань Ян Беларусь (school of Victor Xiao)"
+    foundAt: "https://taijiby.webflow.io/"
+    changes: "Read on 2026-12-19. Used: instructor Евгений Кириллович Скорняков, personal student of Виктор Сяо (肖维佳); classical Yang, Wang Yongquan branch; Minsk, Brest, Verkhnedvinsk."
+  - id: "ru-h-taiji"
+    title: "Хунчуань тайцзи 洪传太极 (Moscow research society of Hong Junsheng's taijiquan)"
+    creators: [Vladimir Nesterov]
+    foundAt: "https://www.h-taiji.ru/"
+    changes: "Read on 2026-12-19. Used: their teacher Чэнь Чжэньшэн 陈振声 of Dalian is one of Hong Junsheng's students; he taught Александр Будко, Анна Филатова and Владимир Нестеров (in Dalian and Moscow)."
+  - id: "kz-buka-yvision"
+    title: "Самое лучшее: почему тайцзи (blog post)"
+    creators: [Azat Buka]
+    published: "Yvision.kz, 12 December 2015"
+    foundAt: "https://yvision.kz/post/666029"
+    changes: "Read on 2026-12-19. Used: his first teacher was the late Бауржан Сасанович Нургалимов (Almaty, health taiji group); he then studies under Янь Гаофэй, personal student of Chen Quanzhong (19th generation, Xi'an); in Almaty Нургалимов's son Чингиз and his student Виталий Петрунин teach. A personal account: attributed, not asserted."
+  - id: "streamcode9-taijiquan"
+    title: "Taijiquan (blog post, streamcode9)"
+    published: "6 January 2025"
+    foundAt: "https://streamcode9.github.io/2025/01/06/taijiquan.html"
+    changes: "Read on 2026-12-19. Used: Borys Vasylyev (Shifu Bo), 20th generation, learned from Chen Xiaowang, Zhu Tiancai and others, and from 2004 from Chen Yu."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -5044,6 +5068,19 @@ people:
   - {id: "tao-huixia"}
   - {id: "zhu-xiangfeng"}
   - {id: "jin-chunxia"}
+  - {id: "viktor-barashyvets", note: "Wu's Tai Chi Chuan Learning Center, Kyiv [wustyle-barashyvets]."}
+  - {id: "xiao-weijia", note: "Classical Yang, Wang Yongquan branch [by-skornyakov]."}
+  - {id: "yevgeny-skornyakov", note: "Minsk, Brest and Verkhnedvinsk, Belarus [by-skornyakov]."}
+  - {id: "chen-zhensheng", note: "Of Dalian [ru-h-taiji]."}
+  - {id: "vladimir-nesterov", note: "Moscow [ru-h-taiji]."}
+  - {id: "alexander-budko", note: "Moscow [ru-h-taiji]."}
+  - {id: "anna-filatova", note: "Moscow [ru-h-taiji]."}
+  - {id: "yan-gaofei"}
+  - {id: "baurzhan-nurgalimov", note: "Led a health taiji group in Almaty [kz-buka-yvision]."}
+  - {id: "chingiz-nurgalimov", note: "Almaty [kz-buka-yvision]."}
+  - {id: "vitaly-petrunin", note: "Almaty [kz-buka-yvision]."}
+  - {id: "azat-buka"}
+  - {id: "borys-vasylyev"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -6425,3 +6462,17 @@ links:
   - {teacher: "chen-chong", student: "zhang-chaojian", kind: "student", source: "taijinet-159729-245277", note: "太极网安安: Later teacher."}
   - {teacher: "chen-guizhen", student: "zhang-chaojian", kind: "student", source: "taijinet-159729-245277", note: "太极网安安: Later teacher."}
   - {teacher: "jin-chunxia", student: "zhang-chaojian", kind: "student", source: "taijinet-159729-245277", note: "太极网安安: Later teacher."}
+  - {teacher: "eddie-wu", student: "viktor-barashyvets", kind: "disciple", source: "wustyle-barashyvets", note: "Disciple from 2020."}
+  - {teacher: "xiao-weijia", student: "yevgeny-skornyakov", kind: "disciple", source: "by-skornyakov", note: "Personal student."}
+  - {teacher: "hong-junsheng", student: "chen-zhensheng", kind: "student", source: "ru-h-taiji"}
+  - {teacher: "chen-zhensheng", student: "vladimir-nesterov", kind: "student", source: "ru-h-taiji"}
+  - {teacher: "chen-zhensheng", student: "alexander-budko", kind: "student", source: "ru-h-taiji", note: "In Dalian."}
+  - {teacher: "chen-zhensheng", student: "anna-filatova", kind: "student", source: "ru-h-taiji", note: "Later in Dalian."}
+  - {teacher: "chen-quanzhong", student: "yan-gaofei", kind: "disciple", source: "kz-buka-yvision", note: "Personal student."}
+  - {teacher: "yan-gaofei", student: "azat-buka", kind: "student", source: "kz-buka-yvision"}
+  - {teacher: "baurzhan-nurgalimov", student: "azat-buka", kind: "student", source: "kz-buka-yvision", note: "His first teacher."}
+  - {teacher: "baurzhan-nurgalimov", student: "chingiz-nurgalimov", kind: "student", source: "kz-buka-yvision", note: "Family. His son."}
+  - {teacher: "baurzhan-nurgalimov", student: "vitaly-petrunin", kind: "student", source: "kz-buka-yvision"}
+  - {teacher: "chen-yu", student: "borys-vasylyev", kind: "student", source: "streamcode9-taijiquan", note: "From 2004."}
+  - {teacher: "chen-xiaowang", student: "borys-vasylyev", kind: "student", source: "streamcode9-taijiquan"}
+  - {teacher: "zhu-tiancai", student: "borys-vasylyev", kind: "student", source: "streamcode9-taijiquan"}
