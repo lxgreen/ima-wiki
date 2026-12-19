@@ -406,7 +406,7 @@ lines:
   - {id: "wong-family", name: "Wong Kei-ying / Wong Fei-hung line", startsAt: ["wong-kei-ying"]}
   - {id: "tang-fung", name: "Tang Fung (Dang Fong) branch", startsAt: ["dang-fong"]}
   - {id: "lam", name: "Lam family branch", startsAt: ["lam-sai-wing"]}
-  - {id: "chiu", name: "Chiu family branch", startsAt: ["chiu-kau"]}
+  - {id: "chiu", name: "Chiu family branch", startsAt: ["chiu-kow"]}
   - {id: "lau", name: "Lau family branch", startsAt: ["lau-cham"]}
 
 people:
@@ -427,13 +427,12 @@ people:
   - {id: "lam-cho", born: 1910, died: 2012, note: "Lam Sai-wing's adopted nephew and successor; schools at Pottinger St (early 1930s) and the Blue House, Wan Chai (post-war) [S16][S17]."}
   - {id: "lam-chun-fai", note: "Son of Lam Cho; continued the line."}
   - {id: "chan-hon-chung", born: 1909, died: 1991, note: "Received Lam Sai-wing's system; gym 1938."}
-  - {id: "chiu-kau"}
+  - {id: "chiu-kow", born: 1895, died: 1995, note: "1895-1995 [cdk-chiu-wai]."}
   - {id: "chiu-chi-ling", note: "Son of Chiu Kau."}
   - {id: "chiu-wai", note: "Son of Chiu Kau."}
   - {id: "lau-cham"}
   - {id: "lau-kar-leung"}
   - {id: "zhu-yuzhai", note: "Wrote the Wong Fei-hung biography 黃飛鴻別傳, a source of much later lore; co-author/publisher of Lam Sai-wing's manuals. No scholarly assessment of its reliability found."}
-  - {id: "chiu-kow", born: 1895, died: 1995, note: "1895-1995 [cdk-chiu-wai]."}
   - {id: "siu-ying", born: 1904, died: 2002, note: "1904-2002 [cdk-chiu-wai]."}
 
   - {id: "mok-kwai-lan", note: "Wife (concubine) of Wong Fei Hung; after his death headed Hung Gar schools in Hong Kong [kft-mok-kwai-lan]."}
@@ -461,7 +460,6 @@ people:
   - {id: "sharif-bey"}
   - {id: "choy-fung-loong"}
   - {id: "fung-wing-biu"}
-  - {id: "lam-jo"}
   - {id: "yc-wong"}
   - {id: "kwong-wing-lam"}
   - {id: "wong-sil-jang"}
@@ -469,11 +467,10 @@ people:
   - {id: "kwong-ken-chen"}
   - {id: "seng-au"}
   - {id: "ho-lap-tin"}
-  - {id: "cheung-shu-pui"}
+  - {id: "cheung-shiu-pui"}
   - {id: "jose-ramos"}
   - {id: "lao-ke-tong"}
   - {id: "shakespear-chan"}
-  - {id: "jyu-yujai"}
   - {id: "chi-kuan-chun"}
   - {id: "wu-lap-gung"}
   - {id: "kong-on"}
@@ -482,8 +479,6 @@ people:
   - {id: "wong-yan-lam"}
   - {id: "wong-biu-hung"}
   - {id: "tung-feng"}
-  - {id: "chow-wing-tak"}
-  - {id: "lau-jaam"}
   - {id: "gordon-liu"}
   - {id: "lai-ng-sam"}
   - {id: "vernon-rieta"}
@@ -495,7 +490,6 @@ people:
   - {id: "tse-ah-fook"}
   - {id: "ng-shiu-hong"}
   - {id: "raymond-wong"}
-  - {id: "cheung-shiu-pui"}
   - {id: "michael-dillard"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
@@ -510,23 +504,21 @@ links:
   - {teacher: "wong-fei-hung", student: "dang-fong", kind: "student", source: "s14", note: "Also: bdbk-dang-fong."}
   - {teacher: "wong-fei-hung", student: "ling-wan-kai", kind: "student", source: "s14"}
   - {teacher: "wu-kam-sing", student: "lam-sai-wing", kind: "student", source: "s16", note: "Lam Sai-wing also learned from family members and others (unnamed). Also: zhwp-lam-sai-wing."}
-  - {teacher: "lam-sai-wing", student: "lam-cho", kind: "student", succession: true, source: "s16", note: "Family. Also: S17. Adopted nephew/successor. Only Lam Cho's dates carry a ✔ mark; the relationship is unmarked."}
-  - {teacher: "lam-cho", student: "lam-chun-fai", kind: "student", source: "s17", note: "Family. Son."}
+  - {teacher: "lam-sai-wing", student: "lam-cho", kind: "student", source: "s16", succession: true, note: "Family. Also: S17. Adopted nephew/successor. Only Lam Cho's dates carry a ✔ mark; the relationship is unmarked. Also: kfm-buck-sam-kong-what-do."}
+  - {teacher: "lam-cho", student: "lam-chun-fai", kind: "student", source: "s17", note: "Family. Son. Also: kfm-we-are-bruce-lee-at (Family; Son; called the present Hung Gar grandmaster). Also: kfm-hung-gar-lineage-2."}
   - {teacher: "lam-sai-wing", student: "chan-hon-chung", kind: "student", source: "s12", note: "Also: S16."}
-  - {teacher: "lam-sai-wing", student: "chiu-kau", kind: "student", source: "s12", note: "Also: S16."}
-  - {teacher: "chiu-kau", student: "chiu-chi-ling", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described."}
-  - {teacher: "chiu-kau", student: "chiu-wai", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described."}
+  - {teacher: "lam-sai-wing", student: "chiu-kow", kind: "disciple", source: "s12", note: "Also: S16. Also: cdk-chiu-wai."}
+  - {teacher: "chiu-kow", student: "chiu-chi-ling", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described."}
+  - {teacher: "chiu-kow", student: "chiu-wai", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described. Also: cdk-chiu-wai (Family; His father, from age seven)."}
   - {teacher: "lau-cham", student: "lau-kar-leung", kind: "student", source: "s12", note: "Family. Also: S16. Lau family line. Family. Also: bdbk-lau-cham, bdbk-lau-kar-leung (his son)."}
-  - {teacher: "lam-sai-wing", student: "zhu-yuzhai", kind: "student", source: "s13", note: "Also: S16. Also: bdbk-zhu-yuzhai."}
+  - {teacher: "lam-sai-wing", student: "zhu-yuzhai", kind: "disciple", source: "s13", note: "Also: S16. Also: bdbk-zhu-yuzhai. Also: kfm-wong-fei-hung (Wrote a biography of Wong Fei Hung in the 1930s)."}
   - {teacher: "luk-ah-choi", student: "wong-kei-ying", kind: "student", source: "cdk-wfh-legacy", note: "The view of most historians, as the post says; its author himself favours Wong Tai as the teacher. Also: bdbk-luk-ah-choi (ten years, in Guangzhou)."}
-  - {teacher: "lam-sai-wing", student: "chiu-kow", kind: "disciple", source: "cdk-chiu-wai"}
   - {teacher: "lam-sai-wing", student: "siu-ying", kind: "disciple", source: "cdk-chiu-wai"}
-  - {teacher: "chiu-kow", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His father, from age seven."}
   - {teacher: "siu-ying", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His mother, from age seven."}
   - {teacher: "mok-kwai-lan", student: "lee-chan-wor", kind: "student", source: "kft-mok-kwai-lan", note: "Called her best-known student [kft-mok-kwai-lan]."}
   - {teacher: "wong-fei-hung", student: "wong-bil-hong", kind: "student", source: "kfm-hung-gar-lineage"}
   - {teacher: "wong-bil-hong", student: "wong-moon-toy", kind: "student", source: "kfm-hung-gar-lineage"}
-  - {teacher: "dang-fong", student: "chau-wing-tak", kind: "student", source: "kfm-chau-wing-tak", note: "Called his last student."}
+  - {teacher: "dang-fong", student: "chau-wing-tak", kind: "disciple", source: "kfm-chau-wing-tak", note: "Called his last student. Also: kfm-hung-ga-grandmaster-chow-wing."}
   - {teacher: "jee-sin", student: "luk-ah-choi", kind: "legendary", source: "wikidata", note: "Wikidata: Q3264574 \"student of\" Q859691."}
   - {teacher: "lam-sai-wing", student: "lau-cham", kind: "student", source: "wikidata", note: "Wikidata: Q9468604 \"student of\" Q717597; Q717597 \"student\" Q9468604. Also: bdbk-lau-cham."}
   - {teacher: "lam-fuk-sing", student: "lam-sai-wing", kind: "student", source: "zhwp-lam-fuk-sing", note: "The article says Wong Fei-hung and his student Lam Sai-wing were both students of Lam Fuk-sing. Also: zhwp-lam-sai-wing."}
@@ -549,44 +541,39 @@ links:
   - {teacher: "yee-chi-wai", student: "peter-pena", kind: "disciple", source: "mt-need-advice-on-choosing-a", note: "Hung Ga, from 1987; made a disciple in 1992."}
   - {teacher: "wong-fei-hung", student: "choy-fung-loong", kind: "disciple", source: "mt-yip-man-s-curriculum-changes", note: "Hung Gar."}
   - {teacher: "wong-fei-hung", student: "fung-wing-biu", kind: "student", source: "kfm-siu-hon-sung"}
-  - {teacher: "lam-jo", student: "yc-wong", kind: "student", source: "kfm-rare-1970-1971-kung-fu", note: "Spelled Lum Jo in the post. Also: kfm-rare-clf-video-1970-1971."}
-  - {teacher: "lam-sai-wing", student: "lam-jo", kind: "student", source: "kfm-buck-sam-kong-what-do"}
-  - {teacher: "lam-jo", student: "bucksam-kong", kind: "student", source: "kfm-buck-sam-kong-what-do", note: "Also: kfm-coming-out-of-the-closet."}
-  - {teacher: "lam-jo", student: "kwong-wing-lam", kind: "student", source: "kfm-buck-sam-kong-what-do", note: "One of his Hung Gar teachers."}
-  - {teacher: "lam-jo", student: "lam-chun-fai", kind: "student", source: "kfm-we-are-bruce-lee-at", note: "Family. Son; called the present Hung Gar grandmaster. Also: kfm-hung-gar-lineage-2."}
+  - {teacher: "lam-cho", student: "yc-wong", kind: "student", source: "kfm-rare-1970-1971-kung-fu", note: "Spelled Lum Jo in the post. Also: kfm-rare-clf-video-1970-1971."}
+  - {teacher: "lam-cho", student: "bucksam-kong", kind: "student", source: "kfm-buck-sam-kong-what-do", note: "Also: kfm-coming-out-of-the-closet."}
+  - {teacher: "lam-cho", student: "kwong-wing-lam", kind: "student", source: "kfm-buck-sam-kong-what-do", note: "One of his Hung Gar teachers."}
   - {teacher: "lam-sai-wing", student: "wong-sil-jang", kind: "student", source: "kfm-response-to-zhang-lipeng-interview"}
   - {teacher: "lau-kar-leung", student: "mark-houghton", kind: "student", source: "kfm-36-chambers-of-shaolin", note: "Lau family Hung Gar."}
   - {teacher: "wong-fei-hung", student: "kwong-ken-chen", kind: "disciple", source: "kfm-information-on-black-tiger-style"}
   - {teacher: "bucksam-kong", student: "seng-au", kind: "student", source: "kfm-qi-gong-seminar-bowling-green", note: "From the early 1970s, for 20 years. Also: kfm-hung-gar-choy-lee-fut."}
-  - {teacher: "ho-lap-tin", student: "cheung-shu-pui", kind: "student", source: "kfm-hung-gar"}
+  - {teacher: "ho-lap-tin", student: "cheung-shiu-pui", kind: "student", source: "kfm-hung-gar", note: "Also: tdb-zhengyi-or-quanzhen (Tosti: Lineage chain)."}
   - {teacher: "dang-fong", student: "ho-lap-tin", kind: "disciple", source: "kfm-hung-gar", note: "Another post (topic 889) says the same. Also: kfm-hung-gar-tang-fong-lineage."}
   - {teacher: "bucksam-kong", student: "jose-ramos", kind: "student", source: "kfm-hung-gar"}
   - {teacher: "dang-fong", student: "lao-ke-tong", kind: "student", source: "kfm-hung-gar"}
   - {teacher: "lao-ke-tong", student: "shakespear-chan", kind: "student", source: "kfm-hung-gar"}
-  - {teacher: "lam-sai-wing", student: "jyu-yujai", kind: "disciple", source: "kfm-wong-fei-hung", note: "Wrote a biography of Wong Fei Hung in the 1930s."}
   - {teacher: "chiu-wai", student: "chi-kuan-chun", kind: "student", source: "kfm-interesting-southern-kung-fu-articles", note: "Hung Gar, from about 1961."}
   - {teacher: "lam-sai-wing", student: "wu-lap-gung", kind: "student", source: "kfm-interesting-southern-kung-fu-articles", note: "Wrote an article sixty years ago."}
   - {teacher: "jow-lung", student: "kong-on", kind: "student", source: "kfm-jow-ga-vids", note: "About four years, until Jow Lung died."}
-  - {teacher: "lam-jo", student: "lam-chun-sing", kind: "student", source: "kfm-5-elements", note: "Family. Youngest son."}
+  - {teacher: "lam-cho", student: "lam-chun-sing", kind: "student", source: "kfm-5-elements", note: "Family. Youngest son."}
   - {teacher: "lam-sai-wing", student: "leung-wing-haang", kind: "student", source: "kfm-hung-gar-diamond-meaning", note: "In the 1930s. Also: kfm-hung-gar-mui-fah-kuen."}
   - {teacher: "wong-yan-lam", student: "wong-kei-ying", kind: "uncertain", source: "kfm-how-much-hop-ga-is", note: "Another member (CLFNole) doubts it was formal learning."}
   - {teacher: "wong-fei-hung", student: "wong-biu-hung", kind: "student", source: "kfm-early-fu-jow-p-ai", note: "Hung Kyun and tiger claw; other sources say Wong Kei Ying."}
   - {teacher: "wong-fei-hung", student: "tung-feng", kind: "disciple", source: "kfm-any-infor-on-hung-gar"}
-  - {teacher: "dang-fong", student: "chow-wing-tak", kind: "disciple", source: "kfm-hung-ga-grandmaster-chow-wing"}
-  - {teacher: "lau-jaam", student: "gordon-liu", kind: "student", source: "kfm-gordon-liu-and-hung-gar", note: "Also called Lau Kar Fei."}
+  - {teacher: "lau-cham", student: "gordon-liu", kind: "student", source: "kfm-gordon-liu-and-hung-gar", note: "Also called Lau Kar Fei."}
   - {teacher: "lau-kar-leung", student: "gordon-liu", kind: "student", source: "kfm-gordon-liu-and-hung-gar", note: "Adopted into the Lau family."}
-  - {teacher: "lai-ng-sam", student: "chiu-kau", kind: "student", source: "kfm-hung-gar-mui-fah-kuen"}
+  - {teacher: "lai-ng-sam", student: "chiu-kow", kind: "student", source: "kfm-hung-gar-mui-fah-kuen"}
   - {teacher: "bucksam-kong", student: "vernon-rieta", kind: "student", source: "kfm-vernon-rieta"}
   - {teacher: "bucksam-kong", student: "eddie-lane", kind: "student", source: "kfm-kom-fu-jow-biu-jong"}
   - {teacher: "bucksam-kong", student: "victor-kim", kind: "student", source: "kfm-hello-from-hong-kong"}
   - {teacher: "chiu-chi-ling", student: "david-lee", kind: "student", source: "kfm-chiu-kau-s-hung-gar"}
-  - {teacher: "lam-jo", student: "chan-hon-chung", kind: "student", source: "kfm-logo-lam-sai-wing"}
+  - {teacher: "lam-cho", student: "chan-hon-chung", kind: "student", source: "kfm-logo-lam-sai-wing"}
   - {teacher: "dang-fong", student: "yuen-ling", kind: "student", source: "kfm-attn-fgxpanzerz"}
   - {teacher: "jee-sin", student: "wong-kwan", kind: "student", source: "kfm-siu-lam-hung-ga-every", note: "One of six students a text names, as the poster reports it."}
   - {teacher: "jee-sin", student: "tse-ah-fook", kind: "student", source: "kfm-siu-lam-hung-ga-every", note: "One of six students a text names, as the poster reports it."}
-  - {teacher: "chiu-kau", student: "ng-shiu-hong", kind: "student", source: "kfm-hung-gar-historic-clarification", note: "Lam Jo later claimed him as his own student too."}
-  - {teacher: "chiu-kau", student: "kwong-wing-lam", kind: "student", source: "kfm-ha-say-fu"}
+  - {teacher: "chiu-kow", student: "ng-shiu-hong", kind: "student", source: "kfm-hung-gar-historic-clarification", note: "Lam Jo later claimed him as his own student too."}
+  - {teacher: "chiu-kow", student: "kwong-wing-lam", kind: "student", source: "kfm-ha-say-fu"}
   - {teacher: "yc-wong", student: "raymond-wong", kind: "student", source: "kfm-molum-jr-william-fong", note: "Family. Son."}
   - {teacher: "wong-kei-ying", student: "wong-bil-hong", kind: "student", source: "kfm-attn-gwa-sow-chop", note: "Born 1841 by the post; later Wong Fei Hung."}
-  - {teacher: "ho-lap-tin", student: "cheung-shiu-pui", kind: "student", source: "tdb-zhengyi-or-quanzhen", note: "Tosti: Lineage chain."}
   - {teacher: "cheung-shiu-pui", student: "michael-dillard", kind: "student", source: "tdb-zhengyi-or-quanzhen", note: "Tosti: The poster's teacher."}

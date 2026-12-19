@@ -754,7 +754,7 @@ lines:
   - {id: "seven-star", name: "Seven Star Mantis", startsAt: ["li-sanjian"]}
   - {id: "six-harmonies", name: "Six Harmonies Mantis", startsAt: ["wei-san"]}
   - {id: "eight-step", name: "Eight Step Mantis", startsAt: ["jiang-hualong", "wei-xiaotang"]}
-  - {id: "chow-gar", name: "Chow Gar Southern Mantis", startsAt: ["chow-ah-nam"]}
+  - {id: "chow-gar", name: "Chow Gar Southern Mantis", startsAt: ["chow-ah-naam"]}
   - {id: "chu-gar", name: "Chu Gar Southern Mantis", startsAt: ["chu-fook-to"]}
   - {id: "kwong-sai-jook-lum", name: "Kwong Sai Jook Lum Southern Mantis", startsAt: ["som-dot"]}
   - {id: "iron-ox", name: "Iron Ox Southern Mantis", startsAt: ["hung-mei", "choi-dit-ngau"]}
@@ -762,7 +762,7 @@ lines:
 people:
   - {id: "wang-lang", note: "Legendary figure. LEGEND: founder, a man of Jimo, Shandong, late Ming or early Qing, who watched a mantis catch a cicada; 'no historical evidence' [S5]. Other versions: one of 18 masters gathered at Shaolin by 'Fu Ju' in the Song, or he lost a contest to General Han Tong [S2]. Liang Xuexiang's manuscripts credit him [S26]. Brown finds no historical Wang Lang doing mantis and suggests the name of the Three Kingdoms official Wang Lang (d. 228) was attached in the late Qing [S23]. Baidu Baike gives two identities: Yu Qi of Qixia, an anti-Qing fighter, or Wang Wencheng of Chunhua, Shaanxi; it also writes his name 王郎 [bdbk-mantis]."}
   - {id: "li-bingxiao", years: "1713–1813", yearsNote: "Qianlong to Daoguang reigns [S5]; 1713–1813 [S22]; about 1720 – about 1800 [bdbk-li-bingxiao]", note: "Brown treats him as the earliest verified figure [S22]. Baidu Baike: also called Shengxiao Daoren; a failed degree candidate of Laiyang who took up martial arts, said to have learned from a robber he nursed in prison, and the founder of the Laiyang branch [bdbk-li-bingxiao]."}
-  - {id: "zhao-qilu", years: "1764–1847", yearsNote: "Jiaqing to Xianfeng reigns [S5]; 1764–1847 [S22]"}
+  - {id: "zhao-qilu", years: "1764–1847", yearsNote: "Jiaqing to Xianfeng reigns [S5]; 1764–1847 [S22]", note: "赵珠 [cdk-taiji-mantis]. Baidu Baike names Zhao Zhu, Li Bingxiao's disciple, as Liang Xuexiang's teacher; Zhao Qilu is also called Zhao Zhu. No source here says they are one man, so both stay [bdbk-liang-xuexiang]."}
   - {id: "liang-xuexiang", years: "1810–1895", yearsNote: "Daoguang to Guangxu reigns [S5]; 1810–1895 [S26][S22]; 1790–1860 [S2]", note: "From Haiyang county; an escort (biaoshi); probably the first to teach openly. His three manuscripts credit Wang Lang but do not name his own teacher [S26]. First to use the name 'Plum Blossom' [S2]. Baidu Baike: courtesy name Shupu, hall name Deshuntang; nicknamed One-eye Liang and Iron Hammer Liang; he broke with single-heir teaching and took many students [bdbk-liang-xuexiang]."}
   - {id: "jiang-hualong", born: 1855, died: 1924, note: "Taught in Laiyang, Yantai and Dalian [S26]. With Song Zide and the Long Fist man Li Danbai 李丹白 developed Quanzhong Zhaiyao 拳中摘要 [S26]. Claimed origin of Eight Step (DISPUTED) [S2][S27]."}
   - {id: "liang-jingchuan"}
@@ -792,7 +792,7 @@ people:
   - {id: "ding-zicheng"}
   - {id: "feng-huanyi", note: "Renamed Jiang Hualong's 'Liuhe Quan' as Eight Step, per Profatilov (JAMA) quoted on the forum [S27]."}
   - {id: "wei-xiaotang", yearsNote: "23 July 1902 – 2 March 1984 [bdbk-wei-xiaotang]", note: "Taiwan. First verifiable Eight Step teacher [S2][S27]. Wrote 《八步螳螂拳》 (逸文出版社) [S5]. Baidu Baike: born Wei Yantong of Qixia; learned Eight Step from Feng Huanyi; taught in Shanghai 1930–1936 and in Taipei from 1950 [bdbk-wei-xiaotang]."}
-  - {id: "chow-ah-nam", years: "c. 1800", note: "Said to have trained at Southern Shaolin (LEGEND) [S28]."}
+  - {id: "chow-ah-naam", years: "c. 1800", note: "Said to have trained at Southern Shaolin (LEGEND) [S28]."}
   - {id: "wong-fook-go"}
   - {id: "lau-soei", born: 1866, died: 1942, note: "Recognised as founding teacher of modern Chow Gar. Chow Gar and Chu Gar disagree over whether he taught Chu Gar [S28]. A claimed link between Kwong Sai Jook Lum and 'Lau Shui' (so spelled; the file does not say it is the same man) has been refuted [S28]."}
   - {id: "ip-shui", born: 1912, died: 2004}
@@ -808,7 +808,6 @@ people:
   - {id: "jonathan-bluestein", note: "Living; name and role only [BJ]."}
   - {id: "ma-hanqing", note: "Beijing Ma style (Ma Pai) praying mantis; father of Ma Lei [rsf-ma-lei]."}
   - {id: "ma-lei", note: "Younger son of Ma Hanqing; led the Beijing Tanglang Quan Association; died in Beijing on 19 July 2009, aged 50 [rsf-ma-lei]."}
-  - {id: "zhao-zhu", note: "赵珠 [cdk-taiji-mantis]. Baidu Baike names Zhao Zhu, Li Bingxiao's disciple, as Liang Xuexiang's teacher; Zhao Qilu is also called Zhao Zhu. No source here says they are one man, so both stay [bdbk-liang-xuexiang]."}
 
   - {id: "chiu-chuk-kai"}
   - {id: "paul-eng"}
@@ -844,7 +843,6 @@ people:
   - {id: "zhang-xiangsan"}
   - {id: "shan-xiangling"}
   - {id: "xu-ji"}
-  - {id: "chow-ah-naam"}
   - {id: "liu-jingnru"}
   - {id: "loriano-belluomini"}
   - {id: "tsuo-sien-fu"}
@@ -872,9 +870,7 @@ people:
   - {id: "brandon-jones"}
   - {id: "yu-tiancheng"}
   - {id: "marek-piechotka"}
-  - {id: "chung-yel-jung"}
-  - {id: "wong-yook-kong"}
-  - {id: "henry-pu-yi"}
+  - {id: "wong-yuk-kong"}
   - {id: "roger-hagood"}
   - {id: "derrick-wright"}
   - {id: "chi-sow-jun"}
@@ -885,7 +881,6 @@ people:
   - {id: "chao-chi-man"}
   - {id: "randy-burly"}
   - {id: "nicolai-schild"}
-  - {id: "lo-kwon-yu"}
   - {id: "su-quanming"}
   - {id: "steve-brandon"}
   - {id: "sou-yu-liang"}
@@ -944,11 +939,9 @@ people:
   - {id: "gao-shikui"}
   - {id: "galen-fok"}
   - {id: "andrew-yuen"}
-  - {id: "su-yuzhang"}
   - {id: "raphael-matute"}
   - {id: "wang-zhongqing"}
   - {id: "chen-deshan"}
-  - {id: "law-gwong-yuk"}
   - {id: "su-li-chang"}
   - {id: "hu-xilin"}
   - {id: "andy-lianto"}
@@ -969,15 +962,12 @@ people:
   - {id: "lao-sui"}
   - {id: "chu-kwong-hua"}
   - {id: "donald-wong"}
-  - {id: "lum-wing-fai"}
   - {id: "chow-biu"}
   - {id: "li-ngau"}
   - {id: "jack-spizale"}
-  - {id: "wong-yuk-kong"}
   - {id: "sammy-wong"}
   - {id: "richard-gamboa"}
   - {id: "cheng-wan"}
-  - {id: "lee-sim-see"}
   - {id: "feeman-ong"}
   - {id: "david-ip"}
   - {id: "jiang-miling"}
@@ -996,7 +986,7 @@ people:
   - {id: "zhou-yongfu"}
   - {id: "liu-lingling"}
 links:
-  - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "student", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie."}
+  - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "disciple", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie. Also: cdk-taiji-mantis (Called his best disciple)."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
   - {teacher: "liang-xuexiang", student: "jiang-hualong", kind: "student", source: "s5", note: "Also: bdbk-liang-xuexiang."}
   - {teacher: "liang-xuexiang", student: "liang-jingchuan", kind: "student", source: "s2", note: "Also: bdbk-liang-xuexiang."}
@@ -1016,8 +1006,8 @@ links:
   - {teacher: "fan-xudong", student: "yang-weixin", kind: "disciple", source: "s25"}
   - {teacher: "fan-xudong", student: "lin-jingshan", kind: "disciple", source: "s25"}
   - {teacher: "fan-xudong", student: "wang-zhuanyi", kind: "disciple", source: "s25"}
-  - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s2", note: "Also: S24, S25. The ✔(S2) on this claim checks the characters 羅光玉, not the students."}
-  - {teacher: "luo-guangyu", student: "zhao-zhimin", kind: "student", source: "s2", note: "Also: S24, S25."}
+  - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s2", note: "Also: S24, S25. The ✔(S2) on this claim checks the characters 羅光玉, not the students. Also: mt-mantis-kung-fu."}
+  - {teacher: "luo-guangyu", student: "zhao-zhimin", kind: "disciple", source: "s2", note: "Also: S24, S25. Also: kfm-whf-students."}
   - {teacher: "luo-guangyu", student: "ma-chengxin", kind: "student", source: "s2", note: "Also: S24, S25."}
   - {teacher: "luo-guangyu", student: "wong-kam-hung", kind: "student", source: "s2", note: "Also: S24, S25."}
   - {teacher: "li-bingxiao", student: "wei-san", kind: "informal", source: "s22", note: "Wei San 'reportedly met' Li Bingxiao; this rests only on an oral lineage note [S22]."}
@@ -1025,17 +1015,16 @@ links:
   - {teacher: "lin-shichun", student: "ding-zicheng", kind: "student", source: "s2", note: "Also: S22."}
   - {teacher: "jiang-hualong", student: "feng-huanyi", kind: "uncertain", source: "s2", note: "Disputed. Also: S27. Eight Step origin DISPUTED. Profatilov (JAMA, quoted on the forum): Jiang Hualong blended Mantis, Bagua, Xingyi and Tongbei c. 1912 as 'Liuhe Quan', and Feng Huanyi renamed it [S27]. Other posters dispute this [S27]. English Wikipedia calls the Jiang Hualong origin weaker than the Wei Xiaotang line [S2]."}
   - {teacher: "feng-huanyi", student: "wei-xiaotang", kind: "student", source: "s2", note: "Also: S27. Also: bdbk-wei-xiaotang."}
-  - {teacher: "chow-ah-nam", student: "wong-fook-go", kind: "student", source: "s28"}
+  - {teacher: "chow-ah-naam", student: "wong-fook-go", kind: "student", source: "s28", note: "Also: rsf-chow-gar-southern-praying (Doc Stier: Best student and successor)."}
   - {teacher: "wong-fook-go", student: "lau-soei", kind: "student", source: "s28"}
   - {teacher: "lau-soei", student: "ip-shui", kind: "student", source: "s28"}
   - {teacher: "som-dot", student: "lee-siem-see", kind: "student", source: "s28"}
-  - {teacher: "lee-siem-see", student: "cheung-yiu-chung", kind: "student", source: "s28"}
+  - {teacher: "lee-siem-see", student: "cheung-yiu-chung", kind: "student", source: "s28", note: "Also: mt-my-first-praying-mantis-class (Southern, Jook Lum mantis, from the history the poster gave). Also: kfm-s-mantis-sifu-lee-kok."}
   - {teacher: "lee-siem-see", student: "lum-sang", kind: "student", source: "s28"}
-  - {teacher: "lum-sang", student: "yu-guanpu", kind: "student", succession: true, source: "bj", note: "Also: kfil-poo-yee (from 1955 in New York; named his fourth-generation heir in 1984)."}
+  - {teacher: "lum-sang", student: "yu-guanpu", kind: "disciple", source: "bj", succession: true, note: "Also: kfil-poo-yee (from 1955 in New York; named his fourth-generation heir in 1984). Also: kfm-master-gin-foon-mark-sets."}
   - {teacher: "yu-guanpu", student: "sapir-tal", kind: "disciple", source: "kfil-poo-yee", note: "Formal disciple, 2014. Also: bj, cdk-wing-chun (Jook Lum Southern Mantis as Henry Poo Yee passed it on)."}
   - {teacher: "sapir-tal", student: "jonathan-bluestein", kind: "student", source: "bj", note: "Also: cdk-wing-chun (Sapir Tal is called Henry Poo Yee's disciple)."}
   - {teacher: "ma-hanqing", student: "ma-lei", kind: "student", source: "rsf-ma-lei", note: "Family. Father and son; that the son learned from his father is implied by the memorial, not stated."}
-  - {teacher: "li-bingxiao", student: "zhao-zhu", kind: "disciple", source: "cdk-taiji-mantis", note: "Called his best disciple."}
   - {teacher: "chiu-chuk-kai", student: "paul-eng", kind: "student", source: "rsf-paul-eng", note: "In Saigon during the Vietnam war; Eng later co-founded the Tai Mantis Kung Fu Association."}
   - {teacher: "chin-king-woon", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Choy Lee Fut and Fut styles, Hong Kong, 1947."}
   - {teacher: "wong-moon-toy", student: "paul-eng", kind: "other-art", source: "rsf-paul-eng", note: "Fu Jow Pai, New York; Eng became its chief instructor after Wong's death in 1959."}
@@ -1070,7 +1059,6 @@ links:
   - {teacher: "ding-zicheng", student: "zhang-xiangsan", kind: "student", source: "rsf-zhang-xiang-san-style", note: "Bob."}
   - {teacher: "ding-zicheng", student: "shan-xiangling", kind: "disciple", source: "rsf-zhang-xiang-san-style", note: "Bob."}
   - {teacher: "wei-xiaotang", student: "xu-ji", kind: "student", source: "rsf-adam-hsu-traditional-martial", note: "Bob: Quoting a bio."}
-  - {teacher: "chow-ah-naam", student: "wong-fook-go", kind: "student", source: "rsf-chow-gar-southern-praying", note: "Doc Stier: Best student and successor."}
   - {teacher: "liu-jingnru", student: "loriano-belluomini", kind: "student", source: "rsf-6-harmony-mantis-liang", note: "Bob."}
   - {teacher: "wei-xiaotang", student: "tsuo-sien-fu", kind: "student", source: "rsf-8-step-praying-mantis", note: "C.J.Wang."}
   - {teacher: "paul-eng", student: "george-husek", kind: "disciple", source: "rsf-staff-free-exchange-circular", note: "Bob: Quoting a school's page."}
@@ -1094,10 +1082,9 @@ links:
   - {teacher: "raymond-fogg", student: "john-cheng", kind: "student", source: "mt-good-kung-fu-temple-in"}
   - {teacher: "raymond-fogg", student: "brandon-jones", kind: "student", source: "mt-good-kung-fu-temple-in", note: "Also: mt-please-allow-me-to-introduce."}
   - {teacher: "yu-tiancheng", student: "marek-piechotka", kind: "student", source: "mt-northern-mantis-demo"}
-  - {teacher: "lee-siem-see", student: "chung-yel-jung", kind: "student", source: "mt-my-first-praying-mantis-class", note: "Southern (Jook Lum) mantis, from the history the poster gave."}
-  - {teacher: "chung-yel-jung", student: "wong-yook-kong", kind: "student", source: "mt-my-first-praying-mantis-class", note: "Top student."}
-  - {teacher: "chung-yel-jung", student: "lum-sang", kind: "student", source: "mt-my-first-praying-mantis-class", note: "One of his youngest students; later ordained Lum Sang."}
-  - {teacher: "henry-pu-yi", student: "roger-hagood", kind: "uncertain", source: "mt-looking-for-info-on-a", note: "Southern mantis; the poster was not sure (\"I believe\")."}
+  - {teacher: "cheung-yiu-chung", student: "wong-yuk-kong", kind: "student", source: "mt-my-first-praying-mantis-class", note: "Top student. Also: kfm-bamboo-temple."}
+  - {teacher: "cheung-yiu-chung", student: "lum-sang", kind: "student", source: "mt-my-first-praying-mantis-class", note: "One of his youngest students; later ordained Lum Sang."}
+  - {teacher: "yu-guanpu", student: "roger-hagood", kind: "uncertain", source: "mt-looking-for-info-on-a", note: "Southern mantis; the poster was not sure (\"I believe\")."}
   - {teacher: "john-cheng", student: "derrick-wright", kind: "disciple", source: "mt-preying-mantis-kung-fu-in", note: "Northern seven star mantis."}
   - {teacher: "chi-sow-jun", student: "chiu-chuk-kai", kind: "student", source: "mt-help-a-noobie-out-crane", note: "Taiji mantis."}
   - {teacher: "chiu-chuk-kai", student: "ng-tai-man", kind: "student", source: "mt-help-a-noobie-out-crane"}
@@ -1109,7 +1096,6 @@ links:
   - {teacher: "henry-chung", student: "raymond-fogg", kind: "student", source: "mt-the-complete-package", note: "Mantis boxing; from an article the poster quoted."}
   - {teacher: "lee-kam-wing", student: "raymond-fogg", kind: "uncertain", source: "mt-martial-arts-interests-in-america", note: "The poster was not sure (\"I believe\")."}
   - {teacher: "lee-kam-wing", student: "nicolai-schild", kind: "student", source: "mt-looking-for-7star-mantis-student", note: "Seven star mantis."}
-  - {teacher: "lo-kwon-yu", student: "huang-hanxun", kind: "student", source: "mt-mantis-kung-fu"}
   - {teacher: "kam-yuen", student: "rob-moses", kind: "student", source: "mt-mantis-taiji", note: "Taiji mantis."}
   - {teacher: "chiu-chuk-kai", student: "kam-yuen", kind: "student", source: "mt-mantis-taiji", note: "Taiji mantis; opened the first school in North America with his teacher's leave."}
   - {teacher: "wei-xiaotang", student: "su-quanming", kind: "student", source: "mt-chen-style-basics-series-zuoyou", note: "Eight step mantis."}
@@ -1157,7 +1143,7 @@ links:
   - {teacher: "ren-fengrui", student: "wang-guodian", kind: "student", source: "kfm-new-book-review"}
   - {teacher: "wang-guodian", student: "zhang-fuzhou", kind: "student", source: "kfm-new-book-review"}
   - {teacher: "chang-te-kuei", student: "su-yuchang", kind: "student", source: "kfm-your-favorite-mantis-named-set", note: "From his biography, the poster says."}
-  - {teacher: "wei-xiaotang", student: "su-yuchang", kind: "student", source: "kfm-who-were-grandmaster-wei-s", note: "Eight step."}
+  - {teacher: "wei-xiaotang", student: "su-yuchang", kind: "student", source: "kfm-who-were-grandmaster-wei-s", note: "Eight step. Also: ptt-jokker-2009-09 (jokker: Named as a fellow student in a 2009 news report)."}
   - {teacher: "su-yuchang", student: "kurt-wong", kind: "student", source: "kfm-kurt-wong-and-su-yu", note: "Another post (topic 5542) says the same."}
   - {teacher: "huang-hanxun", student: "yuen-man-kai", kind: "student", source: "kfm-ba-zhou-qixing-tanglangquan"}
   - {teacher: "al-cheng", student: "john-ervin", kind: "student", source: "kfm-mantis-in-2100"}
@@ -1168,12 +1154,11 @@ links:
   - {teacher: "lum-sang", student: "robert-lee", kind: "disciple", source: "kfm-school-in-nyc-traditional-application", note: "Southern mantis."}
   - {teacher: "song-lishan", student: "gao-shikui", kind: "student", source: "kfm-praying-mantis-france"}
   - {teacher: "galen-fok", student: "andrew-yuen", kind: "student", source: "kfm-cck-tcpm-videos-thread"}
-  - {teacher: "su-yuzhang", student: "raphael-matute", kind: "student", source: "kfm-any-insight-on-mimen-methodolgoy"}
+  - {teacher: "su-yuchang", student: "raphael-matute", kind: "student", source: "kfm-any-insight-on-mimen-methodolgoy"}
   - {teacher: "wang-zhongqing", student: "jiang-hualong", kind: "other-art", source: "kfm-tong-bei-and-mantis", note: "Tongbei."}
   - {teacher: "chen-deshan", student: "jiang-hualong", kind: "other-art", source: "kfm-tong-bei-and-mantis", note: "Bagua and xingyi."}
   - {teacher: "zhang-xiangsan", student: "xu-ji", kind: "student", source: "kfm-any-shuai-shou", note: "Mantis."}
   - {teacher: "li-kunshan", student: "xu-ji", kind: "student", source: "kfm-any-shuai-shou", note: "Mantis."}
-  - {teacher: "law-gwong-yuk", student: "zhao-zhimin", kind: "disciple", source: "kfm-whf-students"}
   - {teacher: "zhao-zhimin", student: "lee-kam-wing", kind: "student", source: "kfm-sticky-hands"}
   - {teacher: "su-li-chang", student: "tony-yang", kind: "student", source: "kfm-non-mantis-of-two-famous", note: "Mantis."}
   - {teacher: "ma-hanqing", student: "hu-xilin", kind: "disciple", source: "kfm-three-harmonies", note: "Thirty years; Meihua."}
@@ -1191,22 +1176,19 @@ links:
   - {teacher: "gin-foon-mark", student: "pete-robinson", kind: "student", source: "kfm-wite-crane-form-taught-by", note: "His Hung Kuen rather than his southern mantis."}
   - {teacher: "lao-sui", student: "chu-kwong-hua", kind: "student", source: "kfm-youtube-south-mantis", note: "His successor; Chu Gar southern mantis."}
   - {teacher: "lum-sang", student: "donald-wong", kind: "disciple", source: "kfm-southern-mantis-a-few-questions", note: "One of his last disciples, in New York."}
-  - {teacher: "lum-wing-fai", student: "yu-guanpu", kind: "disciple", source: "kfm-master-gin-foon-mark-sets"}
   - {teacher: "chow-biu", student: "li-ngau", kind: "student", source: "kfm-jow-gar-info-needed-please", note: "Senior student."}
   - {teacher: "gin-foon-mark", student: "jack-spizale", kind: "student", source: "kfm-north-vs-south-mantis"}
-  - {teacher: "cheung-yiu-chung", student: "wong-yuk-kong", kind: "student", source: "kfm-bamboo-temple"}
   - {teacher: "sammy-wong", student: "richard-gamboa", kind: "student", source: "kfm-bamboo-temple"}
   - {teacher: "wong-yuk-kong", student: "sammy-wong", kind: "student", source: "kfm-bamboo-temple", note: "Another member doubts it in the next post."}
   - {teacher: "chu-kwong-hua", student: "cheng-wan", kind: "student", source: "kfm-recent-article", note: "Head of Chu Gar southern mantis then."}
-  - {teacher: "lee-sim-see", student: "cheung-yiu-chung", kind: "student", source: "kfm-s-mantis-sifu-lee-kok"}
   - {teacher: "wang-songting", student: "feeman-ong", kind: "student", source: "kfm-anybody-know-about-green-dragon", note: "The poster cites Fernando Blanco Dopazo for this; Ong's main teacher was another."}
   - {teacher: "ip-shui", student: "david-ip", kind: "student", source: "kfm-traditonal-versus-progressive-arts", note: "Family. Son."}
   - {teacher: "zhao-zhuxi", student: "jiang-miling", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai; went south with him."}
   - {teacher: "zhao-zhuxi", student: "liu-jintian", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
   - {teacher: "zhao-zhuxi", student: "zhang-piyan", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
   - {teacher: "chi-shoujin", student: "zhao-zhuxi", kind: "student", source: "ptt-badu-2002-12", note: "badu: Named him seventh head of Taiji Mantis on his deathbed."}
-  - {teacher: "zhang-dekui", student: "su-yuzhang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Mantis."}
-  - {teacher: "li-kunshan", student: "su-yuzhang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Meihua mantis."}
+  - {teacher: "zhang-dekui", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Mantis."}
+  - {teacher: "li-kunshan", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Meihua mantis."}
   - {teacher: "wei-xiaotang", student: "wu-erli", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Lives in the United States (Houston)."}
   - {teacher: "wei-xiaotang", student: "lang-xianping", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named in a 2009 news report."}
   - {teacher: "wei-xiaotang", student: "yan-jinfu", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named in a 2009 news report."}
@@ -1215,6 +1197,5 @@ links:
   - {teacher: "wei-xiaotang", student: "chen-guoqin", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student in a 2009 news report."}
   - {teacher: "wei-xiaotang", student: "wu-meijin", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student in a 2009 news report."}
   - {teacher: "wei-xiaotang", student: "zuo-xianfu", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student; teaches in Taiwan."}
-  - {teacher: "wei-xiaotang", student: "su-yuzhang", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student in a 2009 news report."}
   - {teacher: "chen-weishen", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Liuhe mantis."}
   - {teacher: "zhou-yongfu", student: "liu-lingling", kind: "student", source: "taijinet-6654-50118", note: "体育大学: 1986; Zhou-style plum blossom mantis."}

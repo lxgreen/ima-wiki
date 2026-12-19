@@ -117,7 +117,6 @@ people:
   - {id: "chen-jingming", note: "Called a famed master of Wu Zu Quan (Five Ancestors Boxing 五祖拳) [cdk-bp-chan]."}
   - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
 
-  - {id: "yo-chiok-sam"}
   - {id: "alex-ko"}
   - {id: "mark-wiley"}
   - {id: "qiu-sizhi"}
@@ -156,7 +155,7 @@ links:
   - {teacher: "chua-giok-beng", student: "weng-chaoyan", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
   - {teacher: "chua-giok-beng", student: "wei-yinnan", kind: "student", source: "s11"}
   - {teacher: "chua-giok-beng", student: "lin-jiuru", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
-  - {teacher: "chua-giok-beng", student: "yu-chiok-sam", kind: "student", source: "s10", note: "Also: S11. Named as a student by Weng [S11, unchecked] and among the '10 Tigers' by Kung Fu Tea [S10]. Also: bdbk-wuzu-heyang, which quotes his book calling Chua Giok Beng his teacher."}
+  - {teacher: "chua-giok-beng", student: "yu-chiok-sam", kind: "disciple", source: "s10", note: "Also: S11. Named as a student by Weng [S11, unchecked] and among the '10 Tigers' by Kung Fu Tea [S10]. Also: bdbk-wuzu-heyang, which quotes his book calling Chua Giok Beng his teacher. Also: cdk-ngo-cho-kun-bible (Author of the first known book on the art, 1917)."}
   - {teacher: "chua-giok-beng", student: "zhang-yunzhang", kind: "student", source: "s11"}
   - {teacher: "chua-giok-beng", student: "yang-jieyu", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
   - {teacher: "chua-giok-beng", student: "weng-jinzhu", kind: "student", source: "s11"}
@@ -168,7 +167,6 @@ links:
   - {teacher: "lu-wanding", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Nephew. The source states the family tie and that he founded the Surakarta line; teaching is implied, not stated."}
   - {teacher: "shen-yangde", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Adopted son. Teaching is implied by the branch account, not stated."}
   - {teacher: "chen-jingming", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Five Ancestors Boxing."}
-  - {teacher: "chua-giok-beng", student: "yo-chiok-sam", kind: "disciple", source: "cdk-ngo-cho-kun-bible", note: "Author of the first known book on the art (1917)."}
   - {teacher: "alex-ko", student: "mark-wiley", kind: "student", source: "daoi-wiley"}
   - {teacher: "chua-giok-beng", student: "shen-yangde", kind: "student", source: "bdbk-wuzu-heyang", note: "Named with Lin Jiuru as a follower who spread the art in southern Fujian and Southeast Asia [bdbk-wuzu-heyang]."}
   - {teacher: "shen-yangde", student: "qiu-sizhi", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}

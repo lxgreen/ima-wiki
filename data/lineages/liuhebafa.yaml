@@ -199,15 +199,12 @@ people:
 
   - {id: "xiong-shounian"}
   - {id: "zhao-daoxin"}
-  - {id: "kam-tung"}
-  - {id: "lung-wah"}
+  - {id: "gum-tung"}
   - {id: "tao-bingxiang"}
   - {id: "jiang-rongqiao"}
-  - {id: "gum-tung"}
   - {id: "han-xingqiao"}
   - {id: "liang-qizong"}
   - {id: "lau-saam-mok"}
-  - {id: "mok-kei-fai"}
   - {id: "zhang-zhijiang"}
   - {id: "wai-lunchoi"}
   - {id: "ma-cheung-ying"}
@@ -215,7 +212,6 @@ people:
   - {id: "zhang-wenguang"}
   - {id: "he-fusheng"}
   - {id: "jiang-haoquan"}
-  - {id: "chen-yik-yan"}
   - {id: "yan-guoxing"}
   - {id: "yu-pengshi"}
   - {id: "jiang-xinshan"}
@@ -233,11 +229,11 @@ links:
   - {teacher: "wu-yihui", student: "li-daoli", kind: "student", source: "zhwp-liuhebafa"}
   - {teacher: "wu-yihui", student: "lu-guiyao", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa."}
   - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "zhwp-liuhebafa", note: "Also: sm-yun-yinsen (one of his top students)."}
-  - {teacher: "wu-yihui", student: "chen-yiren", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa."}
+  - {teacher: "wu-yihui", student: "chen-yiren", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa. Also: mt-liu-he-ba-fa (Longest time with Wu Yihui)."}
   - {teacher: "wu-yihui", student: "liang-zipeng", kind: "student", source: "bdbk-liuhebafa"}
-  - {teacher: "chen-yiren", student: "long-hua", kind: "student", source: "zhwp-liuhebafa"}
+  - {teacher: "chen-yiren", student: "long-hua", kind: "student", source: "zhwp-liuhebafa", note: "Also: rsf-lhpf-training-methodology (Yeung)."}
   - {teacher: "chen-yiren", student: "luo-guihu", kind: "student", source: "zhwp-liuhebafa"}
-  - {teacher: "chen-yiren", student: "mo-qihui", kind: "student", source: "zhwp-liuhebafa"}
+  - {teacher: "chen-yiren", student: "mo-qihui", kind: "student", source: "zhwp-liuhebafa", note: "Also: rsf-lhbf (drifting: His last student, as the post says). Also: mt-liuhebafa-grandmaster."}
   - {teacher: "liang-zipeng", student: "huang-boxiang", kind: "student", source: "bdbk-liuhebafa"}
   - {teacher: "liang-zipeng", student: "sun-zhi", kind: "student", source: "bdbk-liuhebafa"}
   - {teacher: "huang-boxiang", student: "zeng-gen", kind: "student", source: "bdbk-liuhebafa"}
@@ -251,30 +247,26 @@ links:
   - {teacher: "liang-qizhong", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen"}
   - {teacher: "li-daoli", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian-lhbf", note: "Li Daoli is called a favoured disciple of Wu Yihui."}
   - {teacher: "wu-yihui", student: "zhao-daoxin", kind: "student", source: "rsf-interview-zhao-daoxin", note: "marvin8: Xinhui zhang."}
-  - {teacher: "chen-yiren", student: "kam-tung", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung: Chan Yik Yan."}
-  - {teacher: "chen-yiren", student: "lung-wah", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung."}
+  - {teacher: "chen-yiren", student: "gum-tung", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung: Chan Yik Yan."}
   - {teacher: "wu-yihui", student: "tao-bingxiang", kind: "student", source: "rsf-old-man-2", note: "jjy5016: Written Tao."}
   - {teacher: "wu-yihui", student: "jiang-rongqiao", kind: "student", source: "rsf-wang-shu-jin-question", note: "RobT."}
-  - {teacher: "lung-wah", student: "gum-tung", kind: "student", source: "rsf-lu-hong-ba-shi", note: "drifting."}
+  - {teacher: "long-hua", student: "gum-tung", kind: "student", source: "rsf-lu-hong-ba-shi", note: "drifting."}
   - {teacher: "wu-yihui", student: "han-xingqiao", kind: "student", source: "rsf-yiquan-jianwu-dance-han", note: "dacheng: Liuhebafa, as the post says."}
   - {teacher: "liang-qizong", student: "yun-yinsen", kind: "student", source: "rsf-lhbf-master-mo", note: "drifting: Liuhebafa, from his late forties, as the post says."}
   - {teacher: "chen-yiren", student: "lau-saam-mok", kind: "student", source: "rsf-lhbf", note: "drifting: His first student, as the post says."}
-  - {teacher: "chen-yiren", student: "mok-kei-fai", kind: "student", source: "rsf-lhbf", note: "drifting: His last student, as the post says."}
   - {teacher: "wu-yihui", student: "liang-qizhong", kind: "student", source: "rsf-vancouver-lhbf-12-animal", note: "heel_no_up."}
   - {teacher: "wu-yihui", student: "zhang-zhijiang", kind: "student", source: "rsf-general-zhang-zhijiang-his", note: "drifting: Liuhebafa, as the post says."}
   - {teacher: "chen-yiren", student: "wai-lunchoi", kind: "student", source: "rsf-sun-peng-liu-he", note: "Bob: Quoting an article: Chen Yiren named him his successor in Liuhebafa."}
-  - {teacher: "mok-kei-fai", student: "ma-cheung-ying", kind: "student", source: "rsf-liuhebafa-seminar-sifu-paul", note: "grasshopper: A lineage given in a seminar announcement."}
+  - {teacher: "mo-qihui", student: "ma-cheung-ying", kind: "student", source: "rsf-liuhebafa-seminar-sifu-paul", note: "grasshopper: A lineage given in a seminar announcement."}
   - {teacher: "ma-cheung-ying", student: "paul-roberts", kind: "student", source: "rsf-liuhebafa-seminar-sifu-paul", note: "grasshopper: A lineage given in a seminar announcement."}
   - {teacher: "wu-yihui", student: "han-qiao", kind: "student", source: "cdk-liuhebafa", note: "Named among his top students."}
   - {teacher: "wu-yihui", student: "zhang-wenguang", kind: "student", source: "cdk-liuhebafa", note: "Named among his top students."}
   - {teacher: "wu-yihui", student: "he-fusheng", kind: "student", source: "cdk-liuhebafa", note: "Named among his top students."}
   - {teacher: "wu-yihui", student: "jiang-haoquan", kind: "student", source: "cdk-liuhebafa", note: "Named among his top students."}
-  - {teacher: "wu-yihui", student: "chen-yik-yan", kind: "student", source: "mt-liu-he-ba-fa", note: "Longest time with Wu Yihui."}
-  - {teacher: "chen-yik-yan", student: "mok-kei-fai", kind: "student", source: "mt-liuhebafa-grandmaster"}
   - {teacher: "yan-guoxing", student: "wu-yihui", kind: "student", source: "mt-liuhebafa-grandmaster"}
   - {teacher: "yu-pengshi", student: "liang-zipeng", kind: "student", source: "mt-adding-a-little-more-yang", note: "The poster cites Kwan 2013."}
   - {teacher: "jiang-xinshan", student: "liang-zipeng", kind: "student", source: "mt-adding-a-little-more-yang", note: "The poster cites Kwan 2013."}
   - {teacher: "liang-zipeng", student: "john-chung-li", kind: "student", source: "mt-lok-hup-ba-fa-luihebafa", note: "Liuhebafa (Lok Hup Ba Fa); spelled Liang Tzu-peng in the post."}
   - {teacher: "liang-zipeng", student: "moy-lin-shin", kind: "student", source: "mt-lok-hup-ba-fa-luihebafa", note: "Liuhebafa (Lok Hup Ba Fa); spelled Liang Tzu-peng in the post."}
-  - {teacher: "mok-kei-fai", student: "francis-locke", kind: "student", source: "kfm-truth-and-lies-regarding-the"}
+  - {teacher: "mo-qihui", student: "francis-locke", kind: "student", source: "kfm-truth-and-lies-regarding-the"}
   - {teacher: "li-daoli", student: "xiao-lixing", kind: "student", source: "lsquanyi-38", note: "wyzhiyong: Liuhebafa (shuilangquan), from age 23."}
