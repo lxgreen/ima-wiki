@@ -1471,6 +1471,10 @@ sources:
     title: "Обо мне (David Vekua)"
     foundAt: "https://david.vekua.com.ua/obo-mne/"
     changes: "Read on 2026-12-19. Used: David Vekua of Kyiv is a student of Mu Yuchun (穆玉春), with whom he studied taijiquan and baguazhang."
+  - id: "ru-milyanyuk-liu-guanglai"
+    title: "Мастер Лю Гуанлай (Andrei Milyanyuk)"
+    foundAt: "https://milyanyuk.ru/category/uchitelya/lygunanlai/"
+    changes: "Read on 2026-12-20. Used: Liu Guanglai received the official title of student and follower of Wang Peisheng and learned Yin style baguazhang from him (Wang Peisheng had it from Ma Gui); he taught it in Moscow in 1999."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1926,6 +1930,7 @@ people:
   - {id: "liliya-arnautova", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
   - {id: "natalya-kisileva", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
   - {id: "david-vekua", note: "Kyiv [ua-vekua]."}
+  - {id: "liu-guanglai", note: "Taught Yin style baguazhang in Moscow in 1999 [ru-milyanyuk-liu-guanglai]."}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2442,3 +2447,4 @@ links:
   - {teacher: "mu-yuchun", student: "liliya-arnautova", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
   - {teacher: "mu-yuchun", student: "natalya-kisileva", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
   - {teacher: "mu-yuchun", student: "david-vekua", kind: "student", source: "ua-vekua", note: "Taijiquan and baguazhang."}
+  - {teacher: "wang-peisheng", student: "liu-guanglai", kind: "disciple", source: "ru-milyanyuk-liu-guanglai", note: "Official title of student and follower; Yin style baguazhang."}
