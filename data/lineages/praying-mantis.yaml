@@ -738,6 +738,42 @@ sources:
     published: "Taiji.net.cn forum, 20 April 2006"
     foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=6654&pid=50118"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is a teacher's profile from chinataijiquan.cn, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "brennan-tiger-tail-three-section"
+    title: "Huang Hanxun, Tiger Tail Three-section Staff (虎尾三節棍, 1956), translated by Paul Brennan"
+    creators: [Huang Hanxun, Paul Brennan]
+    published: "Brennan Translation, 2017-12-31"
+    foundAt: "https://brennantranslation.wordpress.com/2017/12/31/tiger-tail-three-section-staff/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-liuhe-double-sabers"
+    title: "Huang Hanxun, Liuhe Double Sabers (六合雙刀), translated by Paul Brennan"
+    creators: [Huang Hanxun, Paul Brennan]
+    published: "Brennan Translation, 2018-12-23"
+    foundAt: "https://brennantranslation.wordpress.com/2018/12/23/liuhe-double-sabers/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-avalanche-steps-set-beng"
+    title: "Huang Hanxun, Avalanche Steps Boxing Set (崩步拳), translated by Paul Brennan"
+    creators: [Huang Hanxun, Paul Brennan]
+    published: "Brennan Translation, 2020-01-26"
+    foundAt: "https://brennantranslation.wordpress.com/2020/01/26/avalanche-steps-boxing-set-beng-bu-quan/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-forty-years"
+    title: "Commemorating Wong Honfan’s Forty Years of Service to Chinese Martial Arts (黃漢勛先生服務國術界四十年榮休紀念特刊, 1972), translated by Paul Brennan"
+    creators: [Paul Brennan]
+    published: "Brennan Translation, 2022-12-23"
+    foundAt: "https://brennantranslation.wordpress.com/2022/12/23/forty-years/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-eighteen-luohan-exercises-wong"
+    title: "Huang Hanxun, The Luohan Exercises (羅漢功), translated by Paul Brennan"
+    creators: [Huang Hanxun, Paul Brennan]
+    published: "Brennan Translation, 2021-09-17"
+    foundAt: "https://brennantranslation.wordpress.com/2021/09/17/the-eighteen-luohan-exercises-according-to-wong-honfan/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-dodging-hardness"
+    title: "Huang Hanxun, Dodging Hardness Boxing Set (躲剛拳), translated by Paul Brennan"
+    creators: [Huang Hanxun, Paul Brennan]
+    published: "Brennan Translation, 2019-04-30"
+    foundAt: "https://brennantranslation.wordpress.com/2019/04/30/dodging-hardness/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -985,6 +1021,39 @@ people:
   - {id: "guo-yingzhe"}
   - {id: "zhou-yongfu"}
   - {id: "liu-lingling"}
+  - {id: "huang-ziying"}
+  - {id: "chen-zhenyi"}
+  - {id: "huang-jinhong"}
+  - {id: "shengxiao"}
+  - {id: "yu-lejiang"}
+  - {id: "zou-xigong"}
+  - {id: "fan-yongzhen"}
+  - {id: "cui-kuisan"}
+  - {id: "cui-shouting"}
+  - {id: "chi-lunzhi"}
+  - {id: "wang-shengzhong"}
+  - {id: "qu-xinghan"}
+  - {id: "wu-hanchen"}
+  - {id: "guo-zuchao"}
+  - {id: "li-weiyi"}
+  - {id: "zhang-baohou"}
+  - {id: "li-guanlan"}
+  - {id: "chen-menghuan"}
+  - {id: "pan-hongchang"}
+  - {id: "zhu-zhixiang"}
+  - {id: "chen-yuliang"}
+  - {id: "zhang-xiantang"}
+  - {id: "mai-xiongxing"}
+  - {id: "li-qisen"}
+  - {id: "yao-huangsheng"}
+  - {id: "su-yingfang"}
+  - {id: "huang-jianxi"}
+  - {id: "huang-hanchao"}
+  - {id: "xie-zhishou"}
+  - {id: "guan-zhuo"}
+  - {id: "huang-hanhuan"}
+  - {id: "kuang-jutang"}
+  - {id: "wei-hansheng"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "disciple", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie. Also: cdk-taiji-mantis (Called his best disciple)."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
@@ -1199,3 +1268,37 @@ links:
   - {teacher: "wei-xiaotang", student: "zuo-xianfu", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named as a fellow student; teaches in Taiwan."}
   - {teacher: "chen-weishen", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Liuhe mantis."}
   - {teacher: "zhou-yongfu", student: "liu-lingling", kind: "student", source: "taijinet-6654-50118", note: "体育大学: 1986; Zhou-style plum blossom mantis."}
+  - {teacher: "huang-hanxun", student: "huang-ziying", kind: "student", source: "brennan-tiger-tail-three-section", note: "Huang Ziying regarded Huang Hanxun, his fellow student under Luo, as his teacher."}
+  - {teacher: "luo-guangyu", student: "huang-ziying", kind: "student", source: "brennan-tiger-tail-three-section"}
+  - {teacher: "luo-guangyu", student: "chen-zhenyi", kind: "student", source: "brennan-liuhe-double-sabers", note: "His best students."}
+  - {teacher: "luo-guangyu", student: "huang-jinhong", kind: "student", source: "brennan-liuhe-double-sabers", note: "His best students."}
+  - {teacher: "shengxiao", student: "li-sanjian", kind: "student", source: "brennan-avalanche-steps-set-beng", note: "The Daoist Shengxiao."}
+  - {teacher: "luo-guangyu", student: "yu-lejiang", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "zou-xigong", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "fan-yongzhen", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "cui-kuisan", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "cui-shouting", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "chi-lunzhi", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "wang-shengzhong", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "qu-xinghan", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "wu-hanchen", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "guo-zuchao", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "li-weiyi", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "zhang-baohou", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "li-guanlan", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "chen-menghuan", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "pan-hongchang", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "luo-guangyu", student: "zhu-zhixiang", kind: "student", source: "brennan-forty-years", note: "The book's lineage chart, seventh generation."}
+  - {teacher: "huang-hanxun", student: "chen-yuliang", kind: "disciple", source: "brennan-forty-years", note: "Formal disciple ceremony, Hong Kong, 1946."}
+  - {teacher: "huang-hanxun", student: "zhang-xiantang", kind: "disciple", source: "brennan-forty-years", note: "Formal disciple ceremony, Hong Kong, 1946."}
+  - {teacher: "huang-hanxun", student: "mai-xiongxing", kind: "disciple", source: "brennan-forty-years", note: "Formal disciple ceremony, Hong Kong, 1946."}
+  - {teacher: "huang-hanxun", student: "li-qisen", kind: "disciple", source: "brennan-forty-years", note: "Formal disciple ceremony, Hong Kong, 1946."}
+  - {teacher: "huang-hanxun", student: "yao-huangsheng", kind: "disciple", source: "brennan-forty-years", note: "Formal disciple ceremony, Hong Kong, 1946."}
+  - {teacher: "huang-hanxun", student: "su-yingfang", kind: "disciple", source: "brennan-forty-years", note: "Formal disciple ceremony, Hong Kong, 1946."}
+  - {teacher: "huang-hanxun", student: "huang-jianxi", kind: "disciple", source: "brennan-forty-years", note: "Formal disciple ceremony, Hong Kong, 1946."}
+  - {teacher: "huang-hanxun", student: "huang-hanchao", kind: "student", source: "brennan-forty-years"}
+  - {teacher: "luo-guangyu", student: "xie-zhishou", kind: "student", source: "brennan-forty-years"}
+  - {teacher: "luo-guangyu", student: "guan-zhuo", kind: "student", source: "brennan-forty-years", note: "Huang's fellow student."}
+  - {teacher: "luo-guangyu", student: "huang-hanhuan", kind: "student", source: "brennan-forty-years", note: "Huang Hanxun's elder brother; two years."}
+  - {teacher: "huang-hanxun", student: "kuang-jutang", kind: "student", source: "brennan-eighteen-luohan-exercises-wong"}
+  - {teacher: "huang-hanxun", student: "wei-hansheng", kind: "student", source: "brennan-dodging-hardness", note: "\"his student\"."}
