@@ -393,6 +393,12 @@ sources:
     published: "The Dao Bums forum (thedaobums.com), October 2024"
     foundAt: "https://www.thedaobums.com/topic/56278-zhengyi-or-quanzhen/"
     changes: "Read in full on 2026-12-18 with the forum's martial and internal-arts boards. Posts used: 1042632 (Tosti, 7 October 2024). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "brennan-collected-mantis-articles"
+    title: "Huang Hanxun, Mantis Boxing Articles (螳螂拳術隨筆), translated by Paul Brennan"
+    creators: [Huang Hanxun, Paul Brennan]
+    published: "Brennan Translation, 2025-11-03"
+    foundAt: "https://brennantranslation.wordpress.com/2025/11/03/collected-mantis-boxing-articles/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -491,6 +497,7 @@ people:
   - {id: "ng-shiu-hong"}
   - {id: "raymond-wong"}
   - {id: "michael-dillard"}
+  - {id: "yu-juchuan"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -577,3 +584,4 @@ links:
   - {teacher: "yc-wong", student: "raymond-wong", kind: "student", source: "kfm-molum-jr-william-fong", note: "Family. Son."}
   - {teacher: "wong-kei-ying", student: "wong-bil-hong", kind: "student", source: "kfm-attn-gwa-sow-chop", note: "Born 1841 by the post; later Wong Fei Hung."}
   - {teacher: "cheung-shiu-pui", student: "michael-dillard", kind: "student", source: "tdb-zhengyi-or-quanzhen", note: "Tosti: The poster's teacher."}
+  - {teacher: "wong-yan-lam", student: "yu-juchuan", kind: "student", source: "brennan-collected-mantis-articles", note: "Yu Juchuan, Huang Hanxun's uncle, learned from many Guangdong teachers, Wang Yinlin among them."}

@@ -2016,6 +2016,30 @@ sources:
     published: "Taiji.net.cn forum, 20 April 2006"
     foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=6654&pid=50118"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). The post is a teacher's profile from chinataijiquan.cn, quoted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "brennan-xingyi-liu-dianchen"
+    title: "Liu Dianchen, Selected Subtleties of the Xingyi Boxing Art (形意拳術抉微, 1921), translated by Paul Brennan"
+    creators: [Liu Dianchen, Paul Brennan]
+    published: "Brennan Translation, 2012-09-29"
+    foundAt: "https://brennantranslation.wordpress.com/2012/09/29/the-xingyi-manual-of-liu-dianchen/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-xingyi-li-jianqiu"
+    title: "Li Jianqiu, The Art of Xingyi Boxing (形意拳術, 1919), translated by Paul Brennan"
+    creators: [Li Jianqiu, Paul Brennan]
+    published: "Brennan Translation, 2013-02-23"
+    foundAt: "https://brennantranslation.wordpress.com/2013/02/23/the-xingyi-manual-of-li-jianqiu/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-voices-sun-lutangs-teachers"
+    title: "Sun Lutang, Authentic Explanations of Martial Arts Concepts (拳意述真, 1924), translated by Paul Brennan"
+    creators: [Sun Lutang, Paul Brennan]
+    published: "Brennan Translation, 2013-04-29"
+    foundAt: "https://brennantranslation.wordpress.com/2013/04/29/the-voices-of-sun-lutangs-teachers/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "brennan-ju-hao"
+    title: "Ju Hao, Sun Style Taiji Boxing (孫氏太極拳, 1967), translated by Paul Brennan"
+    creators: [Ju Hao, Paul Brennan]
+    published: "Brennan Translation, 2020-09-30"
+    foundAt: "https://brennantranslation.wordpress.com/2020/09/30/the-taiji-manual-of-ju-hao/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3112,6 +3136,19 @@ people:
   - {id: "ma-youqing"}
   - {id: "tseng-ju-pai"}
   - {id: "liu-lingling"}
+  - {id: "qi-jingtang"}
+  - {id: "liu-yikun"}
+  - {id: "dai-wenying"}
+  - {id: "liu-jintang"}
+  - {id: "liu-rongtang"}
+  - {id: "zhao-zhenbiao"}
+  - {id: "liu-yongqi"}
+  - {id: "li-lintang"}
+  - {id: "liu-jinqing"}
+  - {id: "liu-chaohai"}
+  - {id: "li-cunfu"}
+  - {id: "zhang-yuanzhai"}
+  - {id: "li-wenbao"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4395,3 +4432,25 @@ links:
   - {teacher: "wang-jiwu", student: "ma-youqing", kind: "student", source: "taijinet-356-17991", note: "问天: Xingyi and bagua, per Li Guang's preface."}
   - {teacher: "liu-caichen", student: "tseng-ju-pai", kind: "student", source: "taijinet-12615-78740", note: "洪洞移民: Xingyi and other arts at Peking University; the poster writes 刘采臣."}
   - {teacher: "sha-guozheng", student: "liu-lingling", kind: "student", source: "taijinet-6654-50118", note: "体育大学: 1986."}
+  - {teacher: "liu-dianchen", student: "qi-jingtang", kind: "disciple", source: "brennan-xingyi-liu-dianchen", note: "Named as his disciples who proofread the book."}
+  - {teacher: "liu-dianchen", student: "liu-yikun", kind: "disciple", source: "brennan-xingyi-liu-dianchen", note: "Named as his disciples who proofread the book."}
+  - {teacher: "dai-longbang", student: "dai-wenying", kind: "student", source: "brennan-xingyi-liu-dianchen", note: "Family. Dai's sons Wenying and Wenxiong (family)."}
+  - {teacher: "liu-qilan", student: "liu-jintang", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. His sons Jintang, Dianchen and Rongtang (family)."}
+  - {teacher: "liu-qilan", student: "liu-rongtang", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. His sons Jintang, Dianchen and Rongtang (family)."}
+  - {teacher: "liu-qilan", student: "zhao-zhenbiao", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "His sons Jintang, Dianchen and Rongtang (family)."}
+  - {teacher: "guo-yunshen", student: "liu-yongqi", kind: "student", source: "brennan-xingyi-li-jianqiu"}
+  - {teacher: "li-cunyi", student: "li-lintang", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. Li Lintang is his son (family)."}
+  - {teacher: "zhang-zhankui", student: "wang-junchen", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Zhang Yuanzhai is his son (family)."}
+  - {teacher: "zhang-zhankui", student: "liu-jinqing", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Zhang Yuanzhai is his son (family)."}
+  - {teacher: "zhang-zhankui", student: "liu-chaohai", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Zhang Yuanzhai is his son (family)."}
+  - {teacher: "zhang-zhankui", student: "li-cunfu", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Zhang Yuanzhai is his son (family)."}
+  - {teacher: "zhang-zhankui", student: "zhang-yuanzhai", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. Zhang Yuanzhai is his son (family)."}
+  - {teacher: "li-kuiyuan", student: "li-wenbao", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Li Wenbao is the author's granduncle and Li Yunshan his father; both also learned from Li Cunyi and Zhou Mingtai."}
+  - {teacher: "li-kuiyuan", student: "li-yunshan", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Li Wenbao is the author's granduncle and Li Yunshan his father; both also learned from Li Cunyi and Zhou Mingtai."}
+  - {teacher: "li-cunyi", student: "li-wenbao", kind: "student", source: "brennan-xingyi-li-jianqiu"}
+  - {teacher: "li-cunyi", student: "li-yunshan", kind: "student", source: "brennan-xingyi-li-jianqiu"}
+  - {teacher: "zhou-mingtai", student: "li-wenbao", kind: "student", source: "brennan-xingyi-li-jianqiu"}
+  - {teacher: "zhou-mingtai", student: "li-yunshan", kind: "student", source: "brennan-xingyi-li-jianqiu"}
+  - {teacher: "li-yunshan", student: "li-jianqiu", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. The author's father."}
+  - {teacher: "che-yizhai", student: "qiao-jintang", kind: "student", source: "brennan-voices-sun-lutangs-teachers", note: "The best of his students."}
+  - {teacher: "li-cunyi", student: "sun-lutang", kind: "student", source: "brennan-ju-hao"}

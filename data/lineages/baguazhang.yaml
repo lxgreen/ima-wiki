@@ -1475,6 +1475,12 @@ sources:
     title: "Мастер Лю Гуанлай (Andrei Milyanyuk)"
     foundAt: "https://milyanyuk.ru/category/uchitelya/lygunanlai/"
     changes: "Read on 2026-12-20. Used: Liu Guanglai received the official title of student and follower of Wang Peisheng and learned Yin style baguazhang from him (Wang Peisheng had it from Ma Gui); he taught it in Moscow in 1999."
+  - id: "brennan-bagua-yin-yuzhang"
+    title: "Yin Yuzhang, A Concise Book of Bagua Palming (八卦掌簡編, 1932), translated by Paul Brennan"
+    creators: [Yin Yuzhang, Paul Brennan]
+    published: "Brennan Translation, 2017-04-27"
+    foundAt: "https://brennantranslation.wordpress.com/2017/04/27/the-bagua-manual-of-yin-yuzhang/"
+    changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2448,3 +2454,4 @@ links:
   - {teacher: "mu-yuchun", student: "natalya-kisileva", kind: "student", source: "zgf-shenzhen-disciples", note: "The source calls the six his disciples."}
   - {teacher: "mu-yuchun", student: "david-vekua", kind: "student", source: "ua-vekua", note: "Taijiquan and baguazhang."}
   - {teacher: "wang-peisheng", student: "liu-guanglai", kind: "disciple", source: "ru-milyanyuk-liu-guanglai", note: "Official title of student and follower; Yin style baguazhang."}
+  - {teacher: "yin-fu", student: "li-wenbiao", kind: "student", source: "brennan-bagua-yin-yuzhang", note: "Yin Yuzhang is his son (family); Cheng Tinghua's student Li Wenbiao also got Yin's whole art."}
