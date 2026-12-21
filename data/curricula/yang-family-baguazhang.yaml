@@ -1,0 +1,50 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yang-family-baguazhang
+name: Yang Family Baguazhang
+hanzi: 杨氏八卦掌
+family: Internal arts
+summary: The family baguazhang of the Yang family chart (Yang Jixing's descendants), as Yang Wei's book lays it out, from inner work and standing through the mother palm, four sets of sixteen methods, the sixty-four forms and tactical verses.
+taughtIn:
+  - {lineage: baguazhang, line: yang-family}
+sources:
+  - {kind: book, title: "杨氏八卦掌秘法 (Secret Methods of Yang Family Baguazhang), table of contents", by: "Yang Wei; 国术丛书"}
+sections:
+  - name: Inner work
+    items:
+      - Unity of heaven and man | 天人合一论
+      - Eight adjustments of inner work | 内功八调经
+      - Seven emotions and gathering qi | 七情与采气
+      - Bagua circulation work | 八卦周天功
+      - Golden elixir diagram | 金丹原理图
+  - name: Standing work
+    items:
+      - Bagua standing post | 八卦站桩功
+      - Bagua circle walking | 八卦掌走圈
+      - Single bagua post drills | 单操八卦桩
+      - Paired bagua leaning drills | 双操八卦靠
+  - name: Mother palm
+    items:
+      - Single-move issuing and striking drills | 单式发劲与操打
+      - Mother palm | 八卦掌母掌
+  - name: Sixteen-method sets
+    items:
+      - Bagua palm sixteen methods | 八卦掌16式
+      - Bagua kicks sixteen methods | 八卦腿16式
+      - Bagua throws sixteen methods | 八卦摔16式
+      - Bagua seizing sixteen methods | 八卦拿16式
+  - name: Forms
+    items:
+      - Bagua sixty-four forms | 八卦掌64式
+      - Five-element bagua palm | 五行八卦掌
+      - Seven-star bagua palm | 七星八卦掌
+      - Nine-palace bagua palm | 九宫八卦掌
+  - name: Tactical verses
+    items:
+      - Yin and yang | 阴阳战术诀
+      - Empty and full | 虚实战术诀
+      - Moving and still | 动静战术诀
+      - Hard and soft | 刚柔战术诀
+      - Advance and retreat | 进退战术诀
+      - Hiding and evading | 潜避战术诀
+      - Chaotic circling | 乱环战术诀

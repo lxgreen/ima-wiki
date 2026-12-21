@@ -1,0 +1,23 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: qingping-jian
+name: Qingping Sword
+hanzi: 青萍剑
+family: Northern arts
+summary: The Qingping sword of Cangzhou, a long sword routine in six roads, as Mi Lianke's 1931 book and the 1989 book from Lu Zhenduo's papers lay it out.
+taughtIn:
+  - {lineage: qingping-jian, line: cangzhou}
+sources:
+  - {kind: book, title: "青萍剑 (Qingping Sword), table of contents", by: "Mi Lianke; reprint 北京市中国书店", year: 1931}
+  - {kind: book, title: "青萍剑术一至六路 (Qingping Sword, roads one to six), table of contents", by: "Lu Junhai, Qiu Pixiang, Wang Peikun; 人民体育出版社", year: 1989}
+sections:
+  - name: Routine
+    items:
+      - Holding the sword | 持剑式
+      - Presenting the sword | 献剑式
+      - First road | 第一趟
+      - Second road | 第二趟
+      - Third road | 第三趟
+      - Fourth road | 第四趟
+      - Fifth road | 第五趟
+      - Sixth road | 第六趟

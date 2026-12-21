@@ -1481,6 +1481,12 @@ sources:
     published: "Brennan Translation, 2017-04-27"
     foundAt: "https://brennantranslation.wordpress.com/2017/04/27/the-bagua-manual-of-yin-yuzhang/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "yw-yang-bagua"
+    title: "杨氏八卦掌秘法 (Secret Methods of Yang Family Baguazhang), chapter 1 (origins and transmission chart)"
+    creators: [Yang Wei]
+    published: "国术丛书 series"
+    changes: "Read on 2026-12-21: the origin story, the seventh-generation heir's life and the transmission chart. Links are the chart's own drawing; three great-grandchildren whose branch lines are unclear in the chart are left out."
+
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1506,6 +1512,8 @@ lines:
   - {id: "bagua-taiji", name: "Bagua Taijiquan", startsAt: [xia-guoxun]}
   - {id: "bapanzhang", name: "Yin Yang Bapanzhang", startsAt: [li-zhenqing]}
   - {id: "tang-shou-tao", name: "Yizong Tang Shou Tao", kind: style, startsAt: ["hong-yixiang"]}
+
+  - {id: "yang-family", name: "Yang family Baguazhang", startsAt: ["yang-jixing"]}
 
 people:
   - {id: "dong-haichuan", died: 1882, note: "Years: born 1797 [S2][S7][S21]; 1797 or 1813 [S3]; around 1813 per Kang Gewu as reported by Judkins [S17]; 1798 [S11]. Died 25 Oct 1882 in Beijing [S3][S21]; winter 1882 [S4]. Earliest historically attested figure of bagua; served as a eunuch in a prince's household (Prince Su's palace per the 1883 stele [S4]); began teaching 1874 per [S8]. His teacher is unknown/unverifiable [S13][S14][S8]. Sun Lutang (1916/17): Dong met \"a unique man\" in Anhui [S13]. Per Kang Gewu he studied Ba Fan Quan with a cousin [S9][S17]. About 1813 with 1815 in Vercammen's thesis; says early documents name no teacher [tl-dong-haichuan]. 1797–1882 [zhwp-dong-haichuan][bdbk-dong-haichuan]; about 1797, or 1813, to 1882 [bdbk-wenan-baguazhang]. Baguazhang is on the national intangible heritage list (VI-25, 2008) [bdbk-baguazhang][bdbk-wenan-baguazhang]."}
@@ -1937,6 +1945,48 @@ people:
   - {id: "natalya-kisileva", note: "Of the All-Ukrainian Association of Traditions and Culture of China [zgf-shenzhen-disciples]."}
   - {id: "david-vekua", note: "Kyiv [ua-vekua]."}
   - {id: "liu-guanglai", note: "Taught Yin style baguazhang in Moscow in 1999 [ru-milyanyuk-liu-guanglai]."}
+  - {id: "yang-jixing"}
+  - {id: "yang-shichao"}
+  - {id: "yang-shikong"}
+  - {id: "yang-ren"}
+  - {id: "yang-jing", note: "Named in the source as a leader of the Tianli sect's rising; after its defeat he hid beyond the passes."}
+  - {id: "yang-zhi"}
+  - {id: "yang-fu"}
+  - {id: "yang-jungong"}
+  - {id: "yang-jiangong"}
+  - {id: "yang-jingong"}
+  - {id: "yang-yi"}
+  - {id: "yang-ping"}
+  - {id: "yang-rong"}
+  - {id: "yang-zhong", note: "Became a monk, per the source's chart."}
+  - {id: "yang-wencai", note: "Called the sixth-generation heir of the family's baguazhang [yw-yang-bagua]."}
+  - {id: "yang-wencheng"}
+  - {id: "yang-wenhai"}
+  - {id: "yang-wenshan"}
+  - {id: "yang-wenming"}
+  - {id: "yang-wenxi"}
+  - {id: "yang-wenqing"}
+  - {id: "yang-sheng", note: "Seventh-generation heir, son of Yang Wencai; born in Qinggang County, Heilongjiang; nicknamed Yang Juetou; a martial arts instructor in the PLA 39th Army, 117th Division; killed in the Korean War [yw-yang-bagua]."}
+  - {id: "yang-shen-2"}
+  - {id: "yang-lin"}
+  - {id: "yang-fu-2"}
+  - {id: "yang-zhi-2"}
+  - {id: "yang-cai"}
+  - {id: "yang-fen"}
+  - {id: "yang-dong"}
+  - {id: "yang-naiwen"}
+  - {id: "yang-naijun"}
+  - {id: "yang-naichen"}
+  - {id: "yang-naixing"}
+  - {id: "yang-naizhong"}
+  - {id: "yang-yi-2"}
+  - {id: "yang-qing"}
+  - {id: "yang-wei", note: "Author of the book on the family's baguazhang [yw-yang-bagua]."}
+  - {id: "yang-meng"}
+  - {id: "yang-xiaodong-2"}
+  - {id: "yang-xiaofeng"}
+  - {id: "yang-xiaolin"}
+  - {id: "yang-xiaobin"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2455,3 +2505,44 @@ links:
   - {teacher: "mu-yuchun", student: "david-vekua", kind: "student", source: "ua-vekua", note: "Taijiquan and baguazhang."}
   - {teacher: "wang-peisheng", student: "liu-guanglai", kind: "disciple", source: "ru-milyanyuk-liu-guanglai", note: "Official title of student and follower; Yin style baguazhang."}
   - {teacher: "yin-fu", student: "li-wenbiao", kind: "student", source: "brennan-bagua-yin-yuzhang", note: "Yin Yuzhang is his son (family); Cheng Tinghua's student Li Wenbiao also got Yin's whole art."}
+  - {teacher: "yang-jixing", student: "yang-shichao", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jixing", student: "yang-shikong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-shichao", student: "yang-ren", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-shichao", student: "yang-jing", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-shikong", student: "yang-zhi", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-shikong", student: "yang-fu", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jing", student: "yang-jungong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jing", student: "yang-jiangong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jing", student: "yang-jingong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jiangong", student: "yang-yi", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jiangong", student: "yang-ping", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jiangong", student: "yang-rong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-jiangong", student: "yang-zhong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-yi", student: "yang-wencai", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-yi", student: "yang-wencheng", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-ping", student: "yang-wenhai", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-ping", student: "yang-wenshan", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-rong", student: "yang-wenming", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-rong", student: "yang-wenxi", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-rong", student: "yang-wenqing", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wencai", student: "yang-sheng", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wencheng", student: "yang-shen-2", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wencheng", student: "yang-lin", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wenhai", student: "yang-fu-2", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wenhai", student: "yang-zhi-2", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wenhai", student: "yang-cai", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wenming", student: "yang-fen", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wenming", student: "yang-dong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-sheng", student: "yang-naiwen", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-fu-2", student: "yang-naijun", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-fu-2", student: "yang-naichen", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-fu-2", student: "yang-naixing", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-fu-2", student: "yang-naizhong", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-naiwen", student: "yang-yi-2", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-naiwen", student: "yang-qing", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-naiwen", student: "yang-wei", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-naizhong", student: "yang-meng", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-yi-2", student: "yang-xiaodong-2", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-yi-2", student: "yang-xiaofeng", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-qing", student: "yang-xiaolin", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
+  - {teacher: "yang-wei", student: "yang-xiaobin", kind: "student", source: "yw-yang-bagua", note: "Family. Drawn in the family transmission chart."}
