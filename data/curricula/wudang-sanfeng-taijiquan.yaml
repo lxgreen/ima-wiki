@@ -10,6 +10,7 @@ taughtIn:
   - {lineage: wudang, line: sanfeng-pai}
 sources:
   - {kind: school, title: Wudang San Feng Tai Chi, by: Okanagan Valley Wudang, url: "https://okanaganvalleywudang.com/wudang-taijiquan"}
+  - {kind: school, title: Xuan Wu Quan, by: Wudang Daoist Traditional Kungfu Academy, url: "https://www.wudangwushu.com/xuan-wu-quan"}
 sections:
   - name: Fixed postures
     note: "Basics, ding shi 定式."
@@ -47,7 +48,7 @@ sections:
       - Thirteen Postures | 十三势
       - Taiji straight sword | 太极剑
       - Taiyi Wuxing Quan | 太乙五行拳
-      - Xuanwu Quan | 玄武拳
+      - {name: Xuanwu Quan, hanzi: 玄武拳, note: "Named after Xuanwu, the Daoist guardian of the north. The Wudang Daoist Traditional Kungfu Academy on Wudang Mountain teaches it as one of its last forms, to students with a strong foundation."}
       - Taiyi Xuanmen sword | 太乙玄门剑
       - Taiyi horsetail whisk | 太乙拂尘
   - name: Partner training

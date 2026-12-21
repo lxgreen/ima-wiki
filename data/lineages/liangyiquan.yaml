@@ -6,6 +6,11 @@
 #
 # Not the Liangyi Quan of Fu Zhensong's family (see the Baguazhang lineage, Fu style), which the
 # pages read do not trace beyond Fu Zhensong.
+#
+# Xuanwu Quan 玄武拳 is one of this art's other names [bdbk-liangyiquan]; Baidu Baike sends both
+# 玄武拳 and 武当玄武拳 to this article. The Wudang Sanfeng Pai also teaches a form called Xuanwu Quan
+# (curricula/wudang-sanfeng-taijiquan.yaml); no source read ties that form to this art, so the two
+# stay apart.
 
 schema: 1
 id: liangyiquan
@@ -15,7 +20,7 @@ sources:
   - id: bdbk-liangyiquan
     title: "\"两仪拳\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E4%B8%A4%E4%BB%AA%E6%8B%B3"
-    changes: "Read in full on 2026-12-10 in a browser. Facts only; the text stays on the site."
+    changes: "Read in full on 2026-12-10 in a browser, and again on 2026-12-21 (article last edited 2026-09-15): Xuanwu Quan among its other names, the modern teachers and societies. Facts only; the text stays on the site."
 
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
@@ -36,6 +41,11 @@ people:
   - {id: "duan-shengtang", years: "1873–1957", note: "Of Daxingzhuang, Shenqiu county; twelfth head [bdbk-liangyiquan]."}
   - {id: "duan-qingong", years: "1902–1984", note: "Of Daxingzhuang, Shenqiu county; thirteenth head [bdbk-liangyiquan]."}
   - {id: "zhang-zhenling", note: "Fourteenth head from 1972. Showed the art's point striking in public in 1985, which brought it back to notice, and wrote it down as the book Liangyi Dianxue 两仪点穴 [bdbk-liangyiquan]."}
+  - {id: "chen-ziliang", note: "Opened the first Liangyi Quan training class in the early 1970s [bdbk-liangyiquan]. Teacher not named."}
+  - {id: "duan-baohua", note: "Living. Named a leading modern heir; showed the art in Beijing in 1991 at the national wushu association's invitation, joined it with meridian and qigong work into health exercises, and wrote Liangyi Dianxue Yangsheng Gong 两仪点穴养生功 (2024) [bdbk-liangyiquan]. Teacher not named."}
+  - {id: "shen-yakun", note: "Living. Named a modern heir who takes the art into schools [bdbk-liangyiquan]. Teacher not named."}
+  - {id: "yin-hao", note: "Living. Head of the Zhengzhou Liangyi Quan (Hunyuan health) research society [bdbk-liangyiquan]. Teacher not named."}
+  - {id: "chen-zichao", note: "Living. Named an heir of the art, with a gold award for its point striking at a Chinese-Vietnamese culture contest in March 2024 [bdbk-liangyiquan]. Teacher not named."}
 
 links:
   - {teacher: "liu-rongqing", student: "wei-hongshen", kind: "uncertain", source: "bdbk-liangyiquan", note: "Disputed. One account; another names Wu Fenglai instead. Neither is marked right."}
