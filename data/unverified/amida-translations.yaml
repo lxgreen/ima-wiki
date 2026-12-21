@@ -359,9 +359,9 @@ claims:
   - {teacher: {name: "Li Lianghao", hanzi: "李良皓"}, student: {name: "You Mingsheng", hanzi: "游明生"}, kind: student, note: "Wudang. Songxi neijia quan", source: tg-amida-5730}
   - {teacher: {name: "Chen Jikang", hanzi: "陈季康"}, student: {name: "You Mingsheng", hanzi: "游明生"}, kind: student, note: "Wudang. Songxi neijia quan", source: tg-amida-5730}
   - {teacher: {name: "Yuan Zhiming", hanzi: "袁志明"}, student: {name: "You Mingsheng", hanzi: "游明生"}, kind: student, note: "Wudang. Songxi neijia quan", source: tg-amida-5730}
-  - {teacher: {name: "Li Shiqing", hanzi: "李是庆"}, student: {name: "Kuang Zhenjue", hanzi: "匡真觉"}, kind: student, note: "Wudang. Xuanzhen men, generations 19 and 20", source: tg-amida-8414}
-  - {teacher: {name: "Kuang Zhenjue", hanzi: "匡真觉"}, student: {name: "Kuang Changxiu", hanzi: "匡常修"}, kind: disciple, note: "Wudang. Family. His uncle; Kuang Changxiu became a Laoshan Daoist under him", source: tg-amida-8423}
-  - {teacher: {name: "Kuang Changxiu", hanzi: "匡常修"}, student: {id: zhong-yunlong}, kind: student, note: "Wudang. In 1985, while Zhong lived as a wandering Daoist", source: tg-amida-8414}
+  - {teacher: {id: li-shiqing}, student: {id: kuang-zhenjue}, kind: student, note: "Wudang. Xuanzhen men, generations 19 and 20", source: tg-amida-8414}
+  - {teacher: {id: kuang-zhenjue}, student: {id: kuang-changxiu}, kind: disciple, note: "Wudang. Family. His uncle; Kuang Changxiu became a Laoshan Daoist under him", source: tg-amida-8423}
+  - {teacher: {id: kuang-changxiu}, student: {id: zhong-yunlong}, kind: student, note: "Wudang. In 1985, while Zhong lived as a wandering Daoist", source: tg-amida-8414}
   - {teacher: {id: wu-jiaopeng}, student: {id: li-yongguang-wudang}, kind: student, note: "Wudang. Li Yongguang the eldest of his twelve great students", source: tg-amida-10678}
   - {teacher: {id: li-yongguang-wudang}, student: {name: "Lin Yuanlong", hanzi: "林圆龙"}, kind: student, note: "Wudang. Taihe quan; Lin later wrote down and published its manual", source: tg-amida-10678}
   - {teacher: {id: chen-helong}, student: {id: wu-jiaopeng}, kind: student, note: "Wudang. Taihe quan", source: tg-amida-10678}
@@ -402,7 +402,7 @@ claims:
   - {teacher: {id: fu-jianqiu}, student: {id: pei-xirong}, kind: student, note: "Xingyi. His first teacher", source: tg-amida-5585}
   - {teacher: {name: "Peng Tingjuan", hanzi: "彭庭隽"}, student: {id: pei-xirong}, kind: student, note: "Xingyi. Xinyi liuhe quan", source: tg-amida-5585}
   - {teacher: {id: dai-wenjun}, student: {id: pei-xirong}, kind: student, note: "Xingyi. Dai style xinyi, in Qi county", source: tg-amida-5585}
-  - {teacher: {id: pei-xirong}, student: {name: "Jane Yao"}, kind: student, note: "Xingyi. Teaches in the USA", source: tg-amida-5585}
+  - {teacher: {id: pei-xirong}, student: {id: jane-yao}, kind: student, note: "Xingyi. Teaches in the USA", source: tg-amida-5585}
   - {teacher: {id: guo-yunshen}, student: {id: shang-yunxiang}, kind: student, note: "Xingyi. Yu Chunhai's account: Shang first learned from Guo, who took him to Li Cunyi", source: tg-amida-8488}
   - {teacher: {name: "Chen Zisu", hanzi: "陈子素"}, student: {name: "Chen Jisheng", hanzi: "陈济生"}, kind: student, note: "Xingyi", source: tg-amida-8468}
   - {teacher: {id: shen-wanlin}, student: {name: "Chen Jisheng", hanzi: "陈济生"}, kind: student, note: "Xingyi", source: tg-amida-8468}
@@ -478,8 +478,8 @@ claims:
   - {teacher: {id: wang-tong}, student: {name: "Zhang Maohua", hanzi: "张茂华"}, kind: student, note: "Baguazhang", source: tg-amida-9333}
   - {teacher: {id: wang-tong}, student: {name: "Gao Rui", hanzi: "高锐"}, kind: student, note: "Baguazhang", source: tg-amida-9333}
   - {teacher: {id: yin-yuzhang}, student: {id: pei-xirong}, kind: student, note: "Baguazhang. In Shanghai", source: tg-amida-5585}
-  - {teacher: {name: "Dong Wenxiu", hanzi: "董文秀"}, student: {id: pei-xirong}, kind: student, note: "Baguazhang. In Shanghai", source: tg-amida-5585}
-  - {teacher: {id: liang-zhenpu}, student: {name: "Dong Wenxiu", hanzi: "董文秀"}, kind: student, note: "Baguazhang. Dong also had instruction from Liu Fengchun, Li Cunyi and Zhang Zhaodong", source: tg-amida-5585}
+  - {teacher: {id: dong-wenxiu}, student: {id: pei-xirong}, kind: student, note: "Baguazhang. In Shanghai", source: tg-amida-5585}
+  - {teacher: {id: liang-zhenpu}, student: {id: dong-wenxiu}, kind: student, note: "Baguazhang. Dong also had instruction from Liu Fengchun, Li Cunyi and Zhang Zhaodong", source: tg-amida-5585}
   - {teacher: {name: "Jiang Huating", hanzi: "姜华亭"}, student: {id: sha-guozheng}, kind: student, note: "Baguazhang", source: tg-amida-8092}
   - {teacher: {name: "Liu Guangxing", hanzi: "刘光兴"}, student: {id: sha-guozheng}, kind: student, note: "Baguazhang", source: tg-amida-8092}
   - {teacher: {id: jiang-rongqiao}, student: {id: sha-guozheng}, kind: disciple, note: "Baguazhang", source: tg-amida-8092}
