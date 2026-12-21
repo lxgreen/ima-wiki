@@ -2040,6 +2040,12 @@ sources:
     published: "Brennan Translation, 2020-09-30"
     foundAt: "https://brennantranslation.wordpress.com/2020/09/30/the-taiji-manual-of-ju-hao/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "wlms-pei-xirong"
+    title: "Pei Xirong"
+    creators: [yosaku]
+    published: "Masters of the IMA blog (wulinmingshi.wordpress.com), 12 August 2009"
+    foundAt: "https://wulinmingshi.wordpress.com/2009/08/12/pei-xirong/"
+    changes: "Read on 2026-12-21, as the original of a Russian translation posted in Vladimir Amida's private Telegram group. Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3149,6 +3155,11 @@ people:
   - {id: "li-cunfu"}
   - {id: "zhang-yuanzhai"}
   - {id: "li-wenbao"}
+  - {id: "wu-junshan"}
+  - {id: "yin-yuzhang"}
+  - {id: "dong-wenxiu"}
+  - {id: "huang-boshou"}
+  - {id: "jane-yao"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4454,3 +4465,10 @@ links:
   - {teacher: "li-yunshan", student: "li-jianqiu", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. The author's father."}
   - {teacher: "che-yizhai", student: "qiao-jintang", kind: "student", source: "brennan-voices-sun-lutangs-teachers", note: "The best of his students."}
   - {teacher: "li-cunyi", student: "sun-lutang", kind: "student", source: "brennan-ju-hao"}
+  - {teacher: "huang-bonian", student: "pei-xirong", kind: "disciple", source: "wlms-pei-xirong", note: "Dragon-shape baguazhang, at the Central Martial Arts Academy in Nanjing."}
+  - {teacher: "wu-junshan", student: "pei-xirong", kind: "student", source: "wlms-pei-xirong", note: "Bagua taiji and bagua yinyang panshou."}
+  - {teacher: "yin-yuzhang", student: "pei-xirong", kind: "informal", source: "wlms-pei-xirong", note: "Pointers in Shanghai."}
+  - {teacher: "dong-wenxiu", student: "pei-xirong", kind: "informal", source: "wlms-pei-xirong", note: "Pointers in Shanghai."}
+  - {teacher: "huang-boshou", student: "pei-xirong", kind: "informal", source: "wlms-pei-xirong", note: "Pointers in Shanghai."}
+  - {teacher: "hu-yaozhen", student: "pei-xirong", kind: "informal", source: "wlms-pei-xirong", note: "Pointers in Shanghai."}
+  - {teacher: "pei-xirong", student: "jane-yao", kind: "student", source: "wlms-pei-xirong", note: "Teaches in the USA."}

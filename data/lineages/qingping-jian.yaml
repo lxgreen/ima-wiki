@@ -1,0 +1,59 @@
+# Qingping Sword (Cangzhou): lineage as data (CC0, see LICENSE.md).
+#
+# Every link names the source that states it (`source`; no source = the first one listed).
+# Names as the sources spell them; Chinese and other spellings are other names.
+# People who may be alive carry no years.
+#
+# The two books disagree on the step after Feng Xiyang: Mi Lianke's 1931 book has Feng teach Jia Heyun
+# of Yanshan; the 1989 book puts Yang Elin of Haifeng between them. Both readings are kept.
+
+schema: 1
+id: qingping-jian
+title: "Qingping Sword"
+
+sources:
+  - id: mi-1931
+    title: "米连科《青萍剑》(Mi Lianke, Qingping Sword), 1931; reprinted by 北京市中国书店, 1986. Introduction, the section on the sword's origins (青萍剑之源流)"
+    creators: [Mi Lianke]
+    published: "1931; reprint 北京市中国书店 1986"
+    changes: "Read on 2026-12-21: the origins section and the table of contents. Facts only."
+  - id: lu-1989
+    title: "卢俊海、丘丕相、王培锟编《青萍剑术一至六路》(Qingping Sword, roads one to six), 人民体育出版社, 1989. Chapter 1, overview"
+    creators: [Lu Junhai, Qiu Pixiang, Wang Peikun]
+    published: "人民体育出版社, December 1989"
+    changes: "Read on 2026-12-21: the overview, which says it was put together from Lu Zhenduo's papers, and the table of contents. Facts only."
+
+linkKinds:
+  disciple: "Formal teacher and disciple tie, as a source states it."
+  student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
+  informal: "Learned from or trained with; not a teacher tie (a short course, an exchange of skills)."
+  legendary: "A traditional attribution the research marks as legend."
+  uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
+  exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
+  other-art: "Not used in this lineage."
+
+lines:
+  - {id: "cangzhou", name: "Qingping Sword of Cangzhou", kind: art, startsAt: ["pan-yuangui"]}
+
+people:
+  - {id: "pan-yuangui", note: "A Daoist, named by both books as the first to hand on the sword [mi-1931][lu-1989]; the 1989 book, citing a manuscript of 1856, calls him the Daoist Pan Zhen of Longhu Mountain, Jiangxi, Daoist name Yuangui [lu-1989]."}
+  - {id: "meng-jiaohua", note: "A Daoist of Yishui county, Shandong [mi-1931][lu-1989]."}
+  - {id: "feng-xiyang", note: "Of Linyi county, Shandong; style name Heyu [mi-1931]; a Daoist [lu-1989]."}
+  - {id: "yang-elin", note: "Of Haifeng county, Wuding prefecture, Shandong; began the sword's teaching in the Cangzhou area [lu-1989]."}
+  - {id: "jia-heyun", note: "Of Qiancun, north of Yanshan county, Hebei [mi-1931]."}
+  - {id: "liu-jiuru", note: "Style name Wenshi; of the same town as Jia Heyun [mi-1931]."}
+  - {id: "mi-lianke", note: "Of Cang county town; style name Diansan. Zhang Zhijiang, head of the Guoshu academy, hired him to teach; Guo Xisan and Lü Guanghua were set to write his sword down as the book [mi-1931]."}
+  - {id: "guo-xisan", note: "Of Cang county town; also had students of his own [mi-1931]."}
+  - {id: "yang-kunshan", note: "Named among those who carried the sword on in the Cangzhou area [lu-1989]."}
+  - {id: "lu-zhenduo", note: "Named among those who carried the sword on in the Cangzhou area; the 1989 book's account of the sword's history was put together from his papers [lu-1989]."}
+  - {id: "liu-zhenshan", note: "Named among those who carried the sword on in the Cangzhou area [lu-1989]."}
+  - {id: "jiang-rongqiao", note: "Named among those who carried the sword on in the Cangzhou area [lu-1989]."}
+
+links:
+  - {teacher: "pan-yuangui", student: "meng-jiaohua", kind: "student", source: "mi-1931", note: "Also: lu-1989."}
+  - {teacher: "meng-jiaohua", student: "feng-xiyang", kind: "student", source: "mi-1931", note: "Also: lu-1989."}
+  - {teacher: "feng-xiyang", student: "jia-heyun", kind: "uncertain", source: "mi-1931", note: "Disputed. Mi Lianke's book has Feng teach Jia directly; the 1989 book puts Yang Elin between them. Neither is marked right."}
+  - {teacher: "feng-xiyang", student: "yang-elin", kind: "uncertain", source: "lu-1989", note: "Disputed. Not in Mi Lianke's 1931 account, which goes from Feng to Jia Heyun. Neither is marked right."}
+  - {teacher: "jia-heyun", student: "liu-jiuru", kind: "student", source: "mi-1931"}
+  - {teacher: "liu-jiuru", student: "mi-lianke", kind: "student", source: "mi-1931"}
+  - {teacher: "mi-lianke", student: "guo-xisan", kind: "student", source: "mi-1931"}

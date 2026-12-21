@@ -1,0 +1,46 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wudang-northern-longfist
+name: Wudang Northern Long Fist
+hanzi: 武当北派长拳
+alsoKnownAs: [Xuanzhen Men, 玄真门]
+family: Internal arts
+summary: The Wudang northern long fist of the Dark Perfection Gate, taught in three levels of fists, with basic work, weapons and partner training.
+taughtIn:
+  - {lineage: wudang, line: xuanzhen-men}
+sources:
+  - {kind: school, title: Wudang Northern Longfist, by: Okanagan Valley Wudang, url: "https://www.okanaganvalleywudang.com/wudang-northern-longfist"}
+sections:
+  - name: Basic work
+    items:
+      - Conditioning | 硬功
+      - Stretching | 拉筋
+      - Tumbling | 翻腾滚爬
+      - Fists | 手法
+      - Stances | 步法
+      - Thirty-six kicks | 三十六路腿法
+  - name: Forms
+    items:
+      - Basic Fist | 基本拳
+      - Dark Practice Fist, first road | 玄功拳一路
+      - Dark Practice Fist, second road | 玄功拳二路
+      - Dark Practice Fist, third road | 玄功拳三路
+      - {name: Dark Perfection Fist, hanzi: 玄真拳, note: "The second of three levels; the Dark Practice Fist is the first, the Dragon Fist (Dragon Transformation Fist) the third."}
+      - Dragon Fist | 龙华拳
+      - Subduing Dragon Taming Tiger Fist | 降龙伏虎拳
+      - Dark Practice Broadsword | 玄功刀
+      - Dragon Straight Sword | 龙华剑
+  - name: Partner training
+    items:
+      - Basic partner training | 基本散手
+      - Joint locks | 擒拿
+      - Throws | 摔跤
+      - Dark Practice Fist partner training | 玄功拳散手
+      - Dark Perfection Fist partner training | 玄真拳散手
+      - Dark Transformation Fist partner training | 玄华拳散手
+      - Dark Practice Broadsword six methods | 玄功刀六法
+      - Dragon Sword six methods | 龙华剑六法
+  - name: History and tradition
+    items:
+      - History of the Dark Perfection Gate | 玄真门历史
+      - Theory of the three levels | 三层理论
