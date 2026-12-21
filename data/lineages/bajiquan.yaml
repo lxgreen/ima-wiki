@@ -426,12 +426,6 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 19 June 2003"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1055952276.A.6E3.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
-  - id: "tg-amida-9592"
-    title: "Master Qi Dezhao (齐德昭) (Russian translation by Vladimir Amida)"
-    creators: [Vladimir Amida]
-    published: "Telegram group \"Bagua Men\" (БАГУА МЭНЬ), topic \"Translations and articles by Vladimir Amida\", 18 October 2026"
-    foundAt: "https://t.me/c/2415805906/3418/9592"
-    changes: "Read in full on 2026-12-21 with the whole topic (members-only group). Facts only; the translation stays in the group."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -582,9 +576,6 @@ people:
   - {id: "cao-jianying"}
   - {id: "zhou-xinwu"}
   - {id: "guo-yingzhe"}
-  - {id: "qi-dezhao"}
-  - {id: "xu-fuxuan"}
-  - {id: "gao-jianyi"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -730,8 +721,3 @@ links:
   - {teacher: "cao-jingtian", student: "cao-jianying", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: Family. His granddaughter."}
   - {teacher: "zhou-xinwu", student: "tan-jitang", kind: "disciple", source: "ptt-pf775-2008-02", note: "pf775: From 1938, bajiquan."}
   - {teacher: "liu-yunqiao", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Bajiquan and piguazhang, in a 2003 news report."}
-  - {teacher: "zhou-xinwu", student: "qi-dezhao", kind: "disciple", source: "tg-amida-9592", note: "1937; bajiquan and piguazhang."}
-  - {teacher: "huo-diange", student: "qi-dezhao", kind: "student", source: "tg-amida-9592", note: "In Huo's martial arts school."}
-  - {teacher: "huo-qingyun", student: "qi-dezhao", kind: "student", source: "tg-amida-9592", note: "His senior, at Zhou Xinwu's request: yingshou quan."}
-  - {teacher: "xu-fuxuan", student: "qi-dezhao", kind: "student", source: "tg-amida-9592", note: "Five-element sword, 1957."}
-  - {teacher: "qi-dezhao", student: "gao-jianyi", kind: "disciple", source: "tg-amida-9592", note: "1972; Changchun branch of bajiquan."}

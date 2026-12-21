@@ -902,7 +902,7 @@ function chartPage({ doc: c, file }) {
     const ks = up.has(key) ? [] : kids.get(key) ?? [];
     const again = ks.length && shown.has(key);
     shown.add(key);
-    const head = `${whoH(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${c2 && (c2.mark === "diff" || c2.mark === "new") ? `<div class="cmp cmp-${c2.mark}">${c2.mark === "diff" ? "Differs: " : ""}${c2.text}</div>` : ""}${again ? `<div class="cmp">Students listed above, under the first teacher the chart gives.</div>` : ""}`;
+    const head = `${whoH(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${via && (c.sources ?? []).length > 1 ? cite(via.source) : ""}${c2 && (c2.mark === "diff" || c2.mark === "new") ? `<div class="cmp cmp-${c2.mark}">${c2.mark === "diff" ? "Differs: " : ""}${c2.text}</div>` : ""}${again ? `<div class="cmp">Students listed above, under the first teacher the chart gives.</div>` : ""}`;
     const sub = again ? "" : ks.map((k) => node(k.student, k, new Set([...up, key]))).join("");
     return `<li class="${via ? `link-${esc(via.kind)}` : ""}${c2 ? ` m-${c2.mark}` : ""}">${head}${sub ? `<ul>${sub}</ul>` : ""}</li>`;
   };

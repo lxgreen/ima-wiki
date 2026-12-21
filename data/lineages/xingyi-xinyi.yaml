@@ -2040,42 +2040,6 @@ sources:
     published: "Brennan Translation, 2020-09-30"
     foundAt: "https://brennantranslation.wordpress.com/2020/09/30/the-taiji-manual-of-ju-hao/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
-  - id: "tg-amida-5585"
-    title: "Masters of traditional wushu: Pei Xirong (裴锡荣) (Russian translation by Vladimir Amida)"
-    creators: [Vladimir Amida]
-    published: "Telegram group \"Bagua Men\" (БАГУА МЭНЬ), topic \"Translations and articles by Vladimir Amida\", 29 November 2025"
-    foundAt: "https://t.me/c/2415805906/3418/5585"
-    changes: "Read in full on 2026-12-21 with the whole topic (members-only group). The post names its original: the Wulin Mingshi blog (wulinmingshi.wordpress.com, 2009). Facts only; the translation stays in the group."
-  - id: "tg-amida-8367"
-    title: "Daoist master Ma Jie (马杰) (Russian translation by Vladimir Amida)"
-    creators: [Vladimir Amida]
-    published: "Telegram group \"Bagua Men\" (БАГУА МЭНЬ), topic \"Translations and articles by Vladimir Amida\", 21 June 2026"
-    foundAt: "https://t.me/c/2415805906/3418/8367"
-    changes: "Read in full on 2026-12-21 with the whole topic (members-only group). Facts only; the translation stays in the group."
-  - id: "tg-amida-8468"
-    title: "Master Chen Jisheng (陈济生) (Russian translation by Vladimir Amida)"
-    creators: [Vladimir Amida]
-    published: "Telegram group \"Bagua Men\" (БАГУА МЭНЬ), topic \"Translations and articles by Vladimir Amida\", 7 July 2026"
-    foundAt: "https://t.me/c/2415805906/3418/8468"
-    changes: "Read in full on 2026-12-21 with the whole topic (members-only group). Facts only; the translation stays in the group."
-  - id: "tg-amida-8722"
-    title: "Cheng family baguazhang master Xu Fanzeng (许繁曾) (Russian translation by Vladimir Amida)"
-    creators: [Vladimir Amida]
-    published: "Telegram group \"Bagua Men\" (БАГУА МЭНЬ), topic \"Translations and articles by Vladimir Amida\", 13 August 2026"
-    foundAt: "https://t.me/c/2415805906/3418/8722"
-    changes: "Read in full on 2026-12-21 with the whole topic (members-only group). Facts only; the translation stays in the group."
-  - id: "tg-amida-9299"
-    title: "A short biography of master Yang Tong (杨桐) (Russian translation by Vladimir Amida)"
-    creators: [Vladimir Amida]
-    published: "Telegram group \"Bagua Men\" (БАГУА МЭНЬ), topic \"Translations and articles by Vladimir Amida\", 25 September 2026"
-    foundAt: "https://t.me/c/2415805906/3418/9299"
-    changes: "Read in full on 2026-12-21 with the whole topic (members-only group). Facts only; the translation stays in the group."
-  - id: "tg-amida-9333"
-    title: "Master Wang Tong (王桐) (Russian translation by Vladimir Amida)"
-    creators: [Vladimir Amida]
-    published: "Telegram group \"Bagua Men\" (БАГУА МЭНЬ), topic \"Translations and articles by Vladimir Amida\", 29 September 2026"
-    foundAt: "https://t.me/c/2415805906/3418/9333"
-    changes: "Read in full on 2026-12-21 with the whole topic (members-only group). Facts only; the translation stays in the group."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3185,17 +3149,6 @@ people:
   - {id: "li-cunfu"}
   - {id: "zhang-yuanzhai"}
   - {id: "li-wenbao"}
-  - {id: "ma-jie"}
-  - {id: "sun-fenglin"}
-  - {id: "wang-tong"}
-  - {id: "guo-peiyun"}
-  - {id: "xing-yuan"}
-  - {id: "peng-tingjuan"}
-  - {id: "jane-yao"}
-  - {id: "chen-zisu"}
-  - {id: "chen-jisheng"}
-  - {id: "jiao-zhongliang"}
-  - {id: "chen-feilong"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4501,16 +4454,3 @@ links:
   - {teacher: "li-yunshan", student: "li-jianqiu", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. The author's father."}
   - {teacher: "che-yizhai", student: "qiao-jintang", kind: "student", source: "brennan-voices-sun-lutangs-teachers", note: "The best of his students."}
   - {teacher: "li-cunyi", student: "sun-lutang", kind: "student", source: "brennan-ju-hao"}
-  - {teacher: "han-muxia", student: "ma-jie", kind: "student", source: "tg-amida-8367", note: "In Tianjin; Ma also served as his assistant instructor."}
-  - {teacher: "xu-xiaoyu", student: "xu-fanzeng", kind: "student", source: "tg-amida-8722", note: "Family. His elder brother; xingyi and tongbei."}
-  - {teacher: "sun-fenglin", student: "wang-tong", kind: "student", source: "tg-amida-9333", note: "Xingyi quan, from 1959."}
-  - {teacher: "guo-peiyun", student: "yang-tong", kind: "student", source: "tg-amida-9299"}
-  - {teacher: "xing-yuan", student: "guo-peiyun", kind: "student", source: "tg-amida-9299"}
-  - {teacher: "liu-dianchen", student: "xing-yuan", kind: "student", source: "tg-amida-9299", note: "Liu Dianchen also called Liu Er."}
-  - {teacher: "peng-tingjuan", student: "pei-xirong", kind: "student", source: "tg-amida-5585", note: "Xinyi liuhe quan."}
-  - {teacher: "dai-wenjun", student: "pei-xirong", kind: "student", source: "tg-amida-5585", note: "Dai style xinyi, in Qi county."}
-  - {teacher: "pei-xirong", student: "jane-yao", kind: "student", source: "tg-amida-5585", note: "Teaches in the USA."}
-  - {teacher: "chen-zisu", student: "chen-jisheng", kind: "student", source: "tg-amida-8468"}
-  - {teacher: "shen-wanlin", student: "chen-jisheng", kind: "student", source: "tg-amida-8468"}
-  - {teacher: "chen-jisheng", student: "jiao-zhongliang", kind: "student", source: "tg-amida-8468"}
-  - {teacher: "chen-jisheng", student: "chen-feilong", kind: "student", source: "tg-amida-8468", note: "Family. His son."}
