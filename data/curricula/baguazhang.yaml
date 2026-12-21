@@ -21,6 +21,8 @@ sources:
   - {kind: reference, title: "樊志涌 (Fan Zhiyong)", by: "Chinese Wikipedia", url: "https://zh.wikipedia.org/wiki/%E6%A8%8A%E5%BF%97%E6%B6%8C"}
   - {kind: reference, title: "刘德宽 (Liu Dekuan)", by: "Baidu Baike", url: "https://baike.baidu.com/item/%E5%88%98%E5%BE%B7%E5%AE%BD/8284184"}
   - {kind: classic, title: "八卦劍學 (A Study of Bagua Sword)", by: "Sun Lutang, translated by Paul Brennan", year: 1927, url: "https://brennantranslation.wordpress.com/2015/04/26/bagua-sword/"}
+  - {kind: book, title: "八卦龙形剑与八卦散手刀 (Bagua Dragon-form Sword and Bagua Free-hand Broadsword), Zheng Huaixian martial studies series, table of contents", by: "Department of Wushu, Chengdu Sport Institute; Shou Xuedong, Li Chuanguo; 人民体育出版社", year: 2012}
+  - {kind: book, title: "实战八卦64散手掌 (Practical Bagua Sixty-four Free-hand Palms), afterword", by: "Wang Peisheng; compiled by Wang Naizhao"}
 sections:
   - name: Before the forms
     sources: [6]
@@ -118,6 +120,8 @@ sections:
     items:
       - Bagua Dao | 八卦刀
       - Bagua Jian | 八卦劍
+      - {name: Bagua dragon-form sword, hanzi: 八卦龙形剑, note: "Created by Zheng Huaixian in the 1950s: a short-tassel single sword set in four sections, with an opening and a close."}
+      - {name: Bagua free-hand broadsword, hanzi: 八卦散手刀, note: "Wang Shutian's set, grown from the bagua broadsword Guo Mengshen taught him, in six sections after an opening; shown at the first national traditional sports meet in 1953."}
       - name: Bagua sword of Sun Lutang
         hanzi: 八卦劍學
         note: "Cheng line, by the 1927 book: two opening postures, then one sword technique for each trigram, walked on the circle. English names are the translator's."
@@ -166,3 +170,4 @@ sections:
       - {name: Wuji bagua palm, hanzi: 无极八卦掌, note: "Fan line; also called inner-circle bagua 内圈八卦掌 (Chinese Wikipedia)."}
       - {name: Bagua linked kicks, hanzi: 八卦连环腿, note: "Shi line (Chinese Wikipedia)."}
       - {name: Straight-line bagua sixty-four palms, hanzi: 直趟八卦六十四掌, note: "Liu Dekuan's (Baidu Baike)."}
+      - {name: Practical bagua sixty-four free-hand palms, hanzi: 实战八卦64散手掌, note: "Wang Peisheng's reworking of Liu Dekuan's set, in eight rounds of eight palms; also called the Sancai Men sixty-four."}

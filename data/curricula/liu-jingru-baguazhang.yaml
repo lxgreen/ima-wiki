@@ -1,0 +1,44 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: liu-jingru-baguazhang
+name: Baguazhang as taught by Liu Jingru
+hanzi: 八卦掌基础功法与实战技巧
+family: Internal arts
+summary: The baguazhang course of Liu Jingru (Cheng and Yin lines), from mud-wading steps through the basic eight palms, the eight big palms, the sixty-four hands, linked palms, nine palaces and hand drills, as his 2010 book lays it out.
+sources:
+  - {kind: book, title: "八卦掌基础功法与实战技巧 (Baguazhang: Basic Training and Fighting Skills), table of contents", by: "Liu Jingru (chief editor); 北京体育大学出版社, ISBN 978-7-5644-0346-1", year: 2010}
+sections:
+  - name: Mud-wading steps
+    items:
+      - Straight step | 直行步
+      - Seven-star step | 七星步
+      - Triangle step | 三角步
+      - Following step | 跟步
+      - Figure-eight step | “8”字步
+      - Swinging and hooking step | 摆扣步
+      - Sidestepping step | 掰步
+      - Circle walking | 走圈
+  - name: Basic eight palms
+    items:
+      - Fixed eight palms | 定势八掌
+      - Walking eight palms | 行步八掌
+  - name: Eight big palms
+    items:
+      - Single change palm | 单换掌
+      - Double change palm | 双换掌
+      - Smooth posture palm | 顺势掌
+      - Back-body palm | 背身掌
+      - Turning-body palm | 转身掌
+      - Grinding body palm | 磨身掌
+      - Turning over palm | 翻身掌
+      - Turning back palm | 回身掌
+  - name: Sets
+    items:
+      - Eight-eight sixty-four hands | 八八六十四手
+      - Bagua swimming-body linked palm | 八卦游身连环掌
+      - Walking the nine palaces | 走九宫
+      - Nine-palace palm | 九宫掌
+  - name: Hand drills
+    items:
+      - Solo hand drills | 单人操手
+      - Partner hand drills | 双人操手

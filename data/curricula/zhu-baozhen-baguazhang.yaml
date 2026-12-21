@@ -1,0 +1,89 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: zhu-baozhen-baguazhang
+name: Traditional Baguazhang of Zhu Baozhen
+hanzi: 传统八卦掌
+family: Internal arts
+summary: The baguazhang Zhu Baozhen teaches from the Yin, Cheng, Ma Weiqi and Liang Zhaiwen lines, joining hard (Yin) and soft (Cheng) palm methods, as the first volume of his book lays it out.
+sources:
+  - {kind: book, title: "传统八卦掌 (Traditional Baguazhang), volume 1, table of contents", by: "Zhu Baozhen; 人民体育出版社, ISBN 7-5009-2181-0", year: 2002}
+sections:
+  - name: Walking
+    items:
+      - Ready posture | 预备势
+      - Opening and closing | 起势和收势
+      - Straight-line walking | 直线步行
+      - Circle walking | 弧线步行
+      - Figure-eight walking | “8”字型步行
+      - Reverse S walking | 反“S”型步行
+      - Triangle walking | “△”型步行
+  - name: Fixed eight palms
+    items:
+      - Downward collapsing palm (Green Dragon Leaves the Sea) | 下塌掌
+      - Holding up the sky palm (Phoenix Spreads Its Wings) | 托天掌
+      - Embracing palm (Lion Opens Its Mouth) | 抱掌
+      - Pointing to sky and ground (Sparrow Hawk Drills to the Sky) | 指天插地掌
+      - Double striking palm (Turtle palm) | 双撞掌
+      - Holding up hands palm (White Ape Offers the Peach) | 捧手掌
+      - Yin-yang fish palm (Chasing the Moon with the Sun) | 阴阳鱼掌
+      - Wind wheel palm (Swimming Dragon Plays in the Sea) | 风轮掌
+  - name: Hard (Yin school) eight postures
+    items:
+      - Pointing hand palm | 点手掌
+      - Covering hand palm | 掩手掌
+      - Chopping and collapsing palm | 劈塌掌
+      - Intercepting hand palm | 截手掌
+      - Wrist-striking lifting palm | 腕打撩手掌
+      - {name: "Back-body palm (Yin school)", hanzi: 背身掌}
+      - Turning over and swinging-hooking palm | 翻身摆扣掌
+      - Reverse back and taut leg palm | 反背绷腿掌
+  - name: Soft (Cheng school) eight palms
+    items:
+      - Single change palm | 单换掌
+      - Double change palm | 双换掌
+      - Smooth posture palm | 顺势掌
+      - {name: "Turning-body palm (Cheng school)", hanzi: 转身掌}
+      - Turning over palm | 翻身掌
+      - Turning back palm | 回身掌
+      - Grinding body palm | 磨身掌
+      - {name: "Back-body palm (Cheng school)", hanzi: 背身掌}
+  - name: Twenty-four posture palms
+    items:
+      - Leading hand palm | 引手掌
+      - Whirlwind palm | 旋风掌
+      - Palm to the face | 迎面掌
+      - Black Dragon Wags Its Tail | 乌龙摆尾
+      - Lifting the stove palm | 提炉掌
+      - Cloud Dragon Turns Over | 云龙翻身
+      - Two Dragons Coil the Pillar | 双龙绕柱
+      - White Snake Flicks Its Tongue | 白蛇吐信
+      - Turning and cutting palm | 转身削掌
+      - Cross palm | 十字掌
+      - Inserting the flower palm | 插花掌
+      - Slipping away palm | 脱身掌
+      - Slanting body palm | 斜身掌
+      - Black Dragon Coils the Pillar | 乌龙盘柱
+      - Iron Ox Ploughs the Field | 铁牛耕地
+      - Swaying body and pounding elbow | 摇身捣肘
+      - Cloud slicing left and right | 左右云片
+      - Spinning slice palm | 片旋掌
+      - Dodging and piercing palm | 闪穿掌
+      - Back-inserting palm | 背插掌
+      - Black Dragon Leaves the Cave | 乌龙出洞
+      - {name: "Turning-body palm (twenty-four postures)", hanzi: 转身掌}
+      - Tucking palm left and right | 左右掖掌
+      - Back-body reverse collapsing palm | 背身反塌掌
+  - name: Beginning sets
+    items:
+      - Beginning set, first road | 八卦掌初级一路
+      - Beginning set, second road | 八卦掌初级二路
+      - Beginning set, third road | 八卦掌初级三路
+  - name: Methods named in the overview
+    items:
+      - Eight great old postures | 八大老势
+      - Twenty-four postures | 二十四势
+      - Sixty-four hands | 六十四手
+      - Seizing | 擒拿术
+      - Pushing hands | 推手法
+      - Attack and defence | 攻防技击术
+      - Special skills | 特技
