@@ -1,0 +1,23 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yangjia-michuan-taijiquan
+name: Yangjia Michuan Taijiquan
+hanzi: 杨家秘传太极拳
+alsoKnownAs: [Yangjia Michuan tai chi, Yang family hidden tradition]
+family: Internal arts
+summary: The Yang style that Zhang Qinlin learned from Yang Jianhou and Wang Yen-nien taught in Taiwan. A long form in three sections, with push hands and applications.
+taughtIn:
+  - {lineage: taijiquan, line: yangjia-michuan}
+sources:
+  - {kind: reference, title: Yangjia Michuan Taijiquan, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yangjia_Michuan_Taijiquan"}
+  - {kind: school, title: The GRTC curriculum, by: Great River Taijiquan Center, url: "https://www.grtc.org/classes"}
+sections:
+  - name: Form
+    sources: [1]
+    items: [{name: Michuan form, note: "In three sections (duan)."}]
+  - name: Two-person work
+    items: [{name: Push hands (tuishou), note: "Beginners' and advanced tuishou at GRTC [2]."}, {name: Martial applications, note: "[1]"}, {name: Sanshou, note: "[2]"}]
+  - name: Further training at the Great River Taijiquan Center
+    sources: [2]
+    note: "One school's levels: Zheng Manqing's short form for beginners, then an intermediate form, then the Michuan form."
+    items: [Structural strengthening, Chinese swordsmanship, Neigong, Spear]

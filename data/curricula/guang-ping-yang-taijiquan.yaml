@@ -1,0 +1,20 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: guang-ping-yang-taijiquan
+name: Guang Ping Yang Taijiquan
+alsoKnownAs: [Guang Ping Yang tai chi, Kuo Lien Ying tai chi]
+family: Internal arts
+summary: The Yang style of Yang Banhou's student Wang Jiaoyu, brought to San Francisco by Kuo Lien Ying. The Guang Ping form and the Application Set.
+taughtIn:
+  - {lineage: taijiquan, line: guang-ping-yang}
+sources:
+  - {kind: reference, title: Guang Ping Yang tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Guang_Ping_Yang_tai_chi"}
+sections:
+  - name: Forms
+    items:
+      - {name: Guang Ping Yang form, note: "Its postures, in order, begin with Strike palm to ask Buddha, Grasp bird's tail and Single whip and end with Bend the bow and shoot the tiger, Grasp the bird's tail right and left, and Grand terminus."}
+      - {name: Application Set, note: "David Chin says Kuo called it the original Yang taijiquan."}
+  - name: Exercises
+    items: [{name: Chin-to-toe exercise, note: "The test Wang Jiaoyu set Kuo Lien Ying."}]
+  - name: Texts
+    items: [Thirteen Movements verse]

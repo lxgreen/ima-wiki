@@ -1,0 +1,31 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wudang-taijiquan
+name: Wudang Taijiquan (Cheng Tin Hung)
+hanzi: 武當太極拳
+alsoKnownAs: [Wudang tai chi, Practical Tai Chi Chuan]
+family: Internal arts
+summary: The taijiquan Cheng Tin Hung taught in Hong Kong from the Wu style, as his student Dan Docherty's school lists it. Hand and weapon forms, applications (san sau), neigong and many pushing hands methods.
+taughtIn:
+  - {lineage: taijiquan, line: wudang-taiji}
+sources:
+  - {kind: school, title: Syllabus (the Wudang style), by: "Practical Tai Chi Chuan International (Dan Docherty's school)", url: "https://www.taichichuan.co.uk/the-wudang-style/syllabus.html"}
+sections:
+  - name: Hand forms
+    note: "Each learned square, round, mirror and reverse."
+    items: [Long form, Short form, Advanced short form]
+  - name: Weapon forms
+    items: [Xuan Xuan sabre | 太極玄玄刀, Qian Kun sword | 太極乾坤劍, Thirteen techniques spear | 太極十三勢槍, Two-man weapons forms]
+  - name: Applications (san sau)
+    note: "Its four parts: throws and falls, wrestling, seizing, striking points. Forty-eight san sau applications follow the postures of the form, from Seven stars to Single seizing leg."
+    items: [Die Pu | 跌撲, Shuai Jiao | 摔角, Qin Na | 擒拿, Dian Xue | 點穴, {name: Forty-eight san sau, hanzi: 四十八散手}]
+  - name: Neigong and qigong
+    items: [Twelve yin neigong | 十二陰內功, Twelve yang neigong | 十二陽內功, Immortal family eight pieces of brocade | 仙家八段錦]
+  - name: Pushing hands, fixed step
+    items: [Four directions | 四正推手, Zhou Lu | 肘履推手, Fu Yang | 俯仰推手, Reeling silk | 纏絲推手]
+  - name: Pushing hands, moving step
+    items: [{name: Da Lu, hanzi: 大履, note: "Also called four corners or eight gates and five steps."}, Nine palace step | 九宮步推手, Seven stars step | 七星步推手, Gather the wave | 採浪推手]
+  - name: Auxiliary pushing hands
+    items: [Single hand pushing hands | 單推手, Push absorption training, Free fixed step | 自由定步推手, Free restricted step | 自由限步推手, Free moving step | 自由活步推手]
+  - name: Concepts
+    items: [Thirteen tactics | 十三勢, Ting jin, Hua jin, Fa jin, Six secret words | 六秘密字]
