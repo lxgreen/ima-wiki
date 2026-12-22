@@ -6,6 +6,8 @@ hanzi: 李家少林拳
 alsoKnownAs: [Li Family Shaolin]
 family: Southern arts
 summary: A start only. The five shapes and the birds that the Blue Jade Society's page names for the art; it names no forms or weapons, and no other source was found.
+taughtIn:
+  - {lineage: shaolin, line: li-family-southern-fist}
 sources:
   - {kind: school, title: "What do we teach?", by: "Jonathan Bluestein, Blue Jade Society", url: "https://www.bluejadesociety.com/what-do-we-teach"}
 sections:

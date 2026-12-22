@@ -5,6 +5,8 @@ name: WingTsun (EWTO)
 alsoKnownAs: [Wing Tsun, WT, Leung Ting WingTsun, EWTO WingTsun]
 family: Southern arts
 summary: The Leung Ting line as the European WingTsun Organisation of Keith Kernspecht grades it. Forms, Chi-Sao sections, the Lat-Sao fighting programmes and self-defence themes of the twelve student grades, then the higher grades, as two EWTO schools print them.
+taughtIn:
+  - {lineage: wing-chun, line: ewto-wing-tsun}
 sources:
   - {kind: school, title: Schülergrad Programme 1 - 12, by: EWTO-Zentrum Dresden, url: "http://www.ewto-zentrum-dresden.de/level-2.html"}
   - {kind: school, title: Graduierungen, by: WingTsun-Akademie Bisingen, url: "https://www.wt-akademie-bisingen.de/wingtsun/graduierungen/"}

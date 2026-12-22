@@ -6,6 +6,8 @@ hanzi: 楊氏太極拳
 alsoKnownAs: [Yang-style tai chi, Yang Taiji]
 family: Internal arts
 summary: The long form of Yang Chengfu and the short forms drawn from it, the weapons, and push hands.
+taughtIn:
+  - {lineage: taijiquan, line: yang}
 sources:
   - {kind: reference, title: Yang-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yang-style_tai_chi"}
   - {kind: school, title: Tai Chi Forms, by: Andrew Plitt, url: "https://sites.google.com/view/andrewplitt/tai-chi-forms"}

@@ -5,6 +5,11 @@ name: Traditional Baguazhang of Zhu Baozhen
 hanzi: 传统八卦掌
 family: Internal arts
 summary: The baguazhang Zhu Baozhen teaches from the Yin, Cheng, Ma Weiqi and Liang Zhaiwen lines, joining hard (Yin) and soft (Cheng) palm methods, as the first volume of his book lays it out.
+taughtIn:
+  - {lineage: baguazhang, line: yin}
+  - {lineage: baguazhang, line: cheng}
+  - {lineage: baguazhang, line: ma}
+  - {lineage: baguazhang, line: liang}
 sources:
   - {kind: book, title: "传统八卦掌 (Traditional Baguazhang), volume 1, table of contents", by: "Zhu Baozhen; 人民体育出版社, ISBN 7-5009-2181-0", year: 2002}
 sections:

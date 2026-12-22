@@ -6,6 +6,8 @@ hanzi: 洪家
 alsoKnownAs: [Hung Ga, Hung Kuen, 洪拳]
 family: Southern arts
 summary: The Wong Fei-hung line. Stance and bridge training, the four pillar forms, weapons and paired sets.
+taughtIn:
+  - {lineage: hung-gar, line: wong-family}
 sources:
   - {kind: reference, title: Hung Ga, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Hung_Ga"}
   - {kind: reference, title: 洪拳, by: Chinese Wikipedia, url: "https://zh.wikipedia.org/wiki/洪拳"}

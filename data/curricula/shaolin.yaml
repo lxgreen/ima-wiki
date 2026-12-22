@@ -6,6 +6,8 @@ hanzi: 少林拳
 alsoKnownAs: [Shaolin kung fu, Songshan Shaolin]
 family: Northern arts
 summary: The Songshan Shaolin forms the sources name, with staff and other weapons, paired forms and qigong. No one school teaches all of them.
+taughtIn:
+  - {lineage: shaolin, line: monastery}
 sources:
   - {kind: reference, title: Shaolin kung fu, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Shaolin_kung_fu"}
   - {kind: school, title: "Styles, Forms, and Weapons of Shaolin", by: Maling Shaolin Kung Fu Academy, url: "https://shaolin-kungfu.com/styles-forms-weapons-of-shaolin/", year: 2025}

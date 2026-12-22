@@ -5,6 +5,8 @@ name: Vietnamese Wing Chun
 alsoKnownAs: [Vĩnh Xuân, Vinh Xuan, Vietnam Wing Chun, Vinh Xuan Quyen Phai]
 family: Southern arts
 summary: The line of Nguyen Te Cong (Yuen Chai Wan). Two lists that do not agree, kept apart, one from an encyclopedia of Wing Chun and one from a school of the line. Spellings as each source prints them.
+taughtIn:
+  - {lineage: wing-chun, line: vietnamese-wing-chun}
 sources:
   - {kind: reference, title: Vietnam Wing Chun System, by: WingChunPedia, url: "https://wingchunpedia.org/pmwiki.php/WCP/VietnamWingChun"}
   - {kind: reference, title: Tieu Hinhy (Little Idea form), by: WingChunPedia, url: "https://wingchunpedia.org/pmwiki.php/WCP/TieuHinhy"}
