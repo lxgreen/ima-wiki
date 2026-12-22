@@ -2105,6 +2105,7 @@ lines:
   # Lines inside an art (`within`), drawn from its founder down. Not printed on the chart.
   - {id: lu-songgao, name: "Lu Songgao's line", kind: line, within: xin-yi-liu-he-quan, startsAt: [lu-songgao]}
   - {id: li-zunsi, name: "Li Zunsi's line", kind: line, within: xin-yi-liu-he-quan, startsAt: [li-zunsi]}
+  - {id: song-guobin, name: "Song Guobin's line (Bengbu)", kind: line, within: xin-yi-liu-he-quan, startsAt: [song-guobin]}
   # Xingyi's two provincial branches, as Chinese Wikipedia and Baidu Baike (形意拳, 深州形意拳) name
   # Li Luoneng's Shanxi and Hebei students, and the styles inside each.
   - {id: shanxi-xingyi, name: Shanxi Xingyi, kind: branch, within: xing-yi-quan, startsAt: [che-yizhai, song-shirong, song-shide, li-guangheng]}
