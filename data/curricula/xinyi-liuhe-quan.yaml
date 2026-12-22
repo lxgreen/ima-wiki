@@ -17,6 +17,13 @@ sources:
   - {kind: forum, title: "Xinyiliuhequan curriculum (forum thread, posts by nicklinjm)", by: "the rum soaked fist forum", url: "https://rumsoakedfist.org/viewtopic.php?t=28059", year: 2019}
   - {kind: book, title: "拳道薪传丛书：心意传薪――心意六合拳实录 (Passing the Fire of Xinyi: A True Record of Xinyi Liuhe Quan), summary and table of contents on Baidu Baike", by: "Shi Xiaowu; 北京科学技术出版社, ISBN 978-7-5714-4798-4", year: 2026, url: "https://baike.baidu.com/item/%E6%8B%B3%E9%81%93%E8%96%AA%E4%BC%A0%E4%B8%9B%E4%B9%A6%EF%BC%9A%E5%BF%83%E6%84%8F%E4%BC%A0%E8%96%AA%E2%80%95%E2%80%95%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3%E5%AE%9E%E5%BD%95/67752045"}
   - {kind: book, title: "心意传薪——心意六合拳实录 (Passing the Fire of Xinyi), free preview on WeRead: prefaces, chapter 1, chapter 2 sections 1-3", by: "Shi Xiaowu; 北京科学技术出版社, ISBN 978-7-5714-4798-4", year: 2026, url: "https://weread.qq.com/web/reader/bc0322a0813abc32bg0117b3k45c322601945c48cce2e120"}
+  - {kind: article, title: "安徽宋门心意六合拳 – 宋国宾 (Song Guobin's Xinyi Liuhe Quan of Anhui)", by: "Wu Chanlong, Taiping Institute", year: 2021, url: "http://taipinginstitute.com/2021/08/05/%E5%AE%89%E5%BE%BD%E5%AE%8B%E9%97%A8%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3-%E5%AE%8B%E5%9B%BD%E5%AE%BE/"}
+  - {kind: article, title: "The Brilliance of the Chinese Longsword", by: "Jonathan Bluestein, Cook Ding's Kitchen", year: 2014, url: "https://cookdingskitchen.blogspot.com/2014/10/the-brilliance-of-chinese-longsword.html"}
+  - {kind: article, title: "梁红宣心意拳第9代传承人 (Liang Hongxuan, ninth-generation heir of Xinyi Quan)", by: "中华武术传承网", url: "https://www.zhwsccw.com/chuanchengren/316.html"}
+  - {kind: article, title: "The Great Swords of History, Part 3: chang dao, long saber and miao dao", by: "Wu Chanlong, Taiping Institute", year: 2026, url: "https://taipinginstitute.com/2026/09/06/the-great-swords-of-history-part-2-chang-dao-long-saber-and-miao-dao/"}
+  - {kind: book, title: "河南心意六合拳 (Henan Xinyi Liuhe Quan), table of contents on WeRead", by: "Li Rubo, Li Jianpeng; 北京科学技术出版社", year: 2016, url: "https://weread.qq.com/web/bookDetail/4ee323f071cc8a124ee1722"}
+  - {kind: article, title: "南阳水氏心意六合枪法有三教 (The three teachings of the Nanyang Shui family's Xinyi Liuhe spear)", by: "大枪 (Sina blog), reposted by 蓝笑", year: 2014, url: "https://blog.sina.com.cn/s/blog_4954f5830102v1ic.html"}
+  - {kind: article, title: "蚌埠心意六合拳传承人刘福田传 (Liu Futian, an heir of Bengbu Xinyi Liuhe Quan)", by: "Niu Xin, 银河悦读", year: 2026, url: "https://m.yinheyuedu.com/article/detail/54413"}
 sections:
   - name: Standing and stepping
     items:
@@ -58,6 +65,47 @@ sections:
   - name: Weapons
     items:
       - Xin Yi saber
+  - name: Weapons of Song Guobin's line (Bengbu, Anhui)
+    sources: [9]
+    note: "The weapons Wu Chanlong lists for Song Guobin's Xinyi Liuhe Quan, in his order; the list also has the two-section staff (二节棍, under Zhoukou below). English names are ours."
+    items:
+      - Liuhe single saber | 六合单刀
+      - Liuhe double sabers | 六合双刀
+      - Rolling saber | 滚堂刀
+      - Duanmen saber | 断门刀
+      - Three-section staff | 三节棍
+      - Big shaozi staff | 大梢子棍
+      - Small shaozi staff | 小梢子棍
+      - {name: Pole group spear, hanzi: 杆子群枪, note: "A paired set: staff against spear."}
+      - {name: Liuhe big spear, hanzi: 六合大枪, note: "Liu Futian's son Liu Yiqin competed with the big spear and the Xinyi Liuhe spear (Niu Xin) [15]."}
+      - {name: Double hooks group spear, hanzi: 双钩群枪, note: "A paired set: hook swords against spear."}
+      - {name: Single saber group spear, hanzi: 单刀群枪, note: "A paired set."}
+      - {name: Big saber group spear, hanzi: 大刀群枪, note: "A paired set."}
+      - {name: Wansheng miao dao, hanzi: 万胜苗刀, note: "Two long routines, with three small knives thrown from the waist (Bluestein) [10] [12]. The sources disagree on where Song Guobin's line got it: from Liu Fengming (Bluestein) [10]; from Yang Shaotong's Wansheng escort agency in Zhoukou (Liang Hongxuan's page) [11]; or from Republican-era Duliu miao dao teachers, since Zhoukou had no miao dao (Wu Chanlong) [12]."}
+      - {name: Shelong ji qiang, hanzi: 蛇龙戟枪, note: "Liang Hongxuan learned it from Liu Fengming from 1973 [11]."}
+  - name: Weapons in Li Rubo's Henan Xinyi Liuhe Quan
+    sources: [13]
+    note: "The weapon chapter of the 2016 book, in its order; it ends with the Liuhe big spear (六合大枪, above)."
+    items:
+      - Liuhe saber | 六合刀
+      - Five-element saber | 五行刀
+      - Xinyi saber | 心意刀
+      - Xinyi spear | 心意枪
+  - name: Spear of the Nanyang Shui family
+    sources: [14]
+    note: "The spear sets the post names for the Shui family of Deng county, Nanyang, whose spear it says rests mainly on Tang Dayong's method. English names are ours."
+    items:
+      - Big Liuhe spear | 大六合枪
+      - Middle Liuhe spear | 中六合枪
+      - Small Liuhe spear | 小六合枪
+      - Silk-reeling Liuhe spear | 缠丝六合枪
+      - Ten true forms spear | 十大真形枪
+      - Two dragons play with the pearl spear | 二龙戏珠枪
+      - {name: Group spear, hanzi: 群枪, note: "Also called the lone spear (独行枪)."}
+      - Green dragon leaves the sea spear | 青龙出海枪
+      - Liquan spear | 鲡泉枪
+      - Yue Fei's later ten spears | 岳飞后造十枪
+      - Eighteen true forms spear | 十八真形枪
   - name: Zhoukou methods
     sources: [7]
     note: "Named in Shi Xiaowu's book on Zhoukou Xinyi Liuhe Quan, which describes the two Zhoukou banks: the quick-step small frame (疾步小架) of the south bank and the passing-step big frame (过步大架) of the west bank. Only names not listed above; English names are ours."

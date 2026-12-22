@@ -2046,6 +2046,29 @@ sources:
     published: "Masters of the IMA blog (wulinmingshi.wordpress.com), 12 August 2009"
     foundAt: "https://wulinmingshi.wordpress.com/2009/08/12/pei-xirong/"
     changes: "Read on 2026-12-21, as the original of a Russian translation posted in Vladimir Amida's private Telegram group. Facts only."
+  - id: "taiping-song-guobin"
+    title: "安徽宋门心意六合拳 – 宋国宾 (Song Guobin's Xinyi Liuhe Quan of Anhui)"
+    creators: [Wu Chanlong (吴禅龙)]
+    published: "2021-08-05"
+    foundAt: "http://taipinginstitute.com/2021/08/05/%E5%AE%89%E5%BE%BD%E5%AE%8B%E9%97%A8%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3-%E5%AE%8B%E5%9B%BD%E5%AE%BE/"
+    changes: "Song Guobin's teachers and main disciples; the weapons of his Xinyi Liuhe Quan"
+  - id: "yinhe-liu-futian"
+    title: "蚌埠心意六合拳传承人刘福田传 (Liu Futian, an heir of Bengbu Xinyi Liuhe Quan)"
+    creators: [Niu Xin (钮欣)]
+    published: "2026-06-09"
+    foundAt: "https://m.yinheyuedu.com/article/detail/54413"
+    changes: "Liu Futian under Song Guobin from 1942; his sons and students, and their students"
+  - id: "zhwsccw-liang-hongxuan"
+    title: "梁红宣心意拳第9代传承人 (Liang Hongxuan, ninth-generation heir of Xinyi Quan)"
+    creators: [中华武术传承网 (zhwsccw.com)]
+    foundAt: "https://www.zhwsccw.com/chuanchengren/316.html"
+    changes: "Liang Hongxuan's teachers Jiang Anbo and Liu Fengming; the Wansheng miao dao and the shelong ji qiang"
+  - id: "taiping-miao-dao"
+    title: "The Great Swords of History, Part 3: chang dao, long saber and miao dao"
+    creators: [Wu Chanlong (吴禅龙)]
+    published: "2026-09-06"
+    foundAt: "https://taipinginstitute.com/2026/09/06/the-great-swords-of-history-part-2-chang-dao-long-saber-and-miao-dao/"
+    changes: "The Wansheng miao dao of Bengbu as Song Guobin's line passes it; the author's own source of it"
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3160,6 +3183,27 @@ people:
   - {id: "dong-wenxiu"}
   - {id: "huang-boshou"}
   - {id: "jane-yao"}
+  - {id: "he-shuncheng"}
+  - {id: "chu-yanyu"}
+  - {id: "li-wenbiao-2"}
+  - {id: "meng-qinghe"}
+  - {id: "li-kejian"}
+  - {id: "tang-xueying"}
+  - {id: "liu-futian"}
+  - {id: "jiang-anbo"}
+  - {id: "li-xinggong"}
+  - {id: "di-longgui"}
+  - {id: "sun-jinxiang"}
+  - {id: "liu-yiqin"}
+  - {id: "liu-xiaohu"}
+  - {id: "qian-yuanlin"}
+  - {id: "zhang-hui-xinyi"}
+  - {id: "zhou-wenjie"}
+  - {id: "hu-junliu"}
+  - {id: "ye-yating"}
+  - {id: "liang-hongxuan"}
+  - {id: "liu-boqun"}
+  - {id: "wu-chanlong"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -3217,7 +3261,7 @@ links:
   - {teacher: "mai-zhuangtu", student: "ding-zhaoxiang", kind: "disciple", note: "Also: cfi-xinyi-liuhe. Also: bdbk-mai-zhuangtu. Also: xy-chuanxin (Figure 1-4, the line of Zhang Zhicheng)."}
   - {teacher: yuan-fengyi, student: xu-wenzhong, kind: disciple}
   - {teacher: "yuan-fengyi", student: "yang-dianqing", kind: "disciple", note: "Also: cfi-xinyi-liuhe (one of his four best-known students). Also: bdbk-mai-zhuangtu, zhwp-xinyi-liuhe. Also: xy-chuanxin."}
-  - {teacher: "yuan-fengyi", student: "song-guobin", kind: "disciple", note: "Also: cfi-xinyi-liuhe (one of his four best-known students). Also: bdbk-mai-zhuangtu. Also: xy-chuanxin (Yang Xiangquan's preface: his sworn brother Lu Songgao introduced him to Yuan Fengyi)."}
+  - {teacher: "yuan-fengyi", student: "song-guobin", kind: "disciple", note: "Also: cfi-xinyi-liuhe (one of his four best-known students). Also: bdbk-mai-zhuangtu. Also: xy-chuanxin (Yang Xiangquan's preface: his sworn brother Lu Songgao introduced him to Yuan Fengyi). Also: taiping-song-guobin (introduced by his sworn brother Lu Songgao)."}
   - {teacher: "yuan-fengyi", student: "shang-xueli", kind: "disciple", note: "Also: cfi-xinyi-liuhe (one of his four best-known students). Also: bdbk-mai-zhuangtu, zhwp-xinyi-liuhe. Also: xy-chuanxin."}
   - {teacher: yuan-fengyi, student: mai-jinkui, kind: disciple}
   - {teacher: "yuan-fengyi", student: "lu-songgao", kind: "disciple", note: "Also: cfi-xinyi-liuhe (one of his four best-known students). Also: tl-lu-songgao, tl-tradition. Also: bdbk-mai-zhuangtu, zhwp-xinyi-liuhe. Also: xy-chuanxin."}
@@ -3760,7 +3804,7 @@ links:
   - {teacher: "gong-zhongxiang", student: "franklin-fick", kind: "student", source: "cdk-authentic-xingyi", note: "Fick translated his teacher's book."}
   - {teacher: "wang-shujin", student: "ellis-amdur", kind: "student", source: "cdk-reminiscing", note: "From 1977."}
   - {teacher: "yu-yongnian", student: "lam-kam-chuen", kind: "uncertain", source: "cdk-yiquan-essentials", note: "Disputed. The post calls him a student or a grand-student of Yu Yongnian."}
-  - {teacher: "liu-fengming", student: "song-guobin", kind: "disciple", source: "cdk-longsword", note: "Xinyi Liuhe miao dao."}
+  - {teacher: "liu-fengming", student: "song-guobin", kind: "disciple", source: "cdk-longsword", note: "Xinyi Liuhe miao dao. Other readings of where the Wansheng miao dao came from: Yang Shaotong's Wansheng escort agency, brought by Song to Bengbu in 1914, with Liu Fengming teaching it in the 1930s [zhwsccw-liang-hongxuan]; or Republican-era Duliu miao dao teachers, since Zhoukou had none [taiping-miao-dao]."}
   - {teacher: "song-huchen", student: "li-xuzhou", kind: "student", source: "iaw-li-xuzhou", note: "Accepted him as a student; Li had also been taught by Song Shirong himself."}
   - {teacher: "li-guoliang", student: "nitzan-oren", kind: "informal", source: "iaw-retrospect", note: "Checked and corrected his standing and short power on a visit to Tianjin; iaw-about says Oren had personal guidance from Zhou's teachers."}
   - {teacher: "li-xuzhou", student: "xu-fanzeng", kind: "student", source: "iaw-li-xuzhou"}
@@ -4237,7 +4281,7 @@ links:
   - {teacher: "yuan-changqing", student: "shang-qinghai", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
   - {teacher: "yuan-changqing", student: "he-youzeng", kind: "student", source: "xy-chuanxin", note: "Section 2 of chapter 1, the line Ma Xiaoliang gave the author. Written in the same column as Yuan Hongliang, after Yuan Changqing."}
   - {teacher: "gai-guocheng", student: "shi-xiaowu", kind: "student", source: "xy-chuanxin", note: "The author's preface: taught him the boxing of both Zhoukou banks, Henan and Hexi, holding nothing back."}
-  - {teacher: "yang-shaotong", student: "song-guobin", kind: "other-art", source: "xy-chuanxin", note: "Yang Xiangquan's preface: Tantui and Shaolin boxing, at the Wansheng escort agency in Zhoukou, before Xinyi."}
+  - {teacher: "yang-shaotong", student: "song-guobin", kind: "other-art", source: "xy-chuanxin", note: "Yang Xiangquan's preface: Tantui and Shaolin boxing, at the Wansheng escort agency in Zhoukou, before Xinyi. Also: taiping-song-guobin (Tantui, Shaolin and Xiaozi quan). Also: taiping-miao-dao (from 1894, at twelve, at the Wansheng escort agency in Zhoukou)."}
   - {teacher: "li-zunsi", student: "yao-jinsong", kind: "student", source: "xy-chuanxin", note: "Chapter 1, section 1."}
   - {teacher: "ma-renshan", student: "shi-xiaowu", kind: "informal", source: "xy-chuanxin", note: "Chapter 2, section 2: he gave the author pointers and recited his grandfather's manual."}
   - {teacher: "wang-fulai", student: "paolo-magagnato", kind: "student", source: "rsf-welcome-rum-soaked-fist-3", note: "lightingbolt: Also Guo Guizhi."}
@@ -4472,3 +4516,24 @@ links:
   - {teacher: "huang-boshou", student: "pei-xirong", kind: "informal", source: "wlms-pei-xirong", note: "Pointers in Shanghai."}
   - {teacher: "hu-yaozhen", student: "pei-xirong", kind: "informal", source: "wlms-pei-xirong", note: "Pointers in Shanghai."}
   - {teacher: "pei-xirong", student: "jane-yao", kind: "student", source: "wlms-pei-xirong", note: "Teaches in the USA."}
+  - {teacher: "song-guobin", student: "he-shuncheng", kind: "disciple", source: "taiping-song-guobin", note: "Named among his main disciples."}
+  - {teacher: "song-guobin", student: "chu-yanyu", kind: "disciple", source: "taiping-song-guobin", note: "Named among his main disciples."}
+  - {teacher: "song-guobin", student: "li-wenbiao-2", kind: "disciple", source: "taiping-song-guobin", note: "Named among his main disciples. Not the bagua teacher of the same name."}
+  - {teacher: "song-guobin", student: "meng-qinghe", kind: "disciple", source: "taiping-song-guobin", note: "Named among his main disciples."}
+  - {teacher: "song-guobin", student: "li-kejian", kind: "disciple", source: "taiping-song-guobin"}
+  - {teacher: "song-guobin", student: "tang-xueying", kind: "disciple", source: "taiping-song-guobin"}
+  - {teacher: "song-guobin", student: "liu-futian", kind: "disciple", source: "taiping-song-guobin", note: "Also: yinhe-liu-futian (from 1942)."}
+  - {teacher: "song-guobin", student: "jiang-anbo", kind: "disciple", source: "taiping-song-guobin"}
+  - {teacher: "song-guobin", student: "li-xinggong", kind: "disciple", source: "taiping-song-guobin"}
+  - {teacher: "song-guobin", student: "di-longgui", kind: "disciple", source: "taiping-song-guobin"}
+  - {teacher: "liu-futian", student: "sun-jinxiang", kind: "disciple", source: "yinhe-liu-futian"}
+  - {teacher: "liu-futian", student: "liu-yiqin", kind: "student", source: "yinhe-liu-futian", note: "Family. His second son; big spear and the Xinyi Liuhe spear among his events."}
+  - {teacher: "liu-futian", student: "liu-xiaohu", kind: "student", source: "yinhe-liu-futian", note: "Family. His third son; double broadswords."}
+  - {teacher: "liu-yiqin", student: "qian-yuanlin", kind: "student", source: "yinhe-liu-futian"}
+  - {teacher: "qian-yuanlin", student: "zhang-hui-xinyi", kind: "student", source: "yinhe-liu-futian"}
+  - {teacher: "qian-yuanlin", student: "zhou-wenjie", kind: "student", source: "yinhe-liu-futian"}
+  - {teacher: "qian-yuanlin", student: "hu-junliu", kind: "student", source: "yinhe-liu-futian"}
+  - {teacher: "qian-yuanlin", student: "ye-yating", kind: "student", source: "yinhe-liu-futian"}
+  - {teacher: "jiang-anbo", student: "liang-hongxuan", kind: "student", source: "zhwsccw-liang-hongxuan", note: "From 1961: Tantui, Xinyi Liuhe Quan and weapons. The page calls Jiang a senior disciple of Song Guobin."}
+  - {teacher: "liu-fengming", student: "liang-hongxuan", kind: "student", source: "zhwsccw-liang-hongxuan", note: "From 1973: Wansheng miao dao, shelong ji qiang and other arts; the page says Liu certified him in writing."}
+  - {teacher: "liu-boqun", student: "wu-chanlong", kind: "informal", source: "taiping-miao-dao", note: "Wansheng miao dao, learned casually; the page puts Liu Boqun in Song Guobin's line."}
