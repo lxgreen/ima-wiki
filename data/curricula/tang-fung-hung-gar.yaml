@@ -1,0 +1,30 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: tang-fung-hung-gar
+name: Tang Fung Hung Ga
+alsoKnownAs: [Dang Fong Hung Gar, Yee Shung Ga]
+family: Southern arts
+summary: The forms of the Tang Fung line as one of its schools, Heroes of Hung Ga, lists them. The page does not group them; hand forms and weapons are split here by the page's own descriptions. Spellings as the school prints them.
+taughtIn:
+  - {lineage: hung-gar, line: tang-fung}
+sources:
+  - {kind: school, title: Forms, by: Heroes of Hung Ga (Yee Shung Ga), url: "https://www.yeeshungga.com/our-style/forms"}
+sections:
+  - name: Hand forms
+    sources: [1]
+    items:
+      - Gung Ji Fook Fu Kuen
+      - {name: Fu Hok Seurng Ying Kuen, note: "Tiger and crane double pattern."}
+      - {name: Ng Ying Kuen, note: "Five animals."}
+      - {name: Tiet Sin Kuen, note: "Iron wire."}
+      - Dat Mo Yit Gung Ging
+  - name: Weapons
+    sources: [1]
+    items:
+      - Hang Yuet Darn Do
+      - {name: Ng Lung Ba Gwa Gwan, note: "Fifth brother eight trigram pole."}
+      - Ji Mo Seung Dao
+      - {name: Ng Lung Ba Gwa Cheung, note: "Fifth brother eight trigram spear."}
+      - {name: Chuen Choy Dai Do, note: "Kwan do."}
+      - Yu Ga Dai Pa
+      - {name: Ngauh Gwat Sin, note: "Beef bone fan; the school says Tang Fung made it."}
