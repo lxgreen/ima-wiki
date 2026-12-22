@@ -1,0 +1,18 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: zheng-manqing-taijiquan
+name: Zheng Manqing's Yang style
+hanzi: 鄭子太極拳
+alsoKnownAs: [Cheng Man-ch'ing tai chi, Yang style 37 postures, Zheng Manqing short form]
+family: Internal arts
+summary: The shortened Yang form that Zheng Manqing made after studying with Yang Chengfu, and his push hands.
+taughtIn:
+  - {lineage: taijiquan, line: zheng-manqing-37}
+sources:
+  - {kind: reference, title: Zheng Manqing, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Zheng_Manqing"}
+  - {kind: article, title: Professor Zheng Manqing and the 37 Posture Yang Style Tai Chi Form, by: "Nick Scrima, Kung Fu Today", year: 2025, url: "https://www.kungfutoday.com/professor-zheng-manqing-and-the-37-posture-yang-style-tai-chi-form/"}
+sections:
+  - name: Form
+    items: [{name: Yang style taijiquan in thirty-seven postures, note: "His own name for the short form [1] [2]."}]
+  - name: Two-person work
+    items: [{name: Push hands (tuishou), note: "[2]"}]

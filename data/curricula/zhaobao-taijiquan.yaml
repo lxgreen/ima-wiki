@@ -1,0 +1,22 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: zhaobao-taijiquan
+name: Zhaobao Taijiquan
+hanzi: 趙堡太極拳
+alsoKnownAs: [Zhaobao tai chi, Zhaobao Jia]
+family: Internal arts
+summary: The taijiquan of Zhaobao village, Henan. One set, practised in a big and a small frame and at three heights, with a Daoist neigong.
+taughtIn:
+  - {lineage: taijiquan, line: zhaobao}
+sources:
+  - {kind: reference, title: Zhaobao tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Zhaobao_tai_chi"}
+sections:
+  - name: The set (Zhaobao Jia)
+    items:
+      - Big frame
+      - {name: Small frame, note: "The refined version of the set."}
+  - name: Three heights
+    note: "The same set at three heights; the middle frame is taught first."
+    items: [Middle frame (Renpan Jia), Low frame (Pangong Jia), High frame (Daili Jia)]
+  - name: Internal work
+    items: [{name: Neigong, note: "Based on Daoist practice."}]
