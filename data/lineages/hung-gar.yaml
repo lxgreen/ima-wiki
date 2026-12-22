@@ -399,6 +399,17 @@ sources:
     published: "Brennan Translation, 2025-11-03"
     foundAt: "https://brennantranslation.wordpress.com/2025/11/03/collected-mantis-boxing-articles/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "phk-hing-chao-lam-family"
+    title: "The Lam family: three generations of Hung Kyun"
+    creators: ["Hing Chao", "Viktor Nordgren (translator)"]
+    published: "2013-06-01"
+    foundAt: "https://practicalhungkyun.com/2016/10/the-lam-family-three-generations-of-hung-kyun/"
+    changes: "Lam Sai Wing's teachers as the Tit Sin Kyun manual and Lam Jou name them, and the forms of the Lam family line. First in Ming Pao Weekly 2325."
+  - id: "ysg-tang-fung"
+    title: "Lineage: Tang Fung, and Forms"
+    creators: ["Heroes of Hung Ga (Yee Shung Ga)"]
+    foundAt: "https://www.yeeshungga.com/our-style/lineage/tangfung.html"
+    changes: "A school of the Tang Fung line: his teachers, and the forms it teaches (forms page https://www.yeeshungga.com/our-style/forms)."
   - id: "laufamily-hk"
     title: "Lau Family Hung Gar: the Lau family, forms and weapons"
     creators: ["Lau Family Hung Gar (laufamily.hk)"]
@@ -503,6 +514,11 @@ people:
   - {id: "raymond-wong"}
   - {id: "michael-dillard"}
   - {id: "yu-juchuan"}
+  - {id: "bak-sing-hong"}
+  - {id: "jung-hung-saan"}
+  - {id: "lam-geui-chung"}
+  - {id: "wong-yau"}
+  - {id: "yuen-yin"}
   - {id: "lau-bou-sing"}
   - {id: "jeung-yun"}
   - {id: "sou-gim-sang"}
@@ -514,13 +530,13 @@ links:
   - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5. Also: zhwp-wong-fei-hung."}
   - {teacher: "tit-kiu-saam", student: "lam-fuk-sing", kind: "disciple", source: "s12", note: "Also: S13. Also: bdbk-lam-fuk-sing."}
   - {teacher: "lam-fuk-sing", student: "wong-fei-hung", kind: "disciple", source: "s12", note: "Also: S13, S14. Iron Wire form at age 13 [S14]. Also: zhwp-wong-fei-hung, bdbk-lam-fuk-sing (in 1871, in thanks for being rescued)."}
-  - {teacher: "wong-fei-hung", student: "lam-sai-wing", kind: "student", source: "s14", note: "Also: zhwp-lam-sai-wing."}
+  - {teacher: "wong-fei-hung", student: "lam-sai-wing", kind: "student", source: "s14", note: "Also: zhwp-lam-sai-wing. Also: phk-hing-chao-lam-family (called his closed-door student; the translator's note doubts a formal tie)."}
   - {teacher: "wong-fei-hung", student: "leung-foon", kind: "student", source: "s14", note: "Also: bdbk-leung-foon (his first student)."}
-  - {teacher: "wong-fei-hung", student: "dang-fong", kind: "student", source: "s14", note: "Also: bdbk-dang-fong."}
+  - {teacher: "wong-fei-hung", student: "dang-fong", kind: "student", source: "s14", note: "Also: bdbk-dang-fong. Also: ysg-tang-fung (called his close disciple)."}
   - {teacher: "wong-fei-hung", student: "ling-wan-kai", kind: "student", source: "s14"}
-  - {teacher: "wu-kam-sing", student: "lam-sai-wing", kind: "student", source: "s16", note: "Lam Sai-wing also learned from family members and others (unnamed). Also: zhwp-lam-sai-wing."}
-  - {teacher: "lam-sai-wing", student: "lam-cho", kind: "student", source: "s16", succession: true, note: "Family. Also: S17. Adopted nephew/successor. Only Lam Cho's dates carry a ✔ mark; the relationship is unmarked. Also: kfm-buck-sam-kong-what-do."}
-  - {teacher: "lam-cho", student: "lam-chun-fai", kind: "student", source: "s17", note: "Family. Son. Also: kfm-we-are-bruce-lee-at (Family; Son; called the present Hung Gar grandmaster). Also: kfm-hung-gar-lineage-2."}
+  - {teacher: "wu-kam-sing", student: "lam-sai-wing", kind: "student", source: "s16", note: "Lam Sai-wing also learned from family members and others (unnamed). Also: zhwp-lam-sai-wing. Also: phk-hing-chao-lam-family (spelled Wu Gam Sing)."}
+  - {teacher: "lam-sai-wing", student: "lam-cho", kind: "student", source: "s16", succession: true, note: "Family. Also: S17. Adopted nephew/successor. Only Lam Cho's dates carry a ✔ mark; the relationship is unmarked. Also: kfm-buck-sam-kong-what-do. Also: phk-hing-chao-lam-family (uncle and nephew)."}
+  - {teacher: "lam-cho", student: "lam-chun-fai", kind: "student", source: "s17", note: "Family. Son. Also: kfm-we-are-bruce-lee-at (Family; Son; called the present Hung Gar grandmaster). Also: kfm-hung-gar-lineage-2. Also: phk-hing-chao-lam-family (father and son)."}
   - {teacher: "lam-sai-wing", student: "chan-hon-chung", kind: "student", source: "s12", note: "Also: S16."}
   - {teacher: "lam-sai-wing", student: "chiu-kow", kind: "disciple", source: "s12", note: "Also: S16. Also: cdk-chiu-wai."}
   - {teacher: "chiu-kow", student: "chiu-chi-ling", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described."}
@@ -593,6 +609,11 @@ links:
   - {teacher: "wong-kei-ying", student: "wong-bil-hong", kind: "student", source: "kfm-attn-gwa-sow-chop", note: "Born 1841 by the post; later Wong Fei Hung."}
   - {teacher: "cheung-shiu-pui", student: "michael-dillard", kind: "student", source: "tdb-zhengyi-or-quanzhen", note: "Tosti: The poster's teacher."}
   - {teacher: "wong-yan-lam", student: "yu-juchuan", kind: "student", source: "brennan-collected-mantis-articles", note: "Yu Juchuan, Huang Hanxun's uncle, learned from many Guangdong teachers, Wang Yinlin among them."}
+  - {teacher: "bak-sing-hong", student: "lam-sai-wing", kind: "student", source: "phk-hing-chao-lam-family", note: "Named among his teachers in the Tit Sin Kyun manual, as Cheung Biu Wan reads it."}
+  - {teacher: "jung-hung-saan", student: "lam-sai-wing", kind: "student", source: "phk-hing-chao-lam-family", note: "Named among his teachers in the Tit Sin Kyun manual, as Cheung Biu Wan reads it."}
+  - {teacher: "lam-geui-chung", student: "lam-sai-wing", kind: "student", source: "phk-hing-chao-lam-family", note: "Named as his teacher by Lam Jou."}
+  - {teacher: "wong-yau", student: "dang-fong", kind: "student", source: "ysg-tang-fung", note: "Taught him Hung Ga in his youth."}
+  - {teacher: "yuen-yin", student: "dang-fong", kind: "student", source: "ysg-tang-fung", note: "Taught him Hung Ga in his youth."}
   - {teacher: "lau-bou-sing", student: "lau-cham", kind: "student", source: "laufamily-hk", note: "His uncle; taught him first."}
   - {teacher: "jeung-yun", student: "lau-cham", kind: "student", source: "laufamily-hk", note: "Taught him the Tiger Crane Double form, as an elder brother of the school."}
   - {teacher: "jeung-yun", student: "sou-gim-sang", kind: "student", source: "laufamily-hk", note: "Taught him the Tiger Crane Double form at Lam Sai Wing's request."}
