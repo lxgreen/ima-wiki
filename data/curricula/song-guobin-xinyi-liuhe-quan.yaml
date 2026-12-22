@@ -1,0 +1,44 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: song-guobin-xinyi-liuhe-quan
+name: Song Guobin's Xinyi Liuhe Quan (Bengbu)
+hanzi: 宋门心意六合拳
+alsoKnownAs: [Song school Xinyi Liuhe Quan, Bengbu Xinyi Liuhe Quan, Anhui Song school Xinyi]
+family: Internal arts
+summary: The Xinyi Liuhe Quan that Song Guobin taught in Bengbu, Anhui, from Yuan Fengyi, with the Tantui, Shaolin and weapons he learned at the Wansheng escort agency. Many weapon sets and paired spear sets, and the Wansheng miao dao.
+taughtIn:
+  - {lineage: xingyi-xinyi, line: song-guobin}
+sources:
+  - {kind: article, title: "安徽宋门心意六合拳 – 宋国宾 (Song Guobin's Xinyi Liuhe Quan of Anhui)", by: "Wu Chanlong, Taiping Institute", year: 2021, url: "http://taipinginstitute.com/2021/08/05/%E5%AE%89%E5%BE%BD%E5%AE%8B%E9%97%A8%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3-%E5%AE%8B%E5%9B%BD%E5%AE%BE/"}
+  - {kind: article, title: "The Brilliance of the Chinese Longsword", by: "Jonathan Bluestein, Cook Ding's Kitchen", year: 2014, url: "https://cookdingskitchen.blogspot.com/2014/10/the-brilliance-of-chinese-longsword.html"}
+  - {kind: article, title: "梁红宣心意拳第9代传承人 (Liang Hongxuan, ninth-generation heir of Xinyi Quan)", by: "中华武术传承网", url: "https://www.zhwsccw.com/chuanchengren/316.html"}
+  - {kind: article, title: "The Great Swords of History, Part 3: chang dao, long saber and miao dao", by: "Wu Chanlong, Taiping Institute", year: 2026, url: "https://taipinginstitute.com/2026/09/06/the-great-swords-of-history-part-2-chang-dao-long-saber-and-miao-dao/"}
+  - {kind: article, title: "蚌埠心意六合拳传承人刘福田传 (Liu Futian, an heir of Bengbu Xinyi Liuhe Quan)", by: "Niu Xin, 银河悦读", year: 2026, url: "https://m.yinheyuedu.com/article/detail/54413"}
+  - {kind: reference, title: 宋国宾, by: Baidu Baike, url: "https://baike.baidu.com/item/%E5%AE%8B%E5%9B%BD%E5%AE%BE/4678584"}
+  - {kind: article, title: "万胜苗刀传人 武林高手梁红宣 (Liang Hongxuan, heir of the Wansheng miao dao)", by: "Ma Linzhang, 全球功夫网", year: 2011, url: "http://www.qqgfw.com/news_1info.aspx?news_1typeid=22&news_1id=9699"}
+  - {kind: article, title: "在安徽的蚌埠市，流傳著一支古老而神秘的拳術——心意六合拳 (Xinyi Liuhe Quan in Bengbu, Anhui)", by: 武學國際, year: 2018, url: "https://kknews.cc/culture/vknyy3l.html"}
+sections:
+  - name: Barehand
+    sources: [8]
+    note: "What Song's heir Li Wenbiao passed to Xu Yunjie, as Xu's student writes. Song taught most of his students the ten Tantui lines and paired weapon sets, and only Li Wenbiao the whole Xinyi Liuhe Quan."
+    items: [Ten big forms | 十大形, Single postures | 單盤式, Four postures as you wish | 四勢如意, Three returns and nine turns | 三回九轉, Nine nines return to one | 九九歸一, Four ba hammer | 四把錘, Ten lines of Tantui | 十趟彈腿]
+  - name: Weapons
+    sources: [1]
+    note: "The weapons Wu Chanlong lists for Song Guobin's Xinyi Liuhe Quan, in his order; with the two-section staff. English names are ours."
+    items:
+      - Liuhe single saber | 六合单刀
+      - Liuhe double sabers | 六合双刀
+      - Rolling saber | 滚堂刀
+      - Duanmen saber | 断门刀
+      - Two-section staff | 二节棍
+      - Three-section staff | 三节棍
+      - Big shaozi staff | 大梢子棍
+      - Small shaozi staff | 小梢子棍
+      - {name: Pole group spear, hanzi: 杆子群枪, note: "A paired set: staff against spear."}
+      - {name: Liuhe big spear, hanzi: 六合大枪, note: "Liu Futian's son Liu Yiqin competed with the big spear and the Xinyi Liuhe spear (Niu Xin) [5]."}
+      - {name: Double hooks group spear, hanzi: 双钩群枪, note: "A paired set: hook swords against spear."}
+      - {name: Single saber group spear, hanzi: 单刀群枪, note: "A paired set."}
+      - {name: Big saber group spear, hanzi: 大刀群枪, note: "A paired set."}
+      - {name: Wansheng miao dao, hanzi: 万胜苗刀, note: "Two long routines, with three small knives thrown from the waist (Bluestein) [2] [4]. The sources disagree on where Song Guobin's line got it: from Liu Fengming (Bluestein) [2], whom Baidu Baike instead calls Song's disciple [6]; from Yang Shaotong's Wansheng escort agency in Zhoukou (Liang Hongxuan's page) [3], where Baidu Baike says Song got the Wansheng saber method [6]; or from Republican-era Duliu miao dao teachers, since Zhoukou had no miao dao (Wu Chanlong) [4]."}
+      - {name: Wansheng miao dao against long spear, hanzi: 万胜苗刀对长标枪, note: "A paired set Liang Hongxuan is shown in [7]."}
+      - {name: Shelong ji qiang, hanzi: 蛇龙戟枪, note: "Liang Hongxuan learned it from Liu Fengming from 1973 [3]."}
