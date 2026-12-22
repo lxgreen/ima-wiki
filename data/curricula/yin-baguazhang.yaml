@@ -1,0 +1,44 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yin-baguazhang
+name: Yin style Baguazhang
+hanzi: 尹氏八卦掌
+alsoKnownAs: [Yin Fu Baguazhang]
+family: Internal arts
+summary: The Baguazhang of Yin Fu's lines as Wikipedia gathers them. Xie Peiqi's eight animal systems with standing, turning, striking and changing; Xu Shixi's palm sets, the sixty-four hands and weapons.
+taughtIn:
+  - {lineage: baguazhang, line: yin}
+sources:
+  - {kind: reference, title: Yin-style baguazhang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Yin-style_baguazhang"}
+sections:
+  - name: Four kinds of training (He Jinbao)
+    note: "As He Jinbao describes the training of Xie Peiqi's line."
+    items: [{name: Standing, note: "Nine static postures."}, Turning, {name: Striking, note: "One-, two- and three-step drilling."}, Changing]
+  - name: Eight animal systems (Xie Peiqi)
+    note: "Each animal with its characteristic movement."
+    items:
+      - {name: Lion, note: "Linking the forms."}
+      - {name: Snake, note: "Moving with the force."}
+      - {name: Bear, note: "Turning the back."}
+      - {name: Dragon, note: "Lifting and upholding."}
+      - {name: Phoenix, note: "Windmill."}
+      - {name: Rooster, note: "Reclining step."}
+      - {name: Unicorn, note: "Reversing the body."}
+      - {name: Monkey, note: "Compacting the body."}
+      - Penetrating palm
+      - Backhand
+  - name: Other methods of the Yin lines
+    items: [Cao Zhongsheng's sixty-four palms, Gong Baotian's Luohan forms, Hand hardening, Iron bracelet qinna]
+  - name: Xu Shixi's line
+    note: "Through Li Baosen and Zhang Qinglian."
+    items:
+      - {name: Shaolin basics, items: [Si Ping Quan | 四平拳, Luohan Quan | 羅漢拳, Jingang Quan | 金剛拳]}
+      - {name: Palm sets, items: [Eight postures palms | 八式掌, {name: Eight old palms, hanzi: 八手老掌, note: "Also 八掌, the mother palms."}, {name: Eight forms palms, hanzi: 八形掌, note: "Also 八行掌."}]}
+      - {name: Sixty-four hands, hanzi: 六十四手, note: "Sixteen groups of four: 沖穿磨雲, 勾掃雕劈, 拌索披肩, 掀閃碰靠, 推託帶領, 崩掛提按, 翻轉摔拋, 虛空元實, 搬攔截扣, 俘揉沉垂, 橫豁順挑, 蹬踹踢腳, 沾粘綿纏, 隨掳踏擠, 進退端撮, 镸短接拿."}
+      - Fast wrestling | 快跤
+      - Qinna
+      - Bagua Taiji
+      - Dantian rotation | 丹田運轉
+      - Daoyin and qigong
+  - name: Weapons of Xu Shixi's line
+    items: [Broadsword, Straight sword, Staff, Spear, Chain whip, Bagua broadsword, Zi Wu Ji Zhua Yuan Yang Yue | 子午雞爪鴛鴦鉞, Night-fighting eight-directions knives]

@@ -1535,6 +1535,11 @@ sources:
     published: "2000"
     foundAt: "https://www.ycgf.org/Articles/Yin-BG/arti_YBG_1.htm"
     changes: "Yin Fu's leading disciples; Ma Gui, Gao Kexing and Han Muxia as Wang Peisheng's teachers"
+  - id: "chiflow-jiang-rongqiao"
+    title: "Abridged Biography of Jiang Rong Qiao"
+    creators: [chiflow.com (author not named)]
+    foundAt: "https://chiflow.com/html/bio_JiangRongQiao.htm"
+    changes: "Jiang Rongqiao's teachers (Zhang Zhaodong, Li Cunyi, Chen Yushan, his father and uncle) and students; his bagua forms and weapons"
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1542,7 +1547,7 @@ linkKinds:
   legendary: "A traditional attribution the research marks as legend."
   uncertain: "Disputed: sources disagree whether this link existed (marked \"Disputed.\" in the note)."
   exchange: "No teacher and no student: a disputed or informal claim running against a teacher link (the note says which way)."
-  other-art: "Not used in this lineage."
+  other-art: "A teacher from another art (the note names it)."
 
 lines:
   - {id: "yin", name: "Yin style", startsAt: ["yin-fu"]}
@@ -1562,6 +1567,8 @@ lines:
   - {id: "tang-shou-tao", name: "Yizong Tang Shou Tao", kind: style, startsAt: ["hong-yixiang"]}
 
   - {id: "yang-family", name: "Yang family Baguazhang", startsAt: ["yang-jixing"]}
+  - {id: "jiang", name: "Jiang style", startsAt: ["jiang-rongqiao"]}
+  - {id: "gong-baotian", name: "Gong Baotian Baguazhang", within: "yin", startsAt: ["gong-baotian"]}
 
 people:
   - {id: "dong-haichuan", died: 1882, note: "Years: born 1797 [S2][S7][S21]; 1797 or 1813 [S3]; around 1813 per Kang Gewu as reported by Judkins [S17]; 1798 [S11]. Died 25 Oct 1882 in Beijing [S3][S21]; winter 1882 [S4]. Earliest historically attested figure of bagua; served as a eunuch in a prince's household (Prince Su's palace per the 1883 stele [S4]); began teaching 1874 per [S8]. His teacher is unknown/unverifiable [S13][S14][S8]. Sun Lutang (1916/17): Dong met \"a unique man\" in Anhui [S13]. Per Kang Gewu he studied Ba Fan Quan with a cousin [S9][S17]. About 1813 with 1815 in Vercammen's thesis; says early documents name no teacher [tl-dong-haichuan]. 1797–1882 [zhwp-dong-haichuan][bdbk-dong-haichuan]; about 1797, or 1813, to 1882 [bdbk-wenan-baguazhang]. Baguazhang is on the national intangible heritage list (VI-25, 2008) [bdbk-baguazhang][bdbk-wenan-baguazhang]."}
@@ -2093,6 +2100,19 @@ people:
   - {id: "zhang-xueliang"}
   - {id: "cui-yugui"}
   - {id: "yang-junfeng"}
+  - {id: "chen-yushan"}
+  - {id: "jiang-fatai"}
+  - {id: "jiang-detai"}
+  - {id: "zou-shuxian"}
+  - {id: "ji-yuansong"}
+  - {id: "yang-bangtai"}
+  - {id: "huan-dehai"}
+  - {id: "pei-xirong"}
+  - {id: "cao-gong"}
+  - {id: "lu-yongcai"}
+  - {id: "wan-tiansheng"}
+  - {id: "jiang-zhongyi"}
+  - {id: "jiang-zhongtao"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2139,7 +2159,7 @@ links:
   - {teacher: "yin-fu", student: "gong-baozhai", kind: "uncertain", source: "s2", note: "Listed under the Yin line [S2]. Chinese Wikipedia gives Gong Baozhai's birth as 2 December 1906 [zhwp-gong-baozhai], three years before Yin Fu's death [zhwp-yin-fu]; he learned from Gong Baotian [rsf-gong-baozhai][zhwp-gong-baozhai]."}
   - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]. Also: zhwp-gong-baotian."}
   - {teacher: "liu-qilan", student: "zhang-zhankui", kind: "student", source: "s2", note: "Xingyi, not bagua."}
-  - {teacher: "zhang-zhankui", student: "jiang-rongqiao", kind: "student", source: "s21"}
+  - {teacher: "zhang-zhankui", student: "jiang-rongqiao", kind: "student", source: "s21", note: "Also: chiflow-jiang-rongqiao (his main teacher, eighteen years)."}
   - {teacher: "zhang-zhankui", student: "han-muxia", kind: "student", source: "s21", note: "Also: zhwp-zhang-zhankui, bdbk-zhang-zhankui."}
   - {teacher: "li-cunyi", student: "shang-yunxiang", kind: "student", source: "s21"}
   - {teacher: "li-cunyi", student: "huang-bonian", kind: "student", source: "s21"}
@@ -2732,3 +2752,19 @@ links:
   - {teacher: "cheng-youxin", student: "liu-tanfeng", kind: "student", source: "ljr-wuhun-cheng", note: "Received Cheng Youxin's teaching."}
   - {teacher: "yin-fu", student: "yang-junfeng", kind: "disciple", source: "ycgf-yin-fu", note: "Nicknamed Ciqi Yang; the page romanises him Yang Zunfang. Also: ycgf-yin-bagua-intro."}
   - {teacher: "yin-fu", student: "zeng-xingsan", kind: "disciple", source: "ycgf-yin-fu", note: "The page gives him as Zeng Zengqi, also called Zeng Shengsan."}
+  - {teacher: "li-cunyi", student: "jiang-rongqiao", kind: "student", source: "chiflow-jiang-rongqiao", note: "Six years, not as an inner-door student."}
+  - {teacher: "chen-yushan", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His uncle: Mizong whip, sword, spear and qinna."}
+  - {teacher: "jiang-fatai", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His father: Mizong quan."}
+  - {teacher: "jiang-detai", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His uncle: Mizong quan."}
+  - {teacher: "jiang-rongqiao", student: "sha-guozheng", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "zou-shuxian", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "ji-yuansong", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "yang-bangtai", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "huan-dehai", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "pei-xirong", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "zhang-wenguang", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "cao-gong", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "lu-yongcai", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "wan-tiansheng", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "jiang-zhongyi", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "jiang-zhongtao", kind: "student", source: "chiflow-jiang-rongqiao"}
