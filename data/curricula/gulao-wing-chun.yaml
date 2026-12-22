@@ -1,0 +1,37 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: gulao-wing-chun
+name: Gulao Wing Chun
+alsoKnownAs: [Kulo Wing Chun, Pin Sun Wing Chun, Pien San Wing Chun]
+family: Southern arts
+summary: The village system of Leung Jan as Lee Shing's line teaches it, by an article of his student Joseph Lee. The four forms, the twelve hand sets of Dai Lim Tao, further sets, and the pole and knives. Spellings as the article prints them.
+taughtIn:
+  - {lineage: wing-chun, line: gulao}
+sources:
+  - {kind: article, title: "Kulo Wing Chun (Pien San Wing Chun)", by: Joseph Lee, url: "https://ewingchun.com/node/3881"}
+sections:
+  - name: Forms
+    sources: [1]
+    note: "Lee Shing's syllabus."
+    items:
+      - {name: Siu Lim Tao, note: "Little idea form."}
+      - {name: Chum Kiu, note: "Seeking the bridge."}
+      - {name: Biu Jee, note: "Shooting fingers."}
+      - {name: Dai Lim Tao, note: "Big idea form; the twelve hand sets below."}
+  - name: The twelve hand sets of Dai Lim Tao
+    sources: [1]
+    note: "Siu Lim Tao and Dai Lim Tao open the list; they are named once above."
+    items: [Sam Jheen Choi, Biu Choi, Sap Jee Choi, Dip Cheung, Lan Kiu, Teet Jee Chum Kiu, Tang Ma Biu Jee, Hok Bong, Wan Wan Yeu, Fook Fu]
+  - name: Further sets
+    sources: [1]
+    items: [Dai Bong, Fu Mei, Gwai Lung Na, Sam Bai Fut, Sam Jhin Chiu, Fan Kup Choi, Lien Wan Fai Jeung]
+  - name: Methods
+    sources: [1]
+    items:
+      - {name: San Sao, note: "Separate techniques."}
+      - {name: Bong Gerk, note: "The bong applied to the feet."}
+  - name: Weapons
+    sources: [1]
+    items:
+      - {name: Saam Dim Boon Kwun, note: "Three-and-a-half point pole."}
+      - {name: Siu Lam Seung Dao, note: "Shaolin double knives."}

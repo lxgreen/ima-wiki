@@ -1327,6 +1327,11 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 18 August 2011"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1313650387.A.CD0.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ewc-joseph-lee-kulo"
+    title: "Kulo Wing Chun (Pien San Wing Chun)"
+    creators: ["Joseph Lee"]
+    foundAt: "https://ewingchun.com/node/3881"
+    changes: "Lee Shing's line of Kulo (Pin Sun) wing chun: who taught whom, and its syllabus."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1741,7 +1746,7 @@ links:
   - {teacher: "fung-siu-ching", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]. zh.wikipedia has both: Yuen studied for a time with the constable Fung Siu-ching in his old age, and in another passage learns from Ng Chung-so [S6]. Also: bdbk-yuen-kay-san."}
   - {teacher: "chan-yiu-min", student: "jiu-chow", kind: "student", source: "s3"}
   - {teacher: "jiu-chow", student: "pan-nam", kind: "student", source: "s3"}
-  - {teacher: "leung-jan", student: "wong-wah-sam", kind: "uncertain", source: "s3", note: "Disputed. Also: S6, S7. Gulao: Leung Jan is said to have retired to Gulao and taught four youths incl. his nephew Wong Wah-sam [S6][S7]. Only lineage material and Leung Ting state it; no independent documentation was found."}
+  - {teacher: "leung-jan", student: "wong-wah-sam", kind: "uncertain", source: "s3", note: "Disputed. Also: S6, S7. Gulao: Leung Jan is said to have retired to Gulao and taught four youths incl. his nephew Wong Wah-sam [S6][S7]. Only lineage material and Leung Ting state it; no independent documentation was found. Also: ewc-joseph-lee-kulo."}
   - {teacher: "dai-dong-fong", student: "tse-brothers", kind: "student", source: "s3", note: "Pao Fa Lien chain as claimed (lineage-internal). Corrected in research: the chain Yat Chum Dai-si → Cheung Ng belongs to Hung Fa Yi, not Pao Fa Lien."}
   - {teacher: "tse-brothers", student: "lao-dat-sang", kind: "student", source: "s3", note: "Pao Fa Lien chain as claimed (lineage-internal)."}
   - {teacher: "yat-chum-dai-si", student: "cheung-ng", kind: "uncertain", source: "s3", note: "Disputed. Also: S10. Hung Fa Yi lineage claim; it is lineage-internal, and no independent evidence was found. A 2002 forum thread: Rene Ritchie says its origin stories contradict each other and lack specific references; a Hung Fa Yi member defended the history as museum-verified [S10]."}
@@ -2027,8 +2032,8 @@ links:
   - {teacher: "philipp-bayer", student: "michael-kurth", kind: "student", source: "kfm-training-clips", note: "Long-time student."}
   - {teacher: "moy-yat", student: "moy-wo-tin", kind: "disciple", source: "kfm-kuen-kuit"}
   - {teacher: "ip-ching", student: "matt-johnson", kind: "student", source: "kfm-siu-lim-tao-and-chi"}
-  - {teacher: "fung-sang", student: "lee-shing", kind: "student", source: "kfm-wing-chun-in-madison-wi", note: "Fung Sang was Fung Chun's nephew by the post."}
-  - {teacher: "fong-ming-yee", student: "lee-shing", kind: "student", source: "kfm-wing-chun-in-madison-wi"}
+  - {teacher: "fung-sang", student: "lee-shing", kind: "student", source: "kfm-wing-chun-in-madison-wi", note: "Fung Sang was Fung Chun's nephew by the post. Also: ewc-joseph-lee-kulo."}
+  - {teacher: "fong-ming-yee", student: "lee-shing", kind: "student", source: "kfm-wing-chun-in-madison-wi", note: "Also: ewc-joseph-lee-kulo (spelled Fong Yee Ming)."}
   - {teacher: "augustine-fong", student: "roy-undem", kind: "student", source: "kfm-iwc-demo"}
   - {teacher: "augustine-fong", student: "randy-williams", kind: "student", source: "kfm-sifu-randy-williams"}
   - {teacher: "lao-dat-sang", student: "gwok-gai", kind: "student", source: "kfm-another-look-at-wing-chun"}
@@ -2081,3 +2086,6 @@ links:
   - {teacher: "leung-ting", student: "richard-guerro", kind: "student", source: "kfm-william-cheung", note: "Early student."}
   - {teacher: "wong-shun-leung", student: "lin-hailong", kind: "student", source: "ptt-smcre2000-2011-08", note: "smcre2000: The poster's teacher's teacher."}
   - {teacher: "lin-hailong", student: "huang-yingzhe", kind: "student", source: "ptt-smcre2000-2011-08", note: "smcre2000: The poster himself."}
+  - {teacher: "wong-wah-sam", student: "fong-ming-yee", kind: "student", source: "ewc-joseph-lee-kulo", note: "Spelled Fong Yee Ming in the article."}
+  - {teacher: "fung-lim", student: "fung-sang", kind: "student", source: "ewc-joseph-lee-kulo"}
+  - {teacher: "koo-siu-lung", student: "fung-sang", kind: "student", source: "ewc-joseph-lee-kulo", note: "The article calls Koo Siu-Lung Fung Sang's uncle."}
