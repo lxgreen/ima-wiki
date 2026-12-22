@@ -957,9 +957,42 @@ page("books", { title: "Classic texts", description: "Old books and inscriptions
 const families = new Map();
 for (const { doc } of d.curricula) families.set(doc.family ?? "Other", [...(families.get(doc.family ?? "Other") ?? []), doc]);
 const famOrder = ["Internal arts", ...[...families.keys()].filter((f) => f !== "Internal arts").sort()];
+/** The style a curriculum is listed under: the topmost art its line sits in, else its lineage. A
+ * curriculum placed only under a person of a lineage that joins several arts, or placed nowhere,
+ * stands alone. Returns null to stand alone, else {key, name, url, own} (own: it outlines the style itself). */
+const styleOf = (c) => {
+  const byId = new Map(lineages.map((l) => [l.id, l]));
+  const t = c.taughtIn ?? [];
+  const e = t.find((x) => x.line) ?? t.find((x) => !x.person) ?? (byId.has(c.id) ? { lineage: c.id } : t[0]);
+  const l = e && byId.get(e.lineage);
+  if (!l) return null;
+  const lines = new Map((l.lines ?? []).map((x) => [x.id, x]));
+  const hasArts = (l.lines ?? []).some((x) => x.kind === "art");
+  if (e.line) {
+    let art = null;
+    for (let x = lines.get(e.line); x; x = lines.get(x.within)) if (x.kind === "art") art = x;
+    if (art) return { key: `${l.id}/${art.id}`, name: art.name, url: lineUrl(l, art), own: art.id === e.line };
+  } else if (e.person && hasArts) return null;
+  return { key: l.id, name: l.title, url: `/lineages/${l.id}/`, own: !e.line && !e.person };
+};
+const currLi = (c) => `<li><a href="/curricula/${c.id}/">${esc(c.name)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</li>`;
 const curriculaList = famOrder
   .filter((f) => families.has(f))
-  .map((f) => `<h2>${esc(f)}</h2><ul class="cols">${families.get(f).sort((a, b) => a.name.localeCompare(b.name)).map((c) => `<li><a href="/curricula/${c.id}/">${esc(c.name)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""}</li>`).join("")}</ul>`)
+  .map((f) => {
+    const groups = new Map();
+    for (const c of families.get(f)) {
+      const s = styleOf(c);
+      const k = s?.key ?? `curriculum:${c.id}`;
+      if (!groups.has(k)) groups.set(k, { style: s, items: [] });
+      groups.get(k).items.push({ c, own: !!s?.own });
+    }
+    const entries = [...groups.values()].map((g) => {
+      if (g.items.length === 1) return { label: g.items[0].c.name, html: currLi(g.items[0].c) };
+      const items = g.items.sort((a, b) => b.own - a.own || a.c.name.localeCompare(b.c.name));
+      return { label: g.style.name, html: `<li class="style"><a href="${g.style.url}">${esc(g.style.name)}</a><ul>${items.map((x) => currLi(x.c)).join("")}</ul></li>` };
+    });
+    return `<h2>${esc(f)}</h2><ul class="cols">${entries.sort((a, b) => a.label.localeCompare(b.label)).map((x) => x.html).join("")}</ul>`;
+  })
   .join("");
 const lineageList = `<ul class="cols">${[...lineages].sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} teachers</span></li>`).join("")}</ul>`;
 

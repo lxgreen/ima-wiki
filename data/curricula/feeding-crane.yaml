@@ -1,0 +1,36 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: feeding-crane
+name: Feeding Crane Fist
+alsoKnownAs: [Shihequan, Shihogoon, Eating Crane, Shimen Lienhua Quan]
+family: Southern arts
+summary: A start only. The Taiwan Feeding Crane of the Lio family as Paul Wollos, a student of Lio Chin-Long, described it in 2001. The stances, the five hands, the pre-forms and the methods; the forms are not named. Spellings as the article prints them.
+taughtIn:
+  - {lineage: white-crane, line: feeding-crane}
+sources:
+  - {kind: article, title: "Shihequan: Feeding Crane Fist (Long)", by: Paul Wollos, url: "https://forum.kungfumagazine.com/t/shihequan-feeding-crane-fist-long/1286"}
+sections:
+  - name: Stances
+    sources: [1]
+    items:
+      - {name: Mbepo, note: "Mabu; the training stance."}
+      - {name: Saga mbepo, note: "Sanjia mabu; for fighting and training."}
+  - name: The five hands
+    sources: [1]
+    items:
+      - {name: Gimchiu, note: "Metal hands."}
+      - {name: Bokchiu, note: "Wood hands."}
+      - {name: Tsuichiu, note: "Water hands."}
+      - {name: Hueichiu, note: "Fire hands."}
+      - {name: Tochiu, note: "Earth hands."}
+  - name: Forms
+    sources: [1]
+    items:
+      - {name: Him, note: "Pre-forms: the basic techniques in series."}
+      - {name: Teu-Goon, note: "The forms; the article says twelve of the old ones survive, without naming them."}
+  - name: Methods
+    sources: [1]
+    items:
+      - {name: Suei Pohuat, note: "Lady step method."}
+      - Breathing in the forms
+      - {name: Soft and hard parts, note: "The two parts of the art."}
