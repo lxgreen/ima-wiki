@@ -1,0 +1,26 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lau-family-hung-gar
+name: Lau family Hung Gar
+alsoKnownAs: [Lau Gar Hung Kuen]
+family: Southern arts
+summary: The Hung Gar of Lau Jaam and his son Lau Kar Leung as the Lau Family school of Mark Houghton's line lists it. The four hand forms and the weapons; the weapons page names them in English only.
+taughtIn:
+  - {lineage: hung-gar, line: lau}
+sources:
+  - {kind: school, title: Hung Gar, the forms, by: Lau Family Hung Gar, url: "https://www.laufamily.hk/hung-gar/hung-gar-the-forms"}
+  - {kind: school, title: Lau Family Weapons Forms, by: Lau Family Hung Gar, url: "https://www.laufamily.hk/hung-gar/weapons"}
+sections:
+  - name: Hand forms
+    sources: [1]
+    items:
+      - {name: Gung Ji Fuk Fu Kuen, note: "Taming the tiger."}
+      - {name: Fu Hok Seung Ying Keun, note: "Tiger and crane paired form."}
+      - {name: Ng Ying Ng Haang Keun, note: "Five animals; later called five animals five elements, or the ten form fist."}
+      - {name: Tit Sin Kyuhn, note: "Iron wire."}
+  - name: Training
+    sources: [1]
+    items: [Hei Gung, Iron rings]
+  - name: Weapons
+    sources: [2]
+    items: [Broadsword, Fan, Butterfly knives, Double daggers, Fifth brother eight diagram pole, Umbrella, Straight sword, {name: Pun Long Dang, note: "The dragon bench."}, Double broadsword, Spear, Guandao, Three section staff, Tiger fork, Farmer's hoe, Nine section whip, Monk's spade]
