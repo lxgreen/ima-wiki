@@ -6,6 +6,8 @@ hanzi: 吳氏太極拳
 alsoKnownAs: [Wu-style tai chi, Wu Jianquan style]
 family: Internal arts
 summary: The Wu Jianquan family art. Stance work, the long form, sword and sabre, pushing hands and throws.
+taughtIn:
+  - {lineage: taijiquan, line: wu}
 sources:
   - {kind: reference, title: Wu-style tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Wu-style_tai_chi"}
   - {kind: reference, title: 108-form Wu family tai chi, by: Wikipedia, url: "https://en.wikipedia.org/wiki/108_form_Wu_family_tai_chi"}

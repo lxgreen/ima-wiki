@@ -5,6 +5,9 @@ name: Baguazhang as taught by Liu Jingru
 hanzi: 八卦掌基础功法与实战技巧
 family: Internal arts
 summary: The baguazhang course of Liu Jingru (Cheng and Yin lines), from mud-wading steps through the basic eight palms, the eight big palms, the sixty-four hands, linked palms, nine palaces and hand drills, as his 2010 book lays it out.
+taughtIn:
+  - {lineage: baguazhang, line: cheng}
+  - {lineage: baguazhang, line: yin}
 sources:
   - {kind: book, title: "八卦掌基础功法与实战技巧 (Baguazhang: Basic Training and Fighting Skills), table of contents", by: "Liu Jingru (chief editor); 北京体育大学出版社, ISBN 978-7-5644-0346-1", year: 2010}
 sections:

@@ -6,6 +6,8 @@ hanzi: 查拳
 alsoKnownAs: [Cha Quan, Zha Quan]
 family: Northern arts
 summary: "The sets and weapons of Chaquan as two encyclopedias list them, with the one set the Central Martial Arts Institute's 1929 teaching manual gives. The three branches (Zhang, Yang and Li) teach different sets; add those of your line yourself."
+taughtIn:
+  - {lineage: chaquan-huaquan-jingwu, line: chaquan}
 sources:
   - {kind: classic, title: "國術教範查拳 (A Martial Arts Teaching Manual for Chaquan)", by: "Wu Zhiqing, translated by Paul Brennan", year: 1929, url: "https://brennantranslation.wordpress.com/2017/09/30/chaquan-4/"}
   - {kind: reference, title: "查拳 (Chaquan)", by: "Baidu Baike", url: "https://baike.baidu.com/item/%E6%9F%A5%E6%8B%B3/643627"}
