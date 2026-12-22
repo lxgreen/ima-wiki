@@ -24,6 +24,8 @@ sources:
   - {kind: book, title: "河南心意六合拳 (Henan Xinyi Liuhe Quan), table of contents on WeRead", by: "Li Rubo, Li Jianpeng; 北京科学技术出版社", year: 2016, url: "https://weread.qq.com/web/bookDetail/4ee323f071cc8a124ee1722"}
   - {kind: article, title: "南阳水氏心意六合枪法有三教 (The three teachings of the Nanyang Shui family's Xinyi Liuhe spear)", by: "大枪 (Sina blog), reposted by 蓝笑", year: 2014, url: "https://blog.sina.com.cn/s/blog_4954f5830102v1ic.html"}
   - {kind: article, title: "蚌埠心意六合拳传承人刘福田传 (Liu Futian, an heir of Bengbu Xinyi Liuhe Quan)", by: "Niu Xin, 银河悦读", year: 2026, url: "https://m.yinheyuedu.com/article/detail/54413"}
+  - {kind: reference, title: 宋国宾, by: Baidu Baike, url: "https://baike.baidu.com/item/%E5%AE%8B%E5%9B%BD%E5%AE%BE/4678584"}
+  - {kind: article, title: "万胜苗刀传人 武林高手梁红宣 (Liang Hongxuan, heir of the Wansheng miao dao)", by: "Ma Linzhang, 全球功夫网", year: 2011, url: "http://www.qqgfw.com/news_1info.aspx?news_1typeid=22&news_1id=9699"}
 sections:
   - name: Standing and stepping
     items:
@@ -81,7 +83,8 @@ sections:
       - {name: Double hooks group spear, hanzi: 双钩群枪, note: "A paired set: hook swords against spear."}
       - {name: Single saber group spear, hanzi: 单刀群枪, note: "A paired set."}
       - {name: Big saber group spear, hanzi: 大刀群枪, note: "A paired set."}
-      - {name: Wansheng miao dao, hanzi: 万胜苗刀, note: "Two long routines, with three small knives thrown from the waist (Bluestein) [10] [12]. The sources disagree on where Song Guobin's line got it: from Liu Fengming (Bluestein) [10]; from Yang Shaotong's Wansheng escort agency in Zhoukou (Liang Hongxuan's page) [11]; or from Republican-era Duliu miao dao teachers, since Zhoukou had no miao dao (Wu Chanlong) [12]."}
+      - {name: Wansheng miao dao, hanzi: 万胜苗刀, note: "Two long routines, with three small knives thrown from the waist (Bluestein) [10] [12]. The sources disagree on where Song Guobin's line got it: from Liu Fengming (Bluestein) [10], whom Baidu Baike instead calls Song's disciple [16]; from Yang Shaotong's Wansheng escort agency in Zhoukou (Liang Hongxuan's page) [11], where Baidu Baike says Song got the Wansheng saber method [16]; or from Republican-era Duliu miao dao teachers, since Zhoukou had no miao dao (Wu Chanlong) [12]."}
+      - {name: Wansheng miao dao against long spear, hanzi: 万胜苗刀对长标枪, note: "A paired set Liang Hongxuan is shown in [17]."}
       - {name: Shelong ji qiang, hanzi: 蛇龙戟枪, note: "Liang Hongxuan learned it from Liu Fengming from 1973 [11]."}
   - name: Weapons in Li Rubo's Henan Xinyi Liuhe Quan
     sources: [13]

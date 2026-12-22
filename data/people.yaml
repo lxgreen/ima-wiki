@@ -867,6 +867,7 @@ people:
   - {id: "cai-songfang", name: "Cai Songfang"}
   - {id: "cai-ying-xia", name: "Cai Ying Xia"}
   - {id: "cai-yizhong", name: "Cai Yizhong", alsoKnownAs: ["蔡翼中"]}
+  - {id: "cai-yuwen", name: "Cai Yuwen", alsoKnownAs: ["蔡玉文"]}
   - {id: "cal-lin", name: "Cal Lin"}
   - {id: "cao-de-sheng", name: "Cao De Sheng"}
   - {id: "cao-he-shun", name: "Cao He Shun"}
@@ -1707,7 +1708,7 @@ people:
   - {id: "li-tianmu-kunwu", name: "Li Tianmu", alsoKnownAs: ["李天穆"]}
   - {id: "li-weiyi", name: "Li Weiyi", alsoKnownAs: ["李渭一"]}
   - {id: "li-wenbao", name: "Li Wenbao"}
-  - {id: "li-wenbiao-2", name: "Li Wenbiao", alsoKnownAs: ["李文彪"], distinctFrom: ["li-wenbiao"]}
+  - {id: "li-wenbiao-2", name: "Li Wenbiao", alsoKnownAs: ["李文彪"], born: 1918, died: 1983, yearsSource: "xingyi-xinyi/kknews-bengbu-xinyi", distinctFrom: ["li-wenbiao"]}
   - {id: "li-wenhua", name: "Li Wenhua", alsoKnownAs: ["李文華"]}
   - {id: "li-wuxiang", name: "Li Wuxiang", alsoKnownAs: ["黎鋈享"]}
   - {id: "li-xian", name: "Li Xian"}
@@ -2356,7 +2357,7 @@ people:
   - {id: "tang-ja-meng", name: "Tang Ja Meng"}
   - {id: "tang-qixian", name: "Tang Qixian", alsoKnownAs: ["唐啓賢"]}
   - {id: "tang-renping", name: "Tang Renping"}
-  - {id: "tang-xueying", name: "Tang Xueying", alsoKnownAs: ["唐学英"]}
+  - {id: "tang-xueying", name: "Tang Xueying", alsoKnownAs: ["唐学英", "唐月英"]}
   - {id: "tao-bingxiang", name: "Tao Bingxiang", alsoKnownAs: ["陶炳祥", "Tao Ping Siang"]}
   - {id: "tao-de-an", name: "Tao De'an"}
   - {id: "tao-huixia", name: "Tao Huixia", alsoKnownAs: ["陶慧霞"]}
@@ -2638,6 +2639,7 @@ people:
   - {id: "xu-ruxiang", name: "Сюй Жусян"}
   - {id: "xu-shixi", name: "Xu Shixi"}
   - {id: "xu-tiaoxue", name: "Xu Tiaoxue", alsoKnownAs: ["徐苕雪"]}
+  - {id: "xu-yunjie", name: "Xu Yunjie", alsoKnownAs: ["徐雲階"]}
   - {id: "xu-zhenbiao", name: "Xu Zhenbiao", born: 1913, died: 1991, yearsSource: "baguazhang/rsf-bagua-tree"}
   - {id: "xue-siqi", name: "Xue Siqi"}
   - {id: "xun-guanglong", name: "Xun Guanglong", alsoKnownAs: ["荀廣龍"]}
@@ -4910,7 +4912,7 @@ people:
   - {id: "som-dot", name: "Som Dot", alsoKnownAs: ["San Da", "Da Bo"]}
   - {id: "song-changrong", name: "Song Changrong", alsoKnownAs: ["宋長榮", "宋长荣"]}
   - {id: "song-guanghua", name: "Song Guanghua", alsoKnownAs: ["宋光华"]}
-  - {id: "song-guobin", name: "Song Guobin", alsoKnownAs: ["宋国宾"]}
+  - {id: "song-guobin", name: "Song Guobin", alsoKnownAs: ["宋国宾", "宋國賓"], born: 1882, died: 1960, yearsSource: "xingyi-xinyi/bdbk-song-guobin", otherYears: [{born: 1884, died: 1960, sources: ["xingyi-xinyi/kknews-bengbu-xinyi"]}]}
   - {id: "song-huchen", name: "Song Huchen"}
   - {id: "song-huitang", name: "Song Huitang", alsoKnownAs: ["宋辉镗"]}
   - {id: "song-qingshan", name: "Song Qingshan", alsoKnownAs: ["宋青山"]}
