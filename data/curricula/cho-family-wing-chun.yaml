@@ -1,0 +1,40 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: cho-family-wing-chun
+name: Cho family Wing Chun
+alsoKnownAs: [Nanyang Wing Chun, Ban Chung Cho Ga]
+family: Southern arts
+summary: The Cho family and Nanyang branch of Cho Duk-sang. Hand forms, the pole and knives, the dummy drills and training tools, as the encyclopedia article on the branches of wing chun lists them.
+taughtIn:
+  - {lineage: wing-chun, line: cho-family}
+sources:
+  - {kind: reference, title: Branches of Wing Chun, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Branches_of_Wing_Chun"}
+sections:
+  - name: Hand forms
+    sources: [1]
+    items:
+      - {name: Sup Sam Sao, hanzi: 十三手, note: "Thirteen hands."}
+      - {name: Siu Lim Tao, hanzi: 小念頭, note: "Little idea."}
+      - {name: Mor Kiu, note: "Sticking hands cavity."}
+      - {name: Sui Da, hanzi: 碎打, note: "Smashing into pieces."}
+      - {name: Fa Kuen, hanzi: 花拳, note: "Flower fist."}
+      - {name: Muk Yan Jong, hanzi: 木人桩, note: "Wooden dummy set."}
+  - name: Weapons
+    sources: [1]
+    items:
+      - {name: Luk Dim Pun Gwan Sap Sam Cheong, hanzi: 六点半棍十三枪, note: "Six and a half point pole, thirteen spear."}
+      - {name: Yan Jee Dao, hanzi: 人字刀, note: "Man character knives."}
+  - name: Drills
+    sources: [1]
+    items:
+      - {name: Chi Bat Dim, hanzi: 持八点, note: "Eight sticking points."}
+      - {name: Hong Jong, hanzi: 空桩, note: "Empty dummy."}
+      - {name: Gwan Jong, hanzi: 棍桩, note: "Staff dummy."}
+  - name: Training tools
+    sources: [1]
+    items:
+      - {name: Chopstick, hanzi: 筷子}
+      - {name: Yin Jee Pai, hanzi: 燕子牌, note: "Swallow plaque."}
+      - {name: Rattan rings, hanzi: 藤环}
+      - {name: Iron rings, hanzi: 铁环}
+      - {name: Pull horse rope, hanzi: 拉马绳}
