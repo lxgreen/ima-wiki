@@ -438,7 +438,13 @@ linkKinds:
 lines:
   - {id: "mengcun", name: "Mengcun (Hui) lineage", startsAt: ["wu-zhong"]}
   - {id: "luotuan", name: "Luotuan (Han) lineage", startsAt: ["wu-zhong"]}
-  - {id: "wutan", name: "Wutan", startsAt: ["liu-yunqiao"]}
+  - {id: "li-shuwen", name: "Li Shuwen's line", startsAt: ["li-shuwen"]}
+  - {id: "huo", name: "Huo style (Huo Dian'ge)", within: "li-shuwen", startsAt: ["huo-diange"]}
+  - {id: "wutan", name: "Wutan", within: "li-shuwen", startsAt: ["liu-yunqiao"]}
+  - {id: "wu-style", name: "Wu style (Wu Xiufeng)", startsAt: ["wu-xiufeng"]}
+  - {id: "ma-family", name: "Ma family (Ma Fengtu)", startsAt: ["ma-fengtu"]}
+  - {id: "han-huachen", name: "Han Huachen's line", startsAt: ["han-huachen"]}
+  - {id: "yin-yang", name: "Yin Yang style (Zhao Fujiang)", startsAt: ["zhao-fujiang"]}
   - {id: "pigua-nanpi", name: "Piguazhang, Nanpi branch", startsAt: ["guo-dafa"]}
   - {id: "pigua-yanshan", name: "Piguazhang, Yanshan branch", startsAt: ["zhuo-baomei"]}
   - {id: "pigua-guoshu", name: "Piguazhang, combined at the Central Guoshu Institute (1928)", startsAt: ["ma-yingtu", "guo-changsheng"]}
