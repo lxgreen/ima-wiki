@@ -1,0 +1,50 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lam-family-hung-gar
+name: Lam family Hung Kyun
+alsoKnownAs: [Lam Gar Hung Kuen, Lam family Hung Gar]
+family: Southern arts
+summary: The Hung Kyun of Lam Sai Wing, Lam Jou and Lam Chun Fai, by Hing Chao's 2013 article on the three generations of the family. Hand forms, the old forms the line kept, two-man sets and weapons. Spellings as the translation prints them.
+taughtIn:
+  - {lineage: hung-gar, line: lam}
+sources:
+  - {kind: article, title: "The Lam family: three generations of Hung Kyun", by: "Hing Chao, translated by Viktor Nordgren", url: "https://practicalhungkyun.com/2016/10/the-lam-family-three-generations-of-hung-kyun/"}
+sections:
+  - name: Hand forms
+    sources: [1]
+    items:
+      - {name: Gung Ji Fuk Fu Kyun, note: "Its last part is called Fuk Fu Kyun."}
+      - Fu Hok Seung Ying Kyun
+      - Tit Sin Kyun
+      - Sap Ying Kyun
+      - Ng Ying Kyun
+      - Jin Jeung
+      - Seung Bin
+      - Daan Bin
+      - Lau Ga Kyun
+      - Bang Bou Kyun
+      - Hau Kyun
+      - {name: Saam Jin, note: "Three extensions."}
+  - name: Old Hung Kyun
+    sources: [1]
+    items: [Lo Hon Fuk Fu Kyun]
+  - name: Two-man sets
+    sources: [1]
+    items: [Gung Ji two-man set, Seung Dou Deui Cheung, Daan Dou Deui Cheung, Gwaan Dou Deui Cheung, Fu Hok Deui Chaak, Seung Bei Sau Deui Cheung]
+  - name: Weapons
+    sources: [1]
+    items:
+      - {name: Ng Long Baat Gwa Gwan, note: "Also called Baat Gwa Gwan."}
+      - Luk Dim Bun Gwan
+      - {name: Lau Ga Gwan, note: "Also called Lau Seui Gwan."}
+      - Hang Je Paang
+      - Geui Chung Seung Dou
+      - Wu Dip Seung Dou
+      - Seung Lung Dou
+      - Daan Dou
+      - Siu Tiu
+      - Mui Fa Cheung
+      - Kwan Leun Gim
+      - Yiu Ga Daai Pa
+      - Gwaan Dou
+      - {name: Three-sectioned whip, note: "Single and double; no set name given."}
