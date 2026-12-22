@@ -1,0 +1,27 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: jiang-baguazhang
+name: Jiang style Baguazhang
+hanzi: 姜氏八卦掌
+alsoKnownAs: [Jiang Rongqiao Baguazhang]
+family: Internal arts
+summary: The Baguazhang of Jiang Rongqiao, who learned from Zhang Zhaodong and wrote the Baguazhang practice method. Two forms, the Old and New Eight Palms and the Bagua leg form, with swords and the spear.
+taughtIn:
+  - {lineage: baguazhang, line: jiang}
+sources:
+  - {kind: reference, title: Jiang-style baguazhang, by: Wikipedia, url: "https://en.wikipedia.org/wiki/Jiang-style_baguazhang"}
+  - {kind: article, title: Abridged Biography of Jiang Rong Qiao, by: chiflow.com, url: "https://chiflow.com/html/bio_JiangRongQiao.htm"}
+sections:
+  - name: Forms
+    sources: [1]
+    items:
+      - {name: Bagua first form, hanzi: 八卦一路, items: [{name: Old Eight Palms, hanzi: 老八掌, note: "Taught to the earlier students; chiflow.com calls it his best-known form."}, {name: New Eight Palms, hanzi: 新八掌, note: "The revised version taught to later students."}]}
+      - {name: Bagua second form, hanzi: 八卦二路, items: [{name: Bagua leg, hanzi: 八卦腿, items: [Old Bagua leg | 老八卦腿, New Bagua leg | 新八卦腿]}]}
+      - {name: Seventy-two leg techniques, note: "chiflow.com names it as his second bagua form, weighted toward fajin [2]."}
+  - name: Weapons
+    items:
+      - {name: Drilling sword, hanzi: 鑽劍, note: "[1]"}
+      - {name: Continuous sword, hanzi: 連環劍, note: "[1]"}
+      - {name: Spear, note: "[1]"}
+      - {name: Bagua sword, note: "A long, symmetrical form [2]."}
+      - {name: Bagua double swords, note: "[2]"}

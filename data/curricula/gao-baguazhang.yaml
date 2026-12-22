@@ -1,0 +1,29 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: gao-baguazhang
+name: Gao style Baguazhang
+hanzi: 高式八卦掌
+alsoKnownAs: [Cheng school Gao style Baguazhang, Gao Yisheng Baguazhang]
+family: Internal arts
+summary: The Baguazhang of Gao Yisheng, from the Cheng school. Pre-heaven changing palms, the sixty-four post-heaven palms with their two-person forms, animal forms and weapons, in the order of Gao's book.
+taughtIn:
+  - {lineage: baguazhang, line: cheng-gao}
+sources:
+  - {kind: reference, title: "Gao Yisheng (section: Gao's baguazhang as listed in his book)", by: Wikipedia, url: "https://en.wikipedia.org/wiki/Gao_Yisheng"}
+  - {kind: book, title: "The Cheng School Gao Style Baguazhang Manual: Gao Yisheng's Bagua Twisting-Body Connected Palm (publisher's description)", by: "Gao Yisheng, ed. Liu Fengcai, tr. John Groschwitz; North Atlantic Books, ISBN 978-1-58394-607-7", year: 2013, url: "https://northatlanticbooks.com/?p=47608"}
+sections:
+  - name: Basic exercises
+    sources: [1]
+    items: [Start posture, Standing postures, Tangni bu, Wuxing bu, Eight basic stretches]
+  - name: Basic forms
+    sources: [1]
+    items: [{name: Turning forms, note: "Static palms."}]
+  - name: Pre-heaven (xiantian)
+    sources: [1]
+    items: [{name: Changing forms, note: "The eight big palms."}, {name: Beginning and ending palms, note: "Dan Huan Zhang and Wu Long Bai Wei."}]
+  - name: Post-heaven (houtian)
+    sources: [1, 2]
+    items: [{name: Sixty-four palms, note: "With their two-person forms [2]."}]
+  - name: Further training
+    sources: [1]
+    items: [Twelve animals, Push hands, Attack and defense, Weapons forms]
