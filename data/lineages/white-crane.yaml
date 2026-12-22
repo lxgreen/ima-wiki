@@ -87,6 +87,12 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 24 February 2011"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1298559699.A.432.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. The post is Guo Yingzhe's report on Tian Qiuxin's 2010 visit to Taiwan, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "kfm-shihequan-feeding-crane"
+    title: "Shihequan: Feeding Crane Fist (Long)"
+    creators: ["Paul Wollos"]
+    published: "2001-04-12"
+    foundAt: "https://forum.kungfumagazine.com/t/shihequan-feeding-crane-fist-long/1286"
+    changes: "Article on the Taiwan Feeding Crane of the Lio (Liu) family: its teachers and its stances, hands, pre-forms and methods."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -156,6 +162,8 @@ people:
   - {id: "cai-pan"}
   - {id: "hong-tusheng"}
   - {id: "huang-jinzhong"}
+  - {id: "lio-chin-long"}
+  - {id: "paul-wollos"}
 links:
   - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公). Also: bdbk-fang-qiniang. Also: mt-white-crane-an-overview-part (Family; Daughter)."}
   - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
@@ -168,8 +176,8 @@ links:
   - {teacher: "zheng-lishu", student: "cai-zhongshu", kind: "student", source: "s1", note: "Also: S3."}
   - {teacher: "cai-zhongshu", student: "cai-gongjing", kind: "student", source: "s1", note: "Also: S3."}
   - {teacher: "cai-gongjing", student: "lin-deshun", kind: "student", source: "s1", note: "Also: S3."}
-  - {teacher: "lin-deshun", student: "liu-gu", kind: "student", source: "s1", note: "Also: S3. Private teacher to the wealthy Liu Gu in Taiwan from 1927 [S3]."}
-  - {teacher: "liu-gu", student: "liu-yinshan", kind: "student", source: "s1", note: "Also: S3."}
+  - {teacher: "lin-deshun", student: "liu-gu", kind: "student", source: "s1", note: "Also: S3. Private teacher to the wealthy Liu Gu in Taiwan from 1927 [S3]. Also: kfm-shihequan-feeding-crane (spelled Lin De-sun and Lio-Gu; learned all of it from him)."}
+  - {teacher: "liu-gu", student: "liu-yinshan", kind: "student", source: "s1", note: "Also: S3. Also: kfm-shihequan-feeding-crane (his son)."}
   - {teacher: "liu-yinshan", student: "liu-zhangyi", kind: "student", source: "s1", note: "Also: S3."}
   - {teacher: "lin-shixian", student: "pan-yuba", kind: "student", source: "s1", note: "Also: S3. Also: bdbk-yongchun-white-crane, which writes the teacher 林世嵅 and the student Lin Dachong (Pan Yuba)."}
   - {teacher: "pan-yuba", student: "xie-zhongxiang", kind: "exchange", source: "s1", note: "Told as pan-yuba teaching xie-zhongxiang. Disputed. Also: S3. en/zh Wikipedia: Lin Shixian → Pan Yuba → Xie Zhongxiang [S1][S3]. Zhou Kunmin reverses it: Pan Yuba was a successor of Xie Zongxiang under Guangxu [S8]. Shown, not resolved."}
@@ -203,3 +211,5 @@ links:
   - {teacher: "lin-guozhong", student: "cai-pan", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: A top student, Xiluo, Yunlin."}
   - {teacher: "cai-pan", student: "hong-tusheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Zonghe crane, in Cai's school for a long time."}
   - {teacher: "huang-jinzhong", student: "hong-tusheng", kind: "student", source: "ptt-peicheng-2011-02", note: "peicheng: Zonghe crane; Huang is Cai Pan's son-in-law."}
+  - {teacher: "liu-yinshan", student: "lio-chin-long", kind: "student", source: "kfm-shihequan-feeding-crane", note: "His son and successor, by the article. Spelled Lio Yin-Shan."}
+  - {teacher: "lio-chin-long", student: "paul-wollos", kind: "disciple", source: "kfm-shihequan-feeding-crane", note: "Paishi ceremony, March 2000."}
