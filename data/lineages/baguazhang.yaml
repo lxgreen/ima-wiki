@@ -1623,6 +1623,51 @@ sources:
     title: "\"History\", North American Tang Shou Tao Association"
     foundAt: "https://www.natsta.org/?p=450"
     changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Gao Yisheng was one of Zhang Junfeng's teachers in Tianjin; Liu Fengcai was one of Gao's most dedicated disciples."
+  - id: "ikf-1990-11"
+    title: "Inside Kung-Fu, vol. 17 no. 9, November 1990"
+    published: "CFW Enterprises"
+    foundAt: "https://archive.org/details/inside-kung-fu-vol.-17-no.-9"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-1"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 1, Nov/Dec 1990 (Liu Hsing-Han; John Bracy interview)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1990-1-1990-nov-1990-dec-vol.-1-iss.-1-1990-libgen.li-1"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-2"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 2, Jan/Feb 1991 (Allen Pittman; Alex Wang)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-1-1991-jan-1991-feb-vol.-1-iss.-2-1991-libgen.li-1"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-3"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 3, Mar/Apr 1991 (Johnny Lee; Wong Her-Yue)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-2-1991-mar-1991-apr-vol.-1-iss.-3-1991-libgen.li"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-4"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 4, May/Jun 1991 (Gary Stier; Adam Hsu)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-3-1991-may-1991-jun-vol.-1-iss.-4-1991-libgen.li"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-2-1"
+    title: "Pa Kua Chang Newsletter, vol. 2 no. 1, Nov/Dec 1991 (Wai Lun Choi; Andrew Dale)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-1-1991-jan-1991-feb-vol.-1-iss.-2-1991-libgen.li"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-3-6"
+    title: "Pa Kua Chang Journal, vol. 3 no. 6, Sept/Oct 1993 (Chang Chao-Tung; Sha Kuo-Cheng; Grace Wu)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-4-4"
+    title: "Pa Kua Chang Journal, vol. 4 no. 4, May/June 1994 (Ba Gua Zhang in the Cheng family village)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-newsletter-may-jun-1994"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "umae-2000"
+    title: "Ultimate Martial Arts Encyclopedia: The Best of Inside Kung-Fu"
+    published: "CFW Enterprises / McGraw-Hill"
+    foundAt: "https://archive.org/details/ultimate-martial-arts-encyclopedia-the-best-of-inside-kung-fu"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2223,6 +2268,53 @@ people:
   - {id: "shan-xiangling"}
   - {id: "zhang-junnin"}
   - {id: "zhang-xue-an"}
+  - {id: "liu-xinzhong"}
+  - {id: "ji-fengxiang"}
+  - {id: "li-haoting"}
+  - {id: "guo-fengde"}
+  - {id: "wang-danlin"}
+  - {id: "zhang-jie-bagua"}
+  - {id: "guo-fengchi"}
+  - {id: "chen-yunqing"}
+  - {id: "chen-yunchao"}
+  - {id: "dong-lianzhi"}
+  - {id: "wang-deyong"}
+  - {id: "wang-jianfeng"}
+  - {id: "alex-wang"}
+  - {id: "johnny-lee-kwong-ming"}
+  - {id: "wong-her-yue"}
+  - {id: "al-waalee-muhammad"}
+  - {id: "xu-fengnan"}
+  - {id: "michael-brown-chingyi"}
+  - {id: "kent-howard"}
+  - {id: "chen-yiren"}
+  - {id: "wai-lunchoi"}
+  - {id: "zhong-dazhen"}
+  - {id: "andrew-dale"}
+  - {id: "pang-tze-yau"}
+  - {id: "wang-junchen"}
+  - {id: "yao-fuchun"}
+  - {id: "qian-songling"}
+  - {id: "wei-meiru"}
+  - {id: "liu-chaohai"}
+  - {id: "zhang-yuting"}
+  - {id: "zhang-shiguang"}
+  - {id: "wang-zhecheng"}
+  - {id: "wang-lide"}
+  - {id: "shao-shangang"}
+  - {id: "grace-wu"}
+  - {id: "du-shaoxiang"}
+  - {id: "qi-meng"}
+  - {id: "liang-kequan"}
+  - {id: "xu-wansheng"}
+  - {id: "zhang-guangju"}
+  - {id: "zhou-luquan"}
+  - {id: "bill-tucker"}
+  - {id: "chu-king-hung"}
+  - {id: "ho-ho-choy"}
+  - {id: "gong-zhongxian"}
+  - {id: "quan-zhuancan"}
+  - {id: "jerry-payne"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2236,14 +2328,14 @@ links:
   - {teacher: "dong-haichuan", student: "shi-jidong", kind: "student", source: "s1", note: "Also: S8. Also: zhwp-shi-jidong, bdbk-shi-jidong. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "ma-gui", kind: "uncertain", source: "s1", note: "Disputed. Also: S3. ✔ on [S3]. Listed as Dong's student by en.wikipedia [S1][S3]; Kung Fu Tea calls Ma Gui a senior disciple of Yin Fu [S16]."}
   - {teacher: "dong-haichuan", student: "song-changrong", kind: "student", source: "s1", note: "Also: S8. ✔ on [S1]. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it)."}
-  - {teacher: "dong-haichuan", student: "liu-fengchun", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-liu-fengchun. Also: ihchina-baguazhang."}
+  - {teacher: "dong-haichuan", student: "liu-fengchun", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-liu-fengchun. Also: ihchina-baguazhang. Also: [pkcj-4-4] (Admitted as a disciple at the Auspicious Temple, brought by Cheng Ting Hua; 46th of 68 names on Dong's tombstone)."}
   - {teacher: "dong-haichuan", student: "liu-baozhen", kind: "student", source: "s1", note: "Also: cfi-bapanzhang (Disputed: Prof. Kang Gewu says Bapanzhang came from Dong through Liu Baozhen; Bapanzhang practitioners say it grew apart from Dong). Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "liu-dekuan", kind: "disciple", source: "s1", note: "\"Listed as disciple\" [S1]. Also: zhwp-liu-dekuan, bdbk-liu-dekuan. Also: zql-liang-64 (indoor disciple)."}
   - {teacher: "dong-haichuan", student: "fan-zhiyong", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua. Also: zhwp-fan-zhiyong. Also: ihchina-baguazhang."}
   - {teacher: "dong-haichuan", student: "jia-qishan", kind: "student", source: "s16"}
   - {teacher: "dong-haichuan", student: "fu-zhensong", kind: "uncertain", source: "s3", note: "Disputed. Also: S16. en.wikipedia lists him among those taught by Dong [S3]; Kung Fu Tea says he was not a direct Dong student: his teacher was Jia Qishan [S16]."}
   - {teacher: "dong-haichuan", student: "li-cunyi", kind: "student", source: "s7", note: "Also: S21."}
-  - {teacher: "dong-haichuan", student: "zhang-zhankui", kind: "student", source: "s7", note: "Also: S21. zh.wikipedia says he learned bagua via Cheng Tinghua \"on Dong's behalf at Dong's grave\" [S2]. Cheng Tinghua accepted him for Dong after Dong's death [zhwp-zhang-zhankui][bdbk-zhang-zhankui]. Also: ihchina-baguazhang."}
+  - {teacher: "dong-haichuan", student: "zhang-zhankui", kind: "student", source: "s7", note: "Also: S21. zh.wikipedia says he learned bagua via Cheng Tinghua \"on Dong's behalf at Dong's grave\" [S2]. Cheng Tinghua accepted him for Dong after Dong's death [zhwp-zhang-zhankui][bdbk-zhang-zhankui]. Also: ihchina-baguazhang. Also: [pkcj-3-6] (Accepted by Tung, who died soon after; Chang probably studied little with him directly (Dan Miller's article))."}
   - {teacher: "dong-haichuan", student: "han-fushun", kind: "student", source: "s7", note: "Also: S21."}
   - {teacher: "dong-haichuan", student: "wei-jixiang", kind: "student", source: "s8"}
   - {teacher: "dong-haichuan", student: "gu-buyun", kind: "student", source: "s8"}
@@ -2253,24 +2345,24 @@ links:
   - {teacher: "yin-fu", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]. Also: tl-liang-zhenpu (in some accounts; learned within Yin's circle)."}
   - {teacher: "shi-jidong", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
   - {teacher: "liu-fengchun", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
-  - {teacher: "jia-qishan", student: "fu-zhensong", kind: "student", source: "zhwp-fu-zhensong", note: "Also: bdbk-fu-zhensong, S16. en.wikipedia instead lists him as taught by Dong [S3]. Also: hk01-fu-zhensong, hk01-fu-bagua-book."}
+  - {teacher: "jia-qishan", student: "fu-zhensong", kind: "student", source: "zhwp-fu-zhensong", note: "Also: bdbk-fu-zhensong, S16. en.wikipedia instead lists him as taught by Dong [S3]. Also: hk01-fu-zhensong, hk01-fu-bagua-book. Also: [pkcj-1-3] (Chia Feng-Meng (also Chia Ching-Ta), from age eight for eight years in Ma Pei village)."}
   - {teacher: "ma-gui", student: "fu-zhensong", kind: "student", source: "s16", note: "Later studied with Ma Gui [S16]. Also: cdk-fu-biography (in Beijing; Ma Gui called a senior disciple of Yin Fu)."}
   - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (eldest son)."}
   - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (second son)."}
-  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru. Also: ljr-wuhun-cheng. Also: sinicus-li-wenbiao."}
-  - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly."}
+  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru. Also: ljr-wuhun-cheng. Also: sinicus-li-wenbiao. Also: [pkcj-4-4] (One of Cheng Ting Hua's top disciples)."}
+  - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: [pkcj-3-6] (Chou Yu-Hsiang studied Pa Kua with Ch'eng T'ing-Hua; Chang's boxing brother)."}
   - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: zhwp-gao-yisheng, bdbk-gao-yisheng."}
   - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]. Also: ljr-wuhun-cheng."}
-  - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]."}
+  - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]. Also: [pkcj-3-6] (Learned most of his Pa Kua from Ch'eng, who took him to Tung Hai-Ch'uan (Dan Miller's article))."}
   - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. His son, taught the whole art [S14]. Also: zbz-chuantong. Also: ycgf-yin-bagua-intro (his son)."}
   - {teacher: "yin-fu", student: "ma-gui", kind: "student", source: "zhwp-ma-gui", note: "Began under Yin Fu at eighteen [zhwp-ma-gui][bdbk-ma-gui]. Also: S16. en.wikipedia lists him as Dong's student [S1][S3]. Also: ycgf-yin-fu (named his successor)."}
-  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself). Also: ycgf-yin-fu. Also: ycgf-yin-bagua-intro. Also: hk01-gong-baotian. Also: blackwater-bagua (\"His first disciple\")."}
+  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself). Also: ycgf-yin-fu. Also: ycgf-yin-bagua-intro. Also: hk01-gong-baotian. Also: blackwater-bagua (\"His first disciple\"). Also: [pkcj-1-4] (In Beijing, then went back to Shandong)."}
   - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
   - {teacher: "yin-fu", student: "gong-baozhai", kind: "uncertain", source: "s2", note: "Listed under the Yin line [S2]. Chinese Wikipedia gives Gong Baozhai's birth as 2 December 1906 [zhwp-gong-baozhai], three years before Yin Fu's death [zhwp-yin-fu]; he learned from Gong Baotian [rsf-gong-baozhai][zhwp-gong-baozhai]."}
-  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]. Also: zhwp-gong-baotian. Also: blackwater-bagua (one of his two best students)."}
+  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]. Also: zhwp-gong-baotian. Also: blackwater-bagua (one of his two best students). Also: [pkcj-1-4] (A private student, in Yantai, Shandong)."}
   - {teacher: "liu-qilan", student: "zhang-zhankui", kind: "student", source: "s2", note: "Xingyi, not bagua."}
-  - {teacher: "zhang-zhankui", student: "jiang-rongqiao", kind: "student", source: "s21", note: "Also: chiflow-jiang-rongqiao (his main teacher, eighteen years)."}
-  - {teacher: "zhang-zhankui", student: "han-muxia", kind: "student", source: "s21", note: "Also: zhwp-zhang-zhankui, bdbk-zhang-zhankui."}
+  - {teacher: "zhang-zhankui", student: "jiang-rongqiao", kind: "student", source: "s21", note: "Also: chiflow-jiang-rongqiao (his main teacher, eighteen years). Also: [pkcj-1-4] (From the preface of Chiang Yung-ch'iao's 1969 book, translated by Stuart Alve Olson). Also: [pkcj-3-6] (A formal student from about 1909; followed him to Nanjing)."}
+  - {teacher: "zhang-zhankui", student: "han-muxia", kind: "student", source: "s21", note: "Also: zhwp-zhang-zhankui, bdbk-zhang-zhankui. Also: [pkcj-3-6] (Said to be his top student; they fell out late in Chang's life)."}
   - {teacher: "li-cunyi", student: "shang-yunxiang", kind: "student", source: "s21"}
   - {teacher: "li-cunyi", student: "huang-bonian", kind: "student", source: "s21"}
   - {teacher: "liang-zhenpu", student: "li-ziming", kind: "student", source: "s7", note: "Also: S28. Also: cfi-ma-chuanxu (from 1921). Also: tl-li-ziming (early 1920s), tl-liang-zhenpu, tl-tradition. Also: cdk-bagua. Also: bdbk-li-ziming (1921). Also: zql-liang-64 (the straight-line sixty-four palms)."}
@@ -2303,7 +2395,7 @@ links:
   - {teacher: "li-ziming", student: "di-guoyong", kind: "disciple", source: "cfi-ma-chuanxu", note: "In Li's first group of indoor disciples (from 1976). Also: cfi-di-guoyong-1."}
   - {teacher: "li-ziming", student: "yang-jiacang", kind: "disciple", source: "cfi-di-guoyong-1", note: "In Li's first group of disciples."}
   - {teacher: "li-cunyi", student: "hao-enguang", kind: "student", source: "cfi-liu-jingru"}
-  - {teacher: "li-wenbiao", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Also: bdbk-luo-xingwu. Also: sinicus-li-wenbiao (\"Best student\")."}
+  - {teacher: "li-wenbiao", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Also: bdbk-luo-xingwu. Also: sinicus-li-wenbiao (\"Best student\"). Also: [pkcj-4-4] (Li Wen Biao, one of Cheng Ting Hua's top disciples)."}
   - {teacher: "hao-enguang", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Xingyi; the sentence links Luo to both Li Wenbiao and Hao Enguang. Also: sinicus-li-wenbiao (xingyiquan)."}
   - {teacher: "luo-xingwu", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Baguazhang and Hebei Xingyiquan, from 1957. Also: ihchina-liu-jingru (from 1957). Also: ljr-jichu (from 1957, xingyi and Cheng bagua). Also: sinicus-li-wenbiao (bagua and xingyi from 1957)."}
   - {teacher: "he-zhongqi", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Yin style. He Zhongqi is called Yin Fu's grandson. Also: ljr-jichu (Yin bagua; He Jinkui's son, Yin Fu's grandson by his daughter)."}
@@ -2349,7 +2441,7 @@ links:
   - {teacher: "hu-jingling", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Bagua, alongside Xingyi."}
   - {teacher: "liang-jici", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Bagua Zhang and Xingyi Quan, in the Philippines."}
   - {teacher: "victor-chao", student: "rick-matz", kind: "student", source: "qialance-matz", note: "Zhan zhuang, about 1999."}
-  - {teacher: "zhang-zhankui", student: "wang-shujin", kind: "uncertain", source: "rsf-wang-shujin", note: "Disputed. Pa Kua Chang Journal: Bagua and Xingyi with Zhang Zhaodong from 1923, never an inner-door disciple (quoted by jonathan.bluestein); D_Glenn: studied mainly with Zhang's unnamed senior classmate. kenneth fish: Wang was never Zhang Zhaodong's student; the story was made up to give him face [rsf-zhang-junfeng]. Also: jawp-wang-shujin (Xingyi and Bagua as Zhang's last closed-door disciple), ajssmaf-wang-shujin."}
+  - {teacher: "zhang-zhankui", student: "wang-shujin", kind: "uncertain", source: "rsf-wang-shujin", note: "Disputed. Pa Kua Chang Journal: Bagua and Xingyi with Zhang Zhaodong from 1923, never an inner-door disciple (quoted by jonathan.bluestein); D_Glenn: studied mainly with Zhang's unnamed senior classmate. kenneth fish: Wang was never Zhang Zhaodong's student; the story was made up to give him face [rsf-zhang-junfeng]. Also: jawp-wang-shujin (Xingyi and Bagua as Zhang's last closed-door disciple), ajssmaf-wang-shujin. Also: [pkcj-1-2] (About eight years in Tianjin, as Pittman's biography tells it)."}
   - {teacher: "xiao-haibo", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "Pa Kua Chang Journal (quoted by jonathan.bluestein and D_Glenn); Wang's own book names him. Also: jawp-wang-shujin (secret bagua palms in 1939, on Zhang Zhankui's recommendation)."}
   - {teacher: "zhang-junfeng", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "kenneth fish: most of Wang's training was under Zhang Junfeng and Chen Panling. Pa Kua Chang Journal: the two began practising together in 1951."}
   - {teacher: "gao-yisheng", student: "zhang-junfeng", kind: "student", source: "rsf-wang-shujin", note: "kenneth fish. Also: cdk-tang-shou-dao (Gao style bagua, privately in Tianjin). Also: natsta-history (one of his teachers, in Tianjin)."}
@@ -2366,7 +2458,7 @@ links:
   - {teacher: "wang-shujin", student: "zhang-yizhong", kind: "disciple", source: "rsf-bagua-tree", note: "They later fell out."}
   - {teacher: "wang-shujin", student: "wang-fulai", kind: "disciple", source: "rsf-bagua-tree", note: "Also: ajssmaf-wang-fulai (took over after Wang Shujin's death), jawp-wang-shujin (successor)."}
   - {teacher: "wang-shujin", student: "lai-tianzhao", kind: "disciple", source: "rsf-bagua-tree"}
-  - {teacher: "wang-shujin", student: "huang-jinsheng", kind: "disciple", source: "rsf-bagua-tree", note: "Also: rsf-wang-shujin (attended Wang's classes in Changhua and Taichung)."}
+  - {teacher: "wang-shujin", student: "huang-jinsheng", kind: "disciple", source: "rsf-bagua-tree", note: "Also: rsf-wang-shujin (attended Wang's classes in Changhua and Taichung). Also: [pkcj-1-4] (Huang Chin-Sheng of Changhua, a bone-setter; Wang's student from 1952 to 1981 (letter from Kent Howard))."}
   - {teacher: "wang-shujin", student: "chao-piaosheng", kind: "disciple", source: "rsf-bagua-tree"}
   - {teacher: "wang-shujin", student: "marnix-wells", kind: "disciple", source: "rsf-bagua-tree"}
   - {teacher: "wang-shujin", student: "manfred-rottman", kind: "disciple", source: "rsf-bagua-tree"}
@@ -2388,9 +2480,9 @@ links:
   - {teacher: "li-ziming", student: "zhang-huasen", kind: "student", source: "rsf-gong-baozhai"}
   - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", succession: true, source: "cdk-fu-progression", note: "Family. Studied under his father for 40 years and inherited the system. Also: cdk-fu-biography (the elder son inherited the lineage)."}
   - {teacher: "fu-wingfay", student: "bow-sim-mark", kind: "student", source: "cdk-fu-progression", note: "Also: cdk-fu-biography."}
-  - {teacher: "gong-baotian", student: "wang-zhuangfei", kind: "student", source: "cdk-authentic-xingyi", note: "Also: hk01-gong-baotian."}
+  - {teacher: "gong-baotian", student: "wang-zhuangfei", kind: "student", source: "cdk-authentic-xingyi", note: "Also: hk01-gong-baotian. Also: [umae-2000] (Wang Zhang Fei studied with Gong Bao Tien for over fifteen years)."}
   - {teacher: "wang-zhuangfei", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi"}
-  - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student. Also: iaw-li-zhongxuan-1."}
+  - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student. Also: iaw-li-zhongxuan-1. Also: [pkcj-3-6] (Li and Chang learned most of their Pa Kua from Ch'eng, as the Beijing Pa Kua community tells it)."}
   - {teacher: "cs-tang", student: "bernard-kwan", kind: "disciple", source: "cdk-cultural-differences", note: "Baguazhang and Yiquan, in Hong Kong; a formal disciple in 2011."}
   - {teacher: "fu-zhensong", student: "liang-qiangya", kind: "disciple", source: "rsf-liang-qiangya", note: "Called his last known surviving disciple."}
   - {teacher: "li-ziming", student: "vince-black", kind: "student", source: "plum-two-passings", note: "Named first among the teachers he studied with."}
@@ -2408,7 +2500,7 @@ links:
   - {teacher: "cheng-youlong", student: "sun-xikun", kind: "student", source: "stma-cheng-youlong", note: "Also: mas-moriya-2026. Also: ljr-wuhun-cheng."}
   - {teacher: "cheng-youlong", student: "lu-hongbin", kind: "student", source: "stma-cheng-youlong"}
   - {teacher: "cheng-youlong", student: "ma-dehan", kind: "student", source: "stma-cheng-youlong"}
-  - {teacher: "cheng-youlong", student: "chen-panling", kind: "student", source: "stma-cheng-youlong"}
+  - {teacher: "cheng-youlong", student: "chen-panling", kind: "student", source: "stma-cheng-youlong", note: "Also: [pkcj-1-2] (Cheng Hai-Ting (biography provided by Allen Pittman))."}
   - {teacher: "yang-qinglin", student: "yang-hai", kind: "student", source: "daoi-hai-yang", note: "Cheng style Bagua and Xingyi-Bagua palm; his grandfather."}
   - {teacher: "yang-guotai", student: "dave-meikle", kind: "student", source: "daoi-meikle", note: "From the mid-1990s; named Shifu in 2000."}
   - {teacher: "wu-guo-zheng", student: "robert-jay-arnold", kind: "disciple", source: "daoi-arnold", note: "In Taiwan, over ten years; called the 6th generation successor."}
@@ -2419,7 +2511,7 @@ links:
   - {teacher: "ma-gui", student: "wang-peisheng", kind: "student", source: "zhwp-ma-gui", note: "Listed first among his students. Also: wps-64 (baguazhang). Also: ycgf-yin-bagua-intro (from age twelve, about three years)."}
   - {teacher: "song-changrong", student: "gao-yisheng", kind: "student", source: "zhwp-gao-yisheng", note: "His first teacher: in three years learned only the single palm change, then went to Cheng Tinghua."}
   - {teacher: "yin-fu", student: "gao-yisheng", kind: "disciple", source: "zhwp-gao-yisheng", note: "Became Yin Fu's disciple through Zhou Yuxiang after Cheng Tinghua died, but learned mostly from Zhou Yuxiang."}
-  - {teacher: "zhou-yuxiang", student: "gao-yisheng", kind: "student", source: "zhwp-gao-yisheng", note: "Trained with Zhou Yuxiang for twenty years."}
+  - {teacher: "zhou-yuxiang", student: "gao-yisheng", kind: "student", source: "zhwp-gao-yisheng", note: "Trained with Zhou Yuxiang for twenty years. Also: [pkcj-3-6] (Chou Yu-Hsiang was Kao I-Sheng's Pa Kua teacher)."}
   - {teacher: "li-ziming", student: "sui-yunjiang", kind: "student", source: "wp-sui-yunjiang", note: "Also: ru-ude-tolyatti."}
   - {teacher: "sui-yunjiang", student: "artem-marchenko", kind: "student", source: "ru-ude-tolyatti", note: "In Beijing, and later in Moscow."}
   - {teacher: "igor-gorbunov", student: "artem-marchenko", kind: "student", source: "ru-ude-tolyatti", note: "His first Bagua teacher."}
@@ -2452,7 +2544,7 @@ links:
   - {teacher: "gong-baotian", student: "gong-guanyi", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
   - {teacher: "gong-baotian", student: "gong-luzhai", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
   - {teacher: "gong-baotian", student: "gong-shuang", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
-  - {teacher: "cheng-tinghua", student: "cheng-yougong", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart. Also: ljr-wuhun-cheng (nephew)."}
+  - {teacher: "cheng-tinghua", student: "cheng-yougong", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart. Also: ljr-wuhun-cheng (nephew). Also: [pkcj-4-4] (Family. His nephew, one of his first students in the Cheng village)."}
   - {teacher: "cheng-tinghua", student: "cheng-yousheng", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
   - {teacher: "cheng-tinghua", student: "feng-junyi", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: S13 (Sun Lutang names him among those who, like himself, learned from Cheng in person). Also: masters-chart. Also: ljr-wuhun-cheng."}
   - {teacher: "liang-zhenpu", student: "tian-jinfeng", kind: "student", source: "zhwp-liang-zhenpu", note: "Also: masters-chart."}
@@ -2474,11 +2566,11 @@ links:
   - {teacher: "yin-fu", student: "cui-zhendong", kind: "student", source: "bdbk-yin-style", note: "Also: bdbk-yin-fu. Also: ycgf-yin-fu. Also: ycgf-yin-bagua-intro."}
   - {teacher: "yin-fu", student: "tian-ziqian", kind: "student", source: "bdbk-yin-fu"}
   - {teacher: "dong-haichuan", student: "ruan-guzhen", kind: "student", source: "zhwp-dong-haichuan", note: "Also: bdbk-yin-style."}
-  - {teacher: "dong-haichuan", student: "cheng-dianhua", kind: "student", source: "bdbk-cheng-style"}
-  - {teacher: "cheng-dianhua", student: "cheng-yousheng", kind: "student", source: "bdbk-sun-zhijun", note: "Family. Son."}
-  - {teacher: "cheng-dianhua", student: "liu-ziyang", kind: "student", source: "bdbk-sun-zhijun"}
-  - {teacher: "cheng-dianhua", student: "cheng-youxin", kind: "student", source: "bdbk-cheng-youxin", note: "Family. Uncle."}
-  - {teacher: "cheng-tinghua", student: "liu-fengchun", kind: "student", source: "bdbk-liu-fengchun", note: "Taught him before and for Dong."}
+  - {teacher: "dong-haichuan", student: "cheng-dianhua", kind: "student", source: "bdbk-cheng-style", note: "Also: [pkcj-4-4] (In Beijing, with his elder brother)."}
+  - {teacher: "cheng-dianhua", student: "cheng-yousheng", kind: "student", source: "bdbk-sun-zhijun", note: "Family. Son. Also: [pkcj-4-4] (Family. His fourth son (also called Cheng Zhong Fa))."}
+  - {teacher: "cheng-dianhua", student: "liu-ziyang", kind: "student", source: "bdbk-sun-zhijun", note: "Also: [pkcj-4-4] (One of his most famous students in the Cheng village)."}
+  - {teacher: "cheng-dianhua", student: "cheng-youxin", kind: "student", source: "bdbk-cheng-youxin", note: "Family. Uncle. Also: [pkcj-4-4] (Family. Cheng Ting Hua's youngest son learned most of his Ba Gua from his uncle in the village)."}
+  - {teacher: "cheng-tinghua", student: "liu-fengchun", kind: "student", source: "bdbk-liu-fengchun", note: "Taught him before and for Dong. Also: [pkcj-4-4] (His first teacher; kept practising with Cheng after Dong died)."}
   - {teacher: "liu-dekuan", student: "xu-yusheng", kind: "student", source: "zhwp-liu-dekuan", note: "Also: bdbk-liu-dekuan."}
   - {teacher: "liu-dekuan", student: "zhao-xinzhou", kind: "student", source: "zhwp-liu-dekuan", note: "Also: bdbk-liu-dekuan."}
   - {teacher: "liu-fengchun", student: "xu-yusheng", kind: "student", source: "bdbk-liu-fengchun"}
@@ -2490,20 +2582,20 @@ links:
   - {teacher: "gao-yisheng", student: "li-zhuangfei", kind: "student", source: "zhwp-gao-yisheng", note: "Also: bdbk-gao-yisheng."}
   - {teacher: "gao-yisheng", student: "zhao-shichuan", kind: "student", source: "zhwp-gao-yisheng", note: "Also: bdbk-gao-yisheng."}
   - {teacher: "song-yiren", student: "gao-yisheng", kind: "uncertain", source: "zhwp-gao-yisheng", note: "Also: bdbk-gao-yisheng. en.wikipedia says historians doubt this teacher."}
-  - {teacher: "zhang-zhankui", student: "zhao-daoxin", kind: "student", source: "zhwp-zhang-zhankui", note: "Also: bdbk-zhang-zhankui."}
+  - {teacher: "zhang-zhankui", student: "zhao-daoxin", kind: "student", source: "zhwp-zhang-zhankui", note: "Also: bdbk-zhang-zhankui. Also: [pkcj-3-6] (Among his best students)."}
   - {teacher: "li-ziming", student: "sato-kinbei", kind: "disciple", source: "bdbk-li-ziming", note: "Also: jawp-sato-kinbei (received the fourth-generation transmission)."}
   - {teacher: "li-cunyi", student: "guo-gumin", kind: "informal", source: "bdbk-guo-gumin"}
   - {teacher: "gu-buyun", student: "guo-gumin", kind: "informal", source: "bdbk-guo-gumin"}
   - {teacher: "guo-gumin", student: "zhuge-jiabao", kind: "student", source: "bdbk-guo-gumin"}
   - {teacher: "guo-gumin", student: "gao-ziying", kind: "student", source: "bdbk-guo-gumin"}
-  - {teacher: "cheng-youxin", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: bdbk-cheng-youxin. Also: ihchina-sun-zhijun (from 1946)."}
-  - {teacher: "cheng-yousheng", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946)."}
-  - {teacher: "liu-ziyang", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946)."}
+  - {teacher: "cheng-youxin", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", succession: true, note: "Also: bdbk-cheng-youxin. Also: ihchina-sun-zhijun (from 1946). Also: [pkcj-4-4] (Ba Gua and Xing Yi from 1959; before he died in 1967 Cheng appointed Sun successor to the family system)."}
+  - {teacher: "cheng-yousheng", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946). Also: [pkcj-4-4] (From 1953, six years in Beijing)."}
+  - {teacher: "liu-ziyang", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946). Also: [pkcj-4-4] (A very strict teacher, in the Cheng village)."}
   - {teacher: "gong-baotian", student: "wang-mingqu", kind: "student", source: "zhwp-gong-baotian", note: "Also: hk01-gong-baotian."}
   - {teacher: "fu-zhensong", student: "liang-richu", kind: "student", source: "zhwp-fu-zhensong"}
   - {teacher: "fu-zhensong", student: "ma-riqing", kind: "student", source: "zhwp-fu-zhensong"}
   - {teacher: "fu-zhensong", student: "zhai-rongji", kind: "student", source: "zhwp-fu-zhensong"}
-  - {teacher: "fu-zhensong", student: "sun-baogang", kind: "disciple", source: "zhwp-fu-zhensong", note: "Also: rsf-zhan-zhuang-long-2 (Fubo: One of the main disciples). Also: hk01-fu-zhensong (moved to Hong Kong in 1949 and taught at the Hong Kong Jingwu from 1966)."}
+  - {teacher: "fu-zhensong", student: "sun-baogang", kind: "disciple", source: "zhwp-fu-zhensong", note: "Also: rsf-zhan-zhuang-long-2 (Fubo: One of the main disciples). Also: hk01-fu-zhensong (moved to Hong Kong in 1949 and taught at the Hong Kong Jingwu from 1966). Also: [pkcj-1-3] (The only student outside Fu's family to be accepted as a full disciple by ceremony)."}
   - {teacher: "zhang-qinglin", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "Snake Bagua. Also: wacima-george-xu (as Zhang Qin Len)."}
   - {teacher: "liou-wanfu", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Dragon Bagua and double broadsword."}
   - {teacher: "gao-zhiying", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Dong Haichuan Bagua and its weapons, from 1986."}
@@ -2576,7 +2668,7 @@ links:
   - {teacher: "cheng-youxin", student: "qian-wanzhang", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua."}
   - {teacher: "liu-dekuan", student: "liu-caichen", kind: "disciple", source: "rsf-lau-tsoi-san-liu", note: "edededed: Also called Liu Fengshan; not Dong Haichuan's student Liu Fengchun."}
   - {teacher: "liu-fengchun", student: "fu-huaqiu", kind: "student", source: "rsf-lau-tsoi-san-liu", note: "tn-bagua."}
-  - {teacher: "liu-fengchun", student: "li-jianhua", kind: "student", source: "rsf-lau-tsoi-san-liu", note: "tn-bagua."}
+  - {teacher: "liu-fengchun", student: "li-jianhua", kind: "student", source: "rsf-lau-tsoi-san-liu", note: "tn-bagua. Also: [pkcj-4-4] (Among his well-known students)."}
   - {teacher: "liu-fengchun", student: "tiao-chunxiu", kind: "student", source: "rsf-lau-tsoi-san-liu", note: "tn-bagua."}
   - {teacher: "liu-fengchun", student: "wang-zhongxian", kind: "student", source: "rsf-lau-tsoi-san-liu", note: "tn-bagua."}
   - {teacher: "liu-fengchun", student: "zhou-yuxiang", kind: "student", source: "rsf-lau-tsoi-san-liu", note: "tn-bagua."}
@@ -2620,7 +2712,7 @@ links:
   - {teacher: "wang-jinsheng", student: "wang-deming", kind: "student", source: "rsf-baji-from-beijing", note: "Bob: Baji Xiao Jia, as the video caption says."}
   - {teacher: "huang-zhicheng", student: "neldo-sacomani", kind: "student", source: "rsf-gong-bao-tian-huang", note: "gasmaster: A lineage given in a video description."}
   - {teacher: "ma-weiqi", student: "yang-rulin", kind: "student", source: "rsf-guo-shi-lei-ma", note: "eastpaw: The poster cites two articles that say so."}
-  - {teacher: "luo-dexiu", student: "tim-cartmell", kind: "student", source: "rsf-bagua-jian-intensive-2", note: "JAB: A seminar announcement."}
+  - {teacher: "luo-dexiu", student: "tim-cartmell", kind: "student", source: "rsf-bagua-jian-intensive-2", note: "JAB: A seminar announcement. Also: [pkcj-4-4] (A senior Ba Gua student of Luo De Xiu (author's note))."}
   - {teacher: "bruce-frantzis", student: "isaac-kamins", kind: "student", source: "rsf-ba-gua-weekend-workshops", note: "JessOBrien; the post names no art."}
   - {teacher: "cheng-youlong", student: "guo-gumin", kind: "student", source: "rsf-bagua-jibengong-from-tom", note: "edededed: The poster says he also learned from these \"uncles\" and \"brothers\"."}
   - {teacher: "wang-hanzhi", student: "zhang-dugan", kind: "student", source: "rsf-shifu-ming-qian-bo", note: "Haoran."}
@@ -2704,7 +2796,7 @@ links:
   - {teacher: "fu-wenyuan", student: "cao-zhongsheng", kind: "uncertain", source: "kfm-denigrating-park-s-ba-gua", note: "Other posts in the thread name Ma Kui and Yin Fu as his teachers."}
   - {teacher: "ma-gui", student: "fu-wenyuan", kind: "student", source: "kfm-denigrating-park-s-ba-gua"}
   - {teacher: "jiang-rongqiao", student: "wong-tun-ken", kind: "student", source: "kfm-baguazhang-and-the-trigrams-a", note: "The poster's teacher."}
-  - {teacher: "sha-guozheng", student: "kang-gewu", kind: "student", source: "kfm-has-anyone-read-this-book", note: "The poster is unsure of the spelling (Sha Guozhen)."}
+  - {teacher: "sha-guozheng", student: "kang-gewu", kind: "student", source: "kfm-has-anyone-read-this-book", note: "The poster is unsure of the spelling (Sha Guozhen). Also: [pkcj-3-6] (One of Sha's top Pa Kua students (Dan Miller's note))."}
   - {teacher: "cheng-tinghua", student: "liu-jingnru", kind: "uncertain", source: "kfm-the-best-kungfu-instructor-master", note: "\"Studied Cheng Ting Hua's bagua\": the line, not the man, may be meant."}
   - {teacher: "gong-baotian", student: "sun-ruwen", kind: "student", source: "kfm-pakua-new-york-school", note: "Among his well-known students, the poster says."}
   - {teacher: "gong-baotian", student: "sun-fu-ying", kind: "student", source: "kfm-pakua-new-york-school", note: "Among his well-known students, the poster says."}
@@ -2854,7 +2946,7 @@ links:
   - {teacher: "cheng-tinghua", student: "kan-lingfeng", kind: "student", source: "ljr-wuhun-cheng"}
   - {teacher: "cheng-tinghua", student: "zhou-xiang", kind: "student", source: "ljr-wuhun-cheng"}
   - {teacher: "cheng-tinghua", student: "zhang-yongde", kind: "student", source: "ljr-wuhun-cheng"}
-  - {teacher: "cheng-tinghua", student: "yang-mingshan", kind: "student", source: "ljr-wuhun-cheng", note: "He first came to Cheng about eyeglasses, then asked to learn bagua."}
+  - {teacher: "cheng-tinghua", student: "yang-mingshan", kind: "student", source: "ljr-wuhun-cheng", note: "He first came to Cheng about eyeglasses, then asked to learn bagua. Also: [pkcj-4-4] (Yang Ming Shan, his student and nephew; looked after Cheng You Long after 1900)."}
   - {teacher: "cheng-tinghua", student: "guo-tongde", kind: "student", source: "ljr-wuhun-cheng"}
   - {teacher: "cheng-youlong", student: "he-jun", kind: "student", source: "ljr-wuhun-cheng"}
   - {teacher: "cheng-yougong", student: "zhang-xueliang", kind: "student", source: "ljr-wuhun-cheng", note: "Cheng Yougong taught him baguazhang."}
@@ -2866,7 +2958,7 @@ links:
   - {teacher: "chen-yushan", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His uncle: Mizong whip, sword, spear and qinna."}
   - {teacher: "jiang-fatai", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His father: Mizong quan."}
   - {teacher: "jiang-detai", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His uncle: Mizong quan."}
-  - {teacher: "jiang-rongqiao", student: "sha-guozheng", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "sha-guozheng", kind: "student", source: "chiflow-jiang-rongqiao", succession: true, note: "Also: [pkcj-3-6] (Disciple in Tianjin from 1926; his number one student and the inheritor of his system)."}
   - {teacher: "jiang-rongqiao", student: "zou-shuxian", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "ji-yuansong", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "yang-bangtai", kind: "student", source: "chiflow-jiang-rongqiao"}
@@ -2899,3 +2991,66 @@ links:
   - {teacher: "ni-rouhua", student: "joey-haber", kind: "student", source: "flying-tortoise", note: "Lineage list in generation order; does not say student."}
   - {teacher: "joey-haber", student: "ian-johnson", kind: "student", source: "flying-tortoise", note: "Eighth generation of the Cheng line \"under\" Joey Haber."}
   - {teacher: "guan-xin", student: "milo-albright", kind: "student", source: "flying-tortoise", note: "Seventh generation of the Cheng line (Wang style) \"under\" Guan Xin."}
+  - {teacher: "cheng-tinghua", student: "liu-xinzhong", kind: "student", source: "pkcj-1-1", note: "Liu Hsin-Tzung; father of Liu Xinghan."}
+  - {teacher: "cheng-tinghua", student: "ji-fengxiang", kind: "student", source: "pkcj-1-1", note: "Chi Feng-Hsiang, from Shandong, senior student; made the Nine Palace form with Cheng."}
+  - {teacher: "cheng-tinghua", student: "li-haoting", kind: "student", source: "pkcj-1-1", note: "Li Hao-T'ing; one of the third generation in the Temple of Heaven Park."}
+  - {teacher: "cheng-tinghua", student: "guo-fengde", kind: "student", source: "pkcj-1-1", note: "Kuo Feng-Te; third generation in the Temple of Heaven Park."}
+  - {teacher: "cheng-tinghua", student: "wang-danlin", kind: "student", source: "pkcj-1-1", note: "Wang Tan-Lin; third generation in the Temple of Heaven Park."}
+  - {teacher: "liu-xinzhong", student: "liu-xinghan", kind: "student", source: "pkcj-1-1", note: "Family. His father and primary teacher; began 1917 at eight."}
+  - {teacher: "sun-lutang", student: "liu-xinghan", kind: "student", source: "pkcj-1-1", note: "Also studied with Sun when Sun came to Beijing."}
+  - {teacher: "ji-fengxiang", student: "liu-xinghan", kind: "student", source: "pkcj-1-1", note: "Was given Chi's notes as the inner family's fourth-generation inheritor."}
+  - {teacher: "wang-danlin", student: "liu-xinghan", kind: "student", source: "pkcj-1-1"}
+  - {teacher: "liu-xinghan", student: "zhang-jie-bagua", kind: "student", source: "pkcj-1-1", note: "Chang Chieh, one of his top students in Beijing."}
+  - {teacher: "guo-fengchi", student: "robert-smith", kind: "student", source: "pkcj-1-2", note: "Kuo Feng-Ch'ih, his main Pa Kua teacher in Taiwan (late 1950s to early 1960s); taught Sun Lutang's changes. (Allen Pittman profile)"}
+  - {teacher: "chen-panling", student: "robert-smith", kind: "student", source: "pkcj-1-2", note: "Also studied Pa Kua with him in Taiwan."}
+  - {teacher: "hong-yimian", student: "robert-smith", kind: "student", source: "pkcj-1-2", note: "Also studied Pa Kua with him in Taiwan."}
+  - {teacher: "chen-yunqing", student: "alan-pittman", kind: "student", source: "pkcj-1-2", note: "Ch'en Yun-Ch'ing, in Taichung from 1982: Five Fists of Hsing-I and his father's eight changes."}
+  - {teacher: "chen-yunchao", student: "alan-pittman", kind: "student", source: "pkcj-1-2", note: "Ch'en Yun-Ch'ao, in Taichung, 1984."}
+  - {teacher: "chen-panling", student: "chen-yunqing", kind: "student", source: "pkcj-1-2", note: "Family. His son."}
+  - {teacher: "chen-panling", student: "chen-yunchao", kind: "student", source: "pkcj-1-2", note: "Family. His son."}
+  - {teacher: "dong-lianzhi", student: "chen-panling", kind: "student", source: "pkcj-1-2", note: "Tung Lien-Chi; Pa Kua with him and with Cheng Hai-Ting (biography provided by Allen Pittman)."}
+  - {teacher: "wang-deyong", student: "wang-jianfeng", kind: "student", source: "pkcj-1-2", note: "Family. Wang Chien-Feng learned from his father Wang Te-Yung from fifteen, in Jiangsu (art not named)."}
+  - {teacher: "wang-jianfeng", student: "alex-wang", kind: "student", source: "pkcj-1-2", note: "Family. Alex Wang (Wang Hung-Tao), from the late 1940s in Keelung: Northern Shaolin, Plum Flower Mantis, then Pa Kua Chang from twenty and Chen style T'ai Chi."}
+  - {teacher: "sun-baogang", student: "johnny-lee-kwong-ming", kind: "student", source: "pkcj-1-3", note: "Johnny Kwong Ming Lee (Lee Kwong-Ming), Fu \"Dragon style\" Pa Kua in Hong Kong from 1965 to 1974; Sun called General Sun Paul-Kung."}
+  - {teacher: "cheng-tinghua", student: "fu-zhensong", kind: "student", source: "pkcj-1-3", note: "In Beijing from seventeen, for two or three years."}
+  - {teacher: "wong-her-yue", student: "al-waalee-muhammad", kind: "student", source: "pkcj-1-3", note: "Al-Waalee Muhammad, Houston; Dragon style."}
+  - {teacher: "xu-fengnan", student: "wong-her-yue", kind: "student", source: "pkcj-1-3", note: "Hsu Feng-Nan, of Shandong; ten years in Taipei: T'ai Chi, Hsing-I, Pa Kua and Shaolin. Hsu was his only formal Pa Kua teacher; who taught Hsu is not known."}
+  - {teacher: "hong-yixiang", student: "wong-her-yue", kind: "exchange", source: "pkcj-1-3", note: "Practised together as friends in Taiwan."}
+  - {teacher: "wong-her-yue", student: "michael-brown-chingyi", kind: "student", source: "pkcj-1-3", note: "His first student in the US (1971), president of the Ching Yi Kung Fu Association that Wong founded."}
+  - {teacher: "huang-jinsheng", student: "kent-howard", kind: "student", source: "pkcj-1-4", note: "His teacher in Taiwan; Kent Howard says he is Huang's first Western student (his letter)."}
+  - {teacher: "liu-yunqiao", student: "xu-ji", kind: "student", source: "pkcj-1-4", note: "Pa Chi and P'i Kua for five or six years, then Pa Kua Chang; fifteen years in all."}
+  - {teacher: "chen-yiren", student: "wai-lunchoi", kind: "student", source: "pkcj-2-1", note: "Chan Yik Yan, eight years (1964-1972): Pa Kua, T'ai Chi, Hsing-I and Liu He Ba Fa."}
+  - {teacher: "jiang-rongqiao", student: "chen-yiren", kind: "student", source: "pkcj-2-1", note: "A Pa Kua Chang student of Chiang Jung-Ch'iao."}
+  - {teacher: "zhong-dazhen", student: "andrew-dale", kind: "student", source: "pkcj-2-1", note: "Chung Ta-Chen, his first Pa Kua teacher (Sun Lu-T'ang's and Wang Shu-Chin's changes) and his T'ai Chi teacher, Vancouver and Seattle; born in Sichuan, a Colonel under Chiang Kai-Shek."}
+  - {teacher: "pang-tze-yau", student: "andrew-dale", kind: "student", source: "pkcj-2-1", note: "T. Y. Pang (Pang Tze-Yau), one year."}
+  - {teacher: "sun-xikun", student: "pang-tze-yau", kind: "student", source: "pkcj-2-1", note: "Pang was a Pa Kua student of Sun Hsi-Kun."}
+  - {teacher: "wang-shujin", student: "zhong-dazhen", kind: "exchange", source: "pkcj-2-1", note: "Good friends in Taiwan; Chung taught Wang's changes."}
+  - {teacher: "zhang-zhankui", student: "wang-junchen", kind: "student", source: "pkcj-3-6", note: "Among his best students."}
+  - {teacher: "zhang-zhankui", student: "yao-fuchun", kind: "student", source: "pkcj-3-6", note: "Among his best students."}
+  - {teacher: "zhang-zhankui", student: "qian-songling", kind: "student", source: "pkcj-3-6", note: "Ch'ien Sung-Ling, among his best students."}
+  - {teacher: "zhang-zhankui", student: "wei-meiru", kind: "student", source: "pkcj-3-6", note: "Among his best students."}
+  - {teacher: "zhang-zhankui", student: "liu-chaohai", kind: "student", source: "pkcj-3-6", note: "Among his best students."}
+  - {teacher: "zhang-zhankui", student: "zhang-yuting", kind: "student", source: "pkcj-3-6", note: "Chang Yu-T'ing, among his best students."}
+  - {teacher: "zhang-zhankui", student: "zhang-shiguang", kind: "student", source: "pkcj-3-6", note: "Family. His second son, Chang Shih-Kuang, also practised Hsing-I and Pa Kua."}
+  - {teacher: "yao-fuchun", student: "jiang-rongqiao", kind: "student", source: "pkcj-3-6", note: "Practised daily with Yao Fu-Ch'un, one of Chang Chao-Tung's students."}
+  - {teacher: "wang-zhecheng", student: "sha-guozheng", kind: "student", source: "pkcj-3-6", note: "Wang Che-Cheng (also Wang Hsian-Chen) of Shandong, his first Pa Kua teacher from 1920 (\"Lion form\"); Sha followed him to Inchon, Korea, in 1930 until Wang died there in 1933."}
+  - {teacher: "wang-lide", student: "wang-zhecheng", kind: "student", source: "pkcj-3-6", note: "Wang Che-Cheng was a student of Tung Hai-Ch'uan's student Wang Li-Te."}
+  - {teacher: "dong-haichuan", student: "wang-lide", kind: "student", source: "pkcj-3-6", note: "Wang Li-Te, a student of Tung Hai-Ch'uan."}
+  - {teacher: "shao-shangang", student: "grace-wu", kind: "student", source: "pkcj-3-6", note: "Shao Shan-Kang, her Pa Kua teacher, a student of her grandfather who also studied Chiang Jung-Ch'iao's Pa Kua."}
+  - {teacher: "han-muxia", student: "du-shaoxiang", kind: "student", source: "pkcj-3-6", note: "Tu Shao-Hsiang, one of Han's students."}
+  - {teacher: "cheng-tinghua", student: "cheng-dianhua", kind: "student", source: "pkcj-4-4", note: "Family. His younger brother, one of his first Ba Gua students in the Cheng village; later also studied with Dong in Beijing."}
+  - {teacher: "qi-meng", student: "sun-zhijun", kind: "student", source: "pkcj-4-4", note: "A villager, his first Ba Gua teacher, briefly."}
+  - {teacher: "yang-mingshan", student: "ma-deshan", kind: "student", source: "pkcj-4-4", note: "Ma De Shan studied with both Cheng You Long and Yang Ming Shan."}
+  - {teacher: "yang-mingshan", student: "wang-rongtang", kind: "student", source: "pkcj-4-4", note: "Wang Rong Tang, 83 and in Beijing in 1993 (interviewed April 1993)."}
+  - {teacher: "yang-mingshan", student: "cheng-youlong", kind: "exchange", source: "pkcj-4-4", note: "Lived in the same village in eastern Beijing and practised together; their styles are alike."}
+  - {teacher: "cheng-youxin", student: "liang-kequan", kind: "student", source: "pkcj-4-4", note: "Ba Gua's basic eight palms and sixty-four changes, in Zhuo Zhou."}
+  - {teacher: "liu-fengchun", student: "xu-wansheng", kind: "student", source: "pkcj-4-4", note: "Among his well-known students."}
+  - {teacher: "liu-fengchun", student: "zhang-guangju", kind: "student", source: "pkcj-4-4", note: "Among his well-known students."}
+  - {teacher: "liu-fengchun", student: "zhou-luquan", kind: "student", source: "pkcj-4-4", note: "Ba Gua and Xing Yi."}
+  - {teacher: "zhou-luquan", student: "liang-kequan", kind: "student", source: "pkcj-4-4", note: "From six to thirteen (Zhou died 1934): Xing Yi five elements, Tiger and Snake, Ba Gua single and double palm changes."}
+  - {teacher: "luo-dexiu", student: "bill-tucker", kind: "student", source: "pkcj-4-4", note: "Photo caption: Luo De Xiu and his student Bill Tucker."}
+  - {teacher: "chu-king-hung", student: "erle-montaigue", kind: "student", source: "ikf-1990-11", note: "Chiang Jung Chiao style Pa Kua learned from Chu King-Hung, also his T'ai Chi teacher (video catalogue)."}
+  - {teacher: "ho-ho-choy", student: "erle-montaigue", kind: "student", source: "ikf-1990-11", note: "Also studied directly with Ho-Ho Choy of Hong Kong (video catalogue)."}
+  - {teacher: "wang-zhuangfei", student: "gong-zhongxian", kind: "student", source: "umae-2000", note: "Gong Zhong Xian, imperial palace (gong ting) paqua, in Los Angeles from 1988; calls himself fourth generation."}
+  - {teacher: "gong-zhongxian", student: "quan-zhuancan", kind: "student", source: "umae-2000", note: "Photo captions: Gong with his student Quan Zhuan Canh."}
+  - {teacher: "john-painter", student: "jerry-payne", kind: "student", source: "umae-2000", note: "A longtime student of Dr. John Painter and the Li family daoqiquan (author's note, June 1998 issue)."}

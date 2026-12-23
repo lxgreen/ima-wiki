@@ -522,6 +522,16 @@ sources:
     published: "Chinese sports intangible heritage database (Shenzhen University)"
     foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/clfqccr__zma.htm"
     changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "ikf-1994-09"
+    title: "Inside Kung-Fu, vol. 21 no. 9, September 1994"
+    published: "CFW Enterprises"
+    foundAt: "https://archive.org/details/inside-kung-fu-vol.-21-no.-9-september-1994-cfw-enterprises-usa"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "umae-2000"
+    title: "Ultimate Martial Arts Encyclopedia: The Best of Inside Kung-Fu"
+    published: "CFW Enterprises / McGraw-Hill"
+    foundAt: "https://archive.org/details/ultimate-martial-arts-encyclopedia-the-best-of-inside-kung-fu"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -684,6 +694,9 @@ people:
   - {id: "huang-zhenqin"}
   - {id: "ruan-bailou"}
   - {id: "ruan-zhaorong"}
+  - {id: "bruce-fontaine"}
+  - {id: "vern-miller"}
+  - {id: "carol-ognibene"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "disciple", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -836,3 +849,6 @@ links:
   - {teacher: "chen-zhongjie", student: "huang-zhenqin", kind: "disciple", source: "szu-clf-xinhui"}
   - {teacher: "chen-zhongjie", student: "ruan-bailou", kind: "disciple", source: "szu-clf-xinhui"}
   - {teacher: "chen-zhongjie", student: "ruan-zhaorong", kind: "disciple", source: "szu-clf-xinhui"}
+  - {teacher: "wong-ha", student: "bruce-fontaine", kind: "student", source: "ikf-1994-09", note: "Canada's highest-ranking choi lee fut instructor (author's note)."}
+  - {teacher: "doc-fai-wong", student: "vern-miller", kind: "student", source: "umae-2000", note: "A direct student of Doc Fai Wong; teaches Choy Li Fut, Shaolin five animals and Yang tai chi at Twin Dragons Kung-Fu."}
+  - {teacher: "vern-miller", student: "carol-ognibene", kind: "student", source: "umae-2000", note: "She now specialises in crane techniques."}

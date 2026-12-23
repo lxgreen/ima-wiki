@@ -109,6 +109,11 @@ sources:
     published: "香港01 武備志, 2020-09-22"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/527018"
     changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "pkcj-3-6"
+    title: "Pa Kua Chang Journal, vol. 3 no. 6, Sept/Oct 1993 (Chang Chao-Tung; Sha Kuo-Cheng; Grace Wu)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -199,6 +204,8 @@ people:
   - {id: "li-shiqing"}
   - {id: "kuang-zhenjue"}
   - {id: "kuang-changxiu"}
+  - {id: "li-jinglin"}
+  - {id: "jiang-rongqiao"}
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
   - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
@@ -267,3 +274,4 @@ links:
   - {teacher: "li-shiqing", student: "kuang-zhenjue", kind: "student", source: "ovw-longfist", note: "19th to 20th generation of the Golden Mountain (Jinshan) sect."}
   - {teacher: "kuang-zhenjue", student: "kuang-changxiu", kind: "student", source: "ovw-longfist", note: "Family. His uncle; 20th to 21st generation."}
   - {teacher: "kuang-changxiu", student: "zhong-yunlong", kind: "student", source: "ovw-longfist", note: "In 1985, during Zhong's years as a wandering Daoist; Zhong brought the style back to the Purple Cloud Palace."}
+  - {teacher: "li-jinglin", student: "jiang-rongqiao", kind: "student", source: "pkcj-3-6", note: "Wudang sword, from 1926 or 1927."}

@@ -484,6 +484,31 @@ sources:
     published: "Brennan Translation, 2012-01-09"
     foundAt: "https://brennantranslation.wordpress.com/2012/01/09/the-ten-hand-sets-of-northern-shaolin/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "kftc-2015-10"
+    title: "Kung Fu Tai Chi, October 2015"
+    published: "TC Media (Kung Fu Tai Chi magazine)"
+    foundAt: "https://archive.org/details/kung-fu-tai-chi-october-2015"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "kftc-2016-02"
+    title: "Kung Fu Tai Chi, February 2016"
+    published: "TC Media (Kung Fu Tai Chi magazine)"
+    foundAt: "https://archive.org/details/kung-fu-tai-chi-february-2016"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-3"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 3, Mar/Apr 1991 (Johnny Lee; Wong Her-Yue)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-2-1991-mar-1991-apr-vol.-1-iss.-3-1991-libgen.li"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-3-6"
+    title: "Pa Kua Chang Journal, vol. 3 no. 6, Sept/Oct 1993 (Chang Chao-Tung; Sha Kuo-Cheng; Grace Wu)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "umae-2000"
+    title: "Ultimate Martial Arts Encyclopedia: The Best of Inside Kung-Fu"
+    published: "CFW Enterprises / McGraw-Hill"
+    foundAt: "https://archive.org/details/ultimate-martial-arts-encyclopedia-the-best-of-inside-kung-fu"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -686,6 +711,18 @@ people:
   - {id: "liu-jindong"}
   - {id: "chen-nianbai"}
   - {id: "jiang-an"}
+  - {id: "johnny-lee-kwong-ming"}
+  - {id: "jiang-huating"}
+  - {id: "sha-guozheng"}
+  - {id: "lian-kuo"}
+  - {id: "cao-yanhai"}
+  - {id: "gong-meilin"}
+  - {id: "gong-chengxiang"}
+  - {id: "yu-baohua"}
+  - {id: "lucas-christopoulos"}
+  - {id: "sun-yufeng"}
+  - {id: "pan-qingfu"}
+  - {id: "bob-schneider"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -702,7 +739,7 @@ links:
   - {teacher: "liu-yunfeng", student: "cheng-zongyou", kind: "other-art", source: "kft-cheng-zongyou", note: "Dandao (sabre), per Peter Lorge as cited [kft-cheng-zongyou]. Also: zhwp-cheng-zongyou, bdbk-cheng-zongyou (a Zhejiang master of the Japanese sabre)."}
   - {teacher: "yuan-tong", student: "sun-yu-fung", kind: "student", source: "kfm-lohan", note: "Lohan."}
   - {teacher: "sun-yu-fung", student: "ma-kin-fung", kind: "disciple", source: "kfm-lohan", note: "At the Canton Ching Wu Association. Also: kfm-mantisboxing-com-interviews (Chan Tai San's roommate)."}
-  - {teacher: "ma-kin-fung", student: "wong-jack-man", kind: "student", source: "kfm-lohan"}
+  - {teacher: "ma-kin-fung", student: "wong-jack-man", kind: "student", source: "kfm-lohan", note: "Also: [kftc-2015-10] (Brought the style to San Francisco)."}
   - {teacher: "ma-kin-fung", student: "dea-bak-do", kind: "student", source: "kfm-lohan"}
   - {teacher: "gu-ruzhang", student: "yim-shang-mo", kind: "student", source: "kfm-yim-sheung-mo", note: "Called his top student."}
   - {teacher: "shi-dejian", student: "shi-xingxiao", kind: "disciple", source: "rsf-shi-xingxiao"}
@@ -714,7 +751,7 @@ links:
   - {teacher: "li-kefu", student: "cheng-zongyou", kind: "other-art", source: "zhwp-cheng-zongyou", note: "Spear. Also: bdbk-cheng-zongyou."}
   - {teacher: "su-guang", student: "shi-dechan", kind: "disciple", source: "zhwp-shi-dechan", note: "Also: bdbk-shi-dechan."}
   - {teacher: "de-bao", student: "shi-xingzheng", kind: "disciple", source: "bdbk-shi-xingzheng"}
-  - {teacher: "wong-jack-man", student: "rick-wing", kind: "disciple", source: "rsf-wing-chun-shaolin-sf", note: "JessOBrien."}
+  - {teacher: "wong-jack-man", student: "rick-wing", kind: "disciple", source: "rsf-wing-chun-shaolin-sf", note: "JessOBrien. Also: [kftc-2016-02] (Rick L. Wing took over Wong Jack Man's Jing Mo Athletic Association)."}
   - {teacher: "gu-ruzhang", student: "yen-shang-wo", kind: "disciple", source: "rsf-li-yingang", note: "GrahamB: Direct disciple."}
   - {teacher: "lung-tse-chung", student: "lung-kai-ming", kind: "student", source: "rsf-li-yingang", note: "WongYing: Son. Also: kfm-yim-sheung-mo-question (Family; Son)."}
   - {teacher: "yim-shang-mo", student: "wong-jack-man", kind: "student", source: "cdk-lohan-bagua", note: "Trained under him in Hong Kong and Guangzhou; Yim is called a senior disciple of Gu Ruzhang."}
@@ -745,7 +782,7 @@ links:
   - {teacher: "shi-dejian", student: "chan-sui-yin", kind: "disciple", source: "kfm-why-you-don-t-understand", note: "Teaches in Hong Kong."}
   - {teacher: "gu-ruzhang", student: "lung-kai-ming", kind: "student", source: "kfm-best-kung-fu-teacher-school", note: "Northern Shaolin."}
   - {teacher: "lung-kai-ming", student: "marquis-lung", kind: "student", source: "kfm-best-kung-fu-teacher-school", note: "Family. Son."}
-  - {teacher: "ma-kin-fung", student: "danny-ma", kind: "student", source: "kfm-best-kung-fu-teacher-school", note: "Family. Son."}
+  - {teacher: "ma-kin-fung", student: "danny-ma", kind: "student", source: "kfm-best-kung-fu-teacher-school", note: "Family. Son. Also: [kftc-2015-10] (Family. His son carries the line in Vancouver)."}
   - {teacher: "chen-tongshan", student: "shi-xiaolong", kind: "student", source: "kfm-wings-of-dread", note: "Family. Son; also called Ashton Chen."}
   - {teacher: "shi-dejian", student: "shi-xingjia", kind: "disciple", source: "kfm-may-june-05"}
   - {teacher: "shi-suxi", student: "shawn-liu", kind: "disciple", source: "kfm-shaolin-monks-in-sw-usa", note: "Also called De Ru."}
@@ -842,3 +879,12 @@ links:
   - {teacher: "gu-ruzhang", student: "jiang-an", kind: "student", source: "brennan-northern-shaolin-two-person", note: "Tan San's students sent to Gu in the exchange."}
   - {teacher: "wan-laisheng", student: "yen-shang-wo", kind: "student", source: "brennan-northern-shaolin-two-person", note: "Liuhe Boxing."}
   - {teacher: "yen-shang-wo", student: "wong-jack-man", kind: "student", source: "brennan-ten-hand-sets-northern"}
+  - {teacher: "ye-yuting", student: "johnny-lee-kwong-ming", kind: "student", source: "pkcj-1-3", note: "Yip Yu Ting, Northern Shaolin in Hong Kong until Yip died in 1965."}
+  - {teacher: "jiang-detai", student: "jiang-rongqiao", kind: "student", source: "pkcj-3-6", note: "Family. Mizong with his grandfather and his uncle Chiang Te-T'ai."}
+  - {teacher: "jiang-huating", student: "sha-guozheng", kind: "student", source: "pkcj-3-6", note: "Chiang Hua-T'ing, one of his first teachers (with Wang Ch'un-Cheng, Liu Kuang-Hsing and Pi Shu-Yu): Tan Tui, long fist, sword, spear."}
+  - {teacher: "lian-kuo", student: "cao-yanhai", kind: "student", source: "kftc-2015-10", note: "A monk met in Taigu, Shanxi, taught him the Shaolin Fists and Legs of Zhou Tong (Lucas Christopoulos's article)."}
+  - {teacher: "gong-meilin", student: "gong-chengxiang", kind: "student", source: "kftc-2015-10", note: "Family. Gong Chengxiang of Longrao, Hebei, first learned from his father."}
+  - {teacher: "yu-baohua", student: "lucas-christopoulos", kind: "student", source: "kftc-2015-10", note: "Lucas Christopoulos learned Shaolin Zhou Tong boxing in Hangzhou with Master Yu Baohua and calls himself its third generation."}
+  - {teacher: "yuan-tong", student: "sun-yufeng", kind: "student", source: "kftc-2015-10", note: "Shaolin Lohan: the earliest recorded lineage starts with the monk Yuan Tong (Rick L. Wing's article)."}
+  - {teacher: "sun-yufeng", student: "ma-kin-fung", kind: "student", source: "kftc-2015-10", note: "Sun Yufeng, \"Broadsword King of Five Provinces\", Jing Wu in Guangzhou in the 1920s."}
+  - {teacher: "pan-qingfu", student: "bob-schneider", kind: "disciple", source: "umae-2000", note: "Sifu Bob Schneider of the Waterloo Kung Fu Academy, disciple of Grand Master Pan Qing Fu."}

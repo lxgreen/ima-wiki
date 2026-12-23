@@ -773,7 +773,8 @@ people:
   - {id: "afie-kk-wan", name: "Afie KK Wan"}
   - {id: "airat-khabirov", name: "Airat Khabirov", alsoKnownAs: ["Айрат Хабиров"]}
   - {id: "akyl-abdrakhmanov", name: "Akyl Abdrakhmanov", alsoKnownAs: ["Акыл Абдрахманов"]}
-  - {id: "al-cheng", name: "Al Cheng"}
+  - {id: "al-cheng", name: "Al Cheng", alsoKnownAs: ["Cheng Luen Chuen"]}
+  - {id: "al-waalee-muhammad", name: "Al-Waalee Muhammad"}
   - {id: "alan-baker", name: "Alan Baker"}
   - {id: "alan-goldberg", name: "Alan Goldberg"}
   - {id: "alan-lamb", name: "Alan Lamb"}
@@ -785,6 +786,7 @@ people:
   - {id: "alex-hasenfratz", name: "Alex Hasenfratz", alsoKnownAs: ["阿历克塞∙海森佛拉兹"]}
   - {id: "alex-man-kim-wah", name: "Alex Man Kim Wah"}
   - {id: "alex-merentek", name: "Alex Merentek"}
+  - {id: "alex-wang", name: "Alex Wang", alsoKnownAs: ["Wang Hung-Tao"]}
   - {id: "alexander-budko", name: "Alexander Budko", alsoKnownAs: ["Александр Будко"]}
   - {id: "alexander-kirshin", name: "Alexander Kirshin", alsoKnownAs: ["Александр Киршин"]}
   - {id: "alexei-akulov", name: "Alexei Akulov", alsoKnownAs: ["Алексей Акулов"]}
@@ -807,6 +809,7 @@ people:
   - {id: "andrei-rusavin", name: "Andrei Rusavin", alsoKnownAs: ["Андрей Русавин"]}
   - {id: "andrei-vislobokov", name: "Andrei Vislobokov", alsoKnownAs: ["Андрей Вислобоков"]}
   - {id: "andrew-cheung", name: "Andrew Cheung"}
+  - {id: "andrew-dale", name: "Andrew Dale"}
   - {id: "andrew-lum", name: "Andrew Lum"}
   - {id: "andrew-shinn", name: "Andrew Shinn"}
   - {id: "andrew-yuen", name: "Andrew Yuen"}
@@ -841,6 +844,7 @@ people:
   - {id: "bai-wenyi", name: "Bai Wenyi"}
   - {id: "bai-yongfu", name: "Bai Yongfu", alsoKnownAs: ["白永福"]}
   - {id: "bai-yucai", name: "Bai Yucai"}
+  - {id: "bai-yunfeng", name: "Bai Yunfeng", alsoKnownAs: ["Bai Yufeng"]}
   - {id: "bai-yunkun", name: "Bai Yunkun", alsoKnownAs: ["白云坤"]}
   - {id: "bai-zhixiang", name: "Bai Zhixiang", alsoKnownAs: ["白志祥"]}
   - {id: "bai-zhongxin", name: "Bai Zhongxin"}
@@ -874,6 +878,7 @@ people:
   - {id: "bill-hsi", name: "Bill Hsi"}
   - {id: "bill-phillips", name: "Bill Phillips"}
   - {id: "bill-stewart", name: "Bill Stewart"}
+  - {id: "bill-tucker", name: "Bill Tucker"}
   - {id: "bill-vanderhall", name: "Bill Vanderhall"}
   - {id: "bill-walsh", name: "Bill Walsh"}
   - {id: "bill-wong", name: "Bill Wong"}
@@ -881,9 +886,11 @@ people:
   - {id: "bo-jiacong", name: "Bo Jiacong"}
   - {id: "bob-boyd", name: "Bob Boyd"}
   - {id: "bob-coleman", name: "Bob Coleman"}
+  - {id: "bob-cook", name: "Bob Cook"}
   - {id: "bob-davies", name: "Bob Davies"}
   - {id: "bob-grant", name: "Bob Grant"}
   - {id: "bob-klein", name: "Bob Klein"}
+  - {id: "bob-schneider", name: "Bob Schneider"}
   - {id: "borys-vasylyev", name: "Borys Vasylyev", alsoKnownAs: ["Shifu Bo"]}
   - {id: "bosco-baek", name: "Bosco Baek"}
   - {id: "bosco-young", name: "Bosco Young"}
@@ -900,6 +907,7 @@ people:
   - {id: "brian-muccio", name: "Brian Muccio"}
   - {id: "brian-nielsen", name: "Brian Nielsen"}
   - {id: "bruce-chen", name: "Bruce Chen"}
+  - {id: "bruce-fontaine", name: "Bruce Fontaine"}
   - {id: "bruce-lin", name: "Bruce Lin"}
   - {id: "bruce-schaub", name: "Bruce Schaub"}
   - {id: "bruce-van-slyke", name: "Bruce Van Slyke", alsoKnownAs: ["布鲁斯・万斯莱克"]}
@@ -942,6 +950,7 @@ people:
   - {id: "carlotta-viviani", name: "Carlotta Viviani", alsoKnownAs: ["卡洛塔维温安妮"]}
   - {id: "carmen-hilda-biascoechea", name: "Carmen Hilda Biascoechea"}
   - {id: "carmine-farruggia", name: "Carmine Farruggia"}
+  - {id: "carol-ognibene", name: "Carol Ognibene"}
   - {id: "carson-lau", name: "Carson Lau"}
   - {id: "chabar-chandramohan", name: "Chabar Chandramohan"}
   - {id: "chan-bing", name: "Chan Bing"}
@@ -1079,10 +1088,13 @@ people:
   - {id: "chen-yinghe", name: "Chen Yinghe"}
   - {id: "chen-yongru", name: "Chen Yongru", alsoKnownAs: ["陈永如"]}
   - {id: "chen-youze", name: "Chen Youze"}
+  - {id: "chen-yuanyuan", name: "Chen Yuanyuan"}
   - {id: "chen-yuepo", name: "Chen Yuepo", alsoKnownAs: ["陈月坡"]}
   - {id: "chen-yuhe", name: "Chen Yuhe", alsoKnownAs: ["陳玉和"]}
   - {id: "chen-yuliang", name: "Chen Yuliang", alsoKnownAs: ["陳玉良"]}
   - {id: "chen-yuming", name: "Chen Yuming", alsoKnownAs: ["陈玉明"]}
+  - {id: "chen-yunchao", name: "Ch'en Yun-Ch'ao", alsoKnownAs: ["Chen Yunchao"]}
+  - {id: "chen-yunqing", name: "Ch'en Yun-Ch'ing", alsoKnownAs: ["Chen Yunqing"]}
   - {id: "chen-yuntao", name: "Chen Yuntao", born: 1906, died: 1978, yearsSource: "praying-mantis/kfm-siu-tong-long-tid-bit"}
   - {id: "chen-yunwei", name: "Chen Yunwei", alsoKnownAs: ["陈云薇"]}
   - {id: "chen-yushan", name: "Chen Yushan"}
@@ -1107,6 +1119,7 @@ people:
   - {id: "cheung-ah-yim", name: "Cheung Ah Yim"}
   - {id: "cheung-chut", name: "Cheung Chut"}
   - {id: "cheung-shiu-pui", name: "Cheung Shiu Pui", alsoKnownAs: ["Cheung Shu Pui"]}
+  - {id: "cheung-siu-man", name: "Cheung Siu-Man"}
   - {id: "cheung-yee-keung", name: "Cheung Yee Keung"}
   - {id: "cheung-yung", name: "Cheung Yung"}
   - {id: "chew-kam-wing", name: "Chew Kam-wing", alsoKnownAs: ["赵锦荣"]}
@@ -1252,6 +1265,7 @@ people:
   - {id: "dina-kerr", name: "Dina Kerr"}
   - {id: "ding-chunsheng", name: "Ding Chunsheng", alsoKnownAs: ["丁春生"]}
   - {id: "ding-huanqing", name: "Ding Huanqing"}
+  - {id: "ding-ji", name: "Ding Ji"}
   - {id: "ding-jinyou", name: "Ding Jinyou", alsoKnownAs: ["丁金友"]}
   - {id: "ding-shirong", name: "Ding Shirong", alsoKnownAs: ["丁世榮"]}
   - {id: "ding-shuide", name: "Ding Shuide"}
@@ -1265,6 +1279,7 @@ people:
   - {id: "dong-hong", name: "Dong Hong", alsoKnownAs: ["董鸿"]}
   - {id: "dong-ke", name: "Dong Ke", alsoKnownAs: ["董科"]}
   - {id: "dong-liangqin", name: "Dong Liangqin", alsoKnownAs: ["董良芹"]}
+  - {id: "dong-lianzhi", name: "Tung Lien-Chi", alsoKnownAs: ["Dong Lianzhi"]}
   - {id: "dong-ling", name: "Dong Ling", alsoKnownAs: ["董玲"]}
   - {id: "dong-moli", name: "Dong Moli", alsoKnownAs: ["董茉莉"]}
   - {id: "dong-ping", name: "Dong Ping", alsoKnownAs: ["董平"]}
@@ -1279,6 +1294,7 @@ people:
   - {id: "drazen-pantalic", name: "Drazen Pantalic"}
   - {id: "du-changkun", name: "Du Changkun", alsoKnownAs: ["杜长坤"]}
   - {id: "du-guiqiu", name: "Ду Гуйцю"}
+  - {id: "du-shaoxiang", name: "Tu Shao-Hsiang", alsoKnownAs: ["Du Shaoxiang"]}
   - {id: "du-wencai", name: "Du Wencai"}
   - {id: "du-xianming", name: "Du Xianming"}
   - {id: "du-yibin", name: "Du Yibin", alsoKnownAs: ["杜沂濱"]}
@@ -1423,10 +1439,13 @@ people:
   - {id: "giuseppe-bon", name: "Giuseppe Bon"}
   - {id: "giuseppe-turturo", name: "Giuseppe Turturo", alsoKnownAs: ["杨雅毅"]}
   - {id: "glenn-hall", name: "Glenn Hall", alsoKnownAs: ["噶楞浩尔"]}
+  - {id: "gong-chengxiang", name: "Gong Chengxiang", born: 1892, died: 1980, yearsSource: "shaolin/kftc-2015-10"}
+  - {id: "gong-meilin", name: "Gong Meilin"}
   - {id: "gong-runtian", name: "Gong Runtian", alsoKnownAs: ["龚润田"]}
   - {id: "gong-tuzi", name: "Gong Tuzi"}
   - {id: "gong-zhenyu", name: "Gong Zhenyu", alsoKnownAs: ["宫振宇"]}
   - {id: "gong-zhongheng", name: "Gong Zhongheng", alsoKnownAs: ["龔仲衡"]}
+  - {id: "gong-zhongxian", name: "Gong Zhong Xian", alsoKnownAs: ["Gong Zhongxian"]}
   - {id: "gora-nebulana", name: "Gora Nebulana"}
   - {id: "gordon-faulkner", name: "Gordon Faulkner"}
   - {id: "gordon-feng", name: "Gordon Feng"}
@@ -1434,6 +1453,7 @@ people:
   - {id: "gordon-lu", name: "Gordon Lu"}
   - {id: "gordon-muir", name: "Gordon Muir"}
   - {id: "gou-kong-jie", name: "Gou Kong Jie"}
+  - {id: "grace-wu", name: "Grace Wu", alsoKnownAs: ["Wu Xiao Gao"]}
   - {id: "greg-knollmeyer", name: "Greg Knollmeyer"}
   - {id: "gregory-fong", name: "Gregory Fong"}
   - {id: "gu-chengfeng", name: "Gu Chengfeng", alsoKnownAs: ["顾承锋"]}
@@ -1442,6 +1462,7 @@ people:
   - {id: "gu-qi-ou", name: "Gu Qi'ou", alsoKnownAs: ["顾启欧"]}
   - {id: "gu-yi-jeung", name: "Gu Yi-Jeung"}
   - {id: "gu-yu", name: "Gu Yu", alsoKnownAs: ["谷峪"]}
+  - {id: "gu-zhidao", name: "Gu Zhidao"}
   - {id: "gu-ziliang", name: "Gu Ziliang"}
   - {id: "guan-chengqin", name: "Guan Chengqin", alsoKnownAs: ["关程钦"]}
   - {id: "guan-jiesan", name: "Guan Jiesan", alsoKnownAs: ["關傑三"]}
@@ -1456,6 +1477,8 @@ people:
   - {id: "guillem-bernardo", name: "Guillem Bernardo"}
   - {id: "gum-tung", name: "Gum Tung", alsoKnownAs: ["Kam Tung"]}
   - {id: "guo-bingdao", name: "Guo Bingdao", alsoKnownAs: ["郭秉道"]}
+  - {id: "guo-fengchi", name: "Kuo Feng-Ch'ih", alsoKnownAs: ["Guo Fengchi"]}
+  - {id: "guo-fengde", name: "Kuo Feng-Te", alsoKnownAs: ["Guo Fengde"]}
   - {id: "guo-fushou", name: "Guo Fushou"}
   - {id: "guo-fushun", name: "Guo Fushun", alsoKnownAs: ["郭福顺"]}
   - {id: "guo-guizhi", name: "Guo Guizhi"}
@@ -1491,6 +1514,7 @@ people:
   - {id: "hai-zhaoxiang", name: "Hai Zhaoxiang", alsoKnownAs: ["海肇香"]}
   - {id: "han-boyan", name: "Han Boyan", alsoKnownAs: ["韩伯言"], born: 1907, died: 1996, yearsSource: "xingyi-xinyi/rsf-materials-shang-yunxiang"}
   - {id: "han-ching-tang", name: "Han Ching-Tang", alsoKnownAs: ["Harn Ch'ing T'ang", "Han Qingtan"], born: 1903, died: 1976, yearsSource: "shaolin/mt-video-exchange"}
+  - {id: "han-dongyi", name: "Han Dongyi", alsoKnownAs: ["Han the Old Daoist"]}
   - {id: "han-hoon-wong", name: "Han Hoon Wong"}
   - {id: "han-hoong-wang", name: "Han Hoong Wang"}
   - {id: "han-jingyu", name: "Han Jingyu"}
@@ -1549,6 +1573,7 @@ people:
   - {id: "hilbert-yiu", name: "Hilbert Yiu"}
   - {id: "ho-chi-minh", name: "Ho Chi Minh"}
   - {id: "ho-do-don", name: "Ho Do Don"}
+  - {id: "ho-ho-choy", name: "Ho-Ho Choy"}
   - {id: "ho-kay", name: "Ho Kay"}
   - {id: "ho-lap-tin", name: "Ho Lap Tin"}
   - {id: "ho-ngau", name: "Ho Ngau"}
@@ -1686,6 +1711,7 @@ people:
   - {id: "jason-tsou", name: "Jason Tsou"}
   - {id: "jason-yang", name: "Jason Yang", alsoKnownAs: ["杨雅杰"]}
   - {id: "jason-yee", name: "Jason Yee"}
+  - {id: "jay-rebrazen", name: "Jay Rebrazen"}
   - {id: "jay-smith", name: "Jay Smith"}
   - {id: "jeff-clevenger", name: "Jeff Clevenger"}
   - {id: "jeff-hughes", name: "Jeff Hughes"}
@@ -1698,10 +1724,12 @@ people:
   - {id: "jeremy-yau", name: "Jeremy Yau"}
   - {id: "jermeo-ravenet", name: "Jermeo Ravenet"}
   - {id: "jerry-gardner", name: "Jerry Gardner"}
+  - {id: "jerry-payne", name: "Jerry Payne"}
   - {id: "jerry-wang", name: "Jerry Wang"}
   - {id: "jeung-wah", name: "Jeung Wah"}
   - {id: "jeung-yun", name: "Jeung Yun"}
   - {id: "ji-chunting", name: "Ji Chunting"}
+  - {id: "ji-fengxiang", name: "Chi Feng-Hsiang", alsoKnownAs: ["Ji Fengxiang"]}
   - {id: "ji-jiancheng", name: "Ji Jiancheng"}
   - {id: "ji-jinshan", name: "Ji Jinshan", alsoKnownAs: ["纪晋山"]}
   - {id: "ji-yuansong", name: "Ji Yuansong"}
@@ -1725,6 +1753,7 @@ people:
   - {id: "jiang-dianchen", name: "Jiang Dianchen", alsoKnownAs: ["姜殿臣"]}
   - {id: "jiang-fatai", name: "Jiang Fatai"}
   - {id: "jiang-guanghua", name: "Jiang Guanghua", alsoKnownAs: ["江光華"]}
+  - {id: "jiang-huating", name: "Chiang Hua-T'ing", alsoKnownAs: ["Jiang Huating"]}
   - {id: "jiang-jiajun", name: "Jiang Jiajun"}
   - {id: "jiang-jianye", name: "Jiang Jianye"}
   - {id: "jiang-miling", name: "Jiang Miling", alsoKnownAs: ["姜密齡"]}
@@ -1740,6 +1769,7 @@ people:
   - {id: "jiao-guorui", name: "Jiao Guorui"}
   - {id: "jiao-lei", name: "Jiao Lei"}
   - {id: "jiao-liantang", name: "Jiao Liantang"}
+  - {id: "jim-anastasi", name: "Jim Anastasi"}
   - {id: "jim-anestasi", name: "Jim Anestasi"}
   - {id: "jim-fung", name: "Jim Fung"}
   - {id: "jim-keefner", name: "Jim Keefner"}
@@ -1783,20 +1813,25 @@ people:
   - {id: "john-ervin", name: "John Ervin"}
   - {id: "john-fung", name: "John Fung"}
   - {id: "john-graham", name: "John Graham"}
+  - {id: "john-gulick", name: "John N. Gulick Jr"}
   - {id: "john-ho", name: "John Ho"}
   - {id: "john-kang", name: "John Kang"}
   - {id: "john-kells", name: "John Kells"}
   - {id: "john-lem", name: "John Lem"}
   - {id: "john-m-kaufman", name: "John M Kaufman"}
+  - {id: "john-mcmahon", name: "John McMahon"}
   - {id: "john-painter", name: "John Painter"}
   - {id: "john-price", name: "John Price"}
   - {id: "john-saw", name: "John Saw", alsoKnownAs: ["苏玉麟"]}
+  - {id: "john-ss-leong", name: "John SS Leong"}
   - {id: "john-svagna", name: "John Svagna", alsoKnownAs: ["约翰・萨瓦纳"]}
   - {id: "john-upshaw", name: "John Upshaw"}
   - {id: "john-wahnish", name: "John Wahnish"}
   - {id: "john-wai", name: "John Wai"}
   - {id: "john-yalenezian", name: "John Yalenezian"}
+  - {id: "johnny-lee-kwong-ming", name: "Johnny Kwong Ming Lee", alsoKnownAs: ["Lee Kwong-Ming"]}
   - {id: "jojo-juarsa", name: "Jojo Juarsa", alsoKnownAs: ["蔡学超"]}
+  - {id: "jon-funk", name: "Jon Funk"}
   - {id: "jorge-labrada", name: "Jorge Labrada"}
   - {id: "jorge-perez", name: "Jorge Perez"}
   - {id: "jose-figurora", name: "Jose Figurora"}
@@ -1862,6 +1897,7 @@ people:
   - {id: "kong-xianglong", name: "Kong Xianglong", alsoKnownAs: ["孔祥龙"]}
   - {id: "koo-sang", name: "Koo Sang"}
   - {id: "koo-siu-lung", name: "Koo Siu Lung"}
+  - {id: "kris-eckert", name: "Kris Eckert"}
   - {id: "ku-cho-wah", name: "Ku Cho Wah"}
   - {id: "kuang-changxiu", name: "Kuang Chang Xiu", alsoKnownAs: ["Kuang Changxiu", "匡常修"], born: 1905, died: 1993, yearsSource: "wudang/ovw-longfist"}
   - {id: "kuang-jutang", name: "Kuang Jutang", alsoKnownAs: ["鄺鉅堂"]}
@@ -1910,8 +1946,10 @@ people:
   - {id: "lauren-chee", name: "Lauren Chee"}
   - {id: "law-chiu-wing", name: "Law Chiu Wing"}
   - {id: "law-man-gung", name: "Law Man Gung"}
+  - {id: "lawrence-galante", name: "Lawrence Galante"}
   - {id: "lawrence-koh", name: "Lawrence Koh", alsoKnownAs: ["高荣丰"]}
   - {id: "lawrence-lee", name: "Lawrence Lee"}
+  - {id: "lee-cheung-pai", name: "Lee Cheung Pai", alsoKnownAs: ["Lee Pai"]}
   - {id: "lee-hoi-sang", name: "Lee Hoi Sang"}
   - {id: "lee-hong-jiay", name: "Lee Hong Jiay"}
   - {id: "lee-kam-wing", name: "Lee Kam Wing"}
@@ -1919,6 +1957,7 @@ people:
   - {id: "lee-kwan-shan", name: "Lee Kwan Shan"}
   - {id: "lee-mcfield", name: "Lee Mcfield"}
   - {id: "lee-moy-shan", name: "Lee Moy Shan"}
+  - {id: "lee-qi-chia", name: "Lee Qi-chia"}
   - {id: "lee-see-seen", name: "Lee See Seen"}
   - {id: "lee-shing", name: "Lee Shing"}
   - {id: "lee-soo-chin", name: "Lee Soo Chin"}
@@ -1934,6 +1973,7 @@ people:
   - {id: "leonard-antonucci", name: "Leonard Antonucci"}
   - {id: "leonardo-ratto", name: "Leonardo Ratto", alsoKnownAs: ["Yang Yamin"]}
   - {id: "leong-tin-chee", name: "Leong Tin Chee"}
+  - {id: "leroy-clark", name: "Leroy Clark"}
   - {id: "leung-jan-sing", name: "Leung Jan Sing"}
   - {id: "leung-kwai", name: "Leung Kwai"}
   - {id: "leung-lee-dai", name: "Leung Lee Dai"}
@@ -1942,6 +1982,7 @@ people:
   - {id: "leung-shan", name: "Leung Shan"}
   - {id: "leung-shum", name: "Leung Shum"}
   - {id: "leung-tien-chiu", name: "Leung Tien Chiu", born: 1878, died: 1972, yearsSource: "wing-chun/mt-ba-gua-and-wing-chun"}
+  - {id: "leung-wah-chew", name: "Leung Wah Chew"}
   - {id: "leung-wing-haang", name: "Leung Wing Haang"}
   - {id: "leung-yuk-seng", name: "Leung Yuk Seng"}
   - {id: "levi-sowers", name: "Levi Sowers"}
@@ -1973,6 +2014,7 @@ people:
   - {id: "li-guoguang", name: "Li Guoguang"}
   - {id: "li-guohua", name: "Li Guohua", alsoKnownAs: ["李国华"]}
   - {id: "li-haiyan", name: "Li Haiyan", alsoKnownAs: ["李海燕"]}
+  - {id: "li-haoting", name: "Li Hao-T'ing", alsoKnownAs: ["Li Haoting"]}
   - {id: "li-hesheng", name: "Li Hesheng", alsoKnownAs: ["李和生"]}
   - {id: "li-hon-chia", name: "Li Hon Chia"}
   - {id: "li-hongbin", name: "Li Hongbin"}
@@ -2044,12 +2086,14 @@ people:
   - {id: "li-zhenxiang", name: "Li Zhenxiang"}
   - {id: "li-zhigang", name: "Li Zhigang", alsoKnownAs: ["李志刚"]}
   - {id: "li-zhiyi", name: "Li Zhiyi"}
+  - {id: "li-zhonggui", name: "Lee Zhung-kwei", alsoKnownAs: ["Li Zhonggui"]}
   - {id: "li-zhongyin", name: "Li Zhongyin"}
   - {id: "li-zhulin", name: "Li Zhulin", alsoKnownAs: ["李竹林"]}
   - {id: "li-ziyi", name: "Li Ziyi", alsoKnownAs: ["栗子宜"]}
   - {id: "li-zongqing", name: "Li Zongqing"}
   - {id: "li-zunde", name: "Ли Цзундэ"}
   - {id: "lian-fashan", name: "Lian Fashan"}
+  - {id: "lian-kuo", name: "Lian Kuo"}
   - {id: "liang-bidie", name: "Liang Bidie", alsoKnownAs: ["梁璧疊"]}
   - {id: "liang-bingshu", name: "Liang Bingshu", alsoKnownAs: ["梁秉樞"]}
   - {id: "liang-bingxin", name: "Liang Bingxin", alsoKnownAs: ["梁炳新"]}
@@ -2057,6 +2101,7 @@ people:
   - {id: "liang-guodong", name: "Liang Guodong", alsoKnownAs: ["梁國棟"]}
   - {id: "liang-hanxun", name: "Liang Hanxun", alsoKnownAs: ["梁漢勛"]}
   - {id: "liang-hongxuan", name: "Liang Hongxuan", alsoKnownAs: ["梁红宣"]}
+  - {id: "liang-hongzheng", name: "Liang Hongzheng"}
   - {id: "liang-jinyu", name: "Liang Jinyu", alsoKnownAs: ["梁勁予"]}
   - {id: "liang-peng", name: "Liang Peng", alsoKnownAs: ["梁鹏"]}
   - {id: "liang-qizong", name: "Liang Qizong"}
@@ -2179,6 +2224,7 @@ people:
   - {id: "liu-xiangyang", name: "Liu Xiangyang", alsoKnownAs: ["刘向阳"]}
   - {id: "liu-xiaohu", name: "Liu Xiaohu", alsoKnownAs: ["刘小虎"]}
   - {id: "liu-xinghan", name: "Liu Xinghan"}
+  - {id: "liu-xinzhong", name: "Liu Hsin-Tzung", alsoKnownAs: ["Liu Xinzhong"]}
   - {id: "liu-xishan", name: "Liu Xishan", alsoKnownAs: ["刘自山"]}
   - {id: "liu-yan", name: "Liu Yan"}
   - {id: "liu-yang", name: "Liu Yang", alsoKnownAs: ["刘洋"]}
@@ -2246,6 +2292,7 @@ people:
   - {id: "lu-zhenzhong", name: "Lü Zhenzhong", alsoKnownAs: ["呂振忠"]}
   - {id: "lu-zijian", name: "Lü Zijian", alsoKnownAs: ["呂紫劍"], born: 1893, died: 2012, yearsSource: "wudang/ptt-dabaca-2012-10"}
   - {id: "luan-shaolin", name: "Luan Shaolin", alsoKnownAs: ["栾绍林"]}
+  - {id: "lucas-christopoulos", name: "Lucas Christopoulos"}
   - {id: "lui-lit", name: "Lui Lit"}
   - {id: "lui-ming-fai", name: "Lui Ming Fai"}
   - {id: "lui-tak-wing", name: "Lui Tak Wing"}
@@ -2365,6 +2412,7 @@ people:
   - {id: "mi-jingke", name: "Mi Jingke"}
   - {id: "mi-lianke", name: "Mi Lianke", alsoKnownAs: ["米连科", "米連科", "殿三 (style name)"]}
   - {id: "michael-acton", name: "Michael Acton"}
+  - {id: "michael-brown-chingyi", name: "Michael Brown"}
   - {id: "michael-calandra", name: "Michael Calandra"}
   - {id: "michael-chritton", name: "Michael Chritton"}
   - {id: "michael-dillard", name: "Michael Dillard"}
@@ -2385,6 +2433,7 @@ people:
   - {id: "mihai-serban", name: "Mihai Serban", alsoKnownAs: ["Yang Yawei"]}
   - {id: "mija-park", name: "Mija Park"}
   - {id: "mike-arnold", name: "Mike Arnold"}
+  - {id: "mike-doucet", name: "Mike Doucet"}
   - {id: "mike-martello", name: "Mike Martello"}
   - {id: "mike-roberts", name: "Mike Roberts"}
   - {id: "mike-shea", name: "Mike Shea"}
@@ -2427,6 +2476,7 @@ people:
   - {id: "ng-chi-hang", name: "Ng Chi-hang"}
   - {id: "ng-chien-ho", name: "Ng Chien Ho"}
   - {id: "ng-hoi-tong", name: "Ng Hoi Tong"}
+  - {id: "ng-nam-king", name: "Ng Nam King"}
   - {id: "ng-shiu-hong", name: "Ng Shiu Hong"}
   - {id: "ng-siu-chun", name: "Ng Siu Chun"}
   - {id: "ng-siu-chung", name: "Ng Siu-chung", alsoKnownAs: ["吳肇鍾", "Ng Siu Jung"], died: 1968, yearsSource: "tibetan-white-crane/wp-tibetan-white-crane"}
@@ -2494,6 +2544,7 @@ people:
   - {id: "pan-houcheng", name: "Pan Houcheng"}
   - {id: "pan-jinshan", name: "Pan Jinshan"}
   - {id: "pan-qilin", name: "Pan Qilin", alsoKnownAs: ["潘啓麟"]}
+  - {id: "pan-qingfu", name: "Pan Qing Fu", alsoKnownAs: ["Pan Qingfu"]}
   - {id: "pan-shiyu", name: "Pan Shiyu"}
   - {id: "pan-wingchow", name: "Pan Wingchow", alsoKnownAs: ["潘詠周", "Pan Yongzhou"]}
   - {id: "pan-xuezhi", name: "Pan Xuezhi", alsoKnownAs: ["潘学植"]}
@@ -2508,6 +2559,7 @@ people:
   - {id: "pang-chaoli", name: "Pang Chaoli", alsoKnownAs: ["庞朝立"]}
   - {id: "pang-lingtai", name: "Pang Lingtai"}
   - {id: "pang-tao", name: "Pang Tao", alsoKnownAs: ["庞涛"]}
+  - {id: "pang-tze-yau", name: "Pang Tze-Yau", alsoKnownAs: ["T. Y. Pang"]}
   - {id: "pang-zhiqi", name: "Pang Zhiqi", alsoKnownAs: ["Peng Zhiqi"]}
   - {id: "paolo-magagnato", name: "Paolo Magagnato"}
   - {id: "parish-sedghizadeh", name: "Parish Sedghizadeh"}
@@ -2566,9 +2618,11 @@ people:
   - {id: "qi-gongbo", name: "Qi Gongbo", alsoKnownAs: ["齊公博"]}
   - {id: "qi-jingtang", name: "Qi Jingtang", alsoKnownAs: ["齊經堂"]}
   - {id: "qi-ligang", name: "Qi Ligang", alsoKnownAs: ["齐立刚"]}
+  - {id: "qi-meng", name: "Qi Meng"}
   - {id: "qi-zhenglin", name: "Qi Zhenglin"}
   - {id: "qi-zixian", name: "Qi Zixian", alsoKnownAs: ["齊子仙"]}
   - {id: "qian-caoqun", name: "Qian Caoqun"}
+  - {id: "qian-songling", name: "Ch'ien Sung-Ling", alsoKnownAs: ["Qian Songling"]}
   - {id: "qian-wanzhang", name: "Qian Wanzhang"}
   - {id: "qian-yuanlin", name: "Qian Yuanlin", alsoKnownAs: ["钱远林"]}
   - {id: "qiang-ruiqing", name: "Qiang Ruiqing", alsoKnownAs: ["強瑞清"]}
@@ -2589,6 +2643,7 @@ people:
   - {id: "qu-wen", name: "Qu Wen", alsoKnownAs: ["瞿文"]}
   - {id: "qu-xinghan", name: "Qu Xinghan", alsoKnownAs: ["區興漢"]}
   - {id: "qu-yingguang", name: "Qu Yingguang", alsoKnownAs: ["屈映光"]}
+  - {id: "quan-zhuancan", name: "Quan Zhuan Canh"}
   - {id: "quang-lam", name: "Quang Lam"}
   - {id: "quentin-fong", name: "Quentin Fong"}
   - {id: "rachelle-bergeron", name: "Rachelle Bergeron"}
@@ -2639,6 +2694,7 @@ people:
   - {id: "robert-bergman", name: "Robert Bergman"}
   - {id: "robert-cheng", name: "Robert Cheng"}
   - {id: "robert-chu", name: "Robert Chu"}
+  - {id: "robert-fong", name: "Robert Fong"}
   - {id: "robert-nakashima", name: "Robert Nakashima"}
   - {id: "robert-tangora", name: "Robert Tangora"}
   - {id: "roger-bissmeyer", name: "Roger Bissmeyer"}
@@ -2646,6 +2702,7 @@ people:
   - {id: "roger-harvey", name: "Roger Harvey"}
   - {id: "roger-hirsh", name: "Roger Hirsh"}
   - {id: "roland-tong", name: "Roland Tong"}
+  - {id: "rolly-brown", name: "Rolly Brown"}
   - {id: "ron-heimberger", name: "Ron Heimberger"}
   - {id: "ron-jorgensen", name: "Ron Jorgensen"}
   - {id: "ron-shewmaker", name: "Ron Shewmaker"}
@@ -2677,6 +2734,7 @@ people:
   - {id: "san-gam", name: "San Gam"}
   - {id: "sang-chunhua", name: "Sang Chunhua", alsoKnownAs: ["桑春华"]}
   - {id: "sang-naibing", name: "Sang Naibing", alsoKnownAs: ["桑乃兵"]}
+  - {id: "santo-barbalace", name: "Santo Barbalace"}
   - {id: "sarah-winkler", name: "Sarah Winkler", alsoKnownAs: ["塞拉・翁可乐"]}
   - {id: "sarita-see", name: "Sarita See"}
   - {id: "sasan-jahan-parwar", name: "Sasan Jahan-Parwar"}
@@ -2704,6 +2762,7 @@ people:
   - {id: "shang-ji", name: "Shang Ji"}
   - {id: "shang-shichang", name: "Shang Shichang", alsoKnownAs: ["商世昌"]}
   - {id: "shannon-phelps", name: "Shannon Phelps"}
+  - {id: "shao-shangang", name: "Shao Shan-Kang", alsoKnownAs: ["Shao Shangang"]}
   - {id: "shao-zhuyu", name: "Shao Zhuyu"}
   - {id: "sharif-bey", name: "Sharif Bey"}
   - {id: "shaun-rawcliffe", name: "Shaun Rawcliffe"}
@@ -2751,6 +2810,7 @@ people:
   - {id: "shi-zhengzhong", name: "Shi Zhengzhong"}
   - {id: "shin-dae-woung", name: "Shin Dae Woung"}
   - {id: "shiu-hon-sang", name: "Shiu Hon Sang"}
+  - {id: "shou-zuming", name: "Shou Tsu-Ming", alsoKnownAs: ["Shou Zuming"]}
   - {id: "shu-guozeng", name: "Shu Guozeng", alsoKnownAs: ["舒國曾"]}
   - {id: "shum-lock", name: "Shum Lock"}
   - {id: "shyun-kwan-long", name: "Shyun Kwan Long"}
@@ -2793,6 +2853,7 @@ people:
   - {id: "stephen-chao", name: "Stephen Chao"}
   - {id: "steve-brandon", name: "Steve Brandon"}
   - {id: "steve-cheng", name: "Steve Cheng"}
+  - {id: "steve-doob", name: "Steve Doob"}
   - {id: "steve-faulkner", name: "Steve Faulkner"}
   - {id: "steve-gartin", name: "Steve Gartin"}
   - {id: "steve-gerrard", name: "Steve Gerrard"}
@@ -2856,6 +2917,7 @@ people:
   - {id: "sun-yanbiao", name: "Sun Yanbiao"}
   - {id: "sun-yang", name: "Sun Yang"}
   - {id: "sun-yuanfeng", name: "Sun Yuanfeng", alsoKnownAs: ["孙元锋"]}
+  - {id: "sun-yufeng", name: "Sun Yufeng"}
   - {id: "sun-yuming", name: "Sun Yuming", alsoKnownAs: ["孫玉明"]}
   - {id: "sun-zhan", name: "Сунь Чжань"}
   - {id: "sun-zhenchuan", name: "Sun Zhenchuan", alsoKnownAs: ["孫振川"]}
@@ -2870,6 +2932,7 @@ people:
   - {id: "tagai-omurzhanov", name: "Tagai Omurzhanov", alsoKnownAs: ["Тагай Омуржанов"]}
   - {id: "tagir-aminov", name: "Tagir Aminov", alsoKnownAs: ["Тагир Аминов"]}
   - {id: "tai-yim", name: "Tai Yim"}
+  - {id: "tak-wah-eng", name: "Tak Wah Eng"}
   - {id: "tak-wai-eng", name: "Tak Wai Eng"}
   - {id: "tam-fei-pang", name: "Tam Fei Pang"}
   - {id: "tam-sing", name: "Tam Sing"}
@@ -2950,6 +3013,7 @@ people:
   - {id: "tong-wenhua", name: "Tong Wenhua", alsoKnownAs: ["童文華"]}
   - {id: "tony-brookes", name: "Tony Brookes"}
   - {id: "tony-brooks", name: "Tony Brooks"}
+  - {id: "tony-e-clark", name: "Tony E. Clark"}
   - {id: "tony-galvin", name: "Tony Galvin"}
   - {id: "tony-yang", name: "Tony Yang"}
   - {id: "torben-rif", name: "Torben Rif"}
@@ -2971,10 +3035,12 @@ people:
   - {id: "tung-jik", name: "Tung Jik"}
   - {id: "tung-kai-ying", name: "Tung Kai Ying"}
   - {id: "tung-kuan-yen", name: "Tung Kuan Yen"}
+  - {id: "um-yue-ming", name: "Um Yue Ming"}
   - {id: "un-ho-bun", name: "Un Ho Bun"}
   - {id: "usenkan-isakov", name: "Usenkan Isakov", alsoKnownAs: ["Усенкан Исаков"]}
   - {id: "valdas-narovski", name: "Valdas Narovski", alsoKnownAs: ["Валдас Наровски"]}
   - {id: "vera-zhang", name: "Vera Zhang", alsoKnownAs: ["Вера Чжан"]}
+  - {id: "vern-miller", name: "Vern Miller"}
   - {id: "vernon-rieta", name: "Vernon Rieta"}
   - {id: "veronika-gubotenko", name: "Veronika Gubotenko", alsoKnownAs: ["Вероника Губотенко"]}
   - {id: "victor-fu", name: "Victor Fu"}
@@ -2995,6 +3061,7 @@ people:
   - {id: "vladimir-rumyantsev", name: "Vladimir Rumyantsev", alsoKnownAs: ["Владимир Румянцев"]}
   - {id: "vladimir-rychkov", name: "Vladimir Rychkov", alsoKnownAs: ["Владимир Рычков"]}
   - {id: "vladimir-sidorov", name: "Vladimir Sidorov"}
+  - {id: "wai-hong", name: "Wai-Hong"}
   - {id: "wai-lap-kei", name: "Wai Lap Kei"}
   - {id: "wai-po-tang", name: "Wai-po Tang"}
   - {id: "wai-sing", name: "Wai Sing"}
@@ -3020,9 +3087,11 @@ people:
   - {id: "wang-chi-shih", name: "Wang Chi Shih"}
   - {id: "wang-cixin", name: "Wang Cixin"}
   - {id: "wang-dak-hing", name: "Wang Dak Hing"}
+  - {id: "wang-danlin", name: "Wang Tan-Lin", alsoKnownAs: ["Wang Danlin"]}
   - {id: "wang-dao-cheng", name: "Wang Dao Cheng"}
   - {id: "wang-de-qing", name: "Wang De Qing"}
   - {id: "wang-dejun", name: "Wang Dejun", alsoKnownAs: ["王德俊"]}
+  - {id: "wang-deyong", name: "Wang Te-Yung", alsoKnownAs: ["Wang Deyong"]}
   - {id: "wang-dongcai", name: "Wang Dongcai", alsoKnownAs: ["王棟材"]}
   - {id: "wang-fei", name: "Wang Fei"}
   - {id: "wang-fui-yen", name: "Wang Fui Yen"}
@@ -3036,6 +3105,7 @@ people:
   - {id: "wang-hejiang", name: "Wang Hejiang", alsoKnownAs: ["王河江"]}
   - {id: "wang-helin", name: "Wang Helin"}
   - {id: "wang-hongwei", name: "Wang Hongwei", alsoKnownAs: ["王红卫"]}
+  - {id: "wang-jianfeng", name: "Wang Chien-Feng", alsoKnownAs: ["Wang Jianfeng"]}
   - {id: "wang-jianjin", name: "Wang Jianjin", alsoKnownAs: ["王建今"]}
   - {id: "wang-jianwei", name: "Wang Jianwei", alsoKnownAs: ["王建卫"]}
   - {id: "wang-jiaoming", name: "Wang Jiaoming"}
@@ -3050,6 +3120,7 @@ people:
   - {id: "wang-juxiang", name: "Wang Juxiang", alsoKnownAs: ["王菊香"]}
   - {id: "wang-kai", name: "Wang Kai", alsoKnownAs: ["王凯"]}
   - {id: "wang-lian-yu", name: "Wang Lian Yu"}
+  - {id: "wang-lide", name: "Wang Li-Te", alsoKnownAs: ["Wang Lide"]}
   - {id: "wang-lin", name: "Wang Lin"}
   - {id: "wang-long", name: "Wang Long"}
   - {id: "wang-mengbi", name: "Wang Mengbi"}
@@ -3108,6 +3179,7 @@ people:
   - {id: "wang-yuanliang", name: "Wang Yuanliang"}
   - {id: "wang-yun", name: "Wang Yun", alsoKnownAs: ["王运"]}
   - {id: "wang-zhangjie", name: "Wang Zhangjie"}
+  - {id: "wang-zhecheng", name: "Wang Che-Cheng", alsoKnownAs: ["Wang Hsian-Chen"]}
   - {id: "wang-zhengting", name: "Wang Zhengting"}
   - {id: "wang-zhengyi", name: "Wang Zhengyi"}
   - {id: "wang-zhenhua", name: "Wang Zhenhua"}
@@ -3159,6 +3231,7 @@ people:
   - {id: "wong-fook", name: "Wong Fook"}
   - {id: "wong-fuk-wing", name: "Wong Fuk-Wing"}
   - {id: "wong-ha", name: "Wong Ha"}
+  - {id: "wong-her-yue", name: "Wong Her-Yue"}
   - {id: "wong-hong-wing", name: "Wong Hong-wing", alsoKnownAs: ["王漢榮"]}
   - {id: "wong-jing", name: "Wong Jing"}
   - {id: "wong-jit-shing", name: "Wong Jit Shing"}
@@ -3251,6 +3324,7 @@ people:
   - {id: "xu-daishan", name: "Xu Daishan", alsoKnownAs: ["徐岱山"]}
   - {id: "xu-donglong", name: "Xu Donglong", alsoKnownAs: ["徐東隆"]}
   - {id: "xu-dongqi", name: "Xu Dongqi", alsoKnownAs: ["徐東啟"]}
+  - {id: "xu-fengnan", name: "Hsu Feng-Nan", alsoKnownAs: ["Xu Fengnan"]}
   - {id: "xu-fengyuan", name: "Xu Fengyuan", alsoKnownAs: ["徐逢元"]}
   - {id: "xu-huailiang", name: "Xu Huailiang", alsoKnownAs: ["徐怀良"]}
   - {id: "xu-huayi", name: "Xu Huayi"}
@@ -3267,6 +3341,8 @@ people:
   - {id: "xu-ruxiang", name: "Сюй Жусян"}
   - {id: "xu-shixi", name: "Xu Shixi"}
   - {id: "xu-tiaoxue", name: "Xu Tiaoxue", alsoKnownAs: ["徐苕雪"]}
+  - {id: "xu-wansheng", name: "Xu Wansheng"}
+  - {id: "xu-xiangdong", name: "Xu Xiangdong"}
   - {id: "xu-yunjie", name: "Xu Yunjie", alsoKnownAs: ["徐雲階"]}
   - {id: "xu-zhenbiao", name: "Xu Zhenbiao", born: 1913, died: 1991, yearsSource: "baguazhang/rsf-bagua-tree"}
   - {id: "xue-siqi", name: "Xue Siqi"}
@@ -3470,6 +3546,7 @@ people:
   - {id: "liu-tongyong", name: "Liu Tongyong", alsoKnownAs: ["刘同永"]}
   - {id: "ma-fuxian", name: "Ma Fuxian", alsoKnownAs: ["马福贤"]}
   - {id: "meng-xianbin", name: "Meng Xianbin", alsoKnownAs: ["孟献彬"]}
+  - {id: "yu-baohua", name: "Yu Baohua"}
   - {id: "yu-baolin", name: "Yu Baolin"}
   - {id: "yu-changsheng", name: "Yu Changsheng"}
   - {id: "yu-cheng-hsiang", name: "Yu Cheng Hsiang"}
@@ -3535,6 +3612,7 @@ people:
   - {id: "zhang-dekui", name: "Zhang Dekui"}
   - {id: "zhang-deshan", name: "Zhang Deshan", alsoKnownAs: ["张德山"]}
   - {id: "zhang-deyong", name: "Zhang Deyong", alsoKnownAs: ["张德勇"]}
+  - {id: "zhang-dongfang", name: "Zhang Dongfang"}
   - {id: "zhang-donghai", name: "Zhang Donghai", alsoKnownAs: ["張東海"]}
   - {id: "zhang-dugan", name: "Zhang Dugan"}
   - {id: "zhang-dunxi", name: "Zhang Dunxi", alsoKnownAs: ["張敦熙"]}
@@ -3542,6 +3620,7 @@ people:
   - {id: "zhang-fuhai", name: "Zhang Fuhai"}
   - {id: "zhang-fuzhou", name: "Zhang Fuzhou"}
   - {id: "zhang-gang", name: "Zhang Gang", alsoKnownAs: ["张刚"]}
+  - {id: "zhang-guangju", name: "Zhang Guangju"}
   - {id: "zhang-haidong", name: "Zhang Haidong"}
   - {id: "zhang-hedao", name: "Zhang Hedao"}
   - {id: "zhang-hongmei", name: "Zhang Hongmei", alsoKnownAs: ["张红梅"]}
@@ -3552,6 +3631,7 @@ people:
   - {id: "zhang-jiahuang", name: "Zhang Jiahuang", alsoKnownAs: ["張家璜"]}
   - {id: "zhang-jianping", name: "Zhang Jianping", alsoKnownAs: ["张建平"]}
   - {id: "zhang-jianqun", name: "Zhang Jianqun"}
+  - {id: "zhang-jie-bagua", name: "Chang Chieh", alsoKnownAs: ["Zhang Jie"]}
   - {id: "zhang-jing", name: "Zhang Jing"}
   - {id: "zhang-jingxuan", name: "Zhang Jingxuan", alsoKnownAs: ["张敬轩"]}
   - {id: "zhang-jinpu", name: "Zhang Jinpu", alsoKnownAs: ["张金普"]}
@@ -3578,6 +3658,7 @@ people:
   - {id: "zhang-qinghe", name: "Zhang Qinghe"}
   - {id: "zhang-quanliang", name: "Zhang Quanliang"}
   - {id: "zhang-shaoquan", name: "Zhang Shaoquan", alsoKnownAs: ["張少泉"]}
+  - {id: "zhang-shiguang", name: "Chang Shih-Kuang", alsoKnownAs: ["Zhang Shiguang"]}
   - {id: "zhang-shirong", name: "Zhang Shirong", alsoKnownAs: ["張世榮"]}
   - {id: "zhang-shiwu", name: "Zhang Shiwu"}
   - {id: "zhang-shouheng", name: "Zhang Shouheng", alsoKnownAs: ["張壽恆"]}
@@ -3663,6 +3744,7 @@ people:
   - {id: "zhang-yijun", name: "Zhang Yijun"}
   - {id: "zhang-yimin", name: "Zhang Yimin", alsoKnownAs: ["张贻敏"]}
   - {id: "zhang-yingwu", name: "Zhang Yingwu", alsoKnownAs: ["張英武"]}
+  - {id: "zhang-yinwu", name: "Zhang Yin Wu", alsoKnownAs: ["Zhang Tong Xuan"]}
   - {id: "zhang-yong", name: "Zhang Yong"}
   - {id: "zhang-yongde", name: "Zhang Yongde"}
   - {id: "zhang-yongliang", name: "Zhang Yongliang", alsoKnownAs: ["張永良"]}
@@ -3673,6 +3755,7 @@ people:
   - {id: "zhang-yucai", name: "Zhang Yucai", alsoKnownAs: ["张玉才"]}
   - {id: "zhang-yukui", name: "Zhang Yukui"}
   - {id: "zhang-yunlong", name: "Zhang Yunlong"}
+  - {id: "zhang-yuting", name: "Chang Yu-T'ing", alsoKnownAs: ["Zhang Yuting"]}
   - {id: "zhang-zemin", name: "Zhang Zemin"}
   - {id: "zhang-zhaoping", name: "Zhang Zhaoping", alsoKnownAs: ["張肇平"]}
   - {id: "zhang-zhaozhen", name: "Zhang Zhaozhen", alsoKnownAs: ["张召臻"]}
@@ -3729,6 +3812,7 @@ people:
   - {id: "zheng-zhenhuan", name: "Zheng Zhenhuan", alsoKnownAs: ["郑振环"]}
   - {id: "zheng-zhihong", name: "Zheng Zhihong"}
   - {id: "zheng-zuoping", name: "Zheng Zuoping", alsoKnownAs: ["郑佐平"]}
+  - {id: "zhong-dazhen", name: "Chung Ta-Chen", alsoKnownAs: ["Zhong Dazhen"]}
   - {id: "zhong-shaonan", name: "Zhong Shaonan", alsoKnownAs: ["鍾紹南"]}
   - {id: "zhong-weisheng", name: "Zhong Weisheng", alsoKnownAs: ["仲伟生"]}
   - {id: "zhong-yuxiu", name: "Zhong Yuxiu", alsoKnownAs: ["鍾毓秀"]}
@@ -4084,7 +4168,7 @@ people:
   - {id: "abraham-chu", name: "Abraham Chu", alsoKnownAs: ["Abe Chu"]}
   - {id: "ai-bao", name: "Ai Bao"}
   - {id: "alan-carrol", name: "Alan Carrol"}
-  - {id: "alan-pittman", name: "Alan Pittman"}
+  - {id: "alan-pittman", name: "Alan Pittman", alsoKnownAs: ["Allen Pittman"]}
   - {id: "alessandro-mattioli", name: "Alessandro Mattioli"}
   - {id: "alex-co", name: "Alex Co"}
   - {id: "alex-dong", name: "Alex Dong", alsoKnownAs: ["董大德"]}
@@ -4320,7 +4404,7 @@ people:
   - {id: "chen-yingde", name: "Chen Yingde", alsoKnownAs: ["陈应德"]}
   - {id: "chen-yingming", name: "Chen Yingming", alsoKnownAs: ["陈应铭", "陈英明"]}
   - {id: "chen-yingjun", name: "Chen Yingjun", alsoKnownAs: ["Chen Ying-Jun"]}
-  - {id: "chen-yiren", name: "Chen Yiren", alsoKnownAs: ["陈亦人", "Chen Yik Yan"]}
+  - {id: "chen-yiren", name: "Chen Yiren", alsoKnownAs: ["陈亦人", "Chen Yik Yan", "Chan Yik Yan", "Ch'en I-Jen"]}
   - {id: "chen-yongfu", name: "Chen Yongfu"}
   - {id: "chen-yonghua", name: "Chen Yonghua"}
   - {id: "chen-youben", name: "Chen Youben", alsoKnownAs: ["陳有本", "陈有本"], born: 1780, died: 1858, yearsSource: "wd-Q5090974"}
