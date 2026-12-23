@@ -1672,10 +1672,18 @@ sources:
     title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
     foundAt: "https://www.wikidata.org/wiki/Property:P1066"
     changes: "Read on 2026-12-23 through the Wikidata Query Service and the Wikidata API (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
-  - id: "jawp-takahashi-ken"
+  - id: "jawp-takahashi-masaru"
     title: "\"高橋賢 (武道史研究家)\", Japanese Wikipedia"
     foundAt: "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E8%B3%A2_%28%E6%AD%A6%E9%81%93%E5%8F%B2%E7%A0%94%E7%A9%B6%E5%AE%B6%29"
     changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: he learned taijiquan and baguazhang from Matsuda Ryuchi."
+  - id: "jawp-guo-gumin"
+    title: "\"郭古民\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E9%83%AD%E5%8F%A4%E6%B0%91"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: his students Liu Jiemin, Du Yunting, Zhuge Jiabao, Li Lianxing, Gao Ziying, Wang Qichang."
+  - id: "jawp-liu-baozhen"
+    title: "\"劉宝貞\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E5%8A%89%E5%AE%9D%E8%B2%9E"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: his students Xiao Haibo, Liu Zhiqing and Ren Zhicheng; the article writes the name 劉宝貞 and notes 宝珍 on Dong Haichuan's stele."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2324,7 +2332,10 @@ people:
   - {id: "quan-zhuancan"}
   - {id: "jerry-payne"}
   - {id: "chang-wenteng"}
-  - {id: "takahashi-ken"}
+  - {id: "takahashi-masaru"}
+  - {id: "du-yunting"}
+  - {id: "li-lianxing"}
+  - {id: "liu-zhiqing"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -3065,4 +3076,7 @@ links:
   - {teacher: "gong-zhongxian", student: "quan-zhuancan", kind: "student", source: "umae-2000", note: "Photo captions: Gong with his student Quan Zhuan Canh."}
   - {teacher: "john-painter", student: "jerry-payne", kind: "student", source: "umae-2000", note: "A longtime student of Dr. John Painter and the Li family daoqiquan (author's note, June 1998 issue)."}
   - {teacher: "luo-dexiu", student: "chang-wenteng", kind: "student", source: "wikidata", note: "Wikidata: the item for Chang Wenteng (Q140380609) states \"student of\" Luo Dexiu (Q16187185), with a Taiwanese school's press page as the reference."}
-  - {teacher: "matsuda-ryuchi", student: "takahashi-ken", kind: "student", source: "jawp-takahashi-ken", note: "Taijiquan and baguazhang."}
+  - {teacher: "matsuda-ryuchi", student: "takahashi-masaru", kind: "student", source: "jawp-takahashi-masaru", note: "Taijiquan and baguazhang."}
+  - {teacher: "guo-gumin", student: "du-yunting", kind: "student", source: "jawp-guo-gumin"}
+  - {teacher: "guo-gumin", student: "li-lianxing", kind: "student", source: "jawp-guo-gumin"}
+  - {teacher: "liu-baozhen", student: "liu-zhiqing", kind: "student", source: "jawp-liu-baozhen"}
