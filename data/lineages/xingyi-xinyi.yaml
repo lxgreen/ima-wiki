@@ -2085,6 +2085,46 @@ sources:
     published: "2011-12-23"
     foundAt: "http://www.qqgfw.com/news_1info.aspx?news_1typeid=22&news_1id=9699"
     changes: "Liang Hongxuan's teachers Jiang Anbo (from 1961) and Liu Fengming of Zaoqiang, Hebei (from 1973)"
+  - id: "jawp-wang-shujin"
+    title: "\"王樹金\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E7%8E%8B%E6%A8%B9%E9%87%91"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-sato-kinbei"
+    title: "\"佐藤金兵衛\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E9%87%91%E5%85%B5%E8%A1%9B"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-matsuda-ryuchi"
+    title: "\"松田隆智\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E9%9A%86%E6%99%BA"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-jibiki-hidemine"
+    title: "\"地曳秀峰\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E5%9C%B0%E6%9B%B3%E7%A7%80%E5%B3%B0"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-kawano-yoshikatsu"
+    title: "\"河野義勝\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%B2%B3%E9%87%8E%E7%BE%A9%E5%8B%9D"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-wang-shujin"
+    title: "Master Wang Shu-chin"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF), the school founded by Hidemine Jibiki"
+    foundAt: "https://taikyokuken.co.jp/english/WangShuChin_e.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-wang-fulai"
+    title: "Master Wang Fu-lai"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF)"
+    foundAt: "https://taikyokuken.co.jp/english/WangFuLai_e.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-huang-su-chun"
+    title: "Master Huang Su Chun"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF)"
+    foundAt: "https://taikyokuken.co.jp/english/HuangSuChun_e.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-jibiki"
+    title: "Master Hidemine Jibiki"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF)"
+    foundAt: "https://taikyokuken.co.jp/english/JibikiHidemine.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3228,6 +3268,11 @@ people:
   - {id: "wu-chanlong"}
   - {id: "cai-yuwen"}
   - {id: "xu-yunjie"}
+  - {id: "hidemine-jibiki"}
+  - {id: "kawano-yoshikatsu"}
+  - {id: "sato-kinbei"}
+  - {id: "huang-su-chun"}
+  - {id: "matsuda-ryuchi"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -3513,7 +3558,7 @@ links:
   - {teacher: zhang-zhankui, student: zhao-daoxin, kind: disciple, note: "Also: bdbk-zhao-daoxin (in 1918)."}
   - {teacher: zhang-zhankui, student: zhang-entong, kind: disciple}
   - {teacher: zhang-zhankui, student: wei-meiru, kind: disciple}
-  - {teacher: zhang-zhankui, student: wang-shujin, kind: student, note: "Dotted line. Disputed: Pa Kua Chang Journal says Wang studied with Zhang Zhaodong from 1923 but was never his inner-door disciple; kenneth fish says Wang was never his student and the story was made up [rsf-wang-shujin][rsf-zhang-junfeng]."}
+  - {teacher: zhang-zhankui, student: wang-shujin, kind: student, note: "Dotted line. Disputed: Pa Kua Chang Journal says Wang studied with Zhang Zhaodong from 1923 but was never his inner-door disciple; kenneth fish says Wang was never his student and the story was made up [rsf-wang-shujin][rsf-zhang-junfeng]. Also: jawp-wang-shujin."}
   - {teacher: han-muxia, student: wu-mengxia, kind: disciple}
   - {teacher: han-muxia, student: wang-peisheng, kind: disciple}
   - {teacher: wu-mengxia, student: bi-tianzou, kind: disciple}
@@ -3525,7 +3570,7 @@ links:
   - {teacher: yang-qinglin, student: yang-hai, kind: disciple, note: "Also: blitz-yang-hai (his grandfather and first teacher, from about the age of seven); daoi-hai-yang (from the age of 6)."}
   - {teacher: yang-hai, student: robert-coons, kind: disciple}
   - {teacher: wang-shujin, student: robert-smith, kind: disciple}
-  - {teacher: wang-shujin, student: wang-fulai, kind: disciple}
+  - {teacher: wang-shujin, student: wang-fulai, kind: disciple, note: "Also: ajssmaf-wang-fulai (received all the teachings of the line and took over after Wang Shujin's death)."}
   - {teacher: wang-shujin, student: bruce-frantzis, kind: disciple}
   - {teacher: robert-smith, student: alan-pittman, kind: disciple, confidence: medium, note: "Drawn in the colour of Wang Shujin's line."}
   - {teacher: alan-pittman, student: alan-carrol, kind: disciple}
@@ -3534,7 +3579,7 @@ links:
   - {teacher: nir-malhi, student: effi-dinar, kind: disciple}
   - {teacher: wei-meiru, student: zhang-entong, kind: informal}
   - {teacher: zhang-entong, student: zhao-fujiang, kind: disciple}
-  - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple, note: "Also: cdk-reminiscing (one of his teachers)."}
+  - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple, note: "Also: cdk-reminiscing (one of his teachers). Also: jawp-wang-shujin."}
   - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan."}
   - {teacher: wang-xiangzhai, student: han-xingqiao, kind: disciple, note: "Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan."}
   - {teacher: "wang-xiangzhai", student: "bu-enfu", kind: "disciple", note: "Also: zhwp-yiquan, bdbk-yiquan. Also: zhwp-wang-xiangzhai. Also: masters-chart."}
@@ -4564,3 +4609,8 @@ links:
   - {teacher: "song-guobin", student: "liu-fengming", kind: "disciple", source: "bdbk-song-guobin", note: "He passed the Wansheng miao dao to Liang Hongxuan, the article says."}
   - {teacher: "song-guobin", student: "cai-yuwen", kind: "disciple", source: "kknews-bengbu-xinyi"}
   - {teacher: "li-wenbiao-2", student: "xu-yunjie", kind: "student", source: "kknews-bengbu-xinyi", note: "Eighteen years, until Li's death in 1983."}
+  - {teacher: "wang-shujin", student: "hidemine-jibiki", kind: "disciple", source: "jawp-jibiki-hidemine", note: "Taijiquan, Xingyi and Bagua after they met in 1961; an inner-door disciple. Also: ajssmaf-jibiki."}
+  - {teacher: "wang-shujin", student: "kawano-yoshikatsu", kind: "disciple", source: "jawp-kawano-yoshikatsu", note: "A formal disciple, from the age of 18. Also: jawp-wang-shujin."}
+  - {teacher: "wang-shujin", student: "sato-kinbei", kind: "student", source: "jawp-sato-kinbei", note: "In Tokyo from 1959. Also: jawp-wang-shujin."}
+  - {teacher: "wang-shujin", student: "huang-su-chun", kind: "student", source: "ajssmaf-huang-su-chun"}
+  - {teacher: "hong-yixiang", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "His first Xingyi lessons, in Japan in 1969."}

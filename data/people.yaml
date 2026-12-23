@@ -746,6 +746,18 @@ sources:
     title: "Eighteen Lohan Palm Lineage: Chen Qiming, Internally Still"
     foundAt: "https://internally-still.com/lohan-lineage.html"
     changes: "Sent by lxgreen on 2026-12-10 for Chen Qiming's years; read on 2026-12-10 for the years 1945 to 2022 and the name 陳其明."
+  - id: jawp-sato-kinbei
+    title: "\"佐藤金兵衛\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E9%87%91%E5%85%B5%E8%A1%9B"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: jawp-matsuda-ryuchi
+    title: "\"松田隆智\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E9%9A%86%E6%99%BA"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: jawp-yoshimaru-keisetsu
+    title: "\"吉丸慶雪\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E5%90%89%E4%B8%B8%E6%85%B6%E9%9B%AA"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
 
 people:
   - {id: "aaron-baum", name: "Aaron Baum"}
@@ -1137,6 +1149,7 @@ people:
   - {id: "din-go-chzhun", name: "Динь Го Чжун"}
   - {id: "ding-chunsheng", name: "Ding Chunsheng", alsoKnownAs: ["丁春生"]}
   - {id: "ding-huanqing", name: "Ding Huanqing"}
+  - {id: "ding-jinyou", name: "Ding Jinyou", alsoKnownAs: ["丁金友"]}
   - {id: "ding-shirong", name: "Ding Shirong", alsoKnownAs: ["丁世榮"]}
   - {id: "ding-shuide", name: "Ding Shuide"}
   - {id: "dirk-johnson", name: "Dirk Johnson"}
@@ -1144,6 +1157,7 @@ people:
   - {id: "dominique-flaquet", name: "Dominique Flaquet"}
   - {id: "donald-wong", name: "Donald Wong"}
   - {id: "dong-chonghua", name: "Dong Chonghua"}
+  - {id: "dong-moli", name: "Dong Moli", alsoKnownAs: ["董茉莉"]}
   - {id: "dong-ping", name: "Dong Ping", alsoKnownAs: ["董平"]}
   - {id: "dong-wenxiu", name: "Dong Wenxiu"}
   - {id: "dong-xiyuan", name: "Dong Xiyuan", alsoKnownAs: ["東錫源"]}
@@ -1369,6 +1383,7 @@ people:
   - {id: "ho-pui-lam", name: "Ho Pui Lam"}
   - {id: "ho-yeng", name: "Ho Yeng"}
   - {id: "ho-yin-chung", name: "Ho Yin Chung"}
+  - {id: "hong-tianrong", name: "Hong Tianrong", alsoKnownAs: ["Ivan Ang"]}
   - {id: "hong-tusheng", name: "Hong Tusheng", alsoKnownAs: ["洪塗生"]}
   - {id: "hong-yunhe", name: "Hong Yunhe", alsoKnownAs: ["洪允和"]}
   - {id: "hong-zehan", name: "Hong Zehan"}
@@ -1379,6 +1394,7 @@ people:
   - {id: "hou-xianzhu", name: "Hou Xianzhu", alsoKnownAs: ["侯先助"]}
   - {id: "hou-zhenping", name: "Hou Zhenping", alsoKnownAs: ["侯鎮平"]}
   - {id: "howard-thomas", name: "Howard Thomas"}
+  - {id: "hu-fengming", name: "Hu Fengming"}
   - {id: "hu-fengshan", name: "Hu Fengshan"}
   - {id: "hu-junliu", name: "Hu Junliu", alsoKnownAs: ["胡浚镠"]}
   - {id: "hu-puan", name: "Hu Pu'an", alsoKnownAs: ["胡樸安"]}
@@ -1386,6 +1402,7 @@ people:
   - {id: "hu-wenxuan", name: "Hu Wenxuan", alsoKnownAs: ["胡文軒"]}
   - {id: "hu-xilin", name: "Hu Xilin"}
   - {id: "hu-yaowu", name: "Hu Yaowu", alsoKnownAs: ["胡耀武"]}
+  - {id: "hu-yunhua", name: "Hu Yunhua"}
   - {id: "huan-dahai", name: "Huan Dahai"}
   - {id: "huan-dehai", name: "Huan Dehai"}
   - {id: "huanchang-zhang", name: "Huanchang Zhang"}
@@ -1402,6 +1419,7 @@ people:
   - {id: "huang-jinzhong", name: "Huang Jinzhong", alsoKnownAs: ["黃金忠"]}
   - {id: "huang-muqiao", name: "Huang Muqiao"}
   - {id: "huang-shanwen", name: "Huang Shanwen"}
+  - {id: "huang-su-chun", name: "Huang Su Chun"}
   - {id: "huang-weizhe", name: "Huang Weizhe", alsoKnownAs: ["黃偉哲"]}
   - {id: "huang-wensheng", name: "Huang Wensheng", alsoKnownAs: ["黃文生"]}
   - {id: "huang-xiaolian", name: "Huang Xiaolian", alsoKnownAs: ["黄孝廉"]}
@@ -1514,6 +1532,7 @@ people:
   - {id: "jim-roselando", name: "Jim Roselando"}
   - {id: "jim-uglow", name: "Jim Uglow"}
   - {id: "jimmy-chan", name: "Jimmy Chan"}
+  - {id: "jimmy-k-wong", name: "Jimmy K. Wong"}
   - {id: "jimmy-kao", name: "Jimmy Kao"}
   - {id: "jimmy-woo", name: "Jimmy Woo"}
   - {id: "jin-chunxia", name: "Jin Chunxia", alsoKnownAs: ["金春霞"]}
@@ -1575,6 +1594,7 @@ people:
   - {id: "karel-koskuba", name: "Karel Koskuba"}
   - {id: "katrina-leung", name: "Katrina Leung"}
   - {id: "katrinka-moore", name: "Katrinka Moore"}
+  - {id: "kawano-yoshikatsu", name: "Kawano Yoshikatsu", alsoKnownAs: ["河野義勝"]}
   - {id: "ke-qihua", name: "Ke Qihua", alsoKnownAs: ["柯啟華"]}
   - {id: "keith-mazza", name: "Keith Mazza"}
   - {id: "keith-moffett", name: "Keith Moffett"}
@@ -1621,6 +1641,7 @@ people:
   - {id: "lai-ng-sam", name: "Lai Ng Sam"}
   - {id: "lai-shenhong", name: "Lai Shenhong", alsoKnownAs: ["赖燊宏"], born: 1939, died: 2013, yearsSource: "baguazhang/rsf-seminar-zhan-zhuang-east"}
   - {id: "lai-yip-chi", name: "Lai Yip Chi"}
+  - {id: "lai-yongsheng", name: "Lai Yongsheng"}
   - {id: "lam-ark-fun", name: "Lam Ark Fun"}
   - {id: "lam-chun-sing", name: "Lam Chun Sing"}
   - {id: "lam-geui-chung", name: "Lam Geui Chung"}
@@ -1763,10 +1784,12 @@ people:
   - {id: "liang-zhaiwen", name: "Liang Zhaiwen", alsoKnownAs: ["梁斋文"]}
   - {id: "liang-zhongquan", name: "Liang Zhongquan"}
   - {id: "liankuo", name: "Liankuo"}
+  - {id: "liao-guocun", name: "Liao Guocun", alsoKnownAs: ["廖國存"]}
   - {id: "liao-jiankai", name: "Liao Jiankai", alsoKnownAs: ["廖建开"]}
   - {id: "liao-zhenxiang", name: "Liao Zhenxiang", alsoKnownAs: ["廖禎祥"]}
   - {id: "liliya-arnautova", name: "Liliya Arnautova"}
   - {id: "lilly-lau", name: "Lilly Lau"}
+  - {id: "lim-chiew-ah", name: "Lim Chiew Ah"}
   - {id: "lim-poom-zhang", name: "Lim Poom Zhang"}
   - {id: "liming-yue", name: "Liming Yue"}
   - {id: "lin-bingyao", name: "Lin Bingyao", alsoKnownAs: ["林炳尧"]}
@@ -1791,6 +1814,7 @@ people:
   - {id: "lin-xianghua", name: "Lin Xianghua", alsoKnownAs: ["林祥華"]}
   - {id: "lin-xuanmin", name: "Lin Xuanmin", alsoKnownAs: ["林宣敏"]}
   - {id: "lin-yaotang", name: "Lin Yaotang", alsoKnownAs: ["林耀堂"]}
+  - {id: "lin-yuting", name: "Lin Yu-Ting"}
   - {id: "ling-pak", name: "Ling Pak"}
   - {id: "ling-tak-fok", name: "Ling Tak Fok"}
   - {id: "ling-yet", name: "Ling Yet"}
@@ -1825,6 +1849,7 @@ people:
   - {id: "liu-jinqing", name: "Liu Jinqing", alsoKnownAs: ["劉錦卿"]}
   - {id: "liu-jintang", name: "Liu Jintang"}
   - {id: "liu-jintian", name: "Liu Jintian", alsoKnownAs: ["劉進田"]}
+  - {id: "liu-jisun", name: "Liu Jisun"}
   - {id: "liu-jiuru", name: "Liu Jiuru", alsoKnownAs: ["刘九如", "Liu Wenshi", "刘文石"]}
   - {id: "liu-jun", name: "Liu Jun", alsoKnownAs: ["劉鈞"]}
   - {id: "liu-junfeng", name: "Liu Junfeng"}
@@ -1912,6 +1937,7 @@ people:
   - {id: "luo-shuhuan", name: "Luo Shuhuan", alsoKnownAs: ["骆舒焕"]}
   - {id: "luo-wanzi", name: "Luo Wanzi", alsoKnownAs: ["洛萬子"]}
   - {id: "luo-wenyuan", name: "Luo Wenyuan"}
+  - {id: "luo-yongkun", name: "Luo Yongkun"}
   - {id: "ma-baoguo", name: "Ma Baoguo", alsoKnownAs: ["马保国", "Ma Bao Guo"]}
   - {id: "ma-changfa", name: "Ma Changfa", alsoKnownAs: ["馬長發"]}
   - {id: "ma-chengzhi", name: "Ma Chengzhi"}
@@ -1970,6 +1996,7 @@ people:
   - {id: "mary-chu", name: "Mary Chu"}
   - {id: "marylin-cooper", name: "Marylin Cooper"}
   - {id: "massimiliano-biondi", name: "Massimiliano Biondi"}
+  - {id: "matsuda-ryuchi", name: "Matsuda Ryuchi", alsoKnownAs: ["松田隆智", "Ryuchi Matsuda", "松田鉦"], born: 1938, died: 2013, yearsSource: "jawp-matsuda-ryuchi", facts: [{text: "Japanese martial artist and author who brought bajiquan and other Chinese arts to the Japanese public through his books; the manga Kenji was drawn from his life.", sources: [jawp-matsuda-ryuchi, bajiquan/wp-ryuchi-matsuda]}]}
   - {id: "matt-autrey", name: "Matt Autrey"}
   - {id: "matt-johnson", name: "Matt Johnson"}
   - {id: "max-rosenbaum", name: "Max Rosenbaum"}
@@ -2345,6 +2372,7 @@ people:
   - {id: "sun-mingjie", name: "Sun Mingjie", alsoKnownAs: ["孙铭杰"]}
   - {id: "sun-shaojiu", name: "Sun Shaojiu", alsoKnownAs: ["孫韶九"]}
   - {id: "sun-tong", name: "Sun Tong", alsoKnownAs: ["孫通"]}
+  - {id: "sun-wanrong", name: "Sun Wanrong"}
   - {id: "sun-wenqing", name: "Sun Wenqing"}
   - {id: "sun-xincheng", name: "Sun Xincheng"}
   - {id: "sun-xuepo", name: "Sun Xuepo"}
@@ -2625,6 +2653,7 @@ people:
   - {id: "xi-chengfu", name: "Xi Chengfu", alsoKnownAs: ["奚诚甫"]}
   - {id: "xia-bohua", name: "Xia Bohua"}
   - {id: "xia-guixun", name: "Xia Guixun", alsoKnownAs: ["夏貴勳"]}
+  - {id: "xian-menghao", name: "Xian Menghao", alsoKnownAs: ["冼孟豪"]}
   - {id: "xian-zhiquan", name: "Xian Zhiquan", alsoKnownAs: ["冼志權"]}
   - {id: "xiang-guoyuan", name: "Xiang Guoyuan", alsoKnownAs: ["项国员"]}
   - {id: "xiang-kairan", name: "Xiang Kairan", alsoKnownAs: ["向愷然"]}
@@ -2677,6 +2706,7 @@ people:
   - {id: "yan-zhongyan", name: "Yan Zhongyan", alsoKnownAs: ["閻仲雁"]}
   - {id: "yang-bangtai", name: "Yang Bangtai"}
   - {id: "yang-baohua", name: "Yang Baohua", alsoKnownAs: ["杨宝华"]}
+  - {id: "yang-bin", name: "Yang Bin"}
   - {id: "yang-cai", name: "Yang Cai", alsoKnownAs: ["杨财"]}
   - {id: "yang-chongjian", name: "Yang Chongjian", alsoKnownAs: ["楊崇堅"]}
   - {id: "yang-deshan", name: "Yang Deshan", alsoKnownAs: ["楊德山"]}
@@ -2753,7 +2783,9 @@ people:
   - {id: "yang-zhi", name: "Yang Zhi", alsoKnownAs: ["杨智"]}
   - {id: "yang-zhi-2", name: "Yang Zhi", alsoKnownAs: ["杨志"]}
   - {id: "yang-zhong", name: "Yang Zhong", alsoKnownAs: ["杨忠"]}
+  - {id: "yao-guang", name: "Yao Guang", alsoKnownAs: ["姚光"]}
   - {id: "yao-huangsheng", name: "Yao Huangsheng", alsoKnownAs: ["姚黃勝"]}
+  - {id: "yao-jiju", name: "Yao Jiju"}
   - {id: "yao-jinsong", name: "Yao Jinsong", alsoKnownAs: ["姚劲松"]}
   - {id: "ma-renshan", name: "Ma Renshan", alsoKnownAs: ["马仁山"]}
   - {id: "yang-shixian", name: "Yang Shixian", alsoKnownAs: ["杨世贤"]}
@@ -2816,6 +2848,7 @@ people:
   - {id: "yin-ruchuan", name: "Yin Ruchuan", alsoKnownAs: ["尹如川"]}
   - {id: "yo-susumu", name: "Yo Susumu"}
   - {id: "yonghui-deistler-yi", name: "Yonghui Deistler-Yi"}
+  - {id: "yoshimaru-keisetsu", name: "Yoshimaru Keisetsu", alsoKnownAs: ["吉丸慶雪"], born: 1931, died: 2014, yearsSource: "jawp-yoshimaru-keisetsu", facts: [{text: "Japanese teacher of Daito-ryu aikijujutsu who also studied Chen style taijiquan.", sources: [jawp-yoshimaru-keisetsu]}]}
   - {id: "you-jinduo", name: "You Jinduo", alsoKnownAs: ["尤金鐸"]}
   - {id: "you-qing", name: "You Qing", alsoKnownAs: ["游慶"]}
   - {id: "you-wenming", name: "You Wenming", alsoKnownAs: ["尤文明"]}
@@ -3019,6 +3052,7 @@ people:
   - {id: "zhao-jiyou", name: "Zhao Jiyou", alsoKnownAs: ["趙吉遊"]}
   - {id: "zhao-lanfeng", name: "Zhao Lanfeng", alsoKnownAs: ["赵岚峰"]}
   - {id: "zhao-lijun", name: "Zhao Lijun", alsoKnownAs: ["赵立军"]}
+  - {id: "zhao-peilu", name: "Zhao Peilu", alsoKnownAs: ["趙培魯"]}
   - {id: "zhao-pinzhou", name: "Zhao Pinzhou", alsoKnownAs: ["赵品州"]}
   - {id: "zhao-qianyi", name: "Zhao Qianyi"}
   - {id: "zhao-ronglin", name: "Zhao Ronglin"}
@@ -3056,6 +3090,7 @@ people:
   - {id: "zhou-langai", name: "Zhou Lan'gai", alsoKnownAs: ["周蘭陔"]}
   - {id: "zhou-liangbiao", name: "Zhou Liangbiao", alsoKnownAs: ["周亮彪"]}
   - {id: "zhou-shude", name: "Zhou Shude"}
+  - {id: "zhou-shusheng", name: "Zhou Shusheng"}
   - {id: "zhou-wenjie", name: "Zhou Wenjie", alsoKnownAs: ["周雯婕"]}
   - {id: "zhou-wenpei", name: "Zhou Wenpei", alsoKnownAs: ["周文沛"]}
   - {id: "zhou-xiang", name: "Zhou Xiang"}
@@ -4055,7 +4090,7 @@ people:
   - {id: "herman-kauz", name: "Herman Kauz", born: 1928, died: 2020, yearsSource: "wd-Q5739910"}
   - {id: "herve-marigliano", name: "Hervé Marigliano"}
   - {id: "heyang-shi", name: "Heyang Shi (master from Shandong)", alsoKnownAs: ["鹤(河)阳师"]}
-  - {id: "hidemine-jibiki", name: "Hidemine Jibiki"}
+  - {id: "hidemine-jibiki", name: "Hidemine Jibiki", alsoKnownAs: ["地曳秀峰", "Jibiki Hidemine"]}
   - id: higaonna-kanryo
     name: "Higaonna Kanryo"
     alsoKnownAs: ["東恩納寬量"]
@@ -4873,7 +4908,7 @@ people:
   - {id: "sam-f-s-chin", name: "Sam F.S. Chin"}
   - {id: "sam-masich", name: "Sam Masich"}
   - {id: "sapir-tal", name: "Sapir Tal"}
-  - {id: "sato-kinbei", name: "Sato Kinbei", alsoKnownAs: ["佐藤金兵卫"]}
+  - {id: "sato-kinbei", name: "Sato Kinbei", alsoKnownAs: ["佐藤金兵卫", "佐藤金兵衛"], born: 1925, died: 1999, yearsSource: "jawp-sato-kinbei", facts: [{text: "Japanese teacher who learned Xingyi, taijiquan and Bagua from Wang Shujin in Tokyo from 1959 and founded the All Japan Chinese Kenpo Federation (全日本中国拳法連盟).", sources: [jawp-sato-kinbei]}]}
   - {id: "scott-meredith", name: "Scott Meredith"}
   - {id: "seng-er", name: "Monk Er", alsoKnownAs: ["僧耳"]}
   - {id: "seng-wei", name: "Monk Wei", alsoKnownAs: ["僧尾"]}
@@ -5071,7 +5106,7 @@ people:
   - {id: "wang-deming", name: "Wang Deming", alsoKnownAs: ["王德明"]}
   - {id: "wang-fenghui", name: "Wang Fenghui", alsoKnownAs: ["王凤翙"]}
   - {id: "wang-fengming", name: "Wang Fengming", alsoKnownAs: ["王凤鸣"]}
-  - {id: "wang-fulai", name: "Wang Fulai"}
+  - {id: "wang-fulai", name: "Wang Fulai", alsoKnownAs: ["王福来", "Wang Fu-lai"]}
   - {id: "wang-fuyuan", name: "Wang Fuyuan"}
   - {id: "wang-gang", name: "Wang Gang", alsoKnownAs: ["王刚"], distinctFrom: ["wang-gang-zhoukou"]}
   - {id: "wang-guangde", name: "Wang Guangde", alsoKnownAs: ["Wang Kuangde", "王光德", "Wang Tongsheng", "王通圣"]}
