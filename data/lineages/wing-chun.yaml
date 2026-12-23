@@ -1343,6 +1343,13 @@ linkKinds:
 
 lines:
   - {id: "foshan-hong-kong", name: "Foshan to Hong Kong main line (Ip Man)", startsAt: ["leung-jan"]}
+  - {id: "leung-sheung", name: "Leung Sheung's line", within: "foshan-hong-kong", startsAt: ["leung-sheung"]}
+  - {id: "wong-shun-leung", name: "Wong Shun-leung's line", within: "foshan-hong-kong", startsAt: ["wong-shun-leung"]}
+  - {id: "william-cheung", name: "William Cheung's line", within: "foshan-hong-kong", startsAt: ["william-cheung"]}
+  - {id: "moy-yat", name: "Moy Yat's line", within: "foshan-hong-kong", startsAt: ["moy-yat"]}
+  - {id: "ip-chun", name: "Ip Chun's line", within: "foshan-hong-kong", startsAt: ["ip-chun"]}
+  - {id: "ip-ching", name: "Ip Ching's line", within: "foshan-hong-kong", startsAt: ["ip-ching"]}
+  - {id: "chu-shong-tin", name: "Chu Shong-tin's line", within: "foshan-hong-kong", startsAt: ["chu-shong-tin"]}
   - {id: "guangzhou", name: "Yuen Kay-san / Sum Nung (Guangzhou line)", startsAt: ["yuen-kay-san", "sum-nung"]}
   - {id: "pan-nam-line", name: "Pan Nam", startsAt: ["pan-nam"]}
   - {id: "gulao", name: "Gulao (Pin Sun Wing Chun)", startsAt: ["wong-wah-sam"]}
