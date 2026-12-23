@@ -1694,6 +1694,11 @@ sources:
     published: "HK01, 武備志, 2017-09-08"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/117860/%E7%A8%8B%E5%BB%B7%E8%8F%AF-%E8%91%A3%E6%B5%B7%E5%B7%9D%E5%BC%9F%E5%AD%90-%E7%A8%8B%E6%B4%BE%E5%85%AB%E5%8D%A6"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "wx-yishiguang-qiao-xingyi"
+    title: "祁县八卦掌武术协会｜山西乔锦堂 乔锦章形意拳传承谱 (Qixian Baguazhang Association: the xingyiquan lineage chart of Qiao Jintang and Qiao Jinzhang of Shanxi)"
+    published: "WeChat account 易时光文化, 2019-07-30"
+    foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E4%B9%94%E9%94%A6%E5%A0%82+%E4%B9%94%E9%94%A6%E7%AB%A0%E5%BD%A2%E6%84%8F%E6%8B%B3%E4%BC%A0%E6%89%BF%E8%B0%B1"
+    changes: "Read on 2026-12-23 in Chrome (whole article text). The chart was put out with the Qixian Baguazhang Martial Arts Association, whose head was in this line. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2347,6 +2352,8 @@ people:
   - {id: "li-lianxing"}
   - {id: "liu-zhiqing"}
   - {id: "cheng-haiting"}
+  - {id: "liang-zhanbiao"}
+  - {id: "guo-yuqi"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -3093,3 +3100,5 @@ links:
   - {teacher: "liu-baozhen", student: "liu-zhiqing", kind: "student", source: "jawp-liu-baozhen"}
   - {teacher: "dong-haichuan", student: "zhao-xinzhou", kind: "student", source: "hk01-530617", note: "Picture caption: one of his teachers."}
   - {teacher: "cheng-tinghua", student: "cheng-haiting", kind: "student", source: "hk01-117860", note: "Family."}
+  - {teacher: "sun-lutang", student: "liang-zhanbiao", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "Learned baguazhang from him in Tianjin."}
+  - {teacher: "sun-lutang", student: "guo-yuqi", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "Learned baguazhang from him in Tianjin."}
