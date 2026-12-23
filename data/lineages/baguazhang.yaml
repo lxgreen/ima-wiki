@@ -1540,6 +1540,68 @@ sources:
     creators: [chiflow.com (author not named)]
     foundAt: "https://chiflow.com/html/bio_JiangRongQiao.htm"
     changes: "Jiang Rongqiao's teachers (Zhang Zhaodong, Li Cunyi, Chen Yushan, his father and uncle) and students; his bagua forms and weapons"
+  - id: "jawp-wang-shujin"
+    title: "\"王樹金\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E7%8E%8B%E6%A8%B9%E9%87%91"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-sato-kinbei"
+    title: "\"佐藤金兵衛\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E9%87%91%E5%85%B5%E8%A1%9B"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-matsuda-ryuchi"
+    title: "\"松田隆智\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E9%9A%86%E6%99%BA"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-jibiki-hidemine"
+    title: "\"地曳秀峰\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E5%9C%B0%E6%9B%B3%E7%A7%80%E5%B3%B0"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "jawp-kawano-yoshikatsu"
+    title: "\"河野義勝\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%B2%B3%E9%87%8E%E7%BE%A9%E5%8B%9D"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-wang-shujin"
+    title: "Master Wang Shu-chin"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF), the school founded by Hidemine Jibiki"
+    foundAt: "https://taikyokuken.co.jp/english/WangShuChin_e.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-wang-fulai"
+    title: "Master Wang Fu-lai"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF)"
+    foundAt: "https://taikyokuken.co.jp/english/WangFuLai_e.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-huang-su-chun"
+    title: "Master Huang Su Chun"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF)"
+    foundAt: "https://taikyokuken.co.jp/english/HuangSuChun_e.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "ajssmaf-jibiki"
+    title: "Master Hidemine Jibiki"
+    published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF)"
+    foundAt: "https://taikyokuken.co.jp/english/JibikiHidemine.html"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "hk01-fu-zhensong"
+    title: "【五虎下江南】傅振嵩：將八卦掌傳遍南方 民國武術界的「虎將」"
+    creators: [李開泰]
+    published: "香港01 武備志, 2020-09-22"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/527018"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "hk01-fu-bagua-book"
+    title: "【新書】香港傅八卦掌學會 以文字傳揚宗師之藝"
+    creators: [李嘉譽]
+    published: "香港01 武備志, 2019-06-26"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/345342"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "hk01-gong-baotian"
+    title: "宮家八卦——宮寶田"
+    published: "香港01 武備志 (editorial team), 2017-04-28"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/87572"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "szu-fu-bagua"
+    title: "傅式八卦掌, 区Ⅰ-Ⅲ-68 (Hong Kong intangible heritage inventory)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/fsbgz.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
   - id: "blackwater-bagua"
     title: "Steffan Stringer, \"Baguazhang Lineage\", Blackwater Tai Chi (Wutan International school, New York)"
     published: "2023, revised 5 June 2024"
@@ -2139,6 +2201,11 @@ people:
   - {id: "wan-tiansheng"}
   - {id: "jiang-zhongyi"}
   - {id: "jiang-zhongtao"}
+  - {id: "kawano-yoshikatsu"}
+  - {id: "huang-su-chun"}
+  - {id: "matsuda-ryuchi"}
+  - {id: "zhao-peilu"}
+  - {id: "liao-guocun"}
   - {id: "chris-lum"}
   - {id: "cristiano-tori"}
   - {id: "fabio-sandona"}
@@ -2186,7 +2253,7 @@ links:
   - {teacher: "yin-fu", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]. Also: tl-liang-zhenpu (in some accounts; learned within Yin's circle)."}
   - {teacher: "shi-jidong", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
   - {teacher: "liu-fengchun", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
-  - {teacher: "jia-qishan", student: "fu-zhensong", kind: "student", source: "zhwp-fu-zhensong", note: "Also: bdbk-fu-zhensong, S16. en.wikipedia instead lists him as taught by Dong [S3]."}
+  - {teacher: "jia-qishan", student: "fu-zhensong", kind: "student", source: "zhwp-fu-zhensong", note: "Also: bdbk-fu-zhensong, S16. en.wikipedia instead lists him as taught by Dong [S3]. Also: hk01-fu-zhensong, hk01-fu-bagua-book."}
   - {teacher: "ma-gui", student: "fu-zhensong", kind: "student", source: "s16", note: "Later studied with Ma Gui [S16]. Also: cdk-fu-biography (in Beijing; Ma Gui called a senior disciple of Yin Fu)."}
   - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (eldest son)."}
   - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (second son)."}
@@ -2197,7 +2264,7 @@ links:
   - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]."}
   - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. His son, taught the whole art [S14]. Also: zbz-chuantong. Also: ycgf-yin-bagua-intro (his son)."}
   - {teacher: "yin-fu", student: "ma-gui", kind: "student", source: "zhwp-ma-gui", note: "Began under Yin Fu at eighteen [zhwp-ma-gui][bdbk-ma-gui]. Also: S16. en.wikipedia lists him as Dong's student [S1][S3]. Also: ycgf-yin-fu (named his successor)."}
-  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself). Also: ycgf-yin-fu. Also: ycgf-yin-bagua-intro. Also: blackwater-bagua (\"His first disciple\")."}
+  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself). Also: ycgf-yin-fu. Also: ycgf-yin-bagua-intro. Also: hk01-gong-baotian. Also: blackwater-bagua (\"His first disciple\")."}
   - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
   - {teacher: "yin-fu", student: "gong-baozhai", kind: "uncertain", source: "s2", note: "Listed under the Yin line [S2]. Chinese Wikipedia gives Gong Baozhai's birth as 2 December 1906 [zhwp-gong-baozhai], three years before Yin Fu's death [zhwp-yin-fu]; he learned from Gong Baotian [rsf-gong-baozhai][zhwp-gong-baozhai]."}
   - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]. Also: zhwp-gong-baotian. Also: blackwater-bagua (one of his two best students)."}
@@ -2282,8 +2349,8 @@ links:
   - {teacher: "hu-jingling", student: "yang-hai", kind: "student", source: "blitz-yang-hai", note: "Bagua, alongside Xingyi."}
   - {teacher: "liang-jici", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Bagua Zhang and Xingyi Quan, in the Philippines."}
   - {teacher: "victor-chao", student: "rick-matz", kind: "student", source: "qialance-matz", note: "Zhan zhuang, about 1999."}
-  - {teacher: "zhang-zhankui", student: "wang-shujin", kind: "uncertain", source: "rsf-wang-shujin", note: "Disputed. Pa Kua Chang Journal: Bagua and Xingyi with Zhang Zhaodong from 1923, never an inner-door disciple (quoted by jonathan.bluestein); D_Glenn: studied mainly with Zhang's unnamed senior classmate. kenneth fish: Wang was never Zhang Zhaodong's student; the story was made up to give him face [rsf-zhang-junfeng]."}
-  - {teacher: "xiao-haibo", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "Pa Kua Chang Journal (quoted by jonathan.bluestein and D_Glenn); Wang's own book names him."}
+  - {teacher: "zhang-zhankui", student: "wang-shujin", kind: "uncertain", source: "rsf-wang-shujin", note: "Disputed. Pa Kua Chang Journal: Bagua and Xingyi with Zhang Zhaodong from 1923, never an inner-door disciple (quoted by jonathan.bluestein); D_Glenn: studied mainly with Zhang's unnamed senior classmate. kenneth fish: Wang was never Zhang Zhaodong's student; the story was made up to give him face [rsf-zhang-junfeng]. Also: jawp-wang-shujin (Xingyi and Bagua as Zhang's last closed-door disciple), ajssmaf-wang-shujin."}
+  - {teacher: "xiao-haibo", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "Pa Kua Chang Journal (quoted by jonathan.bluestein and D_Glenn); Wang's own book names him. Also: jawp-wang-shujin (secret bagua palms in 1939, on Zhang Zhankui's recommendation)."}
   - {teacher: "zhang-junfeng", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "kenneth fish: most of Wang's training was under Zhang Junfeng and Chen Panling. Pa Kua Chang Journal: the two began practising together in 1951."}
   - {teacher: "gao-yisheng", student: "zhang-junfeng", kind: "student", source: "rsf-wang-shujin", note: "kenneth fish. Also: cdk-tang-shou-dao (Gao style bagua, privately in Tianjin). Also: natsta-history (one of his teachers, in Tianjin)."}
   - {teacher: "wu-mengxia", student: "zhang-junfeng", kind: "informal", source: "rsf-wang-shujin", note: "kenneth fish: Zhang's classmate."}
@@ -2297,15 +2364,15 @@ links:
   - {teacher: "xu-baomei", student: "luo-dexiu", kind: "student", source: "rsf-zhang-junfeng"}
   - {teacher: "hong-yimian", student: "alan-pittman", kind: "student", source: "rsf-zhang-junfeng"}
   - {teacher: "wang-shujin", student: "zhang-yizhong", kind: "disciple", source: "rsf-bagua-tree", note: "They later fell out."}
-  - {teacher: "wang-shujin", student: "wang-fulai", kind: "disciple", source: "rsf-bagua-tree"}
+  - {teacher: "wang-shujin", student: "wang-fulai", kind: "disciple", source: "rsf-bagua-tree", note: "Also: ajssmaf-wang-fulai (took over after Wang Shujin's death), jawp-wang-shujin (successor)."}
   - {teacher: "wang-shujin", student: "lai-tianzhao", kind: "disciple", source: "rsf-bagua-tree"}
   - {teacher: "wang-shujin", student: "huang-jinsheng", kind: "disciple", source: "rsf-bagua-tree", note: "Also: rsf-wang-shujin (attended Wang's classes in Changhua and Taichung)."}
   - {teacher: "wang-shujin", student: "chao-piaosheng", kind: "disciple", source: "rsf-bagua-tree"}
   - {teacher: "wang-shujin", student: "marnix-wells", kind: "disciple", source: "rsf-bagua-tree"}
   - {teacher: "wang-shujin", student: "manfred-rottman", kind: "disciple", source: "rsf-bagua-tree"}
-  - {teacher: "wang-shujin", student: "hidemine-jibiki", kind: "disciple", source: "rsf-bagua-tree"}
+  - {teacher: "wang-shujin", student: "hidemine-jibiki", kind: "disciple", source: "rsf-bagua-tree", note: "Also: jawp-jibiki-hidemine (inner-door disciple from 1961), ajssmaf-jibiki."}
   - {teacher: "wang-shujin", student: "robert-smith", kind: "student", source: "rsf-bagua-tree", note: "Long-time student; not a disciple, as far as RobT knows."}
-  - {teacher: "wang-shujin", student: "sato-kinbei", kind: "student", source: "rsf-bagua-tree", note: "Long-time student; not a disciple, as far as RobT knows."}
+  - {teacher: "wang-shujin", student: "sato-kinbei", kind: "student", source: "rsf-bagua-tree", note: "Long-time student; not a disciple, as far as RobT knows. Also: jawp-sato-kinbei (in Tokyo from 1959), jawp-wang-shujin."}
   - {teacher: "liu-baozhen", student: "xiao-haibo", kind: "student", source: "rsf-wang-shujin", note: "D_Glenn citing Pa Kua Chang Journal 2-2."}
   - {teacher: "fan-zhiyong", student: "xiao-haibo", kind: "uncertain", source: "rsf-wang-shujin", note: "D_Glenn, citing Pa Kua Chang Journal 2-2, calls Xiao's teacher Fan Zhiyong 'also called Li Zhenqing'. This wiki keeps Fan Zhiyong and Li Zhenqing apart; cfi-bapanzhang names Li Zhenqing as Xiao's teacher."}
   - {teacher: "yin-fu", student: "li-baosen", kind: "disciple", source: "rsf-bagua-tree"}
@@ -2321,7 +2388,7 @@ links:
   - {teacher: "li-ziming", student: "zhang-huasen", kind: "student", source: "rsf-gong-baozhai"}
   - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", succession: true, source: "cdk-fu-progression", note: "Family. Studied under his father for 40 years and inherited the system. Also: cdk-fu-biography (the elder son inherited the lineage)."}
   - {teacher: "fu-wingfay", student: "bow-sim-mark", kind: "student", source: "cdk-fu-progression", note: "Also: cdk-fu-biography."}
-  - {teacher: "gong-baotian", student: "wang-zhuangfei", kind: "student", source: "cdk-authentic-xingyi"}
+  - {teacher: "gong-baotian", student: "wang-zhuangfei", kind: "student", source: "cdk-authentic-xingyi", note: "Also: hk01-gong-baotian."}
   - {teacher: "wang-zhuangfei", student: "gong-zhongxiang", kind: "disciple", source: "cdk-authentic-xingyi"}
   - {teacher: "cheng-tinghua", student: "li-cunyi", kind: "student", source: "won-li-zhongxuan-1", note: "The translator's note says Li Cunyi learned baguazhang directly from Cheng Tinghua, Dong Haichuan's personal student. Also: iaw-li-zhongxuan-1."}
   - {teacher: "cs-tang", student: "bernard-kwan", kind: "disciple", source: "cdk-cultural-differences", note: "Baguazhang and Yiquan, in Hong Kong; a formal disciple in 2011."}
@@ -2424,7 +2491,7 @@ links:
   - {teacher: "gao-yisheng", student: "zhao-shichuan", kind: "student", source: "zhwp-gao-yisheng", note: "Also: bdbk-gao-yisheng."}
   - {teacher: "song-yiren", student: "gao-yisheng", kind: "uncertain", source: "zhwp-gao-yisheng", note: "Also: bdbk-gao-yisheng. en.wikipedia says historians doubt this teacher."}
   - {teacher: "zhang-zhankui", student: "zhao-daoxin", kind: "student", source: "zhwp-zhang-zhankui", note: "Also: bdbk-zhang-zhankui."}
-  - {teacher: "li-ziming", student: "sato-kinbei", kind: "disciple", source: "bdbk-li-ziming"}
+  - {teacher: "li-ziming", student: "sato-kinbei", kind: "disciple", source: "bdbk-li-ziming", note: "Also: jawp-sato-kinbei (received the fourth-generation transmission)."}
   - {teacher: "li-cunyi", student: "guo-gumin", kind: "informal", source: "bdbk-guo-gumin"}
   - {teacher: "gu-buyun", student: "guo-gumin", kind: "informal", source: "bdbk-guo-gumin"}
   - {teacher: "guo-gumin", student: "zhuge-jiabao", kind: "student", source: "bdbk-guo-gumin"}
@@ -2432,11 +2499,11 @@ links:
   - {teacher: "cheng-youxin", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: bdbk-cheng-youxin. Also: ihchina-sun-zhijun (from 1946)."}
   - {teacher: "cheng-yousheng", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946)."}
   - {teacher: "liu-ziyang", student: "sun-zhijun", kind: "student", source: "bdbk-sun-zhijun", note: "Also: ihchina-sun-zhijun (from 1946)."}
-  - {teacher: "gong-baotian", student: "wang-mingqu", kind: "student", source: "zhwp-gong-baotian"}
+  - {teacher: "gong-baotian", student: "wang-mingqu", kind: "student", source: "zhwp-gong-baotian", note: "Also: hk01-gong-baotian."}
   - {teacher: "fu-zhensong", student: "liang-richu", kind: "student", source: "zhwp-fu-zhensong"}
   - {teacher: "fu-zhensong", student: "ma-riqing", kind: "student", source: "zhwp-fu-zhensong"}
   - {teacher: "fu-zhensong", student: "zhai-rongji", kind: "student", source: "zhwp-fu-zhensong"}
-  - {teacher: "fu-zhensong", student: "sun-baogang", kind: "disciple", source: "zhwp-fu-zhensong", note: "Also: rsf-zhan-zhuang-long-2 (Fubo: One of the main disciples)."}
+  - {teacher: "fu-zhensong", student: "sun-baogang", kind: "disciple", source: "zhwp-fu-zhensong", note: "Also: rsf-zhan-zhuang-long-2 (Fubo: One of the main disciples). Also: hk01-fu-zhensong (moved to Hong Kong in 1949 and taught at the Hong Kong Jingwu from 1966)."}
   - {teacher: "zhang-qinglin", student: "george-xu", kind: "student", source: "sm-xu-camp-2010", note: "Snake Bagua. Also: wacima-george-xu (as Zhang Qin Len)."}
   - {teacher: "liou-wanfu", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Dragon Bagua and double broadsword."}
   - {teacher: "gao-zhiying", student: "shi-shenlin", kind: "student", source: "sm-xu-camp-2010", note: "Dong Haichuan Bagua and its weapons, from 1986."}
@@ -2525,7 +2592,7 @@ links:
   - {teacher: "guo-mengshen", student: "zhang-xianghyu", kind: "student", source: "rsf-origins-bagua-xin-yi", note: "D_Glenn: Quoting a web page."}
   - {teacher: "guo-mengshen", student: "wang-shutian", kind: "student", source: "rsf-origins-bagua-xin-yi", note: "D_Glenn: Quoting a web page Also: zh-bagua-dao (the bagua broadsword, which Wang made into the free-hand broadsword set)."}
   - {teacher: "liu-baozhen", student: "ren-zhicheng", kind: "student", source: "rsf-origins-bagua-xin-yi", note: "D_Glenn: Around 1901; another post in the forum denies it."}
-  - {teacher: "dong-haichuan", student: "gong-baotian", kind: "student", source: "rsf-bagua-walking-ellipses", note: "Haoran: After Yin Fu."}
+  - {teacher: "dong-haichuan", student: "gong-baotian", kind: "student", source: "rsf-bagua-walking-ellipses", note: "Haoran: After Yin Fu. Also: hk01-gong-baotian (brought to Dong by Yin Fu)."}
   - {teacher: "gao-wencheng", student: "gao-ziying", kind: "student", source: "rsf-64-hands-bagua-zhang", note: "ors: Father and first teacher."}
   - {teacher: "cheng-tinghua", student: "gao-wencheng", kind: "student", source: "rsf-64-hands-bagua-zhang", note: "ors."}
   - {teacher: "lu-zhongren", student: "yang-hongchen", kind: "student", source: "rsf-weird-bagua-origin-information", note: "salcanzonieri: Per a book introduction."}
@@ -2811,6 +2878,11 @@ links:
   - {teacher: "jiang-rongqiao", student: "wan-tiansheng", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "jiang-zhongyi", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "jiang-zhongtao", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "wang-shujin", student: "kawano-yoshikatsu", kind: "disciple", source: "jawp-kawano-yoshikatsu", note: "A formal disciple, from the age of 18. Also: jawp-wang-shujin."}
+  - {teacher: "wang-shujin", student: "huang-su-chun", kind: "student", source: "ajssmaf-huang-su-chun", note: "Taijiquan, Xingyi and Bagua in her youth."}
+  - {teacher: "liu-yunqiao", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "Gong Baotian's line of Bagua, in Taiwan from about 1970."}
+  - {teacher: "sun-baogang", student: "zhao-peilu", kind: "disciple", source: "hk01-fu-zhensong", note: "In Hong Kong. Also: hk01-fu-bagua-book (from 1966)."}
+  - {teacher: "sun-baogang", student: "liao-guocun", kind: "disciple", source: "hk01-fu-zhensong", note: "In Hong Kong."}
   - {teacher: "han-qingtang", student: "liang-jici", kind: "student", source: "blackwater-bagua", note: "Favourite student and son-in-law: Northern Shaolin, qinna, Yang taiji."}
   - {teacher: "liang-jici", student: "ray-hayward", kind: "student", source: "blackwater-bagua", note: "\"The first American student of Dr Leung\"."}
   - {teacher: "luo-xingwu", student: "luo-dacheng", kind: "student", source: "sinicus-li-wenbiao", note: "Family. His son."}

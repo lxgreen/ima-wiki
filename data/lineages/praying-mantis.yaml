@@ -774,6 +774,41 @@ sources:
     published: "Brennan Translation, 2019-04-30"
     foundAt: "https://brennantranslation.wordpress.com/2019/04/30/dodging-hardness/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "ihchina-sun-richeng"
+    title: "\"孙日成\", representative bearer of 螳螂拳 (Qingdao, Shandong), national list of intangible cultural heritage, 5th batch"
+    published: "China Intangible Cultural Heritage Network (ihchina.cn)"
+    foundAt: "https://www.ihchina.cn/ccr_detail/2573.html"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-chow-gar"
+    title: "东江周家螳螂拳, 区Ⅰ-Ⅲ-74 (Hong Kong intangible heritage inventory)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/djzjtlq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-li-tianlai"
+    title: "东江周家螳螂拳传承人: 李天来"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/djzjtlqccr__ltl.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-liaoning-mantis"
+    title: "螳螂拳, 省Ⅳ-Ⅵ-6 (Liaoning provincial list)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/tlq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-taiji-meihua-mantis"
+    title: "太极梅花螳螂拳 (Hong Kong intangible heritage inventory)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/tjmhtlq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-wei-fengchi"
+    title: "太极梅花螳螂拳传承人: 危凤池"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/tjmhtlqccr__wfc.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-yuanyang-mantis"
+    title: "鸳鸯螳螂拳, 国扩Ⅳ-Ⅵ-33 (Qingdao)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/yytlq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
   - id: "mantiscave-su-yuchang"
     title: "Fernando Blanco Dopazo, \"Su Yu Zhang\", Mantis Cave"
     published: "updated 1 September 2006"
@@ -1065,6 +1100,33 @@ people:
   - {id: "huang-hanhuan"}
   - {id: "kuang-jutang"}
   - {id: "wei-hansheng"}
+  - {id: "li-tianlai"}
+  - {id: "ding-xiangting"}
+  - {id: "song-haoli"}
+  - {id: "cao-dekun"}
+  - {id: "he-shiguang"}
+  - {id: "ge-de-an"}
+  - {id: "wei-fengchi"}
+  - {id: "ma-guo"}
+  - {id: "he-shunchang"}
+  - {id: "mao-liquan"}
+  - {id: "sun-lianyun"}
+  - {id: "sun-congzhai"}
+  - {id: "sun-richeng"}
+  - {id: "yang-junpu"}
+  - {id: "sun-zhipu"}
+  - {id: "yang-defu"}
+  - {id: "sun-wenbo"}
+  - {id: "wang-qingzhai"}
+  - {id: "wang-shaofei"}
+  - {id: "wang-xiuhua"}
+  - {id: "liu-yufang"}
+  - {id: "tian-bingjiang"}
+  - {id: "wang-shuping"}
+  - {id: "kong-xianglong"}
+  - {id: "li-jianguo"}
+  - {id: "li-changyong"}
+  - {id: "huo-ruiting"}
   - {id: "juan-acevedo"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "disciple", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie. Also: cdk-taiji-mantis (Called his best disciple)."}
@@ -1314,5 +1376,34 @@ links:
   - {teacher: "luo-guangyu", student: "huang-hanhuan", kind: "student", source: "brennan-forty-years", note: "Huang Hanxun's elder brother; two years."}
   - {teacher: "huang-hanxun", student: "kuang-jutang", kind: "student", source: "brennan-eighteen-luohan-exercises-wong"}
   - {teacher: "huang-hanxun", student: "wei-hansheng", kind: "student", source: "brennan-dodging-hardness", note: "\"his student\"."}
+  - {teacher: "ip-shui", student: "li-tianlai", kind: "disciple", source: "szu-chow-gar", note: "From 1979, about ten years; an inner-door disciple. Also: [szu-li-tianlai]."}
+  - {teacher: "hao-henglu", student: "hao-bin", kind: "student", source: "szu-taiji-meihua-mantis", note: "Family. Son; he also learned from his grandfather, as the page says."}
+  - {teacher: "hao-henglu", student: "ding-xiangting", kind: "student", source: "szu-taiji-meihua-mantis"}
+  - {teacher: "hao-henglu", student: "song-haoli", kind: "student", source: "szu-taiji-meihua-mantis"}
+  - {teacher: "hao-henglu", student: "cao-dekun", kind: "student", source: "szu-taiji-meihua-mantis"}
+  - {teacher: "hao-henglu", student: "he-shiguang", kind: "student", source: "szu-taiji-meihua-mantis"}
+  - {teacher: "hao-henglu", student: "ge-de-an", kind: "student", source: "szu-taiji-meihua-mantis"}
+  - {teacher: "hao-bin", student: "wei-fengchi", kind: "disciple", source: "szu-taiji-meihua-mantis", note: "Also: [szu-wei-fengchi]."}
+  - {teacher: "ma-guo", student: "li-sanjian", kind: "disciple", source: "szu-yuanyang-mantis", note: "The page writes 李之箭 and dates Ma Guo's birth to about 1736."}
+  - {teacher: "li-sanjian", student: "he-shunchang", kind: "disciple", source: "szu-yuanyang-mantis", note: "Yuanyang mantis; from the age of eight, as the page says (the page writes 李之箭)."}
+  - {teacher: "he-shunchang", student: "mao-liquan", kind: "disciple", source: "szu-yuanyang-mantis", note: "Closed-door disciple at fourteen."}
+  - {teacher: "mao-liquan", student: "sun-lianyun", kind: "disciple", source: "szu-yuanyang-mantis", note: "Chief disciple, from the age of seven."}
+  - {teacher: "mao-liquan", student: "sun-congzhai", kind: "disciple", source: "szu-yuanyang-mantis", note: "Closed-door disciple and adopted son; twenty years."}
+  - {teacher: "sun-congzhai", student: "sun-richeng", kind: "student", source: "szu-yuanyang-mantis", note: "Family. Son. Also: [ihchina-sun-richeng] (taught by his father)."}
+  - {teacher: "yang-junpu", student: "sun-zhipu", kind: "disciple", source: "szu-liaoning-mantis"}
+  - {teacher: "yang-junpu", student: "yang-defu", kind: "student", source: "szu-liaoning-mantis"}
+  - {teacher: "sun-wenbo", student: "wang-qingzhai", kind: "student", source: "szu-liaoning-mantis", note: "Also Qingping sword and Luo family spear."}
+  - {teacher: "wang-shaofei", student: "wang-qingzhai", kind: "student", source: "szu-liaoning-mantis", note: "From the age of sixteen."}
+  - {teacher: "wang-shaofei", student: "wang-xiuhua", kind: "student", source: "szu-liaoning-mantis", note: "Listed as a disciple of Wang Shaofei and Sun Wenbo."}
+  - {teacher: "wang-shaofei", student: "liu-yufang", kind: "student", source: "szu-liaoning-mantis", note: "Listed as a disciple of Wang Shaofei and Sun Wenbo."}
+  - {teacher: "wang-shaofei", student: "tian-bingjiang", kind: "student", source: "szu-liaoning-mantis", note: "Listed as a disciple of Wang Shaofei and Sun Wenbo."}
+  - {teacher: "sun-wenbo", student: "wang-xiuhua", kind: "student", source: "szu-liaoning-mantis"}
+  - {teacher: "sun-wenbo", student: "liu-yufang", kind: "student", source: "szu-liaoning-mantis"}
+  - {teacher: "sun-wenbo", student: "tian-bingjiang", kind: "student", source: "szu-liaoning-mantis"}
+  - {teacher: "wang-qingzhai", student: "wang-shuping", kind: "student", source: "szu-liaoning-mantis", note: "Family. Daughter, from the age of eight."}
+  - {teacher: "wang-qingzhai", student: "kong-xianglong", kind: "disciple", source: "szu-liaoning-mantis", note: "Disciple from 1956; later his son-in-law."}
+  - {teacher: "wang-qingzhai", student: "li-jianguo", kind: "student", source: "szu-liaoning-mantis", note: "From 1964."}
+  - {teacher: "wang-qingzhai", student: "li-changyong", kind: "student", source: "szu-liaoning-mantis", note: "From the late 1950s."}
+  - {teacher: "wang-qingzhai", student: "huo-ruiting", kind: "disciple", source: "szu-liaoning-mantis"}
   - {teacher: "liu-yunqiao", student: "su-yuchang", kind: "student", source: "mantiscave-su-yuchang"}
   - {teacher: "su-yuchang", student: "juan-acevedo", kind: "student", source: "pachi-cambridge", note: "Since 1989."}

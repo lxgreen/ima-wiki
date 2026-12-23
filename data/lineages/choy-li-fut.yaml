@@ -507,6 +507,21 @@ sources:
     published: "Brennan Translation, 2025-05-30"
     foundAt: "https://brennantranslation.wordpress.com/2025/05/30/northern-shaolin-two-person-set/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "szu-clf-hk"
+    title: "香港蔡李佛拳, 区Ⅰ-Ⅲ-72 (Hong Kong intangible heritage inventory)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/wdws.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-clf-xinhui"
+    title: "蔡李佛拳(江门新会), 国Ⅱ-Ⅵ-36"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/clfq_jmxh_.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-zhao-minan"
+    title: "蔡李佛拳传承人: 赵民安"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/clfqccr__zma.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -665,6 +680,10 @@ people:
   - {id: "lung-tzu-hsiang"}
   - {id: "liu-jindong"}
   - {id: "chew-kam-wing"}
+  - {id: "zhao-min-an"}
+  - {id: "huang-zhenqin"}
+  - {id: "ruan-bailou"}
+  - {id: "ruan-zhaorong"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "disciple", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -813,3 +832,7 @@ links:
   - {teacher: "tam-sam", student: "lung-tzu-hsiang", kind: "student", source: "brennan-northern-shaolin-two-person", note: "The student exchange between Gu Ruzhang and Tan San."}
   - {teacher: "tam-sam", student: "liu-jindong", kind: "student", source: "brennan-northern-shaolin-two-person", note: "The student exchange between Gu Ruzhang and Tan San."}
   - {teacher: "chan-cheong-mo", student: "chew-kam-wing", kind: "student", source: "s18", note: "His adopted successor at the Sei Yup Hung Sing school (founded 1898)."}
+  - {teacher: "poon-sing", student: "zhao-min-an", kind: "student", source: "szu-clf-hk", note: "From 1973. The page writes 潘城, in the chain Jeong Yim, Leung Kwai, Poon Dik, Poon Sing. Also: [szu-zhao-minan]."}
+  - {teacher: "chen-zhongjie", student: "huang-zhenqin", kind: "disciple", source: "szu-clf-xinhui"}
+  - {teacher: "chen-zhongjie", student: "ruan-bailou", kind: "disciple", source: "szu-clf-xinhui"}
+  - {teacher: "chen-zhongjie", student: "ruan-zhaorong", kind: "disciple", source: "szu-clf-xinhui"}

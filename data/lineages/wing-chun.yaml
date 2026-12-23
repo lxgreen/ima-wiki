@@ -1332,6 +1332,21 @@ sources:
     creators: ["Joseph Lee"]
     foundAt: "https://ewingchun.com/node/3881"
     changes: "Lee Shing's line of Kulo (Pin Sun) wing chun: who taught whom, and its syllabus."
+  - id: "szu-li-yuchang"
+    title: "咏春拳(叶问宗支)传承人: 李煜昌"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/ycq_ywzz_ccr__lyc.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-weng-chun"
+    title: "南少林永春拳, 区Ⅰ-Ⅲ-64 (Hong Kong intangible heritage inventory)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/nslycq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-wing-chun-ip-man"
+    title: "咏春拳(叶问宗支), 区Ⅰ-Ⅲ-70 (Hong Kong intangible heritage inventory)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/ycq_ywzz_.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1717,6 +1732,23 @@ people:
   - {id: "richard-guerro"}
   - {id: "lin-hailong"}
   - {id: "huang-yingzhe"}
+  - {id: "li-yuchang"}
+  - {id: "deng-suan"}
+  - {id: "deng-jiu"}
+  - {id: "deng-pu"}
+  - {id: "deng-yi"}
+  - {id: "bai-chang"}
+  - {id: "luo-chaohuan"}
+  - {id: "chen-yongru"}
+  - {id: "xie-jin"}
+  - {id: "kuang-zechang"}
+  - {id: "chen-kaixuan"}
+  - {id: "feng-jincheng"}
+  - {id: "feng-jinhui"}
+  - {id: "cao-fang"}
+  - {id: "deng-songbai"}
+  - {id: "su-zhigang"}
+  - {id: "huang-yongqiang"}
   - {id: "barry-pang"}
   - {id: "ti-lung"}
 links:
@@ -2098,6 +2130,25 @@ links:
   - {teacher: "wong-wah-sam", student: "fong-ming-yee", kind: "student", source: "ewc-joseph-lee-kulo", note: "Spelled Fong Yee Ming in the article."}
   - {teacher: "fung-lim", student: "fung-sang", kind: "student", source: "ewc-joseph-lee-kulo"}
   - {teacher: "koo-siu-lung", student: "fung-sang", kind: "student", source: "ewc-joseph-lee-kulo", note: "The article calls Koo Siu-Lung Fung Sang's uncle."}
+  - {teacher: "ip-ching", student: "li-yuchang", kind: "disciple", source: "szu-wing-chun-ip-man", note: "Disciple from 1996. Also: [szu-li-yuchang]."}
+  - {teacher: "fung-siu-ching", student: "deng-suan", kind: "student", source: "szu-weng-chun", note: "The page writes 冯少青."}
+  - {teacher: "tung-jik", student: "deng-suan", kind: "student", source: "szu-weng-chun", note: "The page writes 董植."}
+  - {teacher: "deng-jiu", student: "deng-suan", kind: "student", source: "szu-weng-chun"}
+  - {teacher: "deng-jiu", student: "deng-pu", kind: "student", source: "szu-weng-chun"}
+  - {teacher: "jee-sin", student: "deng-jiu", kind: "legendary", source: "szu-weng-chun", note: "Taught at Feilai temple, Qingyuan, as the page tells it."}
+  - {teacher: "deng-suan", student: "deng-yi", kind: "student", source: "szu-weng-chun", note: "Family. Son."}
+  - {teacher: "deng-suan", student: "bai-chang", kind: "student", source: "szu-weng-chun"}
+  - {teacher: "tung-jik", student: "luo-chaohuan", kind: "student", source: "szu-weng-chun"}
+  - {teacher: "chu-chung-man", student: "chen-yongru", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "deng-yi", student: "xie-jin", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "deng-yi", student: "kuang-zechang", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "deng-yi", student: "chen-kaixuan", kind: "disciple", source: "szu-weng-chun", note: "A caption writes 陈凯旋."}
+  - {teacher: "deng-yi", student: "feng-jincheng", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "deng-yi", student: "feng-jinhui", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "deng-yi", student: "cao-fang", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "deng-yi", student: "deng-songbai", kind: "disciple", source: "szu-weng-chun", note: "Family. Grandnephew."}
+  - {teacher: "deng-yi", student: "su-zhigang", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "deng-yi", student: "huang-yongqiang", kind: "disciple", source: "szu-weng-chun"}
   - {teacher: "ip-man", student: "samuel-kwok", kind: "student", source: "wikidata", note: "Wikidata: Q163830 \"student\" Q4407137. Forum posts in this lineage name Ip Chun and Ip Ching as his teachers."}
   - {teacher: "ip-chun", student: "shaun-rawcliffe", kind: "student", source: "wikidata", note: "Wikidata: Q711435 \"student\" Q7490948."}
   - {teacher: "wong-shun-leung", student: "barry-pang", kind: "student", source: "wikidata", note: "Wikidata: Q1639844 \"student\" Q98433994."}
