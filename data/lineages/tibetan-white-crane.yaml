@@ -58,6 +58,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by htowndragon, 31 August 2009"
     foundAt: "https://forum.kungfumagazine.com/t/hop-ga-history-confusion-deng-lineage/46570"
     changes: "Read in full on 2026-12-18 with the whole forum (30 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by htowndragon: Wong Yan Lam taught Wong Lun, Wong Lun taught Deng Gum Tao; post #17 by jdhowland: Ng Siu Chung taught Cheuk Tse."
+  - id: "hk01-128999"
+    title: "廣東十虎——王隱林"
+    published: "HK01, 武備志, 2017-10-27"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/128999/%E5%BB%A3%E6%9D%B1%E5%8D%81%E8%99%8E-%E7%8E%8B%E9%9A%B1%E6%9E%97"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -101,6 +106,9 @@ people:
   - {id: "tit-kiu-saam"}
   - {id: "tony-galvin"}
   - {id: "jack-hoey"}
+  - {id: "cai-yigong"}
+  - {id: "pan-jian"}
+  - {id: "wang-linkai"}
 links:
   - {teacher: "wong-lam-hoi", student: "ng-chien-ho", kind: "student", source: "mt-the-essence-of-your-kung", note: "A lesser-known student; training brother of Ng Siu Chung."}
   - {teacher: "ng-siu-chung", student: "luk-chi-fu", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Named one of the \"Three Fus\", his senior disciples [wp-tibetan-white-crane]."}
@@ -132,3 +140,6 @@ links:
   - {teacher: "sing-lung", student: "tit-kiu-saam", kind: "student", source: "kfm-pak-hok-vs-choy-lee"}
   - {teacher: "ng-yim-ming", student: "tony-galvin", kind: "student", source: "kfm-bak-fu-pai-white-tiger"}
   - {teacher: "ng-yim-ming", student: "jack-hoey", kind: "student", source: "kfm-bak-fu-pai-white-tiger"}
+  - {teacher: "wong-yan-lam", student: "cai-yigong", kind: "student", source: "hk01-128999", note: "One of his seven students in Guangzhou."}
+  - {teacher: "wong-yan-lam", student: "pan-jian", kind: "student", source: "hk01-128999", note: "One of his seven students in Guangzhou."}
+  - {teacher: "wong-yan-lam", student: "wang-linkai", kind: "student", source: "hk01-128999", note: "One of his seven students in Guangzhou."}

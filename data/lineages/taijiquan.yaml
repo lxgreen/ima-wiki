@@ -4340,6 +4340,16 @@ sources:
     title: "\"陳清萍\", Japanese Wikipedia"
     foundAt: "https://ja.wikipedia.org/wiki/%E9%99%B3%E6%B8%85%E8%90%8D"
     changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: his students He Zhaoyuan and Zhang Kai of Zhaobao and Wu Yuxiang of Yongnian."
+  - id: "hk01-161775"
+    title: "【中國武術】李氏太極拳"
+    published: "HK01, 武備志, 2018-02-21"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/161775/%E4%B8%AD%E5%9C%8B%E6%AD%A6%E8%A1%93-%E6%9D%8E%E6%B0%8F%E5%A4%AA%E6%A5%B5%E6%8B%B3"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "hk01-530617"
+    title: "【名家】萬籟聲：「神腿」杜心五首徒　將隱秘自然門傳揚四方"
+    published: "HK01, 武備志, 2020-10-01, by 李開泰"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/530617/%E5%90%8D%E5%AE%B6-%E8%90%AC%E7%B1%9F%E8%81%B2-%E7%A5%9E%E8%85%BF-%E6%9D%9C%E5%BF%83%E4%BA%94%E9%A6%96%E5%BE%92-%E5%B0%87%E9%9A%B1%E7%A7%98%E8%87%AA%E7%84%B6%E9%96%80%E5%82%B3%E6%8F%9A%E5%9B%9B%E6%96%B9"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -6837,6 +6847,8 @@ people:
   - {id: "chang-yuanting"}
   - {id: "li-lisun"}
   - {id: "zhang-kai-zhaobao"}
+  - {id: "yue-qingshan"}
+  - {id: "zhao-xinzhou"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -9570,3 +9582,6 @@ links:
   - {teacher: "wu-quanyou", student: "chang-yuanting", kind: "student", source: "jawp-wu-quanyou"}
   - {teacher: "wu-jianquan", student: "li-lisun", kind: "student", source: "jawp-wu-jianquan"}
   - {teacher: "chen-qingping", student: "zhang-kai-zhaobao", kind: "student", source: "jawp-chen-qingping", note: "Of Zhaobao."}
+  - {teacher: "yue-qingshan", student: "li-ruidong", kind: "student", source: "hk01-161775", note: "Xinyi; with Wang Lanting, while Li was at Prince Duan's household (the article says reportedly)."}
+  - {teacher: "yue-qingshan", student: "wang-lanting", kind: "student", source: "hk01-161775", note: "Xinyi; with Li Ruidong (the article says reportedly)."}
+  - {teacher: "yang-luchan", student: "zhao-xinzhou", kind: "student", source: "hk01-530617", note: "Picture caption."}

@@ -96,6 +96,16 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by soulfist, 21 July 2010"
     foundAt: "https://forum.kungfumagazine.com/t/hung-fut-and-hung-ga-relation/48720"
     changes: "Read in full on 2026-12-18 with the whole forum (30 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #19 by jmd161: Baak Mou Jiu taught Wong Cheung."
+  - id: "hk01-232660"
+    title: "【武打星蹤】冼林沃：將國術融入有繩擂台先鋒"
+    published: "HK01, 武備志, 2018-09-07, by 賴家俊"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/232660/%E6%AD%A6%E6%89%93%E6%98%9F%E8%B9%A4-%E5%86%BC%E6%9E%97%E6%B2%83-%E5%B0%87%E5%9C%8B%E8%A1%93%E8%9E%8D%E5%85%A5%E6%9C%89%E7%B9%A9%E6%93%82%E5%8F%B0%E5%85%88%E9%8B%92"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "hk01-833485"
+    title: "大聖劈掛北拳南傳90周年　東涌萬呎會址招遊客來港學中國武術"
+    published: "HK01, 武備志, 2022-11-07, by 司馬麤"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/833485/%E5%A4%A7%E8%81%96%E5%8A%88%E6%8E%9B%E5%8C%97%E6%8B%B3%E5%8D%97%E5%82%B390%E5%91%A8%E5%B9%B4-%E6%9D%B1%E6%B6%8C%E8%90%AC%E5%91%8E%E6%9C%83%E5%9D%80%E6%8B%9B%E9%81%8A%E5%AE%A2%E4%BE%86%E6%B8%AF%E5%AD%B8%E4%B8%AD%E5%9C%8B%E6%AD%A6%E8%A1%93"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -136,6 +146,11 @@ people:
   - {id: "fung-ping-wai"}
   - {id: "fred-woo"}
   - {id: "baak-mou-jiu"}
+  - {id: "xian-linwo"}
+  - {id: "liu-weimin-pigua"}
+  - {id: "luo-jianxiong"}
+  - {id: "zhou-shengfan"}
+  - {id: "lin-shufan"}
 links:
   - {teacher: "su-can", student: "wong-fei-hung", kind: "legendary", source: "s1", note: "Also: S2. Hung Ga lines from Wong Fei-hung attribute their drunken boxing to So Chan (en.wiki, citation needed) [S1]; zh.wiki calls Su Can's drunken boxing a legend, with sources hard to verify [S2]. Not a stated personal teacher tie."}
   - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s9", note: "Drunken Luohan Boxing 'as taught by Luo Guangyu of Penglai, Shandong' (book, 1959)."}
@@ -154,3 +169,8 @@ links:
   - {teacher: "fung-ping-wai", student: "wong-cheung", kind: "student", source: "mt-what-forms-are-in-your", note: "Hak Fu Mun; quoting Carisi."}
   - {teacher: "wong-cheung", student: "fred-woo", kind: "student", source: "kfm-buck-sing-choy-lay-fut", note: "Black Tiger."}
   - {teacher: "baak-mou-jiu", student: "wong-cheung", kind: "student", source: "kfm-hung-fut-and-hung-ga", note: "Hung Fut."}
+  - {teacher: "chen-xiuzhong", student: "xian-linwo", kind: "disciple", source: "hk01-232660", note: "From late 1971."}
+  - {teacher: "chen-xiuzhong", student: "liu-weimin-pigua", kind: "student", source: "hk01-833485"}
+  - {teacher: "liu-weimin-pigua", student: "luo-jianxiong", kind: "student", source: "hk01-833485", note: "From the 1970s; called the art's fourth generation."}
+  - {teacher: "geng-dehai", student: "zhou-shengfan", kind: "student", source: "hk01-833485", note: "One of his four senior students."}
+  - {teacher: "geng-dehai", student: "lin-shufan", kind: "student", source: "hk01-833485", note: "One of his four senior students."}

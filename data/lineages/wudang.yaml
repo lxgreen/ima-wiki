@@ -114,6 +114,11 @@ sources:
     published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
     foundAt: "https://archive.org/details/pa-kua-chang-journal"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "hk01-238633"
+    title: "【名家】傅劍秋：形意宗師 武當傳人"
+    published: "HK01, 武備志, 2018-09-21, by 李開泰"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/238633/%E5%90%8D%E5%AE%B6-%E5%82%85%E5%8A%8D%E7%A7%8B-%E5%BD%A2%E6%84%8F%E5%AE%97%E5%B8%AB-%E6%AD%A6%E7%95%B6%E5%82%B3%E4%BA%BA"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -206,6 +211,7 @@ people:
   - {id: "kuang-changxiu"}
   - {id: "li-jinglin"}
   - {id: "jiang-rongqiao"}
+  - {id: "fu-jianqiu"}
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
   - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
@@ -275,3 +281,4 @@ links:
   - {teacher: "kuang-zhenjue", student: "kuang-changxiu", kind: "student", source: "ovw-longfist", note: "Family. His uncle; 20th to 21st generation."}
   - {teacher: "kuang-changxiu", student: "zhong-yunlong", kind: "student", source: "ovw-longfist", note: "In 1985, during Zhong's years as a wandering Daoist; Zhong brought the style back to the Purple Cloud Palace."}
   - {teacher: "li-jinglin", student: "jiang-rongqiao", kind: "student", source: "pkcj-3-6", note: "Wudang sword, from 1926 or 1927."}
+  - {teacher: "xu-benshan", student: "fu-jianqiu", kind: "disciple", source: "hk01-238633", note: "Daoist name 傅台山 after their exchange of skills."}
