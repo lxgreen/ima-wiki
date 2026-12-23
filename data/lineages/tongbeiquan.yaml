@@ -133,6 +133,14 @@ sources:
     published: "Taiji.net.cn forum, 17 October 2012"
     foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=31199&pid=103891"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "jawp-matsuda-ryuchi"
+    title: "\"松田隆智\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E9%9A%86%E6%99%BA"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "wp-ryuchi-matsuda"
+    title: "\"Ryuchi Matsuda\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Ryuchi_Matsuda"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
   - id: "szu-lu-tongbei"
     title: "路氏白猿通背拳, 省Ⅳ-Ⅵ-13 (Shaanxi)"
     published: "Chinese sports intangible heritage database (Shenzhen University)"
@@ -226,6 +234,7 @@ people:
   - {id: "di-shili"}
   - {id: "guan-qitai"}
   - {id: "cao-youfu"}
+  - {id: "matsuda-ryuchi"}
   - {id: "bai-yunkun"}
   - {id: "lu-wenrui"}
   - {id: "wang-xianglin"}
@@ -298,6 +307,7 @@ links:
   - {teacher: "ma-fengtu", student: "di-shili", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff, a later student."}
   - {teacher: "ma-fengtu", student: "guan-qitai", kind: "student", source: "ptt-badu-2002-10-3", note: "badu: Staff, a later student."}
   - {teacher: "zhang-ce", student: "cao-youfu", kind: "student", source: "taijinet-31199-103891", note: "飞在天上的眼睛: Tongbeiquan."}
+  - {teacher: "ma-xianda", student: "matsuda-ryuchi", kind: "disciple", source: "jawp-matsuda-ryuchi", note: "Also: wp-ryuchi-matsuda (about 1985)."}
   - {teacher: "bai-yunkun", student: "lu-wenrui", kind: "student", source: "szu-lu-tongbei", note: "A wandering Kunlun (Nanji) Daoist, in 1928 or the early 1940s as the page tells it; also written 白云昆."}
   - {teacher: "lu-wenrui", student: "wang-xianglin", kind: "student", source: "szu-lu-tongbei"}
   - {teacher: "lu-wenrui", student: "lu-peiyao", kind: "student", source: "szu-lu-tongbei"}

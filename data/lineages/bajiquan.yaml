@@ -426,6 +426,14 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 19 June 2003"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1055952276.A.6E3.html"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums. A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "jawp-matsuda-ryuchi"
+    title: "\"松田隆智\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E9%9A%86%E6%99%BA"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "wp-ryuchi-matsuda"
+    title: "\"Ryuchi Matsuda\", English Wikipedia"
+    foundAt: "https://en.wikipedia.org/wiki/Ryuchi_Matsuda"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
   - id: "ihchina-ma-dehang"
     title: "\"马德行\", representative bearer of 八极拳（月山八极拳） (Bo'ai, Henan), national list of intangible cultural heritage, 3rd batch"
     published: "China Intangible Cultural Heritage Network (ihchina.cn)"
@@ -587,6 +595,7 @@ people:
   - {id: "cao-jianying"}
   - {id: "zhou-xinwu"}
   - {id: "guo-yingzhe"}
+  - {id: "matsuda-ryuchi"}
   - {id: "ma-zhanyuan"}
   - {id: "ma-dehang"}
 links:
@@ -734,4 +743,6 @@ links:
   - {teacher: "cao-jingtian", student: "cao-jianying", kind: "student", source: "ptt-clouddeep-2004-12", note: "clouddeep: Family. His granddaughter."}
   - {teacher: "zhou-xinwu", student: "tan-jitang", kind: "disciple", source: "ptt-pf775-2008-02", note: "pf775: From 1938, bajiquan."}
   - {teacher: "liu-yunqiao", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Bajiquan and piguazhang, in a 2003 news report."}
+  - {teacher: "su-yuchang", student: "matsuda-ryuchi", kind: "disciple", source: "jawp-matsuda-ryuchi", note: "In Taiwan, of the Wutan school. Also: wp-ryuchi-matsuda."}
+  - {teacher: "liu-yunqiao", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "Li Shuwen's line of bajiquan and yanqingquan, in Taiwan from about 1970, introduced by Su Yuchang."}
   - {teacher: "ma-zhanyuan", student: "ma-dehang", kind: "student", source: "ihchina-ma-dehang", note: "Family. Son, from the age of five (about 1951)."}

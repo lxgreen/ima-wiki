@@ -103,6 +103,12 @@ sources:
     published: "Okanagan Valley Wudang website (okanaganvalleywudang.com)"
     foundAt: "https://www.okanaganvalleywudang.com/wudang-northern-longfist"
     changes: "Read on 2026-12-21 (school page), as the original of a Russian translation posted in Vladimir Amida's private Telegram group. Lineage in prose, by generation numbers of the Golden Mountain sect. Facts only."
+  - id: "hk01-fu-zhensong"
+    title: "【五虎下江南】傅振嵩：將八卦掌傳遍南方 民國武術界的「虎將」"
+    creators: [李開泰]
+    published: "香港01 武備志, 2020-09-22"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/527018"
+    changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -252,7 +258,7 @@ links:
   - {teacher: "you-xuande", student: "wang-ping", kind: "student", source: "rsf-can-say-about-this", note: "JoseFreitas."}
   - {teacher: "guo-shenghai", student: "ma-baoguo", kind: "student", source: "rsf-master-ma-baoguo-hunyuan", note: "Bob: Quoting a video description, which says Wudang and Emei arts."}
   - {teacher: "you-xuande", student: "gordon-faulkner", kind: "disciple", source: "tf-gordon-faulkner", note: "Wudang boxing, 15th generation."}
-  - {teacher: "song-weiyi", student: "fu-zhensong", kind: "student", source: "mt-fu-style-baguazhang", note: "Wudang sword."}
+  - {teacher: "song-weiyi", student: "fu-zhensong", kind: "student", source: "mt-fu-style-baguazhang", note: "Wudang sword. Also: hk01-fu-zhensong (the essentials of Wudang taijiquan)."}
   - {teacher: "wang-liping", student: "nathan-brine", kind: "student", source: "tdb-authentic-neigong-vs-energy", note: "liminal_luke."}
   - {teacher: "zhang-hedao", student: "wang-liping", kind: "student", source: "tdb-grandmaster-wang-li-ping", note: "Wu Ming Jen: Dragon Gate, Mount Lao."}
   - {teacher: "wang-jiaoming", student: "wang-liping", kind: "student", source: "tdb-grandmaster-wang-li-ping", note: "Wu Ming Jen: Dragon Gate, Mount Lao."}
