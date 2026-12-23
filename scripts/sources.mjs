@@ -131,3 +131,20 @@ export function groupSources(d) {
   for (const e of groups.get("video").values()) if (e.url === "https://youtube.com/") e.url = [...e.pages][0];
   return { kinds: KINDS.filter(([k]) => groups.get(k).size).map(([k, label]) => ({ kind: k, label, entries: [...groups.get(k).values()].sort((a, b) => b.pages.size - a.pages.size || a.name.localeCompare(b.name)) })), total: pages.size };
 }
+
+// A printed book, chapter or manual named in a source, for the name search ("texts"). Curriculum
+// sources say so by their `kind`; lineage sources have none, so a source counts as a text when it is
+// read from print (no address, and not a message), on a classics site (Wikisource, Brennan), or when
+// its title or publication names a publisher, an ISBN or a book's chapter. Forums and encyclopedias
+// that only talk about books are not texts.
+const PRINTED = /ISBN|出版社|书店|書店|\bPress\b|Publishing|\bBooks\b|^Chapter \d+ of/;
+export function isText(s) {
+  if (s.kind) return s.kind === "book" || s.kind === "classic";
+  if (s.file) return false;
+  const u = s.url ?? s.foundAt;
+  if (!u) return !/\bmessage\b|\bletter\b|e-?mail|conversation/i.test(`${s.title} ${s.published ?? ""}`);
+  const kind = SITES[hostOf(u)]?.[0];
+  if (kind === "classics") return true;
+  if (kind === "forums" || kind === "reference" || /Baidu Baike|Wikipedia|index page/.test(s.title)) return false;
+  return PRINTED.test(`${plain(s.title)} ${plain(s.published)}`);
+}
