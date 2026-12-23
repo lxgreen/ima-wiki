@@ -2189,6 +2189,22 @@ sources:
     title: "\"杨遵利\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E6%9D%A8%E9%81%B5%E5%88%A9"
     changes: "Read on 2026-12-23 in a browser. Facts only; the text stays on the site."
+  - id: "jawp-wang-xiangzhai"
+    title: "\"王向斉\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%90%91%E6%96%89"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: besides Guo Yunshen, he learned the old spear from Zhang Shude, his senior uncle in the art."
+  - id: "jawp-takagi-koji"
+    title: "\"高木康嗣\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9C%A8%E5%BA%B7%E5%97%A3"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: he joined Sawai Kenichi's Taikiken after returning to Japan and trained with him for ten years; after Sawai's death he studied Yiquan with Yao Chengguang and Yao Chengrong in Beijing."
+  - id: "jawp-miyahira-tamotsu"
+    title: "\"宮平保\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B9%B3%E4%BF%9D"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: studied five years (from 1984) at Wuhan Institute of Physical Education under Wen Jingming and Liu Yuhua."
+  - id: "jawp-chang-dongsheng"
+    title: "\"常東昇\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E5%B8%B8%E6%9D%B1%E6%98%87"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: entered Zhang Fengyan's school at 12 and received his whole Baoding shuaijiao."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3410,6 +3426,10 @@ people:
   - {id: "yang-zunli", note: "A bearer of Jinan xingyi (济南形意拳), a city heritage item; he also had advice from Luo Benqi and Zhu Yunshan [bdbk-yang-zunli]."}
   - {id: "gao-yisu"}
   - {id: "li-jingxuan"}
+  - {id: "takagi-koji"}
+  - {id: "miyahira-tamotsu"}
+  - {id: "liu-yuhua"}
+  - {id: "zhang-fengyan"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4829,3 +4849,9 @@ links:
   - {teacher: "wei-chunyuan", student: "guo-honglin", kind: "student", source: "bdbk-zhongnan-xingyi"}
   - {teacher: "gao-yisu", student: "yang-zunli", kind: "student", source: "bdbk-yang-zunli"}
   - {teacher: "li-jingxuan", student: "yang-zunli", kind: "student", source: "bdbk-yang-zunli"}
+  - {teacher: "zhang-shude", student: "wang-xiangzhai", kind: "student", source: "jawp-wang-xiangzhai", note: "The old spear (大槍); Zhang was his teacher's fellow student."}
+  - {teacher: "kenichi-sawai", student: "takagi-koji", kind: "student", source: "jawp-takagi-koji", note: "Taikiken."}
+  - {teacher: "yao-chengguang", student: "takagi-koji", kind: "student", source: "jawp-takagi-koji", note: "Yiquan, after Sawai's death."}
+  - {teacher: "wen-jingming", student: "miyahira-tamotsu", kind: "student", source: "jawp-miyahira-tamotsu", note: "Wuhan, from 1984."}
+  - {teacher: "liu-yuhua", student: "miyahira-tamotsu", kind: "student", source: "jawp-miyahira-tamotsu", note: "Wuhan, from 1984."}
+  - {teacher: "zhang-fengyan", student: "chang-tung-sheng", kind: "student", source: "jawp-chang-dongsheng", note: "Baoding shuaijiao, from age 12; Zhang gave him his second daughter in marriage."}

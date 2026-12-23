@@ -445,6 +445,10 @@ sources:
     published: "CFW Enterprises / McGraw-Hill"
     foundAt: "https://archive.org/details/ultimate-martial-arts-encyclopedia-the-best-of-inside-kung-fu"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "jawp-hung-hei-gun"
+    title: "\"洪熙官\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E6%B4%AA%E7%86%99%E5%AE%98"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: Fang Qiniang, the immortal teacher of Yongchun white crane, once taught him, which the article gives as the reason the two arts share much."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -562,6 +566,7 @@ people:
   - {id: "tak-wah-eng"}
   - {id: "leung-wah-chew"}
   - {id: "um-yue-ming"}
+  - {id: "fang-qiniang"}
 links:
   - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
@@ -665,3 +670,4 @@ links:
   - {teacher: "wong-moon-toy", student: "wai-hong", kind: "student", source: "ikf-1990-11", succession: true, note: "Called the only third-generation successor of fu jow pai, after his teacher Wong Moon Toy."}
   - {teacher: "leung-wah-chew", student: "kwong-wing-lam", kind: "student", source: "umae-2000", note: "Ha Say Fu Hung Gar; Wing Lam never learned his teacher's full lineage (Gene Ching's article)."}
   - {teacher: "leung-wah-chew", student: "um-yue-ming", kind: "exchange", source: "umae-2000", note: "Martial brothers; together at the Taiwan Kuoshu invitational (Leung for Ha Say Fu Hung Gar, Um for hop gar)."}
+  - {teacher: "fang-qiniang", student: "hung-hei-gun", kind: "legendary", source: "jawp-hung-hei-gun", note: "A traditional attribution."}
