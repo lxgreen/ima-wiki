@@ -2189,6 +2189,10 @@ sources:
     title: "\"杨遵利\", Baidu Baike"
     foundAt: "https://baike.baidu.com/item/%E6%9D%A8%E9%81%B5%E5%88%A9"
     changes: "Read on 2026-12-23 in a browser. Facts only; the text stays on the site."
+  - id: "jawp-wang-xiangzhai"
+    title: "\"王向斉\", Japanese Wikipedia"
+    foundAt: "https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%90%91%E6%96%89"
+    changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: besides Guo Yunshen, he learned the old spear from Zhang Shude, his senior uncle in the art."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -4829,3 +4833,4 @@ links:
   - {teacher: "wei-chunyuan", student: "guo-honglin", kind: "student", source: "bdbk-zhongnan-xingyi"}
   - {teacher: "gao-yisu", student: "yang-zunli", kind: "student", source: "bdbk-yang-zunli"}
   - {teacher: "li-jingxuan", student: "yang-zunli", kind: "student", source: "bdbk-yang-zunli"}
+  - {teacher: "zhang-shude", student: "wang-xiangzhai", kind: "student", source: "jawp-wang-xiangzhai", note: "The old spear (大槍); Zhang was his teacher's fellow student."}
