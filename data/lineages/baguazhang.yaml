@@ -1569,6 +1569,11 @@ lines:
   - {id: "yang-family", name: "Yang family Baguazhang", startsAt: ["yang-jixing"]}
   - {id: "jiang", name: "Jiang style", startsAt: ["jiang-rongqiao"]}
   - {id: "gong-baotian", name: "Gong Baotian Baguazhang", within: "yin", startsAt: ["gong-baotian"]}
+  - {id: "ma-gui", name: "Ma Gui style", startsAt: ["ma-gui"]}
+  - {id: "gao-ziying", name: "Yin Sect Gao style (Gao Ziying)", within: "cheng-gao", startsAt: ["gao-ziying"]}
+  - {id: "lu-shuitian", name: "Lu style (Lu Shuitian)", startsAt: ["lu-shuitian"]}
+  - {id: "tian-hui", name: "Yin-yang style (Tian Hui)", startsAt: ["tian-hui"]}
+  - {id: "he-kecai", name: "Ho Ho Choy style (He Kecai)", startsAt: ["he-kecai"]}
 
 people:
   - {id: "dong-haichuan", died: 1882, note: "Years: born 1797 [S2][S7][S21]; 1797 or 1813 [S3]; around 1813 per Kang Gewu as reported by Judkins [S17]; 1798 [S11]. Died 25 Oct 1882 in Beijing [S3][S21]; winter 1882 [S4]. Earliest historically attested figure of bagua; served as a eunuch in a prince's household (Prince Su's palace per the 1883 stele [S4]); began teaching 1874 per [S8]. His teacher is unknown/unverifiable [S13][S14][S8]. Sun Lutang (1916/17): Dong met \"a unique man\" in Anhui [S13]. Per Kang Gewu he studied Ba Fan Quan with a cousin [S9][S17]. About 1813 with 1815 in Vercammen's thesis; says early documents name no teacher [tl-dong-haichuan]. 1797–1882 [zhwp-dong-haichuan][bdbk-dong-haichuan]; about 1797, or 1813, to 1882 [bdbk-wenan-baguazhang]. Baguazhang is on the national intangible heritage list (VI-25, 2008) [bdbk-baguazhang][bdbk-wenan-baguazhang]."}
