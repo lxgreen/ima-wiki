@@ -4355,6 +4355,11 @@ sources:
     published: "Zhihu column post by 武当武技王师兄, 2026-11-19"
     foundAt: "https://zhuanlan.zhihu.com/p/2106553935309825470"
     changes: "Read on 2026-12-23 in Chrome (whole post). The society's own account of its bagua line (Dong Haichuan, Cheng Tinghua, Cheng Haiting and Jiang Xinshan, Lü Xueming, Li Renping) and of its Kaihe taijiquan and Wudang sword. Facts only."
+  - id: "jpess-guo-peng-2025-yang-mingshi-org"
+    title: "楊名時太極拳組織の形成過程：戦略的活動内容に注目して (How the Yang Mingshi taijiquan organisation was formed)"
+    published: "Guo Peng (郭彭), 運動とスポーツの科学 30(2), 2025, pp. 83–, doi:10.34611/jpess.30.2_83"
+    foundAt: "https://www.jstage.jst.go.jp/article/jpess/30/2/30_83/_article/-char/ja/"
+    changes: "Read on 2026-12-23 (whole paper, J-STAGE PDF). Note 3 of the paper, on the Naikaken kenkyukai, gives Yang Jin's teachers. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -6856,6 +6861,9 @@ people:
   - {id: "zhao-xinzhou"}
   - {id: "jiang-xinshan"}
   - {id: "cheng-youlong"}
+  - {id: "yang-mingshi"}
+  - {id: "yang-jin"}
+  - {id: "guo-fuhou"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -9595,3 +9603,6 @@ links:
   - {teacher: "wu-junshan", student: "jiang-xinshan", kind: "student", source: "zhihu-tianjin-jingye-guoji", note: "Kaihe taijiquan."}
   - {teacher: "wu-junshan", student: "li-jinglin", kind: "student", source: "zhihu-tianjin-jingye-guoji", note: "Kaihe taijiquan."}
   - {teacher: "wu-junshan", student: "cheng-youlong", kind: "student", source: "zhihu-tianjin-jingye-guoji", note: "Kaihe taijiquan."}
+  - {teacher: "yang-mingshi", student: "yang-jin", kind: "student", source: "jpess-guo-peng-2025-yang-mingshi-org", note: "Family. His son; learned from his father as a child."}
+  - {teacher: "li-tianji", student: "yang-jin", kind: "disciple", source: "jpess-guo-peng-2025-yang-mingshi-org", note: "Became his indoor disciple; learned xingyiquan, taijiquan and baguazhang from him."}
+  - {teacher: "guo-fuhou", student: "yang-jin", kind: "student", source: "jpess-guo-peng-2025-yang-mingshi-org", note: "After Li Tianji's death; Guo is called Li's fellow disciple."}
