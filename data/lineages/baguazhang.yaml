@@ -1714,6 +1714,11 @@ sources:
     published: "WeChat account 徐连生传形意八卦掌武学思想体系, 2024-04-21"
     foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E5%85%AB%E5%8D%A6%E6%8E%8C%E4%BC%A0%E6%89%BF%E8%B0%B1%E7%B3%BB%E4%B9%8B%E5%BD%A2%E6%84%8F%E5%85%AB%E5%8D%A6%E6%8E%8C"
     changes: "Read on 2026-12-23 in Chrome (whole article text). The account is run by the line's Bengbu association, so the chart is a member's own account. Facts only."
+  - id: "zhihu-jiangxincheng-xue-ruixiang"
+    title: "八卦掌三代名师薛瑞祥 (Xue Ruixiang, third-generation baguazhang teacher)"
+    published: "Zhihu column post by 八卦掌四代江新城 (Jiang Xincheng)"
+    foundAt: "https://zhuanlan.zhihu.com/p/1965519222647002221"
+    changes: "Read on 2026-12-23 in Chrome (whole post, a short note). Facts only."
   - id: "zhihu-jiangxincheng-liang-zhenpu"
     title: "八卦掌宗师梁振普早期主要传人 (Liang Zhenpu's main early students)"
     published: "Zhihu column post by 八卦掌四代江新城 (Jiang Xincheng), 2025-10-11"
@@ -1724,6 +1729,11 @@ sources:
     published: "Zhihu column post by 深圳聚友八卦掌 (Shenzhen Juyou Baguazhang), 2024-11-03; reprints \"南城八卦掌徐振彪先生传承支系介绍\" by Pan Xuezhi, Mu Yuchun and Han De, 2017-04-20"
     foundAt: "https://zhuanlan.zhihu.com/p/4736798959"
     changes: "Read on 2026-12-23 in Chrome (whole post). The chart runs from Dong Haichuan through Cheng Tinghua, Liu Bin, Liu Shikui and Xu Zhenbiao to Pan Xuezhi's students in Shenzhen. Students given as transliterated foreign names on Pan Xuezhi's list were left out. Facts only."
+  - id: "zhihu-tianjin-jingye-guoji"
+    title: "天津净业国技研究社起源、武学主传脉、传人与发展现状 (从净业庵到今天：一个武学研究社的百年传承路) (The Tianjin Jingye Guoji society: origin, main line, transmitters and present state)"
+    published: "Zhihu column post by 武当武技王师兄, 2026-11-19"
+    foundAt: "https://zhuanlan.zhihu.com/p/2106553935309825470"
+    changes: "Read on 2026-12-23 in Chrome (whole post). The society's own account of its bagua line (Dong Haichuan, Cheng Tinghua, Cheng Haiting and Jiang Xinshan, Lü Xueming, Li Renping) and of its Kaihe taijiquan and Wudang sword. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2821,6 +2831,10 @@ people:
   - {id: "chen-ximing"}
   - {id: "wang-fan"}
   - {id: "liu-lu"}
+  - {id: "lyu-xueming"}
+  - {id: "li-renping"}
+  - {id: "li-yunzhong"}
+  - {id: "song-weiyi"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2924,7 +2938,7 @@ links:
   - {teacher: "guo-gumin", student: "wen-dasheng", kind: "informal", source: "cfi-bapanzhang", note: "Pointers after Fan Fenglan died in 1967."}
   - {teacher: "yang-luchan", student: "xia-guoxun", kind: "uncertain", source: "cfi-bagua-taiji", note: "\"It is said\"; Xia is said to have been Yang's son-in-law."}
   - {teacher: "xia-guoxun", student: "liu-dekuan", kind: "student", source: "cfi-bagua-taiji", note: "Also sworn brothers."}
-  - {teacher: "cheng-youlong", student: "jiang-xinshan", kind: "student", source: "cfi-bagua-taiji", note: "As Cheng Haiting."}
+  - {teacher: "cheng-youlong", student: "jiang-xinshan", kind: "student", source: "cfi-bagua-taiji", note: "As Cheng Haiting. Also: zhihu-tianjin-jingye-guoji (Cheng Haiting taught him for his late father)."}
   - {teacher: "cheng-tinghua", student: "guo-zhushan", kind: "uncertain", source: "cfi-bagua-taiji", note: "Disputed. Guo is counted as Cheng Tinghua's disciple because Cheng Haiting taught him in his father's name. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "li-cunyi", student: "guo-zhushan", kind: "disciple", source: "cfi-bagua-taiji", note: "Xingyi; official disciple at eight, also adopted son."}
   - {teacher: "guo-zhushan", student: "zhang-wanying", kind: "student", source: "cfi-bagua-taiji"}
@@ -2993,7 +3007,7 @@ links:
   - {teacher: "fu-zhensong", student: "liang-qiangya", kind: "disciple", source: "rsf-liang-qiangya", note: "Called his last known surviving disciple."}
   - {teacher: "li-ziming", student: "vince-black", kind: "student", source: "plum-two-passings", note: "Named first among the teachers he studied with."}
   - {teacher: "liu-dekuan", student: "cheng-youlong", kind: "student", source: "stma-liu-dekuan", note: "His taijiquan (bagua taijiquan) and baguazhang methods. Also: cfi-bagua-taiji (as Cheng Haiting)."}
-  - {teacher: "liu-dekuan", student: "wu-junshan", kind: "student", source: "stma-liu-dekuan", note: "Taijiquan (bagua taijiquan)."}
+  - {teacher: "liu-dekuan", student: "wu-junshan", kind: "student", source: "stma-liu-dekuan", note: "Taijiquan (bagua taijiquan). Also: zhihu-tianjin-jingye-guoji (Kaihe taijiquan)."}
   - {teacher: "shi-jidong", student: "wu-junshan", kind: "disciple", source: "stma-liu-dekuan"}
   - {teacher: "cheng-youlong", student: "guo-zhushan", kind: "student", source: "stma-liu-dekuan", note: "Taught in his father Cheng Tinghua's name. Also: cfi-bagua-taiji (as Cheng Haiting)."}
   - {teacher: "wu-junshan", student: "zhang-xiangwu", kind: "student", source: "stma-liu-dekuan", note: "Bagua taijiquan line."}
@@ -3840,7 +3854,7 @@ links:
   - {teacher: "liang-zhenpu", student: "xia-songling", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "liang-zhenpu", student: "liu-jincai", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "liang-zhenpu", student: "li-wancai", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
-  - {teacher: "liang-zhenpu", student: "xue-ruixiang", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
+  - {teacher: "liang-zhenpu", student: "xue-ruixiang", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925. Also: zhihu-jiangxincheng-xue-ruixiang (became a disciple in 1923 in Jizhou, together with his sworn brother Dong Wenxiu)."}
   - {teacher: "liang-zhenpu", student: "chen-delu-2", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "liang-zhenpu", student: "wang-fengling", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "dong-wenxiu-2", student: "jiang-xincheng", kind: "student", source: "zhihu-jiangxincheng-liang-zhenpu"}
@@ -3854,7 +3868,7 @@ links:
   - {teacher: "cheng-tinghua", student: "guan-lingfeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
   - {teacher: "cheng-tinghua", student: "he-jinkui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
   - {teacher: "cheng-tinghua", student: "li-mengrui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
-  - {teacher: "cheng-tinghua", student: "jiang-xinshan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "jiang-xinshan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart. Also: zhihu-tianjin-jingye-guoji (taken as a disciple in 1899 with Cheng Haiting present)."}
   - {teacher: "cheng-tinghua", student: "hu-fengyang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
   - {teacher: "liu-bin", student: "li-yanqin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
   - {teacher: "liu-bin", student: "li-lianfeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
@@ -4021,3 +4035,7 @@ links:
   - {teacher: "li-yongqing-2", student: "chen-ximing", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
   - {teacher: "xie-yan", student: "wang-fan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
   - {teacher: "xu-jiamei", student: "liu-lu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "song-weiyi", student: "jiang-xinshan", kind: "student", source: "zhihu-tianjin-jingye-guoji", note: "The \"Li\" trigram bagua and the Wudang Dan-school sword."}
+  - {teacher: "jiang-xinshan", student: "lyu-xueming", kind: "disciple", source: "zhihu-tianjin-jingye-guoji", note: "His closed-door disciple, from 1956 at the Jingye'an in Tianjin."}
+  - {teacher: "lyu-xueming", student: "li-renping", kind: "disciple", source: "zhihu-tianjin-jingye-guoji", note: "Direct disciple."}
+  - {teacher: "li-yunzhong", student: "li-renping", kind: "informal", source: "zhihu-tianjin-jingye-guoji", note: "Health practice of the Wudang arts."}
