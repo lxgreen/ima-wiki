@@ -1,0 +1,9 @@
+# Bio of vince-black: CC0 1.0 (see LICENSE.md). Every sentence names its sources; written in our own words.
+id: vince-black
+bio:
+  - {text: "Vince Black compiled Li Ziming's book on Liang Zhenpu's Eight Diagram Palm, which Plum Publications reissued in 2019.", sources: [plum-liang-zhenpu]}
+  - {text: "He died in February 2019, aged 68.", sources: [plum-vince-black, kfm-ralph-castro]}
+sources:
+  - {id: plum-liang-zhenpu, title: "\"Liang Zhen Pu, Together Again\", KaiMen (Plum Publications), 2019", url: "https://www.plumpub.com/kaimen/2019/liang-zhen-pu-together-again/", read: "Read in full on 2026-12-23 for this bio. Facts only, in our own words."}
+  - {id: plum-vince-black, title: "\"Vince Black on Li Zi Ming's Bagua Zhang\", KaiMen (Plum Publications), 2019", url: "https://www.plumpub.com/kaimen/2019/vince-black-on-li-zi-mings-bagua-zhang/", read: "Read in full on 2026-12-23 for this bio. Facts only, in our own words."}
+  - {id: kfm-ralph-castro, title: "\"RIP Grandmaster Ralph Castro\", Kung Fu Magazine forum", url: "https://forum.kungfumagazine.com/t/rip-grandmaster-ralph-castro/59514", read: "Read in full on 2026-12-23 for this bio. Facts only, in our own words."}
