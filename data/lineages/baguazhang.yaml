@@ -1699,6 +1699,11 @@ sources:
     published: "WeChat account 易时光文化, 2019-07-30"
     foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E4%B9%94%E9%94%A6%E5%A0%82+%E4%B9%94%E9%94%A6%E7%AB%A0%E5%BD%A2%E6%84%8F%E6%8B%B3%E4%BC%A0%E6%89%BF%E8%B0%B1"
     changes: "Read on 2026-12-23 in Chrome (whole article text). The chart was put out with the Qixian Baguazhang Martial Arts Association, whose head was in this line. Facts only."
+  - id: "wx-lianquanji-bai-xiyuan"
+    title: "武林往事系列 | 保定白西园传形意拳溯源 (The xingyiquan passed down from Bai Xiyuan in Baoding)"
+    published: "WeChat account 炼拳纪与修行手札, 2026-04-30"
+    foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E4%BF%9D%E5%AE%9A%E7%99%BD%E8%A5%BF%E5%9B%AD%E4%BC%A0%E5%BD%A2%E6%84%8F%E6%8B%B3%E6%BA%AF%E6%BA%90"
+    changes: "Read on 2026-12-23 in Chrome (whole article text). The article draws on what the Qi brothers' family says and on Tong Xudong's chronicle of Sun Lutang. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2354,6 +2359,15 @@ people:
   - {id: "cheng-haiting"}
   - {id: "liang-zhanbiao"}
   - {id: "guo-yuqi"}
+  - {id: "qi-deyuan"}
+  - {id: "qi-delin"}
+  - {id: "liu-fengzhu"}
+  - {id: "liu-guojun"}
+  - {id: "qi-jingshan"}
+  - {id: "qi-jingquan"}
+  - {id: "jia-jinsheng"}
+  - {id: "jia-jinxiang"}
+  - {id: "lu-wenda"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -3102,3 +3116,18 @@ links:
   - {teacher: "cheng-tinghua", student: "cheng-haiting", kind: "student", source: "hk01-117860", note: "Family."}
   - {teacher: "sun-lutang", student: "liang-zhanbiao", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "Learned baguazhang from him in Tianjin."}
   - {teacher: "sun-lutang", student: "guo-yuqi", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "Learned baguazhang from him in Tianjin."}
+  - {teacher: "dong-haichuan", student: "qi-deyuan", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "Together with Liu Dekuan and Li Cunyi."}
+  - {teacher: "dong-haichuan", student: "qi-delin", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "Together with Liu Dekuan and Li Cunyi."}
+  - {teacher: "liu-dekuan", student: "liu-fengzhu", kind: "student", source: "wx-lianquanji-bai-xiyuan"}
+  - {teacher: "liu-dekuan", student: "liu-guojun", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "His son."}
+  - {teacher: "li-cunyi", student: "liu-guojun", kind: "student", source: "wx-lianquanji-bai-xiyuan"}
+  - {teacher: "liu-fengzhu", student: "qi-jingshan", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In the 1930s; taught them the Kunwu sword."}
+  - {teacher: "liu-fengzhu", student: "qi-jingquan", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In the 1930s; taught them the Kunwu sword."}
+  - {teacher: "liu-guojun", student: "qi-jingshan", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In the 1930s; baguazhang and many weapons."}
+  - {teacher: "liu-guojun", student: "qi-jingquan", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In the 1930s; baguazhang and many weapons."}
+  - {teacher: "liu-fengzhu", student: "jia-jinsheng", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In Baoding."}
+  - {teacher: "liu-fengzhu", student: "jia-jinxiang", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In Baoding."}
+  - {teacher: "liu-fengzhu", student: "lu-wenda", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In Baoding."}
+  - {teacher: "liu-guojun", student: "jia-jinsheng", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In Baoding."}
+  - {teacher: "liu-guojun", student: "jia-jinxiang", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In Baoding."}
+  - {teacher: "liu-guojun", student: "lu-wenda", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "In Baoding."}
