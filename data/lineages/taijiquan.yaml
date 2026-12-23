@@ -4093,6 +4093,16 @@ lines:
   - {id: "zheng-manqing-37", name: "Zheng Manqing's 37 postures", within: "yang", startsAt: ["zheng-manqing"]}
   - {id: "wudang-taiji", name: "Wudang tai chi (Cheng Tin Hung)", within: "wu", startsAt: ["qi-minxuan"]}
   - {id: "hunyuan", name: "Chen style Hunyuan Taijiquan", within: "chen-new-frame", startsAt: ["feng-zhiqiang"]}
+  - {id: "practical-method", name: "Practical Method (Hong Junsheng)", within: "chen-new-frame", startsAt: ["hong-junsheng"]}
+  - {id: "chen-xiaowang", name: "Chen Xiaowang's line", within: "chen", startsAt: ["chen-xiaowang"]}
+  - {id: "chen-zhenglei", name: "Chen Zhenglei's line", within: "chen", startsAt: ["chen-zhenglei"]}
+  - {id: "yang-banhou", name: "Yang Banhou's line", within: "yang", startsAt: ["yang-banhou"]}
+  - {id: "yang-shaohou", name: "Yang Shaohou's line", within: "yang", startsAt: ["yang-shaohou"]}
+  - {id: "yang-shouzhong", name: "Yang Shouzhong's line", within: "yang", startsAt: ["yang-shouzhong"]}
+  - {id: "fu-zhongwen", name: "Fu Zhongwen's line", within: "yang", startsAt: ["fu-zhongwen"]}
+  - {id: "dong-yingjie", name: "Dong Yingjie's line", within: "yang", startsAt: ["dong-yingjie"]}
+  - {id: "li-yaxuan", name: "Li Yaxuan's line", within: "yang", startsAt: ["li-yaxuan"]}
+  - {id: "chen-weiming", name: "Chen Weiming's line", within: "yang", startsAt: ["chen-weiming"]}
   - {id: "li", name: "Li style", startsAt: ["li-ruidong"]}
   - {id: "he", name: "He style", within: "zhaobao", startsAt: ["he-zhaoyuan"]}
   - {id: "hulei", name: "Hulei Jia (Thunder Frame)", within: "zhaobao", startsAt: ["li-jingyan"]}
