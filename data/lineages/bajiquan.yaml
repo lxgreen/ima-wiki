@@ -443,6 +443,10 @@ sources:
     title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
     foundAt: "https://www.wikidata.org/wiki/Property:P1066"
     changes: "Read on 2026-12-23 through the Wikidata Query Service and the Wikidata API (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
+  - id: "wutan-alaska-lineage"
+    title: "Wu Tan Alaska, Lineage & Masters"
+    foundAt: "https://wutanalaska.com/about/lineage-masters/"
+    changes: "Read on 2026-12-23 in a browser (whole page text). Used: Su Yu Chang under Liu Yun Chiao; Kurt Wong entered Wu Tan in 1972 and became Master Su's disciple in 1974."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -690,7 +694,7 @@ links:
   - {teacher: "xu-ji", student: "ted-mancuso", kind: "student", source: "rsf-rudeness-plumpub", note: "shawnsegler:; the post names no art."}
   - {teacher: "liu-yunqiao", student: "tony-yang", kind: "student", source: "rsf-review-effortless-combat-throws", note: "Bob: Implied: formal student of Tony Yang and hence Liu Yunqiao. Also: rsf-chinese-swordmanship-3."}
   - {teacher: "liu-yunqiao", student: "damon-hwang", kind: "disciple", source: "rsf-this-at-end-baji", note: "Bob: Wutan Taiwan."}
-  - {teacher: "liu-yunqiao", student: "su-yuchang", kind: "student", source: "rsf-adam-hsu-complete-baji", note: "san5324. Also: ptt-taxidk-2007-04 (taxidk: One of four early students; the post writes 蘇煜章)."}
+  - {teacher: "liu-yunqiao", student: "su-yuchang", kind: "student", source: "rsf-adam-hsu-complete-baji", note: "san5324. Also: wutan-alaska-lineage, ptt-taxidk-2007-04 (taxidk: One of four early students; the post writes 蘇煜章)."}
   - {teacher: "zhang-xiangwu", student: "li-suiyin", kind: "student", source: "rsf-training-both-chen-style", note: "Bob."}
   - {teacher: "wu-xiufeng", student: "li-junyi", kind: "student", source: "rsf-recommendations-xian-shanghai", note: "nicklinjm: Senior student."}
   - {teacher: "liu-yunqiao", student: "guo-xiaobo", kind: "disciple", source: "rsf-zhang-xiang-san-style-2", note: "Bob: James Guo. Also: ptt-taxidk-2007-04 (taxidk: A slightly later student)."}
