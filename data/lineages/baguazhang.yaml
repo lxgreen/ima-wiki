@@ -1719,6 +1719,11 @@ sources:
     published: "Zhihu column post by 八卦掌四代江新城 (Jiang Xincheng), 2025-10-11"
     foundAt: "https://zhuanlan.zhihu.com/p/1953162861296739509"
     changes: "Read on 2026-12-23 in Chrome (whole post). The author, a fourth-generation member, says the list is the disciple register his teachers Dong Wenxiu and Xue Ruixiang kept, from before 1925 (Minguo 14), in order of discipleship. Facts only."
+  - id: "zhihu-shenzhen-juyou-bagua"
+    title: "深圳聚友八卦掌传承支脉 (The branch of the Shenzhen Juyou Baguazhang association)"
+    published: "Zhihu column post by 深圳聚友八卦掌 (Shenzhen Juyou Baguazhang), 2024-11-03; reprints \"南城八卦掌徐振彪先生传承支系介绍\" by Pan Xuezhi, Mu Yuchun and Han De, 2017-04-20"
+    foundAt: "https://zhuanlan.zhihu.com/p/4736798959"
+    changes: "Read on 2026-12-23 in Chrome (whole post). The chart runs from Dong Haichuan through Cheng Tinghua, Liu Bin, Liu Shikui and Xu Zhenbiao to Pan Xuezhi's students in Shenzhen. Students given as transliterated foreign names on Pan Xuezhi's list were left out. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2643,6 +2648,179 @@ people:
   - {id: "chen-delu-2"}
   - {id: "wang-fengling"}
   - {id: "jiang-xincheng"}
+  - {id: "liu-zhenzong"}
+  - {id: "cui-zhenxi"}
+  - {id: "zhang-chengfa"}
+  - {id: "li-tieniu"}
+  - {id: "chen-mao"}
+  - {id: "li-hanzhang"}
+  - {id: "guan-lingfeng"}
+  - {id: "li-mengrui"}
+  - {id: "hu-fengyang"}
+  - {id: "li-yanqin"}
+  - {id: "li-lianfeng"}
+  - {id: "xu-mingde"}
+  - {id: "zhang-guoxiang"}
+  - {id: "liu-deshun"}
+  - {id: "chen-lianxiang"}
+  - {id: "guo-zilin"}
+  - {id: "tian-shufeng"}
+  - {id: "wang-dianrong"}
+  - {id: "teng-zhenfu"}
+  - {id: "liu-zhenjiang"}
+  - {id: "wang-wenqing"}
+  - {id: "wang-wenrong"}
+  - {id: "wang-qinglin"}
+  - {id: "lyu-zhongyuan"}
+  - {id: "guo-xinyi"}
+  - {id: "pan-qingquan"}
+  - {id: "zhang-hong"}
+  - {id: "yang-junyan"}
+  - {id: "li-weitong"}
+  - {id: "liu-guohua"}
+  - {id: "lyu-chunyuan"}
+  - {id: "qin-zhentian"}
+  - {id: "yang-zhenrong"}
+  - {id: "qu-yating"}
+  - {id: "yang-wenfang"}
+  - {id: "yang-dezhong"}
+  - {id: "lin-zhanchun"}
+  - {id: "feng-lianchun"}
+  - {id: "li-shuting"}
+  - {id: "zhao-guiyun"}
+  - {id: "tie-enfang"}
+  - {id: "zhu-wenqi"}
+  - {id: "gu-zhenying"}
+  - {id: "zhang-yuehua"}
+  - {id: "jia-wenrui"}
+  - {id: "lyu-mingde"}
+  - {id: "zhu-zhanhua"}
+  - {id: "teng-entian"}
+  - {id: "guan-hanzhang"}
+  - {id: "xu-bin"}
+  - {id: "xu-qing"}
+  - {id: "chen-yongfang"}
+  - {id: "gao-yunliang"}
+  - {id: "wang-jiqing"}
+  - {id: "zhao-fengan"}
+  - {id: "liu-chunsheng"}
+  - {id: "xu-zhong"}
+  - {id: "zhao-fenghai"}
+  - {id: "wu-baolin"}
+  - {id: "zhao-sui"}
+  - {id: "dou-shuchun"}
+  - {id: "zhang-qibo"}
+  - {id: "wang-shengli"}
+  - {id: "zhan-baogui"}
+  - {id: "lu-ruxuan"}
+  - {id: "shen-zhilin"}
+  - {id: "zhang-jusheng"}
+  - {id: "li-chunsheng"}
+  - {id: "ma-bailin"}
+  - {id: "wang-jianping-2"}
+  - {id: "yang-zhimin"}
+  - {id: "yang-zengyou"}
+  - {id: "tang-baoyi"}
+  - {id: "zhang-mingxi"}
+  - {id: "zhang-wanxin"}
+  - {id: "wei-dongmin"}
+  - {id: "kong-qinghua"}
+  - {id: "zhang-runqi-2"}
+  - {id: "liu-shiyong"}
+  - {id: "cui-rong"}
+  - {id: "li-jian-2"}
+  - {id: "li-jianxia"}
+  - {id: "shi-jun"}
+  - {id: "cheng-jingshen"}
+  - {id: "dou-zhonghe"}
+  - {id: "liu-xishun"}
+  - {id: "zheng-xueren"}
+  - {id: "zhang-zhen"}
+  - {id: "guo-jingxiang"}
+  - {id: "zhao-yousheng"}
+  - {id: "zhao-baoxiang"}
+  - {id: "li-wanlong"}
+  - {id: "liang-jingsheng"}
+  - {id: "wang-guobao"}
+  - {id: "hu-pengcheng"}
+  - {id: "cao-hui"}
+  - {id: "wu-sichao"}
+  - {id: "zhong-yong"}
+  - {id: "yang-chengwen"}
+  - {id: "xu-li"}
+  - {id: "zhuang-sishui"}
+  - {id: "liu-yu"}
+  - {id: "li-yongqing-2"}
+  - {id: "xie-yan"}
+  - {id: "dai-yushan"}
+  - {id: "lai-changfa"}
+  - {id: "su-zhensheng"}
+  - {id: "shu-zhanxiang"}
+  - {id: "zhuang-zhixiang"}
+  - {id: "xu-jiamei"}
+  - {id: "xiao-wenyi"}
+  - {id: "dan-qian"}
+  - {id: "cai-zejie"}
+  - {id: "zeng-xiangjie"}
+  - {id: "yuan-yong"}
+  - {id: "qiu-zhenbiao"}
+  - {id: "huang-bingshuo"}
+  - {id: "ji-jianfeng"}
+  - {id: "zhu-zhenxing"}
+  - {id: "lei-deyun"}
+  - {id: "liu-bo-2"}
+  - {id: "xie-xufan"}
+  - {id: "ren-fashou"}
+  - {id: "xie-jianxiong"}
+  - {id: "chen-baolin"}
+  - {id: "xu-baoqi"}
+  - {id: "he-zhiming"}
+  - {id: "guo-jianmin"}
+  - {id: "liu-hui-2"}
+  - {id: "wei-yousheng"}
+  - {id: "xu-yu"}
+  - {id: "luo-zhicong"}
+  - {id: "ma-fumin"}
+  - {id: "pan-hongri"}
+  - {id: "li-xiaoming"}
+  - {id: "liang-bo"}
+  - {id: "peng-xiong"}
+  - {id: "tian-zhongliang"}
+  - {id: "huang-fusheng"}
+  - {id: "xie-yihai"}
+  - {id: "wu-wenwei"}
+  - {id: "jiang-shengxu"}
+  - {id: "zhu-haifeng"}
+  - {id: "huang-lijuan"}
+  - {id: "long-xingjin"}
+  - {id: "zhang-shili"}
+  - {id: "wang-ruifeng"}
+  - {id: "tan-fanshi"}
+  - {id: "qi-fang"}
+  - {id: "shi-jun-2"}
+  - {id: "chen-zuopu"}
+  - {id: "yao-xiuying"}
+  - {id: "fang-liang-2"}
+  - {id: "yang-yihua"}
+  - {id: "zheng-zhiyong"}
+  - {id: "tang-haiyan"}
+  - {id: "li-xiaoji"}
+  - {id: "chen-qi"}
+  - {id: "li-chenyang"}
+  - {id: "wei-canhui"}
+  - {id: "luo-shuyu"}
+  - {id: "jing-shuai"}
+  - {id: "ge-wenjiang"}
+  - {id: "cao-siyu"}
+  - {id: "zhang-yuancong"}
+  - {id: "gao-zhitao"}
+  - {id: "yang-wenxian"}
+  - {id: "wang-chen"}
+  - {id: "chen-menglong"}
+  - {id: "chen-mengbiao"}
+  - {id: "chen-ximing"}
+  - {id: "wang-fan"}
+  - {id: "liu-lu"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2675,12 +2853,12 @@ links:
   - {teacher: "liu-fengchun", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
   - {teacher: "jia-qishan", student: "fu-zhensong", kind: "student", source: "zhwp-fu-zhensong", note: "Also: bdbk-fu-zhensong, S16. en.wikipedia instead lists him as taught by Dong [S3]. Also: hk01-fu-zhensong, hk01-fu-bagua-book. Also: [pkcj-1-3] (Chia Feng-Meng (also Chia Ching-Ta), from age eight for eight years in Ma Pei village)."}
   - {teacher: "ma-gui", student: "fu-zhensong", kind: "student", source: "s16", note: "Later studied with Ma Gui [S16]. Also: cdk-fu-biography (in Beijing; Ma Gui called a senior disciple of Yin Fu)."}
-  - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (eldest son)."}
-  - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (second son). Also: wx-jiudalei-xu-fanzeng-bagua."}
-  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru. Also: ljr-wuhun-cheng. Also: sinicus-li-wenbiao. Also: [pkcj-4-4] (One of Cheng Ting Hua's top disciples)."}
+  - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (eldest son). Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (second son). Also: wx-jiudalei-xu-fanzeng-bagua. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru. Also: ljr-wuhun-cheng. Also: sinicus-li-wenbiao. Also: [pkcj-4-4] (One of Cheng Ting Hua's top disciples). Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: [pkcj-3-6] (Chou Yu-Hsiang studied Pa Kua with Ch'eng T'ing-Hua; Chang's boxing brother)."}
-  - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: zhwp-gao-yisheng, bdbk-gao-yisheng."}
-  - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]. Also: ljr-wuhun-cheng."}
+  - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: zhwp-gao-yisheng, bdbk-gao-yisheng. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]. Also: ljr-wuhun-cheng. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]. Also: [pkcj-3-6] (Learned most of his Pa Kua from Ch'eng, who took him to Tung Hai-Ch'uan (Dan Miller's article))."}
   - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. His son, taught the whole art [S14]. Also: zbz-chuantong. Also: ycgf-yin-bagua-intro (his son)."}
   - {teacher: "yin-fu", student: "ma-gui", kind: "student", source: "zhwp-ma-gui", note: "Began under Yin Fu at eighteen [zhwp-ma-gui][bdbk-ma-gui]. Also: S16. en.wikipedia lists him as Dong's student [S1][S3]. Also: ycgf-yin-fu (named his successor)."}
@@ -2747,7 +2925,7 @@ links:
   - {teacher: "yang-luchan", student: "xia-guoxun", kind: "uncertain", source: "cfi-bagua-taiji", note: "\"It is said\"; Xia is said to have been Yang's son-in-law."}
   - {teacher: "xia-guoxun", student: "liu-dekuan", kind: "student", source: "cfi-bagua-taiji", note: "Also sworn brothers."}
   - {teacher: "cheng-youlong", student: "jiang-xinshan", kind: "student", source: "cfi-bagua-taiji", note: "As Cheng Haiting."}
-  - {teacher: "cheng-tinghua", student: "guo-zhushan", kind: "uncertain", source: "cfi-bagua-taiji", note: "Disputed. Guo is counted as Cheng Tinghua's disciple because Cheng Haiting taught him in his father's name."}
+  - {teacher: "cheng-tinghua", student: "guo-zhushan", kind: "uncertain", source: "cfi-bagua-taiji", note: "Disputed. Guo is counted as Cheng Tinghua's disciple because Cheng Haiting taught him in his father's name. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "li-cunyi", student: "guo-zhushan", kind: "disciple", source: "cfi-bagua-taiji", note: "Xingyi; official disciple at eight, also adopted son."}
   - {teacher: "guo-zhushan", student: "zhang-wanying", kind: "student", source: "cfi-bagua-taiji"}
   - {teacher: "guo-zhushan", student: "jing-dewai", kind: "student", source: "cfi-bagua-taiji"}
@@ -2872,9 +3050,9 @@ links:
   - {teacher: "gong-baotian", student: "gong-guanyi", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
   - {teacher: "gong-baotian", student: "gong-luzhai", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
   - {teacher: "gong-baotian", student: "gong-shuang", kind: "student", source: "zhwp-gong-baotian", note: "Family. Son. Also: masters-chart."}
-  - {teacher: "cheng-tinghua", student: "cheng-yougong", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart. Also: ljr-wuhun-cheng (nephew). Also: [pkcj-4-4] (Family. His nephew, one of his first students in the Cheng village)."}
+  - {teacher: "cheng-tinghua", student: "cheng-yougong", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart. Also: ljr-wuhun-cheng (nephew). Also: [pkcj-4-4] (Family. His nephew, one of his first students in the Cheng village). Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "cheng-tinghua", student: "cheng-yousheng", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: masters-chart."}
-  - {teacher: "cheng-tinghua", student: "feng-junyi", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: S13 (Sun Lutang names him among those who, like himself, learned from Cheng in person). Also: masters-chart. Also: ljr-wuhun-cheng."}
+  - {teacher: "cheng-tinghua", student: "feng-junyi", kind: "student", source: "zhwp-cheng-tinghua", note: "Also: S13 (Sun Lutang names him among those who, like himself, learned from Cheng in person). Also: masters-chart. Also: ljr-wuhun-cheng. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "liang-zhenpu", student: "tian-jinfeng", kind: "student", source: "zhwp-liang-zhenpu", note: "Also: masters-chart. Also: zhihu-jiangxincheng-liang-zhenpu (in Liang's disciple register from before 1925)."}
   - {teacher: "dong-haichuan", student: "song-yongxiang", kind: "student", source: "zhwp-dong-haichuan", note: "Named on the memorial inscription. Also: S13 (in Sun Lutang's list of Dong's students). Also: masters-chart."}
   - {teacher: "gao-yisheng", student: "he-kecai", kind: "student", source: "zhwp-gao-yisheng", note: "Also: masters-chart. Also: mt-tung-s-fast-form."}
@@ -2964,7 +3142,7 @@ links:
   - {teacher: "tim-cartmell", student: "shane-lindsay", kind: "student", source: "rsf-baguazhang-nm-or-el", note: "Shane_Lindsay: his own post, about 8 years."}
   - {teacher: "wang-wenkui", student: "wang-zhengting", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui."}
   - {teacher: "wang-wenkui", student: "bai-yucai", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm."}
-  - {teacher: "liu-bin", student: "wang-wenkui", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui."}
+  - {teacher: "liu-bin", student: "wang-wenkui", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "liu-bin", student: "xu-zhenbiao", kind: "student", source: "rsf-s-this-baguazhang-master", note: "meeks: \"Xu Zhen Biu (or perhaps Xu Zhen Biao)\"."}
   - {teacher: "xu-zhenbiao", student: "yang-guotai", kind: "student", source: "rsf-s-this-baguazhang-master", note: "meeks."}
   - {teacher: "li-ziming", student: "gu-jianqiang", kind: "student", source: "rsf-bagua-zhang-xian", note: "edededed: From a web search; earlier Cheng Tinghua and Liu Fengchun lines."}
@@ -2975,8 +3153,8 @@ links:
   - {teacher: "hong-yixiang", student: "marcus-brinkman", kind: "student", source: "rsf-recommend-taiwan-2", note: "bandoeagle."}
   - {teacher: "luo-dexiu", student: "marcus-brinkman", kind: "student", source: "rsf-recommend-taiwan-2", note: "bandoeagle."}
   - {teacher: "liu-dekuan", student: "li-yuanzhi", kind: "student", source: "rsf-ba-gua-taiji-quan", note: "Bao: Bagua taiji."}
-  - {teacher: "cheng-tinghua", student: "liu-bin", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui. Also: ljr-wuhun-cheng."}
-  - {teacher: "liu-bin", student: "liu-xinghan", kind: "disciple", source: "rsf-which-masters-wrote-books", note: "edededed: Cheng style."}
+  - {teacher: "cheng-tinghua", student: "liu-bin", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui. Also: ljr-wuhun-cheng. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "liu-bin", student: "liu-xinghan", kind: "disciple", source: "rsf-which-masters-wrote-books", note: "edededed: Cheng style. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "liu-bin", student: "sun-lutang", kind: "student", source: "rsf-chuan-zhang-piercing-palm", note: "neijia_boxer: Under both Cheng and Liu Bin."}
   - {teacher: "bruce-frantzis", student: "bernie-langan", kind: "student", source: "rsf-greatest-taiji-skill-i", note: "escrima: \"Former student of BKF\"; the post names no art."}
   - {teacher: "xiao-haibo", student: "cheng-yougong", kind: "student", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Quoting a translated article."}
@@ -2986,9 +3164,9 @@ links:
   - {teacher: "cui-zhendong", student: "ji-jinshan", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "Dai Zhi Qiang: Quoting a translated article."}
   - {teacher: "men-baozhen", student: "shi-junjie", kind: "disciple", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri: Senior student; written Shih Chin Chieh. Also: rsf-tian-style-yin-yang."}
   - {teacher: "shi-junjie", student: "tian-hui", kind: "student", source: "rsf-connection-between-yy-bgz", note: "salcanzonieri. Also: rsf-tian-style-yin-yang."}
-  - {teacher: "liu-bin", student: "liu-shikui-bagua", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: Son. Also: rsf-treat-circle-walk-as."}
-  - {teacher: "liu-shikui-bagua", student: "xu-zhenbiao", kind: "disciple", source: "rsf-treat-circle-walk-as", note: "edededed: a disciple of Liu Bin's son. Also: rsf-bagua-tree."}
-  - {teacher: "liu-shikui-bagua", student: "han-wu", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: one of his notable students, in Beijing."}
+  - {teacher: "liu-bin", student: "liu-shikui-bagua", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: Son. Also: rsf-treat-circle-walk-as. Also: zhihu-shenzhen-juyou-bagua (chart; Liu Shikui is Liu Bin's second son)."}
+  - {teacher: "liu-shikui-bagua", student: "xu-zhenbiao", kind: "disciple", source: "rsf-treat-circle-walk-as", note: "edededed: a disciple of Liu Bin's son. Also: rsf-bagua-tree. Also: zhihu-shenzhen-juyou-bagua (chart; disciple in the 1930s, introduced by Xu Mingde)."}
+  - {teacher: "liu-shikui-bagua", student: "han-wu", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua: one of his notable students, in Beijing. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "wang-wenkui", student: "su-jinbeo", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua."}
   - {teacher: "wang-wenkui", student: "xiang-yucai", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua."}
   - {teacher: "cheng-youxin", student: "xu-lifang", kind: "student", source: "rsf-bagua-tree", note: "tn-bagua."}
@@ -3143,9 +3321,9 @@ links:
   - {teacher: "liang-zhaiwen", student: "liu-zhenlin", kind: "disciple", source: "tdb-thoughts-energy-arts-b", note: "Gerard: Court minister; Liu Zhenlin's foundation teachers brought him to bow as Liang's disciple, in the account the post quotes. Also: zbz-chuantong."}
   - {teacher: "luo-xingwu", student: "ma-youqing", kind: "student", source: "taijinet-356-17991", note: "问天: Xingyi and bagua, per Li Guang's preface."}
   - {teacher: "su-yunguang", student: "feng-jianjun", kind: "student", source: "taijinet-30514-103061", note: "柳随风: Bagua, from age 21."}
-  - {teacher: "xu-zhenbiao", student: "pan-xuezhi", kind: "disciple", source: "zgf-pan-xuezhi", note: "In Beijing, from 1965."}
-  - {teacher: "xu-zhenbiao", student: "mu-yuchun", kind: "disciple", source: "zgf-pan-xuezhi", note: "In Beijing, from 1965, beside Pan Xuezhi."}
-  - {teacher: "guo-gumin", student: "mu-yuchun", kind: "uncertain", source: "ru-mu-yuchun-ukraine", note: "The source writes Го Гумин, who led his training from his youth, and names no art; reading him as Guo Gumin rests on the name alone."}
+  - {teacher: "xu-zhenbiao", student: "pan-xuezhi", kind: "disciple", source: "zgf-pan-xuezhi", note: "In Beijing, from 1965. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "xu-zhenbiao", student: "mu-yuchun", kind: "disciple", source: "zgf-pan-xuezhi", note: "In Beijing, from 1965, beside Pan Xuezhi. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "guo-gumin", student: "mu-yuchun", kind: "uncertain", source: "ru-mu-yuchun-ukraine", note: "The source writes Го Гумин, who led his training from his youth, and names no art; reading him as Guo Gumin rests on the name alone. Also: zhihu-shenzhen-juyou-bagua (Mu Yuchun's list of teachers)."}
   - {teacher: "pan-xuezhi", student: "yurii-khodos", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
   - {teacher: "pan-xuezhi", student: "vladimir-fedortsov", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
   - {teacher: "pan-xuezhi", student: "zulfiya-khazheyeva", kind: "disciple", source: "zgf-shenzhen-disciples", note: "In Shenzhen, 2014, on Mu Yuchun's recommendation."}
@@ -3270,11 +3448,11 @@ links:
   - {teacher: "wei-jianfeng", student: "song-peijian", kind: "disciple", source: "af-song-bagua"}
   - {teacher: "wei-jianfeng", student: "zhang-zemin", kind: "disciple", source: "af-song-bagua"}
   - {teacher: "yu-hechuan", student: "zheng-zhihong", kind: "student", source: "af-song-bagua"}
-  - {teacher: "cheng-tinghua", student: "zhang-yukui", kind: "student", source: "ljr-wuhun-cheng"}
+  - {teacher: "cheng-tinghua", student: "zhang-yukui", kind: "student", source: "ljr-wuhun-cheng", note: "Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "cheng-tinghua", student: "kan-lingfeng", kind: "student", source: "ljr-wuhun-cheng"}
-  - {teacher: "cheng-tinghua", student: "zhou-xiang", kind: "student", source: "ljr-wuhun-cheng"}
-  - {teacher: "cheng-tinghua", student: "zhang-yongde", kind: "student", source: "ljr-wuhun-cheng"}
-  - {teacher: "cheng-tinghua", student: "yang-mingshan", kind: "student", source: "ljr-wuhun-cheng", note: "He first came to Cheng about eyeglasses, then asked to learn bagua. Also: [pkcj-4-4] (Yang Ming Shan, his student and nephew; looked after Cheng You Long after 1900)."}
+  - {teacher: "cheng-tinghua", student: "zhou-xiang", kind: "student", source: "ljr-wuhun-cheng", note: "Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "zhang-yongde", kind: "student", source: "ljr-wuhun-cheng", note: "Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "yang-mingshan", kind: "student", source: "ljr-wuhun-cheng", note: "He first came to Cheng about eyeglasses, then asked to learn bagua. Also: [pkcj-4-4] (Yang Ming Shan, his student and nephew; looked after Cheng You Long after 1900). Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "cheng-tinghua", student: "guo-tongde", kind: "student", source: "ljr-wuhun-cheng"}
   - {teacher: "cheng-youlong", student: "he-jun", kind: "student", source: "ljr-wuhun-cheng"}
   - {teacher: "cheng-yougong", student: "zhang-xueliang", kind: "student", source: "ljr-wuhun-cheng", note: "Cheng Yougong taught him baguazhang."}
@@ -3320,10 +3498,10 @@ links:
   - {teacher: "joey-haber", student: "ian-johnson", kind: "student", source: "flying-tortoise", note: "Eighth generation of the Cheng line \"under\" Joey Haber."}
   - {teacher: "guan-xin", student: "milo-albright", kind: "student", source: "flying-tortoise", note: "Seventh generation of the Cheng line (Wang style) \"under\" Guan Xin."}
   - {teacher: "cheng-tinghua", student: "liu-xinzhong", kind: "student", source: "pkcj-1-1", note: "Liu Hsin-Tzung; father of Liu Xinghan."}
-  - {teacher: "cheng-tinghua", student: "ji-fengxiang", kind: "student", source: "pkcj-1-1", note: "Chi Feng-Hsiang, from Shandong, senior student; made the Nine Palace form with Cheng."}
-  - {teacher: "cheng-tinghua", student: "li-haoting", kind: "student", source: "pkcj-1-1", note: "Li Hao-T'ing; one of the third generation in the Temple of Heaven Park."}
-  - {teacher: "cheng-tinghua", student: "guo-fengde", kind: "student", source: "pkcj-1-1", note: "Kuo Feng-Te; third generation in the Temple of Heaven Park."}
-  - {teacher: "cheng-tinghua", student: "wang-danlin", kind: "student", source: "pkcj-1-1", note: "Wang Tan-Lin; third generation in the Temple of Heaven Park."}
+  - {teacher: "cheng-tinghua", student: "ji-fengxiang", kind: "student", source: "pkcj-1-1", note: "Chi Feng-Hsiang, from Shandong, senior student; made the Nine Palace form with Cheng. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "li-haoting", kind: "student", source: "pkcj-1-1", note: "Li Hao-T'ing; one of the third generation in the Temple of Heaven Park. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "guo-fengde", kind: "student", source: "pkcj-1-1", note: "Kuo Feng-Te; third generation in the Temple of Heaven Park. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "cheng-tinghua", student: "wang-danlin", kind: "student", source: "pkcj-1-1", note: "Wang Tan-Lin; third generation in the Temple of Heaven Park. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "liu-xinzhong", student: "liu-xinghan", kind: "student", source: "pkcj-1-1", note: "Family. His father and primary teacher; began 1917 at eight."}
   - {teacher: "sun-lutang", student: "liu-xinghan", kind: "student", source: "pkcj-1-1", note: "Also studied with Sun when Sun came to Beijing."}
   - {teacher: "ji-fengxiang", student: "liu-xinghan", kind: "student", source: "pkcj-1-1", note: "Was given Chi's notes as the inner family's fourth-generation inheritor."}
@@ -3667,3 +3845,179 @@ links:
   - {teacher: "liang-zhenpu", student: "wang-fengling", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "dong-wenxiu-2", student: "jiang-xincheng", kind: "student", source: "zhihu-jiangxincheng-liang-zhenpu"}
   - {teacher: "xue-ruixiang", student: "jiang-xincheng", kind: "student", source: "zhihu-jiangxincheng-liang-zhenpu"}
+  - {teacher: "cheng-tinghua", student: "liu-zhenzong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "cui-zhenxi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "zhang-chengfa", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "li-tieniu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "chen-mao", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "li-hanzhang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "guan-lingfeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "he-jinkui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "li-mengrui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "jiang-xinshan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "cheng-tinghua", student: "hu-fengyang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Third generation in the chart."}
+  - {teacher: "liu-bin", student: "li-yanqin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "li-lianfeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "xu-mingde", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "zhang-guoxiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "liu-deshun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "chen-lianxiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "guo-zilin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "tian-shufeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "wang-dianrong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "teng-zhenfu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "liu-zhenjiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "wang-wenqing", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "wang-wenrong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "wang-qinglin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "lyu-zhongyuan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "guo-xinyi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "pan-qingquan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "zhang-hong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "yang-junyan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "li-weitong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "liu-guohua", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "liu-wanchuan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "lyu-chunyuan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "qin-zhentian", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "yang-zhenrong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "qu-yating", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "yang-wenfang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "yang-dezhong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "lin-zhanchun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "feng-lianchun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-bin", student: "li-shuting", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fourth generation in the chart."}
+  - {teacher: "liu-shikui-bagua", student: "zhao-guiyun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "tie-enfang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "zhu-wenqi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "gu-zhenying", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "zhang-yuehua", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "jia-wenrui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "lyu-mingde", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "zhu-zhanhua", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "teng-entian", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "liu-shikui-bagua", student: "guan-hanzhang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Fifth generation in the chart (Han Wu from the text)."}
+  - {teacher: "xu-zhenbiao", student: "xu-bin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "xu-qing", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "chen-yongfang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "gao-yunliang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "wang-jiqing", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhao-fengan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "liu-chunsheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "xu-zhong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhao-fenghai", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "wu-baolin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhao-sui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "dou-shuchun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhang-qibo", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "wang-shengli", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhan-baogui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "lu-ruxuan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "shen-zhilin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhang-jusheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "li-chunsheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "ma-bailin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "wang-jianping-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "yang-zhimin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "yang-zengyou", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "tang-baoyi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhang-mingxi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhang-wanxin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "wei-dongmin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "kong-qinghua", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhang-runqi-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "liu-shiyong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "cui-rong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "li-jian-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "li-jianxia", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "shi-jun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "cheng-jingshen", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "dou-zhonghe", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "liu-xishun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zheng-xueren", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhang-zhen", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "guo-jingxiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhao-yousheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "zhao-baoxiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "li-wanlong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "liang-jingsheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "xu-zhenbiao", student: "wang-guobao", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Sixth generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "hu-pengcheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "cao-hui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "wu-sichao", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zhong-yong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "yang-chengwen", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xu-li", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zhuang-sishui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "liu-yu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "li-yongqing-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xie-yan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "dai-yushan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "lai-changfa", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "su-zhensheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "shu-zhanxiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zhuang-zhixiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xu-jiamei", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xiao-wenyi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "dan-qian", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "cai-zejie", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zeng-xiangjie", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "yuan-yong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "qiu-zhenbiao", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "huang-bingshuo", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "ji-jianfeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zhu-zhenxing", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "lei-deyun", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "liu-bo-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xie-xufan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "ren-fashou", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xie-jianxiong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "chen-baolin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xu-baoqi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "he-zhiming", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "guo-jianmin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "liu-hui-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "wei-yousheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xu-yu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "luo-zhicong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "ma-fumin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "pan-hongri", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "li-xiaoming", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "liang-bo", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "peng-xiong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "tian-zhongliang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "huang-fusheng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "xie-yihai", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "wu-wenwei", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "jiang-shengxu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zhu-haifeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "huang-lijuan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "long-xingjin", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zhang-shili", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "wang-ruifeng", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "tan-fanshi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "qi-fang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "shi-jun-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "chen-zuopu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "yao-xiuying", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "fang-liang-2", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "yang-yihua", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "zheng-zhiyong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "tang-haiyan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "li-xiaoji", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "chen-qi", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "li-chenyang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "wei-canhui", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "luo-shuyu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "jing-shuai", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "ge-wenjiang", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "pan-xuezhi", student: "cao-siyu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Seventh generation in the chart."}
+  - {teacher: "cao-hui", student: "zhang-yuancong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "cao-hui", student: "gao-zhitao", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "cao-hui", student: "yang-wenxian", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "liu-yu", student: "wang-chen", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "liu-yu", student: "chen-menglong", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "liu-yu", student: "chen-mengbiao", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "li-yongqing-2", student: "chen-ximing", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "xie-yan", student: "wang-fan", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
+  - {teacher: "xu-jiamei", student: "liu-lu", kind: "student", source: "zhihu-shenzhen-juyou-bagua", note: "Eighth generation in the chart."}
