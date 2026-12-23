@@ -787,7 +787,9 @@ lines:
   - {id: "northern-core", name: "Northern Mantis, early chain", startsAt: ["li-bingxiao"]}
   - {id: "plum-blossom", name: "Plum Blossom Mantis", startsAt: ["liang-xuexiang"]}
   - {id: "taiji", name: "Taiji Mantis / Taiji Plum Blossom Mantis", startsAt: ["song-zide", "sun-yuanchang", "hao-lianru"]}
+  - {id: "taiji-plum-blossom", name: "Taiji Plum Blossom Mantis (Hao family)", within: "taiji", startsAt: ["hao-lianru"]}
   - {id: "seven-star", name: "Seven Star Mantis", startsAt: ["li-sanjian"]}
+  - {id: "luo-guangyu", name: "Luo Guangyu's line (Shanghai, Hong Kong)", within: "seven-star", startsAt: ["luo-guangyu"]}
   - {id: "six-harmonies", name: "Six Harmonies Mantis", startsAt: ["wei-san"]}
   - {id: "eight-step", name: "Eight Step Mantis", startsAt: ["jiang-hualong", "wei-xiaotang"]}
   - {id: "chow-gar", name: "Chow Gar Southern Mantis", startsAt: ["chow-ah-naam"]}

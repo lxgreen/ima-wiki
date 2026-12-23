@@ -520,6 +520,9 @@ lines:
   - {id: "king-mui", name: "King Mui / Chan family line", startsAt: ["chan-heung"]}
   - {id: "hung-sing", name: "Fut San Hung Sing", startsAt: ["jeong-yim"]}
   - {id: "buk-sing", name: "Buk Sing", startsAt: ["tam-sam"]}
+  - {id: "jiangmen", name: "Jiangmen (Sei Yup Hung Sing)", startsAt: ["chan-cheong-mo"]}
+  - {id: "lau-bun", name: "Lau Bun's line (America)", within: "hung-sing", startsAt: ["lau-bun"]}
+  - {id: "lee-koon-hung", name: "Lee Koon-hung's line", within: "hung-sing", startsAt: ["lee-koon-hung"]}
 
 people:
   - {id: "chan-heung", yearsNote: "1806–1875 [zhwp-choy-li-fut][bdbk-chan-heung]", born: 1806, note: "Born 23 Aug 1806, King Mui 京梅, San Woi; formally founded the style 1836; sent out 18 disciples 1848; returned home 1867; died aged 69 [S18]. 'Recognised as founder internationally' is tagged [S19] but marked ⚠ not in source text. The order of his teachers differs: Chinese Wikipedia has Choy Fook at Luofu Mountain in 1827, then Li Yau-san, then the monk Ching Cho in Guangxi [zhwp-choy-li-fut]; Baidu Baike has Chan Yuen-wu from the age of seven, Li Yau-san in 1823 and Choy Fook in 1827, and does not name Ching Cho [bdbk-chan-heung]."}
@@ -661,6 +664,7 @@ people:
   - {id: "huang-hanhuan"}
   - {id: "lung-tzu-hsiang"}
   - {id: "liu-jindong"}
+  - {id: "chew-kam-wing"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "disciple", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -808,3 +812,4 @@ links:
   - {teacher: "zhao-jiyou", student: "huang-hanhuan", kind: "student", source: "brennan-forty-years", note: "Huang Hanxun's elder brother; two years."}
   - {teacher: "tam-sam", student: "lung-tzu-hsiang", kind: "student", source: "brennan-northern-shaolin-two-person", note: "The student exchange between Gu Ruzhang and Tan San."}
   - {teacher: "tam-sam", student: "liu-jindong", kind: "student", source: "brennan-northern-shaolin-two-person", note: "The student exchange between Gu Ruzhang and Tan San."}
+  - {teacher: "chan-cheong-mo", student: "chew-kam-wing", kind: "student", source: "s18", note: "His adopted successor at the Sei Yup Hung Sing school (founded 1898)."}
