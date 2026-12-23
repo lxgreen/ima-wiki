@@ -6431,6 +6431,13 @@ people:
   - {id: "wu-min-yi"}
   - {id: "yao-junfang"}
   - {id: "zhang-maoqing"}
+  - {id: "chang-dsu-yao"}
+  - {id: "wu-kuang-yu"}
+  - {id: "cheng-aiping"}
+  - {id: "jan-c-childress"}
+  - {id: "eric-caulier"}
+  - {id: "fadila-arabat-ziane"}
+  - {id: "men-huifeng"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -8805,3 +8812,15 @@ links:
   - {teacher: "yang-jun", student: "meghdad-abdi", kind: "student", source: "yfj-45"}
   - {teacher: "yang-zhenduo", student: "andy-lee-zalcman", kind: "disciple", source: "yfj-47", note: "Inner disciple."}
   - {teacher: "yang-zhenduo", student: "yao-junfang", kind: "disciple", source: "yfj-47"}
+  - {teacher: "liu-baojun", student: "chang-dsu-yao", kind: "student", source: "wikidata", note: "Wikidata: the item for Chang Dsu Yao (Q31139) states \"student of\" Liu Baojun (Q3835100); his item states \"student\" Chang Dsu Yao."}
+  - {teacher: "wu-gongyi", student: "wu-daxin", kind: "student", source: "wikidata", note: "Wikidata: the item for Wu Ta-hsin (Q8038973) states \"student of\" Wu Kung-i (Q8038930); his item states \"student\" Wu Ta-hsin."}
+  - {teacher: "wu-dakui", student: "wu-kuang-yu", kind: "student", source: "wikidata", note: "Wikidata: the item for Wu Kuang-yu (Q8038927) states \"student of\" Wu Ta-k'uei (Q8038974); his item states \"student\" Wu Kuang-yu."}
+  - {teacher: "xie-bingcan", student: "zhang-luping", kind: "student", source: "wikidata", note: "Wikidata: the item for Zhang Luping (Q106624125) states \"student of\" Xie Bingcan (Q96603172)."}
+  - {teacher: "william-cc-chen", student: "jan-c-childress", kind: "student", source: "wikidata", note: "Wikidata: the item for Jan C. Childress (Q15987782) states \"student of\" William C. C. Chen (Q8006268)."}
+  - {teacher: "men-huifeng", student: "eric-caulier", kind: "student", source: "wikidata", note: "Wikidata: the item for Eric Caulier (Q3056233) states \"student of\" Men Huifeng (Q3305664)."}
+  - {teacher: "kan-guixiang", student: "eric-caulier", kind: "student", source: "wikidata", note: "Wikidata: the item for Eric Caulier (Q3056233) states \"student of\" Kan Guixiang (Q3192542)."}
+  - {teacher: "wang-xian", student: "fadila-arabat-ziane", kind: "student", source: "wikidata", note: "Wikidata: the item for Fadila Arabat-Ziane (Q3064390) states \"student of\" Wang Xi'an (Q3566097)."}
+  - {teacher: "fu-zhongwen", student: "cheng-aiping", kind: "student", source: "wikidata", note: "Wikidata: the item for Cheng Aiping (Q135415000) states \"student of\" Fu Zhongwen (Q3753899), with her own site as the reference."}
+  - {teacher: "li-tianji", student: "cheng-aiping", kind: "student", source: "wikidata", note: "Wikidata: the item for Cheng Aiping (Q135415000) states \"student of\" Li Tianji (Q77156746), with her own site as the reference."}
+  - {teacher: "chen-zhenglei", student: "cheng-aiping", kind: "student", source: "wikidata", note: "Wikidata: the item for Cheng Aiping (Q135415000) states \"student of\" Chen Zhenglei (Q137170367), with her own site as the reference."}
+  - {teacher: "sun-jianyun", student: "cheng-aiping", kind: "student", source: "wikidata", note: "Wikidata: the item for Cheng Aiping (Q135415000) states \"student of\" Sun Jianyun (Q19855601), with her own site as the reference."}
