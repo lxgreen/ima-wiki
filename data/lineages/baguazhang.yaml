@@ -1714,6 +1714,11 @@ sources:
     published: "WeChat account 徐连生传形意八卦掌武学思想体系, 2024-04-21"
     foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E5%85%AB%E5%8D%A6%E6%8E%8C%E4%BC%A0%E6%89%BF%E8%B0%B1%E7%B3%BB%E4%B9%8B%E5%BD%A2%E6%84%8F%E5%85%AB%E5%8D%A6%E6%8E%8C"
     changes: "Read on 2026-12-23 in Chrome (whole article text). The account is run by the line's Bengbu association, so the chart is a member's own account. Facts only."
+  - id: "zhihu-jiangxincheng-xue-ruixiang"
+    title: "八卦掌三代名师薛瑞祥 (Xue Ruixiang, third-generation baguazhang teacher)"
+    published: "Zhihu column post by 八卦掌四代江新城 (Jiang Xincheng)"
+    foundAt: "https://zhuanlan.zhihu.com/p/1965519222647002221"
+    changes: "Read on 2026-12-23 in Chrome (whole post, a short note). Facts only."
   - id: "zhihu-jiangxincheng-liang-zhenpu"
     title: "八卦掌宗师梁振普早期主要传人 (Liang Zhenpu's main early students)"
     published: "Zhihu column post by 八卦掌四代江新城 (Jiang Xincheng), 2025-10-11"
@@ -3849,7 +3854,7 @@ links:
   - {teacher: "liang-zhenpu", student: "xia-songling", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "liang-zhenpu", student: "liu-jincai", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "liang-zhenpu", student: "li-wancai", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
-  - {teacher: "liang-zhenpu", student: "xue-ruixiang", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
+  - {teacher: "liang-zhenpu", student: "xue-ruixiang", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925. Also: zhihu-jiangxincheng-xue-ruixiang (became a disciple in 1923 in Jizhou, together with his sworn brother Dong Wenxiu)."}
   - {teacher: "liang-zhenpu", student: "chen-delu-2", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "liang-zhenpu", student: "wang-fengling", kind: "disciple", source: "zhihu-jiangxincheng-liang-zhenpu", note: "In his disciple register from before 1925."}
   - {teacher: "dong-wenxiu-2", student: "jiang-xincheng", kind: "student", source: "zhihu-jiangxincheng-liang-zhenpu"}
