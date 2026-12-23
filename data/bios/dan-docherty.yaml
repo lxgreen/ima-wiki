@@ -1,0 +1,10 @@
+# Bio of dan-docherty: CC0 1.0 (see LICENSE.md). Every sentence names its sources; written in our own words.
+id: dan-docherty
+bio:
+  - {text: "Dan Docherty learned Wudang taijiquan from Cheng Tin-hung in Hong Kong, where he served in the Royal Hong Kong Police and won full-contact Chinese martial arts championships.", sources: [cdk-wudang-taijiquan]}
+  - {text: "Back in Scotland he taught many students and led the Practical Tai Chi Chuan organisation; he ran British Open tai chi competitions and organised the 1997 forum of the Taijiquan and Qigong Federation for Europe in Hungary.", sources: [cdk-wudang-taijiquan, tf-tcfe-lignano, taijiquan/tf-interview-gary-wragg]}
+  - {text: "He was known for his outspoken views on the history of taijiquan.", sources: [rsf-docherty-passing]}
+sources:
+  - {id: cdk-wudang-taijiquan, title: "\"Wudang Taijiquan\", Cook Ding's Kitchen (2019)", url: "https://cookdingskitchen.blogspot.com/2019/05/wudang-taijiquan.html", read: "Read in full on 2026-12-23 for this bio. Facts only, in our own words."}
+  - {id: rsf-docherty-passing, title: "Rum Soaked Fist thread on Dan Docherty's death", url: "https://rumsoakedfist.org/viewtopic.php?t=29313", read: "Read in full on 2026-12-23 for this bio. Facts only, in our own words."}
+  - {id: tf-tcfe-lignano, title: "\"TCFE Competition\", Ronnie Robinson, Taiji Forum", url: "https://taiji-forum.com/reviews/tai-chi-events/tcfe-competition/", read: "Read in full on 2026-12-23 for this bio. Facts only, in our own words."}
