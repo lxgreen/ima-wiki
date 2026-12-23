@@ -7,7 +7,7 @@ import { marked } from "marked";
 import { loadData, ROOT, splitItem } from "./data.mjs";
 import { writeBundle, BUNDLE_PATH, BUNDLE_FORMATS, bundlePath } from "./bundle.mjs";
 import { readHistory } from "./history.mjs";
-import { groupSources } from "./sources.mjs";
+import { groupSources, isText } from "./sources.mjs";
 import { writeHanFont } from "./fonts.mjs";
 import { KINDS, FIELDS, WHO, WHO_ME, ABOUT, MAX } from "../worker/suggest.js";
 import { EGG_PATH, EGG_SITE, FACTS } from "./easter-egg.mjs";
@@ -398,7 +398,7 @@ ${PRESS}
   <nav class="nav" aria-label="Sections">
     ${NAV.map(([href, label]) => `<a href="${href}"${href === here ? ` aria-current="${`${path}/` === href.slice(1) ? "page" : "true"}"` : ""}>${label}</a>`).join("\n    ")}
   </nav>
-  <div class="search" role="search"><input type="search" placeholder="Search names" aria-label="Search names" autocomplete="off" aria-controls="search-results"><ul class="results" id="search-results" aria-label="Search results" hidden></ul><span class="sr" role="status" aria-live="polite"></span></div>
+  <div class="search" role="search"><input type="search" placeholder="Search names and texts" aria-label="Search names and texts" autocomplete="off" aria-controls="search-results"><ul class="results" id="search-results" aria-label="Search results" hidden></ul><span class="sr" role="status" aria-live="polite"></span></div>
   <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Yin theme (dark)" title="Switch Yin and Yang theme">${TAIJI}</button>
 </header>
 <main id="main" tabindex="-1">
@@ -855,11 +855,22 @@ const bookCard = ({ doc: b }) => {
   return `<li class="book-card"><a href="/books/${b.id}/"><span class="year">${esc(b.year)}</span><span class="bt">${b.hanzi ? `<span class="hanzi big">${esc(b.hanzi)}</span>` : ""}<span class="name">${esc(b.title)}</span><span class="sub">${esc(b.author.name ?? people.get(b.author.id)?.name)}</span></span><span class="chips">${n ? `<span class="chip">${n} lineage links</span>` : ""}${m ? `<span class="chip">${m} contents</span>` : ""}</span></a></li>`;
 };
 const bookList = `<ol class="books">${books.map(bookCard).join("")}</ol>`;
+// Each book on /books/ gets an address of its own, so the name search can point at it.
+const anchorIds = new Set();
+const anchorOf = (prefix, title) => {
+  const base = `${prefix}-${String(title).normalize("NFD").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "").toLowerCase().slice(0, 60).replace(/-$/, "") || "text"}`;
+  let id = base;
+  for (let n = 2; anchorIds.has(id); n++) id = `${base}-${n}`;
+  anchorIds.add(id);
+  return id;
+};
+for (const g of d.bibliography) for (const b of g.items ?? []) b.anchor = anchorOf("bib", b.title);
+for (const r of d.reading) r.anchor = anchorOf("read", r.title);
 const bibList = d.bibliography
-  .map((g) => `<h3>${esc(g.group)}</h3><ul class="reads biblio">${(g.items ?? []).map((b) => `<li>${esc(b.authors)}, <em>${esc(b.title)}</em>${b.hanzi ? ` <span class="hanzi">${esc(b.hanzi)}</span>` : ""}<br><span class="sub">${[[b.publisher, b.year].filter(Boolean).map(esc).join(", "), (b.isbn ?? []).length ? `ISBN ${b.isbn.map(esc).join(", ")}` : ""].filter(Boolean).join(" · ")} · <a href="${esc(b.checked)}" rel="nofollow">checked</a></span></li>`).join("")}</ul>`)
+  .map((g) => `<h3>${esc(g.group)}</h3><ul class="reads biblio">${(g.items ?? []).map((b) => `<li id="${b.anchor}">${esc(b.authors)}, <em>${esc(b.title)}</em>${b.hanzi ? ` <span class="hanzi">${esc(b.hanzi)}</span>` : ""}<br><span class="sub">${[[b.publisher, b.year].filter(Boolean).map(esc).join(", "), (b.isbn ?? []).length ? `ISBN ${b.isbn.map(esc).join(", ")}` : ""].filter(Boolean).join(" · ")} · <a href="${esc(b.checked)}" rel="nofollow">checked</a></span></li>`).join("")}</ul>`)
   .join("");
 const freeReads = d.reading
-  .map((r) => `<li><strong>${esc(r.title)}</strong>${r.hanzi ? ` <span class="hanzi">${esc(r.hanzi)}</span>` : ""} <span class="sub">${esc(r.author.name)}${hanziOf(r.author)}</span><ul>${r.links.map((l) => `<li><span class="chip">${esc(l.kind)}</span> <a href="${esc(l.url)}" rel="nofollow">${esc(l.title)}</a></li>`).join("")}</ul></li>`)
+  .map((r) => `<li id="${r.anchor}"><strong>${esc(r.title)}</strong>${r.hanzi ? ` <span class="hanzi">${esc(r.hanzi)}</span>` : ""} <span class="sub">${esc(r.author.name)}${hanziOf(r.author)}</span><ul>${r.links.map((l) => `<li><span class="chip">${esc(l.kind)}</span> <a href="${esc(l.url)}" rel="nofollow">${esc(l.title)}</a></li>`).join("")}</ul></li>`)
   .join("");
 
 
@@ -1273,7 +1284,24 @@ const search = [
   ...lineages.map((l) => ({ n: l.title, a: "", u: `/lineages/${l.id}/`, k: "lineage" })),
   ...books.map(({ doc: b }) => ({ n: b.title, a: [b.hanzi, b.author.name, b.year].filter(Boolean).join(" "), u: `/books/${b.id}/`, k: "text" })),
   ...d.curricula.map(({ doc: c }) => ({ n: c.name, a: [c.hanzi, ...(c.alsoKnownAs ?? [])].filter(Boolean).join(" "), u: `/curricula/${c.id}/`, k: "curriculum" })),
+  ...textRows(),
 ];
+// Texts the wiki names without a page of their own: the free reading list and the books about the arts
+// on /books/, and the books and manuals that lineages and curricula cite, each found where it is listed.
+function textRows() {
+  const rows = [];
+  const seen = new Set();
+  const add = (n, a, u, k) => {
+    const key = `${n}|${u.replace(/#.*/, "")}`;
+    if (!seen.has(key)) rows.push({ n, a, u, k }), seen.add(key);
+  };
+  const who = (s) => [s.creators ?? s.by].flat().filter(Boolean).join(" ");
+  for (const r of d.reading) add(r.title, [r.hanzi, r.author.name, r.author.hanzi].filter(Boolean).join(" "), `/books/#${r.anchor}`, "text, free to read");
+  for (const g of d.bibliography) for (const b of g.items ?? []) add(b.title, [b.hanzi, b.authors].filter(Boolean).join(" "), `/books/#${b.anchor}`, "book about the arts");
+  for (const l of lineages) for (const s of l.sources ?? []) if (isText(s)) add(s.title, [who(s), s.published].filter(Boolean).join(" "), `/lineages/${l.id}/#src-${s.id}`, `text, cited in ${l.title}`);
+  for (const { doc: c } of d.curricula) (c.sources ?? []).forEach((s, i) => { if (isText(s)) add(s.title, [who(s), s.year].filter(Boolean).join(" "), `/curricula/${c.id}/#src-${i + 1}`, `text, cited in ${c.name}`); });
+  return rows;
+}
 const urls = ["/", "/books/", ...books.map((b) => `/books/${b.doc.id}/`), "/unverified/", ...charts.map((c) => `/unverified/${c.doc.id}/`), "/lineages/", "/curricula/", "/people/", "/about/", "/contribute/", "/license/", "/recent/",
   ...lineages.flatMap((l) => [`/lineages/${l.id}/`, ...(l.lines ?? []).map((x) => lineUrl(l, x))]), ...d.people.map((p) => personUrl(p.id)),
   ...d.curricula.map((c) => `/curricula/${c.doc.id}/`)];
