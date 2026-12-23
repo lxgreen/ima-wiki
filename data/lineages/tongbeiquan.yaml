@@ -146,6 +146,16 @@ sources:
     published: "Chinese sports intangible heritage database (Shenzhen University)"
     foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/lsbytbq.htm"
     changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "kftc-2015-10"
+    title: "Kung Fu Tai Chi, October 2015"
+    published: "TC Media (Kung Fu Tai Chi magazine)"
+    foundAt: "https://archive.org/details/kung-fu-tai-chi-october-2015"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "kftc-2016-02"
+    title: "Kung Fu Tai Chi, February 2016"
+    published: "TC Media (Kung Fu Tai Chi magazine)"
+    foundAt: "https://archive.org/details/kung-fu-tai-chi-february-2016"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -243,6 +253,13 @@ people:
   - {id: "fu-tianbao"}
   - {id: "qin-changjian"}
   - {id: "li-haiyan"}
+  - {id: "zhang-dongfang"}
+  - {id: "han-dongyi"}
+  - {id: "situ-xuankong"}
+  - {id: "bai-yunfeng"}
+  - {id: "gu-zhidao"}
+  - {id: "guo-changsheng"}
+  - {id: "cao-yanhai"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -315,3 +332,8 @@ links:
   - {teacher: "lu-wenrui", student: "fu-tianbao", kind: "student", source: "szu-lu-tongbei"}
   - {teacher: "lu-wenrui", student: "qin-changjian", kind: "student", source: "szu-lu-tongbei"}
   - {teacher: "wang-xianglin", student: "li-haiyan", kind: "student", source: "szu-lu-tongbei", note: "From 1986."}
+  - {teacher: "zhang-dongfang", student: "lu-yunqing", kind: "student", source: "kftc-2016-02", stance: {kftc-2016-02: reports}, note: "Fourth-generation master Zhang Dongfang taught Lu Yunqing in Shandong in the Qianlong reign."}
+  - {teacher: "lu-yunqing", student: "han-dongyi", kind: "student", source: "kftc-2016-02", note: "Han Dongyi, also Han the Old Daoist, abbot of White Cloud Monastery, among his Beijing students."}
+  - {teacher: "situ-xuankong", student: "bai-yunfeng", kind: "legendary", source: "kftc-2016-02", note: "Bai Yunfeng (\"White Cloud Peak\", also Bai Yufeng) was \"supposedly\" his main disciple."}
+  - {teacher: "bai-yunfeng", student: "gu-zhidao", kind: "legendary", source: "kftc-2016-02", note: "A Daoist monk who \"perhaps\" travelled to Wei in Shandong and took Gu Zhidao as disciple in the Shunzhi reign."}
+  - {teacher: "guo-changsheng", student: "cao-yanhai", kind: "student", source: "kftc-2015-10", note: "\"Guo the Sparrow\" taught him Tongbi, Pigua, the miao broadsword and stick (Lucas Christopoulos's article)."}

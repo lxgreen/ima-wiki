@@ -46,6 +46,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by kfman5F, 16 July 2010"
     foundAt: "https://forum.kungfumagazine.com/t//61798"
     changes: "Read in full on 2026-12-18 with the whole forum (1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by kfman5F: Ark Yuey Wong taught Gary Steuer."
+  - id: "ikf-1990-11"
+    title: "Inside Kung-Fu, vol. 17 no. 9, November 1990"
+    published: "CFW Enterprises"
+    foundAt: "https://archive.org/details/inside-kung-fu-vol.-17-no.-9"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -73,6 +78,7 @@ people:
   - {id: "jim-anestasi"}
   - {id: "gary-steuer"}
   - {id: "louis-mo"}
+  - {id: "jim-anastasi"}
 links:
   - {teacher: "ark-yuey-wong", student: "haumea-lefiti", kind: "student", source: "mt-splashing-hands", note: "He knew the \"Splashing Hands\" system from Taiwan before. Also: mt-question-of-lineag."}
   - {teacher: "haumea-lefiti", student: "douglas-wong", kind: "student", source: "mt-splashing-hands", note: "\"For a time.\""}
@@ -86,7 +92,8 @@ links:
   - {teacher: "ark-yuey-wong", student: "dan-inosanto", kind: "student", source: "mt-a-question-from-an-ignorant"}
   - {teacher: "lam-ark-fun", student: "ark-yuey-wong", kind: "other-art", source: "kft-ark-yuey-wong", note: "Choy Li Fut, from about the age of seven; one of the two teachers who most shaped him of the fourteen he named."}
   - {teacher: "ho-yeng", student: "ark-yuey-wong", kind: "other-art", source: "kft-ark-yuey-wong", note: "Mok Gar; the other of his two main teachers."}
-  - {teacher: "ark-yuey-wong", student: "ron-shewmaker", kind: "student", source: "kft-ark-yuey-wong", note: "Accepted in 1958."}
+  - {teacher: "ark-yuey-wong", student: "ron-shewmaker", kind: "student", source: "kft-ark-yuey-wong", note: "Accepted in 1958. Also: [ikf-1990-11] (In Ark Wong's first group of non-Chinese students, early 1960s (his letter))."}
   - {teacher: "ark-yuey-wong", student: "jim-anestasi", kind: "student", source: "kft-ark-yuey-wong", note: "Accepted in 1958."}
   - {teacher: "ark-yuey-wong", student: "gary-steuer", kind: "student", source: "kfm-ng-ga-kuen", note: "An indoor student with a teaching certificate. Also: kfm-."}
   - {teacher: "ark-yuey-wong", student: "louis-mo", kind: "student", source: "kfm-ark-yuey-wong-list-of"}
+  - {teacher: "ark-yuey-wong", student: "jim-anastasi", kind: "student", source: "ikf-1990-11", note: "Also in that first group, as Ron Shewmaker's letter says."}

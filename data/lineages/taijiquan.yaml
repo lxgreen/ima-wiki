@@ -4197,6 +4197,41 @@ sources:
     title: "Yang Family Tai Chi Journal no. 48, special issue \"Remembering Yang Zhenduo Zongshi\" (Winter 2021)"
     foundAt: "https://journals.yangfamilytaichi.com/journal-48.pdf"
     changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Yang Jun and Yang Bin became disciples at the 2009 Nashville symposium; Zhang Jianping (seventh batch), Luo Haiping (first batch), Yang Liru (first disciple), Li Xiu, Yang Yong as Zhenduo's disciples; Yao Tiebin as Yang Jun's disciple; Therese Teo Mei Mei and Angela Soci as Zhenduo's students."
+  - id: "ch-1991-4"
+    title: "Combat & Healing, issue 4, 1991"
+    published: "Erle Montaigue (Australia)"
+    foundAt: "https://archive.org/details/issue-4-combat-healing-1991"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "kftc-2015-10"
+    title: "Kung Fu Tai Chi, October 2015"
+    published: "TC Media (Kung Fu Tai Chi magazine)"
+    foundAt: "https://archive.org/details/kung-fu-tai-chi-october-2015"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "kftc-2016-02"
+    title: "Kung Fu Tai Chi, February 2016"
+    published: "TC Media (Kung Fu Tai Chi magazine)"
+    foundAt: "https://archive.org/details/kung-fu-tai-chi-february-2016"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-2"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 2, Jan/Feb 1991 (Allen Pittman; Alex Wang)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-1-1991-jan-1991-feb-vol.-1-iss.-2-1991-libgen.li-1"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-2-1"
+    title: "Pa Kua Chang Newsletter, vol. 2 no. 1, Nov/Dec 1991 (Wai Lun Choi; Andrew Dale)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-1-1991-jan-1991-feb-vol.-1-iss.-2-1991-libgen.li"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-3-6"
+    title: "Pa Kua Chang Journal, vol. 3 no. 6, Sept/Oct 1993 (Chang Chao-Tung; Sha Kuo-Cheng; Grace Wu)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "taichi-1988-02"
+    title: "T'ai Chi, vol. 12 no. 1, February 1988"
+    published: "Wayfarer Publications"
+    foundAt: "https://archive.org/details/tai-chi-vol.-12.-no.-1-february-1988-wayfarer-publications-usa"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
   - id: "yfj-01"
     title: "Yang Family Tai Chi Journal vol. 1 no. 1 (November 1999)"
     foundAt: "https://journals.yangfamilytaichi.com/journal-01.pdf"
@@ -6344,6 +6379,25 @@ people:
   - {id: "zhu-yanlai"}
   - {id: "zhuang-hanting"}
   - {id: "zhuang-yan"}
+  - {id: "shou-zuming"}
+  - {id: "alex-wang"}
+  - {id: "zhong-dazhen"}
+  - {id: "andrew-dale"}
+  - {id: "ding-ji"}
+  - {id: "lawrence-galante"}
+  - {id: "steve-doob"}
+  - {id: "bob-cook"}
+  - {id: "john-gulick"}
+  - {id: "john-mcmahon"}
+  - {id: "li-zhonggui"}
+  - {id: "lee-qi-chia"}
+  - {id: "pang-tze-yau"}
+  - {id: "leroy-clark"}
+  - {id: "robert-fong"}
+  - {id: "rolly-brown"}
+  - {id: "kris-eckert"}
+  - {id: "chen-yuanyuan"}
+  - {id: "xu-xiangdong"}
   - {id: "amber-lycan"}
   - {id: "andy-lee-zalcman"}
   - {id: "annica-moberg"}
@@ -6435,14 +6489,14 @@ links:
   - {teacher: "yang-jianhou", student: "yang-chengfu", kind: "student", source: "s4", note: "Family. Also: S20. Taught his son Zhaoqing, i.e. Chengfu [S20] ✔."}
   - {teacher: "yang-jianhou", student: "yang-shaohou", kind: "student", source: "s4", note: "Family. Shaohou is Jianhou's son [S4]; teaching not separately stated. Also: bdbk-yang-shaohou."}
   - {teacher: "yang-jianhou", student: "niu-chunming", kind: "disciple", source: "s4", note: "Also: zhwp-niu-chunming, bdbk-niu-chunming (taking him on for his son Yang Chengfu). Also: rsf-best-yang-taiji-i (Bao)."}
-  - {teacher: "yang-chengfu", student: "dong-yingjie", kind: "student", source: "s4", note: "Also: tl-dong-yingjie (principal disciple and assistant), tl-tradition. Also: cdk-dong-family. Also: zhwp-yang-chengfu. Also: hk01-taiji-hong-kong."}
+  - {teacher: "yang-chengfu", student: "dong-yingjie", kind: "student", source: "s4", note: "Also: tl-dong-yingjie (principal disciple and assistant), tl-tradition. Also: cdk-dong-family. Also: zhwp-yang-chengfu. Also: hk01-taiji-hong-kong. Also: [ch-1991-4] (Accepted as a disciple; followed him south for over three years (same biography))."}
   - {teacher: "yang-chengfu", student: "chen-weiming", kind: "student", source: "s4", note: "Also: S14. Also: bdbk-chen-weiming."}
   - {teacher: "yang-chengfu", student: "fu-zhongwen", kind: "student", source: "s4", note: "Also: zhwp-yang-chengfu, bdbk-fu-zhongwen."}
   - {teacher: "yang-chengfu", student: "li-yaxuan", kind: "student", source: "s4", note: "Also: zhwp-yang-chengfu, bdbk-li-yaxuan."}
   - {teacher: "yang-chengfu", student: "zheng-manqing", kind: "student", source: "s4", note: "Also: cdk-chuckow (an inner student). Also: zhwp-zheng-manqing, zhwp-yang-chengfu."}
   - {teacher: "yang-chengfu", student: "yang-shouzhong", kind: "student", source: "s4", note: "Family. Shouzhong is Chengfu's eldest son and heads a branch [S4]; teaching not separately stated. Also: zhwp-yang-chengfu, bdbk-yang-shouzhong (his eldest son)."}
   - {teacher: "yang-shouzhong", student: "ye-dade", kind: "student", source: "s4", note: "Also: zhirou-ding (His first student)."}
-  - {teacher: "yang-shouzhong", student: "chu-king-hung", kind: "student", source: "s4"}
+  - {teacher: "yang-shouzhong", student: "chu-king-hung", kind: "student", source: "s4", note: "Also: [taichi-1988-02] ((video catalogue))."}
   - {teacher: "yang-zhenduo", student: "yang-jun", kind: "student", source: "s4", note: "Fourth to Fifth Lineage Holder (2009) [S4]. Also: yfj-48 (family. His grandson; became his disciple at the 2009 Nashville symposium, in a ceremony presided over by Chen Zhenglei, and was named the fifth-generation lineage holder). Also: yfj-26 (ceremony of 11 July 2009, Nashville)."}
   - {teacher: "fu-zhongwen", student: "fu-sheng-yuan", kind: "student", source: "s4"}
   - {teacher: "zhao-bin", student: "zhao-youbin", kind: "student", source: "s4"}
@@ -6513,10 +6567,10 @@ links:
   - {teacher: "tian-zhaolin", student: "wang-chengjie", kind: "disciple", source: "tl-tian-zhaolin", note: "Adopted disciple."}
   - {teacher: "tian-zhaolin", student: "chen-yanlin", kind: "student", source: "tl-tian-zhaolin", note: "Also: rsf-book-wu-style-fast (D_Glenn: Pen name Chen Kung; a short time)."}
   - {teacher: "tian-zhaolin", student: "ye-dami", kind: "student", source: "tl-tian-zhaolin", note: "Also: bdbk-tian-zhaolin."}
-  - {teacher: "liu-yingzhou", student: "dong-yingjie", kind: "other-art", source: "tl-dong-yingjie", note: "His first teacher, in Sanhuang Paochui."}
+  - {teacher: "liu-yingzhou", student: "dong-yingjie", kind: "other-art", source: "tl-dong-yingjie", note: "His first teacher, in Sanhuang Paochui. Also: [ch-1991-4] (Liu Ying-Zhou, a friend of Tung's grandfather, taught him first (biography by Tung's student Lee Qi-chia, retold by Leroy Clark))."}
   - {teacher: "li-zengkui", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie"}
   - {teacher: "yang-shaohou", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie", note: "Small frame. Also: cdk-dong-family."}
-  - {teacher: "li-xiangyuan", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie", note: "Wu (Hao) style methods. Also: rsf-yang-lineages (Wu (Hao) style, before he met Yang Chengfu or Yang Shaohou)."}
+  - {teacher: "li-xiangyuan", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie", note: "Wu (Hao) style methods. Also: rsf-yang-lineages (Wu (Hao) style, before he met Yang Chengfu or Yang Shaohou). Also: [ch-1991-4] (Accepted him as a disciple; later spent a year with him in Suzhou (same biography))."}
   - {teacher: "hao-weizhen", student: "li-xiangyuan", kind: "disciple", source: "tl-dong-yingjie", note: "Also: bdbk-hao-yueru. Also: wuhao-assoc."}
   - {teacher: "dong-yingjie", student: "dong-huling", kind: "student", source: "tl-dong-yingjie", note: "Family. Eldest son. Also: cdk-dong-family. Also: hk01-taiji-hong-kong."}
   - {teacher: "dong-yingjie", student: "yue-huanzhi", kind: "student", source: "tl-yue-huanzhi", note: "His main taiji teacher. Also: tl-dong-yingjie, tl-tradition."}
@@ -6539,7 +6593,7 @@ links:
   - {teacher: "ma-yueh-liang", student: "fei-gua-ching", kind: "student", source: "cdk-ma-yueh-liang", note: "Named among his many high-level students."}
   - {teacher: "zheng-manqing", student: "ben-lo", kind: "student", source: "cdk-ben-lo", note: "One of his earliest students in Taiwan. Also: qialance-matz (his first student in Taiwan). Also: cdk-visit-ben-lo (from 1949, his first major disciple)."}
   - {teacher: "zheng-manqing", student: "carol-yamasaki", kind: "student", source: "qialance-matz", note: "A direct student in New York."}
-  - {teacher: "zheng-manqing", student: "william-cc-chen", kind: "student", source: "qialance-matz", note: "Also: cdk-wcc-chen-60s (his youngest student in Taiwan)."}
+  - {teacher: "zheng-manqing", student: "william-cc-chen", kind: "student", source: "qialance-matz", note: "Also: cdk-wcc-chen-60s (his youngest student in Taiwan). Also: [taichi-1988-02] (\"A top disciple of the famous Cheng Man-ch'ing\" (video catalogue))."}
   - {teacher: "ben-lo", student: "scott-meredith", kind: "student", source: "qialance-matz", note: "A senior student. Also: cdk-training-ben-lo."}
   - {teacher: "carol-yamasaki", student: "rick-matz", kind: "student", source: "qialance-matz", note: "Cheng Man-ch'ing style, about 1980."}
   - {teacher: "scott-meredith", student: "rick-matz", kind: "informal", source: "qialance-matz", note: "Follows his teaching at a distance, through books and videos."}
@@ -6912,7 +6966,7 @@ links:
   - {teacher: "wu-gongzao", student: "wu-daxin", kind: "student", source: "vm-wu-daxin", confidence: low, note: "Family: his father. The source makes him the fourth generation of the family art; it does not say who taught him."}
   - {teacher: "sun-lutang", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui", note: "Taijiquan."}
   - {teacher: "yang-chengfu", student: "fu-wingfay", kind: "informal", source: "vm-fu-yonghui", note: "After his father, the strongest influence on him; not called his teacher."}
-  - {teacher: "chen-zhaopi", student: "chen-zhenglei", kind: "student", source: "ihchina-chen-zhenglei", note: "From the age of eight. Also: yfj-25."}
+  - {teacher: "chen-zhaopi", student: "chen-zhenglei", kind: "student", source: "ihchina-chen-zhenglei", note: "From the age of eight. Also: [taichi-1988-02] (His uncle, from age eight; took him as a disciple in 1958 (Gene Chen's article)). Also: yfj-25."}
   - {teacher: "chen-zhaokui", student: "chen-zhenglei", kind: "student", source: "ihchina-chen-zhenglei", note: "From the age of eight. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978)). Also: yfj-25."}
   - {teacher: "chen-zhaopi", student: "zhu-tiancai", kind: "disciple", source: "ihchina-zhu-tiancai", note: "From 1958."}
   - {teacher: "chen-zhaokui", student: "zhu-tiancai", kind: "disciple", source: "ihchina-zhu-tiancai", note: "From 1973. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978))."}
@@ -6946,7 +7000,7 @@ links:
   - {teacher: "yan-shenyu", student: "zhang-yankun", kind: "disciple", source: "meipian-zhang-yankun", note: "Wu (Quanyou) style; the page also names Wang Peisheng and Li Bingci as teachers who advised her."}
   - {teacher: "chen-zhaoxu", student: "chen-xiaoxing", kind: "student", source: "bdbk-chen-xiaoxing", note: "Family. Father; the page calls him a grandson of Chen Fake."}
   - {teacher: "chen-zhaokui", student: "chen-xiaoxing", kind: "student", source: "bdbk-chen-xiaoxing", note: "Family. Uncle; from 1958."}
-  - {teacher: "chen-zhenglei", student: "chen-bin", kind: "student", source: "bdbk-chen-bin", note: "Family. Son."}
+  - {teacher: "chen-zhenglei", student: "chen-bin", kind: "student", source: "bdbk-chen-bin", note: "Family. Son. Also: [kftc-2016-02] (Family. His son)."}
   - {teacher: "chen-kezhong", student: "chen-junling", kind: "student", source: "bdbk-chen-chong", note: "Small frame."}
   - {teacher: "chen-junling", student: "chen-chong", kind: "student", source: "bdbk-chen-chong", note: "Family. Father; small frame."}
   - {teacher: "wang-xian", student: "wang-zhanjun", kind: "student", source: "bdbk-wang-zhanjun", note: "Family. Father."}
@@ -6957,7 +7011,7 @@ links:
   - {teacher: "chen-zhaokui", student: "chen-guizhen", kind: "student", source: "bdbk-chen-guizhen", note: "From the age of eight. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978))."}
   - {teacher: "chen-shangquan", student: "chen-zhaosen", kind: "student", source: "bdbk-chen-zhaosen", note: "Family. Father."}
   - {teacher: "chen-shangxiao", student: "chen-zhaosen", kind: "student", source: "bdbk-chen-zhaosen", note: "Family. Uncle."}
-  - {teacher: "chen-zhaopi", student: "chen-qingzhou", kind: "disciple", source: "sohu-chen-qingzhou", note: "From 1962."}
+  - {teacher: "chen-zhaopi", student: "chen-qingzhou", kind: "disciple", source: "sohu-chen-qingzhou", note: "From 1962. Also: [kftc-2016-02] (His master; Chen Zhaopi died in 1972 (Gigi Oh with Gene Ching, obituary 1935-2015))."}
   - {teacher: "zhu-tiancai", student: "zhu-xianghua", kind: "student", source: "sohu-zhu-xianghua", note: "Family. Father."}
   - {teacher: "chen-zhenglei", student: "zhang-dongwu", kind: "disciple", source: "bdbk-zhang-dongwu"}
   - {teacher: "wang-peisheng", student: "ren-dawen", kind: "disciple", source: "sohu-ren-dawen", note: "Learned from the 1980s; disciple from 1995."}
@@ -6979,7 +7033,7 @@ links:
   - {teacher: "xiao-gongzhuo", student: "liu-chunbao", kind: "disciple", source: "bdbk-xiao-gongzhuo", note: "Called a fifth-generation heir of Fu Nei style."}
   - {teacher: "sun-deyong", student: "zhang-jinfang", kind: "disciple", source: "bdbk-zhang-jinfang", note: "Yao style, from 1996; later a formal disciple. The article calls Sun a second-generation heir of Yao style. Also: bdbk-yao-taiji (Sun Deyong is a disciple of Yao Fuchun's students)."}
   - {teacher: "tang-shilin", student: "yao-fuchun", kind: "student", source: "bdbk-yao-fuchun", note: "Taijiquan, together with Jiang Rongqiao."}
-  - {teacher: "tang-shilin", student: "jiang-rongqiao", kind: "student", source: "bdbk-yao-fuchun", note: "Taijiquan, together with Yao Fuchun."}
+  - {teacher: "tang-shilin", student: "jiang-rongqiao", kind: "student", source: "bdbk-yao-fuchun", note: "Taijiquan, together with Yao Fuchun. Also: [pkcj-3-6] (T'ang Shih-Lin, a friend who taught T'ai Chi)."}
   - {teacher: "yao-fuchun", student: "yao-shiyu", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town."}
   - {teacher: "yao-fuchun", student: "wang-guangsheng", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town; taught for him. Also: bdbk-yao-taiji."}
   - {teacher: "yao-fuchun", student: "wang-guangde-yao", kind: "student", source: "bdbk-yao-fuchun", note: "One of his main heirs and disciples in his home town."}
@@ -7055,7 +7109,7 @@ links:
   - {teacher: "feng-zhiqiang", student: "zhang-xuexin", kind: "disciple", source: "rsf-rotations-movement", note: "charles: Senior disciple."}
   - {teacher: "ma-hong", student: "yang-hefa", kind: "student", source: "rsf-chen-style-shanghai-or", note: "nicklinjm: Shijiazhuang."}
   - {teacher: "song-shuming", student: "xu-yusheng", kind: "student", source: "rsf-taiji-origins-creation-myths", note: "cdobe: Xu's own book per cdobe; also Wu Jianquan."}
-  - {teacher: "yang-shaohou", student: "chen-panling", kind: "student", source: "rsf-taiji-origins-creation-myths", note: "Ozguorui."}
+  - {teacher: "yang-shaohou", student: "chen-panling", kind: "student", source: "rsf-taiji-origins-creation-myths", note: "Ozguorui. Also: [pkcj-1-2] ((biography provided by Allen Pittman))."}
   - {teacher: "yang-chengfu", student: "tseng-ju-pai", kind: "student", source: "rsf-why-tcc-form-put", note: "Bao: \"student (disciple?)\"."}
   - {teacher: "chen-qingzhou", student: "mark-chen", kind: "disciple", source: "rsf-mark-chen-old-frame", note: "marvin8: Formal rumen disciple, quoting a podcast description."}
   - {teacher: "li-yaxuan", student: "zhang-yijun", kind: "student", source: "rsf-just-heck-peng-jin", note: "Bao."}
@@ -7181,7 +7235,7 @@ links:
   - {teacher: "ma-yueh-liang", student: "pei-zuyin", kind: "student", source: "rsf-interesting-video", note: "velalavela."}
   - {teacher: "ji-zixiu", student: "wang-xinwu", kind: "student", source: "rsf-various-yue-jia-quan", note: "salcanzonieri."}
   - {teacher: "wu-jianquan", student: "wang-xinwu", kind: "student", source: "rsf-various-yue-jia-quan", note: "salcanzonieri."}
-  - {teacher: "wu-jianquan", student: "chen-panling", kind: "student", source: "rsf-chen-pan-ling-style", note: "zhongnanmen: As Chen's student Lei Xiaotian wrote, per the poster: the form from Wu Jianquan, much of the push hands from Yang Shaohou."}
+  - {teacher: "wu-jianquan", student: "chen-panling", kind: "student", source: "rsf-chen-pan-ling-style", note: "zhongnanmen: As Chen's student Lei Xiaotian wrote, per the poster: the form from Wu Jianquan, much of the push hands from Yang Shaohou. Also: [pkcj-1-2] ((biography provided by Allen Pittman))."}
   - {teacher: "chen-panling", student: "lei-xiaotian", kind: "student", source: "rsf-chen-pan-ling-style", note: "zhongnanmen."}
   - {teacher: "liu-enshou", student: "wang-xinwu", kind: "student", source: "rsf-jin-gang-ba-shi", note: "salcanzonieri."}
   - {teacher: "du-yuze", student: "tu-zongren", kind: "disciple", source: "rsf-du-ye-ze-s", note: "Hakkesho. Also: rsf-chen-taiji-ala-adam. Also: rsf-du-yuze-from-yanxi."}
@@ -7410,7 +7464,7 @@ links:
   - {teacher: "henry-look", student: "carmine-farruggia", kind: "student", source: "mt-cma-in-sacramento", note: "\"Has trained with\"."}
   - {teacher: "bow-sim-mark", student: "donnie-yen", kind: "student", source: "mt-donnie-yen-who-knew", note: "Family. Mother."}
   - {teacher: "chen-yinghe", student: "chen-bing", kind: "student", source: "mt-xingyi-addict-oh-no-not", note: "Family. \"I believe he is the son\"."}
-  - {teacher: "chen-zhenglei", student: "chen-juan", kind: "student", source: "mt-xingyi-addict-oh-no-not", note: "Family. Daughter; taught with him."}
+  - {teacher: "chen-zhenglei", student: "chen-juan", kind: "student", source: "mt-xingyi-addict-oh-no-not", note: "Family. Daughter; taught with him. Also: [kftc-2016-02] (Family. His daughters Chen Juan and Chen Yuanyuan and son Chen Bin are all Taiji instructors)."}
   - {teacher: "lou-tzi-ling", student: "weilun-huang", kind: "student", source: "mt-liu-he-ba-fa-2", note: "Yang style."}
   - {teacher: "yang-chengfu", student: "lou-tzi-ling", kind: "student", source: "mt-liu-he-ba-fa-2"}
   - {teacher: "chan-wai-gung", student: "peter-pena", kind: "student", source: "mt-need-advice-on-choosing-a", note: "Yang style, from 1992."}
@@ -7491,7 +7545,7 @@ links:
   - {teacher: "chen-zhengru", student: "chen-jingbo", kind: "student", source: "kfm-zhao-bao-tai-qi-quan", note: "Spelled Chen Jiang Buo in the post; Zhaobao fourth generation who also learned Chen style."}
   - {teacher: "dong-huling", student: "marshall-ho-o", kind: "student", source: "kfm-rip-marvin-smalheiser"}
   - {teacher: "marshall-ho-o", student: "marvin-smalheiser", kind: "student", source: "kfm-rip-marvin-smalheiser", note: "From 1969."}
-  - {teacher: "jou-tsung-hwa", student: "loretta-wollering", kind: "student", source: "kfm-the-tai-chi-gala", note: "His last lineage student, the poster says."}
+  - {teacher: "jou-tsung-hwa", student: "loretta-wollering", kind: "student", source: "kfm-the-tai-chi-gala", note: "His last lineage student, the poster says. Also: [kftc-2015-10] (\"The only disciple of Grandmaster Jou\", who started the Tai Chi Gala after his death)."}
   - {teacher: "liang-shouyu", student: "sam-masich", kind: "student", source: "kfm-cheng-man-ching-s-form"}
   - {teacher: "yang-jwing-ming", student: "sam-masich", kind: "student", source: "kfm-cheng-man-ching-s-form"}
   - {teacher: "chen-xiaowang", student: "sam-masich", kind: "student", source: "kfm-cheng-man-ching-s-form", note: "\"Has even learned from\" him."}
@@ -7584,7 +7638,7 @@ links:
   - {teacher: "li-xiangyuan", student: "wang-zihe", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: A second teacher."}
   - {teacher: "li-shoujian", student: "wang-zihe", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Trained with him for two years in Taiwan."}
   - {teacher: "yang-zhaolin", student: "li-xiangyuan", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Small frame."}
-  - {teacher: "yang-banhou", student: "yang-zhaolin", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Guo says Zhaolin's art came from Banhou, as his father Fenghou died early."}
+  - {teacher: "yang-banhou", student: "yang-zhaolin", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Guo says Zhaolin's art came from Banhou, as his father Fenghou died early. Also: [ch-1991-4] (Family. Yang Soa-lin was taught by his uncle Yang Ban-hou (Leroy Clark's article))."}
   - {teacher: "yang-banhou", student: "miao-lian", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: The monk Miaolian, a student of Banhou."}
   - {teacher: "miao-lian", student: "li-shoujian", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Guo says Li Shoujian learned from Yang Shaohou and the monk Miaolian."}
   - {teacher: "wang-zihe", student: "guo-bingdao", kind: "student", source: "ptt-angusj-2011-02", note: "angusj: Professor at National Taiwan Normal University."}
@@ -8689,6 +8743,36 @@ links:
   - {teacher: "yang-zhenduo", student: "yang-yong", kind: "disciple", source: "yfj-48", note: "Family. His grandson."}
   - {teacher: "yang-zhenduo", student: "therese-teo-mei-mei", kind: "student", source: "yfj-48", note: "Also: yfj-16."}
   - {teacher: "yang-zhenduo", student: "angela-soci", kind: "student", source: "yfj-48", note: "Private lessons in 1998."}
+  - {teacher: "ji-zixiu", student: "chen-panling", kind: "student", source: "pkcj-1-2", note: "Chi Tzu-Hsiu (biography provided by Allen Pittman)."}
+  - {teacher: "xu-yusheng", student: "chen-panling", kind: "student", source: "pkcj-1-2", note: "Hsu Yu-Sheng (biography provided by Allen Pittman)."}
+  - {teacher: "shou-zuming", student: "alex-wang", kind: "student", source: "pkcj-1-2", note: "Shou Tsu-Ming of the Taiwan T'ai Chi International Association: Yang style."}
+  - {teacher: "zhong-dazhen", student: "andrew-dale", kind: "student", source: "pkcj-2-1", note: "T'ai Chi first, then Pa Kua."}
+  - {teacher: "chen-zhenglei", student: "ding-ji", kind: "student", source: "taichi-1988-02", note: "Ding Ji, the sixth national T'ai Chi champion, is also his student (Gene Chen's article)."}
+  - {teacher: "chen-xiaowang", student: "chen-xiaoxing", kind: "student", source: "taichi-1988-02", note: "Called a student of Chen Xiao-wang, a coach (Gene Chen's article)."}
+  - {teacher: "chen-xiaowang", student: "chen-shitong", kind: "student", source: "taichi-1988-02", note: "Called a student of Chen Xiao-wang, a coach (Gene Chen's article)."}
+  - {teacher: "dong-yingjie", student: "franklin-kwong", kind: "student", source: "taichi-1988-02", note: "Learned from Tung Ying-chieh and Tung Hu-ling; personal tutor to the president of the Ivory Coast in the 1960s (Wu Ta-yeh's article)."}
+  - {teacher: "dong-huling", student: "franklin-kwong", kind: "student", source: "taichi-1988-02", note: "(Wu Ta-yeh's article)"}
+  - {teacher: "chu-king-hung", student: "erle-montaigue", kind: "student", source: "taichi-1988-02", note: "Yang long form from Chu King-hung, called a disciple of Yang Shou-chung (video catalogue)."}
+  - {teacher: "zheng-manqing", student: "lawrence-galante", kind: "student", source: "taichi-1988-02", note: "Short form learned from Cheng Man-ch'ing (video catalogue)."}
+  - {teacher: "liang-tung-tsai", student: "lawrence-galante", kind: "student", source: "taichi-1988-02", note: "Two-person san-shou learned from T. T. Liang (video catalogue)."}
+  - {teacher: "choy-kam-man", student: "steve-doob", kind: "student", source: "taichi-1988-02", note: "54-posture short form learned from Choy Kam-man in San Francisco (video catalogue)."}
+  - {teacher: "bob-cook", student: "john-gulick", kind: "student", source: "taichi-1988-02", note: "Yang style, about 18 months from 1974 (reader's story by John N. Gulick Jr)."}
+  - {teacher: "erle-montaigue", student: "john-mcmahon", kind: "student", source: "ch-1991-4", note: "John McMahon of the Gold Coast, Australia, a student of Erle Montaigue for many years (teacher's notice)."}
+  - {teacher: "li-zhonggui", student: "dong-yingjie", kind: "student", source: "ch-1991-4", note: "Lee Zhung-kwei, Liu's student, taught him the complete form (same biography)."}
+  - {teacher: "liu-yingzhou", student: "li-zhonggui", kind: "student", source: "ch-1991-4", note: "Lee Zhung-kwei, a student of Liu Ying-Zhou."}
+  - {teacher: "dong-yingjie", student: "lee-qi-chia", kind: "student", source: "ch-1991-4", note: "Lee Qi-chia, Tung's student, wrote his biography."}
+  - {teacher: "pang-tze-yau", student: "leroy-clark", kind: "student", source: "ch-1991-4", note: "Yang style, from Pang Tze-yau and his student Robert Fong."}
+  - {teacher: "robert-fong", student: "leroy-clark", kind: "student", source: "ch-1991-4"}
+  - {teacher: "pang-tze-yau", student: "robert-fong", kind: "student", source: "ch-1991-4", note: "Robert Fong, Pang's student."}
+  - {teacher: "dong-yingjie", student: "pang-tze-yau", kind: "student", source: "ch-1991-4", note: "Mr Pang was a student of Master Tung Ying-chieh."}
+  - {teacher: "william-cc-chen", student: "rolly-brown", kind: "student", source: "ch-1991-4", note: "Rolly Brown, from 1973: T'ai Chi with William C.C. Chen, Ben Lo, Erle Montaigue and Maggie Newman."}
+  - {teacher: "ben-lo", student: "rolly-brown", kind: "student", source: "ch-1991-4"}
+  - {teacher: "erle-montaigue", student: "rolly-brown", kind: "student", source: "ch-1991-4"}
+  - {teacher: "maggie-newman", student: "rolly-brown", kind: "student", source: "ch-1991-4"}
+  - {teacher: "chen-qingzhou", student: "kris-eckert", kind: "disciple", source: "kftc-2016-02", note: "Kris Eckert, an American woman; they came to San Francisco to teach in December 1994."}
+  - {teacher: "chen-zhenglei", student: "chen-yuanyuan", kind: "student", source: "kftc-2016-02", note: "Family. His daughter."}
+  - {teacher: "sun-jianyun", student: "xu-xiangdong", kind: "student", source: "kftc-2016-02", note: "In Beijing (with Fu Zhongwen and others)."}
+  - {teacher: "fu-zhongwen", student: "xu-xiangdong", kind: "student", source: "kftc-2016-02", note: "In Beijing."}
   - {teacher: "therese-teo-mei-mei", student: "annica-moberg", kind: "student", source: "yfj-01"}
   - {teacher: "gary-lee", student: "glenda-quarnstrom", kind: "student", source: "yfj-13"}
   - {teacher: "sergio-arione", student: "luis-roux", kind: "student", source: "yfj-15"}
