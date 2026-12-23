@@ -30,6 +30,12 @@ sources:
     foundAt: "https://brennantranslation.wordpress.com/2014/08/29/boxing-methods-of-the-internal-school-nei-jia-quan-fa/"
     changes: "Read in full on 2026-12-11, Chinese and English. Facts only."
 
+  - id: "tyxk-2017-neijia-lineage"
+    title: "内家拳传承脉络及当代发展 (The lineage of Neijia Quan and its present-day development)"
+    creators: [杨建营]
+    published: "体育学刊 (Journal of Physical Education) 24 (4), July 2017, pp. 10–15"
+    foundAt: "https://tyxk.scnu.edu.cn/editer/doc/2017721952168930.pdf"
+    changes: "Read in full on 2026-12-23. An academic paper (Yang Jianying, Zhejiang University of Technology); it reports the Xia family genealogy and manuscripts kept by Xia Baofeng and the Xu family genealogy of Dadun found by Zhang Ru'an. Facts only; the text stays in the journal."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -41,6 +47,7 @@ linkKinds:
 
 lines:
   - {id: "ningbo", name: "Neijia Quan of Wenzhou and Ningbo", kind: art, startsAt: ["wang-zong", "zhang-songxi"]}
+  - {id: "xia-family", name: "Xia family line (Ningbo)", kind: line, within: "ningbo", startsAt: ["xia-zhaoyue"]}
 
 people:
   - {id: "zhang-sanfeng", note: "Legendary figure. The epitaph says the art was created by Zhang Sanfeng of the Song; the article notes this is not the Zhang Sanfeng of the late Yuan and early Ming, and that the epitaph says nothing of taijiquan [zhwp-neijiaquan]."}
@@ -68,6 +75,20 @@ people:
   - {id: "wang-zhengnan", note: "Personal name Laixian 來咸, Zhengnan his courtesy name; of Ningbo, moved from Fenghua to Yin county; an officer of the Ming who left the army after its fall. He died a month after his elder son [brennan-epitaph]. The art came down from Zhang Songxi through Ye Jinquan and others to him, the last in the chain; the article knows no record after him [zhwp-neijiaquan]. Huang Baijia says he alone was taught the whole art, and Wang told him he had no other heir [brennan-wzn]."}
   - {id: "huang-baijia", note: "Son of Huang Zongxi; learned from Wang Zhengnan at the Iron Buddha Temple near Wang's home, with spear, saber, sword and axe besides the boxing, then left it for the civil service examinations. He wrote the art down in 1676, seven years after Wang's death [brennan-wzn]."}
 
+  - {id: "xia-zhaoyue", note: "The first of the Xia family line in the genealogy as the paper reports it. The family says an ancestor, a member of the Tiandihui, learned from Xia Zhixi, Zhang Songxi's fourth-generation heir; the paper does not say which ancestor [tyxk-2017-neijia-lineage]."}
+  - {id: "xia-gaoyun", note: "Founded the Shengwu Hall (绳武堂) and the Xia boxing house in Ningbo [tyxk-2017-neijia-lineage]."}
+  - {id: "xu-yujin", note: "Of the Xu family of Dadun, Ningbo. The Xu family genealogy says Wang Zhengnan taught in his home district and that in the Qianlong era Xu Yujin and Wang Ruibo received his art; the paper reads them as students of Wang Zhengnan's heirs, not of Wang himself [tyxk-2017-neijia-lineage]."}
+  - {id: "wang-ruibo", note: "Received Wang Zhengnan's art in the Qianlong era, with Xu Yujin, as the Xu family genealogy says; also known for bone-setting writings [tyxk-2017-neijia-lineage]."}
+  - {id: "xia-dinggui"}
+  - {id: "xia-longben"}
+  - {id: "xia-shengqian"}
+  - {id: "xia-bixian"}
+  - {id: "xia-dinghua"}
+  - {id: "xia-tuming"}
+  - {id: "xia-mingtu"}
+  - {id: "xia-chuanlong"}
+  - {id: "xia-chuanbao"}
+  - {id: "xia-baofeng"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zong", kind: "legendary", source: "zhwp-neijiaquan", note: "Zhang Sanfeng of the Song; the art passed through Qin and Jin before Wang Zong."}
   - {teacher: "wang-zong", student: "chen-zhoutong", kind: "student", source: "zhwp-neijiaquan"}
@@ -91,3 +112,14 @@ links:
   - {teacher: "sun-jicha", student: "seng-wei", kind: "student", source: "brennan-epitaph"}
   - {teacher: "dan-sinan", student: "wang-zhengnan", kind: "student", source: "brennan-epitaph", note: "Watched through a hole in the floor, then, after a gift of silver cups, was taught what Shan had held back. Also: zhwp-neijiaquan, brennan-wzn."}
   - {teacher: "wang-zhengnan", student: "huang-baijia", kind: "student", source: "brennan-wzn", note: "His only student, by his own account. Also: wp-wudangquan."}
+  - {teacher: "xia-zhaoyue", student: "xia-dinggui", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-dinggui", student: "xia-longben", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-longben", student: "xia-shengqian", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-shengqian", student: "xia-bixian", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-bixian", student: "xia-dinghua", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-dinghua", student: "xia-gaoyun", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-gaoyun", student: "xia-tuming", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-gaoyun", student: "xia-mingtu", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-mingtu", student: "xia-chuanlong", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His son. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-mingtu", student: "xia-chuanbao", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His nephew. Xia family line in Ningbo, from the family genealogy as the paper reports it."}
+  - {teacher: "xia-mingtu", student: "xia-baofeng", kind: "student", source: "tyxk-2017-neijia-lineage", note: "His grandson. Xia Mingtu wrote down the family's boxing manual in 1948; Xia Baofeng found it in 1988 and was also taught by his grandmother and by Xia Mingtu's students. The family counts Xia Mingtu as the 11th generation from Zhang Songxi."}

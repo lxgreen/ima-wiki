@@ -67,6 +67,12 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Wood_Dragon, 13 October 2006"
     foundAt: "https://forum.kungfumagazine.com/t/emei-fire-dragon-in-san-da/37683"
     changes: "Read in full on 2026-12-18 with the whole forum (21 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #8 by Shaolin_Master: Pan Jinshan taught Pan Feng."
+  - id: "tyxk-2016-emei-history"
+    title: "“断裂”抑或“连续”：明清之际峨嵋武术史再讨论 (Rupture or continuity: Emei martial arts history in the Ming–Qing transition)"
+    creators: [王小兵]
+    published: "体育学刊 (Journal of Physical Education) 23 (1), January 2016, pp. 41–45"
+    foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20161219522977529.pdf"
+    changes: "Read in full on 2026-12-23. An academic paper; it reads Wu Shu's 《手臂录》 for the Emei spear. Facts only; the text stays in the journal."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -81,6 +87,7 @@ lines:
   - {id: "yuemen", name: "Yuemen (岳门) of Leshan", kind: style, startsAt: ["wu-zhicheng"]}
   - {id: "luomen", name: "Luomen (罗门) of Emei", kind: style, startsAt: ["luo-wenhua"]}
   - {id: "tongyong", name: "Heritage bearers around the monk Tongyong", kind: line, startsAt: ["shi-tongyong"]}
+  - {id: "emei-spear", name: "Emei spear (峨嵋枪法)", kind: style, startsAt: ["pu-en"]}
 
 people:
   - {id: "situ-xuankong", note: "Legendary figure. Called the founder of the Emei school, said to have made Emei Tongbi boxing and the Yuangong sword from the ways of mountain monkeys; honoured as the White Ape Patriarch [bdbk-emei-pai]."}
@@ -129,6 +136,12 @@ people:
   - {id: "ding-yuanhong"}
   - {id: "pan-jinshan"}
   - {id: "pan-feng"}
+  - {id: "pu-en", note: "A Chan monk of Mount Emei, Sichuan; his teacher is called Baimei, and he is said to have learned the spear from a stranger [tyxk-2016-emei-history]."}
+  - {id: "wu-shu", note: "Author of 《手臂录》 [tyxk-2016-emei-history]."}
+  - {id: "cheng-zhenru"}
+  - {id: "yue-kong"}
+  - {id: "weng-huisheng"}
+  - {id: "zhu-xiongzhan"}
 links:
   - {teacher: "situ-xuankong", student: "yue-nu", kind: "legendary", source: "bdbk-emei-pai"}
   - {teacher: "ma-chaozhu", student: "wei-dengyun", kind: "student", source: "sohu-sengmen"}
@@ -174,3 +187,8 @@ links:
   - {teacher: "luo-wenhua", student: "zhang-shizhong", kind: "student", source: "netease-luomen"}
   - {teacher: "luo-wenhua", student: "ding-yuanhong", kind: "student", source: "netease-luomen"}
   - {teacher: "pan-jinshan", student: "pan-feng", kind: "disciple", source: "kfm-emei-fire-dragon-in-san", note: "Sengmen, Sichuan."}
+  - {teacher: "pu-en", student: "cheng-zhenru", kind: "student", source: "tyxk-2016-emei-history", note: "Cheng Zhenru of Haiyang met him while travelling in Sichuan. As the paper reads Wu Shu's 《手臂录》, which keeps Cheng Zhenru's 《峨嵋枪法》."}
+  - {teacher: "pu-en", student: "yue-kong", kind: "student", source: "tyxk-2016-emei-history", note: "Yue Kong, a lay ascetic (行者) of Jingzhou, learned together with Cheng Zhenru; his line is not known. As the paper reads Wu Shu's 《手臂录》, which keeps Cheng Zhenru's 《峨嵋枪法》."}
+  - {teacher: "cheng-zhenru", student: "weng-huisheng", kind: "student", source: "tyxk-2016-emei-history", note: "Of Dongshan, Lake Tai. As the paper reads Wu Shu's 《手臂录》, which keeps Cheng Zhenru's 《峨嵋枪法》."}
+  - {teacher: "cheng-zhenru", student: "zhu-xiongzhan", kind: "student", source: "tyxk-2016-emei-history", note: "Of Wumen. As the paper reads Wu Shu's 《手臂录》, which keeps Cheng Zhenru's 《峨嵋枪法》."}
+  - {teacher: "zhu-xiongzhan", student: "wu-shu", kind: "exchange", source: "tyxk-2016-emei-history", note: "They met at Lucheng in 1662 and studied the spear together; Wu Shu then wrote the spear chapters of 《手臂录》. The paper counts four generations from Pu En to Wu Shu, after whom the Emei spear is not known to have passed on."}
