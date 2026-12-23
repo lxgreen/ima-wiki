@@ -2177,6 +2177,10 @@ sources:
     published: "体育学刊 (Journal of Physical Education) 18 (5), September 2011, pp. 119–123"
     foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20119291544511151.pdf"
     changes: "Read in full on 2026-12-23. An academic paper (Guo Chunyang, Li Hongwei); it draws on articles in 精武, 搏击 and 武魂 and on Baidu Baike. Every link it states is taken: teacher and student as printed, family ties in the notes. Facts only; the text stays in the journal."
+  - id: "wikidata"
+    title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
+    foundAt: "https://www.wikidata.org/wiki/Property:P1066"
+    changes: "Read on 2026-12-23 through the Wikidata Query Service and the Wikidata API (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3386,6 +3390,7 @@ people:
   - {id: "lu-bo"}
   - {id: "dai-wenliang"}
   - {id: "dai-wenxiong"}
+  - {id: "kostas-dervenis"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4796,3 +4801,4 @@ links:
   - {teacher: "lu-songgao", student: "lu-bo", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
   - {teacher: "li-zheng", student: "dai-wenliang", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. At Beiwudu. The paper also says that in 1838 Li Zhen taught Dai Longbang's two sons and Guo Weihan at Sheqi, and that the Dai father and sons then took the art back to Qi county."}
   - {teacher: "li-zheng", student: "dai-wenxiong", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. At Beiwudu; see the note on Dai Wenliang."}
+  - {teacher: "zhang-wanru", student: "kostas-dervenis", kind: "student", source: "wikidata", note: "Wikidata: the item for Kostas Dervenis (Q124326400) states \"student of\" John Chang (Q124326598); his item states \"student\" Kostas Dervenis."}

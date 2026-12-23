@@ -1757,6 +1757,10 @@ people:
   - {id: "barry-pang"}
   - {id: "ti-lung"}
   - {id: "santo-barbalace"}
+  - {id: "jerry-poteet"}
+  - {id: "larry-hartsell"}
+  - {id: "robert-ardito"}
+  - {id: "hans-reimers"}
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
   - {teacher: "yim-wing-chun", student: "leung-bok-chao", kind: "legendary", source: "s2", note: "Also: S3, S6. Taught her husband."}
@@ -2160,3 +2164,8 @@ links:
   - {teacher: "wong-shun-leung", student: "barry-pang", kind: "student", source: "wikidata", note: "Wikidata: Q1639844 \"student\" Q98433994."}
   - {teacher: "jiu-wan", student: "ti-lung", kind: "student", source: "wikidata", note: "Wikidata: Q90242076 \"student\" Q700405."}
   - {teacher: "henry-leung", student: "santo-barbalace", kind: "disciple", source: "umae-2000", note: "Buddha hand wing chun; Henry Leung's top disciple, teaching in New York (July 1998 issue)."}
+  - {teacher: "leung-sheung", student: "wan-kam-leung", kind: "student", source: "wikidata", note: "Wikidata: the item for Wan Kam Leung (Q30945626) states \"student of\" Leung Sheung (Q3237116)."}
+  - {teacher: "bruce-lee", student: "jerry-poteet", kind: "student", source: "wikidata", note: "Wikidata: the item for Jerry Poteet (Q6184259) states \"student of\" Bruce Lee (Q16397)."}
+  - {teacher: "bruce-lee", student: "larry-hartsell", kind: "student", source: "wikidata", note: "Wikidata: the item for Larry Hartsell (Q6490477) states \"student of\" Bruce Lee (Q16397); its description calls him a Los Angeles Jeet Kune Do student of Bruce Lee."}
+  - {teacher: "jim-fung", student: "robert-ardito", kind: "student", source: "wikidata", note: "Wikidata: the item for Robert Ardito (Q15987796) states \"student of\" Jim Fung (Q6195106); his item states \"student\" Robert Ardito."}
+  - {teacher: "leung-ting", student: "hans-reimers", kind: "student", source: "wikidata", note: "Wikidata: the item for Hans Reimers (Q5650184) states \"student of\" Leung Ting (Q206128)."}

@@ -1668,6 +1668,10 @@ sources:
     published: "CFW Enterprises / McGraw-Hill"
     foundAt: "https://archive.org/details/ultimate-martial-arts-encyclopedia-the-best-of-inside-kung-fu"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "wikidata"
+    title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
+    foundAt: "https://www.wikidata.org/wiki/Property:P1066"
+    changes: "Read on 2026-12-23 through the Wikidata Query Service and the Wikidata API (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2315,6 +2319,7 @@ people:
   - {id: "gong-zhongxian"}
   - {id: "quan-zhuancan"}
   - {id: "jerry-payne"}
+  - {id: "chang-wenteng"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -3054,3 +3059,4 @@ links:
   - {teacher: "wang-zhuangfei", student: "gong-zhongxian", kind: "student", source: "umae-2000", note: "Gong Zhong Xian, imperial palace (gong ting) paqua, in Los Angeles from 1988; calls himself fourth generation."}
   - {teacher: "gong-zhongxian", student: "quan-zhuancan", kind: "student", source: "umae-2000", note: "Photo captions: Gong with his student Quan Zhuan Canh."}
   - {teacher: "john-painter", student: "jerry-payne", kind: "student", source: "umae-2000", note: "A longtime student of Dr. John Painter and the Li family daoqiquan (author's note, June 1998 issue)."}
+  - {teacher: "luo-dexiu", student: "chang-wenteng", kind: "student", source: "wikidata", note: "Wikidata: the item for Chang Wenteng (Q140380609) states \"student of\" Luo Dexiu (Q16187185), with a Taiwanese school's press page as the reference."}
