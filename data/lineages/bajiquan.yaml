@@ -452,6 +452,41 @@ sources:
     published: "HK01, 武備志, 2017-06-16"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/98539/%E7%A5%9E%E6%A7%8D-%E6%9D%8E%E6%9B%B8%E6%96%87"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "webhiden-hattori-tetsuya"
+    title: "\"服部哲也 Hattori Tetsuya\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/hattori_tetsuya/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 開門拳社. Facts only; the text stays on the site."
+  - id: "webhiden-ki-shoka"
+    title: "\"季昭華 Ki Shoka\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/ki-shoka/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 中華武道研究発展協会. Facts only; the text stays on the site."
+  - id: "webhiden-nakagawa-fumio"
+    title: "\"中川二三生 Nakagawa Fumio\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/_nakagawa_fumio/"
+    changes: "Read in full on 2026-12-23. Profile of the founder of 太極拳練神会; gives 1948–2020 (died 16 October 2020). Facts only; the text stays on the site."
+  - id: "webhiden-ehara-akihiro"
+    title: "\"江原章浩 Ehara Akihiro\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/ehara-akihiro/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 練神会. Facts only; the text stays on the site."
+  - id: "webhiden-sahara-humiharu"
+    title: "\"佐原文東 Sahara Humiharu\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/%e4%bd%90%e5%8e%9f%e6%96%87%e6%9d%b1%e3%80%80sahara-humiharu-%e6%b8%85%e5%bf%83%e9%a4%a8%e9%81%93%e5%a0%b4/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 清心館道場 (aikido); the profile calls Zhang Xuchu a second-generation student of Li Shuwen. Facts only; the text stays on the site."
+  - id: "webhiden-tyosyunhakkyokuken"
+    title: "\"長春八極拳伝習会\", dojo guide entry, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/guide/tyosyunhakkyokuken/"
+    changes: "Read in full on 2026-12-23. Entry written by the school. Facts only; the text stays on the site."
+  - id: "webhiden-matsuda-ryuchi"
+    title: "\"松田隆智 Matsuda Ryuchi\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/matsuda_ryuchi/"
+    changes: "Read in full on 2026-12-23. Profile; gives 1938–2013. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -613,6 +648,14 @@ people:
   - {id: "ma-dehang"}
   - {id: "tan-sitong"}
   - {id: "li-jianwu"}
+  - {id: "hattori-tetsuya"}
+  - {id: "ji-zhaohua"}
+  - {id: "ji-xilin"}
+  - {id: "zhang-xuchu"}
+  - {id: "nakagawa-fumio"}
+  - {id: "ehara-akihiro"}
+  - {id: "sahara-humiharu"}
+  - {id: "li-ying"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan."}
@@ -759,7 +802,16 @@ links:
   - {teacher: "zhou-xinwu", student: "tan-jitang", kind: "disciple", source: "ptt-pf775-2008-02", note: "pf775: From 1938, bajiquan."}
   - {teacher: "liu-yunqiao", student: "guo-yingzhe", kind: "student", source: "ptt-xxzdx-2010-06", note: "XXZDX: Bajiquan and piguazhang, in a 2003 news report."}
   - {teacher: "su-yuchang", student: "matsuda-ryuchi", kind: "disciple", source: "jawp-matsuda-ryuchi", note: "In Taiwan, of the Wutan school. Also: wp-ryuchi-matsuda."}
-  - {teacher: "liu-yunqiao", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "Li Shuwen's line of bajiquan and yanqingquan, in Taiwan from about 1970, introduced by Su Yuchang."}
+  - {teacher: "liu-yunqiao", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "Li Shuwen's line of bajiquan and yanqingquan, in Taiwan from about 1970, introduced by Su Yuchang. Also: webhiden-matsuda-ryuchi (introduced by Su Yuchang, 1970)."}
   - {teacher: "ma-zhanyuan", student: "ma-dehang", kind: "student", source: "ihchina-ma-dehang", note: "Family. Son, from the age of five (about 1951)."}
   - {teacher: "wang-zhengyi", student: "tan-sitong", kind: "student", source: "wikidata", note: "Wikidata: the item for Wang Zhengyi (Q7967767) states \"student\" Tan Sitong (Q1191225); Tan's item states \"student of\" Wang Zhengyi."}
   - {teacher: "li-shuwen", student: "li-jianwu", kind: "disciple", source: "hk01-98539", note: "One of his three disciples named."}
+  - {teacher: "wu-lianzhi", student: "hattori-tetsuya", kind: "disciple", source: "webhiden-hattori-tetsuya", note: "Studied under him from his first visit to Japan in 1986; later became his formal disciple (拝師) at Mengcun, which the profile calls the first formal foreign disciple, eighth generation of Wu-family Kaimen bajiquan."}
+  - {teacher: "liu-yunqiao", student: "ji-zhaohua", kind: "student", source: "webhiden-ki-shoka", note: "First studied Wutan bajiquan under him."}
+  - {teacher: "ji-xilin", student: "ji-zhaohua", kind: "student", source: "webhiden-ki-shoka", note: "His uncle (his father's elder brother), the third head of Ji-family bajiquan, taught him the family style; the profile calls him its fourth-generation heir, the line starting with his great-grandfather Ji Yunlong (季雲龍)."}
+  - {teacher: "zhang-xuchu", student: "nakagawa-fumio", kind: "student", source: "webhiden-nakagawa-fumio", note: "Trained bajiquan and more under him in Beijing."}
+  - {teacher: "nakagawa-fumio", student: "ehara-akihiro", kind: "student", source: "webhiden-ehara-akihiro", note: "Entered his school, received the whole transmission and took over the society as his rightful successor after his death in 2020."}
+  - {teacher: "nakagawa-fumio", student: "sahara-humiharu", kind: "student", source: "webhiden-sahara-humiharu", note: "Joined his society in 1986 and learned bajiquan, baguazhang and taijiquan from him."}
+  - {teacher: "zhang-xuchu", student: "sahara-humiharu", kind: "student", source: "webhiden-sahara-humiharu", note: "Learned from him too; the profile names him as Nakagawa Fumio's teacher."}
+  - {teacher: "huo-qingyun", student: "tan-jitang", kind: "student", source: "webhiden-tyosyunhakkyokuken", note: "The school says Tan Jitang was taught by Huo Qingyun."}
+  - {teacher: "tan-jitang", student: "li-ying", kind: "disciple", source: "webhiden-tyosyunhakkyokuken", note: "The school calls Li Ying a formal disciple (正式弟子) of Tan Jitang; Changchun bajiquan of the Li Shuwen and Huo Diange line."}

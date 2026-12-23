@@ -2265,6 +2265,46 @@ sources:
     published: "Guo Peng (郭彭), 運動とスポーツの科学 30(2), 2025, pp. 83–, doi:10.34611/jpess.30.2_83"
     foundAt: "https://www.jstage.jst.go.jp/article/jpess/30/2/30_83/_article/-char/ja/"
     changes: "Read on 2026-12-23 (whole paper, J-STAGE PDF). Note 3 of the paper, on the Naikaken kenkyukai, gives Yang Jin's teachers. Facts only."
+  - id: "webhiden-eguchi-hiroshi"
+    title: "\"江口博 Eguchi Hiroshi\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/_eguchi_hiroshi/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 太極拳推手倶楽部 and 掌友会. Facts only; the text stays on the site."
+  - id: "webhiden-sawai-kenichi"
+    title: "\"澤井健一 Sawai Kenichi\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/sawai_kenichi/"
+    changes: "Read in full on 2026-12-23. Profile of the founder of taikiken. Facts only; the text stays on the site."
+  - id: "webhiden-iwama-norimasa"
+    title: "\"岩間統正 Iwama Norimasa\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/iwama_norimasa/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 太気至誠拳法仏子研修所. Facts only; the text stays on the site."
+  - id: "webhiden-amano-satoshi"
+    title: "\"天野敏 Amano Satoshi\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/post_4/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 太氣至誠拳法太氣会. Facts only; the text stays on the site."
+  - id: "webhiden-keiikenlive"
+    title: "\"尚氏伝統形意拳新橋道場\", dojo guide entry, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/guide/keiikenlive/"
+    changes: "Read in full on 2026-12-23. Entry written by the school. Facts only; the text stays on the site."
+  - id: "webhiden-obata-ryosuke"
+    title: "\"小幡良祐 Obata Ryosuke\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/obata_ryosuke/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 旺龍堂. Facts only; the text stays on the site."
+  - id: "webhiden-iyoku-matsukaze"
+    title: "\"伊与久松凬 Iyoku Matsukaze\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/iyoku_matsukaze/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 太和躰術協会; real given name 大吾. Facts only; the text stays on the site."
+  - id: "webhiden-su-syukukan"
+    title: "\"鄒淑嫻 Su Syukukan\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/su-syukukan/"
+    changes: "Read in full on 2026-12-23. Profile of the second-generation head of the Jiang school; gives 1925–2026 (died 2 January 2026, aged 101). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -4066,6 +4106,9 @@ people:
   - {id: "mu-xiaoyi"}
   - {id: "yang-mingshi"}
   - {id: "yang-jin"}
+  - {id: "eguchi-hiroshi"}
+  - {id: "iwama-norimasa"}
+  - {id: "amano-satoshi"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4378,7 +4421,7 @@ links:
   - {teacher: "wang-xiangzhai", student: "bu-enfu", kind: "disciple", note: "Also: zhwp-yiquan, bdbk-yiquan. Also: zhwp-wang-xiangzhai. Also: masters-chart."}
   - {teacher: wang-xiangzhai, student: kuo-lien-ying, kind: disciple}
   - {teacher: wang-xiangzhai, student: yao-zongxun, kind: disciple, note: "Also: zhwp-yiquan, bdbk-yiquan."}
-  - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple, note: "cdk-xingyi-yiquan: accepted as his student, but taught mostly by Yao Zongxun. Also: bdbk-yiquan."}
+  - {teacher: wang-xiangzhai, student: kenichi-sawai, kind: disciple, note: "cdk-xingyi-yiquan: accepted as his student, but taught mostly by Yao Zongxun. Also: bdbk-yiquan. Also: webhiden-sawai-kenichi (admitted as his student in Beijing after 1931)."}
   - {teacher: wang-xiangzhai, student: han-xingyuan, kind: disciple, note: "Also: zhwp-yiquan, bdbk-yiquan."}
   - {teacher: wang-xiangzhai, student: lee-ying-ang, kind: disciple}
   - {teacher: wang-xiangzhai, student: zhang-entong, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-yiquan."}
@@ -4462,7 +4505,7 @@ links:
   - {teacher: zhang-shijie, student: li-guohong, kind: student, source: zhang-shijie-book}
   - {teacher: zhang-shijie, student: liang-shuang, kind: student, source: zhang-shijie-book}
   - {teacher: zhang-shijie, student: yang-shen, kind: student, source: zhang-shijie-book}
-  - {teacher: zhang-shijie, student: liu-lianxing, kind: student, source: zhang-shijie-book}
+  - {teacher: zhang-shijie, student: liu-lianxing, kind: student, source: zhang-shijie-book, note: "Also: webhiden-keiikenlive (an entered disciple)."}
   - {teacher: zhang-shijie, student: li-yongguang, kind: student, source: zhang-shijie-book}
   - {teacher: zhang-shijie, student: guan-xuezhi, kind: student, source: zhang-shijie-book}
   - {teacher: zhang-shijie, student: sun-ximin, kind: student, source: zhang-shijie-book}
@@ -4695,7 +4738,7 @@ links:
   - {teacher: "liu-jingnru", student: "jacky-yao-wu-hu", kind: "disciple", source: "daoi-jacky-yao", note: "Called an inner disciple."}
   - {teacher: "geng-defu", student: "jacky-yao-wu-hu", kind: "disciple", source: "daoi-jacky-yao", note: "Called an inner disciple."}
   - {teacher: "run-yan-nian", student: "jose-carlos-serna-gonzalez", kind: "student", source: "daoi-serna", note: "Xi'an, about ten years from about 2006."}
-  - {teacher: "zhao-yu-xiang", student: "ryosuke-obata", kind: "student", source: "daoi-obata", note: "From 1988; baguazhang and xingyi."}
+  - {teacher: "zhao-yu-xiang", student: "ryosuke-obata", kind: "student", source: "daoi-obata", note: "From 1988; baguazhang and xingyi. Also: webhiden-obata-ryosuke (from 1988; named his successor disciple (接代弟子))."}
   - {teacher: "li-taihe", student: "li-bingchen", kind: "student", source: "rsf-xue-dian-article", note: "Studied extensively with him [kenneth fish p43396]."}
   - {teacher: "li-bingchen", student: "zhang-wanru", kind: "student", source: "rsf-xue-dian-article", note: "[kenneth fish p43396]."}
   - {teacher: "li-cunyi", student: "dong-xiusheng", kind: "student", source: "rsf-xue-dian-article", note: "When Li went to Shanxi; Dong was already a master [xingyijuan p43670]."}
@@ -5293,7 +5336,7 @@ links:
   - {teacher: "xia-bohua", student: "andrea-falk", kind: "student", source: "tf-interview-baguazhang", note: "Beijing Sports University from 1980; xingyi too."}
   - {teacher: "men-huifeng", student: "andrea-falk", kind: "student", source: "tf-interview-baguazhang", note: "Xingyi."}
   - {teacher: "di-guoyong", student: "andrea-falk", kind: "student", source: "tf-interview-baguazhang", note: "Xingyi."}
-  - {teacher: "zou-shuxian", student: "daigo-iyoku", kind: "disciple", source: "mt-will-xingyi-quan-confuse-conflict", note: "Top disciple."}
+  - {teacher: "zou-shuxian", student: "daigo-iyoku", kind: "disciple", source: "mt-will-xingyi-quan-confuse-conflict", note: "Top disciple. Also: webhiden-iyoku-matsukaze (studied under her from 1996, disciple 1999, third generation of the Jiang school)."}
   - {teacher: "tang-shilin", student: "hu-fengshan", kind: "student", source: "mt-baguazhang-fighting-techniques", note: "Xingyi."}
   - {teacher: "sun-lutang", student: "hu-fengshan", kind: "disciple", source: "mt-baguazhang-fighting-techniques", note: "Later."}
   - {teacher: "sun-lutang", student: "ma-chengzhi", kind: "student", source: "mt-baguazhang-fighting-techniques", note: "Xingyi; earlier Shaolin."}
@@ -6100,3 +6143,6 @@ links:
   - {teacher: "wang-xianmei", student: "wang-yazhi", kind: "student", source: "wx-xianshan-wang-guoliang"}
   - {teacher: "mu-xiaoyi", student: "yang-mingshi", kind: "student", source: "jpess-guo-peng-2024-yang-mingshi", note: "His boyhood teacher at the guoshu club of his primary school in Taiyuan; Yang's 2001 memoir says he learned xingyiquan from Mu."}
   - {teacher: "wang-shujin", student: "yang-jin", kind: "student", source: "jpess-guo-peng-2025-yang-mingshi-org", note: "Taught him xingyiquan."}
+  - {teacher: "wang-yinghai", student: "eguchi-hiroshi", kind: "disciple", source: "webhiden-eguchi-hiroshi", note: "Became his disciple (拝師) in 2008; the profile calls him a sixth-generation heir of Dai-family xinyiquan."}
+  - {teacher: "kenichi-sawai", student: "iwama-norimasa", kind: "student", source: "webhiden-iwama-norimasa", note: "Learned taikiken from him from his university years; Sawai gave him the highest grade."}
+  - {teacher: "kenichi-sawai", student: "amano-satoshi", kind: "student", source: "webhiden-amano-satoshi", note: "Entered his school through Shimada Michio and received the fifth-dan renshi grade from him."}
