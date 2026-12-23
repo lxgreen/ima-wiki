@@ -2125,6 +2125,22 @@ sources:
     published: "All Japan Soft-Style Martial Arts Federation (AJSSMAF)"
     foundAt: "https://taikyokuken.co.jp/english/JibikiHidemine.html"
     changes: "Read on 2026-12-23 (summary-only: the page read through a fetch tool that returns a digest, not the full text). Facts only."
+  - id: "sina-shanxi-xingyi-2014"
+    title: "人物志：山西形意拳之智勇三将 (2014-07-26)"
+    creators: [张晶]
+    published: "Sina blog (快讯社), reprinted from 华声论坛"
+    foundAt: "https://blog.sina.com.cn/s/blog_bf51890a0102uzvv.html"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-mao-mingchun"
+    title: "鞭杆传承人: 毛明春"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/bgccr__mmc.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-xinyi-liuhe-henan"
+    title: "心意六合拳, 国Ⅱ-Ⅵ-30 (Henan)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmdq/hns/xylhq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3273,6 +3289,14 @@ people:
   - {id: "sato-kinbei"}
   - {id: "huang-su-chun"}
   - {id: "matsuda-ryuchi"}
+  - {id: "lu-yinglin"}
+  - {id: "du-changkun"}
+  - {id: "qiu-jincheng"}
+  - {id: "wu-dianke"}
+  - {id: "cheng-suren"}
+  - {id: "hou-jinsheng"}
+  - {id: "yin-lianzhi"}
+  - {id: "chen-shengfu"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4614,3 +4638,12 @@ links:
   - {teacher: "wang-shujin", student: "sato-kinbei", kind: "student", source: "jawp-sato-kinbei", note: "In Tokyo from 1959. Also: jawp-wang-shujin."}
   - {teacher: "wang-shujin", student: "huang-su-chun", kind: "student", source: "ajssmaf-huang-su-chun"}
   - {teacher: "hong-yixiang", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "His first Xingyi lessons, in Japan in 1969."}
+  - {teacher: "ding-zhaoxiang", student: "lu-ruifang", kind: "student", source: "szu-xinyi-liuhe-henan"}
+  - {teacher: "lu-qingkui", student: "lu-ruifang", kind: "student", source: "szu-xinyi-liuhe-henan", note: "The chain as the page gives it."}
+  - {teacher: "lu-yinglin", student: "du-changkun", kind: "student", source: "szu-xinyi-liuhe-henan", note: "From the age of fifteen."}
+  - {teacher: "mai-jinkui", student: "qiu-jincheng", kind: "student", source: "szu-xinyi-liuhe-henan"}
+  - {teacher: "liu-jian", student: "wu-dianke", kind: "disciple", source: "sina-shanxi-xingyi-2014"}
+  - {teacher: "wu-dianke", student: "cheng-suren", kind: "student", source: "sina-shanxi-xingyi-2014"}
+  - {teacher: "gao-baodong", student: "hou-jinsheng", kind: "student", source: "sina-shanxi-xingyi-2014"}
+  - {teacher: "yin-lianzhi", student: "mao-mingchun", kind: "other-art", source: "szu-mao-mingchun", note: "Taught him martial arts from childhood; the art is not named."}
+  - {teacher: "chen-shengfu", student: "mao-mingchun", kind: "other-art", source: "szu-mao-mingchun", note: "Bian'gan (whip staff), from 1978 at Shanxi University."}

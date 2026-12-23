@@ -46,6 +46,11 @@ sources:
     foundAt: "https://www.susanamatthews.com/About_Susan_A_Matthews.htm"
     changes: "Read in full on 2026-12-09 in the maintainer's browser (the site is not reachable from the agent's network). Self-description of teachers who taught at George Xu's camps; facts only, in our own words."
 
+  - id: "szu-lanshoumen"
+    title: "拦手门, 国Ⅲ-Ⅵ-56 (Tianjin)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/lsm.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship."
@@ -76,6 +81,7 @@ people:
   - {id: "george-xu", note: "Living. Called the teacher who brought Lan Shou to the West [kaimen-lan-shou]."}
   - {id: "susan-matthews", note: "Living."}
 
+  - {id: "wu-zhenlong"}
 links:
   - {teacher: "wang-haishan", student: "li-zhaoxin", kind: "student", source: "kaimen-lan-shou"}
   - {teacher: "wang-haishan", student: "wang-chunhe", kind: "student", source: "kaimen-lan-shou"}
@@ -86,3 +92,4 @@ links:
   - {teacher: "ye-xiaolong", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Lan Shou and Yang style. Also: kaimen-lan-shou."}
   - {teacher: "ho-bienquan", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Lan Shou and push hands."}
   - {teacher: "george-xu", student: "susan-matthews", kind: "student", source: "sm-about", note: "Lan Shou and Chen taiji."}
+  - {teacher: "zhang-wenzhong", student: "wu-zhenlong", kind: "disciple", source: "szu-lanshoumen", note: "Founded a martial arts school in Xingtai in the 1980s."}
