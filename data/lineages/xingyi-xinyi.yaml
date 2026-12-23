@@ -2181,6 +2181,14 @@ sources:
     title: "Wikidata statements \"student of\" (P1066) and \"student\" (P802)"
     foundAt: "https://www.wikidata.org/wiki/Property:P1066"
     changes: "Read on 2026-12-23 through the Wikidata Query Service and the Wikidata API (CC0). Each link's note names the Wikidata items that state it. Wikidata statements are community entries, often without a reference of their own."
+  - id: "bdbk-zhongnan-xingyi"
+    title: "\"终南形意拳\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E7%BB%88%E5%8D%97%E5%BD%A2%E6%84%8F%E6%8B%B3"
+    changes: "Read on 2026-12-23 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-yang-zunli"
+    title: "\"杨遵利\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E6%9D%A8%E9%81%B5%E5%88%A9"
+    changes: "Read on 2026-12-23 in a browser. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -2197,6 +2205,7 @@ lines:
   - {id: dai-xin-yi-quan, name: Dai Xin Yi Quan, kind: art, startsAt: [dai-longbang, dai-lingbang]}
   - {id: xin-yi-liu-he-quan, name: Xin Yi Liu He Quan, kind: art, startsAt: [ma-xueli]}
   - {id: xing-yi-quan, name: Xing Yi Quan, kind: art, startsAt: [li-luoneng]}
+  - {id: zhongnan-xingyi, name: "Zhongnan xingyi (终南形意拳)", kind: style, startsAt: [huainanzi]}
   - {id: da-cheng-quan, name: Da Cheng Quan, kind: art, startsAt: [wang-xiangzhai]}
   # Lines inside an art (`within`), drawn from its founder down. Not printed on the chart.
   - {id: lu-songgao, name: "Lu Songgao's line", kind: line, within: xin-yi-liu-he-quan, startsAt: [lu-songgao]}
@@ -3391,6 +3400,16 @@ people:
   - {id: "dai-wenliang"}
   - {id: "dai-wenxiong"}
   - {id: "kostas-dervenis"}
+  - {id: "huainanzi", note: "A Quanzhen Daoist of the Zhongnan mountains (Sansheng temple and Zhulin temple, Chang'an county) [bdbk-zhongnan-xingyi]."}
+  - {id: "zhang-xidou", note: "First lay head of Zhongnan xingyi (终南形意拳); later head of a guild hall in Shanxi and an escort at an escort agency in Shanghai [bdbk-zhongnan-xingyi]. The school's manual traces the art to the Ji family, then from Li Zheng to Zhang Danshi, a Qing officer and Zhongnan Daoist; the page says the record is firm only after the Ma period [bdbk-zhongnan-xingyi]."}
+  - {id: "zhang-shilin", note: "Called a living Zhou Tong; martial arts instructor in the armies of Yan Xishan, Zhang Zuolin, Ma Zhanshan and Fu Zuoyi. Taught in Shanghai from the early 1950s and performed there in June 1954 [bdbk-zhongnan-xingyi]."}
+  - {id: "wei-chunyuan", note: "Zhang Shilin lived in his house in Shanghai; led the Shanghai branch of Zhongnan xingyi [bdbk-zhongnan-xingyi]."}
+  - {id: "zhang-biao", note: "Leads the Jiaocheng (Shanxi) branch [bdbk-zhongnan-xingyi]."}
+  - {id: "su-jinming", note: "Leads the Taiyuan branch [bdbk-zhongnan-xingyi]."}
+  - {id: "guo-honglin"}
+  - {id: "yang-zunli", note: "A bearer of Jinan xingyi (济南形意拳), a city heritage item; he also had advice from Luo Benqi and Zhu Yunshan [bdbk-yang-zunli]."}
+  - {id: "gao-yisu"}
+  - {id: "li-jingxuan"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4802,3 +4821,11 @@ links:
   - {teacher: "li-zheng", student: "dai-wenliang", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. At Beiwudu. The paper also says that in 1838 Li Zhen taught Dai Longbang's two sons and Guo Weihan at Sheqi, and that the Dai father and sons then took the art back to Qi county."}
   - {teacher: "li-zheng", student: "dai-wenxiong", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. At Beiwudu; see the note on Dai Wenliang."}
   - {teacher: "zhang-wanru", student: "kostas-dervenis", kind: "student", source: "wikidata", note: "Wikidata: the item for Kostas Dervenis (Q124326400) states \"student of\" John Chang (Q124326598); his item states \"student\" Kostas Dervenis."}
+  - {teacher: "huainanzi", student: "zhang-xidou", kind: "student", source: "bdbk-zhongnan-xingyi"}
+  - {teacher: "zhang-xidou", student: "zhang-shilin", kind: "student", source: "bdbk-zhongnan-xingyi", note: "His nephew."}
+  - {teacher: "zhang-shilin", student: "wei-chunyuan", kind: "student", source: "bdbk-zhongnan-xingyi"}
+  - {teacher: "zhang-shilin", student: "zhang-biao", kind: "student", source: "bdbk-zhongnan-xingyi", note: "His only son; called the third generation."}
+  - {teacher: "zhang-shilin", student: "su-jinming", kind: "student", source: "bdbk-zhongnan-xingyi"}
+  - {teacher: "wei-chunyuan", student: "guo-honglin", kind: "student", source: "bdbk-zhongnan-xingyi"}
+  - {teacher: "gao-yisu", student: "yang-zunli", kind: "student", source: "bdbk-yang-zunli"}
+  - {teacher: "li-jingxuan", student: "yang-zunli", kind: "student", source: "bdbk-yang-zunli"}
