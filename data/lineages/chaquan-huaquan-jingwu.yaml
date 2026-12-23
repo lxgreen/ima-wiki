@@ -161,6 +161,21 @@ sources:
     published: "Brennan Translation, 2017-07-31"
     foundAt: "https://brennantranslation.wordpress.com/2017/07/31/ten-line-tantui/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "ikf-1994-09"
+    title: "Inside Kung-Fu, vol. 21 no. 9, September 1994"
+    published: "CFW Enterprises"
+    foundAt: "https://archive.org/details/inside-kung-fu-vol.-21-no.-9-september-1994-cfw-enterprises-usa"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-4"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 4, May/Jun 1991 (Gary Stier; Adam Hsu)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-3-1991-may-1991-jun-vol.-1-iss.-4-1991-libgen.li"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-3-6"
+    title: "Pa Kua Chang Journal, vol. 3 no. 6, Sept/Oct 1993 (Chang Chao-Tung; Sha Kuo-Cheng; Grace Wu)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -262,6 +277,12 @@ people:
   - {id: "zhu-xiuping"}
   - {id: "wu-zhiqing"}
   - {id: "yang-fengzhen"}
+  - {id: "han-qingtang"}
+  - {id: "xu-ji"}
+  - {id: "grace-wu"}
+  - {id: "shao-shangang"}
+  - {id: "liang-shouyu"}
+  - {id: "bruce-fontaine"}
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -273,7 +294,7 @@ links:
   - {teacher: "cai-wanzhi", student: "cai-guiqin", kind: "student", source: "s32", note: "Chain as English Wikipedia gives it. Cai Guiqin learned from his grandfather, who is not named; the file does not say the grandfather is Cai Wanzhi."}
   - {teacher: "ding-yushan", student: "cai-guiqin", kind: "student", source: "s32"}
   - {teacher: "cai-guiqin", student: "cai-longyun", kind: "student", source: "s32", note: "Family. Son."}
-  - {teacher: "yang-hongxiu", student: "wang-ziping", kind: "student", source: "cdk-wang-ziping"}
+  - {teacher: "yang-hongxiu", student: "wang-ziping", kind: "student", source: "cdk-wang-ziping", note: "Also: [pkcj-3-6] (Jinan, 1901: Tan Tui and Cha Quan)."}
   - {teacher: "li-mao-ching", student: "john-wang", kind: "student", source: "rsf-li-mao-ching", note: "Three years in high school (a 1961 class photo)."}
   - {teacher: "huo-endi", student: "huo-yuanjia", kind: "student", source: "zhwp-huo-yuanjia", note: "Family. Father. Also: masters-chart."}
   - {teacher: "zhang-qian", student: "zhang-qiwei", kind: "student", source: "bdbk-zhang-qiwei", note: "Of the same clan."}
@@ -330,3 +351,7 @@ links:
   - {teacher: "yu-zhensheng", student: "wu-zhiqing", kind: "student", source: "taijinet-12615-78738", note: "洪洞移民: Before taijiquan with Yang Chengfu."}
   - {teacher: "ma-jinbiao", student: "wu-zhiqing", kind: "student", source: "taijinet-12615-78738", note: "洪洞移民: Before taijiquan with Yang Chengfu."}
   - {teacher: "yang-fengzhen", student: "wu-zhiqing", kind: "student", source: "brennan-ten-line-tantui", note: "Muslim Tantui."}
+  - {teacher: "han-qingtang", student: "xu-ji", kind: "student", source: "pkcj-1-4", note: "Han Ch'ing-T'ang of Shandong, his first teacher after his father: forms and weapons."}
+  - {teacher: "wang-ziping", student: "grace-wu", kind: "student", source: "pkcj-3-6", note: "Family. Grace Wu (Wu Xiao Gao), his granddaughter, lived and studied with him from 1967 until he died in 1973: Cha, Tan Tui, Baji, Hua, Hong, Pao, Tongbei, Fanzi and weapons."}
+  - {teacher: "wang-ziping", student: "shao-shangang", kind: "student", source: "pkcj-3-6", note: "Shao Shan-Kang was a student of Wang Tzu-P'ing."}
+  - {teacher: "liang-shouyu", student: "bruce-fontaine", kind: "student", source: "ikf-1994-09", note: "Bruce Fontaine, Canadian wushu team; studied with Liang Shouyu and with choi lee fut master Wong Ha (author's note)."}

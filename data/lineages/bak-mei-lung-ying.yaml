@@ -187,6 +187,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), 28 December 2000"
     foundAt: "https://forum.kungfumagazine.com/t/palms-how-many-of-you-people-use-the-ying-jeurng-reverse-palm/974"
     changes: "Read in full on 2026-12-18 with the whole forum (22 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #17 by a member (name not kept when the forum moved in 2025): Cheung Lai Chuen taught Ng Yiu."
+  - id: "ikf-1994-09"
+    title: "Inside Kung-Fu, vol. 21 no. 9, September 1994"
+    published: "CFW Enterprises"
+    foundAt: "https://archive.org/details/inside-kung-fu-vol.-21-no.-9-september-1994-cfw-enterprises-usa"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -274,6 +279,10 @@ people:
   - {id: "leung-yuk-seng"}
   - {id: "fung-dou-dak"}
   - {id: "lau-siu-leung"}
+  - {id: "lee-cheung-pai"}
+  - {id: "mike-doucet"}
+  - {id: "cheung-siu-man"}
+  - {id: "ng-nam-king"}
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
   - {teacher: "gwong-wai", student: "juk-faat-wan", kind: "legendary", source: "s17", note: "Claimed chain; not supported by contemporary sources [S17]."}
@@ -343,3 +352,7 @@ links:
   - {teacher: "un-ho-bun", student: "afie-kk-wan", kind: "student", source: "kfm-pak-mei-in-england"}
   - {teacher: "leung-siu-hoi", student: "leung-yuk-seng", kind: "student", source: "kfm-5-animals-and-southern-styles"}
   - {teacher: "fung-dou-dak", student: "lau-siu-leung", kind: "disciple", source: "s17", note: "Foshan branch; one source the article cites says Fung handed the system to him."}
+  - {teacher: "lee-cheung-pai", student: "mike-doucet", kind: "disciple", source: "ikf-1994-09", note: "Mike Doucet, the senior disciple of Lee Cheung Pai; seventh-generation Pak Mei (news item by Kenneth A. Nanni)."}
+  - {teacher: "cheung-siu-man", student: "lee-cheung-pai", kind: "student", source: "ikf-1994-09", note: "Lee Pai's Pak Mei line: sifu Cheung Siu-Man, si-gung Ng Nam King, from Cheung Lai Cheun, from Chuk Fat, from Bak Mei."}
+  - {teacher: "ng-nam-king", student: "cheung-siu-man", kind: "student", source: "ikf-1994-09", note: "(same news item)"}
+  - {teacher: "cheung-lai-chuen", student: "ng-nam-king", kind: "student", source: "ikf-1994-09", note: "(same news item)"}

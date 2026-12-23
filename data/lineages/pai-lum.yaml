@@ -18,6 +18,11 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by ppko, 24 August 2007"
     foundAt: "https://www.martialtalk.com/threads/daniel-k-pai.53840/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (33 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 841919 by ppko: Daniel K. Pai taught Pai Li Lung; post 1339507 by Stonehorn: Daniel K. Pai taught David Everett, Daniel K. Pai taught Marcia Pickands."
+  - id: "ikf-1994-09"
+    title: "Inside Kung-Fu, vol. 21 no. 9, September 1994"
+    published: "CFW Enterprises"
+    foundAt: "https://archive.org/details/inside-kung-fu-vol.-21-no.-9-september-1994-cfw-enterprises-usa"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -35,9 +40,11 @@ people:
   - {id: "marcia-pickands"}
   - {id: "pai-po-fong"}
   - {id: "lum-tai-yung"}
+  - {id: "lee-cheung-pai"}
 links:
   - {teacher: "daniel-k-pai", student: "pai-li-lung", kind: "student", source: "mt-daniel-k-pai", note: "Senior student."}
   - {teacher: "daniel-k-pai", student: "david-everett", kind: "student", source: "mt-daniel-k-pai", note: "Live-in student."}
   - {teacher: "daniel-k-pai", student: "marcia-pickands", kind: "student", source: "mt-daniel-k-pai", note: "Direct student."}
   - {teacher: "pai-po-fong", student: "daniel-k-pai", kind: "student", source: "usadojo-pai-lum", note: "Family. His grandfather; the Pai family system."}
   - {teacher: "lum-tai-yung", student: "daniel-k-pai", kind: "other-art", source: "usadojo-pai-lum", note: "Fut Gar."}
+  - {teacher: "daniel-k-pai", student: "lee-cheung-pai", kind: "student", source: "ikf-1994-09", note: "Learned Dr. Pai's closest Chinese boxing techniques; said to be the first to receive a Chinese name from him (news item)."}

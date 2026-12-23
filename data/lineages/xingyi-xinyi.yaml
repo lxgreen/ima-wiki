@@ -2141,6 +2141,36 @@ sources:
     published: "Chinese sports intangible heritage database (Shenzhen University)"
     foundAt: "https://fy.szu.edu.cn/fyxm/xmdq/hns/xylhq.htm"
     changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "kftc-2016-02"
+    title: "Kung Fu Tai Chi, February 2016"
+    published: "TC Media (Kung Fu Tai Chi magazine)"
+    foundAt: "https://archive.org/details/kung-fu-tai-chi-february-2016"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-1"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 1, Nov/Dec 1990 (Liu Hsing-Han; John Bracy interview)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1990-1-1990-nov-1990-dec-vol.-1-iss.-1-1990-libgen.li-1"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-2"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 2, Jan/Feb 1991 (Allen Pittman; Alex Wang)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-1-1991-jan-1991-feb-vol.-1-iss.-2-1991-libgen.li-1"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-1-4"
+    title: "Pa Kua Chang Newsletter, vol. 1 no. 4, May/Jun 1991 (Gary Stier; Adam Hsu)"
+    published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-3-1991-may-1991-jun-vol.-1-iss.-4-1991-libgen.li"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-3-6"
+    title: "Pa Kua Chang Journal, vol. 3 no. 6, Sept/Oct 1993 (Chang Chao-Tung; Sha Kuo-Cheng; Grace Wu)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-journal"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "pkcj-4-4"
+    title: "Pa Kua Chang Journal, vol. 4 no. 4, May/June 1994 (Ba Gua Zhang in the Cheng family village)"
+    published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
+    foundAt: "https://archive.org/details/pa-kua-chang-newsletter-may-jun-1994"
+    changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3297,6 +3327,13 @@ people:
   - {id: "hou-jinsheng"}
   - {id: "yin-lianzhi"}
   - {id: "chen-shengfu"}
+  - {id: "jay-rebrazen"}
+  - {id: "john-bracy"}
+  - {id: "zhang-shirong"}
+  - {id: "cheng-dianhua"}
+  - {id: "cheng-youxin"}
+  - {id: "zhang-yinwu"}
+  - {id: "xu-xiangdong"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -3435,10 +3472,10 @@ links:
   - {teacher: liu-qilan, student: li-cunyi, kind: disciple, note: "Also: won-li-zhongxuan-1, iaw-li-zhongxuan-1. Also: bdbk-liu-qilan."}
   - {teacher: liu-qilan, student: liu-wenhua, kind: disciple, note: "Also: bdbk-liu-qilan."}
   - {teacher: liu-qilan, student: geng-jishan, kind: disciple, note: "Also: bdbk-geng-jishan."}
-  - {teacher: liu-qilan, student: zhang-zhankui, kind: disciple, note: "Also: bdbk-liu-qilan."}
+  - {teacher: liu-qilan, student: zhang-zhankui, kind: disciple, note: "Also: bdbk-liu-qilan. Also: [pkcj-3-6] (An \"inner door\" disciple of Liu Chi-Lan, after Mizong in his village (Dan Miller's article))."}
   - {teacher: liu-qilan, student: liu-dianchen, kind: disciple, note: "Also: bdbk-liu-dianchen (his son)."}
   - {teacher: liu-qilan, student: zhou-mingtai, kind: disciple}
-  - {teacher: liu-qilan, student: liu-fengchun, kind: disciple}
+  - {teacher: liu-qilan, student: liu-fengchun, kind: disciple, note: "Also: [pkcj-4-4] (Later studied Xing Yi with Liu Qi Lan)."}
   - {teacher: li-taihe, student: li-zhengbeng, kind: disciple}
   - {teacher: li-zhengbeng, student: zhang-songlin, kind: disciple, confidence: medium, note: "A long black bar leaves Li Zhengbeng's box and ends at these two; it could be read as coming from Li Taihe."}
   - {teacher: li-zhengbeng, student: jia-chunyuen, kind: disciple, confidence: medium, note: "A long black bar leaves Li Zhengbeng's box and ends at these two; it could be read as coming from Li Taihe."}
@@ -3449,15 +3486,15 @@ links:
   - {teacher: li-cunyi, student: fu-jianqiu, kind: disciple, note: "Also: bdbk-fu-jianqiu, zhwp-xue-dian."}
   - {teacher: li-cunyi, student: xue-dian, kind: disciple, note: "Also: cdk-li-zhongxuan, iaw-li-zhongxuan-1. Also: zhwp-xue-dian, bdbk-xue-dian."}
   - {teacher: li-cunyi, student: li-bintang, kind: disciple}
-  - {teacher: li-cunyi, student: zhang-junfeng, kind: disciple, note: "kenneth fish: Zhang said his Xingyi was from Li Cunyi, meaning Li's school, not that he learned from Li himself [rsf-zhang-junfeng]. Also: cdk-tang-shou-dao (Hebei xingyi, privately in Tianjin)."}
+  - {teacher: li-cunyi, student: zhang-junfeng, kind: disciple, note: "kenneth fish: Zhang said his Xingyi was from Li Cunyi, meaning Li's school, not that he learned from Li himself [rsf-zhang-junfeng]. Also: cdk-tang-shou-dao (Hebei xingyi, privately in Tianjin). Also: [pkcj-1-2] (Chang Chun-Feng met Li Tsun-I, Kao I-Sheng and Chang Chao-Tung in Tianjin and studied Hsing-I, Pa Kua and T'ai Chi (biography provided by Allen Pittman))."}
   - {teacher: li-cunyi, student: chu-guiting, kind: disciple, note: "Also: cdk-authentic-xingyi (a top disciple). Also: bdbk-chu-guiting."}
   - {teacher: li-cunyi, student: shang-yunxiang, kind: disciple, note: "Also: cfi-di-guoyong-1. Also: cdk-li-zhongxuan, iaw-li-zhongxuan-1. Also: zhwp-shang-yunxiang, bdbk-shang-yunxiang."}
-  - {teacher: li-cunyi, student: jiang-rongqiao, kind: disciple}
+  - {teacher: li-cunyi, student: jiang-rongqiao, kind: disciple, note: "Also: [pkcj-3-6] (Li helped teach him, moved by his sincerity)."}
   - {teacher: huang-bonian, student: fu-shuyun, kind: disciple}
   - {teacher: huang-bonian, student: he-fusheng, kind: disciple, note: "Also: bdbk-huang-bonian."}
   - {teacher: hao-enguang, student: hao-jiajun, kind: disciple, note: "Also: bdbk-hao-enguang."}
   - {teacher: hao-enguang, student: li-yulin, kind: disciple, note: "Also: rsf-xy-chart-online. Also: bdbk-hao-enguang."}
-  - {teacher: hao-enguang, student: luo-xingwu, kind: disciple, note: "Also: bdbk-hao-enguang."}
+  - {teacher: hao-enguang, student: luo-xingwu, kind: disciple, note: "Also: bdbk-hao-enguang. Also: [pkcj-4-4] (Hao En Guang, Li Cun Yi's student)."}
   - {teacher: hao-enguang, student: luo-dacheng, kind: disciple, confidence: medium}
   - {teacher: luo-xingwu, student: luo-dacheng, kind: disciple, confidence: medium}
   - {teacher: luo-xingwu, student: liu-jingnru, kind: disciple}
@@ -3523,7 +3560,7 @@ links:
   - {teacher: sun-lutang, student: cui-zhenxian, kind: disciple, confidence: medium}
   - {teacher: sun-lutang, student: pei-xirong, kind: student, note: Dashed line.}
   - {teacher: zheng-huixiang, student: he-shunding, kind: disciple}
-  - {teacher: lee-wingwah, student: gary-stier, kind: disciple}
+  - {teacher: lee-wingwah, student: gary-stier, kind: disciple, note: "Also: [pkcj-1-4] (Dr. Lei Wing-Wah, his primary teacher in T'ai Chi, Pa Kua and Hsing-I from 1966 until Lei retired in March 1980 (Shen Men Tao))."}
   - {teacher: sun-jianyun, student: tong-xudong, kind: disciple}
   - {teacher: sun-jianyun, student: huo-peilin, kind: disciple}
   - {teacher: sun-jianyun, student: sun-yongtian, kind: disciple}
@@ -3603,8 +3640,8 @@ links:
   - {teacher: nir-malhi, student: effi-dinar, kind: disciple}
   - {teacher: wei-meiru, student: zhang-entong, kind: informal}
   - {teacher: zhang-entong, student: zhao-fujiang, kind: disciple}
-  - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple, note: "Also: cdk-reminiscing (one of his teachers). Also: jawp-wang-shujin."}
-  - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan."}
+  - {teacher: wang-xiangzhai, student: wang-shujin, kind: disciple, note: "Also: cdk-reminiscing (one of his teachers). Also: jawp-wang-shujin. Also: [pkcj-1-2] (Stake standing (biography provided by Allen Pittman))."}
+  - {teacher: wang-xiangzhai, student: zhao-daoxin, kind: disciple, note: "Also: cdk-xingyi-yiquan (sent by Zhang Zhaodong; one of three who stayed). Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan. Also: [pkcj-3-6] (Wang's top student, in a 1929 Hangzhou photo caption)."}
   - {teacher: wang-xiangzhai, student: han-xingqiao, kind: disciple, note: "Also: bdbk-wang-xiangzhai. Also: zhwp-yiquan, bdbk-yiquan."}
   - {teacher: "wang-xiangzhai", student: "bu-enfu", kind: "disciple", note: "Also: zhwp-yiquan, bdbk-yiquan. Also: zhwp-wang-xiangzhai. Also: masters-chart."}
   - {teacher: wang-xiangzhai, student: kuo-lien-ying, kind: disciple}
@@ -4459,7 +4496,7 @@ links:
   - {teacher: "yao-zongxun", student: "yang-hongchen", kind: "student", source: "rsf-xingyiquan-variations-2", note: "edededed: As Yang Hongchen himself says, per the poster."}
   - {teacher: "wang-xiangzhai", student: "ma-jiliang", kind: "disciple", source: "rsf-xingyiquan-variations-2", note: "edededed."}
   - {teacher: "frank-allen", student: "mark-tolstrup", kind: "student", source: "rsf-hsingyi-kicks-5-elements", note: "Xiong."}
-  - {teacher: "li-cunyi", student: "chen-panling", kind: "disciple", source: "rsf-xingyi-lian-huan-quan", note: "edededed: The poster writes \"as far as I know\"."}
+  - {teacher: "li-cunyi", student: "chen-panling", kind: "disciple", source: "rsf-xingyi-lian-huan-quan", note: "edededed: The poster writes \"as far as I know\". Also: [pkcj-1-2] (Hsing-I from twelve (biography provided by Allen Pittman))."}
   - {teacher: "wang-xuanjie", student: "dai-ding-an", kind: "disciple", source: "rsf-some-yiquan-tuishou", note: "nicklinjm."}
   - {teacher: "wang-xuanjie", student: "zhang-yunlong", kind: "student", source: "rsf-xin-yi-liu-he", note: "dacheng: Wang Xuanjie from 1990, Yang Hongchen from 2004, as the post says."}
   - {teacher: "lu-songgao", student: "li-zhenxiang", kind: "student", source: "rsf-great-xinyi", note: "Martin: Reputedly his best student, as the poster writes (\"sp?\")."}
@@ -4647,3 +4684,15 @@ links:
   - {teacher: "gao-baodong", student: "hou-jinsheng", kind: "student", source: "sina-shanxi-xingyi-2014"}
   - {teacher: "yin-lianzhi", student: "mao-mingchun", kind: "other-art", source: "szu-mao-mingchun", note: "Taught him martial arts from childhood; the art is not named."}
   - {teacher: "chen-shengfu", student: "mao-mingchun", kind: "other-art", source: "szu-mao-mingchun", note: "Bian'gan (whip staff), from 1978 at Shanxi University."}
+  - {teacher: "jay-rebrazen", student: "john-bracy", kind: "student", source: "pkcj-1-1", note: "His kung fu teacher from 1967: southern boxing mixed with Hsing-I. (Bracy interview)"}
+  - {teacher: "he-shunding", student: "john-bracy", kind: "student", source: "pkcj-1-1", note: "Ho Shun-Ting, in Taiwan from 1981: Hsing-I, T'ai Chi, Pa Kua. (Bracy interview)"}
+  - {teacher: "zhang-shirong", student: "john-bracy", kind: "student", source: "pkcj-1-1", note: "Chang Shih-Jung, Hsing-I, Tainan. (Bracy interview)"}
+  - {teacher: "liang-kequan", student: "john-bracy", kind: "student", source: "pkcj-1-1", note: "In Beijing. (Bracy interview; art not named)"}
+  - {teacher: "liu-caichen", student: "chen-panling", kind: "student", source: "pkcj-1-2", note: "Hsing-I from twelve with Li Tsun-I and Liu Tsai-Chen (biography provided by Allen Pittman)."}
+  - {teacher: "liu-qilan", student: "cheng-dianhua", kind: "student", source: "pkcj-4-4", note: "A little Xing Yi, before Ba Gua."}
+  - {teacher: "cheng-youxin", student: "liang-kequan", kind: "student", source: "pkcj-4-4", note: "His second teacher, from 1939 in Zhuo Zhou: mostly Xing Yi, also Ba Gua's eight palms and sixty-four changes."}
+  - {teacher: "li-cunyi", student: "cheng-youxin", kind: "student", source: "pkcj-4-4", note: "Cheng You Xin had studied Xing Yi from Li Cun Yi."}
+  - {teacher: "zhang-yinwu", student: "liang-kequan", kind: "student", source: "pkcj-4-4", note: "Zhang Yin Wu (also Zhang Tong Xuan), a Guomindang general, his third teacher, after 1946."}
+  - {teacher: "li-cunyi", student: "zhang-yinwu", kind: "student", source: "pkcj-4-4", note: "Xing Yi and Ba Gua student of Li Cun Yi."}
+  - {teacher: "che-yizhai", student: "li-fuyuan", kind: "student", source: "kftc-2016-02", note: "Li Fuyuan, a specialist in Xingyi and Gongliquan, studied under Che Yizhai (1833-1914)."}
+  - {teacher: "li-fuyuan", student: "xu-xiangdong", kind: "student", source: "kftc-2016-02", note: "Xu Xiangdong, of Zhangjiakou, from the Cultural Revolution years until Li died in 1990."}
