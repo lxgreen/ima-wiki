@@ -156,6 +156,16 @@ sources:
     published: "TC Media (Kung Fu Tai Chi magazine)"
     foundAt: "https://archive.org/details/kung-fu-tai-chi-february-2016"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "wx-dichuan-baiyuan-beijing"
+    title: "嫡传白猿通背在北京的传承谱系——三谈白猿通背的历史渊源和传承谱系 (The Beijing line of direct-transmission Baiyuan tongbei)"
+    published: "WeChat account 嫡传白猿通背, 2018-04-19"
+    foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E5%AB%A1%E4%BC%A0%E7%99%BD%E7%8C%BF%E9%80%9A%E8%83%8C%E5%9C%A8%E5%8C%97%E4%BA%AC%E7%9A%84%E4%BC%A0%E6%89%BF%E8%B0%B1%E7%B3%BB"
+    changes: "Read on 2026-12-23 in Chrome (whole article text). Written by Yang Qishun's first formal disciple, so it is a member's own account; the list of Yang's students follows his teacher's 1990 revised manual for the first thirty names. Facts only."
+  - id: "wx-weiyuebin-simian-bafang"
+    title: "四面八方通背拳的产生与系谱 (The origin and lineage of Simian Bafang tongbeiquan)"
+    published: "WeChat account 四面八方通背拳嫡传魏跃宾, 2023-11-01"
+    foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E5%9B%9B%E9%9D%A2%E5%85%AB%E6%96%B9%E9%80%9A%E8%83%8C%E6%8B%B3%E7%9A%84%E4%BA%A7%E7%94%9F%E4%B8%8E%E7%B3%BB%E8%B0%B1"
+    changes: "Read on 2026-12-23 in Chrome (whole article text). The account belongs to a thirteenth-generation member named in the chart, so it is a member's own account. The art was kept in the Tang and Wang families of Juntun village, Luoyang. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -260,10 +270,82 @@ people:
   - {id: "gu-zhidao"}
   - {id: "guo-changsheng"}
   - {id: "cao-yanhai"}
+  - {id: "han-dongyi-2"}
+  - {id: "liu-ziying"}
+  - {id: "liu-baoming"}
+  - {id: "ma-deshan-2"}
+  - {id: "yu-zhenshan"}
+  - {id: "li-zhendong"}
+  - {id: "ma-xiangzhi"}
+  - {id: "guo-yourui"}
+  - {id: "wang-jiahe"}
+  - {id: "jia-maosheng"}
+  - {id: "yang-xicheng"}
+  - {id: "li-zhangzhi"}
+  - {id: "liu-zhicheng"}
+  - {id: "zhang-ruiqing"}
+  - {id: "yang-qishun"}
+  - {id: "yang-qiyuan"}
+  - {id: "yang-qishou"}
+  - {id: "jin-hongguang"}
+  - {id: "zhen-wenliang"}
+  - {id: "yun-zengling"}
+  - {id: "pan-jinqing"}
+  - {id: "qiu-bisong"}
+  - {id: "xue-zhenhe"}
+  - {id: "feng-dianxi"}
+  - {id: "li-zhanqing"}
+  - {id: "li-zhanhua"}
+  - {id: "liu-xinsheng"}
+  - {id: "wang-dequan"}
+  - {id: "wang-decai"}
+  - {id: "xiao-fenglin"}
+  - {id: "sun-shulin"}
+  - {id: "liu-runsheng"}
+  - {id: "qi-aiguo"}
+  - {id: "gu-jinsheng"}
+  - {id: "wang-deqiang"}
+  - {id: "wang-fu"}
+  - {id: "liu-futang"}
+  - {id: "wang-daqun"}
+  - {id: "lyu-xinmin"}
+  - {id: "huang-shuxiang"}
+  - {id: "yang-guopei"}
+  - {id: "liu-lin"}
+  - {id: "ma-mingyuan"}
+  - {id: "cheng-guosheng"}
+  - {id: "zhong-xinzhang"}
+  - {id: "liu-han"}
+  - {id: "li-jing-3"}
+  - {id: "cao-xuefeng"}
+  - {id: "tang-pingshun"}
+  - {id: "yue-leji"}
+  - {id: "zhai-xiya"}
+  - {id: "qiao-zhandi"}
+  - {id: "feng-kewei"}
+  - {id: "ma-guodong"}
+  - {id: "jiang-tonghui"}
+  - {id: "zhu-shoujun"}
+  - {id: "gao-jingtian"}
+  - {id: "liu-zonglin"}
+  - {id: "lyu-shushan"}
+  - {id: "peng-lianyun"}
+  - {id: "gao-bin"}
+  - {id: "wang-yimin"}
+  - {id: "zi-anchun"}
+  - {id: "tang-jinzhong"}
+  - {id: "tang-tianyin"}
+  - {id: "wang-wending"}
+  - {id: "wang-ruyi"}
+  - {id: "wang-baoyi"}
+  - {id: "wang-jianle"}
+  - {id: "wei-yuebin"}
+  - {id: "wang-jianshe"}
+  - {id: "wang-junkui"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
-  - {teacher: "shi-hongsheng", student: "zhang-wencheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
+  - {teacher: "shi-hongsheng", student: "zhang-wencheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei. Also: wx-dichuan-baiyuan-beijing (the three students were cousins)."}
   - {teacher: "shi-hongsheng", student: "ma-xiaohe", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
   - {teacher: "lu-yunqing", student: "qi-xin", kind: "uncertain", source: "s25", note: "Disputed. Some Qi practitioners doubt Qi Xin learned from Lu Yunqing [S25]."}
   - {teacher: "ma-fengtu", student: "ma-yue", kind: "student", source: "cdk-ma-family", note: "Family. His son; teaching is not stated separately."}
@@ -337,3 +419,81 @@ links:
   - {teacher: "situ-xuankong", student: "bai-yunfeng", kind: "legendary", source: "kftc-2016-02", note: "Bai Yunfeng (\"White Cloud Peak\", also Bai Yufeng) was \"supposedly\" his main disciple."}
   - {teacher: "bai-yunfeng", student: "gu-zhidao", kind: "legendary", source: "kftc-2016-02", note: "A Daoist monk who \"perhaps\" travelled to Wei in Shandong and took Gu Zhidao as disciple in the Shunzhi reign."}
   - {teacher: "guo-changsheng", student: "cao-yanhai", kind: "student", source: "kftc-2015-10", note: "\"Guo the Sparrow\" taught him Tongbi, Pigua, the miao broadsword and stick (Lucas Christopoulos's article)."}
+  - {teacher: "shi-hongsheng", student: "han-dongyi-2", kind: "student", source: "wx-dichuan-baiyuan-beijing", note: "The three were cousins."}
+  - {teacher: "shi-hongsheng", student: "liu-ziying", kind: "student", source: "wx-dichuan-baiyuan-beijing", note: "The three were cousins."}
+  - {teacher: "zhang-wencheng", student: "liu-baoming", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "zhang-wencheng", student: "ma-deshan-2", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "zhang-wencheng", student: "yu-zhenshan", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "zhang-wencheng", student: "li-zhendong", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "zhang-wencheng", student: "ma-xiangzhi", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "zhang-wencheng", student: "guo-yourui", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "liu-baoming", student: "ma-deshan-2", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "liu-baoming", student: "wang-jiahe", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "liu-baoming", student: "jia-maosheng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "liu-baoming", student: "yang-xicheng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "liu-baoming", student: "li-zhangzhi", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "liu-baoming", student: "liu-zhicheng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "zhang-ruiqing", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "yang-qishun", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "yang-qiyuan", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "yang-qishou", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "jin-hongguang", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "zhen-wenliang", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "yun-zengling", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "pan-jinqing", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "qiu-bisong", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "xue-zhenhe", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "feng-dianxi", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "li-zhanqing", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "li-zhanhua", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "liu-xinsheng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "wang-dequan", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "wang-decai", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "xiao-fenglin", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "sun-shulin", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "liu-runsheng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "qi-aiguo", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "gu-jinsheng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "wang-deqiang", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "wang-fu", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "liu-futang", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "wang-daqun", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "lyu-xinmin", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "huang-shuxiang", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "yang-guopei", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "liu-lin", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "ma-mingyuan", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "cheng-guosheng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "zhong-xinzhang", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "liu-han", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "li-jing-3", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "cao-xuefeng", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "tang-pingshun", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "yue-leji", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "zhai-xiya", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "qiao-zhandi", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "feng-kewei", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "ma-guodong", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "jiang-tonghui", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "zhu-shoujun", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "gao-jingtian", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "liu-zonglin", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "lyu-shushan", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "peng-lianyun", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "yang-qishun", student: "gao-bin", kind: "student", source: "wx-dichuan-baiyuan-beijing"}
+  - {teacher: "ma-deshan-2", student: "wang-yimin", kind: "student", source: "wx-dichuan-baiyuan-beijing", note: "In 1971 Yang Qishun accepted them on his teacher Ma Deshan's behalf, as they were near his own age."}
+  - {teacher: "ma-deshan-2", student: "zi-anchun", kind: "student", source: "wx-dichuan-baiyuan-beijing", note: "In 1971 Yang Qishun accepted them on his teacher Ma Deshan's behalf, as they were near his own age."}
+  - {teacher: "tang-jinzhong", student: "tang-tianyin", kind: "student", source: "wx-weiyuebin-simian-bafang", note: "The chart draws them as the twelfth generation under him (eleventh)."}
+  - {teacher: "tang-jinzhong", student: "wang-wending", kind: "student", source: "wx-weiyuebin-simian-bafang", note: "The chart draws them as the twelfth generation under him (eleventh)."}
+  - {teacher: "tang-tianyin", student: "wang-ruyi", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "wang-wending", student: "wang-ruyi", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "tang-tianyin", student: "wang-baoyi", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "wang-wending", student: "wang-baoyi", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "tang-tianyin", student: "wang-jianle", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "wang-wending", student: "wang-jianle", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "tang-tianyin", student: "wei-yuebin", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "wang-wending", student: "wei-yuebin", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "tang-tianyin", student: "wang-jianshe", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "wang-wending", student: "wang-jianshe", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "tang-tianyin", student: "wang-junkui", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "wang-wending", student: "wang-junkui", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
