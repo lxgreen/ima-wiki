@@ -2317,6 +2317,7 @@ people:
   - {id: "li-longfei", name: "Li Longfei", alsoKnownAs: ["李龙飞"]}
   - {id: "li-mengrui", name: "Li Mengrui", alsoKnownAs: ["李梦瑞"]}
   - {id: "li-qingwen", name: "Li Qingwen", alsoKnownAs: ["李清文"]}
+  - {id: "li-renping", name: "Li Renping", alsoKnownAs: ["李仁平"]}
   - {id: "li-shiqing-2", name: "Li Shiqing", alsoKnownAs: ["李石清"]}
   - {id: "li-shuting", name: "Li Shuting", alsoKnownAs: ["李书亭"]}
   - {id: "li-tianji-2", name: "Li Tianji", alsoKnownAs: ["李天冀"]}
@@ -2340,6 +2341,7 @@ people:
   - {id: "li-yongqing-2", name: "Li Yongqing", alsoKnownAs: ["李永清"]}
   - {id: "li-yuehua", name: "Li Yuehua", alsoKnownAs: ["李月华"]}
   - {id: "li-yulin-2", name: "Li Yulin", alsoKnownAs: ["李玉林"]}
+  - {id: "li-yunzhong", name: "Li Yunzhong", alsoKnownAs: ["李允中"]}
   - {id: "li-zhangxu", name: "Li Zhangxu", alsoKnownAs: ["李长续"]}
   - {id: "li-zhangzhi", name: "Li Zhangzhi", alsoKnownAs: ["李长治"]}
   - {id: "li-zhanheng", name: "Li Zhanheng", alsoKnownAs: ["李占恒"]}
@@ -2438,6 +2440,7 @@ people:
   - {id: "lyu-shushan", name: "Lyu Shushan", alsoKnownAs: ["吕树山"]}
   - {id: "lyu-weifang", name: "Lyu Weifang", alsoKnownAs: ["吕维芳"]}
   - {id: "lyu-xinmin", name: "Lyu Xinmin", alsoKnownAs: ["吕新民"]}
+  - {id: "lyu-xueming", name: "Lyu Xueming", alsoKnownAs: ["吕学铭"], born: 1928, died: 2006, yearsSource: "baguazhang/zhihu-tianjin-jingye-guoji"}
   - {id: "lyu-zhenjun", name: "Lyu Zhenjun", alsoKnownAs: ["吕振军"]}
   - {id: "lyu-zhiyong", name: "Lyu Zhiyong", alsoKnownAs: ["吕志勇"]}
   - {id: "lyu-zhongyuan", name: "Lyu Zhongyuan", alsoKnownAs: ["吕忠原"]}
@@ -5930,7 +5933,7 @@ people:
   - {id: "cheng-tinhung", name: "Cheng Tin Hung", alsoKnownAs: ["Zheng Tianxiong", "鄭天雄"], born: 1930, died: 2005, yearsSource: "taijiquan/wp-cheng-tin-hung"}
   - {id: "cheng-wingkwong", name: "Cheng Wingkwong", alsoKnownAs: ["鄭榮光"]}
   - {id: "cheng-yougong", name: "Cheng Yougong", alsoKnownAs: ["程有功"]}
-  - {id: "cheng-youlong", name: "Cheng Youlong", alsoKnownAs: ["程有龙", "Cheng Haiting"], born: 1875, died: 1928, yearsSource: "baguazhang/rsf-was-sparring-yang-lu"}
+  - {id: "cheng-youlong", name: "Cheng Youlong", alsoKnownAs: ["程有龙", "Cheng Haiting"], born: 1875, died: 1928, yearsSource: "baguazhang/rsf-was-sparring-yang-lu", otherYears: [{born: 1872, sources: ["baguazhang/zhihu-tianjin-jingye-guoji"]}]}
   - {id: "cheng-yousheng", name: "Cheng Yousheng", alsoKnownAs: ["程有生"]}
   - {id: "cheng-youxin", name: "Cheng Youxin", alsoKnownAs: ["程有信", "Cheng Shouting", "程寿亭"], born: 1895, died: 1970, yearsSource: "baguazhang/bdbk-cheng-youxin"}
   - {id: "cheng-zongyou", name: "Cheng Zongyou", alsoKnownAs: ["程宗猷", "程沖斗", "Cheng Chongdou"], born: 1561, died: 1636, yearsSource: "wd-Q3667123"}
@@ -6465,7 +6468,7 @@ people:
       - {text: "From 1926 taught kung fu in Nanjing, where he helped create forms combining Bagua, Xingyi and tai chi.", sources: [wp-jiang-rongqiao]}
   - {id: "jiang-wanhe", name: "Jiang Wanhe", alsoKnownAs: ["蒋万和"]}
   - {id: "jiang-wanliang", name: "Jiang Wanliang", alsoKnownAs: ["蒋万良"]}
-  - {id: "jiang-xinshan", name: "Jiang Xinshan"}
+  - {id: "jiang-xinshan", name: "Jiang Xinshan", alsoKnownAs: ["蒋馨山"], born: 1890, died: 1982, yearsSource: "baguazhang/zhihu-tianjin-jingye-guoji"}
   - {id: "jiang-yuhe", name: "Jiang Yuhe", alsoKnownAs: ["姜玉和"]}
   - {id: "jiao-huanrong", name: "Jiao Huanrong"}
   - {id: "jie-kon-sieuw", name: "Jie Kon Sieuw", alsoKnownAs: ["余官秀"]}
@@ -7204,7 +7207,7 @@ people:
   - {id: "song-shide", name: "Song Shide", alsoKnownAs: ["宋世德"], born: 1857, died: 1921, yearsSource: "xingyi-xinyi/bdbk-song-shide"}
   - {id: "song-shirong", name: "Song Shirong", alsoKnownAs: ["宋世荣"], born: 1849, died: 1927, yearsSource: "xingyi-xinyi/zhwp-song-shirong"}
   - {id: "song-tielin", name: "Song Tielin", alsoKnownAs: ["宋铁麟", "Song Guoxiang"], born: 1885, died: 1978, yearsSource: "xingyi-xinyi/bdbk-song-tielin"}
-  - {id: "song-weiyi", name: "Song Weiyi"}
+  - {id: "song-weiyi", name: "Song Weiyi", alsoKnownAs: ["宋唯一"]}
   - {id: "song-yanbiao", name: "Song Yanbiao", alsoKnownAs: ["宋晏彪"]}
   - {id: "song-yiren", name: "Song Yiren", alsoKnownAs: ["宋益人"]}
   - {id: "song-yongxiang", name: "Song Yongxiang", alsoKnownAs: ["宋永祥"]}
@@ -7509,7 +7512,7 @@ people:
       - {text: "Moved to Shanghai in 1928 and founded the Jianquan Taijiquan Association in 1935.", sources: [wp-wu-jianquan]}
   - {id: "wu-jiaopeng", name: "Wu Jiaopeng", alsoKnownAs: ["Wu Jiao Peng", "伍教鹏"], born: 1908, died: 1990, yearsSource: "wudang/kfm-wudang-taijiquan-vs-wu-style"}
   - {id: "wu-jie", name: "Wu Jie", alsoKnownAs: ["武杰"]}
-  - {id: "wu-junshan", name: "Wu Junshan", alsoKnownAs: ["吳俊山"]}
+  - {id: "wu-junshan", name: "Wu Junshan", alsoKnownAs: ["吳俊山", "吴峻山"]}
   - {id: "wu-kam-chuen", name: "Wu Kam Chuen", alsoKnownAs: ["Wu Kam Chun"]}
   - {id: "wu-kam-sing", name: "Wu Kam-sing", alsoKnownAs: ["胡金星"]}
   - {id: "wu-kunshan", name: "Wu Kunshan", alsoKnownAs: ["吳崑山"]}
