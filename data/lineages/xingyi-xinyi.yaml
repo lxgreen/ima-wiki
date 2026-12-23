@@ -2250,6 +2250,11 @@ sources:
     published: "WeChat account 炼拳纪与修行手札, 2026-04-30"
     foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E4%BF%9D%E5%AE%9A%E7%99%BD%E8%A5%BF%E5%9B%AD%E4%BC%A0%E5%BD%A2%E6%84%8F%E6%8B%B3%E6%BA%AF%E6%BA%90"
     changes: "Read on 2026-12-23 in Chrome (whole article text). The article draws on what the Qi brothers' family says and on Tong Xudong's chronicle of Sun Lutang. Facts only."
+  - id: "wx-xianshan-wang-guoliang"
+    title: "戴氏心意拳｜清徐王国良先生心意拳支系介绍 (Dai xinyiquan: the branch of Wang Guoliang of Qingxu)"
+    published: "WeChat account 易时光文化, by 仙山武术俱乐部 (Xianshan Martial Arts Club), 2022-11-08"
+    foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E6%B8%85%E5%BE%90%E7%8E%8B%E5%9B%BD%E8%89%AF%E5%85%88%E7%94%9F%E5%BF%83%E6%84%8F%E6%8B%B3%E6%94%AF%E7%B3%BB%E4%BB%8B%E7%BB%8D"
+    changes: "Read on 2026-12-23 in Chrome (whole article text). Written by the club of Wang Guoliang's daughter, a seventh-generation member, so it is a member's own account. Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3947,6 +3952,107 @@ people:
   - {id: "qi-yuzeng"}
   - {id: "zhao-zhenyao"}
   - {id: "li-bingchen-2"}
+  - {id: "sun-shulun"}
+  - {id: "ma-peide"}
+  - {id: "dai-hongxiong"}
+  - {id: "ma-shilong"}
+  - {id: "yan-desheng"}
+  - {id: "guo-yuntian"}
+  - {id: "liu-huanying"}
+  - {id: "wang-dewei"}
+  - {id: "wang-yuansheng"}
+  - {id: "yan-yonggang"}
+  - {id: "guan-zhangsheng"}
+  - {id: "du-lilin"}
+  - {id: "wang-guiming"}
+  - {id: "yang-duiqiang"}
+  - {id: "jia-yongtang"}
+  - {id: "jiang-rongle"}
+  - {id: "shi-xiongwei"}
+  - {id: "yue-chenggang"}
+  - {id: "cao-zhanqian"}
+  - {id: "xue-xie"}
+  - {id: "wang-haiying"}
+  - {id: "wang-xianmei"}
+  - {id: "wang-quanfu"}
+  - {id: "wang-kun"}
+  - {id: "chen-yongchi"}
+  - {id: "zhang-xiao"}
+  - {id: "wang-jiawei"}
+  - {id: "guo-haochen"}
+  - {id: "chen-jingwen"}
+  - {id: "xue-ping"}
+  - {id: "xue-jia"}
+  - {id: "yang-haoyu"}
+  - {id: "gao-qingxuan"}
+  - {id: "shi-xiaofei"}
+  - {id: "zhang-chenxi"}
+  - {id: "zhang-yunfeng"}
+  - {id: "zhang-chencan"}
+  - {id: "gao-xiaoxuan"}
+  - {id: "gao-shuoxuan"}
+  - {id: "wang-qichao"}
+  - {id: "wang-linlong"}
+  - {id: "liu-haowei"}
+  - {id: "li-wanshu"}
+  - {id: "wang-yitao"}
+  - {id: "wang-jiarong"}
+  - {id: "gao-hongli"}
+  - {id: "shi-hongrui"}
+  - {id: "bu-jinyu"}
+  - {id: "zhang-zhenyu"}
+  - {id: "zhang-chenwei"}
+  - {id: "wang-zhenghao"}
+  - {id: "gao-shixiong"}
+  - {id: "chang-yuqi"}
+  - {id: "chang-jingqi"}
+  - {id: "wang-jingbo"}
+  - {id: "wang-chaowei"}
+  - {id: "wang-haowei"}
+  - {id: "liu-xuyang"}
+  - {id: "lei-xiangyao"}
+  - {id: "feng-baiyujun"}
+  - {id: "bai-hongrong"}
+  - {id: "chang-suxian"}
+  - {id: "xue-wenyi"}
+  - {id: "li-binggang"}
+  - {id: "wang-yuyang"}
+  - {id: "hu-zixuan"}
+  - {id: "cui-rui"}
+  - {id: "su-he"}
+  - {id: "zhang-jing-2"}
+  - {id: "dong-xingyi"}
+  - {id: "wang-qichen"}
+  - {id: "cheng-long"}
+  - {id: "jia-juezhen"}
+  - {id: "wu-xiao"}
+  - {id: "zhang-yuhao"}
+  - {id: "ding-jiaqi"}
+  - {id: "zhai-zhenyu"}
+  - {id: "zhao-chenkai"}
+  - {id: "chai-huipeng"}
+  - {id: "gao-kai"}
+  - {id: "li-jingyi"}
+  - {id: "zhang-yuhang"}
+  - {id: "zhang-yuxin"}
+  - {id: "gao-yujie"}
+  - {id: "jia-yizhi"}
+  - {id: "zhang-zhiyong"}
+  - {id: "pan-xinlei"}
+  - {id: "ma-fei"}
+  - {id: "pang-zhibin"}
+  - {id: "sun-rongru"}
+  - {id: "shen-ziqi"}
+  - {id: "cao-yaqin"}
+  - {id: "zhang-longshi"}
+  - {id: "li-jie"}
+  - {id: "zhang-biao-2"}
+  - {id: "yan-zhaohe"}
+  - {id: "guo-liangwei"}
+  - {id: "guo-yupeng"}
+  - {id: "jin-fengze"}
+  - {id: "gao-yang"}
+  - {id: "wang-yazhi"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -3965,13 +4071,13 @@ links:
   - {teacher: dai-erlu, student: dai-dalu, kind: exchange, note: Arrows in both directions.}
   - {teacher: dai-dalu, student: guo-weihan, kind: exchange, note: Arrows in both directions.}
   - {teacher: guo-weihan, student: li-luoneng, kind: disciple, note: "Also: cfi-guo-weihan (Disputed. The Dai family practitioners' reading [cfi-guo-weihan]; one of three readings)."}
-  - {teacher: dai-erlu, student: li-luoneng, kind: informal, stance: {bj-li-luoneng: supports, cfi-guo-weihan: disputes}, note: "Arrow marked \"Written on Che Yizhai's gravestone\". Also: bj-li-luoneng (taught by Dai Erlu, made his successor in 1855). Also: cfi-guo-weihan (Disputed. The Shanxi (Taigu) reading, which the article calls very possible; its only hard evidence is Che Yizhai's 1925 memorial tablet)."}
-  - {teacher: dai-erlu, student: dai-liangdong, kind: disciple, note: "Also: cfi-dai-history (to his nephew)."}
-  - {teacher: dai-erlu, student: dai-wuchang, kind: disciple, note: "Also: cfi-dai-history (to his son)."}
+  - {teacher: dai-erlu, student: li-luoneng, kind: informal, stance: {bj-li-luoneng: supports, cfi-guo-weihan: disputes, wx-xianshan-wang-guoliang: supports}, note: "Arrow marked \"Written on Che Yizhai's gravestone\". Also: bj-li-luoneng (taught by Dai Erlu, made his successor in 1855). Also: cfi-guo-weihan (Disputed. The Shanxi (Taigu) reading, which the article calls very possible; its only hard evidence is Che Yizhai's 1925 memorial tablet). Also: wx-xianshan-wang-guoliang (From 1836, for ten years, at Xiaohan village; he later rode as an escort with his teacher)."}
+  - {teacher: dai-erlu, student: dai-liangdong, kind: disciple, note: "Also: cfi-dai-history (to his nephew). Also: wx-xianshan-wang-guoliang (A clan uncle who was also his student)."}
+  - {teacher: dai-erlu, student: dai-wuchang, kind: disciple, note: "Also: cfi-dai-history (to his son). Also: wx-xianshan-wang-guoliang (His son)."}
   - {teacher: dai-erlu, student: che-yizhai, kind: uncertain, note: "The chart itself marks this line \"???\"."}
-  - {teacher: dai-liangdong, student: dai-kui, kind: disciple, note: "Also: dxy-baotou (Ren Dahua's account: Dai Liangdong was Dai Kui's father, who had learned from Dai Erlu in his old age; the China From Inside history names Dai Wuchang as the father). Also: bdbk-dai-kui (his father)."}
+  - {teacher: dai-liangdong, student: dai-kui, kind: disciple, note: "Also: dxy-baotou (Ren Dahua's account: Dai Liangdong was Dai Kui's father, who had learned from Dai Erlu in his old age; the China From Inside history names Dai Wuchang as the father). Also: bdbk-dai-kui (his father). Also: wx-xianshan-wang-guoliang (His only son)."}
   - {teacher: dai-wuchang, student: dai-kui, kind: disciple, note: "Also: cfi-dai-history (to his only son)."}
-  - {teacher: "dai-kui", student: "wang-yinghai", kind: "disciple", note: "Also: cfi-three-fists (Wang Zhonglian is called Dai Kui's grandstudent). Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: rsf-interview-ren-da-hua (Dai Zhi Qiang)."}
+  - {teacher: "dai-kui", student: "wang-yinghai", kind: "disciple", note: "Also: cfi-three-fists (Wang Zhonglian is called Dai Kui's grandstudent). Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: rsf-interview-ren-da-hua (Dai Zhi Qiang). Also: wx-xianshan-wang-guoliang (from the age of fifteen)."}
   - {teacher: dai-kui, student: wang-guoan, kind: disciple}
   - {teacher: dai-kui, student: peng-tingjun, kind: disciple}
   - {teacher: dai-kui, student: yue-guining, kind: disciple, confidence: medium, note: "One of the two lines that reach Dai Kui from above runs on through his box to Yue Guining; it may instead come from Dai Liangdong."}
@@ -3987,8 +4093,8 @@ links:
   - {teacher: ai-bao, student: ma-sanyuan, kind: disciple, confidence: medium, note: "Ai Bao, Ma Sanyuan, Sun He, Ding Si, Lu Jinliang and Lu Qingkui stand on one vertical line; read here as a chain, teacher to student."}
   - {teacher: ma-sanyuan, student: sun-he, kind: disciple, confidence: medium}
   - {teacher: sun-he, student: ding-si, kind: disciple, confidence: medium}
-  - {teacher: ding-si, student: lu-jinliang, kind: disciple, confidence: medium}
-  - {teacher: lu-jinliang, student: lu-qingkui, kind: disciple, confidence: medium}
+  - {teacher: ding-si, student: lu-jinliang, kind: disciple, confidence: medium, note: "Also: tydao-xinyiquan (The page lists the line in this order)."}
+  - {teacher: lu-jinliang, student: lu-qingkui, kind: disciple, confidence: medium, note: "Also: tydao-xinyiquan (The page lists the line in this order)."}
   - {teacher: ma-xing, student: liu-wanyi, kind: disciple, note: "Also: cfi-xinyi-liuhe."}
   - {teacher: "ma-xing", student: "me-meihu", kind: "disciple", note: "Also: cfi-xinyi-liuhe (to his son Ma Meihu). Also: xy-chuanxin (Figure 1-3, the line of Ma Xing)."}
   - {teacher: "me-meihu", student: "liu-wanyi", kind: "student", note: "Dashed arrow. Also: cfi-xinyi-liuhe (his cousin). Also: xy-chuanxin (Figure 1-3, the line of Ma Xing; The figure draws Liu Wanyi under Ma Meihu, not under Ma Xing)."}
@@ -4378,7 +4484,7 @@ links:
   - {teacher: niu-xixian, student: guo-weihan, kind: uncertain, source: cfi-guo-weihan, note: "Disputed. Gao Jiangheng's account (Shijiadian, 1841); unverified."}
   - {teacher: li-zheng, student: guo-weihan, kind: uncertain, source: cfi-guo-weihan, note: Disputed. An oral account given by Gao Jiangheng; unverified.}
   - {teacher: dai-wuchang, student: dai-hongxun, kind: student, source: cfi-dai-history, note: Family. Nephew of Dai Wuchang.}
-  - {teacher: dai-kui, student: ma-erniu, kind: disciple, source: cfi-guo-weihan, note: "Also: dxy-rong-xianggeng (accepted in Suiyuan in 1929). Also: dxy-wang-yinghai (one of his Baotou students). Also: dxy-yue-cunming. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
+  - {teacher: dai-kui, student: ma-erniu, kind: disciple, source: cfi-guo-weihan, note: "Also: dxy-rong-xianggeng (accepted in Suiyuan in 1929). Also: dxy-wang-yinghai (one of his Baotou students). Also: dxy-yue-cunming. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
   - {teacher: li-luoneng, student: li-guangheng, kind: uncertain, source: cfi-guo-weihan, note: "Disputed. Rests on the book Xinyi Jingyi, which the article says cannot be checked. Also: zhwp-li-luoneng, bdbk-he-yunheng."}
   - {teacher: guo-weihan, student: guo-saner, kind: disciple, source: cfi-guo-weihan}
   - {teacher: guo-weihan, student: cheng-da, kind: disciple, source: cfi-guo-weihan}
@@ -4394,7 +4500,7 @@ links:
   - {teacher: fan-jiayuan, student: lu-hui, kind: student, source: cfi-guo-weihan}
   - {teacher: fan-jiayuan, student: guo-yingchang, kind: student, source: cfi-guo-weihan}
   - {teacher: fan-jiayuan, student: guo-yingsheng, kind: student, source: cfi-guo-weihan}
-  - {teacher: dai-kui, student: duan-xifu, kind: student, source: cfi-three-fists, note: "Duan Xifu's disciple Huo Yongli is called Dai Kui's grandstudent. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
+  - {teacher: dai-kui, student: duan-xifu, kind: student, source: cfi-three-fists, note: "Duan Xifu's disciple Huo Yongli is called Dai Kui's grandstudent. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
   - {teacher: duan-xifu, student: huo-yongli, kind: disciple, source: cfi-three-fists}
   - {teacher: wang-yinghai, student: wang-zhonglian, kind: student, source: cfi-three-fists, note: Family. Son of Wang Yinghai.}
   - {teacher: ji-longfeng, student: ma-xueli, kind: legendary, source: cfi-xinyi-liuhe, note: A popular story; the article says the tie is not clear. Ma's Luoyang descendants name an unknown wandering master instead.}
@@ -4531,7 +4637,7 @@ links:
   - {teacher: "hu-yaozhen", student: "zhang-baoyang", kind: "other-art", source: "rsf-zhang-baoyang", note: "Daoist neigong; Wang Jiwu sent him."}
   - {teacher: "wang-jiwu", student: "he-shouqi", kind: "disciple", source: "rsf-zhang-baoyang"}
   - {teacher: "he-shouqi", student: "wang-deli", kind: "disciple", source: "rsf-zhang-baoyang"}
-  - {teacher: "wang-yinghai", student: "wang-guoliang", kind: "disciple", source: "rsf-wang-guoliang"}
+  - {teacher: "wang-yinghai", student: "wang-guoliang", kind: "disciple", source: "rsf-wang-guoliang", note: "Also: wx-xianshan-wang-guoliang (from 1956, his first disciple)."}
   - {teacher: "liu-weixiang", student: "chang-tung-sheng", kind: "student", source: "rsf-chang-tung-sheng", note: "Written Liu Erbiao; johnwang gives him as Liu Weixiang, called Liu Erbiaozi. Also: rsf-think-about-this-taiji."}
   - {teacher: "teng-yun-feng", student: "rose-li", kind: "disciple", source: "rsf-rose-li"}
   - {teacher: "li-cunyi", student: "gao-yisheng", kind: "disciple", source: "rsf-zhang-junfeng", note: "kenneth fish: accepted at Li Cunyi's door, though he learned from Zhou Yuxiang."}
@@ -4605,20 +4711,20 @@ links:
   - {teacher: "wang-xiangzhai", student: "hong-lianshun", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-yiquan. In 1937, after losing three trials, he brought his students to Wang [bdbk-yiquan]."}
   - {teacher: "wang-xiangzhai", student: "dou-shiming", kind: "student", source: "zhwp-wang-xiangzhai", note: "Also: masters-chart. Also: bdbk-yiquan, bdbk-dou-shiming. An indoor disciple from 1940, given the name Zhirong [bdbk-dou-shiming]."}
   - {teacher: "hong-lianshun", student: "yao-zongxun", kind: "student", source: "zhwp-yao-zongxun", note: "His first xingyi teacher, before Wang Xiangzhai. Also: masters-chart."}
-  - {teacher: "dai-kui", student: "gao-shengzhen", kind: "disciple", source: "dxy-gao-shengzhen", note: "Accepted in 1910 at Lu Village, the first disciple of another surname, at 16. Also: dxy-wang-yinghai (an early student). Also: dxy-zhongxian-wu. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
+  - {teacher: "dai-kui", student: "gao-shengzhen", kind: "disciple", source: "dxy-gao-shengzhen", note: "Accepted in 1910 at Lu Village, the first disciple of another surname, at 16. Also: dxy-wang-yinghai (an early student). Also: dxy-zhongxian-wu. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
   - {teacher: "dai-kui", student: "chen-yundiao", kind: "student", source: "dxy-gao-shengzhen", note: "Gao Shengzhen's junior martial brother; went to Shenyang about 1926."}
   - {teacher: "dai-kui", student: "lu-yi", kind: "student", source: "dxy-gao-shengzhen", note: "Gao Shengzhen's junior martial brother."}
-  - {teacher: "dai-kui", student: "yuan-desheng", kind: "student", source: "dxy-gao-shengzhen", note: "Gao Shengzhen's junior martial brother."}
-  - {teacher: "dai-kui", student: "yue-yunzhong", kind: "disciple", source: "dxy-rong-xianggeng", note: "Accepted in Qi county in 1931; had practised Gongli Quan. Also: dxy-gao-shengzhen. Also: dxy-sun-yukui. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
-  - {teacher: "dai-kui", student: "shi-xiongba", kind: "disciple", source: "dxy-rong-xianggeng", note: "Began in Suiyuan in 1927–1928, as an aide to Shang Zhen. Also: dxy-wang-yinghai. Also: dxy-shi-xiongba. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
+  - {teacher: "dai-kui", student: "yuan-desheng", kind: "student", source: "dxy-gao-shengzhen", note: "Gao Shengzhen's junior martial brother. Also: wx-xianshan-wang-guoliang."}
+  - {teacher: "dai-kui", student: "yue-yunzhong", kind: "disciple", source: "dxy-rong-xianggeng", note: "Accepted in Qi county in 1931; had practised Gongli Quan. Also: dxy-gao-shengzhen. Also: dxy-sun-yukui. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
+  - {teacher: "dai-kui", student: "shi-xiongba", kind: "disciple", source: "dxy-rong-xianggeng", note: "Began in Suiyuan in 1927–1928, as an aide to Shang Zhen. Also: dxy-wang-yinghai. Also: dxy-shi-xiongba. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
   - {teacher: "dai-kui", student: "ren-rong", kind: "disciple", source: "dxy-rong-xianggeng", note: "One of five disciples in Baotou from 1939. Also: dxy-baotou."}
-  - {teacher: "dai-kui", student: "ren-dahua", kind: "disciple", source: "dxy-rong-xianggeng", note: "One of five disciples in Baotou from 1939. Also: dxy-baotou. Also: dxy-ren-dahua. Also: dxy-wang-yinghai. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
+  - {teacher: "dai-kui", student: "ren-dahua", kind: "disciple", source: "dxy-rong-xianggeng", note: "One of five disciples in Baotou from 1939. Also: dxy-baotou. Also: dxy-ren-dahua. Also: dxy-wang-yinghai. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
   - {teacher: "dai-kui", student: "li-lanxiu", kind: "disciple", source: "dxy-rong-xianggeng", note: "One of five disciples in Baotou from 1939; from Shandong. Also: dxy-baotou. Also: dxy-sun-yukui."}
   - {teacher: "dai-kui", student: "ge-dengfu", kind: "disciple", source: "dxy-rong-xianggeng", note: "One of five disciples in Baotou from 1939; from Beijing. Also: dxy-baotou (as Ge Yunpu)."}
   - {teacher: "dai-kui", student: "zhang-yuchen", kind: "disciple", source: "dxy-rong-xianggeng", note: "One of five disciples in Baotou from 1939; from Tianjin. Also: dxy-baotou. Also: dxy-sun-yukui."}
   - {teacher: "dai-kui", student: "guo-yingtian", kind: "disciple", source: "dxy-rong-xianggeng", note: "Of Fanshi. Also: dxy-wang-yinghai. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
-  - {teacher: "dai-kui", student: "wang-buchang", kind: "disciple", source: "dxy-rong-xianggeng", note: "In Dai Kui's last years. Also: dxy-wang-yinghai. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
-  - {teacher: "dai-kui", student: "tian-jiuyuan", kind: "disciple", source: "dxy-tian-ruwen", note: "Dai Kui spent his last years in his house in Xiaoyi village. Also: dxy-wang-yinghai. Also: bdbk-dai-kui, zhwp-xinyi-liuhe."}
+  - {teacher: "dai-kui", student: "wang-buchang", kind: "disciple", source: "dxy-rong-xianggeng", note: "In Dai Kui's last years. Also: dxy-wang-yinghai. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
+  - {teacher: "dai-kui", student: "tian-jiuyuan", kind: "disciple", source: "dxy-tian-ruwen", note: "Dai Kui spent his last years in his house in Xiaoyi village. Also: dxy-wang-yinghai. Also: bdbk-dai-kui, zhwp-xinyi-liuhe. Also: wx-xianshan-wang-guoliang."}
   - {teacher: "dai-kui", student: "tian-ruwen", kind: "student", source: "dxy-tian-ruwen", note: "Tian Jiuyuan's son; learned from Dai Kui in their house."}
   - {teacher: "dai-kui", student: "sun-yukui", kind: "disciple", source: "dxy-sun-yukui", note: "In Baotou."}
   - {teacher: "ren-rong", student: "ren-dahua", kind: "student", source: "dxy-ren-dahua", note: "Family. His elder brother; Fan family Xinyi Liuhe Quan first. Also: dxy-baotou."}
@@ -5375,8 +5481,6 @@ links:
   - {teacher: "li-cunyi", student: "wang-junchen", kind: "student", source: "hk01-74168", note: "Named among his best-known students."}
   - {teacher: "li-cunyi", student: "ma-yutang", kind: "student", source: "hk01-74168", note: "Named among his best-known students."}
   - {teacher: "guo-yunshen", student: "shen-wanlin", kind: "student", source: "hk01-164535", note: "In middle age."}
-  - {teacher: "ding-si", student: "lu-jinliang", kind: "student", source: "tydao-xinyiquan", note: "The page lists the line in this order."}
-  - {teacher: "lu-jinliang", student: "lu-qingkui", kind: "student", source: "tydao-xinyiquan", note: "The page lists the line in this order."}
   - {teacher: "lu-ruifang", student: "li-youwei", kind: "student", source: "tydao-xinyiquan", note: "The page lists the line in this order."}
   - {teacher: "li-fuzhen", student: "wu-yushan", kind: "student", source: "wx-quancheng-li-fuzhen", note: "Among his core students. Also: wx-yishiguang-qiao-xingyi."}
   - {teacher: "li-fuzhen", student: "zhu-fugui", kind: "student", source: "wx-quancheng-li-fuzhen", note: "Among his core students. Also: wx-yishiguang-qiao-xingyi."}
@@ -5608,7 +5712,6 @@ links:
   - {teacher: "liu-jipo", student: "bai-xuefeng", kind: "student", source: "wx-yuanqi-nandian-zhang"}
   - {teacher: "liu-jipo", student: "li-jing-2", kind: "student", source: "wx-yuanqi-nandian-zhang"}
   - {teacher: "liu-kejian", student: "liu-xinlu", kind: "student", source: "wx-yuanqi-nandian-zhang"}
-  - {teacher: "song-shirong", student: "song-huchen", kind: "student", source: "wx-jiudalei-xu-fanzeng"}
   - {teacher: "xu-fanzeng", student: "liu-chaorui", kind: "student", source: "wx-jiudalei-xu-fanzeng"}
   - {teacher: "xu-fanzeng", student: "yang-zhizhong", kind: "student", source: "wx-jiudalei-xu-fanzeng"}
   - {teacher: "xu-fanzeng", student: "liu-shengxian", kind: "student", source: "wx-jiudalei-xu-fanzeng"}
@@ -5875,3 +5978,110 @@ links:
   - {teacher: "qi-jingquan", student: "qi-yuchi", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "His sons."}
   - {teacher: "qi-jingquan", student: "qi-yuzeng", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "His sons."}
   - {teacher: "zhao-zhenyao", student: "li-bingchen-2", kind: "student", source: "wx-lianquanji-bai-xiyuan"}
+  - {teacher: "dai-erlu", student: "jia-dajun", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "dai-erlu", student: "sun-shulun", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "dai-erlu", student: "ma-peide", kind: "student", source: "wx-xianshan-wang-guoliang", note: "The Iron-Head Monk of Shandong."}
+  - {teacher: "dai-liangdong", student: "dai-hongxiong", kind: "student", source: "wx-xianshan-wang-guoliang", note: "His nephew. The chart at the end prints the name 戴鸿勋."}
+  - {teacher: "dai-kui", student: "ma-shilong", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "dai-kui", student: "yan-desheng", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "dai-kui", student: "guo-yuntian", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "dai-kui", student: "liu-huanying", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "dai-kui", student: "wang-dewei", kind: "student", source: "wx-xianshan-wang-guoliang", note: "Father of Wang Quanfu. The chart at the end prints Wang Desheng 王德胜 (milk name Zhenxiang) and calls Wang Quanfu his second son."}
+  - {teacher: "gao-shengzhen", student: "wang-guoliang", kind: "student", source: "wx-xianshan-wang-guoliang", note: "Gave him pointers."}
+  - {teacher: "duan-xifu", student: "wang-guoliang", kind: "student", source: "wx-xianshan-wang-guoliang", note: "Gave him pointers."}
+  - {teacher: "wang-buchang", student: "wang-guoliang", kind: "student", source: "wx-xianshan-wang-guoliang", note: "Gave him pointers."}
+  - {teacher: "ma-erniu", student: "wang-guoliang", kind: "student", source: "wx-xianshan-wang-guoliang", note: "Gave him pointers."}
+  - {teacher: "wang-guoliang", student: "wang-yuansheng", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "yan-yonggang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "guan-zhangsheng", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "du-lilin", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "wang-guiming", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "yang-duiqiang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "jia-yongtang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "jiang-rongle", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "shi-xiongwei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "yue-chenggang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "cao-zhanqian", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "xue-xie", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-guoliang", student: "wang-haiying", kind: "student", source: "wx-xianshan-wang-guoliang", note: "His son, also called Wang Feiying 王飞鹰."}
+  - {teacher: "wang-guoliang", student: "wang-xianmei", kind: "student", source: "wx-xianshan-wang-guoliang", note: "His eldest daughter."}
+  - {teacher: "wang-quanfu", student: "wang-xianmei", kind: "student", source: "wx-xianshan-wang-guoliang", note: "Her uncle; the chart lists her as his disciple."}
+  - {teacher: "wang-yinghai", student: "wang-haiying", kind: "student", source: "wx-xianshan-wang-guoliang", note: "Taught him for over thirty years (1986–2008), as his grand-teacher."}
+  - {teacher: "wang-haiying", student: "wang-kun", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "chen-yongchi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "zhang-xiao", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-jiawei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "guo-haochen", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "chen-jingwen", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "xue-ping", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "xue-jia", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "yang-haoyu", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "gao-qingxuan", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "shi-xiaofei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "zhang-chenxi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "zhang-yunfeng", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "zhang-chencan", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "gao-xiaoxuan", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "gao-shuoxuan", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-qichao", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-linlong", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "liu-haowei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "li-wanshu", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-yitao", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-jiarong", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "gao-hongli", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "shi-hongrui", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "bu-jinyu", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "zhang-zhenyu", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "zhang-chenwei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-zhenghao", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "gao-shixiong", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "chang-yuqi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "chang-jingqi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-jingbo", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-chaowei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "wang-haowei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "liu-xuyang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "lei-xiangyao", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-haiying", student: "feng-baiyujun", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "bai-hongrong", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "chang-suxian", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "xue-wenyi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "li-binggang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "wang-yuyang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "hu-zixuan", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "cui-rui", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "su-he", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhang-jing-2", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "dong-xingyi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "wang-qichen", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "cheng-long", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "jia-juezhen", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "wu-xiao", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhang-yuhao", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "ding-jiaqi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhai-zhenyu", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhao-chenkai", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "chai-huipeng", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "gao-kai", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "li-jingyi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhang-yuhang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhang-yuxin", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "gao-yujie", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "jia-yizhi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhang-zhiyong", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "pan-xinlei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "ma-fei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "pang-zhibin", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "sun-rongru", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "shen-ziqi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "cao-yaqin", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhang-longshi", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "li-jie", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "zhang-biao-2", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "yan-zhaohe", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "guo-liangwei", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "guo-yupeng", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "jin-fengze", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "gao-yang", kind: "student", source: "wx-xianshan-wang-guoliang"}
+  - {teacher: "wang-xianmei", student: "wang-yazhi", kind: "student", source: "wx-xianshan-wang-guoliang"}
