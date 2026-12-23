@@ -1684,6 +1684,16 @@ sources:
     title: "\"劉宝貞\", Japanese Wikipedia"
     foundAt: "https://ja.wikipedia.org/wiki/%E5%8A%89%E5%AE%9D%E8%B2%9E"
     changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: his students Xiao Haibo, Liu Zhiqing and Ren Zhicheng; the article writes the name 劉宝貞 and notes 宝珍 on Dong Haichuan's stele."
+  - id: "hk01-530617"
+    title: "【名家】萬籟聲：「神腿」杜心五首徒　將隱秘自然門傳揚四方"
+    published: "HK01, 武備志, 2020-10-01, by 李開泰"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/530617/%E5%90%8D%E5%AE%B6-%E8%90%AC%E7%B1%9F%E8%81%B2-%E7%A5%9E%E8%85%BF-%E6%9D%9C%E5%BF%83%E4%BA%94%E9%A6%96%E5%BE%92-%E5%B0%87%E9%9A%B1%E7%A7%98%E8%87%AA%E7%84%B6%E9%96%80%E5%82%B3%E6%8F%9A%E5%9B%9B%E6%96%B9"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "hk01-117860"
+    title: "【名家】董海川弟子　程派八卦程廷華"
+    published: "HK01, 武備志, 2017-09-08"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/117860/%E7%A8%8B%E5%BB%B7%E8%8F%AF-%E8%91%A3%E6%B5%B7%E5%B7%9D%E5%BC%9F%E5%AD%90-%E7%A8%8B%E6%B4%BE%E5%85%AB%E5%8D%A6"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2336,6 +2346,7 @@ people:
   - {id: "du-yunting"}
   - {id: "li-lianxing"}
   - {id: "liu-zhiqing"}
+  - {id: "cheng-haiting"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -3080,3 +3091,5 @@ links:
   - {teacher: "guo-gumin", student: "du-yunting", kind: "student", source: "jawp-guo-gumin"}
   - {teacher: "guo-gumin", student: "li-lianxing", kind: "student", source: "jawp-guo-gumin"}
   - {teacher: "liu-baozhen", student: "liu-zhiqing", kind: "student", source: "jawp-liu-baozhen"}
+  - {teacher: "dong-haichuan", student: "zhao-xinzhou", kind: "student", source: "hk01-530617", note: "Picture caption: one of his teachers."}
+  - {teacher: "cheng-tinghua", student: "cheng-haiting", kind: "student", source: "hk01-117860", note: "Family."}

@@ -192,6 +192,16 @@ sources:
     published: "CFW Enterprises"
     foundAt: "https://archive.org/details/inside-kung-fu-vol.-21-no.-9-september-1994-cfw-enterprises-usa"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "hk01-153610"
+    title: "吞吐浮沉 白眉虎將——張禮泉"
+    published: "HK01, 武備志, 2018-01-26"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/153610/%E5%90%9E%E5%90%90%E6%B5%AE%E6%B2%89-%E7%99%BD%E7%9C%89%E8%99%8E%E5%B0%87-%E5%BC%B5%E7%A6%AE%E6%B3%89"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "hk01-563493"
+    title: "傳承武家醫學創新療法　中醫蔣超偉推動教學盼更多青年學醫濟世"
+    published: "HK01, 武備志, 2020-12-18, by 賴家俊"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/563493/%E5%82%B3%E6%89%BF%E6%AD%A6%E5%AE%B6%E9%86%AB%E5%AD%B8%E5%89%B5%E6%96%B0%E7%99%82%E6%B3%95-%E4%B8%AD%E9%86%AB%E8%94%A3%E8%B6%85%E5%81%89%E6%8E%A8%E5%8B%95%E6%95%99%E5%AD%B8%E7%9B%BC%E6%9B%B4%E5%A4%9A%E9%9D%92%E5%B9%B4%E5%AD%B8%E9%86%AB%E6%BF%9F%E4%B8%96"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -283,6 +293,8 @@ people:
   - {id: "mike-doucet"}
   - {id: "cheung-siu-man"}
   - {id: "ng-nam-king"}
+  - {id: "zheng-weiru"}
+  - {id: "jiang-chaowei"}
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
   - {teacher: "gwong-wai", student: "juk-faat-wan", kind: "legendary", source: "s17", note: "Claimed chain; not supported by contemporary sources [S17]."}
@@ -356,3 +368,5 @@ links:
   - {teacher: "cheung-siu-man", student: "lee-cheung-pai", kind: "student", source: "ikf-1994-09", note: "Lee Pai's Pak Mei line: sifu Cheung Siu-Man, si-gung Ng Nam King, from Cheung Lai Cheun, from Chuk Fat, from Bak Mei."}
   - {teacher: "ng-nam-king", student: "cheung-siu-man", kind: "student", source: "ikf-1994-09", note: "(same news item)"}
   - {teacher: "cheung-lai-chuen", student: "ng-nam-king", kind: "student", source: "ikf-1994-09", note: "(same news item)"}
+  - {teacher: "cheung-bing-fat", student: "zheng-weiru", kind: "student", source: "hk01-153610"}
+  - {teacher: "zang-wai-bok", student: "jiang-chaowei", kind: "student", source: "hk01-563493", note: "In Vietnam."}

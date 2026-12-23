@@ -188,6 +188,11 @@ sources:
     published: "体育学刊 (Journal of Physical Education) 27 (6), November 2020, pp. 27–33"
     foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20201281511097185.pdf"
     changes: "Read in full on 2026-12-23. An academic paper (Xiamen University) with field interviews in Guangzhou. Facts only; the text stays in the journal."
+  - id: "hk01-612782"
+    title: "秋瑾｜清末女性革命烈士曾習華拳巫家拳　好刀劍射擊巾幗不讓鬚眉"
+    published: "HK01, 武備志, 2021-04-15, by 衛爾良"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/612782/%E7%A7%8B%E7%91%BE-%E6%B8%85%E6%9C%AB%E5%A5%B3%E6%80%A7%E9%9D%A9%E5%91%BD%E7%83%88%E5%A3%AB%E6%9B%BE%E7%BF%92%E8%8F%AF%E6%8B%B3%E5%B7%AB%E5%AE%B6%E6%8B%B3-%E5%A5%BD%E5%88%80%E5%8A%8D%E5%B0%84%E6%93%8A%E5%B7%BE%E5%B9%97%E4%B8%8D%E8%AE%93%E9%AC%9A%E7%9C%89"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -310,6 +315,7 @@ people:
   - {id: "yang-kongde"}
   - {id: "ma-xifu"}
   - {id: "ma-yangzhi"}
+  - {id: "qiu-jin"}
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -396,3 +402,4 @@ links:
   - {teacher: "wang-shaozhou", student: "yang-kongde", kind: "student", source: "tyxk-2020-chaquan-hui", note: "In Guangzhou, at the Huaisheng mosque, from 1929 on; from Guangzhou Hui oral history as the paper reports it."}
   - {teacher: "ma-xifu", student: "ma-jialin", kind: "student", source: "tyxk-2020-chaquan-hui", note: "A Hui boxing teacher from Henan who taught at the Huaisheng mosque, Guangzhou."}
   - {teacher: "ma-yangzhi", student: "ma-jialin", kind: "student", source: "tyxk-2020-chaquan-hui", note: "A Hui boxing teacher from Sichuan who taught at the Huaisheng mosque, Guangzhou."}
+  - {teacher: "cai-guiqin", student: "qiu-jin", kind: "student", source: "hk01-612782", note: "Huaquan, 1906."}

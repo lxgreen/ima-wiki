@@ -2205,6 +2205,21 @@ sources:
     title: "\"常東昇\", Japanese Wikipedia"
     foundAt: "https://ja.wikipedia.org/wiki/%E5%B8%B8%E6%9D%B1%E6%98%87"
     changes: "Read in full on 2026-12-23 in a browser (plain text through the Wikipedia API). Facts only. Used: entered Zhang Fengyan's school at 12 and received his whole Baoding shuaijiao."
+  - id: "hk01-74168"
+    title: "李存義：堅守武道　傳燈無數"
+    published: "HK01, 武備志, 2017-02-24"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/74168/%E6%9D%8E%E5%AD%98%E7%BE%A9-%E5%A0%85%E5%AE%88%E6%AD%A6%E9%81%93-%E5%82%B3%E7%87%88%E7%84%A1%E6%95%B8"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "hk01-164535"
+    title: "【名家】賽活猿——唐維祿"
+    published: "HK01, 武備志, 2018-03-02"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/164535/%E5%90%8D%E5%AE%B6-%E8%B3%BD%E6%B4%BB%E7%8C%BF-%E5%94%90%E7%B6%AD%E7%A5%BF"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "hk01-93865"
+    title: "花蝴蝶——常東昇"
+    published: "HK01, 武備志, 2017-05-26"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/93865/%E8%8A%B1%E8%9D%B4%E8%9D%B6-%E5%B8%B8%E6%9D%B1%E6%98%87"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3430,6 +3445,7 @@ people:
   - {id: "miyahira-tamotsu"}
   - {id: "liu-yuhua"}
   - {id: "zhang-fengyan"}
+  - {id: "ma-yutang"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4854,4 +4870,7 @@ links:
   - {teacher: "yao-chengguang", student: "takagi-koji", kind: "student", source: "jawp-takagi-koji", note: "Yiquan, after Sawai's death."}
   - {teacher: "wen-jingming", student: "miyahira-tamotsu", kind: "student", source: "jawp-miyahira-tamotsu", note: "Wuhan, from 1984."}
   - {teacher: "liu-yuhua", student: "miyahira-tamotsu", kind: "student", source: "jawp-miyahira-tamotsu", note: "Wuhan, from 1984."}
-  - {teacher: "zhang-fengyan", student: "chang-tung-sheng", kind: "student", source: "jawp-chang-dongsheng", note: "Baoding shuaijiao, from age 12; Zhang gave him his second daughter in marriage."}
+  - {teacher: "zhang-fengyan", student: "chang-tung-sheng", kind: "student", source: "jawp-chang-dongsheng", note: "Baoding shuaijiao, from age 12; Zhang gave him his second daughter in marriage. Also: hk01-93865."}
+  - {teacher: "li-cunyi", student: "wang-junchen", kind: "student", source: "hk01-74168", note: "Named among his best-known students."}
+  - {teacher: "li-cunyi", student: "ma-yutang", kind: "student", source: "hk01-74168", note: "Named among his best-known students."}
+  - {teacher: "guo-yunshen", student: "shen-wanlin", kind: "student", source: "hk01-164535", note: "In middle age."}

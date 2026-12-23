@@ -532,6 +532,11 @@ sources:
     published: "CFW Enterprises / McGraw-Hill"
     foundAt: "https://archive.org/details/ultimate-martial-arts-encyclopedia-the-best-of-inside-kung-fu"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "hk01-346436"
+    title: "【名家】北勝蔡李佛譚三：外號「神手」　曾與顧汝章易徒而授"
+    published: "HK01, 武備志, 2019-06-29, by 李開泰"
+    foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/346436/%E5%90%8D%E5%AE%B6-%E5%8C%97%E5%8B%9D%E8%94%A1%E6%9D%8E%E4%BD%9B%E8%AD%9A%E4%B8%89-%E5%A4%96%E8%99%9F-%E7%A5%9E%E6%89%8B-%E6%9B%BE%E8%88%87%E9%A1%A7%E6%B1%9D%E7%AB%A0%E6%98%93%E5%BE%92%E8%80%8C%E6%8E%88"
+    changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -697,6 +702,10 @@ people:
   - {id: "bruce-fontaine"}
   - {id: "vern-miller"}
   - {id: "carol-ognibene"}
+  - {id: "lei-can"}
+  - {id: "huang-tao-hungsing"}
+  - {id: "nie-zhifei"}
+  - {id: "liu-zhong-hungsing"}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "disciple", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -852,3 +861,7 @@ links:
   - {teacher: "wong-ha", student: "bruce-fontaine", kind: "student", source: "ikf-1994-09", note: "Canada's highest-ranking choi lee fut instructor (author's note)."}
   - {teacher: "doc-fai-wong", student: "vern-miller", kind: "student", source: "umae-2000", note: "A direct student of Doc Fai Wong; teaches Choy Li Fut, Shaolin five animals and Yang tai chi at Twin Dragons Kung-Fu."}
   - {teacher: "vern-miller", student: "carol-ognibene", kind: "student", source: "umae-2000", note: "She now specialises in crane techniques."}
+  - {teacher: "lei-can", student: "tam-sam", kind: "disciple", source: "hk01-346436", note: "Hung Sing Choy Li Fut."}
+  - {teacher: "huang-tao-hungsing", student: "nie-zhifei", kind: "student", source: "hk01-346436", note: "The article names Yang Chengfu, Huang Tao, Liu Zhong and Tam Sam among his teachers."}
+  - {teacher: "liu-zhong-hungsing", student: "nie-zhifei", kind: "student", source: "hk01-346436", note: "The article names Yang Chengfu, Huang Tao, Liu Zhong and Tam Sam among his teachers."}
+  - {teacher: "tam-sam", student: "nie-zhifei", kind: "student", source: "hk01-346436", note: "The article names Yang Chengfu, Huang Tao, Liu Zhong and Tam Sam among his teachers."}
