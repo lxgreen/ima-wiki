@@ -73,6 +73,14 @@ sources:
     published: "体育学刊 (Journal of Physical Education) 23 (1), January 2016, pp. 41–45"
     foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20161219522977529.pdf"
     changes: "Read in full on 2026-12-23. An academic paper; it reads Wu Shu's 《手臂录》 for the Emei spear. Facts only; the text stays in the journal."
+  - id: "bdbk-liu-suibin"
+    title: "\"刘绥滨\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E5%88%98%E7%BB%A5%E6%BB%A8"
+    changes: "Read on 2026-12-23 in a browser. Facts only; the text stays on the site."
+  - id: "bdbk-qingcheng-wushu"
+    title: "\"青城武术\", Baidu Baike"
+    foundAt: "https://baike.baidu.com/item/%E9%9D%92%E5%9F%8E%E6%AD%A6%E6%9C%AF"
+    changes: "Read on 2026-12-23 in a browser. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -142,6 +150,10 @@ people:
   - {id: "yue-kong"}
   - {id: "weng-huisheng"}
   - {id: "zhu-xiongzhan"}
+  - {id: "liu-suibin", note: "Head of the Qingcheng martial arts hall in Dujiangyan and a bearer of Qingcheng martial arts (青城武术, a national heritage item since 2021) [bdbk-liu-suibin]. The Qingcheng page names Yu Guoxiong of Luzhou, Zhou Lieguang of Dujiangyan and Chen Shengyi of Kaixian as the school's representatives in the 1989 Sichuan survey, and Yu Guoxiong alone in the 1994 dictionary of Chinese martial artists [bdbk-qingcheng-wushu]."}
+  - {id: "jiang-xinping", note: "A Daoist priest (道长) [bdbk-liu-suibin]."}
+  - {id: "yu-guoxiong", note: "Of Luzhou; his branch of Qingcheng boxing is the one the national wushu association recognises [bdbk-qingcheng-wushu]."}
+  - {id: "wang-jiayou"}
 links:
   - {teacher: "situ-xuankong", student: "yue-nu", kind: "legendary", source: "bdbk-emei-pai"}
   - {teacher: "ma-chaozhu", student: "wei-dengyun", kind: "student", source: "sohu-sengmen"}
@@ -192,3 +204,8 @@ links:
   - {teacher: "cheng-zhenru", student: "weng-huisheng", kind: "student", source: "tyxk-2016-emei-history", note: "Of Dongshan, Lake Tai. As the paper reads Wu Shu's 《手臂录》, which keeps Cheng Zhenru's 《峨嵋枪法》."}
   - {teacher: "cheng-zhenru", student: "zhu-xiongzhan", kind: "student", source: "tyxk-2016-emei-history", note: "Of Wumen. As the paper reads Wu Shu's 《手臂录》, which keeps Cheng Zhenru's 《峨嵋枪法》."}
   - {teacher: "zhu-xiongzhan", student: "wu-shu", kind: "exchange", source: "tyxk-2016-emei-history", note: "They met at Lucheng in 1662 and studied the spear together; Wu Shu then wrote the spear chapters of 《手臂录》. The paper counts four generations from Pu En to Wu Shu, after whom the Emei spear is not known to have passed on."}
+  - {teacher: "jiang-xinping", student: "liu-suibin", kind: "student", source: "bdbk-liu-suibin", note: "The page lists five of his more than ten teachers: Jiang Xinping, Peng Yuanzhi, Yu Guoxiong, Wang Jiayou and Wang Shutian."}
+  - {teacher: "peng-dongliang", student: "liu-suibin", kind: "student", source: "bdbk-liu-suibin", note: "Named as Peng Yuanzhi; taken to be the Chengdu Sengmen master of that name, but the page gives no years or school for him."}
+  - {teacher: "yu-guoxiong", student: "liu-suibin", kind: "student", source: "bdbk-liu-suibin"}
+  - {teacher: "wang-jiayou", student: "liu-suibin", kind: "student", source: "bdbk-liu-suibin"}
+  - {teacher: "wang-shutian", student: "liu-suibin", kind: "student", source: "bdbk-liu-suibin", note: "Taken to be the Sichuan master of that name; the page gives no years or school for him."}
