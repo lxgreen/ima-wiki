@@ -198,6 +198,7 @@ linkKinds:
 
 lines:
   - {id: "bak-mei", name: "Bak Mei (Pak Mei)", startsAt: ["cheung-lai-chuen"]}
+  - {id: "bak-mei-foshan", name: "Bak Mei, Foshan branch (Fung Dou Dak)", startsAt: ["fung-dou-dak"]}
   - {id: "yau-kung-moon", name: "Yau Kung Moon", startsAt: ["ha-hon-hung"]}
   - {id: "lung-ying", name: "Lung Ying (Southern Dragon)", startsAt: ["lam-yiu-gwai"]}
 
@@ -271,6 +272,8 @@ people:
   - {id: "un-ho-bun"}
   - {id: "afie-kk-wan"}
   - {id: "leung-yuk-seng"}
+  - {id: "fung-dou-dak"}
+  - {id: "lau-siu-leung"}
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
   - {teacher: "gwong-wai", student: "juk-faat-wan", kind: "legendary", source: "s17", note: "Claimed chain; not supported by contemporary sources [S17]."}
@@ -339,3 +342,4 @@ links:
   - {teacher: "jack-moi", student: "manuel-rodriguez", kind: "student", source: "kfm-inside-kung-fu-bak-mei", note: "Butterfly hand."}
   - {teacher: "un-ho-bun", student: "afie-kk-wan", kind: "student", source: "kfm-pak-mei-in-england"}
   - {teacher: "leung-siu-hoi", student: "leung-yuk-seng", kind: "student", source: "kfm-5-animals-and-southern-styles"}
+  - {teacher: "fung-dou-dak", student: "lau-siu-leung", kind: "disciple", source: "s17", note: "Foshan branch; one source the article cites says Fung handed the system to him."}
