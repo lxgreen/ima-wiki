@@ -4292,6 +4292,38 @@ sources:
     title: "Disciples, International Wu Style Tai Chi Chuan Federation"
     foundAt: "https://www.wustyle.com/index.php/our-federation/disciples"
     changes: "Read on 2026-12-23 in a browser: the list by country and every disciple's own page (name, whose disciple, year of discipleship). Facts only; contact details and cities left out."
+  - id: "yfj-09"
+    title: "Yang Family Tai Chi Journal no. 9 (Winter 2002)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-09.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: Han Hoong Wang and Therese Mei Mei Teo formally recognised as disciples of Yang Zhenduo."
+  - id: "yfj-14"
+    title: "Yang Family Tai Chi Journal no. 14 (Summer 2004)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-14.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: Yao Junfang called a disciple of Yang Zhenduo."
+  - id: "yfj-17"
+    title: "Yang Family Tai Chi Journal no. 17 (Fall 2005)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-17.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: Duan Yinglian called a disciple of Yang Zhenduo."
+  - id: "yfj-21"
+    title: "Yang Family Tai Chi Journal no. 21 (Summer 2007)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-21.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: Jean-Marc Geering signs as a disciple of Yang Zhenduo."
+  - id: "yfj-22"
+    title: "Yang Family Tai Chi Journal no. 22 (Winter 2007)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-22.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: Fan Dezhi called a disciple of Yang Zhenduo."
+  - id: "yfj-41"
+    title: "Yang Family Tai Chi Journal no. 41 (Fall 2017)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-41.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: obituary of Dave Barrett: accepted as a disciple of Yang Zhenduo in 2005 with Andy Lee, Frank Grothstueck, Jean-Marc Geering, Bill Walsh and Andre Leray; Han and Theresa Mei-Mei from an earlier induction."
+  - id: "yfj-43"
+    title: "Yang Family Tai Chi Journal no. 43 (Winter 2018)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-43.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: Zheng Jinchong became a disciple of Yang Zhenduo at the ceremony of 25 July 2005 in Taiyuan."
+  - id: "yfj-46"
+    title: "Yang Family Tai Chi Journal no. 46 (Summer 2020)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-46.pdf"
+    changes: "Read on 2026-12-23 in a browser (the whole PDF's text). Used: Yang Zhenduo's first group of 34 disciples (2002) included Mei Mei Teo and Huan Qiuya; the six disciples of 2005; Liang Xiufang and Yao Junfang as his two disciple assistants."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -6773,6 +6805,13 @@ people:
   - {id: "wu-yan-hsia"}
   - {id: "kwok-hsia-jung"}
   - {id: "stephen-britt"}
+  - {id: "andy-lee-yang"}
+  - {id: "frank-grothstueck"}
+  - {id: "andre-leray"}
+  - {id: "huan-qiuya"}
+  - {id: "zheng-jinchong"}
+  - {id: "duan-yinglian"}
+  - {id: "fan-dezhi"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -9061,7 +9100,7 @@ links:
   - {teacher: "yang-jun", student: "nina-yang", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
   - {teacher: "yang-jun", student: "jason-yang", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
   - {teacher: "yang-jun", student: "edward-moore", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
-  - {teacher: "yang-zhenduo", student: "liang-xiufang", kind: "disciple", source: "yfj-32"}
+  - {teacher: "yang-zhenduo", student: "liang-xiufang", kind: "disciple", source: "yfj-32", note: "Also: yfj-46 (one of his two disciple assistants)."}
   - {teacher: "yang-jun", student: "mario-santoni", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
   - {teacher: "yang-jun", student: "ylaria-giorgia-flora", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
   - {teacher: "yang-jun", student: "leonardo-ratto", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
@@ -9071,8 +9110,8 @@ links:
   - {teacher: "yang-jun", student: "stefanie-russell", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
   - {teacher: "yang-jun", student: "mih-ly-vadas", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
   - {teacher: "yang-jun", student: "edyta-piatkowska-wu", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
-  - {teacher: "yang-zhenduo", student: "bill-walsh", kind: "disciple", source: "yfj-40"}
-  - {teacher: "yang-zhenduo", student: "han-hoong-wang", kind: "disciple", source: "yfj-40", note: "Also: yfj-47."}
+  - {teacher: "yang-zhenduo", student: "bill-walsh", kind: "disciple", source: "yfj-40", note: "Also: yfj-41, yfj-46 (disciple from 2005)."}
+  - {teacher: "yang-zhenduo", student: "han-hoong-wang", kind: "disciple", source: "yfj-40", note: "Also: yfj-47. Also: yfj-09, yfj-41, yfj-46 (first group of disciples, 2002)."}
   - {teacher: "yang-jun", student: "holly-sweeney-hillman", kind: "disciple", source: "yfj-40", note: "Also: yfj-16 (since 1995)."}
   - {teacher: "yang-jun", student: "audi-peal", kind: "disciple", source: "yfj-40"}
   - {teacher: "yang-zhenduo", student: "luo-haiping", kind: "disciple", source: "yfj-48", note: "One of the first batch of his disciples."}
@@ -9083,7 +9122,7 @@ links:
   - {teacher: "yang-zhenduo", student: "li-xiu", kind: "disciple", source: "yfj-48"}
   - {teacher: "yang-jun", student: "yao-tiebin", kind: "disciple", source: "yfj-48"}
   - {teacher: "yang-zhenduo", student: "yang-yong", kind: "disciple", source: "yfj-48", note: "Family. His grandson."}
-  - {teacher: "yang-zhenduo", student: "therese-teo-mei-mei", kind: "student", source: "yfj-48", note: "Also: yfj-16."}
+  - {teacher: "yang-zhenduo", student: "therese-teo-mei-mei", kind: "student", source: "yfj-48", note: "Also: yfj-16. Also: yfj-09, yfj-41, yfj-46 (first group of disciples, 2002)."}
   - {teacher: "yang-zhenduo", student: "angela-soci", kind: "student", source: "yfj-48", note: "Private lessons in 1998."}
   - {teacher: "ji-zixiu", student: "chen-panling", kind: "student", source: "pkcj-1-2", note: "Chi Tzu-Hsiu (biography provided by Allen Pittman)."}
   - {teacher: "xu-yusheng", student: "chen-panling", kind: "student", source: "pkcj-1-2", note: "Hsu Yu-Sheng (biography provided by Allen Pittman)."}
@@ -9141,12 +9180,12 @@ links:
   - {teacher: "roque-severino", student: "ramon-suarez-zaldu", kind: "student", source: "yfj-34"}
   - {teacher: "warren-allen", student: "patricia-flatt", kind: "student", source: "yfj-34"}
   - {teacher: "liming-yue", student: "patricia-flatt", kind: "student", source: "yfj-34", note: "Chen style."}
-  - {teacher: "yang-zhenduo", student: "jean-marc-geering", kind: "disciple", source: "yfj-37"}
+  - {teacher: "yang-zhenduo", student: "jean-marc-geering", kind: "disciple", source: "yfj-37", note: "Also: yfj-21, yfj-41, yfj-46 (one of six disciples of 2005)."}
   - {teacher: "yang-zhenduo", student: "pat-rice", kind: "student", source: "yfj-37", note: "A month in Taiyuan, 1988."}
   - {teacher: "yang-jun", student: "gang-huang", kind: "disciple", source: "yfj-44"}
   - {teacher: "yang-jun", student: "meghdad-abdi", kind: "student", source: "yfj-45"}
   - {teacher: "yang-zhenduo", student: "andy-lee-zalcman", kind: "disciple", source: "yfj-47", note: "Inner disciple."}
-  - {teacher: "yang-zhenduo", student: "yao-junfang", kind: "disciple", source: "yfj-47"}
+  - {teacher: "yang-zhenduo", student: "yao-junfang", kind: "disciple", source: "yfj-47", note: "Also: yfj-14, yfj-46 (one of his two disciple assistants)."}
   - {teacher: "liu-baojun", student: "chang-dsu-yao", kind: "student", source: "wikidata", note: "Wikidata: the item for Chang Dsu Yao (Q31139) states \"student of\" Liu Baojun (Q3835100); his item states \"student\" Chang Dsu Yao."}
   - {teacher: "wu-gongyi", student: "wu-daxin", kind: "student", source: "wikidata", note: "Wikidata: the item for Wu Ta-hsin (Q8038973) states \"student of\" Wu Kung-i (Q8038930); his item states \"student\" Wu Ta-hsin."}
   - {teacher: "wu-dakui", student: "wu-kuang-yu", kind: "student", source: "wikidata", note: "Wikidata: the item for Wu Kuang-yu (Q8038927) states \"student of\" Wu Ta-k'uei (Q8038974); his item states \"student\" Wu Kuang-yu."}
@@ -9489,3 +9528,11 @@ links:
   - {teacher: "martin-kennedy", student: "wayne-mesiano", kind: "disciple", source: "wustyle-disciples", note: "Disciple from 2002."}
   - {teacher: "genie-parker", student: "zach-lang", kind: "disciple", source: "wustyle-disciples", note: "Disciple from 2009."}
   - {teacher: "eddie-wu", student: "mark-langweiler", kind: "disciple", source: "wustyle-disciples", note: "Disciple from 2003."}
+  - {teacher: "yang-zhenduo", student: "duan-yinglian", kind: "disciple", source: "yfj-17"}
+  - {teacher: "yang-zhenduo", student: "fan-dezhi", kind: "disciple", source: "yfj-22"}
+  - {teacher: "yang-zhenduo", student: "dave-barrett", kind: "disciple", source: "yfj-41", note: "Disciple from 2005. Also: yfj-46."}
+  - {teacher: "yang-zhenduo", student: "andy-lee-yang", kind: "disciple", source: "yfj-41", note: "Disciple from 2005. Also: yfj-46."}
+  - {teacher: "yang-zhenduo", student: "frank-grothstueck", kind: "disciple", source: "yfj-41", note: "Disciple from 2005. Also: yfj-46."}
+  - {teacher: "yang-zhenduo", student: "andre-leray", kind: "disciple", source: "yfj-41", note: "Disciple from 2005. Also: yfj-46 (as Andrew Leray)."}
+  - {teacher: "yang-zhenduo", student: "zheng-jinchong", kind: "disciple", source: "yfj-43", note: "At the ceremony of 25 July 2005 in Taiyuan."}
+  - {teacher: "yang-zhenduo", student: "huan-qiuya", kind: "disciple", source: "yfj-46", note: "In his first group of disciples, 2002."}
