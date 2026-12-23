@@ -1734,6 +1734,31 @@ sources:
     published: "Zhihu column post by 武当武技王师兄, 2026-11-19"
     foundAt: "https://zhuanlan.zhihu.com/p/2106553935309825470"
     changes: "Read on 2026-12-23 in Chrome (whole post). The society's own account of its bagua line (Dong Haichuan, Cheng Tinghua, Cheng Haiting and Jiang Xinshan, Lü Xueming, Li Renping) and of its Kaihe taijiquan and Wudang sword. Facts only."
+  - id: "webhiden-kagawa-masayoshi"
+    title: "\"賀川雅好 Kagawa Masayoshi\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/_kagawa_masayoshi/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 日本八卦掌研究会. Facts only; the text stays on the site."
+  - id: "webhiden-usui-makoto"
+    title: "\"臼井真琴 Usui Makoto\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/usui_makoto/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 臼井式八卦掌. Facts only; the text stays on the site."
+  - id: "webhiden-honda-tadato"
+    title: "\"本田唯人 Honda Tadato\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/_honda_tadato/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 日本八卦掌協会. Facts only; the text stays on the site."
+  - id: "webhiden-su-syukukan"
+    title: "\"鄒淑嫻 Su Syukukan\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/su-syukukan/"
+    changes: "Read in full on 2026-12-23. Profile of the second-generation head of the Jiang school; gives 1925–2026 (died 2 January 2026, aged 101). Facts only; the text stays on the site."
+  - id: "webhiden-matsuda-ryuchi"
+    title: "\"松田隆智 Matsuda Ryuchi\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/matsuda_ryuchi/"
+    changes: "Read in full on 2026-12-23. Profile; gives 1938–2013. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2835,6 +2860,9 @@ people:
   - {id: "li-renping"}
   - {id: "li-yunzhong"}
   - {id: "song-weiyi"}
+  - {id: "kagawa-masayoshi"}
+  - {id: "usui-makoto"}
+  - {id: "honda-tadato"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -3479,7 +3507,7 @@ links:
   - {teacher: "jiang-fatai", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His father: Mizong quan."}
   - {teacher: "jiang-detai", student: "jiang-rongqiao", kind: "other-art", source: "chiflow-jiang-rongqiao", note: "Family. His uncle: Mizong quan."}
   - {teacher: "jiang-rongqiao", student: "sha-guozheng", kind: "student", source: "chiflow-jiang-rongqiao", succession: true, note: "Also: [pkcj-3-6] (Disciple in Tianjin from 1926; his number one student and the inheritor of his system)."}
-  - {teacher: "jiang-rongqiao", student: "zou-shuxian", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "jiang-rongqiao", student: "zou-shuxian", kind: "student", source: "chiflow-jiang-rongqiao", note: "Also: webhiden-su-syukukan (his disciple and adopted daughter)."}
   - {teacher: "jiang-rongqiao", student: "ji-yuansong", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "yang-bangtai", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "huan-dehai", kind: "student", source: "chiflow-jiang-rongqiao"}
@@ -3492,7 +3520,7 @@ links:
   - {teacher: "jiang-rongqiao", student: "jiang-zhongtao", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "wang-shujin", student: "kawano-yoshikatsu", kind: "disciple", source: "jawp-kawano-yoshikatsu", note: "A formal disciple, from the age of 18. Also: jawp-wang-shujin."}
   - {teacher: "wang-shujin", student: "huang-su-chun", kind: "student", source: "ajssmaf-huang-su-chun", note: "Taijiquan, Xingyi and Bagua in her youth."}
-  - {teacher: "liu-yunqiao", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "Gong Baotian's line of Bagua, in Taiwan from about 1970."}
+  - {teacher: "liu-yunqiao", student: "matsuda-ryuchi", kind: "student", source: "jawp-matsuda-ryuchi", note: "Gong Baotian's line of Bagua, in Taiwan from about 1970. Also: webhiden-matsuda-ryuchi (Gong Baotian baguazhang)."}
   - {teacher: "sun-baogang", student: "zhao-peilu", kind: "disciple", source: "hk01-fu-zhensong", note: "In Hong Kong. Also: hk01-fu-bagua-book (from 1966)."}
   - {teacher: "sun-baogang", student: "liao-guocun", kind: "disciple", source: "hk01-fu-zhensong", note: "In Hong Kong."}
   - {teacher: "han-qingtang", student: "liang-jici", kind: "student", source: "blackwater-bagua", note: "Favourite student and son-in-law: Northern Shaolin, qinna, Yang taiji."}
@@ -4039,3 +4067,7 @@ links:
   - {teacher: "jiang-xinshan", student: "lyu-xueming", kind: "disciple", source: "zhihu-tianjin-jingye-guoji", note: "His closed-door disciple, from 1956 at the Jingye'an in Tianjin."}
   - {teacher: "lyu-xueming", student: "li-renping", kind: "disciple", source: "zhihu-tianjin-jingye-guoji", note: "Direct disciple."}
   - {teacher: "li-yunzhong", student: "li-renping", kind: "informal", source: "zhihu-tianjin-jingye-guoji", note: "Health practice of the Wudang arts."}
+  - {teacher: "ma-chuanxu", student: "kagawa-masayoshi", kind: "disciple", source: "webhiden-kagawa-masayoshi", note: "Became his disciple (拝師) in 1989 while studying in Beijing, learning mainly baguazhang."}
+  - {teacher: "sato-kinbei", student: "usui-makoto", kind: "student", source: "webhiden-usui-makoto", note: "Trained under him in the All Japan Chinese Kenpo Federation from 1975: taijiquan, xingyiquan, baguazhang and more."}
+  - {teacher: "sha-guozheng", student: "usui-makoto", kind: "student", source: "webhiden-usui-makoto", note: "Studied tongbeiquan and baguazhang under him when he came to Japan as a coach in 1980."}
+  - {teacher: "sun-zhijun", student: "honda-tadato", kind: "disciple", source: "webhiden-honda-tadato", note: "Became his disciple (拝師徒) during about eight years in Beijing; the profile calls Sun a fourth-generation Cheng-style man and Honda fifth-generation."}

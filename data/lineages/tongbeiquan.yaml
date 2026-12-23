@@ -166,6 +166,21 @@ sources:
     published: "WeChat account 四面八方通背拳嫡传魏跃宾, 2023-11-01"
     foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E5%9B%9B%E9%9D%A2%E5%85%AB%E6%96%B9%E9%80%9A%E8%83%8C%E6%8B%B3%E7%9A%84%E4%BA%A7%E7%94%9F%E4%B8%8E%E7%B3%BB%E8%B0%B1"
     changes: "Read on 2026-12-23 in Chrome (whole article text). The account belongs to a thirteenth-generation member named in the chart, so it is a member's own account. The art was kept in the Tang and Wang families of Juntun village, Luoyang. Facts only."
+  - id: "webhiden-tsunematsu-masaru"
+    title: "\"常松勝 Tsunematsu Masaru\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/tsunematsu_masaru/"
+    changes: "Read in full on 2026-12-23. Profile of the founder of 日中武術交流協会. Facts only; the text stays on the site."
+  - id: "webhiden-arai-wataru"
+    title: "\"新井亘 Arai Wataru\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/arai-wataru/"
+    changes: "Read in full on 2026-12-23. Profile of the head of the Gunma branch of 日中武術交流協会. Facts only; the text stays on the site."
+  - id: "webhiden-usui-makoto"
+    title: "\"臼井真琴 Usui Makoto\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/usui_makoto/"
+    changes: "Read in full on 2026-12-23. Profile of the head of 臼井式八卦掌. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -342,6 +357,10 @@ people:
   - {id: "wei-yuebin"}
   - {id: "wang-jianshe"}
   - {id: "wang-junkui"}
+  - {id: "yu-shaoting"}
+  - {id: "tsunematsu-masaru"}
+  - {id: "arai-wataru"}
+  - {id: "usui-makoto"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -497,3 +516,7 @@ links:
   - {teacher: "wang-wending", student: "wang-jianshe", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
   - {teacher: "tang-tianyin", student: "wang-junkui", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
   - {teacher: "wang-wending", student: "wang-junkui", kind: "uncertain", source: "wx-weiyuebin-simian-bafang", note: "The chart puts the thirteenth generation under the twelfth (Tang Tianyin and Wang Wending) without saying which teacher."}
+  - {teacher: "xu-jianchi", student: "yu-shaoting", kind: "student", source: "webhiden-tsunematsu-masaru", note: "The profile calls Yu Shaoting his first (top) disciple (一番弟子)."}
+  - {teacher: "yu-shaoting", student: "tsunematsu-masaru", kind: "disciple", source: "webhiden-tsunematsu-masaru", note: "Became his disciple (拝師) at 18 and learned tongbeiquan from him (Qi-style)."}
+  - {teacher: "tsunematsu-masaru", student: "arai-wataru", kind: "student", source: "webhiden-arai-wataru", note: "Entered his school in 1987 and learned tongbeiquan from him; the profile calls him a member of his school (門下)."}
+  - {teacher: "sha-guozheng", student: "usui-makoto", kind: "student", source: "webhiden-usui-makoto", note: "Studied tongbeiquan and baguazhang under him when he came to Japan as a coach in 1980."}

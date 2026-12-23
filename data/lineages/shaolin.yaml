@@ -514,6 +514,11 @@ sources:
     published: "HK01, 武備志, 2017-12-15, by 李嘉譽"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/141724/%E4%BA%94%E8%99%8E%E4%B8%8B%E6%B1%9F%E5%8D%97-%E9%90%B5%E6%B2%99%E6%8E%8C%E9%A1%A7%E6%B1%9D%E7%AB%A0"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "webhiden-wang-zhong-ren"
+    title: "\"王宗仁 Wang Zhong Ren\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/wang-zhong-ren/"
+    changes: "Read in full on 2026-12-23. Profile; one of the ten Shaolin boxing masters named by Dengfeng in 2000. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -730,6 +735,9 @@ people:
   - {id: "bob-schneider"}
   - {id: "yan-yunqi"}
   - {id: "hu-shaobao"}
+  - {id: "wang-dingyi"}
+  - {id: "wang-zhongren"}
+  - {id: "jia-longsheng"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -897,3 +905,5 @@ links:
   - {teacher: "pan-qingfu", student: "bob-schneider", kind: "disciple", source: "umae-2000", note: "Sifu Bob Schneider of the Waterloo Kung Fu Academy, disciple of Grand Master Pan Qing Fu."}
   - {teacher: "yan-yunqi", student: "gu-ruzhang", kind: "student", source: "hk01-141724", note: "Shaolin, from age eight."}
   - {teacher: "gu-ruzhang", student: "hu-shaobao", kind: "disciple", source: "hk01-141724", note: "Indoor disciple (入室弟子); first secretary of the Hong Kong Chinese Martial Arts Association."}
+  - {teacher: "wang-dingyi", student: "wang-zhongren", kind: "student", source: "webhiden-wang-zhong-ren", note: "His uncle; taught him Shaolin Changhu Xinyi Men from childhood."}
+  - {teacher: "jia-longsheng", student: "wang-zhongren", kind: "student", source: "webhiden-wang-zhong-ren", note: "After his uncle died, taught him spear and qinna."}

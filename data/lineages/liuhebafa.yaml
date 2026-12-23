@@ -184,6 +184,11 @@ sources:
     published: "Pa Kua Chang Newsletter (High View Publications, ed. Dan Miller)"
     foundAt: "https://archive.org/details/pa-kua-chang-journal-1991-1-1991-jan-1991-feb-vol.-1-iss.-2-1991-libgen.li"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "webhiden-wang-xiangzhai"
+    title: "\"王向（薌）斎 Wang Xiangzhai\", master profile, web秘伝 (webhiden.jp, BAB Japan)"
+    published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
+    foundAt: "https://webhiden.jp/master/_wang_xiangzhaiou_kousai/"
+    changes: "Read in full on 2026-12-23. Profile of the founder of yiquan. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -278,7 +283,7 @@ links:
   - {teacher: "yan-yuanxing", student: "wu-yihui", kind: "disciple", source: "bdbk-liuhebafa", note: "Indoor disciple [bdbk-liuhebafa]."}
   - {teacher: "wu-yihui", student: "li-daoli", kind: "student", source: "zhwp-liuhebafa", note: "Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes)."}
   - {teacher: "wu-yihui", student: "lu-guiyao", kind: "student", source: "zhwp-liuhebafa", note: "Also: bdbk-liuhebafa. Also: wuhaotaiji-jimmy-wong (his last disciple). Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes)."}
-  - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "zhwp-liuhebafa", note: "Also: sm-yun-yinsen (one of his top students). Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes)."}
+  - {teacher: "wu-yihui", student: "zhang-changxin", kind: "student", source: "zhwp-liuhebafa", note: "Also: sm-yun-yinsen (one of his top students). Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes). Also: webhiden-wang-xiangzhai (Wang Xiangzhai had his senior students learn from him)."}
   - {teacher: "wu-yihui", student: "chen-yiren", kind: "student", source: "zhwp-liuhebafa", succession: true, note: "Also: bdbk-liuhebafa. Also: mt-liu-he-ba-fa (Longest time with Wu Yihui). Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes). Also: [pkcj-2-1] (Caption of a c. 1950 Nanking photo calls Ch'en I-Jen Wu I-Hui's Liu He Ba Fa successor)."}
   - {teacher: "wu-yihui", student: "liang-zipeng", kind: "student", source: "bdbk-liuhebafa", note: "Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes)."}
   - {teacher: "chen-yiren", student: "long-hua", kind: "student", source: "zhwp-liuhebafa", note: "Also: rsf-lhpf-training-methodology (Yeung)."}
@@ -296,12 +301,12 @@ links:
   - {teacher: "lu-guiyao", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "As Lu Gui Yao."}
   - {teacher: "liang-qizhong", student: "yun-yinsen", kind: "student", source: "sm-yun-yinsen", note: "Also: kft-tao-pingxiang (the Hun Yuan ball)."}
   - {teacher: "li-daoli", student: "xiong-shounian", kind: "student", source: "sohu-xiong-shounian-lhbf", note: "Li Daoli is called a favoured disciple of Wu Yihui."}
-  - {teacher: "wu-yihui", student: "zhao-daoxin", kind: "student", source: "rsf-interview-zhao-daoxin", note: "marvin8: Xinhui zhang."}
+  - {teacher: "wu-yihui", student: "zhao-daoxin", kind: "student", source: "rsf-interview-zhao-daoxin", note: "marvin8: Xinhui zhang. Also: webhiden-wang-xiangzhai (Wang Xiangzhai had his senior students learn from him)."}
   - {teacher: "chen-yiren", student: "gum-tung", kind: "student", source: "rsf-lhpf-training-methodology", note: "Yeung: Chan Yik Yan."}
   - {teacher: "wu-yihui", student: "tao-bingxiang", kind: "student", source: "rsf-old-man-2", note: "jjy5016: Written Tao. Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes. Tao dates the start of his learning to 1939)."}
   - {teacher: "wu-yihui", student: "jiang-rongqiao", kind: "student", source: "rsf-wang-shu-jin-question", note: "RobT."}
   - {teacher: "long-hua", student: "gum-tung", kind: "student", source: "rsf-lu-hong-ba-shi", note: "drifting."}
-  - {teacher: "wu-yihui", student: "han-xingqiao", kind: "student", source: "rsf-yiquan-jianwu-dance-han", note: "dacheng: Liuhebafa, as the post says."}
+  - {teacher: "wu-yihui", student: "han-xingqiao", kind: "student", source: "rsf-yiquan-jianwu-dance-han", note: "dacheng: Liuhebafa, as the post says. Also: webhiden-wang-xiangzhai (Wang Xiangzhai had his senior students learn from him)."}
   - {teacher: "liang-qizong", student: "yun-yinsen", kind: "student", source: "rsf-lhbf-master-mo", note: "drifting: Liuhebafa, from his late forties, as the post says."}
   - {teacher: "chen-yiren", student: "lau-saam-mok", kind: "student", source: "rsf-lhbf", note: "drifting: His first student, as the post says."}
   - {teacher: "wu-yihui", student: "liang-qizhong", kind: "student", source: "rsf-vancouver-lhbf-12-animal", note: "heel_no_up. Also: kft-tao-pingxiang (one of the Eight Disciples in Tao Pingxiang's notes)."}
