@@ -4114,6 +4114,18 @@ sources:
     title: "\"Masters\", Jimmy K. Wong's Wu(Hao) Tai Chi site"
     foundAt: "https://wuhaotaiji.com/masters.php"
     changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Jimmy K. Wong's teachers (Wu Wen-Han, Chen Gu-An, Tu Chung-King; Lu Gui-Yao for Liuhebafa) and two students he names."
+  - id: "yfj-32"
+    title: "Yang Family Tai Chi Journal no. 32 (Winter 2013)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-32.pdf"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: the disciple ceremony of Yang Jun on 5 August 2012 in Taiyuan (nine disciples with their Chinese disciple names); Liang Xiufang is a disciple of Yang Zhenduo."
+  - id: "yfj-40"
+    title: "Yang Family Tai Chi Journal no. 40 (2017)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-40.pdf"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Yang Jun's disciple ceremony of 25 March 2017 in Kunming (only the disciples the caption names by their own names are taken; the others appear only under Yang Ya- disciple names); disciples of Yang Zhenduo and Yang Jun named in the issue."
+  - id: "yfj-48"
+    title: "Yang Family Tai Chi Journal no. 48, special issue \"Remembering Yang Zhenduo Zongshi\" (Winter 2021)"
+    foundAt: "https://journals.yangfamilytaichi.com/journal-48.pdf"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Yang Jun and Yang Bin became disciples at the 2009 Nashville symposium; Zhang Jianping (seventh batch), Luo Haiping (first batch), Yang Liru (first disciple), Li Xiu, Yang Yong as Zhenduo's disciples; Yao Tiebin as Yang Jun's disciple; Therese Teo Mei Mei and Angela Soci as Zhenduo's students."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -6148,6 +6160,37 @@ people:
   - {id: "zhu-yanlai"}
   - {id: "zhuang-hanting"}
   - {id: "zhuang-yan"}
+  - {id: "angela-soci"}
+  - {id: "audi-peal"}
+  - {id: "bill-walsh"}
+  - {id: "claudio-mingarini"}
+  - {id: "csaba-simo"}
+  - {id: "edward-moore"}
+  - {id: "edyta-piatkowska-wu"}
+  - {id: "eric-madsen"}
+  - {id: "giuseppe-turturo"}
+  - {id: "han-hoong-wang"}
+  - {id: "holly-sweeney-hillman"}
+  - {id: "jason-yang"}
+  - {id: "ken-ning"}
+  - {id: "leonardo-ratto"}
+  - {id: "li-xiu"}
+  - {id: "liang-xiufang"}
+  - {id: "luo-haiping"}
+  - {id: "mario-santoni"}
+  - {id: "mih-ly-vadas"}
+  - {id: "mihai-serban"}
+  - {id: "nina-yang"}
+  - {id: "roque-severino"}
+  - {id: "sergio-arione"}
+  - {id: "stefanie-russell"}
+  - {id: "therese-teo-mei-mei"}
+  - {id: "yang-bin"}
+  - {id: "yang-liru"}
+  - {id: "yang-yong"}
+  - {id: "yao-tiebin"}
+  - {id: "ylaria-giorgia-flora"}
+  - {id: "zhang-jianping"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -6214,7 +6257,7 @@ links:
   - {teacher: "yang-chengfu", student: "yang-shouzhong", kind: "student", source: "s4", note: "Family. Shouzhong is Chengfu's eldest son and heads a branch [S4]; teaching not separately stated. Also: zhwp-yang-chengfu, bdbk-yang-shouzhong (his eldest son)."}
   - {teacher: "yang-shouzhong", student: "ye-dade", kind: "student", source: "s4", note: "Also: zhirou-ding (His first student)."}
   - {teacher: "yang-shouzhong", student: "chu-king-hung", kind: "student", source: "s4"}
-  - {teacher: "yang-zhenduo", student: "yang-jun", kind: "student", source: "s4", note: "Fourth to Fifth Lineage Holder (2009) [S4]."}
+  - {teacher: "yang-zhenduo", student: "yang-jun", kind: "student", source: "s4", note: "Fourth to Fifth Lineage Holder (2009) [S4]. Also: yfj-48 (family. His grandson; became his disciple at the 2009 Nashville symposium, in a ceremony presided over by Chen Zhenglei, and was named the fifth-generation lineage holder)."}
   - {teacher: "fu-zhongwen", student: "fu-sheng-yuan", kind: "student", source: "s4"}
   - {teacher: "zhao-bin", student: "zhao-youbin", kind: "student", source: "s4"}
   - {teacher: "yang-luchan", student: "wu-yuxiang", kind: "student", source: "s5", note: "Also: S16. About ten years from the early 1840s, in the Wu family's pharmacy premises [S5]. Li Yiyu: Wu got only the \"general idea\", because Yang was \"not willing to teach just anyone\" [S16] ✔."}
@@ -8402,3 +8445,37 @@ links:
   - {teacher: "jimmy-k-wong", student: "patty-sun", kind: "student", source: "wuhaotaiji-jimmy-wong"}
   - {teacher: "jimmy-k-wong", student: "kathryn-wong", kind: "student", source: "wuhaotaiji-jimmy-wong"}
   - {teacher: "tian-xiuchen", student: "kan-guixiang", kind: "student", source: "wikidata", note: "Wikidata: Q16640153 \"student\" Q3192542."}
+  - {teacher: "yang-jun", student: "roque-severino", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "sergio-arione", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "angela-soci", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "claudio-mingarini", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "giuseppe-turturo", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "eric-madsen", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "nina-yang", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "jason-yang", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-jun", student: "edward-moore", kind: "disciple", source: "yfj-32", note: "Disciple ceremony of 5 August 2012, Taiyuan."}
+  - {teacher: "yang-zhenduo", student: "liang-xiufang", kind: "disciple", source: "yfj-32"}
+  - {teacher: "yang-jun", student: "mario-santoni", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "ylaria-giorgia-flora", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "leonardo-ratto", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "ken-ning", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "csaba-simo", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "mihai-serban", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "stefanie-russell", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "mih-ly-vadas", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-jun", student: "edyta-piatkowska-wu", kind: "disciple", source: "yfj-40", note: "Disciple ceremony of 25 March 2017, Kunming."}
+  - {teacher: "yang-zhenduo", student: "bill-walsh", kind: "disciple", source: "yfj-40"}
+  - {teacher: "yang-zhenduo", student: "han-hoong-wang", kind: "disciple", source: "yfj-40"}
+  - {teacher: "yang-jun", student: "holly-sweeney-hillman", kind: "disciple", source: "yfj-40"}
+  - {teacher: "yang-jun", student: "audi-peal", kind: "disciple", source: "yfj-40"}
+  - {teacher: "yang-zhenduo", student: "yang-bin", kind: "disciple", source: "yfj-48", note: "Family. His grandson; became his disciple at the 2009 Nashville symposium."}
+  - {teacher: "yang-zhenduo", student: "luo-haiping", kind: "disciple", source: "yfj-48", note: "One of the first batch of his disciples."}
+  - {teacher: "yang-zhenduo", student: "zhang-jianping", kind: "disciple", source: "yfj-48", note: "Seventh batch of inner-door disciples."}
+  - {teacher: "luo-haiping", student: "zhang-jianping", kind: "student", source: "yfj-48"}
+  - {teacher: "yang-zhenduo", student: "yang-liru", kind: "disciple", source: "yfj-48", note: "\"First disciple\"."}
+  - {teacher: "yang-liru", student: "li-xiu", kind: "student", source: "yfj-48"}
+  - {teacher: "yang-zhenduo", student: "li-xiu", kind: "disciple", source: "yfj-48"}
+  - {teacher: "yang-jun", student: "yao-tiebin", kind: "disciple", source: "yfj-48"}
+  - {teacher: "yang-zhenduo", student: "yang-yong", kind: "disciple", source: "yfj-48", note: "Family. His grandson."}
+  - {teacher: "yang-zhenduo", student: "therese-teo-mei-mei", kind: "student", source: "yfj-48"}
+  - {teacher: "yang-zhenduo", student: "angela-soci", kind: "student", source: "yfj-48", note: "Private lessons in 1998."}
