@@ -2171,6 +2171,12 @@ sources:
     published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
     foundAt: "https://archive.org/details/pa-kua-chang-newsletter-may-jun-1994"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "tyxk-2011-xinyi-henan"
+    title: "河南心意六合拳的传承方式及其形成原因 (Modes of inheritance of Xinyi Liuhe boxing in Henan)"
+    creators: [郭春阳, 李红卫]
+    published: "体育学刊 (Journal of Physical Education) 18 (5), September 2011, pp. 119–123"
+    foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20119291544511151.pdf"
+    changes: "Read in full on 2026-12-23. An academic paper (Guo Chunyang, Li Hongwei); it draws on articles in 精武, 搏击 and 武魂 and on Baidu Baike. Every link it states is taken: teacher and student as printed, family ties in the notes. Facts only; the text stays in the journal."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3334,6 +3340,52 @@ people:
   - {id: "cheng-youxin"}
   - {id: "zhang-yinwu"}
   - {id: "xu-xiangdong"}
+  - {id: "wu-zhuazi"}
+  - {id: "lu-guai"}
+  - {id: "lu-you"}
+  - {id: "zhang-haizhou"}
+  - {id: "wu-hulian"}
+  - {id: "chen-helong-dengzhou"}
+  - {id: "wu-xilin"}
+  - {id: "shui-guanlan"}
+  - {id: "yao-renshan"}
+  - {id: "zhang-jingyi"}
+  - {id: "tang-dayong"}
+  - {id: "tang-jiuzhou"}
+  - {id: "shui-tenglong"}
+  - {id: "shui-yinglong"}
+  - {id: "yao-daosan"}
+  - {id: "ma-lun"}
+  - {id: "zhang-wanshou"}
+  - {id: "chen-yingkui"}
+  - {id: "lu-shuiju"}
+  - {id: "lu-yinglin-jiaxian"}
+  - {id: "li-fengzhou"}
+  - {id: "li-chunnian-xinyi"}
+  - {id: "lu-shangwu"}
+  - {id: "zhao-wude"}
+  - {id: "mai-pengyan"}
+  - {id: "fan-wanming"}
+  - {id: "zhang-guoshun"}
+  - {id: "zhang-guoliang-dengzhou"}
+  - {id: "zhang-hengyin"}
+  - {id: "zhang-hengfa"}
+  - {id: "zhang-hengxiang"}
+  - {id: "zhang-shoubin"}
+  - {id: "shui-ziheng"}
+  - {id: "shui-zili"}
+  - {id: "shui-xianzhi"}
+  - {id: "shui-jianguang"}
+  - {id: "shui-xianfeng"}
+  - {id: "shui-zhongxian"}
+  - {id: "shui-luyi"}
+  - {id: "shui-lujun"}
+  - {id: "shang-qinggui"}
+  - {id: "yang-fengtang"}
+  - {id: "yang-haiming"}
+  - {id: "lu-bo"}
+  - {id: "dai-wenliang"}
+  - {id: "dai-wenxiong"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4696,3 +4748,51 @@ links:
   - {teacher: "li-cunyi", student: "zhang-yinwu", kind: "student", source: "pkcj-4-4", note: "Xing Yi and Ba Gua student of Li Cun Yi."}
   - {teacher: "che-yizhai", student: "li-fuyuan", kind: "student", source: "kftc-2016-02", note: "Li Fuyuan, a specialist in Xingyi and Gongliquan, studied under Che Yizhai (1833-1914)."}
   - {teacher: "li-fuyuan", student: "xu-xiangdong", kind: "student", source: "kftc-2016-02", note: "Xu Xiangdong, of Zhangjiakou, from the Cultural Revolution years until Li died in 1990."}
+  - {teacher: "me-meihu", student: "wu-zhuazi", kind: "student", source: "tyxk-2011-xinyi-henan", note: "One of his two Han Chinese students, with Quan Tiancai."}
+  - {teacher: "lu-jinliang", student: "lu-guai", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Family line of Lü Ruifang: his uncle."}
+  - {teacher: "lu-jinliang", student: "lu-you", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Family line of Lü Ruifang: his uncle."}
+  - {teacher: "zhang-zhicheng", student: "zhang-haizhou", kind: "student", source: "tyxk-2011-xinyi-henan", note: "In Dengzhou."}
+  - {teacher: "zhang-haizhou", student: "wu-hulian", kind: "student", source: "tyxk-2011-xinyi-henan", note: "The Zhang Haizhou branch in Dengzhou."}
+  - {teacher: "wu-hulian", student: "chen-helong-dengzhou", kind: "student", source: "tyxk-2011-xinyi-henan", note: "The Zhang Haizhou branch in Dengzhou. Not the Wudang Taihe teacher of the same name."}
+  - {teacher: "chen-helong-dengzhou", student: "wu-xilin", kind: "student", source: "tyxk-2011-xinyi-henan", note: "The Zhang Haizhou branch in Dengzhou."}
+  - {teacher: "li-zheng", student: "tang-wanyi", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. In 1824 Shui Guanlan, imam of the Rangdong mosque in Dengzhou, invited Li Zhen, Liu Wanyi and Tang Dayong to teach there; Shui Guanlan, his sons Shui Tenglong and Shui Yinglong, his son-in-law Ma Buqu and Tang Dayong's son Tang Wanyi all learned from them."}
+  - {teacher: "li-zheng", student: "shui-guanlan", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. In 1824 Shui Guanlan, imam of the Rangdong mosque in Dengzhou, invited Li Zhen, Liu Wanyi and Tang Dayong to teach there; Shui Guanlan, his sons Shui Tenglong and Shui Yinglong, his son-in-law Ma Buqu and Tang Dayong's son Tang Wanyi all learned from them."}
+  - {teacher: "li-zheng", student: "yao-renshan", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. His nephew, taught late in life."}
+  - {teacher: "zhang-ju", student: "zhang-jingyi", kind: "student", source: "tyxk-2011-xinyi-henan"}
+  - {teacher: "tang-dayong", student: "tang-wanyi", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son. In 1824 Shui Guanlan, imam of the Rangdong mosque in Dengzhou, invited Li Zhen, Liu Wanyi and Tang Dayong to teach there; Shui Guanlan, his sons Shui Tenglong and Shui Yinglong, his son-in-law Ma Buqu and Tang Dayong's son Tang Wanyi all learned from them."}
+  - {teacher: "tang-wanyi", student: "tang-jiuzhou", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-guanlan", student: "shui-tenglong", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son. The Shui family line was taught only inside the family."}
+  - {teacher: "shui-guanlan", student: "shui-yinglong", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son. The Shui family line was taught only inside the family."}
+  - {teacher: "yao-renshan", student: "yao-daosan", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "yao-renshan", student: "ma-lun", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His nephew."}
+  - {teacher: "zhang-gen", student: "zhang-wanshou", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son. Printed 张景根; elsewhere in the paper 张老根."}
+  - {teacher: "zhang-gen", student: "chen-yingkui", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 张景根."}
+  - {teacher: "zhang-gen", student: "lu-shuiju", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 张景根."}
+  - {teacher: "lu-shuiju", student: "lu-yinglin-jiaxian", kind: "student", source: "tyxk-2011-xinyi-henan"}
+  - {teacher: "lu-shuiju", student: "li-fengzhou", kind: "student", source: "tyxk-2011-xinyi-henan", note: "The paper also names a 谢老头 (\"old Xie\") among his students, without a full name."}
+  - {teacher: "li-fengzhou", student: "li-chunnian-xinyi", kind: "student", source: "tyxk-2011-xinyi-henan"}
+  - {teacher: "lu-yinglin-jiaxian", student: "lu-shangwu", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "mai-zhuangtu", student: "zhao-wude", kind: "student", source: "tyxk-2011-xinyi-henan"}
+  - {teacher: "mai-zhuangtu", student: "mai-pengyan", kind: "student", source: "tyxk-2011-xinyi-henan"}
+  - {teacher: "mai-zhuangtu", student: "fan-wanming", kind: "student", source: "tyxk-2011-xinyi-henan", note: "A Han Chinese of Qi county, Shanxi, taught there."}
+  - {teacher: "zhang-wanshou", student: "zhang-guoshun", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His second son."}
+  - {teacher: "zhang-wanshou", student: "zhang-guoliang-dengzhou", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His third son; an imam of the Mawan mosque, Dengzhou."}
+  - {teacher: "zhang-guoliang-dengzhou", student: "zhang-hengyin", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son; taught by Zhang Guoliang and his eldest brother."}
+  - {teacher: "zhang-guoliang-dengzhou", student: "zhang-hengfa", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son; taught by Zhang Guoliang and his eldest brother."}
+  - {teacher: "zhang-guoshun", student: "zhang-hengxiang", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son. The paper also lists Zhang Hengfa as Zhang Guoshun's son."}
+  - {teacher: "zhang-hengfa", student: "zhang-shoubin", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His grandson."}
+  - {teacher: "shui-yinglong", student: "shui-ziheng", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-yinglong", student: "shui-zili", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-yinglong", student: "shui-xianzhi", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-yinglong", student: "shui-jianguang", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-ziheng", student: "shui-xianfeng", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-xianzhi", student: "shui-zhongxian", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-xianzhi", student: "shui-luyi", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shui-jianguang", student: "shui-lujun", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "shang-xueli", student: "shang-qinggui", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His adopted son."}
+  - {teacher: "yang-dianqing", student: "yang-fengtang", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His nephew."}
+  - {teacher: "yang-dianqing", student: "sun-shaofu", kind: "student", source: "tyxk-2011-xinyi-henan", note: "The husband of his niece."}
+  - {teacher: "yang-fengtang", student: "yang-haiming", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "lu-songgao", student: "lu-bo", kind: "student", source: "tyxk-2011-xinyi-henan", note: "His son."}
+  - {teacher: "li-zheng", student: "dai-wenliang", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. At Beiwudu. The paper also says that in 1838 Li Zhen taught Dai Longbang's two sons and Guo Weihan at Sheqi, and that the Dai father and sons then took the art back to Qi county."}
+  - {teacher: "li-zheng", student: "dai-wenxiong", kind: "student", source: "tyxk-2011-xinyi-henan", note: "Printed 李祯. At Beiwudu; see the note on Dai Wenliang."}

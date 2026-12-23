@@ -176,6 +176,18 @@ sources:
     published: "Pa Kua Chang Journal (High View Publications, ed. Dan Miller)"
     foundAt: "https://archive.org/details/pa-kua-chang-journal"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "tyxk-2009-sha-liang"
+    title: "“飞腿”沙亮在查拳传承中的作用 (Sha Liang in the transmission of Chaquan)"
+    creators: [范景鹏]
+    published: "体育学刊 (Journal of Physical Education) 16 (2), February 2009, pp. 109–112"
+    foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20093416553036714.pdf"
+    changes: "Read in full on 2026-12-23. An academic paper (Fan Jingpeng, Lanzhou University); it reads a lineage chart kept in Guanxian and the Sha family genealogy (沙氏族谱, compiled 1796). Facts only; the text stays in the journal."
+  - id: "tyxk-2020-chaquan-hui"
+    title: "回族查拳的历史叙事与近代践习研究 (Historical narration and modern practice of Chaquan among the Hui)"
+    creators: [戴洁茹, 杜树海]
+    published: "体育学刊 (Journal of Physical Education) 27 (6), November 2020, pp. 27–33"
+    foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20201281511097185.pdf"
+    changes: "Read in full on 2026-12-23. An academic paper (Xiamen University) with field interviews in Guangzhou. Facts only; the text stays in the journal."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -186,7 +198,7 @@ linkKinds:
   other-art: "Not used in this lineage."
 
 lines:
-  - {id: "chaquan", name: "Chaquan", startsAt: ["zha-mier"]}
+  - {id: "chaquan", name: "Chaquan", startsAt: ["zha-mier", "bai-zuoyi"]}
   - {id: "chaquan-zhang", name: "Chaquan, Zhang style of Guanxian", startsAt: ["zhang-qian"], within: "chaquan"}
   - {id: "chaquan-yang", name: "Chaquan, Yang style of Guanxian", startsAt: ["zhang-jintang", "ma-laowei"], within: "chaquan"}
   - {id: "chaquan-li", name: "Chaquan, Li style of Rencheng", startsAt: ["li-zhenji"], within: "chaquan"}
@@ -283,6 +295,21 @@ people:
   - {id: "shao-shangang"}
   - {id: "liang-shouyu"}
   - {id: "bruce-fontaine"}
+  - {id: "sha-liang", note: "Hui; a military jinshi of 1727, called \"Flying Legs\" (飞腿); honoured as the second head of the Chaquan school [tyxk-2009-sha-liang]."}
+  - {id: "bai-zuoyi"}
+  - {id: "jin-guangju"}
+  - {id: "he-chengwu"}
+  - {id: "he-mingwu"}
+  - {id: "zhao-hongxiu"}
+  - {id: "wu-panchi"}
+  - {id: "ma-jialin", note: "Courtesy name Huiquan (惠泉). Head teacher of the Taguang Guoshu Society, founded at the Huaisheng mosque, Guangzhou, in 1946; he had also learned southern boxing, so the society taught Choy Li Fut and Hung Gar besides Chaquan [tyxk-2020-chaquan-hui]."}
+  - {id: "wang-shaozhou", note: "A Hui Chaquan master invited to the Two Guangs Guoshu Institute in Guangzhou (1929); remembered as the first to teach Chaquan to Guangzhou Hui [tyxk-2020-chaquan-hui]."}
+  - {id: "wang-zhaoting"}
+  - {id: "ma-jiasu"}
+  - {id: "yang-hanguang"}
+  - {id: "yang-kongde"}
+  - {id: "ma-xifu"}
+  - {id: "ma-yangzhi"}
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -355,3 +382,17 @@ links:
   - {teacher: "wang-ziping", student: "grace-wu", kind: "student", source: "pkcj-3-6", note: "Family. Grace Wu (Wu Xiao Gao), his granddaughter, lived and studied with him from 1967 until he died in 1973: Cha, Tan Tui, Baji, Hua, Hong, Pao, Tongbei, Fanzi and weapons."}
   - {teacher: "wang-ziping", student: "shao-shangang", kind: "student", source: "pkcj-3-6", note: "Shao Shan-Kang was a student of Wang Tzu-P'ing."}
   - {teacher: "liang-shouyu", student: "bruce-fontaine", kind: "student", source: "ikf-1994-09", note: "Bruce Fontaine, Canadian wushu team; studied with Liang Shouyu and with choi lee fut master Wong Ha (author's note)."}
+  - {teacher: "bai-zuoyi", student: "jin-guangju", kind: "student", source: "tyxk-2009-sha-liang", note: "As the paper reads the Chaquan lineage chart kept around Zhangyin village, Guanxian, which runs 查元义、滑宗岐……白作义——金广聚——何成武、何明武——赵洪秀——吴泮池——沙亮."}
+  - {teacher: "jin-guangju", student: "he-chengwu", kind: "student", source: "tyxk-2009-sha-liang"}
+  - {teacher: "jin-guangju", student: "he-mingwu", kind: "student", source: "tyxk-2009-sha-liang"}
+  - {teacher: "he-chengwu", student: "zhao-hongxiu", kind: "student", source: "tyxk-2009-sha-liang", note: "The chart names He Chengwu and He Mingwu together above Zhao Hongxiu."}
+  - {teacher: "he-mingwu", student: "zhao-hongxiu", kind: "student", source: "tyxk-2009-sha-liang", note: "The chart names He Chengwu and He Mingwu together above Zhao Hongxiu."}
+  - {teacher: "zhao-hongxiu", student: "wu-panchi", kind: "student", source: "tyxk-2009-sha-liang"}
+  - {teacher: "wu-panchi", student: "sha-liang", kind: "student", source: "tyxk-2009-sha-liang", note: "Wu Panchi was of Liuying. The author uses the chart against the view (Zhang Wenguang's) that Sha Liang created Chaquan."}
+  - {teacher: "yang-hongxiu", student: "wang-zhaoting", kind: "student", source: "tyxk-2020-chaquan-hui", note: "In Jinan."}
+  - {teacher: "wang-shaozhou", student: "ma-jialin", kind: "student", source: "tyxk-2020-chaquan-hui", note: "In Guangzhou, at the Huaisheng mosque, from 1929 on; from Guangzhou Hui oral history as the paper reports it."}
+  - {teacher: "wang-shaozhou", student: "ma-jiasu", kind: "student", source: "tyxk-2020-chaquan-hui", note: "In Guangzhou, at the Huaisheng mosque, from 1929 on; from Guangzhou Hui oral history as the paper reports it."}
+  - {teacher: "wang-shaozhou", student: "yang-hanguang", kind: "student", source: "tyxk-2020-chaquan-hui", note: "In Guangzhou, at the Huaisheng mosque, from 1929 on; from Guangzhou Hui oral history as the paper reports it."}
+  - {teacher: "wang-shaozhou", student: "yang-kongde", kind: "student", source: "tyxk-2020-chaquan-hui", note: "In Guangzhou, at the Huaisheng mosque, from 1929 on; from Guangzhou Hui oral history as the paper reports it."}
+  - {teacher: "ma-xifu", student: "ma-jialin", kind: "student", source: "tyxk-2020-chaquan-hui", note: "A Hui boxing teacher from Henan who taught at the Huaisheng mosque, Guangzhou."}
+  - {teacher: "ma-yangzhi", student: "ma-jialin", kind: "student", source: "tyxk-2020-chaquan-hui", note: "A Hui boxing teacher from Sichuan who taught at the Huaisheng mosque, Guangzhou."}

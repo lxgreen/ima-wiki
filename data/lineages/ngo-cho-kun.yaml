@@ -19,8 +19,9 @@ sources:
     changes: "Read for the lineage research (blog, full-text). Book review; Judkins says he has not studied Ngo Cho Kun himself."
   - id: s11
     title: "Weng Xinhui (2009), 蔡玉明五祖拳的文化传播, 体育学刊"
+    published: "体育学刊 (Journal of Physical Education) 16 (4), 2009, pp. 97–99"
     foundAt: "https://tyxk.scnu.edu.cn/editer/doc/20094291720423004.pdf"
-    changes: "Read for the lineage research (scholarship, summary-only). Academic field study (Jimei University). Only the abstract (https://tyxk.scnu.edu.cn/a/20240802/2736.html) was checked; the PDF had no extractable text, so student names and dates from it are unchecked."
+    changes: "Academic field study (Jimei University). Read in full on 2026-12-23 (before that only the abstract at https://tyxk.scnu.edu.cn/a/20240802/2736.html was checked). It names as Cai Yuming's students Weng Chaoyan (his eldest disciple), Wei Yinnan, Lin Jiuru, You Zhusan, Zhang Yunzhang, Li Jiushi and Yang Jieyu; Weng Jinzhu only tells the author about the soy-sauce works where he trained, with no teacher named, so the link from Cai Yuming to him was taken out. Facts only; the text stays in the journal."
   - id: s13
     title: "Beng Kiam, Beng Hong: what's the difference?, Tambuli Media"
     foundAt: "https://tambulimedia.com/beng-kiam-beng-hong-whats-the-difference/"
@@ -104,8 +105,7 @@ people:
   - {id: "lin-jiuru", born: 1862, died: 1927, note: "Romanisation added. Weng flags the story of his challenge as oral tradition [S11]."}
   - {id: "yu-chiok-sam", note: "Wrote 《中华柔术大全》 The Chinese Gentle Art Complete, begun before 1910, printed 1917 (Weng: 1918) [S10][S11]. One of the '10 Tigers of Ngo Cho Kun' [S10]."}
   - {id: "zhang-yunzhang", note: "Romanisation added. Later principal of a Philippine-Chinese school."}
-  - {id: "yang-jieyu", note: "Romanisation added."}
-  - {id: "weng-jinzhu", note: "Romanisation added."}
+  - {id: "yang-jieyu", note: "Romanisation added. A boatman, called 合舟代 [s11]."}
   - {id: "li-jiushi", note: "Romanisation added."}
   - {id: "tan-kiong-beng", note: "One of the '10 Tigers of Ngo Cho Kun' [S10]; moved to the Philippines, later retired to China [S13]."}
   - {id: "tan-ka-hong", note: "Opened the Philippine-Chinese Beng Kiam Athletic Club 菲律宾中华鸣谦国术馆 with his father [S13]; a 1956 annual marked its 21st anniversary [S14]. Named by en.wikipedia as a Philippine practitioner [S9]."}
@@ -157,8 +157,8 @@ links:
   - {teacher: "chua-giok-beng", student: "lin-jiuru", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
   - {teacher: "chua-giok-beng", student: "yu-chiok-sam", kind: "disciple", source: "s10", note: "Also: S11. Named as a student by Weng [S11, unchecked] and among the '10 Tigers' by Kung Fu Tea [S10]. Also: bdbk-wuzu-heyang, which quotes his book calling Chua Giok Beng his teacher. Also: cdk-ngo-cho-kun-bible (Author of the first known book on the art, 1917)."}
   - {teacher: "chua-giok-beng", student: "zhang-yunzhang", kind: "student", source: "s11"}
-  - {teacher: "chua-giok-beng", student: "yang-jieyu", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang."}
-  - {teacher: "chua-giok-beng", student: "weng-jinzhu", kind: "student", source: "s11"}
+  - {teacher: "chua-giok-beng", student: "yang-jieyu", kind: "student", source: "s11", note: "One of his two last disciples, recommended by Weng Chaoyan. Also: bdbk-wuzu-heyang."}
+  - {teacher: "weng-chaoyan", student: "yang-jieyu", kind: "student", source: "s11", note: "His student first, at the Jinzhenshun soy-sauce works in Xiamen, before Weng recommended him to Cai Yuming."}
   - {teacher: "chua-giok-beng", student: "li-jiushi", kind: "student", source: "s11"}
   - {teacher: "chua-giok-beng", student: "tan-kiong-beng", kind: "disciple", source: "s10", note: "Also: S13. 'A Chua Giok Beng disciple' [S13, unchecked]; among the '10 Tigers' [S10]."}
   - {teacher: "tan-kiong-beng", student: "tan-ka-hong", kind: "student", source: "s13", note: "Family. Son, sent to continue the work in the Philippines."}
