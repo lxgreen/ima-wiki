@@ -774,6 +774,15 @@ sources:
     published: "Brennan Translation, 2019-04-30"
     foundAt: "https://brennantranslation.wordpress.com/2019/04/30/dodging-hardness/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "mantiscave-su-yuchang"
+    title: "Fernando Blanco Dopazo, \"Su Yu Zhang\", Mantis Cave"
+    published: "updated 1 September 2006"
+    foundAt: "https://www.oocities.org/mantiscave/suyu.htm"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Su Yu Zhang (born 1940), student of Li Kun Shan, Zhang De Kui, Wei Xiao Tang and Liu Yun Qiao."
+  - id: "pachi-cambridge"
+    title: "Pachi Tanglang Cambridge (劍橋市八極螳螂武術推廣協會)"
+    foundAt: "https://www.sites.google.com/site/pachicambridge"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Juan Acevedo (衛安皇) has studied under Su Yu-Chang since 1989 and founded the Cambridge branch in 2003 with his authorisation."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1056,6 +1065,7 @@ people:
   - {id: "huang-hanhuan"}
   - {id: "kuang-jutang"}
   - {id: "wei-hansheng"}
+  - {id: "juan-acevedo"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "disciple", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie. Also: cdk-taiji-mantis (Called his best disciple)."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
@@ -1214,7 +1224,7 @@ links:
   - {teacher: "ren-fengrui", student: "wang-guodian", kind: "student", source: "kfm-new-book-review"}
   - {teacher: "wang-guodian", student: "zhang-fuzhou", kind: "student", source: "kfm-new-book-review"}
   - {teacher: "chang-te-kuei", student: "su-yuchang", kind: "student", source: "kfm-your-favorite-mantis-named-set", note: "From his biography, the poster says."}
-  - {teacher: "wei-xiaotang", student: "su-yuchang", kind: "student", source: "kfm-who-were-grandmaster-wei-s", note: "Eight step. Also: ptt-jokker-2009-09 (jokker: Named as a fellow student in a 2009 news report)."}
+  - {teacher: "wei-xiaotang", student: "su-yuchang", kind: "student", source: "kfm-who-were-grandmaster-wei-s", note: "Eight step. Also: ptt-jokker-2009-09 (jokker: Named as a fellow student in a 2009 news report). Also: mantiscave-su-yuchang."}
   - {teacher: "su-yuchang", student: "kurt-wong", kind: "student", source: "kfm-kurt-wong-and-su-yu", note: "Another post (topic 5542) says the same."}
   - {teacher: "huang-hanxun", student: "yuen-man-kai", kind: "student", source: "kfm-ba-zhou-qixing-tanglangquan"}
   - {teacher: "al-cheng", student: "john-ervin", kind: "student", source: "kfm-mantis-in-2100"}
@@ -1258,8 +1268,8 @@ links:
   - {teacher: "zhao-zhuxi", student: "liu-jintian", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
   - {teacher: "zhao-zhuxi", student: "zhang-piyan", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
   - {teacher: "chi-shoujin", student: "zhao-zhuxi", kind: "student", source: "ptt-badu-2002-12", note: "badu: Named him seventh head of Taiji Mantis on his deathbed."}
-  - {teacher: "zhang-dekui", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Mantis."}
-  - {teacher: "li-kunshan", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Meihua mantis."}
+  - {teacher: "zhang-dekui", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Mantis. Also: mantiscave-su-yuchang."}
+  - {teacher: "li-kunshan", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Meihua mantis. Also: mantiscave-su-yuchang."}
   - {teacher: "wei-xiaotang", student: "wu-erli", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Lives in the United States (Houston)."}
   - {teacher: "wei-xiaotang", student: "lang-xianping", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named in a 2009 news report."}
   - {teacher: "wei-xiaotang", student: "yan-jinfu", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named in a 2009 news report."}
@@ -1304,3 +1314,5 @@ links:
   - {teacher: "luo-guangyu", student: "huang-hanhuan", kind: "student", source: "brennan-forty-years", note: "Huang Hanxun's elder brother; two years."}
   - {teacher: "huang-hanxun", student: "kuang-jutang", kind: "student", source: "brennan-eighteen-luohan-exercises-wong"}
   - {teacher: "huang-hanxun", student: "wei-hansheng", kind: "student", source: "brennan-dodging-hardness", note: "\"his student\"."}
+  - {teacher: "liu-yunqiao", student: "su-yuchang", kind: "student", source: "mantiscave-su-yuchang"}
+  - {teacher: "su-yuchang", student: "juan-acevedo", kind: "student", source: "pachi-cambridge", note: "Since 1989."}

@@ -1540,6 +1540,27 @@ sources:
     creators: [chiflow.com (author not named)]
     foundAt: "https://chiflow.com/html/bio_JiangRongQiao.htm"
     changes: "Jiang Rongqiao's teachers (Zhang Zhaodong, Li Cunyi, Chen Yushan, his father and uncle) and students; his bagua forms and weapons"
+  - id: "blackwater-bagua"
+    title: "Steffan Stringer, \"Baguazhang Lineage\", Blackwater Tai Chi (Wutan International school, New York)"
+    published: "2023, revised 5 June 2024"
+    foundAt: "https://blackwatertaichi.squarespace.com/blog/baguazhang-lineage"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Yin Fu's first disciple Kong Pao Tien (Gong Baotian); his students Kong Pao Chai (Gong Baozhai, his brother) and Liu Yun Chiao; Harn Ch'in T'ang and Liu Yun Chiao taught Kay-Chi Leung; Leung's first American student Ray Hayward."
+  - id: "sinicus-li-wenbiao"
+    title: "\"Li Wenbiao school\", Sinicus (Italian school site)"
+    foundAt: "https://xoomer.virgilio.it/sinicus/li_wenbiao_school.htm"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: the Cheng line through Li Wenbiao, Luo Xingwu and Liu Jingru, and Liu's Italian students."
+  - id: "flying-tortoise"
+    title: "\"Baguazhang\", Flying Tortoise Martial Arts (Portland, Oregon)"
+    foundAt: "https://josef-haber-wrxz.squarespace.com/baguazheng"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: lineage lists of the Cheng and Liang lines in generation order, and the students named \"under\" a teacher."
+  - id: "wudangdanpai-gao-jiwu"
+    title: "\"Gao, Ji-Wu 高继武\", Wudang Dan Pai (Seattle)"
+    foundAt: "https://www.wudangdanpai.com/gao-jiwu"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Gao Wencheng, a favourite disciple of Yin Fu and Liu Dekuan; his son Gao Ziying; Gao Jiwu learned from his father from the age of seven."
+  - id: "natsta-history"
+    title: "\"History\", North American Tang Shou Tao Association"
+    foundAt: "https://www.natsta.org/?p=450"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Gao Yisheng was one of Zhang Junfeng's teachers in Tianjin; Liu Fengcai was one of Gao's most dedicated disciples."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2118,6 +2139,23 @@ people:
   - {id: "wan-tiansheng"}
   - {id: "jiang-zhongyi"}
   - {id: "jiang-zhongtao"}
+  - {id: "chris-lum"}
+  - {id: "cristiano-tori"}
+  - {id: "fabio-sandona"}
+  - {id: "guan-xin"}
+  - {id: "han-qingtang"}
+  - {id: "ian-johnson"}
+  - {id: "joey-haber"}
+  - {id: "liu-chuang"}
+  - {id: "loriano-belluomini"}
+  - {id: "luo-dacheng"}
+  - {id: "maurizio-mazzei"}
+  - {id: "milo-albright"}
+  - {id: "ni-rouhua"}
+  - {id: "ray-hayward"}
+  - {id: "shan-xiangling"}
+  - {id: "zhang-junnin"}
+  - {id: "zhang-xue-an"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -2152,17 +2190,17 @@ links:
   - {teacher: "ma-gui", student: "fu-zhensong", kind: "student", source: "s16", note: "Later studied with Ma Gui [S16]. Also: cdk-fu-biography (in Beijing; Ma Gui called a senior disciple of Yin Fu)."}
   - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (eldest son)."}
   - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (second son)."}
-  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru. Also: ljr-wuhun-cheng."}
+  - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru. Also: ljr-wuhun-cheng. Also: sinicus-li-wenbiao."}
   - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly."}
   - {teacher: "cheng-tinghua", student: "gao-yisheng", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: zhwp-gao-yisheng, bdbk-gao-yisheng."}
   - {teacher: "cheng-tinghua", student: "sun-lutang", kind: "student", source: "s2", note: "Also: S17. Studied with Cheng about three years [S17]. Also: ljr-wuhun-cheng."}
   - {teacher: "cheng-tinghua", student: "zhang-zhankui", kind: "student", source: "s2", note: "Learned bagua via Cheng \"on Dong's behalf at Dong's grave\" [S2]."}
   - {teacher: "yin-fu", student: "yin-yuzhang", kind: "student", source: "s14", note: "Family. His son, taught the whole art [S14]. Also: zbz-chuantong. Also: ycgf-yin-bagua-intro (his son)."}
   - {teacher: "yin-fu", student: "ma-gui", kind: "student", source: "zhwp-ma-gui", note: "Began under Yin Fu at eighteen [zhwp-ma-gui][bdbk-ma-gui]. Also: S16. en.wikipedia lists him as Dong's student [S1][S3]. Also: ycgf-yin-fu (named his successor)."}
-  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself). Also: ycgf-yin-fu. Also: ycgf-yin-bagua-intro."}
+  - {teacher: "yin-fu", student: "gong-baotian", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly. Also: zhwp-gong-baotian, bdbk-gong-baotian (taught by Yin Fu himself). Also: ycgf-yin-fu. Also: ycgf-yin-bagua-intro. Also: blackwater-bagua (\"His first disciple\")."}
   - {teacher: "yin-fu", student: "gong-baoshan", kind: "student", source: "s2", note: "Listed under the Yin line (second/third generation) [S2]; the source does not say Yin Fu taught him directly."}
   - {teacher: "yin-fu", student: "gong-baozhai", kind: "uncertain", source: "s2", note: "Listed under the Yin line [S2]. Chinese Wikipedia gives Gong Baozhai's birth as 2 December 1906 [zhwp-gong-baozhai], three years before Yin Fu's death [zhwp-yin-fu]; he learned from Gong Baotian [rsf-gong-baozhai][zhwp-gong-baozhai]."}
-  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]. Also: zhwp-gong-baotian."}
+  - {teacher: "gong-baotian", student: "liu-yunqiao", kind: "student", source: "s31", note: "Learned bagua from Gong Baotian in 1933 [S31]. Also: zhwp-gong-baotian. Also: blackwater-bagua (one of his two best students)."}
   - {teacher: "liu-qilan", student: "zhang-zhankui", kind: "student", source: "s2", note: "Xingyi, not bagua."}
   - {teacher: "zhang-zhankui", student: "jiang-rongqiao", kind: "student", source: "s21", note: "Also: chiflow-jiang-rongqiao (his main teacher, eighteen years)."}
   - {teacher: "zhang-zhankui", student: "han-muxia", kind: "student", source: "s21", note: "Also: zhwp-zhang-zhankui, bdbk-zhang-zhankui."}
@@ -2198,9 +2236,9 @@ links:
   - {teacher: "li-ziming", student: "di-guoyong", kind: "disciple", source: "cfi-ma-chuanxu", note: "In Li's first group of indoor disciples (from 1976). Also: cfi-di-guoyong-1."}
   - {teacher: "li-ziming", student: "yang-jiacang", kind: "disciple", source: "cfi-di-guoyong-1", note: "In Li's first group of disciples."}
   - {teacher: "li-cunyi", student: "hao-enguang", kind: "student", source: "cfi-liu-jingru"}
-  - {teacher: "li-wenbiao", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Also: bdbk-luo-xingwu."}
-  - {teacher: "hao-enguang", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Xingyi; the sentence links Luo to both Li Wenbiao and Hao Enguang."}
-  - {teacher: "luo-xingwu", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Baguazhang and Hebei Xingyiquan, from 1957. Also: ihchina-liu-jingru (from 1957). Also: ljr-jichu (from 1957, xingyi and Cheng bagua)."}
+  - {teacher: "li-wenbiao", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Also: bdbk-luo-xingwu. Also: sinicus-li-wenbiao (\"Best student\")."}
+  - {teacher: "hao-enguang", student: "luo-xingwu", kind: "disciple", source: "cfi-liu-jingru", note: "Xingyi; the sentence links Luo to both Li Wenbiao and Hao Enguang. Also: sinicus-li-wenbiao (xingyiquan)."}
+  - {teacher: "luo-xingwu", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Baguazhang and Hebei Xingyiquan, from 1957. Also: ihchina-liu-jingru (from 1957). Also: ljr-jichu (from 1957, xingyi and Cheng bagua). Also: sinicus-li-wenbiao (bagua and xingyi from 1957)."}
   - {teacher: "he-zhongqi", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Yin style. He Zhongqi is called Yin Fu's grandson. Also: ljr-jichu (Yin bagua; He Jinkui's son, Yin Fu's grandson by his daughter)."}
   - {teacher: "zhang-zhankui", student: "qiu-zhihe", kind: "student", source: "cfi-liu-jingru", note: "Also called a student of Wang Xiangzhai."}
   - {teacher: "qiu-zhihe", student: "liu-jingnru", kind: "student", source: "cfi-liu-jingru", note: "Baguazhang and Luoxuanquan. Also: ljr-jichu (from 1962)."}
@@ -2247,7 +2285,7 @@ links:
   - {teacher: "zhang-zhankui", student: "wang-shujin", kind: "uncertain", source: "rsf-wang-shujin", note: "Disputed. Pa Kua Chang Journal: Bagua and Xingyi with Zhang Zhaodong from 1923, never an inner-door disciple (quoted by jonathan.bluestein); D_Glenn: studied mainly with Zhang's unnamed senior classmate. kenneth fish: Wang was never Zhang Zhaodong's student; the story was made up to give him face [rsf-zhang-junfeng]."}
   - {teacher: "xiao-haibo", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "Pa Kua Chang Journal (quoted by jonathan.bluestein and D_Glenn); Wang's own book names him."}
   - {teacher: "zhang-junfeng", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "kenneth fish: most of Wang's training was under Zhang Junfeng and Chen Panling. Pa Kua Chang Journal: the two began practising together in 1951."}
-  - {teacher: "gao-yisheng", student: "zhang-junfeng", kind: "student", source: "rsf-wang-shujin", note: "kenneth fish. Also: cdk-tang-shou-dao (Gao style bagua, privately in Tianjin)."}
+  - {teacher: "gao-yisheng", student: "zhang-junfeng", kind: "student", source: "rsf-wang-shujin", note: "kenneth fish. Also: cdk-tang-shou-dao (Gao style bagua, privately in Tianjin). Also: natsta-history (one of his teachers, in Tianjin)."}
   - {teacher: "wu-mengxia", student: "zhang-junfeng", kind: "informal", source: "rsf-wang-shujin", note: "kenneth fish: Zhang's classmate."}
   - {teacher: "zhang-junfeng", student: "kenneth-fish", kind: "student", source: "rsf-zhang-junfeng", note: "Also: rsf-wang-shujin. In the last years Zhang taught."}
   - {teacher: "xu-baomei", student: "kenneth-fish", kind: "student", source: "rsf-wang-shujin", note: "After Zhang Junfeng's death."}
@@ -2276,9 +2314,9 @@ links:
   - {teacher: "ma-gui", student: "li-shaoan", kind: "student", source: "rsf-bagua-tree", note: "Plante, for his own line: Ma Gui passed on all his Bagua to Li Shaoan."}
   - {teacher: "liang-zhenpu", student: "li-shaoan", kind: "disciple", source: "rsf-bagua-tree", note: "edededed: Liang Zhenpu lines list Li Shaoan as one of Liang's best-known disciples; he may also have learned some from Ma Gui."}
   - {teacher: "ma-gui", student: "liu-wanchuan", kind: "student", source: "rsf-bagua-tree", note: "Also: rsf-ma-gui-system-bagua (kwong: A lineage given in a seminar announcement)."}
-  - {teacher: "cheng-youxin", student: "liu-jingnru", kind: "student", source: "rsf-bagua-chart", note: "kenneth fish: a direct student. Also: ljr-jichu (pointers)."}
+  - {teacher: "cheng-youxin", student: "liu-jingnru", kind: "student", source: "rsf-bagua-chart", note: "kenneth fish: a direct student. Also: ljr-jichu (pointers). Also: sinicus-li-wenbiao."}
   - {teacher: "sun-ruwen", student: "huang-zhicheng", kind: "student", source: "rsf-huang-zhicheng", note: "Thirty years."}
-  - {teacher: "gong-baotian", student: "gong-baozhai", kind: "student", source: "rsf-gong-baozhai", note: "Family. Gong Baotian, his uncle, adopted him."}
+  - {teacher: "gong-baotian", student: "gong-baozhai", kind: "student", source: "rsf-gong-baozhai", note: "Family. Gong Baotian, his uncle, adopted him. Also: blackwater-bagua (family. His brother)."}
   - {teacher: "gong-baozhai", student: "he-jinghan", kind: "disciple", source: "rsf-gong-baozhai", note: "Also: kfm-the-hidden-history-of-the (A senior student)."}
   - {teacher: "li-ziming", student: "zhang-huasen", kind: "student", source: "rsf-gong-baozhai"}
   - {teacher: "fu-zhensong", student: "fu-wingfay", kind: "student", succession: true, source: "cdk-fu-progression", note: "Family. Studied under his father for 40 years and inherited the system. Also: cdk-fu-biography (the elder son inherited the lineage)."}
@@ -2430,8 +2468,8 @@ links:
   - {teacher: "wang-zhuangfei", student: "wang-hanzhi", kind: "student", source: "bdbk-wang-hanzhi", note: "Family. Son. From age six."}
   - {teacher: "han-qichang", student: "han-jianzhong", kind: "student", source: "bdbk-han-jianzhong", note: "Family. Son. Meihuazhuang."}
   - {teacher: "ren-wenzhu", student: "ren-zhigang", kind: "student", source: "sohu-ren-zhigang", note: "Wen'an Baguazhang."}
-  - {teacher: "yin-fu", student: "gao-wencheng", kind: "disciple", source: "rsf-baguazhang-beijing", note: "Mike Roberts. Also: rsf-liu-de-kuan-big."}
-  - {teacher: "liu-dekuan", student: "gao-wencheng", kind: "disciple", source: "rsf-baguazhang-beijing", note: "Mike Roberts. Also: rsf-liu-de-kuan-big."}
+  - {teacher: "yin-fu", student: "gao-wencheng", kind: "disciple", source: "rsf-baguazhang-beijing", note: "Mike Roberts. Also: rsf-liu-de-kuan-big. Also: wudangdanpai-gao-jiwu."}
+  - {teacher: "liu-dekuan", student: "gao-wencheng", kind: "disciple", source: "rsf-baguazhang-beijing", note: "Mike Roberts. Also: rsf-liu-de-kuan-big. Also: wudangdanpai-gao-jiwu."}
   - {teacher: "wang-peisheng", student: "zhang-quanliang", kind: "disciple", source: "rsf-baguazhang-beijing", note: "edededed. Also: zql-liang-64."}
   - {teacher: "luo-dexiu", student: "oliver-smith", kind: "student", source: "rsf-osaka-japan", note: "oskar: Per the Kyoto Bagua website."}
   - {teacher: "rose-li", student: "alan-peatfield", kind: "student", source: "rsf-yin-style-baguazhang-dublin", note: "Alan Peatfield: his own post; also Bruce Frantzis, Dr Xie (Yin bagua qigong)."}
@@ -2529,7 +2567,7 @@ links:
   - {teacher: "liu-yunqiao", student: "bill-hsi", kind: "student", source: "rsf-bagua-ying-shou-gun", note: "lianhuan; the post names no art."}
   - {teacher: "li-longdao", student: "john-painter", kind: "student", source: "rsf-jiulong-baguazhang-seminar-boston", note: "Dale Dugas: A seminar announcement."}
   - {teacher: "he-jinghan", student: "paul-alexander", kind: "disciple", source: "rsf-bagua-quan-vienna-austria", note: "paulalexander: The poster about himself."}
-  - {teacher: "gao-yisheng", student: "liu-fengcai", kind: "disciple", source: "rsf-gao-style-hou-tian", note: "lazyboxer. Also: rsf-drunken-boxing-podcast-046."}
+  - {teacher: "gao-yisheng", student: "liu-fengcai", kind: "disciple", source: "rsf-gao-style-hou-tian", note: "lazyboxer. Also: rsf-drunken-boxing-podcast-046. Also: natsta-history."}
   - {teacher: "tian-hui", student: "tian-keyan", kind: "student", source: "rsf-make-introductory-clip-art", note: "D_Glenn: Family. His son, as the post says."}
   - {teacher: "liu-xinghan", student: "wang-fengming", kind: "disciple", source: "rsf-chen-style-taijiquan-silk", note: "charles: Quoting a teacher's profile."}
   - {teacher: "yang-hongchen", student: "zhang-yunlong", kind: "student", source: "rsf-xin-yi-liu-he-2", note: "dacheng: Wang Xuanjie from 1990, Yang Hongchen from 2004, as the post says."}
@@ -2561,13 +2599,13 @@ links:
   - {teacher: "wang-tong", student: "geoff-sweeting", kind: "student", source: "rsf-liang-lineage-baguazhang-meetup", note: "bagua.ryan."}
   - {teacher: "zhang-huasen", student: "tom-bisio", kind: "student", source: "rsf-s-master-at-end", note: "Bob: Quoting a school's page."}
   - {teacher: "guo-gumin", student: "wang-tong", kind: "disciple", source: "rsf-s-master-at-end", note: "Bob: Quoting a school's page."}
-  - {teacher: "gao-ziying", student: "gao-jiwu", kind: "student", source: "rsf-s-master-at-end", note: "Bob: Family. His father and teacher, quoting a school's page."}
+  - {teacher: "gao-ziying", student: "gao-jiwu", kind: "student", source: "rsf-s-master-at-end", note: "Bob: Family. His father and teacher, quoting a school's page. Also: wudangdanpai-gao-jiwu (family. From the age of seven)."}
   - {teacher: "guo-gumin", student: "li-ziming", kind: "student", source: "rsf-s-master-at-end", note: "Bob: Quoting a school's page."}
   - {teacher: "guo-gumin", student: "wang-shitong", kind: "student", source: "rsf-s-master-at-end", note: "Bob: Quoting a school's page."}
   - {teacher: "qiao-hongru", student: "tan-guichang", kind: "student", source: "rsf-bagua-taiji-quan", note: "Bob: A lineage given with a video."}
   - {teacher: "fu-wingfay", student: "lai-shenhong", kind: "student", source: "rsf-seminar-zhan-zhuang-east", note: "Yeung: His student and son-in-law, as the post says."}
   - {teacher: "wen-dasheng", student: "phil-morrell", kind: "student", source: "rsf-drunken-boxing-podcast-023", note: "wushutiger."}
-  - {teacher: "liu-yunqiao", student: "liang-jici", kind: "disciple", source: "rsf-chen-yanxi-du-yuze-2", note: "salcanzonieri. Also: rsf-young-adam-hsu-long."}
+  - {teacher: "liu-yunqiao", student: "liang-jici", kind: "disciple", source: "rsf-chen-yanxi-du-yuze-2", note: "salcanzonieri. Also: rsf-young-adam-hsu-long. Also: blackwater-bagua (\"Head Disciple\")."}
   - {teacher: "liu-fengcai", student: "liu-shuhang", kind: "student", source: "rsf-drunken-boxing-podcast-046", note: "JOG: A lineage the poster gives."}
   - {teacher: "park-bok-nam", student: "dan-miller", kind: "student", source: "cdk-pa-kua-chang-journal", note: "Bagua; Kenneth Fish introduced him about a year after Miller began with Fish."}
   - {teacher: "li-baohua", student: "andrea-falk", kind: "student", source: "tf-ma-gui"}
@@ -2717,7 +2755,7 @@ links:
   - {teacher: "liu-jingnru", student: "xiang-zheng", kind: "student", source: "ljr-jichu", note: "Named among the bagua people he trained."}
   - {teacher: "wang-rongtang", student: "liu-jingnru", kind: "informal", source: "ljr-jichu", note: "Gave him pointers."}
   - {teacher: "liu-tanfeng", student: "liu-jingnru", kind: "informal", source: "ljr-jichu", note: "Gave him pointers."}
-  - {teacher: "wang-wenkui", student: "liu-jingnru", kind: "informal", source: "ljr-jichu", note: "Gave him pointers."}
+  - {teacher: "wang-wenkui", student: "liu-jingnru", kind: "informal", source: "ljr-jichu", note: "Gave him pointers. Also: sinicus-li-wenbiao."}
   - {teacher: "liu-dekuan", student: "liang-zhenpu", kind: "student", source: "zql-liang-64", note: "The straight-line sixty-four palms only: the two were close, and Liang learned the set from Liu Dekuan himself."}
   - {teacher: "han-muxia", student: "wang-peisheng", kind: "student", source: "wps-64", note: "Baguazhang and xingyiquan. Also: ycgf-yin-bagua-intro."}
   - {teacher: "wang-peisheng", student: "wang-naizhao", kind: "student", source: "wps-64", note: "Family. Son; he and his brother performed the set's moves for the book."}
@@ -2773,3 +2811,19 @@ links:
   - {teacher: "jiang-rongqiao", student: "wan-tiansheng", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "jiang-zhongyi", kind: "student", source: "chiflow-jiang-rongqiao"}
   - {teacher: "jiang-rongqiao", student: "jiang-zhongtao", kind: "student", source: "chiflow-jiang-rongqiao"}
+  - {teacher: "han-qingtang", student: "liang-jici", kind: "student", source: "blackwater-bagua", note: "Favourite student and son-in-law: Northern Shaolin, qinna, Yang taiji."}
+  - {teacher: "liang-jici", student: "ray-hayward", kind: "student", source: "blackwater-bagua", note: "\"The first American student of Dr Leung\"."}
+  - {teacher: "luo-xingwu", student: "luo-dacheng", kind: "student", source: "sinicus-li-wenbiao", note: "Family. His son."}
+  - {teacher: "shan-xiangling", student: "liu-jingnru", kind: "disciple", source: "sinicus-li-wenbiao", note: "\"Inside student\"; the bagua of Yin Fu."}
+  - {teacher: "liu-jingnru", student: "loriano-belluomini", kind: "student", source: "sinicus-li-wenbiao", note: "Completed the bagua programme in 1988; authorised to teach in Italy."}
+  - {teacher: "loriano-belluomini", student: "fabio-sandona", kind: "student", source: "sinicus-li-wenbiao", note: "Named among his best students."}
+  - {teacher: "loriano-belluomini", student: "cristiano-tori", kind: "student", source: "sinicus-li-wenbiao", note: "Named among his best students."}
+  - {teacher: "loriano-belluomini", student: "maurizio-mazzei", kind: "student", source: "sinicus-li-wenbiao", note: "Named among his best students."}
+  - {teacher: "li-ziming", student: "zhang-junnin", kind: "student", source: "flying-tortoise", note: "Lineage list in generation order (Liang line); does not say student."}
+  - {teacher: "zhang-junnin", student: "zhang-xue-an", kind: "student", source: "flying-tortoise", note: "Lineage list in generation order; does not say student."}
+  - {teacher: "zhang-xue-an", student: "chris-lum", kind: "student", source: "flying-tortoise", note: "Sixth generation of the Liang line \"under\" Zhang Xuean."}
+  - {teacher: "liu-xinghan", student: "liu-chuang", kind: "student", source: "flying-tortoise", note: "Lineage list in generation order (Cheng line); does not say student."}
+  - {teacher: "liu-chuang", student: "ni-rouhua", kind: "student", source: "flying-tortoise", note: "Lineage list in generation order; does not say student."}
+  - {teacher: "ni-rouhua", student: "joey-haber", kind: "student", source: "flying-tortoise", note: "Lineage list in generation order; does not say student."}
+  - {teacher: "joey-haber", student: "ian-johnson", kind: "student", source: "flying-tortoise", note: "Eighth generation of the Cheng line \"under\" Joey Haber."}
+  - {teacher: "guan-xin", student: "milo-albright", kind: "student", source: "flying-tortoise", note: "Seventh generation of the Cheng line (Wang style) \"under\" Guan Xin."}

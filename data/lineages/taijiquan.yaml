@@ -4069,6 +4069,51 @@ sources:
     published: "Brennan Translation, 2026-04-16"
     foundAt: "https://brennantranslation.wordpress.com/2026/04/16/li-family-treasure/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "pm-disciple-list"
+    title: "\"Chen Zhonghua's Disciples\", Chen Zhonghua Taiji Academy (practicalmethod.com)"
+    published: "2010, kept up to date"
+    foundAt: "https://practicalmethod.com/2010/05/chen-zhonghuas-disciples/"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). The academy's numbered list of Chen Zhonghua's disciples (about 470, 1988 to 2024): number, name, place, year. Used: each name as a disciple of Chen Zhonghua, with the year where the list gives one. Places not kept (living people)."
+  - id: "pm-people"
+    title: "\"People in our system\", Chen Zhonghua Taiji Academy (practicalmethod.com)"
+    foundAt: "https://practicalmethod.com/category/people-in-our-system/"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Category pages 1 to 5 (posts on ceremonies, resumes, masters). Used: ceremonies and teachers named in the posts (see each link)."
+  - id: "ctnd-chen-yu"
+    title: "Chen-Stil Taijiquan Netzwerk Deutschland (CTND), English page on Chen Yu and Chen Zhaokui"
+    foundAt: "https://www.ctnd.de/english"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Chen Fake's pupils; Chen Zhaokui's students in Chenjiagou (1973, 1974, 1978), Zhengzhou and Shanghai; Chen Yu learned from his father; Nabil Ranné is Chen Yu's disciple."
+  - id: "kctaiji"
+    title: "\"Our Teachers & Lineage\", Chen Huixian's Chenjiagou Taijiquan Academy, Kansas City"
+    foundAt: "https://kctaiji.com/instructors.html"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Chen Huixian's teachers and the academy's instructors and their teachers."
+  - id: "cbta-usa-disciples"
+    title: "\"Disciples\", Chen Bing Taiji Academy USA"
+    foundAt: "https://chenbing.org/disciples"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: the four groups of Bosco Baek's disciples (2014, 2015, 2017, 2024)."
+  - id: "jingying-lineage"
+    title: "\"Jing Ying's Tai Chi Lineage\", Jing Ying Institute"
+    foundAt: "https://www.jingying.org/programs/Tai_Chi_lineage.htm"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Billy Greer (陈德礼 Chen DeLi) is an in-chamber disciple of Chen Zhenglei."
+  - id: "whitehorse-lineage"
+    title: "\"Lineage\", White Horse Tai Chi (白馬太極學會), Tunbridge Wells"
+    foundAt: "https://www.whitehorsetaichi.com/lineage-1"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Dan Docherty trained with Cheng Tin-Hung for many years."
+  - id: "three-treasures"
+    title: "\"Instructors\", Three Treasures School of Taijiquan (Oxfordshire)"
+    foundAt: "https://sites.google.com/site/taichitestandy/instructors"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Alan Baker's teachers (Richard Druitt from 1985; Karel and Eva Koskuba, lineage disciple 2018); Karel and Eva are disciples of Chen Xiaowang."
+  - id: "oxford-school-teachers"
+    title: "\"Our Teachers\", Oxford School of Taijiquan & Qigong"
+    foundAt: "https://sites.google.com/site/oxfordtaichi/instructors/our-teachers"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Chen Bing trained with his uncles Chen Xiaowang and Chen Xiaoxing from the age of six; Du Xianming was a student of Chen Zhaokui. Left out: which of the teachers listed taught the Koskubas (the sentence is ambiguous)."
+  - id: "wuhao-assoc"
+    title: "\"Heritage\" and \"People\", Wu (Hao) Tai Chi Association (Liu Jishun)"
+    foundAt: "https://wuhaotaichi.com/heritage/"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Also read: https://wuhaotaichi.com/people/. Used: Li Yiyu took Hao Weizhen as his student; Li Baoyu was Hao Weizhen's student; Liu Jishun learned from Hao Shaoru from 1960 in Shanghai, assistant 1963, recognised as his most advanced student 1981; Pu Gongda was Liu's fellow disciple."
+  - id: "wuhaotaiji-jimmy-wong"
+    title: "\"Masters\", Jimmy K. Wong's Wu(Hao) Tai Chi site"
+    foundAt: "https://wuhaotaiji.com/masters.php"
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Used: Jimmy K. Wong's teachers (Wu Wen-Han, Chen Gu-An, Tu Chung-King; Lu Gui-Yao for Liuhebafa) and two students he names."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -5571,6 +5616,538 @@ people:
   - {id: "he-guang"}
   - {id: "wan-shuncheng"}
   - {id: "han-wenming"}
+  - {id: "aaron-bartholomew"}
+  - {id: "aaron-crim"}
+  - {id: "aaron-hong"}
+  - {id: "adarsh-khalsa"}
+  - {id: "alan-baker"}
+  - {id: "albert-chung"}
+  - {id: "alex-hasenfratz"}
+  - {id: "alex-merentek"}
+  - {id: "allan-belsheim"}
+  - {id: "allan-haddad"}
+  - {id: "ami-ganiel"}
+  - {id: "antonio-quaresma-coelho"}
+  - {id: "any-pau"}
+  - {id: "atsuko-zama"}
+  - {id: "austin-kim"}
+  - {id: "bao-junfei"}
+  - {id: "barbara-bennett"}
+  - {id: "ben-phillips"}
+  - {id: "benjamin-benefiel"}
+  - {id: "bernie-graf"}
+  - {id: "bhargav-khaund"}
+  - {id: "bill-vanderhall"}
+  - {id: "billy-greer"}
+  - {id: "brandon-stevens"}
+  - {id: "brennan-toh"}
+  - {id: "brian-chung"}
+  - {id: "bruce-schaub"}
+  - {id: "bruce-van-slyke"}
+  - {id: "cai-long"}
+  - {id: "cai-shengye"}
+  - {id: "camille-lipford"}
+  - {id: "candra-lo"}
+  - {id: "cao-ji"}
+  - {id: "cao-xinping"}
+  - {id: "carl-lindberg"}
+  - {id: "carlotta-viviani"}
+  - {id: "carmen-hilda-biascoechea"}
+  - {id: "chabar-chandramohan"}
+  - {id: "chang-hengyu"}
+  - {id: "charles-paoletti"}
+  - {id: "charlie-gordon"}
+  - {id: "charlie-wishon"}
+  - {id: "chen-baoshan"}
+  - {id: "chen-changlin-2"}
+  - {id: "chen-chunai"}
+  - {id: "chen-chunlei"}
+  - {id: "chen-dewang"}
+  - {id: "chen-honghai"}
+  - {id: "chen-qilin"}
+  - {id: "chen-quan"}
+  - {id: "chen-rui"}
+  - {id: "chen-suying"}
+  - {id: "chen-weixun"}
+  - {id: "chen-xi-han"}
+  - {id: "chen-xi-long"}
+  - {id: "chen-xu"}
+  - {id: "chen-xunhe"}
+  - {id: "chen-yanlei"}
+  - {id: "chen-yunwei"}
+  - {id: "chen-zheng-an"}
+  - {id: "cheng-weimin"}
+  - {id: "chris-dusek"}
+  - {id: "chris-lacroix"}
+  - {id: "christine-bono"}
+  - {id: "christopher-soule"}
+  - {id: "christopher-wang"}
+  - {id: "chu-yanqiang"}
+  - {id: "clinton-jurke"}
+  - {id: "colin-lee"}
+  - {id: "curry-chen"}
+  - {id: "damian-jagosz"}
+  - {id: "daniel-mroz"}
+  - {id: "danny-abrahms"}
+  - {id: "dave-dahms"}
+  - {id: "david-clyne"}
+  - {id: "david-hilburn"}
+  - {id: "david-koh"}
+  - {id: "dean-mayo"}
+  - {id: "diane-david"}
+  - {id: "difeng-wu"}
+  - {id: "dina-kerr"}
+  - {id: "dinh-trinh"}
+  - {id: "dong-hong"}
+  - {id: "dong-ke"}
+  - {id: "dong-liangqin"}
+  - {id: "dong-ling"}
+  - {id: "dong-wenhong"}
+  - {id: "du-wencai"}
+  - {id: "du-xianming"}
+  - {id: "duan-chonghu"}
+  - {id: "ed-martini"}
+  - {id: "edward-liaw"}
+  - {id: "eric-urevich"}
+  - {id: "erwin-ramthun"}
+  - {id: "eva-koskuba"}
+  - {id: "fang-kebo"}
+  - {id: "feng-jianqiang"}
+  - {id: "feng-lihong"}
+  - {id: "feng-yi"}
+  - {id: "feng-yifeng"}
+  - {id: "franklin-chuah"}
+  - {id: "gabriel-torres"}
+  - {id: "gao-chunlai"}
+  - {id: "gao-taizhu"}
+  - {id: "gao-wei"}
+  - {id: "gao-xingping"}
+  - {id: "gao-yuege"}
+  - {id: "gary-kong"}
+  - {id: "gawain-siu"}
+  - {id: "ge-ming"}
+  - {id: "ge-pingxiu"}
+  - {id: "gee-jhung-siu"}
+  - {id: "gene-hess"}
+  - {id: "gerry-gebhart"}
+  - {id: "gin-kim"}
+  - {id: "gino-nasato"}
+  - {id: "giuseppe-bon"}
+  - {id: "glenn-hall"}
+  - {id: "gora-nebulana"}
+  - {id: "gu-chengfeng"}
+  - {id: "guan-chengqin"}
+  - {id: "guan-junwei"}
+  - {id: "guo-fushun"}
+  - {id: "guo-yi"}
+  - {id: "guo-yiming"}
+  - {id: "guy-williamson"}
+  - {id: "hae-young-kim"}
+  - {id: "hai-yuqing"}
+  - {id: "han-rui"}
+  - {id: "handoyo-widya"}
+  - {id: "hao-deying"}
+  - {id: "he-hongbin"}
+  - {id: "he-jian"}
+  - {id: "he-xintong"}
+  - {id: "hong-feng"}
+  - {id: "hong-tar"}
+  - {id: "hong-xiaojun"}
+  - {id: "hou-ming"}
+  - {id: "hu-guang"}
+  - {id: "hu-lin"}
+  - {id: "hu-xiaoming"}
+  - {id: "hu-xiuyun"}
+  - {id: "hu-xu"}
+  - {id: "huang-guanghui"}
+  - {id: "huang-hongkuan"}
+  - {id: "huang-shangui"}
+  - {id: "huang-shiling"}
+  - {id: "huang-song"}
+  - {id: "huang-xiaoxu"}
+  - {id: "hugo-ramiro"}
+  - {id: "hui-xixiang"}
+  - {id: "humberto-pomales"}
+  - {id: "hyunmi-ahn"}
+  - {id: "ian-macrae"}
+  - {id: "idy-cheong"}
+  - {id: "james-chan"}
+  - {id: "james-fletcher"}
+  - {id: "james-massiello"}
+  - {id: "james-strider"}
+  - {id: "james-tam"}
+  - {id: "james-waller"}
+  - {id: "janet-ho"}
+  - {id: "jay-smith"}
+  - {id: "jeff-clevenger"}
+  - {id: "jerry-wang"}
+  - {id: "jia-honglong"}
+  - {id: "jia-wuqian"}
+  - {id: "jiang-qingsen"}
+  - {id: "jiao-lei"}
+  - {id: "jimmy-k-wong"}
+  - {id: "jing-qingxun"}
+  - {id: "jody-hall"}
+  - {id: "john-dahms"}
+  - {id: "john-ho"}
+  - {id: "john-saw"}
+  - {id: "john-svagna"}
+  - {id: "john-upshaw"}
+  - {id: "jojo-juarsa"}
+  - {id: "jorge-labrada"}
+  - {id: "josh-landau"}
+  - {id: "juan-jesus-caceres"}
+  - {id: "junfeng-qu"}
+  - {id: "justin-fabillar"}
+  - {id: "kan-guixiang"}
+  - {id: "kathryn-wong"}
+  - {id: "kay-terai"}
+  - {id: "kee-hong"}
+  - {id: "kelvin-ho"}
+  - {id: "kenny-ly"}
+  - {id: "kerstin-frotscher-kummle"}
+  - {id: "ketong-lin"}
+  - {id: "kham-serk-yawnghwe"}
+  - {id: "kiho-hong"}
+  - {id: "kim-allbritain"}
+  - {id: "lai-chunlei"}
+  - {id: "lai-qingwen"}
+  - {id: "laura-samuels"}
+  - {id: "lauren-chee"}
+  - {id: "lawrence-koh"}
+  - {id: "lawrence-lee"}
+  - {id: "lee-see-seen"}
+  - {id: "levi-sowers"}
+  - {id: "li-bin"}
+  - {id: "li-dianhua"}
+  - {id: "li-guangyu"}
+  - {id: "li-guohua"}
+  - {id: "li-hongbin"}
+  - {id: "li-huaizhong"}
+  - {id: "li-hui"}
+  - {id: "li-jian"}
+  - {id: "li-jingfeng"}
+  - {id: "li-lu"}
+  - {id: "li-mingguo"}
+  - {id: "li-wenying"}
+  - {id: "li-xiaohui"}
+  - {id: "li-xinming"}
+  - {id: "li-yanling"}
+  - {id: "li-yongfu"}
+  - {id: "li-yonglin"}
+  - {id: "li-zhigang"}
+  - {id: "li-zongqing"}
+  - {id: "lian-fashan"}
+  - {id: "linda-asuma"}
+  - {id: "linda-mryglod"}
+  - {id: "ling-xuehao"}
+  - {id: "ling-zili"}
+  - {id: "ling-ziming"}
+  - {id: "liu-anzhen"}
+  - {id: "liu-baojun"}
+  - {id: "liu-jiayong"}
+  - {id: "liu-jinfang"}
+  - {id: "liu-liang"}
+  - {id: "liu-ling"}
+  - {id: "liu-ni"}
+  - {id: "liu-qiang"}
+  - {id: "liu-shulian"}
+  - {id: "liu-shumin"}
+  - {id: "liu-song"}
+  - {id: "liu-xiaji"}
+  - {id: "liu-xiangyang"}
+  - {id: "liu-xishan"}
+  - {id: "liu-yan"}
+  - {id: "liu-yang"}
+  - {id: "liu-youyuan"}
+  - {id: "liu-zhaoyou"}
+  - {id: "liu-zhicong"}
+  - {id: "lorna-clemas"}
+  - {id: "lou-sacharske"}
+  - {id: "low-giap-thong"}
+  - {id: "lu-na"}
+  - {id: "lu-xunchang"}
+  - {id: "lu-yangang"}
+  - {id: "lu-yonghong"}
+  - {id: "luan-shaolin"}
+  - {id: "lun-guobing"}
+  - {id: "luo-haonan"}
+  - {id: "luo-zizhen"}
+  - {id: "lutz-liese"}
+  - {id: "lv-guohong"}
+  - {id: "lv-haijin"}
+  - {id: "ma-changxun"}
+  - {id: "ma-huiqing"}
+  - {id: "ma-junyong"}
+  - {id: "ma-quanyi"}
+  - {id: "ma-shuai"}
+  - {id: "ma-zhenyuan"}
+  - {id: "marjorie-chung"}
+  - {id: "martha-grundy"}
+  - {id: "mary-anne-taylor"}
+  - {id: "massimo-neresini"}
+  - {id: "mat-beausoleil"}
+  - {id: "matt-landau"}
+  - {id: "max-sun"}
+  - {id: "may-chen"}
+  - {id: "mayanne-lee-krech"}
+  - {id: "melvin-ng-han-wei"}
+  - {id: "michael-chritton"}
+  - {id: "michael-koh"}
+  - {id: "michael-manfredo"}
+  - {id: "michael-tran"}
+  - {id: "michael-winkler"}
+  - {id: "midori-simovich"}
+  - {id: "mija-park"}
+  - {id: "mu-huaijun"}
+  - {id: "nathan-heintz"}
+  - {id: "nestor-ramos"}
+  - {id: "ni-jian"}
+  - {id: "ni-ruifei"}
+  - {id: "ni-xiaozhong"}
+  - {id: "ni-yuanhai"}
+  - {id: "ni-zhuzhu"}
+  - {id: "nicholas-fung"}
+  - {id: "nick-sporek"}
+  - {id: "nie-yuemei"}
+  - {id: "ning-dongji"}
+  - {id: "ong-hock-chuan"}
+  - {id: "ong-wen-ming"}
+  - {id: "pamela-lin-hom"}
+  - {id: "pang-chaoli"}
+  - {id: "pang-tao"}
+  - {id: "patrick-dalessio"}
+  - {id: "patty-hanratty"}
+  - {id: "patty-sun"}
+  - {id: "paul-carlson"}
+  - {id: "paul-hutcheson"}
+  - {id: "paul-janssens"}
+  - {id: "paul-orourke"}
+  - {id: "paul-pryce"}
+  - {id: "pavel-codl"}
+  - {id: "paweil-muller"}
+  - {id: "pu-gongda"}
+  - {id: "qin-li"}
+  - {id: "qiu-guangjin"}
+  - {id: "qiu-jianfang"}
+  - {id: "qiu-liwen"}
+  - {id: "qiu-xuyan"}
+  - {id: "qiu-yingdong"}
+  - {id: "qu-fengjie"}
+  - {id: "qu-tianlin"}
+  - {id: "rachelle-bergeron"}
+  - {id: "ramon-santiago"}
+  - {id: "ramona-gomez"}
+  - {id: "randall-krause"}
+  - {id: "randy-hay"}
+  - {id: "raul-pujol"}
+  - {id: "raymond-dickey"}
+  - {id: "richard-backus"}
+  - {id: "richard-druitt"}
+  - {id: "richard-johnson"}
+  - {id: "richard-storrs"}
+  - {id: "rick-aguilar"}
+  - {id: "rick-kare"}
+  - {id: "ricky-gene-pietila"}
+  - {id: "rion-swanson"}
+  - {id: "roger-bissmeyer"}
+  - {id: "rory-trend"}
+  - {id: "roy-dawson"}
+  - {id: "ryan-rong"}
+  - {id: "sal-delarosa"}
+  - {id: "sang-naibing"}
+  - {id: "sarah-winkler"}
+  - {id: "sarita-see"}
+  - {id: "sasan-jahan-parwar"}
+  - {id: "scot-jorgensen"}
+  - {id: "scott-hess"}
+  - {id: "sean-moxley"}
+  - {id: "seungjae-lee"}
+  - {id: "shao-zhuyu"}
+  - {id: "she-shuguang"}
+  - {id: "shen-dongzhen"}
+  - {id: "shen-zhao-xuan"}
+  - {id: "sheng-yudong"}
+  - {id: "shi-xiuyong"}
+  - {id: "shi-yi"}
+  - {id: "si-chan"}
+  - {id: "song-gaofeng"}
+  - {id: "song-minghui"}
+  - {id: "song-tao"}
+  - {id: "song-xiangbo"}
+  - {id: "song-zhenhua"}
+  - {id: "sooyeon-zachrias"}
+  - {id: "spencer-jones"}
+  - {id: "stefanos-kafatos"}
+  - {id: "steve-cheng"}
+  - {id: "steve-man"}
+  - {id: "steven-chan"}
+  - {id: "su-lei"}
+  - {id: "su-weiming"}
+  - {id: "su-yan"}
+  - {id: "sun-anxiang"}
+  - {id: "sun-jian"}
+  - {id: "sun-peiliang"}
+  - {id: "sun-shufang"}
+  - {id: "sun-xiaoxing"}
+  - {id: "sun-yuanfeng"}
+  - {id: "susan-holland"}
+  - {id: "susanna-chwang"}
+  - {id: "susinto"}
+  - {id: "sven-carl-gusowski"}
+  - {id: "tang-weizhong"}
+  - {id: "tang-yanmiao"}
+  - {id: "tang-yingxiang"}
+  - {id: "tang-yongzhai"}
+  - {id: "tao-chao"}
+  - {id: "teng-deqing"}
+  - {id: "thomas-yeung"}
+  - {id: "tian-qunhe"}
+  - {id: "tian-xichao"}
+  - {id: "tim-duehring"}
+  - {id: "timothy-wright"}
+  - {id: "todd-elihu"}
+  - {id: "todd-turik"}
+  - {id: "tom-liu"}
+  - {id: "tomek-raganowicz"}
+  - {id: "tomoyo-tillman"}
+  - {id: "travis-knaub"}
+  - {id: "trevor-juuti"}
+  - {id: "trevor-yelich"}
+  - {id: "tu-chung-king"}
+  - {id: "tuan-nguyen"}
+  - {id: "vincent-den-hengst"}
+  - {id: "wan-wende"}
+  - {id: "wan-xiuguo"}
+  - {id: "wang-aiqin"}
+  - {id: "wang-baocui"}
+  - {id: "wang-changzheng"}
+  - {id: "wang-chao-2"}
+  - {id: "wang-chaoxi"}
+  - {id: "wang-fei"}
+  - {id: "wang-gang-2"}
+  - {id: "wang-guibin"}
+  - {id: "wang-guixiu"}
+  - {id: "wang-hongwei"}
+  - {id: "wang-jianwei"}
+  - {id: "wang-jichen"}
+  - {id: "wang-junhe"}
+  - {id: "wang-juntian"}
+  - {id: "wang-juxiang"}
+  - {id: "wang-kai"}
+  - {id: "wang-lin"}
+  - {id: "wang-long"}
+  - {id: "wang-mingyong"}
+  - {id: "wang-peiwen"}
+  - {id: "wang-peng"}
+  - {id: "wang-shiwei"}
+  - {id: "wang-weimin"}
+  - {id: "wang-wentao"}
+  - {id: "wang-xianrang"}
+  - {id: "wang-xingqiang"}
+  - {id: "wang-xiuqiong"}
+  - {id: "wang-xunhua"}
+  - {id: "wang-yingjie"}
+  - {id: "wang-yong"}
+  - {id: "wang-yongjun"}
+  - {id: "wang-zhiwei"}
+  - {id: "wang-zuoyu"}
+  - {id: "wei-xiaoqiu"}
+  - {id: "wei-xueqing"}
+  - {id: "wen-hao"}
+  - {id: "wen-yangtao"}
+  - {id: "william-krumm"}
+  - {id: "william-twu"}
+  - {id: "winston-wang"}
+  - {id: "wu-shaomin"}
+  - {id: "wu-shaozhi"}
+  - {id: "wu-yuanhua"}
+  - {id: "wulan-ningsih"}
+  - {id: "xavier-jaime"}
+  - {id: "xavier-santiago"}
+  - {id: "xi-guangting"}
+  - {id: "xiao-qinglin"}
+  - {id: "xie-yuejun"}
+  - {id: "xin-chongsong"}
+  - {id: "xu-aihua"}
+  - {id: "xu-caixia"}
+  - {id: "xu-gongwei"}
+  - {id: "xu-huailiang"}
+  - {id: "xu-huayi"}
+  - {id: "xu-jing"}
+  - {id: "xu-jingpeng"}
+  - {id: "xu-qinggui"}
+  - {id: "xu-rong"}
+  - {id: "xu-ruifang"}
+  - {id: "yan-xinghua"}
+  - {id: "yang-dejun"}
+  - {id: "yang-dianyong"}
+  - {id: "yang-feng-2"}
+  - {id: "yang-jingtao"}
+  - {id: "yang-lina"}
+  - {id: "yang-lusheng"}
+  - {id: "yang-yaotong"}
+  - {id: "yang-yichen"}
+  - {id: "yang-zekui"}
+  - {id: "yang-zexiong"}
+  - {id: "yen-gee"}
+  - {id: "yhossie-suananda"}
+  - {id: "yi-shen"}
+  - {id: "ying-caoai"}
+  - {id: "yu-fengquan"}
+  - {id: "yu-hongzhen"}
+  - {id: "yu-jian"}
+  - {id: "yu-rongguo"}
+  - {id: "yuan-tao-2"}
+  - {id: "yuan-wengang"}
+  - {id: "yuan-zengming"}
+  - {id: "yue-xiangyu"}
+  - {id: "yuxin-liu"}
+  - {id: "zhan-yurong"}
+  - {id: "zhang-bin-2"}
+  - {id: "zhang-bo"}
+  - {id: "zhang-caigen"}
+  - {id: "zhang-deyong"}
+  - {id: "zhang-gang"}
+  - {id: "zhang-hua"}
+  - {id: "zhang-lan"}
+  - {id: "zhang-liansheng"}
+  - {id: "zhang-min"}
+  - {id: "zhang-qiang"}
+  - {id: "zhang-qiaonan"}
+  - {id: "zhang-qilin"}
+  - {id: "zhang-xin"}
+  - {id: "zhang-xue-an"}
+  - {id: "zhang-xuegang"}
+  - {id: "zhang-xuejun"}
+  - {id: "zhang-yaomin"}
+  - {id: "zhang-yimin"}
+  - {id: "zhang-yong"}
+  - {id: "zhang-yucai"}
+  - {id: "zhang-zhaozhen"}
+  - {id: "zhang-zhijun"}
+  - {id: "zhao-guizhi"}
+  - {id: "zhao-jianshe"}
+  - {id: "zhao-qingyun"}
+  - {id: "zhao-xiaochuan"}
+  - {id: "zhao-xiaoning"}
+  - {id: "zhao-yu-2"}
+  - {id: "zhao-zhidong"}
+  - {id: "zheng-guoying"}
+  - {id: "zheng-lixia"}
+  - {id: "zheng-zhenhuan"}
+  - {id: "zhong-weisheng"}
+  - {id: "zhou-guangjie"}
+  - {id: "zhou-ping"}
+  - {id: "zhou-xiangqin"}
+  - {id: "zhu-dongsheng"}
+  - {id: "zhu-jun"}
+  - {id: "zhu-shisen"}
+  - {id: "zhu-shubin"}
+  - {id: "zhu-xianjin"}
+  - {id: "zhu-yanlai"}
+  - {id: "zhuang-hanting"}
+  - {id: "zhuang-yan"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -5580,9 +6157,9 @@ links:
   - {teacher: "chen-changxing", student: "li-baikui", kind: "student", source: "s20", note: "Yang Chengfu's 1931 chart lists Chen Changxing's students as Yang Luchan, Li Baikui, and his sons and nephews (unnamed) [S20] ✔ ✎ (was: their sons and nephews)."}
   - {teacher: "chen-youben", student: "chen-qingping", kind: "uncertain", source: "s22", note: "Disputed. Chen Ziming: Chen Qingping was Chen Youben's most talented student [S22] ✔, so Qingping's taiji would be Chen-derived. Rival version: Zhang Yan, on Zhaobao's own chain [S9]. Also: cfi-small-frame (the chart and Chen Ziming: Youben's disciple; Ziming also names Zhang Yan); zb-jiaozuo-2020 (learned the small frame from Chen Youben from childhood). Baidu Baike says he learned the small frame from his clan uncle Chen Youben [bdbk-chen-qingping][bdbk-chen-youben]; Chinese Wikipedia, on the Zhaobao account, says his teacher was Zhang Yan, not Chen Youben [zhwp-chen-qingping]."}
   - {teacher: "chen-xin", student: "chen-ziming", kind: "student", source: "s22", note: "Chen Ziming calls Chen Xin \"my teacher\" [S22] ✔. Also: cfi-small-frame."}
-  - {teacher: "chen-fake", student: "chen-zhaokui", kind: "student", source: "s3", note: "Family. Zhaokui is Fake's son and brought Fake's Beijing method to the village, where it became New Frame [S3]. Also: cfi-feng-zhiqiang. Also: bdbk-chen-zhaokui (his youngest son)."}
+  - {teacher: "chen-fake", student: "chen-zhaokui", kind: "student", source: "s3", note: "Family. Zhaokui is Fake's son and brought Fake's Beijing method to the village, where it became New Frame [S3]. Also: cfi-feng-zhiqiang. Also: bdbk-chen-zhaokui (his youngest son). Also: ctnd-chen-yu (named among Chen Fake's pupils)."}
   - {teacher: "chen-zhaopi", student: "chen-xiaowang", kind: "student", source: "s3", note: "The \"Four Buddha's Warrior Attendants\" (Four Jingang / Four Tigers) are named as students of Zhaopi and Zhaokui as a group; promoted the style overseas from 1983 [S3]."}
-  - {teacher: "chen-zhaokui", student: "chen-xiaowang", kind: "student", source: "s3", note: "See the Chen Zhaopi link: the page names the four as students of both, without splitting [S3]."}
+  - {teacher: "chen-zhaokui", student: "chen-xiaowang", kind: "student", source: "s3", note: "See the Chen Zhaopi link: the page names the four as students of both, without splitting [S3]. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978))."}
   - {teacher: "jiang-fa", student: "xing-xihuai", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage, cited to lineage-side books and sites [S9]."}
   - {teacher: "xing-xihuai", student: "zhang-chuchen", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
   - {teacher: "zhang-chuchen", student: "chen-jingbo", kind: "uncertain", source: "s9", note: "Disputed. Zhaobao's own lineage [S9]."}
@@ -5644,7 +6221,7 @@ links:
   - {teacher: "chen-qingping", student: "wu-yuxiang", kind: "student", source: "s5", note: "Also: S16, S17. At Zhaobao, Huaiqing prefecture, Henan. DISPUTED duration: \"over a month\" (Li Yiyu 1881 [S16] ✔; en.wiki [S5]) versus \"several months\" (Sun Lutang 1919/1921 [S17] ✔). Also: cfi-small-frame (on the chart). Also: bdbk-chen-qingping, bdbk-wu-yuxiang (about a month, in 1852)."}
   - {teacher: "wu-yuxiang", student: "li-yiyu", kind: "disciple", source: "s5", note: "Also: S16. Nephew; Wu's nephews were his only disciples [S5]. Began learning in 1853 [S16] ✔. Also: zhwp-wu-yuxiang, bdbk-wu-yuxiang."}
   - {teacher: "wu-yuxiang", student: "li-qixuan", kind: "disciple", source: "s5", note: "Nephew; Wu's nephews were his only disciples [S5]. Also: bdbk-wu-yuxiang, bdbk-li-qixuan."}
-  - {teacher: "li-yiyu", student: "hao-weizhen", kind: "disciple", source: "s5", note: "Also: S16. Li Yiyu's disciple [S5]; received Li's handwritten manual in 1881 [S16]. Also: zhwp-wu-yuxiang, bdbk-hao-weizhen."}
+  - {teacher: "li-yiyu", student: "hao-weizhen", kind: "disciple", source: "s5", note: "Also: S16. Li Yiyu's disciple [S5]; received Li's handwritten manual in 1881 [S16]. Also: zhwp-wu-yuxiang, bdbk-hao-weizhen. Also: wuhao-assoc."}
   - {teacher: "hao-yueru", student: "hao-shaoru", kind: "student", source: "s5", note: "Also: bdbk-hao-shaoru (his son)."}
   - {teacher: "hao-weizhen", student: "sun-lutang", kind: "student", source: "s5", note: "Also: S7. Taught by Hao Weizhen in Beijing from 1914 [S5]. Also: bdbk-hao-weizhen."}
   - {teacher: "yang-luchan", student: "wu-quanyou", kind: "student", source: "s4", note: "Also: S6. Also: cdk-wu-quanyou. Also: bdbk-wu-quanyou."}
@@ -5693,13 +6270,13 @@ links:
   - {teacher: "chen-liqing", student: "chen-peiju", kind: "student", source: "cfi-small-frame", note: "Family. Her aunt. Also: bdbk-chen-peiju."}
   - {teacher: "chen-liqing", student: "chen-yongfu", kind: "disciple", source: "cfi-small-frame"}
   - {teacher: "chen-boxiang", student: "chen-ruihua", kind: "disciple", source: "cfi-small-frame"}
-  - {teacher: "chen-fake", student: "lei-muni", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-lei-muni (from 1932), bdbk-chen-fake."}
-  - {teacher: "chen-fake", student: "tian-xiuchen", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-tian-xiuchen, bdbk-chen-fake."}
-  - {teacher: "chen-fake", student: "feng-zhiqiang", kind: "student", source: "cfi-feng-zhiqiang", note: "Chen corrected Feng's routine from 1950 to 1957. Also: bdbk-feng-zhiqiang, bdbk-chen-fake, hm-hunyuan (a formal disciple, on Hu Yaozhen's introduction)."}
-  - {teacher: "chen-fake", student: "hong-junsheng", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: blitz-yang-hai (learned directly from Chen Fake). Also: zhwp-hong-junsheng (1930–1944), bdbk-hong-junsheng."}
+  - {teacher: "chen-fake", student: "lei-muni", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-lei-muni (from 1932), bdbk-chen-fake. Also: ctnd-chen-yu (named among Chen Fake's pupils)."}
+  - {teacher: "chen-fake", student: "tian-xiuchen", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-tian-xiuchen, bdbk-chen-fake. Also: ctnd-chen-yu (named among Chen Fake's pupils)."}
+  - {teacher: "chen-fake", student: "feng-zhiqiang", kind: "student", source: "cfi-feng-zhiqiang", note: "Chen corrected Feng's routine from 1950 to 1957. Also: bdbk-feng-zhiqiang, bdbk-chen-fake, hm-hunyuan (a formal disciple, on Hu Yaozhen's introduction). Also: ctnd-chen-yu (named among Chen Fake's pupils)."}
+  - {teacher: "chen-fake", student: "hong-junsheng", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: blitz-yang-hai (learned directly from Chen Fake). Also: zhwp-hong-junsheng (1930–1944), bdbk-hong-junsheng. Also: ctnd-chen-yu (named among Chen Fake's pupils)."}
   - {teacher: "chen-fake", student: "li-jingwu", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-li-jingwu, bdbk-chen-fake."}
   - {teacher: "chen-fake", student: "shen-jiazhen", kind: "student", source: "cfi-feng-zhiqiang"}
-  - {teacher: "chen-fake", student: "gu-liuxin", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-chen-fake."}
+  - {teacher: "chen-fake", student: "gu-liuxin", kind: "student", source: "cfi-feng-zhiqiang", note: "Also: bdbk-chen-fake. Also: ctnd-chen-yu (named among Chen Fake's pupils)."}
   - {teacher: "yang-jianhou", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "His first teacher, in the older small frame. Also: tl-tradition. Also: bdbk-tian-zhaolin."}
   - {teacher: "yang-shaohou", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "Small frame, after Yang Jianhou's death. Also: tl-tradition. Also: bdbk-tian-zhaolin."}
   - {teacher: "yang-chengfu", student: "tian-zhaolin", kind: "student", source: "tl-tian-zhaolin", note: "Large frame. Also: tl-tradition. Also: bdbk-tian-zhaolin."}
@@ -5711,7 +6288,7 @@ links:
   - {teacher: "li-zengkui", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie"}
   - {teacher: "yang-shaohou", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie", note: "Small frame. Also: cdk-dong-family."}
   - {teacher: "li-xiangyuan", student: "dong-yingjie", kind: "student", source: "tl-dong-yingjie", note: "Wu (Hao) style methods. Also: rsf-yang-lineages (Wu (Hao) style, before he met Yang Chengfu or Yang Shaohou)."}
-  - {teacher: "hao-weizhen", student: "li-xiangyuan", kind: "disciple", source: "tl-dong-yingjie", note: "Also: bdbk-hao-yueru."}
+  - {teacher: "hao-weizhen", student: "li-xiangyuan", kind: "disciple", source: "tl-dong-yingjie", note: "Also: bdbk-hao-yueru. Also: wuhao-assoc."}
   - {teacher: "dong-yingjie", student: "dong-huling", kind: "student", source: "tl-dong-yingjie", note: "Family. Eldest son. Also: cdk-dong-family."}
   - {teacher: "dong-yingjie", student: "yue-huanzhi", kind: "student", source: "tl-yue-huanzhi", note: "His main taiji teacher. Also: tl-dong-yingjie, tl-tradition."}
   - {teacher: "yue-huanzhi", student: "shen-hongxun", kind: "student", source: "tl-yue-huanzhi", note: "His main taiji student, from age eleven. Also: tl-shen-hongxun, tl-tradition."}
@@ -5758,7 +6335,7 @@ links:
   - {teacher: "wei-peilin", student: "zhai-weichuan", kind: "student", source: "rsf-wu-lineages", note: "First teacher. Also: ihchina-zhai-weichuan."}
   - {teacher: "yao-jizu", student: "zhai-weichuan", kind: "student", source: "rsf-wu-lineages", note: "After Wei Peilin died. Also: ihchina-zhai-weichuan."}
   - {teacher: "hao-weizhen", student: "hao-yueru", kind: "student", source: "rsf-wu-lineages", note: "Family. Son. Also: bdbk-hao-weizhen, bdbk-hao-yueru."}
-  - {teacher: "hao-shaoru", student: "liu-jishun", kind: "disciple", source: "rsf-wu-lineages"}
+  - {teacher: "hao-shaoru", student: "liu-jishun", kind: "disciple", source: "rsf-wu-lineages", note: "Also: wuhao-assoc (from 1960 in Shanghai; teaching assistant from 1963; recognised by Hao as his most advanced student in 1981)."}
   - {teacher: "li-yiyu", student: "ge-fulai", kind: "disciple", source: "rsf-wu-lineages", note: "Also: zhwp-wu-yuxiang."}
   - {teacher: "hao-weizhen", student: "ge-fulai", kind: "student", source: "rsf-wu-lineages"}
   - {teacher: "hao-weizhen", student: "li-shengduan", kind: "disciple", source: "rsf-wu-lineages", note: "Xingtai. Also: bdbk-hao-weizhen."}
@@ -5805,7 +6382,7 @@ links:
   - {teacher: "rock-ng", student: "david-lenkovitzki", kind: "student", source: "cdk-southern-wu"}
   - {teacher: "wu-jianquan", student: "yang-chengfu", kind: "informal", source: "cdk-one-taijiquan", note: "Yang Chengfu studied push hands with Wu Jianquan."}
   - {teacher: "chen-zhonghua", student: "mike-calandra", kind: "disciple", source: "cdk-art-among-clouds", note: "First a student."}
-  - {teacher: "chen-zhonghua", student: "yaron-seidman", kind: "disciple", source: "cdk-art-among-clouds", note: "A veteran disciple."}
+  - {teacher: "chen-zhonghua", student: "yaron-seidman", kind: "disciple", source: "cdk-art-among-clouds", note: "A veteran disciple. Also: pm-disciple-list (number 13 in the academy's disciple list)."}
   - {teacher: "chen-yanxi", student: "fu-zhensong", kind: "student", source: "cdk-fu-biography", note: "Chen style, at Mape. Also: cdk-fu-progression."}
   - {teacher: "yang-chengfu", student: "chu-guiting", kind: "disciple", source: "cdk-authentic-xingyi", note: "Called one of his top disciples."}
   - {teacher: "eliyahu-ovadia", student: "nitzan-oren", kind: "student", source: "iaw-about", note: "Taijiquan alongside Goju-ryu karate; the style of taiji is not named."}
@@ -5852,7 +6429,7 @@ links:
   - {teacher: "li-jinglin", student: "li-yulin", kind: "student", source: "tf-history", note: "Yang style. Also: rsf-li-yingang."}
   - {teacher: "yang-fengwu", student: "yang-hai", kind: "student", source: "daoi-hai-yang", note: "Chen style; his uncle."}
   - {teacher: "yuan-shaoliang", student: "dave-meikle", kind: "student", source: "daoi-meikle"}
-  - {teacher: "chen-yu", student: "nabil-ranne", kind: "disciple", source: "daoi-ranne"}
+  - {teacher: "chen-yu", student: "nabil-ranne", kind: "disciple", source: "daoi-ranne", note: "Also: ctnd-chen-yu (direct disciple (dizi))."}
   - {teacher: "jim-criscimagna", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
   - {teacher: "angela-criscimagna", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
   - {teacher: "mark-wasson", student: "ken-gullette", kind: "student", source: "daoi-gullette"}
@@ -5902,8 +6479,8 @@ links:
   - {teacher: "chen-xiaowang", student: "gianna-sabatelli", kind: "disciple", source: "cinabro-sabatelli", note: "Inner-door disciple."}
   - {teacher: "chen-xiaowang", student: "giuliano-bisconti", kind: "student", source: "cinabro-bisconti", note: "Since 2000."}
   - {teacher: "gianna-sabatelli", student: "giuliano-bisconti", kind: "student", source: "cinabro-bisconti", note: "Since 2000."}
-  - {teacher: "chen-xiaowang", student: "chen-bing", kind: "student", source: "dao-pl-teachers", note: "Family. His uncle [cinabro-chen-bing]. Also: sohu-chen-bing."}
-  - {teacher: "chen-xiaoxing", student: "chen-bing", kind: "student", source: "dao-pl-teachers", note: "Also: sohu-chen-bing."}
+  - {teacher: "chen-xiaowang", student: "chen-bing", kind: "student", source: "dao-pl-teachers", note: "Family. His uncle [cinabro-chen-bing]. Also: sohu-chen-bing. Also: oxford-school-teachers (family. His uncle; from the age of six)."}
+  - {teacher: "chen-xiaoxing", student: "chen-bing", kind: "student", source: "dao-pl-teachers", note: "Also: sohu-chen-bing. Also: oxford-school-teachers (family. His uncle; from the age of six)."}
   - {teacher: "chen-xiaoxing", student: "chen-ziqiang", kind: "student", source: "cntjq-chen-ziqiang", note: "Family. His father, from childhood. Also: dao-pl-teachers."}
   - {teacher: "chen-xiaowang", student: "chen-ziqiang", kind: "student", source: "cntjq-chen-ziqiang", note: "Family. His uncle guided him."}
   - {teacher: "chen-xiaowang", student: "chen-yingjun", kind: "student", source: "dao-pl-teachers", note: "Family. His son."}
@@ -6014,7 +6591,7 @@ links:
   - {teacher: "wu-jianquan", student: "cheng-wingkwong", kind: "student", source: "wp-wudang-taichi"}
   - {teacher: "qi-minxuan", student: "cheng-tinhung", kind: "student", source: "wp-wudang-taichi", note: "From the summer of 1946 to the winter of 1948."}
   - {teacher: "cheng-minchueng", student: "cheng-tinhung", kind: "other-art", source: "wp-wudang-taichi", note: "Family. Southern Boxing (nanquan)."}
-  - {teacher: "cheng-tinhung", student: "dan-docherty", kind: "student", source: "wp-wudang-taichi", note: "Also: wp-cheng-tin-hung."}
+  - {teacher: "cheng-tinhung", student: "dan-docherty", kind: "student", source: "wp-wudang-taichi", note: "Also: wp-cheng-tin-hung. Also: whitehorse-lineage."}
   - {teacher: "cheng-tinhung", student: "ian-cameron", kind: "student", source: "wp-wudang-taichi", note: "Also: wp-cheng-tin-hung."}
   - {teacher: "cheng-tinhung", student: "cheng-kamyan", kind: "student", source: "wp-wudang-taichi", note: "Family. Also: wp-cheng-tin-hung."}
   - {teacher: "zheng-manqing", student: "robert-smith", kind: "student", source: "wp-cheng-manching"}
@@ -6107,10 +6684,10 @@ links:
   - {teacher: "sun-lutang", student: "fu-wingfay", kind: "student", source: "vm-fu-yonghui", note: "Taijiquan."}
   - {teacher: "yang-chengfu", student: "fu-wingfay", kind: "informal", source: "vm-fu-yonghui", note: "After his father, the strongest influence on him; not called his teacher."}
   - {teacher: "chen-zhaopi", student: "chen-zhenglei", kind: "student", source: "ihchina-chen-zhenglei", note: "From the age of eight."}
-  - {teacher: "chen-zhaokui", student: "chen-zhenglei", kind: "student", source: "ihchina-chen-zhenglei", note: "From the age of eight."}
+  - {teacher: "chen-zhaokui", student: "chen-zhenglei", kind: "student", source: "ihchina-chen-zhenglei", note: "From the age of eight. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978))."}
   - {teacher: "chen-zhaopi", student: "zhu-tiancai", kind: "disciple", source: "ihchina-zhu-tiancai", note: "From 1958."}
-  - {teacher: "chen-zhaokui", student: "zhu-tiancai", kind: "disciple", source: "ihchina-zhu-tiancai", note: "From 1973."}
-  - {teacher: "chen-zhaokui", student: "wang-xian", kind: "student", source: "ihchina-wang-xian", note: "From childhood, with Chen Zhaopi."}
+  - {teacher: "chen-zhaokui", student: "zhu-tiancai", kind: "disciple", source: "ihchina-zhu-tiancai", note: "From 1973. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978))."}
+  - {teacher: "chen-zhaokui", student: "wang-xian", kind: "student", source: "ihchina-wang-xian", note: "From childhood, with Chen Zhaopi. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978))."}
   - {teacher: "yang-chengfu", student: "yang-zhenguo", kind: "student", source: "ihchina-yang-zhenguo", note: "Family. His father, from the age of five."}
   - {teacher: "zhai-wenzhang", student: "yang-zhenhe", kind: "student", source: "ihchina-yang-zhenhe", note: "From 1967; the page calls Zhai a fourth-generation heir of Yang style."}
   - {teacher: "yang-zhenduo", student: "yang-zhenhe", kind: "student", source: "ihchina-yang-zhenhe", note: "From 1967."}
@@ -6148,7 +6725,7 @@ links:
   - {teacher: "he-youlu", student: "he-huichao", kind: "student", source: "bdbk-he-huichao", note: "Family. Father."}
   - {teacher: "he-shiying", student: "he-dingqian", kind: "student", source: "bdbk-he-dingqian", note: "Family. Father; from 1963."}
   - {teacher: "chen-zhaopi", student: "chen-guizhen", kind: "student", source: "bdbk-chen-guizhen", note: "From the age of eight."}
-  - {teacher: "chen-zhaokui", student: "chen-guizhen", kind: "student", source: "bdbk-chen-guizhen", note: "From the age of eight."}
+  - {teacher: "chen-zhaokui", student: "chen-guizhen", kind: "student", source: "bdbk-chen-guizhen", note: "From the age of eight. Also: ctnd-chen-yu (learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978))."}
   - {teacher: "chen-shangquan", student: "chen-zhaosen", kind: "student", source: "bdbk-chen-zhaosen", note: "Family. Father."}
   - {teacher: "chen-shangxiao", student: "chen-zhaosen", kind: "student", source: "bdbk-chen-zhaosen", note: "Family. Uncle."}
   - {teacher: "chen-zhaopi", student: "chen-qingzhou", kind: "disciple", source: "sohu-chen-qingzhou", note: "From 1962."}
@@ -6268,7 +6845,7 @@ links:
   - {teacher: "heng-shoushan", student: "cui-xingsan", kind: "student", source: "rsf-was-shi-ming-s", note: "nicklinjm: Shi Ming's taiji teacher."}
   - {teacher: "cui-xingsan", student: "shi-ming", kind: "student", source: "rsf-was-shi-ming-s", note: "nicklinjm. Also: tjqdao-shi-ming (his first teacher, Wu styles)."}
   - {teacher: "zhu-huaiyuan", student: "shi-ming", kind: "disciple", source: "rsf-was-shi-ming-s", note: "nicklinjm. Also: tjqdao-shi-ming (his second teacher, to whom he formally bowed)."}
-  - {teacher: "chen-zhonghua", student: "sun-yang", kind: "student", source: "rsf-internal-real-that-important", note: "marvin8."}
+  - {teacher: "chen-zhonghua", student: "sun-yang", kind: "student", source: "rsf-internal-real-that-important", note: "marvin8. Also: pm-disciple-list (number 310 in the academy's disciple list, 2018)."}
   - {teacher: "chen-yanxi", student: "wang-yan", kind: "student", source: "rsf-origin-taichi-explanation", note: "robert: Grandfather of Wang Changjiang. Also: rsf-origins-taijiquan."}
   - {teacher: "chen-fake", student: "chen-shouli", kind: "student", source: "rsf-origin-taichi-explanation", note: "robert."}
   - {teacher: "wang-yongquan", student: "shi-ming", kind: "student", source: "rsf-everything-wu-de", note: "windwalker."}
@@ -6278,9 +6855,9 @@ links:
   - {teacher: "yang-banhou", student: "jiao-liantang", kind: "disciple", source: "rsf-yang-form-ycf-was", note: "nicklinjm."}
   - {teacher: "yang-banhou", student: "bai-zhongxin", kind: "student", source: "rsf-yang-form-ycf-was", note: "nicklinjm: Grandson. Family."}
   - {teacher: "chen-liqing", student: "chen-boxing", kind: "student", source: "rsf-mother-palm-or-santi", note: "twocircles13."}
-  - {teacher: "chen-zhaokui", student: "zhang-maozhen", kind: "student", source: "rsf-profile", note: "robert."}
+  - {teacher: "chen-zhaokui", student: "zhang-maozhen", kind: "student", source: "rsf-profile", note: "robert. Also: ctnd-chen-yu (named among his students in Zhengzhou)."}
   - {teacher: "wu-jianquan", student: "liu-musan", kind: "disciple", source: "rsf-lessons-from-wu-style", note: "Appledog: Senior disciple, from Wuxi."}
-  - {teacher: "chen-zhonghua", student: "michael-calandra", kind: "disciple", source: "rsf-lessons-from-wu-style", note: "Dan Bixler."}
+  - {teacher: "chen-zhonghua", student: "michael-calandra", kind: "disciple", source: "rsf-lessons-from-wu-style", note: "Dan Bixler. Also: pm-disciple-list (number 24 in the academy's disciple list)."}
   - {teacher: "zheng-manqing", student: "wu-guozhong", kind: "student", source: "rsf-teh-real-fangsong", note: "windwalker."}
   - {teacher: "yang-jianhou", student: "shen-jiazhen", kind: "student", source: "rsf-stages-learning-taiji-book", note: "twocircles13: Yang Jianhou until 1917, Yang Chengfu from 1926, Chen Fake from 1928."}
   - {teacher: "yang-chengfu", student: "shen-jiazhen", kind: "student", source: "rsf-stages-learning-taiji-book", note: "twocircles13: Yang Jianhou until 1917, Yang Chengfu from 1926, Chen Fake from 1928."}
@@ -6333,7 +6910,7 @@ links:
   - {teacher: "li-cunyi", student: "gu-ruzhang", kind: "student", source: "rsf-li-yingang", note: "GrahamB."}
   - {teacher: "hao-enguang", student: "gu-ruzhang", kind: "student", source: "rsf-li-yingang", note: "GrahamB."}
   - {teacher: "sun-lutang", student: "gu-ruzhang", kind: "student", source: "rsf-li-yingang", note: "GrahamB."}
-  - {teacher: "chen-zhonghua", student: "nicolas-mann", kind: "student", source: "rsf-tai-chi-questions", note: "mixjourneyman."}
+  - {teacher: "chen-zhonghua", student: "nicolas-mann", kind: "student", source: "rsf-tai-chi-questions", note: "mixjourneyman. Also: pm-disciple-list (number 89 in the academy's disciple list, 2011)."}
   - {teacher: "chen-zhonghua", student: "gordon-muir", kind: "student", source: "rsf-xingyi-master-view-taiji", note: "LittleBigMouth."}
   - {teacher: "fu-zhongwen", student: "gordon-feng", kind: "disciple", source: "rsf-taiji-sf-bay-area", note: "neijia_boxer."}
   - {teacher: "ye-dade", student: "bob-boyd", kind: "disciple", source: "rsf-snake-vs-crane", note: "Sasa."}
@@ -6441,7 +7018,7 @@ links:
   - {teacher: "chen-mingsan", student: "chen-honglie", kind: "student", source: "rsf-some-beautiful-hd-chentaiji", note: "nicklinjm: Family. Her family line, as the post gives it."}
   - {teacher: "chen-xin", student: "chen-honglie", kind: "student", source: "rsf-some-beautiful-hd-chentaiji", note: "nicklinjm: Much of his taiji, as the post says."}
   - {teacher: "li-jingwu", student: "bian-zhiqin", kind: "disciple", source: "rsf-bian-zhiqin-got-it", note: "AllanF."}
-  - {teacher: "chen-zhonghua", student: "ronnie-yee", kind: "student", source: "rsf-chen-zhonghua-s-tudi", note: "AllanF: One of his first students in Canada, as the post says. Also: rsf-master-water-melon-peel."}
+  - {teacher: "chen-zhonghua", student: "ronnie-yee", kind: "student", source: "rsf-chen-zhonghua-s-tudi", note: "AllanF: One of his first students in Canada, as the post says. Also: rsf-master-water-melon-peel. Also: pm-disciple-list (number 1 in the academy's disciple list)."}
   - {teacher: "wang-rongbiao", student: "wan-laisheng", kind: "student", source: "rsf-dog-boxing", note: "longhaoran."}
   - {teacher: "wang-rongbiao", student: "wang-xialin", kind: "student", source: "rsf-dog-boxing", note: "longhaoran: Family. Her father, as the post says."}
   - {teacher: "wang-rongbiao", student: "wang-xiayin", kind: "student", source: "rsf-dog-boxing", note: "longhaoran: Family. Her father, as the post says."}
@@ -6470,7 +7047,7 @@ links:
   - {teacher: "zheng-manqing", student: "liang-dongcai", kind: "disciple", source: "rsf-37-taijiquan-posture-applications", note: "edededed: His first disciple, as the post says."}
   - {teacher: "sun-jianyun", student: "yu-daoshui", kind: "student", source: "rsf-another-ramsey-dewey-video", note: "marvin8: Quoting a video description."}
   - {teacher: "huang-sheng-shyan", student: "wee-kee-jin", kind: "student", source: "rsf-meraz-taiji-timing", note: "origami_itto."}
-  - {teacher: "chen-fake", student: "chen-zhaoxu", kind: "student", source: "rsf-chenjiagou-1981", note: "robert: Family. His second son, as the post says."}
+  - {teacher: "chen-fake", student: "chen-zhaoxu", kind: "student", source: "rsf-chenjiagou-1981", note: "robert: Family. His second son, as the post says. Also: ctnd-chen-yu (named among Chen Fake's pupils)."}
   - {teacher: "chen-fake", student: "liu-ruizhan", kind: "student", source: "rsf-chenjiagou-1981", note: "robert."}
   - {teacher: "yang-chengfu", student: "fu-zhensong", kind: "student", source: "rsf-guoshu-guan-martial-arts", note: "everything: Taijiquan, as the post says."}
   - {teacher: "bai-zhongxin", student: "li-wancheng", kind: "disciple", source: "rsf-master-simu-kuo-wife", note: "nicklinjm: The poster calls Bai Zhongxin Yang Banhou's grand-nephew."}
@@ -6569,7 +7146,7 @@ links:
   - {teacher: "bow-sim-mark", student: "ken-duhamel", kind: "student", source: "tf-push-hands-interviews"}
   - {teacher: "wang-yennian", student: "serge-dreyer", kind: "student", source: "tf-push-hands-interviews"}
   - {teacher: "wang-shujin", student: "lai-kanzhao", kind: "student", source: "tf-push-hands-interviews"}
-  - {teacher: "chen-zhaokui", student: "chen-yu", kind: "student", source: "tf-push-hands-interviews", note: "Family. Only child."}
+  - {teacher: "chen-zhaokui", student: "chen-yu", kind: "student", source: "tf-push-hands-interviews", note: "Family. Only child. Also: ctnd-chen-yu (family. Learned from his father until his death)."}
   - {teacher: "ji-jiancheng", student: "paul-crompton", kind: "student", source: "tf-interview-paul-crompton", note: "Chen style, 1980s, \"for a while\"."}
   - {teacher: "yang-chengfu", student: "choy-hok-peng", kind: "disciple", source: "tf-interview-gary-wragg", note: "Senior disciple."}
   - {teacher: "choy-hok-peng", student: "choy-kam-man", kind: "student", source: "tf-interview-gary-wragg", note: "Family. Son."}
@@ -6600,7 +7177,7 @@ links:
   - {teacher: "dong-yingjie", student: "kao-tao", kind: "student", source: "mt-minghe-quan-ershiba-bu-nipaipo", note: "\"Allegedly\"."}
   - {teacher: "yang-chengfu", student: "yue-huanzhi", kind: "student", source: "mt-minghe-quan-ershiba-bu-nipaipo", note: "Introduced by Dong Yingjie; he studied Chen style before."}
   - {teacher: "chen-xiaowang", student: "betty-dong", kind: "disciple", source: "mt-kung-fu-in-phoenix-tempe", note: "Also: mt-doing-other-martial-arts-while."}
-  - {teacher: "chen-zhonghua", student: "ping-wei", kind: "disciple", source: "mt-kung-fu-in-phoenix-tempe"}
+  - {teacher: "chen-zhonghua", student: "ping-wei", kind: "disciple", source: "mt-kung-fu-in-phoenix-tempe", note: "Also: pm-disciple-list (number 57 in the academy's disciple list)."}
   - {teacher: "henry-look", student: "carmine-farruggia", kind: "student", source: "mt-cma-in-sacramento", note: "\"Has trained with\"."}
   - {teacher: "bow-sim-mark", student: "donnie-yen", kind: "student", source: "mt-donnie-yen-who-knew", note: "Family. Mother."}
   - {teacher: "chen-yinghe", student: "chen-bing", kind: "student", source: "mt-xingyi-addict-oh-no-not", note: "Family. \"I believe he is the son\"."}
@@ -6659,7 +7236,7 @@ links:
   - {teacher: "yang-shouzhong", student: "yang-zhenduo", kind: "student", source: "mt-ip-family-tai-chi-chuan", note: "Family. Younger brother."}
   - {teacher: "yang-shouzhong", student: "yang-zhenguo", kind: "student", source: "mt-ip-family-tai-chi-chuan", note: "Family. Younger brother."}
   - {teacher: "chang-yiu-chun", student: "erle-montaigue", kind: "student", source: "mt-tung-s-fast-form", note: "As his own website listed him."}
-  - {teacher: "chen-xiaowang", student: "karel-koskuba", kind: "student", source: "mt-stand-stakes"}
+  - {teacher: "chen-xiaowang", student: "karel-koskuba", kind: "student", source: "mt-stand-stakes", note: "Also: three-treasures."}
   - {teacher: "gia-fu-feng", student: "kevin-akers", kind: "student", source: "mt-misconceptions-about-tai-chi", note: "Recognised by him as a master."}
   - {teacher: "kevin-akers", student: "bob-grant", kind: "student", source: "mt-misconceptions-about-tai-chi"}
   - {teacher: "yang-zhenji", student: "christopher-pei", kind: "student", source: "mt-research-of-old-yang"}
@@ -6921,7 +7498,7 @@ links:
   - {teacher: "li-jingwu", student: "lu-dehe", kind: "student", source: "taijinet-13357-83739", note: "洪洞移民: Named as his disciple."}
   - {teacher: "li-jingwu", student: "huo-zhimin", kind: "student", source: "taijinet-13357-83739", note: "洪洞移民: Named as his disciple."}
   - {teacher: "li-jingwu", student: "cao-jingqiang", kind: "student", source: "taijinet-13357-83739", note: "洪洞移民: Named as his disciple."}
-  - {teacher: "feng-zhiqiang", student: "han-yigong", kind: "student", source: "taijinet-13357-83739", note: "洪洞移民: Named as his disciple."}
+  - {teacher: "feng-zhiqiang", student: "han-yigong", kind: "student", source: "taijinet-13357-83739", note: "洪洞移民: Named as his disciple. Also: pm-people (hunyuan taiji with Feng from 1993, disciple in 2006)."}
   - {teacher: "feng-zhiqiang", student: "lu-chun", kind: "student", source: "taijinet-13357-83739", note: "洪洞移民: Named as his disciple."}
   - {teacher: "wang-xian", student: "feng-jianjun", kind: "student", source: "taijinet-30514-103061", note: "柳随风: Chen-style taijiquan, from age 30; a formal disciple."}
   - {teacher: "luo-bangzhen", student: "zhu-dianrong", kind: "student", source: "taijinet-62891-143190", note: "raymu: Taught with Luo's authorisation in Tennessee, then near Washington from 1989."}
@@ -6954,7 +7531,7 @@ links:
   - {teacher: "jin-chunxia", student: "zhang-chaojian", kind: "student", source: "taijinet-159729-245277", note: "太极网安安: Later teacher."}
   - {teacher: "eddie-wu", student: "viktor-barashyvets", kind: "disciple", source: "wustyle-barashyvets", note: "Disciple from 2020."}
   - {teacher: "xiao-weijia", student: "yevgeny-skornyakov", kind: "disciple", source: "by-skornyakov", note: "Personal student."}
-  - {teacher: "hong-junsheng", student: "chen-zhensheng", kind: "student", source: "ru-h-taiji"}
+  - {teacher: "hong-junsheng", student: "chen-zhensheng", kind: "student", source: "ru-h-taiji", note: "Also: pm-people (disciple from 1978)."}
   - {teacher: "chen-zhensheng", student: "vladimir-nesterov", kind: "student", source: "ru-h-taiji"}
   - {teacher: "chen-zhensheng", student: "alexander-budko", kind: "student", source: "ru-h-taiji", note: "In Dalian."}
   - {teacher: "chen-zhensheng", student: "anna-filatova", kind: "student", source: "ru-h-taiji", note: "Later in Dalian."}
@@ -7284,3 +7861,544 @@ links:
   - {teacher: "li-yiyu", student: "li-fuyin", kind: "student", source: "brennan-li-family-treasure", note: "His students who mourned him."}
   - {teacher: "li-yiyu", student: "han-wenming", kind: "student", source: "brennan-li-family-treasure", note: "His students who mourned him."}
   - {teacher: "li-yiyu", student: "zhang-zhenzong", kind: "student", source: "brennan-li-family-treasure", note: "His students who mourned him."}
+  - {teacher: "chen-zhonghua", student: "tuan-nguyen", kind: "disciple", source: "pm-disciple-list", note: "Number 2 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "michael-tran", kind: "disciple", source: "pm-disciple-list", note: "Number 3 in the academy's disciple list, 1989."}
+  - {teacher: "chen-zhonghua", student: "chris-lacroix", kind: "disciple", source: "pm-disciple-list", note: "Number 4 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "susan-holland", kind: "disciple", source: "pm-disciple-list", note: "Number 5 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "linda-mryglod", kind: "disciple", source: "pm-disciple-list", note: "Number 6 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "james-tam", kind: "disciple", source: "pm-disciple-list", note: "Number 7 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "junfeng-qu", kind: "disciple", source: "pm-disciple-list", note: "Number 8 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "kee-hong", kind: "disciple", source: "pm-disciple-list", note: "Number 9 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "hong-tar", kind: "disciple", source: "pm-disciple-list", note: "Number 10 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "li-lu", kind: "disciple", source: "pm-disciple-list", note: "Number 11 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "any-pau", kind: "disciple", source: "pm-disciple-list", note: "Number 12 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "richard-johnson", kind: "disciple", source: "pm-disciple-list", note: "Number 14 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "roy-dawson", kind: "disciple", source: "pm-disciple-list", note: "Number 15 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "yen-gee", kind: "disciple", source: "pm-disciple-list", note: "Number 16 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "clinton-jurke", kind: "disciple", source: "pm-disciple-list", note: "Number 17 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "roger-bissmeyer", kind: "disciple", source: "pm-disciple-list", note: "Number 18 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "charles-paoletti", kind: "disciple", source: "pm-disciple-list", note: "Number 19 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "trevor-yelich", kind: "disciple", source: "pm-disciple-list", note: "Number 20 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "si-chan", kind: "disciple", source: "pm-disciple-list", note: "Number 21 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "lawrence-lee", kind: "disciple", source: "pm-disciple-list", note: "Number 22 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "rick-aguilar", kind: "disciple", source: "pm-disciple-list", note: "Number 23 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "david-hilburn", kind: "disciple", source: "pm-disciple-list", note: "Number 25 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "todd-elihu", kind: "disciple", source: "pm-disciple-list", note: "Number 26 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "carl-lindberg", kind: "disciple", source: "pm-disciple-list", note: "Number 27 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "james-chan", kind: "disciple", source: "pm-disciple-list", note: "Number 28 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "nick-sporek", kind: "disciple", source: "pm-disciple-list", note: "Number 29 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "thomas-yeung", kind: "disciple", source: "pm-disciple-list", note: "Number 30 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "kim-allbritain", kind: "disciple", source: "pm-disciple-list", note: "Number 31 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "allan-belsheim", kind: "disciple", source: "pm-disciple-list", note: "Number 33 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "tim-duehring", kind: "disciple", source: "pm-disciple-list", note: "Number 34 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "richard-backus", kind: "disciple", source: "pm-disciple-list", note: "Number 35 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "paul-orourke", kind: "disciple", source: "pm-disciple-list", note: "Number 36 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "guo-yi", kind: "disciple", source: "pm-disciple-list", note: "Number 37 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "bernie-graf", kind: "disciple", source: "pm-disciple-list", note: "Number 38 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "dinh-trinh", kind: "disciple", source: "pm-disciple-list", note: "Number 39 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "rachelle-bergeron", kind: "disciple", source: "pm-disciple-list", note: "Number 40 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "bill-vanderhall", kind: "disciple", source: "pm-disciple-list", note: "Number 41 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "gary-kong", kind: "disciple", source: "pm-disciple-list", note: "Number 42 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "jody-hall", kind: "disciple", source: "pm-disciple-list", note: "Number 43 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "ian-macrae", kind: "disciple", source: "pm-disciple-list", note: "Number 44 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "randy-hay", kind: "disciple", source: "pm-disciple-list", note: "Number 45 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "jay-smith", kind: "disciple", source: "pm-disciple-list", note: "Number 46 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "kay-terai", kind: "disciple", source: "pm-disciple-list", note: "Number 47 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "dina-kerr", kind: "disciple", source: "pm-disciple-list", note: "Number 48 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "lorna-clemas", kind: "disciple", source: "pm-disciple-list", note: "Number 49 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "raul-pujol", kind: "disciple", source: "pm-disciple-list", note: "Number 50 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "humberto-pomales", kind: "disciple", source: "pm-disciple-list", note: "Number 51 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "william-krumm", kind: "disciple", source: "pm-disciple-list", note: "Number 52 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "diane-david", kind: "disciple", source: "pm-disciple-list", note: "Number 53 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "martha-grundy", kind: "disciple", source: "pm-disciple-list", note: "Number 54 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "colin-lee", kind: "disciple", source: "pm-disciple-list", note: "Number 55 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "barbara-bennett", kind: "disciple", source: "pm-disciple-list", note: "Number 56 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "todd-turik", kind: "disciple", source: "pm-disciple-list", note: "Number 58 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "john-dahms", kind: "disciple", source: "pm-disciple-list", note: "Number 59 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "rick-kare", kind: "disciple", source: "pm-disciple-list", note: "Number 60 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "xavier-santiago", kind: "disciple", source: "pm-disciple-list", note: "Number 61 in the academy's disciple list, 2008."}
+  - {teacher: "chen-zhonghua", student: "gene-hess", kind: "disciple", source: "pm-disciple-list", note: "Number 62 in the academy's disciple list, 2009."}
+  - {teacher: "chen-zhonghua", student: "paul-hutcheson", kind: "disciple", source: "pm-disciple-list", note: "Number 63 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "trevor-juuti", kind: "disciple", source: "pm-disciple-list", note: "Number 64 in the academy's disciple list, 2009."}
+  - {teacher: "chen-zhonghua", student: "camille-lipford", kind: "disciple", source: "pm-disciple-list", note: "Number 65 in the academy's disciple list, 2009."}
+  - {teacher: "chen-zhonghua", student: "pavel-codl", kind: "disciple", source: "pm-disciple-list", note: "Number 66 in the academy's disciple list, 2010."}
+  - {teacher: "chen-zhonghua", student: "giuseppe-bon", kind: "disciple", source: "pm-disciple-list", note: "Number 67 in the academy's disciple list, 2010."}
+  - {teacher: "chen-zhonghua", student: "steven-chan", kind: "disciple", source: "pm-disciple-list", note: "Number 68 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "li-huaizhong", kind: "disciple", source: "pm-disciple-list", note: "Number 69 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "nicholas-fung", kind: "disciple", source: "pm-disciple-list", note: "Number 70 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "wu-shaozhi", kind: "disciple", source: "pm-disciple-list", note: "Number 71 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "sun-jian", kind: "disciple", source: "pm-disciple-list", note: "Number 72 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "kham-serk-yawnghwe", kind: "disciple", source: "pm-disciple-list", note: "Number 73 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "scot-jorgensen", kind: "disciple", source: "pm-disciple-list", note: "Number 74 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "charlie-gordon", kind: "disciple", source: "pm-disciple-list", note: "Number 75 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "scott-hess", kind: "disciple", source: "pm-disciple-list", note: "Number 76 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "jerry-wang", kind: "disciple", source: "pm-disciple-list", note: "Number 77 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "dave-dahms", kind: "disciple", source: "pm-disciple-list", note: "Number 78 in the academy's disciple list, 2010."}
+  - {teacher: "chen-zhonghua", student: "daniel-mroz", kind: "disciple", source: "pm-disciple-list", note: "Number 79 in the academy's disciple list, 2010."}
+  - {teacher: "chen-zhonghua", student: "levi-sowers", kind: "disciple", source: "pm-disciple-list", note: "Number 80 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "juan-jesus-caceres", kind: "disciple", source: "pm-disciple-list", note: "Number 81 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "carmen-hilda-biascoechea", kind: "disciple", source: "pm-disciple-list", note: "Number 82 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "rion-swanson", kind: "disciple", source: "pm-disciple-list", note: "Number 83 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "ketong-lin", kind: "disciple", source: "pm-disciple-list", note: "Number 84 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "zhu-dongsheng", kind: "disciple", source: "pm-disciple-list", note: "Number 85 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "li-yongfu", kind: "disciple", source: "pm-disciple-list", note: "Number 86 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "zhao-zhidong", kind: "disciple", source: "pm-disciple-list", note: "Number 87 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "tomek-raganowicz", kind: "disciple", source: "pm-disciple-list", note: "Number 88 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "gino-nasato", kind: "disciple", source: "pm-disciple-list", note: "Number 90 in the academy's disciple list, 2011."}
+  - {teacher: "chen-zhonghua", student: "massimo-neresini", kind: "disciple", source: "pm-disciple-list", note: "Number 91 in the academy's disciple list, 2012."}
+  - {teacher: "chen-zhonghua", student: "john-upshaw", kind: "disciple", source: "pm-disciple-list", note: "Number 92 in the academy's disciple list, 2012."}
+  - {teacher: "chen-zhonghua", student: "wang-long", kind: "disciple", source: "pm-disciple-list", note: "Number 93 in the academy's disciple list, 2012."}
+  - {teacher: "chen-zhonghua", student: "su-lei", kind: "disciple", source: "pm-disciple-list", note: "Number 94 in the academy's disciple list, 2012."}
+  - {teacher: "chen-zhonghua", student: "chen-xu", kind: "disciple", source: "pm-disciple-list", note: "Number 95 in the academy's disciple list, 2012."}
+  - {teacher: "chen-zhonghua", student: "michael-koh", kind: "disciple", source: "pm-disciple-list", note: "Number 96 in the academy's disciple list, 2012."}
+  - {teacher: "chen-zhonghua", student: "kelvin-ho", kind: "disciple", source: "pm-disciple-list", note: "Number 97 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "allan-haddad", kind: "disciple", source: "pm-disciple-list", note: "Number 98 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "hugo-ramiro", kind: "disciple", source: "pm-disciple-list", note: "Number 99 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "shao-zhuyu", kind: "disciple", source: "pm-disciple-list", note: "Number 100 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "han-rui", kind: "disciple", source: "pm-disciple-list", note: "Number 101 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "ling-ziming", kind: "disciple", source: "pm-disciple-list", note: "Number 102 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "ling-zili", kind: "disciple", source: "pm-disciple-list", note: "Number 103 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "tian-xichao", kind: "disciple", source: "pm-disciple-list", note: "Number 104 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "zhao-yu-2", kind: "disciple", source: "pm-disciple-list", note: "Number 105 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "matt-landau", kind: "disciple", source: "pm-disciple-list", note: "Number 106 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "dean-mayo", kind: "disciple", source: "pm-disciple-list", note: "Number 107 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "jorge-labrada", kind: "disciple", source: "pm-disciple-list", note: "Number 108 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "james-waller", kind: "disciple", source: "pm-disciple-list", note: "Number 109 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "laura-samuels", kind: "disciple", source: "pm-disciple-list", note: "Number 110 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "albert-chung", kind: "disciple", source: "pm-disciple-list", note: "Number 111 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "gerry-gebhart", kind: "disciple", source: "pm-disciple-list", note: "Number 112 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "michael-winkler", kind: "disciple", source: "pm-disciple-list", note: "Number 113 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "ramon-santiago", kind: "disciple", source: "pm-disciple-list", note: "Number 114 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "christine-bono", kind: "disciple", source: "pm-disciple-list", note: "Number 115 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "eric-urevich", kind: "disciple", source: "pm-disciple-list", note: "Number 116 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "paul-janssens", kind: "disciple", source: "pm-disciple-list", note: "Number 117 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "james-strider", kind: "disciple", source: "pm-disciple-list", note: "Number 118 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "zhu-xianjin", kind: "disciple", source: "pm-disciple-list", note: "Number 119 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "li-mingguo", kind: "disciple", source: "pm-disciple-list", note: "Number 120 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "lawrence-koh", kind: "disciple", source: "pm-disciple-list", note: "Number 121 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "mat-beausoleil", kind: "disciple", source: "pm-disciple-list", note: "Number 122 in the academy's disciple list, 2013."}
+  - {teacher: "chen-zhonghua", student: "li-hongbin", kind: "disciple", source: "pm-disciple-list", note: "Number 123 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "zhang-yong", kind: "disciple", source: "pm-disciple-list", note: "Number 124 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "li-xinming", kind: "disciple", source: "pm-disciple-list", note: "Number 125 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "wang-fei", kind: "disciple", source: "pm-disciple-list", note: "Number 126 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "brennan-toh", kind: "disciple", source: "pm-disciple-list", note: "Number 127 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "ni-jian", kind: "disciple", source: "pm-disciple-list", note: "Number 128 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "josh-landau", kind: "disciple", source: "pm-disciple-list", note: "Number 129 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "zhao-xiaoning", kind: "disciple", source: "pm-disciple-list", note: "Number 130 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "wei-xiaoqiu", kind: "disciple", source: "pm-disciple-list", note: "Number 131 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "huang-guanghui", kind: "disciple", source: "pm-disciple-list", note: "Number 132 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "liu-qiang", kind: "disciple", source: "pm-disciple-list", note: "Number 133 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "qiu-xuyan", kind: "disciple", source: "pm-disciple-list", note: "Number 134 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "bruce-schaub", kind: "disciple", source: "pm-disciple-list", note: "Number 135 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "erwin-ramthun", kind: "disciple", source: "pm-disciple-list", note: "Number 136 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "nestor-ramos", kind: "disciple", source: "pm-disciple-list", note: "Number 137 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "patrick-dalessio", kind: "disciple", source: "pm-disciple-list", note: "Number 138 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "aaron-bartholomew", kind: "disciple", source: "pm-disciple-list", note: "Number 139 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "steve-man", kind: "disciple", source: "pm-disciple-list", note: "Number 140 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "gawain-siu", kind: "disciple", source: "pm-disciple-list", note: "Number 141 in the academy's disciple list, 2014."}
+  - {teacher: "chen-zhonghua", student: "liu-baojun", kind: "disciple", source: "pm-disciple-list", note: "Number 142 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "ricky-gene-pietila", kind: "disciple", source: "pm-disciple-list", note: "Number 143 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "li-xiaohui", kind: "disciple", source: "pm-disciple-list", note: "Number 144 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "ma-zhenyuan", kind: "disciple", source: "pm-disciple-list", note: "Number 145 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "guy-williamson", kind: "disciple", source: "pm-disciple-list", note: "Number 146 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "ryan-rong", kind: "disciple", source: "pm-disciple-list", note: "Number 147 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "steve-cheng", kind: "disciple", source: "pm-disciple-list", note: "Number 148 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "zhang-qiaonan", kind: "disciple", source: "pm-disciple-list", note: "Number 149 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "ying-caoai", kind: "disciple", source: "pm-disciple-list", note: "Number 150 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "liu-jinfang", kind: "disciple", source: "pm-disciple-list", note: "Number 151 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "bhargav-khaund", kind: "disciple", source: "pm-disciple-list", note: "Number 152 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "john-ho", kind: "disciple", source: "pm-disciple-list", note: "Number 153 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "janet-ho", kind: "disciple", source: "pm-disciple-list", note: "Number 154 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "guan-junwei", kind: "disciple", source: "pm-disciple-list", note: "Number 155 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "fang-kebo", kind: "disciple", source: "pm-disciple-list", note: "Number 156 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "zhang-hua", kind: "disciple", source: "pm-disciple-list", note: "Number 157 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "jia-honglong", kind: "disciple", source: "pm-disciple-list", note: "Number 158 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "lu-yangang", kind: "disciple", source: "pm-disciple-list", note: "Number 159 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "wang-juntian", kind: "disciple", source: "pm-disciple-list", note: "Number 160 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "lai-chunlei", kind: "disciple", source: "pm-disciple-list", note: "Number 161 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "yang-zekui", kind: "disciple", source: "pm-disciple-list", note: "Number 162 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "hu-xiaoming", kind: "disciple", source: "pm-disciple-list", note: "Number 163 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "wen-yangtao", kind: "disciple", source: "pm-disciple-list", note: "Number 164 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "tang-yanmiao", kind: "disciple", source: "pm-disciple-list", note: "Number 165 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "zhou-ping", kind: "disciple", source: "pm-disciple-list", note: "Number 166 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "wang-zhiwei", kind: "disciple", source: "pm-disciple-list", note: "Number 167 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "nie-yuemei", kind: "disciple", source: "pm-disciple-list", note: "Number 168 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "feng-lihong", kind: "disciple", source: "pm-disciple-list", note: "Number 169 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "xu-ruifang", kind: "disciple", source: "pm-disciple-list", note: "Number 170 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "ma-quanyi", kind: "disciple", source: "pm-disciple-list", note: "Number 171 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "lai-qingwen", kind: "disciple", source: "pm-disciple-list", note: "Number 172 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "xu-qinggui", kind: "disciple", source: "pm-disciple-list", note: "Number 173 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "zhu-shisen", kind: "disciple", source: "pm-disciple-list", note: "Number 174 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "jeff-clevenger", kind: "disciple", source: "pm-disciple-list", note: "Number 175 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "chris-dusek", kind: "disciple", source: "pm-disciple-list", note: "Number 176 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "low-giap-thong", kind: "disciple", source: "pm-disciple-list", note: "Number 177 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "lee-see-seen", kind: "disciple", source: "pm-disciple-list", note: "Number 178 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "david-koh", kind: "disciple", source: "pm-disciple-list", note: "Number 179 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "idy-cheong", kind: "disciple", source: "pm-disciple-list", note: "Number 180 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "marjorie-chung", kind: "disciple", source: "pm-disciple-list", note: "Number 181 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "may-chen", kind: "disciple", source: "pm-disciple-list", note: "Number 182 in the academy's disciple list, 2015."}
+  - {teacher: "chen-zhonghua", student: "zhao-jianshe", kind: "disciple", source: "pm-disciple-list", note: "Number 183 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "zhao-qingyun", kind: "disciple", source: "pm-disciple-list", note: "Number 184 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "liu-yan", kind: "disciple", source: "pm-disciple-list", note: "Number 185 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "ning-dongji", kind: "disciple", source: "pm-disciple-list", note: "Number 186 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "xu-huayi", kind: "disciple", source: "pm-disciple-list", note: "Number 187 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "yan-xinghua", kind: "disciple", source: "pm-disciple-list", note: "Number 188 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "zhang-xuejun", kind: "disciple", source: "pm-disciple-list", note: "Number 189 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "hui-xixiang", kind: "disciple", source: "pm-disciple-list", note: "Number 190 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wan-xiuguo", kind: "disciple", source: "pm-disciple-list", note: "Number 191 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "lian-fashan", kind: "disciple", source: "pm-disciple-list", note: "Number 192 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wang-lin", kind: "disciple", source: "pm-disciple-list", note: "Number 193 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "jiao-lei", kind: "disciple", source: "pm-disciple-list", note: "Number 194 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "qu-tianlin", kind: "disciple", source: "pm-disciple-list", note: "Number 195 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "zhuang-hanting", kind: "disciple", source: "pm-disciple-list", note: "Number 196 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "bao-junfei", kind: "disciple", source: "pm-disciple-list", note: "Number 197 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "mary-anne-taylor", kind: "disciple", source: "pm-disciple-list", note: "Number 198 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "qiu-yingdong", kind: "disciple", source: "pm-disciple-list", note: "Number 199 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "alex-merentek", kind: "disciple", source: "pm-disciple-list", note: "Number 200 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "charlie-wishon", kind: "disciple", source: "pm-disciple-list", note: "Number 201 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wang-yongjun", kind: "disciple", source: "pm-disciple-list", note: "Number 202 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "luan-shaolin", kind: "disciple", source: "pm-disciple-list", note: "Number 203 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "xu-huailiang", kind: "disciple", source: "pm-disciple-list", note: "Number 204 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wang-gang-2", kind: "disciple", source: "pm-disciple-list", note: "Number 205 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "bruce-van-slyke", kind: "disciple", source: "pm-disciple-list", note: "Number 206 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "kenny-ly", kind: "disciple", source: "pm-disciple-list", note: "Number 207 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "sarah-winkler", kind: "disciple", source: "pm-disciple-list", note: "Number 208 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "chu-yanqiang", kind: "disciple", source: "pm-disciple-list", note: "Number 209 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "zhang-liansheng", kind: "disciple", source: "pm-disciple-list", note: "Number 210 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "lu-xunchang", kind: "disciple", source: "pm-disciple-list", note: "Number 211 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wang-chaoxi", kind: "disciple", source: "pm-disciple-list", note: "Number 212 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wang-guibin", kind: "disciple", source: "pm-disciple-list", note: "Number 213 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "jia-wuqian", kind: "disciple", source: "pm-disciple-list", note: "Number 214 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "pang-chaoli", kind: "disciple", source: "pm-disciple-list", note: "Number 215 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "zhang-bo", kind: "disciple", source: "pm-disciple-list", note: "Number 216 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "dong-ke", kind: "disciple", source: "pm-disciple-list", note: "Number 217 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "gu-chengfeng", kind: "disciple", source: "pm-disciple-list", note: "Number 218 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wen-hao", kind: "disciple", source: "pm-disciple-list", note: "Number 219 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "wang-baocui", kind: "disciple", source: "pm-disciple-list", note: "Number 220 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "xavier-jaime", kind: "disciple", source: "pm-disciple-list", note: "Number 221 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "he-jian", kind: "disciple", source: "pm-disciple-list", note: "Number 222 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "sang-naibing", kind: "disciple", source: "pm-disciple-list", note: "Number 223 in the academy's disciple list, 2016."}
+  - {teacher: "chen-zhonghua", student: "zhang-yaomin", kind: "disciple", source: "pm-disciple-list", note: "Number 224 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "yu-jian", kind: "disciple", source: "pm-disciple-list", note: "Number 225 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "xin-chongsong", kind: "disciple", source: "pm-disciple-list", note: "Number 226 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "qiu-guangjin", kind: "disciple", source: "pm-disciple-list", note: "Number 227 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "li-yonglin", kind: "disciple", source: "pm-disciple-list", note: "Number 228 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "huang-hongkuan", kind: "disciple", source: "pm-disciple-list", note: "Number 229 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "zhuang-yan", kind: "disciple", source: "pm-disciple-list", note: "Number 230 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "liu-yang", kind: "disciple", source: "pm-disciple-list", note: "Number 231 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "chen-quan", kind: "disciple", source: "pm-disciple-list", note: "Number 232 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "liu-jiayong", kind: "disciple", source: "pm-disciple-list", note: "Number 233 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "liu-xiangyang", kind: "disciple", source: "pm-disciple-list", note: "Number 234 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "pang-tao", kind: "disciple", source: "pm-disciple-list", note: "Number 235 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "qin-li", kind: "disciple", source: "pm-disciple-list", note: "Number 236 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "wang-junhe", kind: "disciple", source: "pm-disciple-list", note: "Number 237 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "tang-yongzhai", kind: "disciple", source: "pm-disciple-list", note: "Number 238 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "xu-aihua", kind: "disciple", source: "pm-disciple-list", note: "Number 239 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "song-xiangbo", kind: "disciple", source: "pm-disciple-list", note: "Number 240 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "shen-dongzhen", kind: "disciple", source: "pm-disciple-list", note: "Number 241 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "dong-hong", kind: "disciple", source: "pm-disciple-list", note: "Number 242 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "dong-ling", kind: "disciple", source: "pm-disciple-list", note: "Number 243 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "she-shuguang", kind: "disciple", source: "pm-disciple-list", note: "Number 244 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "liu-anzhen", kind: "disciple", source: "pm-disciple-list", note: "Number 245 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "chen-changlin-2", kind: "disciple", source: "pm-disciple-list", note: "Number 246 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "teng-deqing", kind: "disciple", source: "pm-disciple-list", note: "Number 247 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "paweil-muller", kind: "disciple", source: "pm-disciple-list", note: "Number 248 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "sven-carl-gusowski", kind: "disciple", source: "pm-disciple-list", note: "Number 249 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "patty-hanratty", kind: "disciple", source: "pm-disciple-list", note: "Number 250 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "gao-xingping", kind: "disciple", source: "pm-disciple-list", note: "Number 251 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "yang-lina", kind: "disciple", source: "pm-disciple-list", note: "Number 252 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "feng-jianqiang", kind: "disciple", source: "pm-disciple-list", note: "Number 253 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "chen-honghai", kind: "disciple", source: "pm-disciple-list", note: "Number 254 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "tom-liu", kind: "disciple", source: "pm-disciple-list", note: "Number 255 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "brian-chung", kind: "disciple", source: "pm-disciple-list", note: "Number 256 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "john-saw", kind: "disciple", source: "pm-disciple-list", note: "Number 257 in the academy's disciple list, 2017."}
+  - {teacher: "chen-zhonghua", student: "winston-wang", kind: "disciple", source: "pm-disciple-list", note: "Number 258 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "benjamin-benefiel", kind: "disciple", source: "pm-disciple-list", note: "Number 259 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "hu-xu", kind: "disciple", source: "pm-disciple-list", note: "Number 260 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "xie-yuejun", kind: "disciple", source: "pm-disciple-list", note: "Number 261 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "guo-fushun", kind: "disciple", source: "pm-disciple-list", note: "Number 262 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "hu-lin", kind: "disciple", source: "pm-disciple-list", note: "Number 263 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhang-zhaozhen", kind: "disciple", source: "pm-disciple-list", note: "Number 264 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "li-hui", kind: "disciple", source: "pm-disciple-list", note: "Number 265 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "yang-yaotong", kind: "disciple", source: "pm-disciple-list", note: "Number 266 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhang-lan", kind: "disciple", source: "pm-disciple-list", note: "Number 267 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "yu-rongguo", kind: "disciple", source: "pm-disciple-list", note: "Number 268 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "li-guohua", kind: "disciple", source: "pm-disciple-list", note: "Number 269 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhang-yucai", kind: "disciple", source: "pm-disciple-list", note: "Number 270 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "huang-song", kind: "disciple", source: "pm-disciple-list", note: "Number 271 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "yuan-tao-2", kind: "disciple", source: "pm-disciple-list", note: "Number 272 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "song-minghui", kind: "disciple", source: "pm-disciple-list", note: "Number 273 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-chao-2", kind: "disciple", source: "pm-disciple-list", note: "Number 274 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-peng", kind: "disciple", source: "pm-disciple-list", note: "Number 275 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "sun-yuanfeng", kind: "disciple", source: "pm-disciple-list", note: "Number 276 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhu-yanlai", kind: "disciple", source: "pm-disciple-list", note: "Number 277 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "feng-yi", kind: "disciple", source: "pm-disciple-list", note: "Number 278 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-xiuqiong", kind: "disciple", source: "pm-disciple-list", note: "Number 279 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhan-yurong", kind: "disciple", source: "pm-disciple-list", note: "Number 280 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "nathan-heintz", kind: "disciple", source: "pm-disciple-list", note: "Number 281 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "spencer-jones", kind: "disciple", source: "pm-disciple-list", note: "Number 282 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "edward-liaw", kind: "disciple", source: "pm-disciple-list", note: "Number 283 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-changzheng", kind: "disciple", source: "pm-disciple-list", note: "Number 284 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "xu-jing", kind: "disciple", source: "pm-disciple-list", note: "Number 285 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "li-yanling", kind: "disciple", source: "pm-disciple-list", note: "Number 286 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "li-jingfeng", kind: "disciple", source: "pm-disciple-list", note: "Number 287 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "su-yan", kind: "disciple", source: "pm-disciple-list", note: "Number 288 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-guixiu", kind: "disciple", source: "pm-disciple-list", note: "Number 289 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "huang-xiaoxu", kind: "disciple", source: "pm-disciple-list", note: "Number 290 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-xunhua", kind: "disciple", source: "pm-disciple-list", note: "Number 291 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhang-bin-2", kind: "disciple", source: "pm-disciple-list", note: "Number 292 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "yue-xiangyu", kind: "disciple", source: "pm-disciple-list", note: "Number 293 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-peiwen", kind: "disciple", source: "pm-disciple-list", note: "Number 294 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "yang-jingtao", kind: "disciple", source: "pm-disciple-list", note: "Number 295 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "dong-liangqin", kind: "disciple", source: "pm-disciple-list", note: "Number 296 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-hongwei", kind: "disciple", source: "pm-disciple-list", note: "Number 297 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "dong-wenhong", kind: "disciple", source: "pm-disciple-list", note: "Number 298 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "sun-peiliang", kind: "disciple", source: "pm-disciple-list", note: "Number 299 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "qiu-liwen", kind: "disciple", source: "pm-disciple-list", note: "Number 300 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhang-min", kind: "disciple", source: "pm-disciple-list", note: "Number 301 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "tang-weizhong", kind: "disciple", source: "pm-disciple-list", note: "Number 302 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "cao-xinping", kind: "disciple", source: "pm-disciple-list", note: "Number 303 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "antonio-quaresma-coelho", kind: "disciple", source: "pm-disciple-list", note: "Number 304 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "yang-feng-2", kind: "disciple", source: "pm-disciple-list", note: "Number 305 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "shi-xiuyong", kind: "disciple", source: "pm-disciple-list", note: "Number 306 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "sheng-yudong", kind: "disciple", source: "pm-disciple-list", note: "Number 307 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhang-xue-an", kind: "disciple", source: "pm-disciple-list", note: "Number 308 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "ling-xuehao", kind: "disciple", source: "pm-disciple-list", note: "Number 309 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-kai", kind: "disciple", source: "pm-disciple-list", note: "Number 311 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "chen-zheng-an", kind: "disciple", source: "pm-disciple-list", note: "Number 312 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "chen-weixun", kind: "disciple", source: "pm-disciple-list", note: "Number 313 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "tao-chao", kind: "disciple", source: "pm-disciple-list", note: "Number 314 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-wentao", kind: "disciple", source: "pm-disciple-list", note: "Number 315 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "max-sun", kind: "disciple", source: "pm-disciple-list", note: "Number 316 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "ma-junyong", kind: "disciple", source: "pm-disciple-list", note: "Number 317 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "yuan-zengming", kind: "disciple", source: "pm-disciple-list", note: "Number 318 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "mu-huaijun", kind: "disciple", source: "pm-disciple-list", note: "Number 319 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "zhang-qiang", kind: "disciple", source: "pm-disciple-list", note: "Number 320 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "liu-xiaji", kind: "disciple", source: "pm-disciple-list", note: "Number 321 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "li-zhigang", kind: "disciple", source: "pm-disciple-list", note: "Number 322 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-mingyong", kind: "disciple", source: "pm-disciple-list", note: "Number 323 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "cao-ji", kind: "disciple", source: "pm-disciple-list", note: "Number 324 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "wang-jichen", kind: "disciple", source: "pm-disciple-list", note: "Number 325 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "cai-long", kind: "disciple", source: "pm-disciple-list", note: "Number 326 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "franklin-chuah", kind: "disciple", source: "pm-disciple-list", note: "Number 327 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "ong-wen-ming", kind: "disciple", source: "pm-disciple-list", note: "Number 328 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "handoyo-widya", kind: "disciple", source: "pm-disciple-list", note: "Number 329 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "susinto", kind: "disciple", source: "pm-disciple-list", note: "Number 330 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "gora-nebulana", kind: "disciple", source: "pm-disciple-list", note: "Number 331 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "gee-jhung-siu", kind: "disciple", source: "pm-disciple-list", note: "Number 332 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "paul-pryce", kind: "disciple", source: "pm-disciple-list", note: "Number 333 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "rory-trend", kind: "disciple", source: "pm-disciple-list", note: "Number 334 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "luo-zizhen", kind: "disciple", source: "pm-disciple-list", note: "Number 335 in the academy's disciple list, 2018."}
+  - {teacher: "chen-zhonghua", student: "tian-qunhe", kind: "disciple", source: "pm-disciple-list", note: "Number 336 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "cheng-weimin", kind: "disciple", source: "pm-disciple-list", note: "Number 337 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "zhao-xiaochuan", kind: "disciple", source: "pm-disciple-list", note: "Number 338 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "gabriel-torres", kind: "disciple", source: "pm-disciple-list", note: "Number 339 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "james-massiello", kind: "disciple", source: "pm-disciple-list", note: "Number 340 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "raymond-dickey", kind: "disciple", source: "pm-disciple-list", note: "Number 341 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "john-svagna", kind: "disciple", source: "pm-disciple-list", note: "Number 342 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "susanna-chwang", kind: "disciple", source: "pm-disciple-list", note: "Number 343 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "lou-sacharske", kind: "disciple", source: "pm-disciple-list", note: "Number 344 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "carlotta-viviani", kind: "disciple", source: "pm-disciple-list", note: "Number 345 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "lutz-liese", kind: "disciple", source: "pm-disciple-list", note: "Number 346 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "li-jian", kind: "disciple", source: "pm-disciple-list", note: "Number 347 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "zhang-deyong", kind: "disciple", source: "pm-disciple-list", note: "Number 348 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "hou-ming", kind: "disciple", source: "pm-disciple-list", note: "Number 349 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "gao-wei", kind: "disciple", source: "pm-disciple-list", note: "Number 350 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "alex-hasenfratz", kind: "disciple", source: "pm-disciple-list", note: "Number 351 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "liu-shulian", kind: "disciple", source: "pm-disciple-list", note: "Number 352 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "liu-song", kind: "disciple", source: "pm-disciple-list", note: "Number 353 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "yang-lusheng", kind: "disciple", source: "pm-disciple-list", note: "Number 354 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "li-dianhua", kind: "disciple", source: "pm-disciple-list", note: "Number 355 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "wang-juxiang", kind: "disciple", source: "pm-disciple-list", note: "Number 356 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "ni-ruifei", kind: "disciple", source: "pm-disciple-list", note: "Number 357 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "ni-xiaozhong", kind: "disciple", source: "pm-disciple-list", note: "Number 358 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "zhao-guizhi", kind: "disciple", source: "pm-disciple-list", note: "Number 359 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "zhu-shubin", kind: "disciple", source: "pm-disciple-list", note: "Number 360 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "wang-weimin", kind: "disciple", source: "pm-disciple-list", note: "Number 361 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "song-zhenhua", kind: "disciple", source: "pm-disciple-list", note: "Number 362 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "zheng-lixia", kind: "disciple", source: "pm-disciple-list", note: "Number 363 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "xu-caixia", kind: "disciple", source: "pm-disciple-list", note: "Number 364 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "wei-xueqing", kind: "disciple", source: "pm-disciple-list", note: "Number 365 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "curry-chen", kind: "disciple", source: "pm-disciple-list", note: "Number 366 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "huang-shiling", kind: "disciple", source: "pm-disciple-list", note: "Number 367 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "wang-yong", kind: "disciple", source: "pm-disciple-list", note: "Number 368 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "difeng-wu", kind: "disciple", source: "pm-disciple-list", note: "Number 369 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "ong-hock-chuan", kind: "disciple", source: "pm-disciple-list", note: "Number 370 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "wulan-ningsih", kind: "disciple", source: "pm-disciple-list", note: "Number 371 in the academy's disciple list, 2019."}
+  - {teacher: "chen-zhonghua", student: "li-guangyu", kind: "disciple", source: "pm-disciple-list", note: "Number 372 in the academy's disciple list, 2020."}
+  - {teacher: "chen-zhonghua", student: "hu-xiuyun", kind: "disciple", source: "pm-disciple-list", note: "Number 373 in the academy's disciple list, 2020."}
+  - {teacher: "chen-zhonghua", student: "zheng-zhenhuan", kind: "disciple", source: "pm-disciple-list", note: "Number 374 in the academy's disciple list, 2020."}
+  - {teacher: "chen-zhonghua", student: "sooyeon-zachrias", kind: "disciple", source: "pm-disciple-list", note: "Number 375 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "melvin-ng-han-wei", kind: "disciple", source: "pm-disciple-list", note: "Number 376 in the academy's disciple list, 2022."}
+  - {teacher: "chen-zhonghua", student: "candra-lo", kind: "disciple", source: "pm-disciple-list", note: "Number 377 in the academy's disciple list, 2022."}
+  - {teacher: "chen-zhonghua", student: "yuxin-liu", kind: "disciple", source: "pm-disciple-list", note: "Number 378 in the academy's disciple list, 2022."}
+  - {teacher: "chen-zhonghua", student: "ben-phillips", kind: "disciple", source: "pm-disciple-list", note: "Number 379 in the academy's disciple list, 2022."}
+  - {teacher: "chen-zhonghua", student: "chabar-chandramohan", kind: "disciple", source: "pm-disciple-list", note: "Number 380 in the academy's disciple list, 2022."}
+  - {teacher: "chen-zhonghua", student: "ed-martini", kind: "disciple", source: "pm-disciple-list", note: "Number 381 in the academy's disciple list, 2022."}
+  - {teacher: "chen-zhonghua", student: "kerstin-frotscher-kummle", kind: "disciple", source: "pm-disciple-list", note: "Number 382 in the academy's disciple list."}
+  - {teacher: "chen-zhonghua", student: "damian-jagosz", kind: "disciple", source: "pm-disciple-list", note: "Number 383 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "shi-yi", kind: "disciple", source: "pm-disciple-list", note: "Number 384 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "liu-ling", kind: "disciple", source: "pm-disciple-list", note: "Number 385 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "qiu-jianfang", kind: "disciple", source: "pm-disciple-list", note: "Number 386 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "su-weiming", kind: "disciple", source: "pm-disciple-list", note: "Number 387 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhu-jun", kind: "disciple", source: "pm-disciple-list", note: "Number 388 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "liu-xishan", kind: "disciple", source: "pm-disciple-list", note: "Number 389 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "ge-ming", kind: "disciple", source: "pm-disciple-list", note: "Number 390 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yu-fengquan", kind: "disciple", source: "pm-disciple-list", note: "Number 391 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "ni-zhuzhu", kind: "disciple", source: "pm-disciple-list", note: "Number 392 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "xu-jingpeng", kind: "disciple", source: "pm-disciple-list", note: "Number 393 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "ma-huiqing", kind: "disciple", source: "pm-disciple-list", note: "Number 394 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhou-guangjie", kind: "disciple", source: "pm-disciple-list", note: "Number 395 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "liu-shumin", kind: "disciple", source: "pm-disciple-list", note: "Number 396 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhang-yimin", kind: "disciple", source: "pm-disciple-list", note: "Number 397 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "jing-qingxun", kind: "disciple", source: "pm-disciple-list", note: "Number 398 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "sun-anxiang", kind: "disciple", source: "pm-disciple-list", note: "Number 399 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "lu-yonghong", kind: "disciple", source: "pm-disciple-list", note: "Number 400 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "wu-shaomin", kind: "disciple", source: "pm-disciple-list", note: "Number 401 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "chen-yanlei", kind: "disciple", source: "pm-disciple-list", note: "Number 402 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "wang-aiqin", kind: "disciple", source: "pm-disciple-list", note: "Number 403 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhang-xin", kind: "disciple", source: "pm-disciple-list", note: "Number 404 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "li-wenying", kind: "disciple", source: "pm-disciple-list", note: "Number 405 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yuan-wengang", kind: "disciple", source: "pm-disciple-list", note: "Number 406 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "wang-jianwei", kind: "disciple", source: "pm-disciple-list", note: "Number 407 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "sun-xiaoxing", kind: "disciple", source: "pm-disciple-list", note: "Number 408 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "lv-haijin", kind: "disciple", source: "pm-disciple-list", note: "Number 409 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhou-xiangqin", kind: "disciple", source: "pm-disciple-list", note: "Number 410 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yang-dejun", kind: "disciple", source: "pm-disciple-list", note: "Number 411 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "gao-yuege", kind: "disciple", source: "pm-disciple-list", note: "Number 412 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "ge-pingxiu", kind: "disciple", source: "pm-disciple-list", note: "Number 413 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yang-dianyong", kind: "disciple", source: "pm-disciple-list", note: "Number 414 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "paul-carlson", kind: "disciple", source: "pm-disciple-list", note: "Number 415 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "ramona-gomez", kind: "disciple", source: "pm-disciple-list", note: "Number 416 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "adarsh-khalsa", kind: "disciple", source: "pm-disciple-list", note: "Number 417 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "glenn-hall", kind: "disciple", source: "pm-disciple-list", note: "Number 418 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "sun-shufang", kind: "disciple", source: "pm-disciple-list", note: "Number 419 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "hao-deying", kind: "disciple", source: "pm-disciple-list", note: "Number 420 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhong-weisheng", kind: "disciple", source: "pm-disciple-list", note: "Number 421 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "song-tao", kind: "disciple", source: "pm-disciple-list", note: "Number 422 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "duan-chonghu", kind: "disciple", source: "pm-disciple-list", note: "Number 423 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "liu-youyuan", kind: "disciple", source: "pm-disciple-list", note: "Number 424 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "huang-shangui", kind: "disciple", source: "pm-disciple-list", note: "Number 425 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "wang-yingjie", kind: "disciple", source: "pm-disciple-list", note: "Number 426 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "qu-fengjie", kind: "disciple", source: "pm-disciple-list", note: "Number 427 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "wang-xingqiang", kind: "disciple", source: "pm-disciple-list", note: "Number 428 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "feng-yifeng", kind: "disciple", source: "pm-disciple-list", note: "Number 429 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "ma-shuai", kind: "disciple", source: "pm-disciple-list", note: "Number 430 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yi-shen", kind: "disciple", source: "pm-disciple-list", note: "Number 431 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "liu-liang", kind: "disciple", source: "pm-disciple-list", note: "Number 432 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "guo-yiming", kind: "disciple", source: "pm-disciple-list", note: "Number 433 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "wang-shiwei", kind: "disciple", source: "pm-disciple-list", note: "Number 434 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yu-hongzhen", kind: "disciple", source: "pm-disciple-list", note: "Number 435 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "lu-na", kind: "disciple", source: "pm-disciple-list", note: "Number 436 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "luo-haonan", kind: "disciple", source: "pm-disciple-list", note: "Number 437 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "chang-hengyu", kind: "disciple", source: "pm-disciple-list", note: "Number 438 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "hong-xiaojun", kind: "disciple", source: "pm-disciple-list", note: "Number 439 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "guan-chengqin", kind: "disciple", source: "pm-disciple-list", note: "Number 440 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "liu-zhicong", kind: "disciple", source: "pm-disciple-list", note: "Number 441 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "jiang-qingsen", kind: "disciple", source: "pm-disciple-list", note: "Number 442 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "chen-qilin", kind: "disciple", source: "pm-disciple-list", note: "Number 443 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yang-zexiong", kind: "disciple", source: "pm-disciple-list", note: "Number 444 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "hong-feng", kind: "disciple", source: "pm-disciple-list", note: "Number 445 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "he-xintong", kind: "disciple", source: "pm-disciple-list", note: "Number 446 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhang-gang", kind: "disciple", source: "pm-disciple-list", note: "Number 447 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "lun-guobing", kind: "disciple", source: "pm-disciple-list", note: "Number 448 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "song-gaofeng", kind: "disciple", source: "pm-disciple-list", note: "Number 449 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "gao-chunlai", kind: "disciple", source: "pm-disciple-list", note: "Number 450 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "wang-xianrang", kind: "disciple", source: "pm-disciple-list", note: "Number 451 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "zhang-xuegang", kind: "disciple", source: "pm-disciple-list", note: "Number 452 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "xu-rong", kind: "disciple", source: "pm-disciple-list", note: "Number 453 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "lv-guohong", kind: "disciple", source: "pm-disciple-list", note: "Number 454 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "gao-taizhu", kind: "disciple", source: "pm-disciple-list", note: "Number 455 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "jojo-juarsa", kind: "disciple", source: "pm-disciple-list", note: "Number 456 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "yhossie-suananda", kind: "disciple", source: "pm-disciple-list", note: "Number 457 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "ami-ganiel", kind: "disciple", source: "pm-disciple-list", note: "Number 458 in the academy's disciple list, 2023."}
+  - {teacher: "chen-zhonghua", student: "shen-zhao-xuan", kind: "disciple", source: "pm-disciple-list", note: "Number 459 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "li-bin", kind: "disciple", source: "pm-disciple-list", note: "Number 460 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "wang-zuoyu", kind: "disciple", source: "pm-disciple-list", note: "Number 461 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "xi-guangting", kind: "disciple", source: "pm-disciple-list", note: "Number 462 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "liu-zhaoyou", kind: "disciple", source: "pm-disciple-list", note: "Number 463 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "zheng-guoying", kind: "disciple", source: "pm-disciple-list", note: "Number 464 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "tang-yingxiang", kind: "disciple", source: "pm-disciple-list", note: "Number 465 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "chen-xunhe", kind: "disciple", source: "pm-disciple-list", note: "Number 466 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "chen-rui", kind: "disciple", source: "pm-disciple-list", note: "Number 467 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "wu-yuanhua", kind: "disciple", source: "pm-disciple-list", note: "Number 468 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "chen-yunwei", kind: "disciple", source: "pm-disciple-list", note: "Number 469 in the academy's disciple list, 2024."}
+  - {teacher: "chen-zhonghua", student: "travis-knaub", kind: "disciple", source: "pm-disciple-list", note: "Number 470 in the academy's disciple list, 2024."}
+  - {teacher: "hong-junsheng", student: "li-zongqing", kind: "disciple", source: "pm-people", note: "An earlier disciple and assistant of Hong Junsheng."}
+  - {teacher: "hong-junsheng", student: "cai-shengye", kind: "disciple", source: "pm-people", note: "Indoor disciple; introduced to Hong in 1963 by the xingyi master He Hongbin."}
+  - {teacher: "he-hongbin", student: "cai-shengye", kind: "student", source: "pm-people", note: "Taught him pole shaking."}
+  - {teacher: "hong-junsheng", student: "chen-baoshan", kind: "student", source: "pm-people", note: "Learned Chen style from Hong from 1980."}
+  - {teacher: "feng-zhiqiang", student: "ni-yuanhai", kind: "disciple", source: "pm-people"}
+  - {teacher: "wang-changhai", student: "liu-ni", kind: "student", source: "pm-people"}
+  - {teacher: "chen-fake", student: "xiao-qinglin", kind: "disciple", source: "pm-people", note: "A direct disciple of Chen Fake; died in Beijing on 10 July 2010."}
+  - {teacher: "chen-fake", student: "yang-yichen", kind: "student", source: "pm-people", note: "An early student of Chen Fake."}
+  - {teacher: "du-yuze", student: "william-twu", kind: "student", source: "pm-people"}
+  - {teacher: "chen-xiaowang", student: "hu-guang", kind: "disciple", source: "pm-people", note: "Indoor disciple (入室弟子)."}
+  - {teacher: "ma-changxun", student: "ketong-lin", kind: "student", source: "pm-people", note: "Wu style, briefly, in the early 1980s."}
+  - {teacher: "xu-gongwei", student: "james-chan", kind: "student", source: "pm-people"}
+  - {teacher: "xu-gongwei", student: "nicholas-fung", kind: "student", source: "pm-people"}
+  - {teacher: "li-enjiu", student: "danny-abrahms", kind: "student", source: "pm-people", note: "Chen style at Wah Lum Temple, Orlando."}
+  - {teacher: "ronnie-yee", student: "sean-moxley", kind: "student", source: "pm-people"}
+  - {teacher: "giuseppe-bon", student: "massimo-neresini", kind: "student", source: "pm-people"}
+  - {teacher: "james-fletcher", student: "vincent-den-hengst", kind: "student", source: "pm-people", note: "Hunyuan taiji from 2007."}
+  - {teacher: "chen-zhaokui", student: "chen-dewang", kind: "student", source: "ctnd-chen-yu", note: "Learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978)."}
+  - {teacher: "chen-zhaokui", student: "chen-suying", kind: "student", source: "ctnd-chen-yu", note: "Learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978)."}
+  - {teacher: "chen-zhaokui", student: "chen-chunai", kind: "student", source: "ctnd-chen-yu", note: "Learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978)."}
+  - {teacher: "chen-zhaokui", student: "zhang-qilin", kind: "student", source: "ctnd-chen-yu", note: "Named among his students in Zhengzhou."}
+  - {teacher: "chen-zhaokui", student: "zhang-zhijun", kind: "student", source: "ctnd-chen-yu", note: "Named among his students in Zhengzhou."}
+  - {teacher: "chen-zhaokui", student: "hai-yuqing", kind: "student", source: "ctnd-chen-yu", note: "Named among his students in Zhengzhou."}
+  - {teacher: "chen-zhaokui", student: "wan-wende", kind: "student", source: "ctnd-chen-yu", note: "Named among his students in Shanghai."}
+  - {teacher: "chen-zhaokui", student: "du-wencai", kind: "student", source: "ctnd-chen-yu", note: "Named among his students in Shanghai."}
+  - {teacher: "chen-zhaokui", student: "zhang-caigen", kind: "student", source: "ctnd-chen-yu", note: "Named among his students in Shanghai."}
+  - {teacher: "chen-zhaopi", student: "chen-chunlei", kind: "disciple", source: "kctaiji", note: "\"A top disciple\" of Chen Zhaopi."}
+  - {teacher: "chen-chunlei", student: "chen-huixian", kind: "student", source: "kctaiji", note: "Family. Her father; she learned from him from the age of six."}
+  - {teacher: "chen-xiaoxing", student: "chen-huixian", kind: "student", source: "kctaiji", note: "Family. Her uncle."}
+  - {teacher: "chen-zhenglei", student: "chen-huixian", kind: "disciple", source: "kctaiji", note: "Studied with him from 1998; in-door disciple 2003, in-chamber disciple 2011."}
+  - {teacher: "chen-zhenglei", student: "michael-chritton", kind: "student", source: "kctaiji", note: "Trained with him from 2002."}
+  - {teacher: "chen-huixian", student: "michael-chritton", kind: "student", source: "kctaiji"}
+  - {teacher: "chen-huixian", student: "chen-xi-long", kind: "disciple", source: "kctaiji", note: "Family."}
+  - {teacher: "chen-huixian", student: "chen-xi-han", kind: "disciple", source: "kctaiji", note: "Family."}
+  - {teacher: "chen-huixian", student: "brandon-stevens", kind: "disciple", source: "kctaiji"}
+  - {teacher: "chen-huixian", student: "david-clyne", kind: "disciple", source: "kctaiji"}
+  - {teacher: "chen-huixian", student: "tomoyo-tillman", kind: "disciple", source: "kctaiji"}
+  - {teacher: "chen-huixian", student: "aaron-crim", kind: "student", source: "kctaiji", note: "Senior student, training under her since 2009."}
+  - {teacher: "chen-zhenglei", student: "sal-delarosa", kind: "disciple", source: "kctaiji"}
+  - {teacher: "sal-delarosa", student: "david-clyne", kind: "student", source: "kctaiji", note: "His first teacher."}
+  - {teacher: "sal-delarosa", student: "tomoyo-tillman", kind: "student", source: "kctaiji", note: "Her first teacher."}
+  - {teacher: "bosco-baek", student: "pamela-lin-hom", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2014."}
+  - {teacher: "bosco-baek", student: "mayanne-lee-krech", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2014."}
+  - {teacher: "bosco-baek", student: "hae-young-kim", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2014."}
+  - {teacher: "bosco-baek", student: "aaron-hong", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2014."}
+  - {teacher: "bosco-baek", student: "linda-asuma", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2014."}
+  - {teacher: "bosco-baek", student: "christopher-wang", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2014."}
+  - {teacher: "bosco-baek", student: "austin-kim", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2015."}
+  - {teacher: "bosco-baek", student: "christopher-soule", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2015."}
+  - {teacher: "bosco-baek", student: "michael-manfredo", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2015."}
+  - {teacher: "bosco-baek", student: "lauren-chee", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2015."}
+  - {teacher: "bosco-baek", student: "mija-park", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "randall-krause", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "midori-simovich", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "atsuko-zama", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "gin-kim", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "sasan-jahan-parwar", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "stefanos-kafatos", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "kiho-hong", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "hyunmi-ahn", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "seungjae-lee", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2017."}
+  - {teacher: "bosco-baek", student: "sarita-see", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2024."}
+  - {teacher: "bosco-baek", student: "timothy-wright", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2024."}
+  - {teacher: "bosco-baek", student: "justin-fabillar", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2024."}
+  - {teacher: "bosco-baek", student: "richard-storrs", kind: "disciple", source: "cbta-usa-disciples", note: "Disciple group of 2024."}
+  - {teacher: "chen-zhenglei", student: "billy-greer", kind: "disciple", source: "jingying-lineage", note: "In-chamber disciple."}
+  - {teacher: "richard-druitt", student: "alan-baker", kind: "student", source: "three-treasures", note: "Yang style in Oxford, from 1985."}
+  - {teacher: "karel-koskuba", student: "alan-baker", kind: "disciple", source: "three-treasures", note: "Studied with them for over twenty-five years; accepted as a lineage disciple in 2018."}
+  - {teacher: "eva-koskuba", student: "alan-baker", kind: "disciple", source: "three-treasures", note: "Studied with them for over twenty-five years; accepted as a lineage disciple in 2018."}
+  - {teacher: "chen-xiaowang", student: "eva-koskuba", kind: "disciple", source: "three-treasures"}
+  - {teacher: "chen-zhaokui", student: "du-xianming", kind: "student", source: "oxford-school-teachers"}
+  - {teacher: "hao-shaoru", student: "pu-gongda", kind: "disciple", source: "wuhao-assoc", note: "Liu Jishun's fellow disciple; both called fourth-generation lineage holders."}
+  - {teacher: "wu-wenhan", student: "jimmy-k-wong", kind: "disciple", source: "wuhaotaiji-jimmy-wong", note: "Closed-door disciple, in Beijing."}
+  - {teacher: "chen-gu-an", student: "jimmy-k-wong", kind: "disciple", source: "wuhaotaiji-jimmy-wong", note: "His disciple until Chen died."}
+  - {teacher: "tu-chung-king", student: "jimmy-k-wong", kind: "student", source: "wuhaotaiji-jimmy-wong", note: "Yang style; Tu is called a sixth-generation master of Taiwan."}
+  - {teacher: "jimmy-k-wong", student: "patty-sun", kind: "student", source: "wuhaotaiji-jimmy-wong"}
+  - {teacher: "jimmy-k-wong", student: "kathryn-wong", kind: "student", source: "wuhaotaiji-jimmy-wong"}
+  - {teacher: "tian-xiuchen", student: "kan-guixiang", kind: "student", source: "wikidata", note: "Wikidata: Q16640153 \"student\" Q3192542."}
