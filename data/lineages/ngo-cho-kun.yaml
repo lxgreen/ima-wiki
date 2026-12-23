@@ -82,6 +82,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by nightwing_38116, 16 January 2002"
     foundAt: "https://forum.kungfumagazine.com/t/kung-fu-ranks/8602"
     changes: "Read in full on 2026-12-18 with the whole forum (5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #4 by nightwing_38116: Chee Kim Thong taught John Graham, John Graham taught Tom Strong."
+  - id: "sg50-chan-see-meng"
+    title: "Master Chan See Meng 陈思明老师, SG50 Martial Apprentice"
+    published: "SG50 Martial Apprentice project (Singapore, 2015), veteran instructors' pages"
+    foundAt: "https://www.sg50martialapprentice.info/master-chan-se-meng"
+    changes: "Read in full on 2026-12-23. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -191,7 +196,7 @@ links:
   - {teacher: "zhou-kunmin", student: "shi-changxin", kind: "student", source: "mnw-zhou-kunmin"}
   - {teacher: "zhou-kunmin", student: "shi-changxue", kind: "student", source: "mnw-zhou-kunmin"}
   - {teacher: "lo-king-hui", student: "henry-lo", kind: "disciple", source: "mt-df-ngo-cho-kun-5", note: "Family. Son and successor.", succession: true}
-  - {teacher: "chee-kim-thong", student: "chan-see-meng", kind: "disciple", source: "kfm-shifu-patterson-quotes", note: "\"Reputedly the most advanced disciple.\""}
+  - {teacher: "chee-kim-thong", student: "chan-see-meng", kind: "disciple", source: "kfm-shifu-patterson-quotes", note: "\"Reputedly the most advanced disciple.\" Also: sg50-chan-see-meng (began Five Ancestors Fist at 15 and became his apprentice)."}
   - {teacher: "chee-kim-thong", student: "john-graham", kind: "disciple", source: "kfm-kung-fu-ranks"}
   - {teacher: "john-graham", student: "tom-strong", kind: "disciple", source: "kfm-kung-fu-ranks", note: "The poster's teacher."}
   - {teacher: "chee-kim-thong", student: "han-kim-sen", kind: "disciple", source: "kfm-north-or-south-kungfu"}
