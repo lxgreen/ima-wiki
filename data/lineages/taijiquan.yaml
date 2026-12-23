@@ -4410,6 +4410,11 @@ sources:
     published: "Personal GeoCities page of \"pierre\", last dated 2 November 2001 (OoCities mirror of 2009)"
     foundAt: "https://www.oocities.org/pierremal/taitree.htm"
     changes: "Read in full on 2026-12-23. Readers' own claims posted to the page; the editor says the tree is unofficial and often rests on \"I am so-and-so's student\". Each link note names who posted the claim. Facts only."
+  - id: "sg50-chan-see-meng"
+    title: "Master Chan See Meng 陈思明老师, SG50 Martial Apprentice"
+    published: "SG50 Martial Apprentice project (Singapore, 2015), veteran instructors' pages"
+    foundAt: "https://www.sg50martialapprentice.info/master-chan-se-meng"
+    changes: "Read in full on 2026-12-23. Born 1942 in Singapore; moved to Kuala Lumpur at nine. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -6952,6 +6957,7 @@ people:
   - {id: "richard-farmer"}
   - {id: "paul-baker"}
   - {id: "joe-lopez"}
+  - {id: "chan-see-meng"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -9740,3 +9746,4 @@ links:
   - {teacher: "alan-peck", student: "paul-baker", kind: "student", source: "oocities-cmc-tree", note: "Pete Morrow writes that his teacher Paul Baker learned from Alan Peck."}
   - {teacher: "wee-kee-jin", student: "paul-baker", kind: "student", source: "oocities-cmc-tree", note: "Pete Morrow writes that Paul Baker learns from Wee Kee-jin at his occasional workshops in Cardiff."}
   - {teacher: "zheng-manqing", student: "joe-lopez", kind: "student", source: "oocities-cmc-tree", note: "A poster named Scott calls Joe Lopez a direct student of Cheng Man-ch'ing in New York."}
+  - {teacher: "dong-yingjie", student: "chan-see-meng", kind: "student", source: "sg50-chan-see-meng", note: "Learned Yang-style taijiquan from him in Kuala Lumpur from age 13, for two years until Dong left the city."}
