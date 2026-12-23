@@ -67,6 +67,11 @@ linkKinds:
   exchange: "Not used in this lineage."
   other-art: "Taught him another art, not Tibetan White Crane."
 
+lines:
+  # The three styles that Wikipedia's Tibetan White Crane article says came from Sing Lung's two last lay disciples.
+  - {id: "lama-pai", name: "Lama Pai (喇嘛派)", kind: style, startsAt: ["wong-yan-lam"]}
+  - {id: "hop-gar", name: "Hop Gar (俠家拳)", kind: style, startsAt: ["wong-hong-wing"]}
+  - {id: "bak-hok-pai", name: "Bak Hok Pai (白鶴派)", kind: style, startsAt: ["ng-siu-chung"]}
 people:
 
   - {id: "wong-lam-hoi"}
