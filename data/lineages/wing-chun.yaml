@@ -1749,6 +1749,8 @@ people:
   - {id: "deng-songbai"}
   - {id: "su-zhigang"}
   - {id: "huang-yongqiang"}
+  - {id: "barry-pang"}
+  - {id: "ti-lung"}
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
   - {teacher: "yim-wing-chun", student: "leung-bok-chao", kind: "legendary", source: "s2", note: "Also: S3, S6. Taught her husband."}
@@ -1946,7 +1948,7 @@ links:
   - {teacher: "jason-lau", student: "alan-goldberg", kind: "student", source: "mt-wing-chun-in-jersey-city", note: "As the poster gave his line."}
   - {teacher: "alan-goldberg", student: "moises-reyes", kind: "student", source: "mt-wing-chun-in-jersey-city", note: "As the poster gave his line."}
   - {teacher: "william-cheung", student: "drazen-pantalic", kind: "student", source: "mt-iron-palm", note: "As the poster gave his line."}
-  - {teacher: "keith-r-kernspecht", student: "salih-avc", kind: "student", source: "mt-beginner-seeking-advice", note: "\"Apparently\", from a school website."}
+  - {teacher: "keith-r-kernspecht", student: "salih-avc", kind: "student", source: "mt-beginner-seeking-advice", note: "\"Apparently\", from a school website. Also: wikidata (wikidata: Q71629 \"student\" Q7404487)."}
   - {teacher: "cho-hong-choi", student: "hendrik-santos", kind: "student", source: "mt-yik-kam-transform-ebook", note: "Yik Kam wing chun."}
   - {teacher: "leung-sheung", student: "paul-lam", kind: "student", source: "mt-passing-of-sifu-ng-wah", note: "A pioneer in the UK."}
   - {teacher: "moy-yat", student: "benny-meng", kind: "student", source: "mt-what-do-you-think"}
@@ -2095,7 +2097,7 @@ links:
   - {teacher: "ip-man", student: "mak-po", kind: "student", source: "kfm-bruce-lee-doing-chi-sau"}
   - {teacher: "mak-po", student: "lee-wing", kind: "disciple", source: "kfm-bruce-lee-doing-chi-sau"}
   - {teacher: "joseph-cheng", student: "alan-lamb", kind: "student", source: "kfm-elbow-locking-joint-pain-during"}
-  - {teacher: "jiu-wan", student: "lee-hoi-sang", kind: "student", source: "kfm-upcoming-interview-with-master-benny"}
+  - {teacher: "jiu-wan", student: "lee-hoi-sang", kind: "student", source: "kfm-upcoming-interview-with-master-benny", note: "Also: wikidata (wikidata: Q90242076 \"student\" Q28839642)."}
   - {teacher: "lee-hoi-sang", student: "benny-meng", kind: "student", source: "kfm-upcoming-interview-with-master-benny", note: "From 1982 in Hong Kong."}
   - {teacher: "lo-man-kam", student: "john-kang", kind: "student", source: "kfm-wing-chun-in-richmond-va"}
   - {teacher: "chu-shong-tin", student: "chi-nam-kwong", kind: "student", source: "kfm-ving-tsun-wing-tsun-wing", note: "Spelled Tsui Shong Tin in the post."}
@@ -2147,3 +2149,7 @@ links:
   - {teacher: "deng-yi", student: "deng-songbai", kind: "disciple", source: "szu-weng-chun", note: "Family. Grandnephew."}
   - {teacher: "deng-yi", student: "su-zhigang", kind: "disciple", source: "szu-weng-chun"}
   - {teacher: "deng-yi", student: "huang-yongqiang", kind: "disciple", source: "szu-weng-chun"}
+  - {teacher: "ip-man", student: "samuel-kwok", kind: "student", source: "wikidata", note: "Wikidata: Q163830 \"student\" Q4407137. Forum posts in this lineage name Ip Chun and Ip Ching as his teachers."}
+  - {teacher: "ip-chun", student: "shaun-rawcliffe", kind: "student", source: "wikidata", note: "Wikidata: Q711435 \"student\" Q7490948."}
+  - {teacher: "wong-shun-leung", student: "barry-pang", kind: "student", source: "wikidata", note: "Wikidata: Q1639844 \"student\" Q98433994."}
+  - {teacher: "jiu-wan", student: "ti-lung", kind: "student", source: "wikidata", note: "Wikidata: Q90242076 \"student\" Q700405."}
