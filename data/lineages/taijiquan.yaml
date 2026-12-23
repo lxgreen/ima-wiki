@@ -4405,6 +4405,11 @@ sources:
     published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
     foundAt: "https://webhiden.jp/master/matsuda_ryuchi/"
     changes: "Read in full on 2026-12-23. Profile; gives 1938–2013. Facts only; the text stays on the site."
+  - id: "oocities-cmc-tree"
+    title: "The Tree of T'ai chi: a CMC family tree"
+    published: "Personal GeoCities page of \"pierre\", last dated 2 November 2001 (OoCities mirror of 2009)"
+    foundAt: "https://www.oocities.org/pierremal/taitree.htm"
+    changes: "Read in full on 2026-12-23. Readers' own claims posted to the page; the editor says the tree is unofficial and often rests on \"I am so-and-so's student\". Each link note names who posted the claim. Facts only."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -6919,6 +6924,34 @@ people:
   - {id: "seto-toshio"}
   - {id: "gao-xiaofei"}
   - {id: "zou-shuxian"}
+  - {id: "h-h-tan"}
+  - {id: "jane-faigao"}
+  - {id: "bataan-faigao"}
+  - {id: "michael-stenson"}
+  - {id: "arnold-j-lee"}
+  - {id: "avi-schneier"}
+  - {id: "james-leporati"}
+  - {id: "steve-levi"}
+  - {id: "kayo-robertson"}
+  - {id: "donald-l-schurman"}
+  - {id: "ellen-kennedy"}
+  - {id: "len-kennedy"}
+  - {id: "terry-li"}
+  - {id: "mark-lord"}
+  - {id: "rick-halstead"}
+  - {id: "mike-moran"}
+  - {id: "danny-emerick"}
+  - {id: "bill-tucker-2"}
+  - {id: "michael-schnapp"}
+  - {id: "mark-hennessey"}
+  - {id: "howard-feldman"}
+  - {id: "chris-luth"}
+  - {id: "hsu-yee-chung"}
+  - {id: "wolfe-lowenthal"}
+  - {id: "jan-kauskas"}
+  - {id: "richard-farmer"}
+  - {id: "paul-baker"}
+  - {id: "joe-lopez"}
 links:
   - {teacher: "zhang-sanfeng", student: "wang-zongyue", kind: "legendary", source: "s9", note: "Also: S15, S20. Yang Chengfu's 1931 chart: Zhang Sanfeng → Wang Zongyue of Shanxi → Chen Changxing [S20] ✔. Zhaobao's own claim runs Zhang Sanfeng → Daoists → Wang Zongyue [S9]. Tang Hao rejects these chains [S15] ✔."}
   - {teacher: "wang-zongyue", student: "chen-changxing", kind: "uncertain", source: "s15", note: "Disputed. Also: S20, S22. Yang family 1931 account [S20] ✔. Against it: the Chen genealogy says Changxing learned from his father Chen Bingwang [S22] ✔, and Tang Hao rejects these transmission chains [S15] ✔."}
@@ -9674,3 +9707,36 @@ links:
   - {teacher: "li-tianji", student: "liu-qingzhou", kind: "student", source: "webhiden-ryu-keishu", note: "The profile names Li Tianji first among the teachers he trained under."}
   - {teacher: "cheng-tinhung", student: "seto-toshio", kind: "disciple", source: "webhiden-seto-toshio", note: "Became his inner-room disciple (入室弟子) in Hong Kong and learned the whole of his Wu-style taijiquan."}
   - {teacher: "wang-peisheng", student: "gao-xiaofei", kind: "student", source: "webhiden-dojyo433", note: "The school calls Gao Xiaofei a direct disciple (直伝弟子) who teaches Wang Peisheng's taijiquan, baguazhang, weapons and qigong."}
+  - {teacher: "huang-sheng-shyan", student: "h-h-tan", kind: "student", source: "oocities-cmc-tree", note: "An anonymous poster lists Dr H H Tan among his students."}
+  - {teacher: "jane-faigao", student: "michael-stenson", kind: "student", source: "oocities-cmc-tree", note: "Michael Stenson writes he was the first student of Jane and Bataan Faigao in Colorado."}
+  - {teacher: "bataan-faigao", student: "michael-stenson", kind: "student", source: "oocities-cmc-tree", note: "Michael Stenson writes he was the first student of Jane and Bataan Faigao in Colorado."}
+  - {teacher: "ben-lo", student: "arnold-j-lee", kind: "student", source: "oocities-cmc-tree", note: "Dr. Arnold J. Lee writes that he is a student of Ben Lo."}
+  - {teacher: "bill-phillips", student: "avi-schneier", kind: "student", source: "oocities-cmc-tree", note: "Avi Schneier writes he is a senior student of Bill Phillips, along with James Leporati."}
+  - {teacher: "bill-phillips", student: "james-leporati", kind: "student", source: "oocities-cmc-tree", note: "Avi Schneier writes that James Leporati is a senior student of Bill Phillips."}
+  - {teacher: "stanley-israel", student: "steve-levi", kind: "student", source: "oocities-cmc-tree", note: "Mario Napoli writes that he and Steve Levi are senior students of the late Stan Israel."}
+  - {teacher: "ben-lo", student: "kayo-robertson", kind: "student", source: "oocities-cmc-tree", note: "Donald L. Schurman writes the line Ben Lo, Kayo Robertson (Utah), himself (Idaho)."}
+  - {teacher: "kayo-robertson", student: "donald-l-schurman", kind: "student", source: "oocities-cmc-tree", note: "Donald L. Schurman writes that he learned from Kayo Robertson."}
+  - {teacher: "jane-faigao", student: "donald-l-schurman", kind: "student", source: "oocities-cmc-tree", note: "Donald L. Schurman writes that he learned from Jane and Bataan Faigao."}
+  - {teacher: "bataan-faigao", student: "donald-l-schurman", kind: "student", source: "oocities-cmc-tree", note: "Donald L. Schurman writes that he learned from Jane and Bataan Faigao."}
+  - {teacher: "robert-smith", student: "ellen-kennedy", kind: "student", source: "oocities-cmc-tree", note: "Jon Katz writes that Ellen and Len Kennedy studied with Bob Smith; their brochure says he gave them permission to teach."}
+  - {teacher: "ben-lo", student: "ellen-kennedy", kind: "student", source: "oocities-cmc-tree", note: "Jon Katz writes that Ellen and Len Kennedy also study with Ben Lo."}
+  - {teacher: "robert-smith", student: "len-kennedy", kind: "student", source: "oocities-cmc-tree", note: "Jon Katz writes that Ellen and Len Kennedy studied with Bob Smith; their brochure says he gave them permission to teach."}
+  - {teacher: "ben-lo", student: "len-kennedy", kind: "student", source: "oocities-cmc-tree", note: "Jon Katz writes that Ellen and Len Kennedy also study with Ben Lo."}
+  - {teacher: "ben-lo", student: "terry-li", kind: "student", source: "oocities-cmc-tree", note: "D. L. Brooks calls Terry Li his senior student, one of the few he allowed to teach."}
+  - {teacher: "liu-xiheng", student: "mark-lord", kind: "disciple", source: "oocities-cmc-tree", note: "An anonymous poster says a few Americans became his disciples in formal bai shi ceremonies in the mid-1980s and names this one."}
+  - {teacher: "liu-xiheng", student: "rick-halstead", kind: "disciple", source: "oocities-cmc-tree", note: "An anonymous poster says a few Americans became his disciples in formal bai shi ceremonies in the mid-1980s and names this one."}
+  - {teacher: "liu-xiheng", student: "mike-moran", kind: "disciple", source: "oocities-cmc-tree", note: "An anonymous poster says a few Americans became his disciples in formal bai shi ceremonies in the mid-1980s and names this one."}
+  - {teacher: "liu-xiheng", student: "danny-emerick", kind: "disciple", source: "oocities-cmc-tree", note: "An anonymous poster says a few Americans became his disciples in formal bai shi ceremonies in the mid-1980s and names this one."}
+  - {teacher: "liu-xiheng", student: "bill-tucker-2", kind: "disciple", source: "oocities-cmc-tree", note: "An anonymous poster says a few Americans became his disciples in formal bai shi ceremonies in the mid-1980s and names this one."}
+  - {teacher: "liu-xiheng", student: "michael-schnapp", kind: "disciple", source: "oocities-cmc-tree", note: "An anonymous poster says a few Americans became his disciples in formal bai shi ceremonies in the mid-1980s and names this one."}
+  - {teacher: "liu-xiheng", student: "mark-hennessey", kind: "disciple", source: "oocities-cmc-tree", note: "An anonymous poster says a few Americans became his disciples in formal bai shi ceremonies in the mid-1980s and names this one."}
+  - {teacher: "steve-rose", student: "howard-feldman", kind: "student", source: "oocities-cmc-tree", note: "Howard Feldman writes he was Steve Rose's first student in Santa Rosa."}
+  - {teacher: "abraham-liu", student: "chris-luth", kind: "student", source: "oocities-cmc-tree", note: "Tom Campbell names Chris Luth among Abraham Liu's US students."}
+  - {teacher: "zheng-manqing", student: "hsu-yee-chung", kind: "disciple", source: "oocities-cmc-tree", note: "Morgan Buchanan calls him a disciple of Cheng Man-ch'ing in Taiwan, head of the Shr Jung school and caretaker of his grave."}
+  - {teacher: "wolfe-lowenthal", student: "jan-kauskas", kind: "student", source: "oocities-cmc-tree", note: "An anonymous poster writes that Jan Kauskas is a student of Wolfe Lowenthal and teaches in his Long River Tai Chi Circle in Scotland."}
+  - {teacher: "chi-chiang-tao", student: "john-kells", kind: "student", source: "oocities-cmc-tree", note: "Pete Morrow writes that John Kells learned from Dr. Chi in Taiwan."}
+  - {teacher: "john-kells", student: "richard-farmer", kind: "student", source: "oocities-cmc-tree", note: "Pete Morrow writes that Richard Farmer learned from John Kells and later studied briefly with Dr. Chi too."}
+  - {teacher: "chi-chiang-tao", student: "richard-farmer", kind: "student", source: "oocities-cmc-tree", note: "Pete Morrow writes that Richard Farmer studied with Dr. Chi for a time, with Kells's permission."}
+  - {teacher: "alan-peck", student: "paul-baker", kind: "student", source: "oocities-cmc-tree", note: "Pete Morrow writes that his teacher Paul Baker learned from Alan Peck."}
+  - {teacher: "wee-kee-jin", student: "paul-baker", kind: "student", source: "oocities-cmc-tree", note: "Pete Morrow writes that Paul Baker learns from Wee Kee-jin at his occasional workshops in Cardiff."}
+  - {teacher: "zheng-manqing", student: "joe-lopez", kind: "student", source: "oocities-cmc-tree", note: "A poster named Scott calls Joe Lopez a direct student of Cheng Man-ch'ing in New York."}
