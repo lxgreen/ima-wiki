@@ -2220,6 +2220,21 @@ sources:
     published: "HK01, 武備志, 2017-05-26"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/93865/%E8%8A%B1%E8%9D%B4%E8%9D%B6-%E5%B8%B8%E6%9D%B1%E6%98%87"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "tydao-xinyiquan"
+    title: "山西省非物质文化遗产专题：心意拳 (Shanxi intangible heritage series: Xinyiquan, Jinzhong)"
+    published: "太原道 tydao.com, 2012-11-05"
+    foundAt: "http://www.tydao.com/2008/feiwu/121106/094xinyiquan.htm"
+    changes: "Read on 2026-12-23 in a browser (whole page text). Facts only. Used: the Ma Sanyuan line in Luohe as the page lists it (Ma Sanyuan, Sun He, Ding Si, Lü Jinliang, Lü Qingkui, Lü Ruifang, then Li Rubo and Li Youwei)."
+  - id: "wx-quancheng-li-fuzhen"
+    title: "李复祯心意六合拳谱系（常有派・车毅斋支，山西太谷主线） (Li Fuzhen's xinyi liuhe line, Changyou branch of Che Yizhai's line, Taigu)"
+    published: "WeChat account 山西常有心意六合拳, by 权成 (Quan Cheng), 2026-11-03"
+    foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E6%9D%8E%E5%A4%8D%E7%A5%AF%E5%BF%83%E6%84%8F%E5%85%AD%E5%90%88%E6%8B%B3%E8%B0%B1%E7%B3%BB"
+    changes: "Read on 2026-12-23 in Chrome (whole article text). The author is an eighth-generation member of this line, so the chart is a member's own account. Facts only."
+  - id: "wx-yishiguang-qiao-xingyi"
+    title: "祁县八卦掌武术协会｜山西乔锦堂 乔锦章形意拳传承谱 (Qixian Baguazhang Association: the xingyiquan lineage chart of Qiao Jintang and Qiao Jinzhang of Shanxi)"
+    published: "WeChat account 易时光文化, 2019-07-30"
+    foundAt: "https://weixin.sogou.com/weixin?type=2&query=%E4%B9%94%E9%94%A6%E5%A0%82+%E4%B9%94%E9%94%A6%E7%AB%A0%E5%BD%A2%E6%84%8F%E6%8B%B3%E4%BC%A0%E6%89%BF%E8%B0%B1"
+    changes: "Read on 2026-12-23 in Chrome (whole article text). The chart was put out with the Qixian Baguazhang Martial Arts Association, whose head was in this line. Facts only."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3446,6 +3461,115 @@ people:
   - {id: "liu-yuhua"}
   - {id: "zhang-fengyan"}
   - {id: "ma-yutang"}
+  - {id: "li-youwei"}
+  - {id: "wu-yushan"}
+  - {id: "zhu-fugui"}
+  - {id: "wu-baoqing"}
+  - {id: "wu-chenglie"}
+  - {id: "wang-zhaohe"}
+  - {id: "wang-jiuguang"}
+  - {id: "xu-fuquan"}
+  - {id: "ren-genyuan"}
+  - {id: "sun-shiying"}
+  - {id: "ma-jinman"}
+  - {id: "wu-guiqi"}
+  - {id: "zhang-laisuo"}
+  - {id: "liu-wenjiang"}
+  - {id: "wang-ruifu"}
+  - {id: "cheng-genke"}
+  - {id: "shi-renwang"}
+  - {id: "li-keqin"}
+  - {id: "yin-lashuan"}
+  - {id: "zhang-mingzhong"}
+  - {id: "quan-cheng"}
+  - {id: "bai-zhaoliang"}
+  - {id: "che-yaoyi"}
+  - {id: "cheng-yuyou"}
+  - {id: "duan-zhenkui"}
+  - {id: "li-guofu"}
+  - {id: "li-huating"}
+  - {id: "li-jiyu"}
+  - {id: "mi-zengxiang"}
+  - {id: "liu-yongfa"}
+  - {id: "liu-dehong"}
+  - {id: "qiu-fengming"}
+  - {id: "qiu-fengqi"}
+  - {id: "qiao-jinzhang"}
+  - {id: "shi-quanshan"}
+  - {id: "wu-desheng"}
+  - {id: "wu-lirui"}
+  - {id: "yan-tingsheng"}
+  - {id: "yao-zhaoji"}
+  - {id: "zhang-jinxian"}
+  - {id: "zhang-shangxian"}
+  - {id: "zhang-shisheng"}
+  - {id: "guo-yuqi"}
+  - {id: "liang-zhanbiao"}
+  - {id: "duan-yongyi"}
+  - {id: "qiao-jie"}
+  - {id: "qiao-ti"}
+  - {id: "qiao-shi"}
+  - {id: "chen-bingyun"}
+  - {id: "deng-fangxiao"}
+  - {id: "dong-huazhong"}
+  - {id: "du-quan"}
+  - {id: "duan-dacheng"}
+  - {id: "duan-dake"}
+  - {id: "guo-rongxian"}
+  - {id: "guo-shikui"}
+  - {id: "guo-xiaorong"}
+  - {id: "he-hongde"}
+  - {id: "hu-jianwei"}
+  - {id: "huang-youren"}
+  - {id: "jiang-dazhang"}
+  - {id: "xie-shiyong"}
+  - {id: "lai-renzuo"}
+  - {id: "yue-lingxun"}
+  - {id: "li-fuyuan-2"}
+  - {id: "liu-jigao"}
+  - {id: "liu-shiyi"}
+  - {id: "lu-junyun"}
+  - {id: "luo-shugen"}
+  - {id: "ou-daosheng"}
+  - {id: "ping-longxian"}
+  - {id: "tan-jianjun"}
+  - {id: "wang-xu-2"}
+  - {id: "wang-shunqin"}
+  - {id: "wu-youde-2"}
+  - {id: "wu-yu"}
+  - {id: "xu-wenyan"}
+  - {id: "yang-zhonghe"}
+  - {id: "zeng-qingzong"}
+  - {id: "zhang-meng"}
+  - {id: "zhou-luxiang"}
+  - {id: "hou-jinguo"}
+  - {id: "huang-baoshan-2"}
+  - {id: "huo-yuzhu"}
+  - {id: "kang-weisheng"}
+  - {id: "liu-dezhi"}
+  - {id: "wu-xinsheng"}
+  - {id: "xu-sanyuan"}
+  - {id: "yang-shaoning"}
+  - {id: "yang-shichang"}
+  - {id: "yang-shuanglin"}
+  - {id: "zhao-jilong"}
+  - {id: "cheng-liming"}
+  - {id: "cheng-lizhu"}
+  - {id: "cheng-yixuan"}
+  - {id: "cheng-ziyu"}
+  - {id: "fan-yichen"}
+  - {id: "guo-ruhai"}
+  - {id: "guo-shaoying"}
+  - {id: "li-huaiping"}
+  - {id: "liang-jun"}
+  - {id: "di-yanjie"}
+  - {id: "liu-xuechao"}
+  - {id: "wen-zhenyu"}
+  - {id: "wu-junrui"}
+  - {id: "yan-ai"}
+  - {id: "yan-haizhu"}
+  - {id: "yang-mingzhan"}
+  - {id: "zhao-junyuan"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -3540,14 +3664,14 @@ links:
   - {teacher: li-luoneng, student: bai-xiyuan, kind: disciple, note: "Also: zhwp-li-luoneng, bdbk-bai-xiyuan."}
   - {teacher: li-luoneng, student: song-shirong, kind: disciple, note: "Also: iaw-xingyi-history. Also: zhwp-song-shirong, zhwp-li-luoneng."}
   - {teacher: che-yizhai, student: fan-yongqing, kind: disciple, note: "Also: cfi-che-xingyi. Also: zhwp-che-yonghong."}
-  - {teacher: che-yizhai, student: li-fuzhen, kind: disciple, note: "Also: cfi-che-xingyi. Also: zhwp-che-yonghong."}
+  - {teacher: che-yizhai, student: li-fuzhen, kind: disciple, note: "Also: cfi-che-xingyi. Also: zhwp-che-yonghong. Also: wx-quancheng-li-fuzhen."}
   - {teacher: che-yizhai, student: liu-jian, kind: disciple, note: "Also: zhwp-che-yonghong."}
   - {teacher: che-yizhai, student: bu-xuekuan, kind: disciple, note: "Also: cfi-che-xingyi. Also: zhwp-che-yonghong, bdbk-bu-xuekuan (in 1900, or 1894)."}
   - {teacher: che-yizhai, student: wang-fuyuan, kind: disciple}
   - {teacher: fan-yongqing, student: yang-yongyu, kind: disciple}
-  - {teacher: li-fuzhen, student: chen-jide, kind: disciple}
+  - {teacher: li-fuzhen, student: chen-jide, kind: disciple, note: "Also: wx-quancheng-li-fuzhen. Also: wx-yishiguang-qiao-xingyi."}
   - {teacher: yang-yongyu, student: wang-hong, kind: disciple}
-  - {teacher: chen-jide, student: wang-hong, kind: disciple}
+  - {teacher: chen-jide, student: wang-hong, kind: disciple, note: "Also: wx-quancheng-li-fuzhen."}
   - {teacher: wang-hong, student: liu-ximao, kind: disciple}
   - {teacher: liu-ximao, student: hao-qingfu, kind: disciple}
   - {teacher: liu-jian, student: wu-zhitai, kind: disciple}
@@ -4704,7 +4828,7 @@ links:
   - {teacher: "kenny-gong", student: "stu-charno", kind: "student", source: "tdb-flying-phoenix-chi-kung-2", note: "zen-bear: One of Kenny Gong's senior students; taught Hsing-Yi in Venice, California."}
   - {teacher: "stu-charno", student: "jeff-pfeiffer", kind: "student", source: "tdb-flying-phoenix-chi-kung-2", note: "zen-bear."}
   - {teacher: "yu-yongnian", student: "gregory-fong", kind: "student", source: "tdb-martial-motivation-link-rare", note: "Pranaman: Learned from Yu Yong Nian for some time."}
-  - {teacher: "li-fuzhen", student: "qiao-jintang", kind: "student", source: "ptt-babur-2002-03", note: "babur: Wu says Jiang Rongqiao's book wrongly makes Qiao a student of Che Yizhai."}
+  - {teacher: "li-fuzhen", student: "qiao-jintang", kind: "student", source: "ptt-babur-2002-03", note: "babur: Wu says Jiang Rongqiao's book wrongly makes Qiao a student of Che Yizhai. Also: wx-quancheng-li-fuzhen. Also: wx-yishiguang-qiao-xingyi (says Che Yizhai also often coached him in the Qiao household, so some take him for Che's student)."}
   - {teacher: "wang-fuyuan", student: "qi-zixian", kind: "student", source: "ptt-babur-2002-03", note: "babur: Xingyi."}
   - {teacher: "qi-zixian", student: "li-lixun", kind: "disciple", source: "ptt-babur-2002-03", note: "babur: Before he went to Dong Xiusheng."}
   - {teacher: "dong-xiusheng", student: "li-lixun", kind: "student", source: "ptt-babur-2002-03", note: "babur: From 1923."}
@@ -4749,7 +4873,7 @@ links:
   - {teacher: "zhou-mingtai", student: "li-wenbao", kind: "student", source: "brennan-xingyi-li-jianqiu"}
   - {teacher: "zhou-mingtai", student: "li-yunshan", kind: "student", source: "brennan-xingyi-li-jianqiu"}
   - {teacher: "li-yunshan", student: "li-jianqiu", kind: "student", source: "brennan-xingyi-li-jianqiu", note: "Family. The author's father."}
-  - {teacher: "che-yizhai", student: "qiao-jintang", kind: "student", source: "brennan-voices-sun-lutangs-teachers", note: "The best of his students."}
+  - {teacher: "che-yizhai", student: "qiao-jintang", kind: "student", source: "brennan-voices-sun-lutangs-teachers", note: "The best of his students. Also: wx-yishiguang-qiao-xingyi (calls him Che's second-generation student, who had direct pointers from Che while learning under Li Fuzhen)."}
   - {teacher: "li-cunyi", student: "sun-lutang", kind: "student", source: "brennan-ju-hao"}
   - {teacher: "huang-bonian", student: "pei-xirong", kind: "disciple", source: "wlms-pei-xirong", note: "Dragon-shape baguazhang, at the Central Martial Arts Academy in Nanjing."}
   - {teacher: "wu-junshan", student: "pei-xirong", kind: "student", source: "wlms-pei-xirong", note: "Bagua taiji and bagua yinyang panshou."}
@@ -4874,3 +4998,116 @@ links:
   - {teacher: "li-cunyi", student: "wang-junchen", kind: "student", source: "hk01-74168", note: "Named among his best-known students."}
   - {teacher: "li-cunyi", student: "ma-yutang", kind: "student", source: "hk01-74168", note: "Named among his best-known students."}
   - {teacher: "guo-yunshen", student: "shen-wanlin", kind: "student", source: "hk01-164535", note: "In middle age."}
+  - {teacher: "ding-si", student: "lu-jinliang", kind: "student", source: "tydao-xinyiquan", note: "The page lists the line in this order."}
+  - {teacher: "lu-jinliang", student: "lu-qingkui", kind: "student", source: "tydao-xinyiquan", note: "The page lists the line in this order."}
+  - {teacher: "lu-ruifang", student: "li-youwei", kind: "student", source: "tydao-xinyiquan", note: "The page lists the line in this order."}
+  - {teacher: "li-fuzhen", student: "wu-yushan", kind: "student", source: "wx-quancheng-li-fuzhen", note: "Among his core students. Also: wx-yishiguang-qiao-xingyi."}
+  - {teacher: "li-fuzhen", student: "zhu-fugui", kind: "student", source: "wx-quancheng-li-fuzhen", note: "Among his core students. Also: wx-yishiguang-qiao-xingyi."}
+  - {teacher: "li-fuzhen", student: "wu-baoqing", kind: "student", source: "wx-quancheng-li-fuzhen", note: "Among his core students. Also: wx-yishiguang-qiao-xingyi."}
+  - {teacher: "li-fuzhen", student: "wu-chenglie", kind: "student", source: "wx-quancheng-li-fuzhen", note: "Among his core students. Also: wx-yishiguang-qiao-xingyi."}
+  - {teacher: "wu-yushan", student: "wang-zhaohe", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-yushan", student: "wang-jiuguang", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-yushan", student: "xu-fuquan", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-yushan", student: "ren-genyuan", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-yushan", student: "sun-shiying", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-yushan", student: "ma-jinman", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-yushan", student: "wu-guiqi", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-yushan", student: "zhang-laisuo", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-guiqi", student: "liu-wenjiang", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-guiqi", student: "wang-ruifu", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-guiqi", student: "cheng-genke", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "wu-guiqi", student: "shi-renwang", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "cheng-genke", student: "li-keqin", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "cheng-genke", student: "yin-lashuan", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "cheng-genke", student: "zhang-mingzhong", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "cheng-genke", student: "quan-cheng", kind: "student", source: "wx-quancheng-li-fuzhen"}
+  - {teacher: "li-fuzhen", student: "bai-zhaoliang", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "che-yaoyi", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "cheng-yuyou", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "duan-zhenkui", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "li-guofu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "li-huating", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "li-jiyu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "mi-zengxiang", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "liu-yongfa", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "liu-dehong", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "qiu-fengming", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "qiu-fengqi", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "qiao-jinzhang", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "shi-quanshan", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "wu-desheng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "wu-lirui", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "yan-tingsheng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "yao-zhaoji", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "zhang-jinxian", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "zhang-shangxian", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "li-fuzhen", student: "zhang-shisheng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "qiao-jintang", student: "guo-yuqi", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "qiao-jintang", student: "liang-zhanbiao", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "qiao-jinzhang", student: "duan-yongyi", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "qiao-jinzhang", student: "guo-yuqi", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "qiao-jinzhang", student: "qiao-jie", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "His eldest son."}
+  - {teacher: "qiao-jinzhang", student: "qiao-ti", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "His second son."}
+  - {teacher: "qiao-jinzhang", student: "qiao-shi", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "His youngest son."}
+  - {teacher: "qiao-jinzhang", student: "liang-zhanbiao", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "chen-bingyun", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "deng-fangxiao", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "dong-huazhong", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "du-quan", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "duan-dacheng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "duan-dake", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "guo-rongxian", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "guo-shikui", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "guo-xiaorong", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "he-hongde", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "hu-jianwei", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "huang-youren", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "jiang-dazhang", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "xie-shiyong", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "lai-renzuo", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "yue-lingxun", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "li-fuyuan-2", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "liu-jigao", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "liu-shiyi", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "lu-junyun", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "luo-shugen", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "ou-daosheng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "ping-longxian", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "tan-jianjun", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "wang-xu-2", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "wang-shunqin", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "wu-youde-2", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "wu-yu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "xu-wenyan", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "yang-zhonghe", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "zeng-qingzong", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "zhang-meng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "guo-yuqi", student: "zhou-luxiang", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "hou-jinguo", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "huang-baoshan-2", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "huo-yuzhu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "kang-weisheng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "liu-dezhi", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "wu-xinsheng", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "xu-sanyuan", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "yang-shaoning", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "yang-shichang", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "yang-shuanglin", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "liang-zhanbiao", student: "zhao-jilong", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "cheng-liming", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "cheng-lizhu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "cheng-yixuan", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "cheng-ziyu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "fan-yichen", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "guo-ruhai", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "guo-shaoying", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "li-huaiping", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "liang-jun", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "di-yanjie", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "liu-xuechao", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "wen-zhenyu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "wu-junrui", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "yan-ai", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "yan-haizhu", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "yang-mingzhan", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
+  - {teacher: "hou-jinguo", student: "zhao-junyuan", kind: "student", source: "wx-yishiguang-qiao-xingyi"}
