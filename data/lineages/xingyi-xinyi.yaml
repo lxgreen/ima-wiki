@@ -2085,6 +2085,22 @@ sources:
     published: "2011-12-23"
     foundAt: "http://www.qqgfw.com/news_1info.aspx?news_1typeid=22&news_1id=9699"
     changes: "Liang Hongxuan's teachers Jiang Anbo (from 1961) and Liu Fengming of Zaoqiang, Hebei (from 1973)"
+  - id: "sina-shanxi-xingyi-2014"
+    title: "人物志：山西形意拳之智勇三将 (2014-07-26)"
+    creators: [张晶]
+    published: "Sina blog (快讯社), reprinted from 华声论坛"
+    foundAt: "https://blog.sina.com.cn/s/blog_bf51890a0102uzvv.html"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-mao-mingchun"
+    title: "鞭杆传承人: 毛明春"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/ccr/ccrlb/wsl/bgccr__mmc.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "szu-xinyi-liuhe-henan"
+    title: "心意六合拳, 国Ⅱ-Ⅵ-30 (Henan)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmdq/hns/xylhq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3228,6 +3244,14 @@ people:
   - {id: "wu-chanlong"}
   - {id: "cai-yuwen"}
   - {id: "xu-yunjie"}
+  - {id: "lu-yinglin"}
+  - {id: "du-changkun"}
+  - {id: "qiu-jincheng"}
+  - {id: "wu-dianke"}
+  - {id: "cheng-suren"}
+  - {id: "hou-jinsheng"}
+  - {id: "yin-lianzhi"}
+  - {id: "chen-shengfu"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -4564,3 +4588,12 @@ links:
   - {teacher: "song-guobin", student: "liu-fengming", kind: "disciple", source: "bdbk-song-guobin", note: "He passed the Wansheng miao dao to Liang Hongxuan, the article says."}
   - {teacher: "song-guobin", student: "cai-yuwen", kind: "disciple", source: "kknews-bengbu-xinyi"}
   - {teacher: "li-wenbiao-2", student: "xu-yunjie", kind: "student", source: "kknews-bengbu-xinyi", note: "Eighteen years, until Li's death in 1983."}
+  - {teacher: "ding-zhaoxiang", student: "lu-ruifang", kind: "student", source: "szu-xinyi-liuhe-henan"}
+  - {teacher: "lu-qingkui", student: "lu-ruifang", kind: "student", source: "szu-xinyi-liuhe-henan", note: "The chain as the page gives it."}
+  - {teacher: "lu-yinglin", student: "du-changkun", kind: "student", source: "szu-xinyi-liuhe-henan", note: "From the age of fifteen."}
+  - {teacher: "mai-jinkui", student: "qiu-jincheng", kind: "student", source: "szu-xinyi-liuhe-henan"}
+  - {teacher: "liu-jian", student: "wu-dianke", kind: "disciple", source: "sina-shanxi-xingyi-2014"}
+  - {teacher: "wu-dianke", student: "cheng-suren", kind: "student", source: "sina-shanxi-xingyi-2014"}
+  - {teacher: "gao-baodong", student: "hou-jinsheng", kind: "student", source: "sina-shanxi-xingyi-2014"}
+  - {teacher: "yin-lianzhi", student: "mao-mingchun", kind: "other-art", source: "szu-mao-mingchun", note: "Taught him martial arts from childhood; the art is not named."}
+  - {teacher: "chen-shengfu", student: "mao-mingchun", kind: "other-art", source: "szu-mao-mingchun", note: "Bian'gan (whip staff), from 1978 at Shanxi University."}

@@ -159,6 +159,11 @@ sources:
     published: "Brennan Translation, 2021-05-04"
     foundAt: "https://brennantranslation.wordpress.com/2021/05/04/liuhebafa-demonstrated-by-chen-yiren/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "szu-liuhebafa-bozhou"
+    title: "陈抟老祖心意六合八法拳, 省Ⅳ-Ⅵ-12 (Anhui provincial list, Bozhou)"
+    published: "Chinese sports intangible heritage database (Shenzhen University)"
+    foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/ctlzxylhbfq.htm"
+    changes: "Read on 2026-12-23. Facts only; the text stays on the site."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -228,6 +233,13 @@ people:
   - {id: "liu-shouzhen"}
   - {id: "pan-zhihe"}
   - {id: "chen-helu"}
+  - {id: "yuan-da"}
+  - {id: "li-canyi"}
+  - {id: "zhou-zhen"}
+  - {id: "jiang-zhaohe"}
+  - {id: "yu-xia"}
+  - {id: "duan-quanjun"}
+  - {id: "sang-chunhua"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -281,3 +293,10 @@ links:
   - {teacher: "li-daoli", student: "xiao-lixing", kind: "student", source: "lsquanyi-38", note: "wyzhiyong: Liuhebafa (shuilangquan), from age 23."}
   - {teacher: "liu-shouzhen", student: "li-dongfeng", kind: "student", source: "brennan-liuhebafa-demonstrated-chen-yiren", note: "\"it is not known who Liu learned it from\"."}
   - {teacher: "pan-zhihe", student: "chen-helu", kind: "student", source: "brennan-liuhebafa-demonstrated-chen-yiren"}
+  - {teacher: "yuan-da", student: "chen-guangdi", kind: "student", source: "szu-liuhebafa-bozhou", note: "A Daoist named Yongshan."}
+  - {teacher: "li-canyi", student: "chen-guangdi", kind: "student", source: "szu-liuhebafa-bozhou", note: "A Daoist named Yongnian."}
+  - {teacher: "huai-yulong", student: "zhou-zhen", kind: "student", source: "szu-liuhebafa-bozhou"}
+  - {teacher: "huai-yulong", student: "jiang-zhaohe", kind: "student", source: "szu-liuhebafa-bozhou"}
+  - {teacher: "huai-yulong", student: "yu-xia", kind: "student", source: "szu-liuhebafa-bozhou"}
+  - {teacher: "huai-yulong", student: "duan-quanjun", kind: "student", source: "szu-liuhebafa-bozhou"}
+  - {teacher: "huai-yulong", student: "sang-chunhua", kind: "student", source: "szu-liuhebafa-bozhou"}
