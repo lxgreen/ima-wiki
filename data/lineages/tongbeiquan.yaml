@@ -181,6 +181,11 @@ sources:
     published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
     foundAt: "https://webhiden.jp/master/usui_makoto/"
     changes: "Read in full on 2026-12-23. Profile of the head of 臼井式八卦掌. Facts only; the text stays on the site."
+  - id: "rsf-taiwan-tongbei"
+    title: "Taiwan Tongbei (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by C.J.W., 8 April 2011"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=12355"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 24 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 214178 by NoSword: Kang Guoliang taught Xie Furong, Xie Furong taught Lai Xiangwen."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -361,6 +366,8 @@ people:
   - {id: "tsunematsu-masaru"}
   - {id: "arai-wataru"}
   - {id: "usui-makoto"}
+  - {id: "xie-furong"}
+  - {id: "lai-xiangwen"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -520,3 +527,5 @@ links:
   - {teacher: "yu-shaoting", student: "tsunematsu-masaru", kind: "disciple", source: "webhiden-tsunematsu-masaru", note: "Became his disciple (拝師) at 18 and learned tongbeiquan from him (Qi-style)."}
   - {teacher: "tsunematsu-masaru", student: "arai-wataru", kind: "student", source: "webhiden-arai-wataru", note: "Entered his school in 1987 and learned tongbeiquan from him; the profile calls him a member of his school (門下)."}
   - {teacher: "sha-guozheng", student: "usui-makoto", kind: "student", source: "webhiden-usui-makoto", note: "Studied tongbeiquan and baguazhang under him when he came to Japan as a coach in 1980."}
+  - {teacher: "kang-guoliang", student: "xie-furong", kind: "student", source: "rsf-taiwan-tongbei", note: "Post 214178 by NoSword: Xie Furong, Taipei, described as a classmate under Kang Guoliang of the man in the video."}
+  - {teacher: "xie-furong", student: "lai-xiangwen", kind: "student", source: "rsf-taiwan-tongbei", note: "Post 214178 by NoSword: Lai Xiangwen (English name Solomon) teaches the day-to-day classes under Xie."}

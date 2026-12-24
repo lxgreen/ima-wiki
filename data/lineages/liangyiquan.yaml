@@ -22,6 +22,11 @@ sources:
     foundAt: "https://baike.baidu.com/item/%E4%B8%A4%E4%BB%AA%E6%8B%B3"
     changes: "Read in full on 2026-12-10 in a browser, and again on 2026-12-21 (article last edited 2026-09-15): Xuanwu Quan among its other names, the modern teachers and societies. Facts only; the text stays on the site."
 
+  - id: "rsf-acu-point-strikes"
+    title: "Acu point strikes (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by jim, 7 June 2013"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=19533"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 17 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 326416 by TeaSerpent: Duan Qingong taught Duan Yuming."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -47,9 +52,11 @@ people:
   - {id: "yin-hao", note: "Living. Head of the Zhengzhou Liangyi Quan (Hunyuan health) research society [bdbk-liangyiquan]. Teacher not named."}
   - {id: "chen-zichao", note: "Living. Named an heir of the art, with a gold award for its point striking at a Chinese-Vietnamese culture contest in March 2024 [bdbk-liangyiquan]. Teacher not named."}
 
+  - {id: "duan-yuming"}
 links:
   - {teacher: "liu-rongqing", student: "wei-hongshen", kind: "uncertain", source: "bdbk-liangyiquan", note: "Disputed. One account; another names Wu Fenglai instead. Neither is marked right."}
   - {teacher: "wu-fenglai", student: "wei-hongshen", kind: "uncertain", source: "bdbk-liangyiquan", note: "Disputed. One account; another names Liu Rongqing instead. Neither is marked right."}
   - {teacher: "wei-hongshen", student: "duan-shengtang", kind: "disciple", source: "bdbk-liangyiquan", note: "His indoor disciple."}
   - {teacher: "duan-shengtang", student: "duan-qingong", kind: "student", source: "bdbk-liangyiquan"}
   - {teacher: "duan-qingong", student: "zhang-zhenling", kind: "disciple", source: "bdbk-liangyiquan", note: "Family. His son-in-law, taught everything he knew."}
+  - {teacher: "duan-qingong", student: "duan-yuming", kind: "student", source: "rsf-acu-point-strikes", note: "Post 326416 by TeaSerpent: Named secondary inheritor (Zhang Zhenling the 14th-generation inheritor)."}

@@ -189,6 +189,11 @@ sources:
     published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
     foundAt: "https://webhiden.jp/master/_wang_xiangzhaiou_kousai/"
     changes: "Read in full on 2026-12-23. Profile of the founder of yiquan. Facts only; the text stays on the site."
+  - id: "rsf-liu-he-ba-fa-main"
+    title: "Liu He Ba Fa Main Form: Part 1 and Part 2 (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by kenneth fish, 12 April 2013"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=19178"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 46 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 320812 by JRRodriguezIV: Lau Sam Mok taught David Chan, Chen Yiren taught David Chan, David Chan taught J.R. Rodriguez IV."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -274,6 +279,8 @@ people:
   - {id: "song-laomai"}
   - {id: "song-qingwen"}
   - {id: "wu-yinghua"}
+  - {id: "david-chan"}
+  - {id: "j-r-rodriguez-iv"}
 links:
   - {teacher: "ben-bar", student: "jonathan-bluestein", kind: "informal", source: "bj", note: "[BJ] lists him among teachers Bluestein studied with for a few classes up to 1.5 years."}
   - {teacher: "chen-tuan", student: "li-dongfeng", kind: "legendary", source: "bdbk-liuhebafa"}
@@ -345,3 +352,6 @@ links:
   - {teacher: "tao-bingxiang", student: "nick-scrima", kind: "student", source: "kft-tao-pingxiang", note: "From the early 1990s."}
   - {teacher: "liu-xiaoling", student: "nick-scrima", kind: "student", source: "kft-tao-pingxiang", note: "The sword form."}
   - {teacher: "wu-yinghua", student: "nick-scrima", kind: "student", source: "kft-tao-pingxiang", note: "A series of Liuhe Bafa qigong."}
+  - {teacher: "lau-saam-mok", student: "david-chan", kind: "disciple", source: "rsf-liu-he-ba-fa-main", note: "Post 320812 by JRRodriguezIV: David Chan left for the Philippines around 1976."}
+  - {teacher: "chen-yiren", student: "david-chan", kind: "student", source: "rsf-liu-he-ba-fa-main", note: "Post 320812 by JRRodriguezIV: Three years, Liu He Ba Fa fighting applications."}
+  - {teacher: "david-chan", student: "j-r-rodriguez-iv", kind: "student", source: "rsf-liu-he-ba-fa-main", note: "Post 320812 by JRRodriguezIV: The poster about himself (\"my master, David Chan\"; signs JR)."}

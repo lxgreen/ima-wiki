@@ -1401,6 +1401,26 @@ sources:
     published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
     foundAt: "https://www.geocities.ws/echaecha/masters.html"
     changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "mt-introduction"
+    title: "introduction (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by johnsimmons, 15 April 2015"
+    foundAt: "https://www.martialtalk.com/threads/introduction.117932/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 22 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1699583 by johnsimmons: Steven Chao taught John Simmons, Danny Chao taught John Simmons."
+  - id: "mt-grandmaster-chow"
+    title: "Grandmaster Chow (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by kakkattekoi, 4 January 2017"
+    foundAt: "https://www.martialtalk.com/threads/grandmaster-chow.123183/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 10 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1809072 by kakkattekoi: Ip Man taught Andrew Ma."
+  - id: "mt-help-translation-needed"
+    title: "Help- Translation needed! (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by sgerhardt45, 23 July 2010"
+    foundAt: "https://www.martialtalk.com/threads/help-translation-needed.88994/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 46 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1322719 by Aaron McKillip: Benny Meng taught Aaron McKillip."
+  - id: "rsf-gm-huang-sheng-shyans-secret"
+    title: "GM Huang Sheng Shyan’s Secret Training (Japanese Sandal) (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by Bao, 10 April 2020"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=28387"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 20 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 523773 by iota-draconis: Wong Shun Leung taught Steven Girard."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1824,6 +1844,12 @@ people:
   - {id: "michael-gubbels"}
   - {id: "eric-budd"}
   - {id: "donna-manca"}
+  - {id: "andrew-ma"}
+  - {id: "steven-chao"}
+  - {id: "john-simmons"}
+  - {id: "danny-chao"}
+  - {id: "aaron-mckillip"}
+  - {id: "steven-girard"}
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
   - {teacher: "yim-wing-chun", student: "leung-bok-chao", kind: "legendary", source: "s2", note: "Also: S3, S6. Taught her husband."}
@@ -2250,3 +2276,8 @@ links:
   - {teacher: "chau-lin-fat", student: "michael-gubbels", kind: "student", source: "chiulau-instructors", note: "Instructor certification in the Ving Tsun system under him in Hong Kong."}
   - {teacher: "chau-lin-fat", student: "eric-budd", kind: "student", source: "chiulau-instructors", note: "Instructor certification in the Ving Tsun system under him in Hong Kong."}
   - {teacher: "chau-lin-fat", student: "donna-manca", kind: "student", source: "chiulau-instructors", note: "Instructor certification in the Ving Tsun system under him in Hong Kong."}
+  - {teacher: "ip-man", student: "andrew-ma", kind: "student", source: "mt-grandmaster-chow", note: "Post 1809072 by kakkattekoi: Named among Ip Man's first-generation students still living, in Hong Kong, not teaching."}
+  - {teacher: "steven-chao", student: "john-simmons", kind: "student", source: "mt-introduction", note: "Post 1699583 by johnsimmons: The poster's own account: trained under him while stationed in Dubai; wing chun of Leung Jan's student Lo Kwai."}
+  - {teacher: "danny-chao", student: "john-simmons", kind: "student", source: "mt-introduction", note: "Post 1699583 by johnsimmons: The poster's own account; Danny Chao recently deceased (2015)."}
+  - {teacher: "benny-meng", student: "aaron-mckillip", kind: "student", source: "mt-help-translation-needed", note: "Post 1322719 by Aaron McKillip: The poster's own account (\"I was a student of Master Benny Meng\"). Questioned in the same thread by Tensei85."}
+  - {teacher: "wong-shun-leung", student: "steven-girard", kind: "student", source: "rsf-gm-huang-sheng-shyans-secret", note: "Post 523773 by iota-draconis: Steven Girard of Dragon Hall, London, \"a Wong Shun Leung student in Hong Kong\"."}

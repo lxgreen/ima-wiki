@@ -1759,6 +1759,32 @@ sources:
     published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
     foundAt: "https://webhiden.jp/master/matsuda_ryuchi/"
     changes: "Read in full on 2026-12-23. Profile; gives 1938–2013. Facts only; the text stays on the site."
+  - id: "mt-the-wedge-a-seminar-dr"
+    title: "The Wedge a seminar - Dr John Painter (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 3 June 2012"
+    foundAt: "https://www.martialtalk.com/threads/the-wedge-a-seminar-dr-john-painter.103545/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 4 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1497068 by DaleDugas: John Painter taught Dale Dugas."
+  - id: "rsf-bagua-in-southern-france"
+    title: "bagua in southern France (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by scottneather, 5 December 2011"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=14915"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 15 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 265529 by ghostface: Qiu Zhihe taught Wang Zonggao."
+  - id: "rsf-pakua-of-lu-shuai-tien"
+    title: "Pakua of Lu Shuai Tien- (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by schmuhl, 26 September 2008"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=1867"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 26 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 40051 by stevehan22: Yong Moon taught Steve Han."
+  - id: "rsf-welcome-rum-soaked-fist-3"
+    title: "Welcome to the rum soaked fist. Please introduce yourself (forum thread)"
+    creators: [lightingbolt, oldtyger]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), May 2008"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=84"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p484118 (lightingbolt, 13 November 2019); p68172 (oldtyger, 15 March 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "rsf-su-dong-chen-will-blow"
+    title: "Su Dong Chen will blow your mind! (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by JAB, 23 April 2010"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=8762"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 50 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 148685 by middleway: he-fusheng taught Su Dongchen."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2863,6 +2889,23 @@ people:
   - {id: "kagawa-masayoshi"}
   - {id: "usui-makoto"}
   - {id: "honda-tadato"}
+  - {id: "dale-dugas"}
+  - {id: "chris-haynes"}
+  - {id: "bill-metzgar"}
+  - {id: "owen-schilling"}
+  - {id: "han-fengrui"}
+  - {id: "chen-baozhen"}
+  - {id: "kun-yii-tu"}
+  - {id: "rich-rhiew"}
+  - {id: "victor-fu"}
+  - {id: "scott-pennykid"}
+  - {id: "yong-moon"}
+  - {id: "steve-han"}
+  - {id: "ma-yuqing"}
+  - {id: "cao-fengqi"}
+  - {id: "wu-zizhen"}
+  - {id: "niu-baogui"}
+  - {id: "wang-zonggao"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -4071,3 +4114,18 @@ links:
   - {teacher: "sato-kinbei", student: "usui-makoto", kind: "student", source: "webhiden-usui-makoto", note: "Trained under him in the All Japan Chinese Kenpo Federation from 1975: taijiquan, xingyiquan, baguazhang and more."}
   - {teacher: "sha-guozheng", student: "usui-makoto", kind: "student", source: "webhiden-usui-makoto", note: "Studied tongbeiquan and baguazhang under him when he came to Japan as a coach in 1980."}
   - {teacher: "sun-zhijun", student: "honda-tadato", kind: "disciple", source: "webhiden-honda-tadato", note: "Became his disciple (拝師徒) during about eight years in Beijing; the profile calls Sun a fourth-generation Cheng-style man and Honda fifth-generation."}
+  - {teacher: "john-painter", student: "dale-dugas", kind: "student", source: "mt-the-wedge-a-seminar-dr", note: "Post 1497068 by DaleDugas: The poster's own account (\"my teacher, Dr. John Painter\")."}
+  - {teacher: "marcus-brinkman", student: "chris-haynes", kind: "student", source: "rsf-welcome-rum-soaked-fist-3", note: "Post 632 by fisherman: The poster about himself (gives his name): Yi Zong system, Boulder, Colorado."}
+  - {teacher: "bill-metzgar", student: "chris-haynes", kind: "student", source: "rsf-welcome-rum-soaked-fist-3", note: "Post 632 by fisherman: The poster about himself, after Brinkman left Colorado."}
+  - {teacher: "owen-schilling", student: "chris-haynes", kind: "student", source: "rsf-welcome-rum-soaked-fist-3", note: "Post 632 by fisherman: The poster about himself, after Brinkman left Colorado."}
+  - {teacher: "liu-fengcai", student: "han-fengrui", kind: "student", source: "rsf-gao-style-bgz-new", note: "Post 226429 by Hanan: Tianjin, Gao Yisheng style; a personal student."}
+  - {teacher: "liu-fengcai", student: "chen-baozhen", kind: "student", source: "rsf-gao-style-bgz-new", note: "Post 226429 by Hanan: Tianjin, Gao Yisheng style; taught bagua weapons."}
+  - {teacher: "kun-yii-tu", student: "rich-rhiew", kind: "student", source: "rsf-welcome-rum-soaked-fist-3", note: "Post 68172 by oldtyger: The poster about himself: Yin style bagua of the Gong Baozhai line, from 1998."}
+  - {teacher: "michael-guen", student: "rich-rhiew", kind: "student", source: "rsf-welcome-rum-soaked-fist-3", note: "Post 68172 by oldtyger: The poster about himself: Yin style bagua after Kun-Yii Tu."}
+  - {teacher: "victor-fu", student: "scott-pennykid", kind: "student", source: "rsf-welcome-rum-soaked-fist-3", note: "Post 17143 by Pennykid: The poster about himself: Fu style internal arts, 4 or 5 years."}
+  - {teacher: "yong-moon", student: "steve-han", kind: "student", source: "rsf-pakua-of-lu-shuai-tien", note: "Post 40051 by stevehan22: The poster about himself (signs Steve Han): Lu Shuitian lineage."}
+  - {teacher: "ma-yuqing", student: "cao-fengqi", kind: "student", source: "rsf-liu-de-kuan-big", note: "Post 490397 by nicklinjm: The poster's chain: Liu Dekuan > Liu Caichen > Ma Yuqing > Cao Fengqi."}
+  - {teacher: "liu-caichen", student: "ma-yuqing", kind: "student", source: "rsf-liu-de-kuan-big", note: "Post 490397 by nicklinjm: As above."}
+  - {teacher: "wu-zizhen", student: "niu-baogui", kind: "student", source: "rsf-liu-de-kuan-big", note: "Post 490397 by nicklinjm: Simin Martial Society, Beijing: Geng Jishan / Liu Dekuan > Deng Yunfeng > Wu Zizhen > Niu Baogui."}
+  - {teacher: "qiu-zhihe", student: "wang-zonggao", kind: "student", source: "rsf-bagua-in-southern-france", note: "Post 265529 by ghostface: Wang Zonggao teaches in Marseille; lineage given as Zhang Zhaodong > Qiu Zhihe > Wang Zonggao."}
+  - {teacher: "he-fusheng", student: "su-dongchen", kind: "disciple", source: "rsf-su-dong-chen-will-blow", note: "Post 148685 by middleway: Quotes Su Dongchen's biography: became official disciple of Master Ho Fu-Sheng in Japan in 1986 (bagua, taiji)."}
