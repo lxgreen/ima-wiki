@@ -3079,7 +3079,6 @@ people:
   - {id: "zhao-erxue"}
   - {id: "wang-mingyang"}
   - {id: "kang-kai"}
-  - {id: "zhang-ming"}
   - {id: "mao-xiaofeng"}
   - {id: "wang-ming"}
   - {id: "qiao-ning"}
@@ -3428,7 +3427,7 @@ people:
   - {id: "bodhi-richards"}
   - {id: "jeff-thornbloom"}
   - {id: "donn-draeger"}
-  - {id: "chen-bong"}
+  - {id: "chan-bong"}
   - {id: "novell-g-bell"}
   - {id: "john-spak"}
   - {id: "chaio-chang-hung"}
@@ -3443,7 +3442,6 @@ people:
   - {id: "xu-zhaoxiong"}
   - {id: "ismail-saadat"}
   - {id: "steve-madaffari"}
-  - {id: "chan-bong"}
   - {id: "carl-moy"}
   - {id: "cherry-lou-sy"}
   - {id: "shi-changchun"}
@@ -3455,7 +3453,7 @@ people:
   - {id: "liu-tzu-yang"}
   - {id: "sun-si-jun"}
   - {id: "mike-bingo"}
-  - {id: "lin-chih-young"}
+  - {id: "david-lin"}
   - {id: "sal-canzonieri"}
   - {id: "kung-po-tien"}
   - {id: "no-soo-chun"}
@@ -3474,7 +3472,6 @@ people:
   - {id: "fan-chih-hsiao"}
   - {id: "li-wenzhang"}
   - {id: "su-si-xi"}
-  - {id: "lo-te-sui"}
   - {id: "song-xu-ming"}
   - {id: "wang-zhanao"}
   - {id: "ma-jingshan"}
@@ -3489,7 +3486,6 @@ people:
   - {id: "lao-qiang"}
   - {id: "william-lee"}
   - {id: "tyson-durr"}
-  - {id: "wong-tsong-fei"}
   - {id: "yancy-orchard"}
   - {id: "robert-castaldo"}
   - {id: "chris-friedman"}
@@ -3504,6 +3500,7 @@ people:
   - {id: "john-rivera"}
   - {id: "martin-wong"}
   - {id: "zhang-sheng-li"}
+  - {id: "zhang-ming"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -4799,7 +4796,7 @@ links:
   - {teacher: "vince-black", student: "jeff-thornbloom", kind: "student", source: "kfm-bagua-linear-forms", note: "Post 17 by Scarletmantis."}
   - {teacher: "wang-peisheng", student: "patrick-ingram", kind: "student", source: "kfm-seminar-in-albuquerque", note: "Post 1 by wushu24."}
   - {teacher: "wang-shujin", student: "donn-draeger", kind: "student", source: "kfm-aikido-and-internal-arts", note: "Post 3 by Kumkuat: the post quotes or cites another text."}
-  - {teacher: "wang-zhuangfei", student: "chen-bong", kind: "student", source: "kfm-broke-my-cherry-last-night", note: "Post 7 by Ray_Pina."}
+  - {teacher: "wang-zhuangfei", student: "chan-bong", kind: "student", source: "kfm-broke-my-cherry-last-night", note: "Post 7 by Ray_Pina."}
   - {teacher: "xie-peiqi", student: "ben-hill", kind: "student", source: "kfm-tang-ni-bu-piercing-palm-workshop", note: "Post 3 by blacktaoist."}
   - {teacher: "xu-shixi", student: "novell-g-bell", kind: "student", source: "kfm-yin-bagua-xu-shi-xi-new", note: "Post 6 by blacktaoist: the poster names their own teacher."}
   - {teacher: "yang-guotai", student: "john-spak", kind: "student", source: "kfm-walking-the-circle", note: "Post 8 by a poster whose name the forum has lost."}
@@ -4831,7 +4828,7 @@ links:
   - {teacher: "cheng-yousheng", student: "sun-si-jun", kind: "student", source: "kfm-a-problem-with-bagua", note: "Post 21 by maoshan."}
   - {teacher: "xu-hongji", student: "mike-bingo", kind: "student", source: "kfm-baqua-in-boulder-colorado", note: "Post 3 by a poster whose name the forum has lost."}
   - {teacher: "liu-hongjie", student: "bruce-frantzis", kind: "student", source: "kfm-b-k-frantzis-and-mantak-chia", note: "Post 23 by a poster whose name the forum has lost."}
-  - {teacher: "lin-chih-young", student: "sal-canzonieri", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 50 by Sal_Canzonieri: the poster names their own teacher."}
+  - {teacher: "david-lin", student: "sal-canzonieri", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 50 by Sal_Canzonieri: the poster names their own teacher."}
   - {teacher: "dong-haichuan", student: "kung-po-tien", kind: "student", source: "kfm-legend-of-dong-hai-chuan-vs", note: "Post 10 by Ray_Pina: given as a line of teachers."}
   - {teacher: "no-soo-chun", student: "chun-dai-soung", kind: "student", source: "kfm-request-info-re-korean-lineage", note: "Post 1 by Steronius."}
   - {teacher: "dong-he-tuan", student: "cheng-tinghua", kind: "student", source: "kfm-cross-training-differnet-kung-fu-styles", note: "Post 13 by Waidan."}
@@ -4849,7 +4846,6 @@ links:
   - {teacher: "ma-ling", student: "fan-chih-hsiao", kind: "student", source: "kfm-please-come-to-shuai-jiao-tong", note: "Post 1 by Sal_Canzonieri: named in a list."}
   - {teacher: "li-wenzhang", student: "jia-shusen", kind: "student", source: "kfm-1st-international-beijing-traditional-kung-f", note: "Post 1 by hongying: the post quotes or cites another text."}
   - {teacher: "zhang-qinglian", student: "su-si-xi", kind: "student", source: "kfm-denigrating-park-s-ba-gua", note: "Post 58 by a poster whose name the forum has lost."}
-  - {teacher: "lo-te-sui", student: "aarvo-tacker", kind: "student", source: "kfm-high-ranking-baguazhang-students", note: "Post 7 by a poster whose name the forum has lost: named in a list."}
   - {teacher: "song-xu-ming", student: "zhao-wei-dong", kind: "student", source: "kfm-is-doug-wylie-a-wanker", note: "Post 17 by Vapour: the post quotes or cites another text."}
   - {teacher: "wang-zhanao", student: "xu-zhaoxiong", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
   - {teacher: "zhou-xiande", student: "ma-jingshan", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
@@ -4861,14 +4857,12 @@ links:
   - {teacher: "roosevelt-gainey", student: "lao-qiang", kind: "student", source: "kfm-ba-gwa-question", note: "Post 12 by blacktaoist: the poster names their own teacher."}
   - {teacher: "william-lee", student: "tyson-durr", kind: "student", source: "kfm-who-is-the-bad-boy-of", note: "Post 236 by BGZ_BadBoy: the poster names their own teacher."}
   - {teacher: "su-si-xi", student: "lao-qiang", kind: "student", source: "kfm-att-black-taoist-and-crew", note: "Post 7 by blacktaoist: the poster names their own teacher."}
-  - {teacher: "wong-tsong-fei", student: "chan-bong", kind: "student", source: "kfm-new-sheriff-in-town", note: "Post 125 by Ray_Pina."}
-  - {teacher: "gong-baotian", student: "wong-tsong-fei", kind: "student", source: "kfm-new-sheriff-in-town", note: "Post 125 by Ray_Pina."}
   - {teacher: "john-painter", student: "yancy-orchard", kind: "student", source: "kfm-questions-about-mantis-styles", note: "Post 17 by Dale_Dugas."}
   - {teacher: "robert-castaldo", student: "dale-dugas", kind: "student", source: "kfm-post-pics-of-yourselves", note: "Post 20 by Dale_Dugas: the poster names their own teacher."}
   - {teacher: "frank-allen", student: "chris-friedman", kind: "student", source: "kfm-the-best-kungfu-instructor-master", note: "Post 14 by wiz_cool_c: the poster names their own teacher."}
   - {teacher: "jiang-haoquan", student: "marvin-quon", kind: "student", source: "kfm-1st-shaolin-summit-sana", note: "Post 7 by GeneChing: the post quotes or cites another text."}
   - {teacher: "s-t-ying", student: "greg-hayes", kind: "student", source: "kfm-internal-martial-arts-a-fiction", note: "Post 116 by wenshu: the post quotes or cites another text."}
-  - {teacher: "kung-po-tien", student: "wong-tsong-fei", kind: "student", source: "kfm-new-sheriff-in-town", note: "Post 125 by Ray_Pina."}
+  - {teacher: "kung-po-tien", student: "wang-zhuangfei", kind: "student", source: "kfm-new-sheriff-in-town", note: "Post 125 by Ray_Pina."}
   - {teacher: "jiang-yin", student: "lu-zijian", kind: "disciple", source: "kfm-lu-zijian-baguazhang", note: "Post 5 by GeneChing: the post quotes or cites another text."}
   - {teacher: "hsu-tzu-chang", student: "wong-her-yue", kind: "student", source: "kfm-ching-yi-kung-fu-association", note: "Post 8 by Lucas: the post quotes or cites another text."}
   - {teacher: "jin-ping-pu", student: "wong-her-yue", kind: "student", source: "kfm-ching-yi-kung-fu-association", note: "Post 8 by Lucas: the post quotes or cites another text."}

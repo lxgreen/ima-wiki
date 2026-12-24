@@ -1564,6 +1564,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Sal_Canzonieri, 30 November 2009"
     foundAt: "https://forum.kungfumagazine.com/t/tai-zu-chang-quan-info/47061"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 58 by GeneChing: Shi Yanqing taught Mark Steuver."
+  - id: "kfm-wong-kiew-kits-perspective-on-hung"
+    title: "Wong Kiew Kits Perspective on Hung Gar"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 23 April 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/wong-kiew-kits-perspective-on-hung-gar/1237"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by a poster whose name the forum has lost: Ho Fatt Nam taught Wong Kiew Kit."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1613,7 +1618,7 @@ people:
   - {id: "dea-bak-do"}
   - {id: "yen-shang-wo"}
   - {id: "shi-xingxiao"}
-  - {id: "lung-tse-chung"}
+  - {id: "lung-tzu-hsiang"}
   - {id: "hong-zhuan"}
   - {id: "guang-an"}
   - {id: "hong-ji"}
@@ -1638,7 +1643,7 @@ people:
   - {id: "choy-kao-yi"}
   - {id: "mo-qing-chiu"}
   - {id: "wong-cheung"}
-  - {id: "c-kuen-woo"}
+  - {id: "fred-woo"}
   - {id: "paul-vizzio"}
   - {id: "peter-pena"}
   - {id: "hung-hei-gun"}
@@ -1686,7 +1691,6 @@ people:
   - {id: "chen-hsin-mon"}
   - {id: "woo-tchi-nyu"}
   - {id: "wan-laisheng"}
-  - {id: "lung-tzu-hsiang"}
   - {id: "shi-yongchen"}
   - {id: "shi-yanming"}
   - {id: "lin-shao-li"}
@@ -1696,10 +1700,9 @@ people:
   - {id: "ted-mancuso"}
   - {id: "shi-guolin"}
   - {id: "mark-jenssen"}
-  - {id: "wang-dak-hing"}
   - {id: "hue-lung-gong"}
-  - {id: "leong-tin-chee"}
-  - {id: "wong-tim-yuen"}
+  - {id: "leung-tien-chiu"}
+  - {id: "t-y-wong"}
   - {id: "leo-fong"}
   - {id: "jiang-yukun"}
   - {id: "wang-yun"}
@@ -1819,7 +1822,6 @@ people:
   - {id: "liu-zheng-sheng"}
   - {id: "gino-belfiore"}
   - {id: "deng-ming-dao"}
-  - {id: "t-y-wong"}
   - {id: "lam-kam-chuen"}
   - {id: "wong-chia-man"}
   - {id: "jun-y-ing"}
@@ -1854,7 +1856,6 @@ people:
   - {id: "bokeem-woodbine"}
   - {id: "bryan-donovan"}
   - {id: "finn-jones"}
-  - {id: "heng-xin"}
   - {id: "heng-yi"}
   - {id: "martine-niven"}
   - {id: "richard-sloan"}
@@ -1866,7 +1867,6 @@ people:
   - {id: "matthew-polly"}
   - {id: "shi-yanlu"}
   - {id: "shi-yanran"}
-  - {id: "shi-yansi"}
   - {id: "shi-yanzi"}
   - {id: "bill-leonard"}
   - {id: "david-soard"}
@@ -1895,7 +1895,6 @@ people:
   - {id: "li-sun-ping"}
   - {id: "tsai-tso-shih"}
   - {id: "sun-wen-yang"}
-  - {id: "ma-jian-feng"}
   - {id: "huang-xiao-xia"}
   - {id: "calvin-jones-jr"}
   - {id: "danny-gorman"}
@@ -1919,7 +1918,6 @@ people:
   - {id: "scott-jenson"}
   - {id: "robert-louie"}
   - {id: "robert-richtor"}
-  - {id: "charles-duchaz"}
   - {id: "ba-jingxiang"}
   - {id: "johnny-sole"}
   - {id: "johnny-so"}
@@ -1931,7 +1929,6 @@ people:
   - {id: "weng-chi-hsiu"}
   - {id: "chiu-yam-cho"}
   - {id: "chiu-lin-shing"}
-  - {id: "wang-chiu-yen"}
   - {id: "li-lien-chuan"}
   - {id: "shi-chunqian"}
   - {id: "shi-chunzhi"}
@@ -1941,7 +1938,6 @@ people:
   - {id: "gu-lizhi"}
   - {id: "steve-hamp"}
   - {id: "james-yimm-lee"}
-  - {id: "shi-jiqin"}
   - {id: "leong-sil-jung"}
   - {id: "zhao-zhilian"}
   - {id: "wang-ziping"}
@@ -1950,7 +1946,6 @@ people:
   - {id: "shi-yanchang"}
   - {id: "wan-song"}
   - {id: "yuan-tung-tan"}
-  - {id: "zhen-xu"}
   - {id: "zhou-you"}
   - {id: "zhao-yuan"}
   - {id: "richard-a-tolson"}
@@ -1987,7 +1982,6 @@ people:
   - {id: "jerry-lee"}
   - {id: "yan-degong"}
   - {id: "shi-deshan"}
-  - {id: "john-h-ervin-jr"}
   - {id: "yan-fei"}
   - {id: "feeman-ong"}
   - {id: "kim-wong-feng"}
@@ -2058,12 +2052,10 @@ people:
   - {id: "jiao-hongbo"}
   - {id: "wu-jian-hua"}
   - {id: "wu-chanlong"}
-  - {id: "shi-deru"}
   - {id: "kellen-bassette"}
   - {id: "brett-russell"}
   - {id: "eric-hargrove"}
   - {id: "yim-po"}
-  - {id: "shi-yanxing"}
   - {id: "shi-yanxu"}
   - {id: "shi-yong-ji"}
   - {id: "heng-zhen"}
@@ -2150,11 +2142,11 @@ people:
   - {id: "zhu-heming"}
   - {id: "fang-yin-lin"}
   - {id: "li-xing-you"}
-  - {id: "chris-kouris"}
   - {id: "uwe-schwenk"}
   - {id: "shi-sufa"}
   - {id: "shi-dejun"}
   - {id: "mark-steuver"}
+  - {id: "wong-kiew-kit"}
 links:
   - {teacher: "bodhidharma", student: "shaolin-monastery", kind: "legendary", source: "s1", note: "Also: S6, S11. LEGEND: Bodhidharma as founder of Shaolin boxing. Yijin jing (c. 1624) [S1][S11]; Ling Tingkan already doubted the author [S1]; Tang Hao (1930), Henning, Shahar, Wile and LaRochelle reject it [S1][S11]; no evidence he visited Shaolin [S6]."}
   - {teacher: "bodhidharma", student: "li-jing", kind: "legendary", source: "s1", note: "The lineage from Bodhidharma to general Li Jing that the Yijin jing claims [S1]."}
@@ -2175,7 +2167,7 @@ links:
   - {teacher: "ma-kin-fung", student: "dea-bak-do", kind: "student", source: "kfm-lohan"}
   - {teacher: "gu-ruzhang", student: "yen-shang-wo", kind: "student", source: "kfm-yim-sheung-mo", note: "Called his top student. Also: rsf-li-yingang. Also: kfm-northern-shaolin-and-changes-in."}
   - {teacher: "shi-dejian", student: "shi-xingxiao", kind: "disciple", source: "rsf-shi-xingxiao"}
-  - {teacher: "gu-ruzhang", student: "lung-tse-chung", kind: "student", source: "rsf-li-yingang", note: "Also: kfm-the-only-truly-authentic-shaolin (Northern Shaolin)."}
+  - {teacher: "gu-ruzhang", student: "lung-tzu-hsiang", kind: "student", source: "rsf-li-yingang", note: "Also: kfm-the-only-truly-authentic-shaolin (Northern Shaolin)."}
   - {teacher: "shi-xingzheng", student: "shi-yongxin", kind: "student", source: "wikidata", note: "Wikidata: Q354544 \"student of\" Q16907620; Q16907620 \"student\" Q354544. Also: bdbk-shi-xingzheng."}
   - {teacher: "hong-zhuan", student: "cheng-zongyou", kind: "disciple", source: "zhwp-cheng-zongyou", note: "Staff. Also: bdbk-cheng-zongyou."}
   - {teacher: "guang-an", student: "cheng-zongyou", kind: "disciple", source: "zhwp-cheng-zongyou", note: "Also: bdbk-cheng-zongyou."}
@@ -2184,7 +2176,7 @@ links:
   - {teacher: "su-guang", student: "shi-dechan", kind: "disciple", source: "zhwp-shi-dechan", note: "Also: bdbk-shi-dechan."}
   - {teacher: "de-bao", student: "shi-xingzheng", kind: "disciple", source: "bdbk-shi-xingzheng"}
   - {teacher: "wong-jack-man", student: "rick-wing", kind: "disciple", source: "rsf-wing-chun-shaolin-sf", note: "JessOBrien. Also: [kftc-2016-02] (Rick L. Wing took over Wong Jack Man's Jing Mo Athletic Association)."}
-  - {teacher: "lung-tse-chung", student: "lung-kai-ming", kind: "student", source: "rsf-li-yingang", note: "WongYing: Son. Also: kfm-yim-sheung-mo-question (Family; Son)."}
+  - {teacher: "lung-tzu-hsiang", student: "lung-kai-ming", kind: "student", source: "rsf-li-yingang", note: "WongYing: Son. Also: kfm-yim-sheung-mo-question (Family; Son)."}
   - {teacher: "yen-shang-wo", student: "wong-jack-man", kind: "student", source: "cdk-lohan-bagua", note: "Trained under him in Hong Kong and Guangzhou; Yim is called a senior disciple of Gu Ruzhang. Also: brennan-ten-hand-sets-northern."}
   - {teacher: "wang-de-qing", student: "ma-kin-fung", kind: "uncertain", source: "cdk-lohan-bagua", note: "Disputed. Only oral accounts of the Lohan Bagua set have Ma learn it from Wang De Qing; the public records name Sun Yu Fung as his Luohan teacher."}
   - {teacher: "ling-yet", student: "wang-de-qing", kind: "uncertain", source: "cdk-lohan-bagua", note: "Disputed. Oral account only: Wang is said to have learned from a nineteenth-century Daoist monk called Ling Yet."}
@@ -2196,7 +2188,7 @@ links:
   - {teacher: "tak-wai-eng", student: "giuseppe-aliotta", kind: "disciple", source: "mt-fu-jow-pai", note: "Fu Jow Pai."}
   - {teacher: "han-qingtang", student: "li-mao-ching", kind: "student", source: "mt-northern-style-list", note: "Long fist."}
   - {teacher: "choy-kao-yi", student: "mo-qing-chiu", kind: "uncertain", source: "mt-who-knows-about-this-style", note: "Mok Gar; the poster says he learned \"supposedly\" from him."}
-  - {teacher: "wong-cheung", student: "c-kuen-woo", kind: "disciple", source: "mt-sharing-of-information", note: "Black Tiger; his top disciple, chosen by him to succeed him as head of the school (#17647 post 315944 too).", succession: true}
+  - {teacher: "wong-cheung", student: "fred-woo", kind: "disciple", source: "mt-sharing-of-information", note: "Black Tiger; his top disciple, chosen by him to succeed him as head of the school (#17647 post 315944 too).", succession: true}
   - {teacher: "paul-vizzio", student: "peter-pena", kind: "student", source: "mt-need-advice-on-choosing-a", note: "Fu Jow Pai, from 1984; from his teaching resume as posted."}
   - {teacher: "hung-hei-gun", student: "wun-lei", kind: "legendary", source: "mt-hung-fut-system-shaolin-hung", note: "Hung Fut history as posted."}
   - {teacher: "wong-tong-kae", student: "lee-tong-yung", kind: "disciple", source: "mt-hung-fut-system-shaolin-hung", note: "Hung Fut; passed him the lineage title. Another post (#65360) spells him Lee Chuen Yung.", succession: true}
@@ -2234,12 +2226,11 @@ links:
   - {teacher: "wu-shanlin", student: "zhang-qinghe", kind: "student", source: "kfm-shaolin-pao-quan-what-a", note: "Inherited Chanwuyi from him, the poster says."}
   - {teacher: "shi-henglin", student: "shi-chenxu", kind: "student", source: "kfm-shaolin-pao-quan-what-a", note: "Studied under him without becoming his disciple."}
   - {teacher: "shi-xingzheng", student: "shi-yongan", kind: "student", source: "kfm-da-hong-quan"}
-  - {teacher: "tam-sam", student: "lung-tse-chung", kind: "other-art", source: "kfm-the-only-truly-authentic-shaolin", note: "Choy Li Fut; Kuo and Tam swapped students. Another post (topic 2086) says the same."}
+  - {teacher: "tam-sam", student: "lung-tzu-hsiang", kind: "other-art", source: "kfm-the-only-truly-authentic-shaolin", note: "Choy Li Fut; Kuo and Tam swapped students. Another post (topic 2086) says the same."}
   - {teacher: "gu-ruzhang", student: "chen-hsin-mon", kind: "disciple", source: "kfm-the-only-truly-authentic-shaolin", note: "Rated one of his top ten disciples."}
   - {teacher: "chan-kowk-wai", student: "woo-tchi-nyu", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Northern Shaolin; Brazil."}
   - {teacher: "ma-kin-fung", student: "chan-kowk-wai", kind: "student", source: "kfm-18-louhan-hands-question", note: "In Hong Kong."}
   - {teacher: "wan-laisheng", student: "yen-shang-wo", kind: "other-art", source: "kfm-northern-shaolin-and-changes-in", note: "Liuhe quan, before Northern Shaolin. Also: brennan-northern-shaolin-two-person."}
-  - {teacher: "gu-ruzhang", student: "lung-tzu-hsiang", kind: "student", source: "kfm-northern-shaolin-and-changes-in"}
   - {teacher: "shi-yongchen", student: "shi-yanming", kind: "student", source: "kfm-old-shaolin-monk-arrested", note: "Chan."}
   - {teacher: "sun-yufeng", student: "lin-shao-li", kind: "student", source: "kfm-northern-shaolin-two-man-staff", note: "At the Jingwu school in Canton."}
   - {teacher: "sun-yufeng", student: "li-hon-chia", kind: "disciple", source: "kfm-shek-kin", note: "One of the 13 disciples of his Lohan."}
@@ -2249,10 +2240,9 @@ links:
   - {teacher: "kwong-wing-lam", student: "ted-mancuso", kind: "student", source: "kfm-need-some-help-here"}
   - {teacher: "shi-yongxin", student: "shi-guolin", kind: "disciple", source: "kfm-shaolin-schools"}
   - {teacher: "kwong-wing-lam", student: "mark-jenssen", kind: "student", source: "kfm-interview-of-wing-lam-on"}
-  - {teacher: "wang-dak-hing", student: "ma-kin-fung", kind: "student", source: "kfm-origins-of-8-step-mantis", note: "A Daoist priest; before 1940s, the post says. Also: kfm-shaolin-master-sun-yu-fung."}
-  - {teacher: "hue-lung-gong", student: "leong-tin-chee", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Nephew of the monk Leong Sil Jung."}
-  - {teacher: "leong-tin-chee", student: "wong-tim-yuen", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "From Leo Fong's book, as the poster reports it."}
-  - {teacher: "wong-tim-yuen", student: "leo-fong", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "From Leo Fong's book, as the poster reports it."}
+  - {teacher: "hue-lung-gong", student: "leung-tien-chiu", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Nephew of the monk Leong Sil Jung."}
+  - {teacher: "leung-tien-chiu", student: "t-y-wong", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "From Leo Fong's book, as the poster reports it."}
+  - {teacher: "t-y-wong", student: "leo-fong", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "From Leo Fong's book, as the poster reports it."}
   - {teacher: "han-qingtang", student: "jiang-yukun", kind: "student", source: "taijinet-12615-78736", note: "洪洞移民: Shaolin boxing and wrestling, from age 14."}
   - {teacher: "wang-yun", student: "feng-zhiqiang", kind: "student", source: "taijinet-28488-100438", note: "陈氏太极拳: His first teacher, from age eight: Shaolin boy's training and other boxing."}
   - {teacher: "yan-jiwen", student: "tong-wenhua", kind: "disciple", source: "brennan-dragon-shape-sword-2", note: "Dragon Shape Sword; Gu Ruzhang recommended Tong, who became Yan's disciple and trained with fellow disciple Gu."}
@@ -2364,8 +2354,7 @@ links:
   - {teacher: "huo-yuanjia", student: "liu-zheng-sheng", kind: "student", source: "kfm-hardowork108-finally-put-a-clip-up", note: "Post 421 by sanjuro_ronin: the post quotes or cites another text."}
   - {teacher: "john-ervin", student: "gino-belfiore", kind: "student", source: "kfm-shaolin-ape-monkey-fist", note: "Post 2 by ginosifu: the poster names their own teacher."}
   - {teacher: "kwan-sai-hung", student: "deng-ming-dao", kind: "student", source: "kfm-question-for-water-dragon", note: "Post 22 by maoshan."}
-  - {teacher: "leong-tin-chee", student: "t-y-wong", kind: "student", source: "kfm-shaolin-master-sun-yu-fung", note: "Post 23 by NorthernShaolin."}
-  - {teacher: "lung-tse-chung", student: "lam-kam-chuen", kind: "student", source: "kfm-yim-sheung-mo-question", note: "Post 1 by QuanpingYang."}
+  - {teacher: "lung-tzu-hsiang", student: "lam-kam-chuen", kind: "student", source: "kfm-yim-sheung-mo-question", note: "Post 1 by QuanpingYang."}
   - {teacher: "ma-kin-fung", student: "wong-chia-man", kind: "student", source: "kfm-lohan-chuan-buddhist-fist", note: "Post 16 by NorthernShaolin."}
   - {teacher: "ma-kin-fung", student: "jun-y-ing", kind: "student", source: "kfm-shaolin-master-sun-yu-fung", note: "Post 3 by a poster whose name the forum has lost."}
   - {teacher: "ma-kin-fung", student: "jun-ng", kind: "student", source: "kfm-attn-firepalm", note: "Post 2 by firepalm."}
@@ -2401,7 +2390,7 @@ links:
   - {teacher: "shi-yanming", student: "bryan-donovan", kind: "student", source: "kfm-wu-bu-quan-in-shaolin", note: "Post 8 by Shaolin: the poster names their own teacher."}
   - {teacher: "shi-yanming", student: "gene-ching", kind: "informal", source: "kfm-who-here-has-actually-trained-with", note: "Post 1 by GeneChing: the poster names their own teacher."}
   - {teacher: "shi-yanming", student: "finn-jones", kind: "student", source: "kfm-shi-yan-ming-shaolin-temple-usa", note: "Post 51 by GeneChing: the post quotes or cites another text."}
-  - {teacher: "shi-yanming", student: "heng-xin", kind: "disciple", source: "kfm-the-shaolin-workout-by-shi-yan", note: "Post 27 by wall."}
+  - {teacher: "shi-yanming", student: "shi-hengxin", kind: "disciple", source: "kfm-the-shaolin-workout-by-shi-yan", note: "Post 27 by wall."}
   - {teacher: "shi-yanming", student: "heng-yi", kind: "disciple", source: "kfm-the-shaolin-workout-by-shi-yan", note: "Post 27 by wall."}
   - {teacher: "shi-yanming", student: "martine-niven", kind: "disciple", source: "kfm-shaolin-journeys", note: "Post 137 by GeneChing: the post quotes or cites another text."}
   - {teacher: "shi-yanming", student: "richard-sloan", kind: "student", source: "kfm-shaolin-kung-fu-studios", note: "Post 27 by richard_sloan: the poster names their own teacher."}
@@ -2413,7 +2402,6 @@ links:
   - {teacher: "shi-yongxin", student: "matthew-polly", kind: "disciple", source: "kfm-american-shaolin-by-matt-polly", note: "Post 1 by GeneChing."}
   - {teacher: "shi-yongxin", student: "shi-yanlu", kind: "disciple", source: "kfm-abbot-scandals", note: "Post 158 by GeneChing: the post quotes or cites another text."}
   - {teacher: "shi-yongxin", student: "shi-yanran", kind: "disciple", source: "kfm-songshan-shaolin-temple-day", note: "Post 33 by GeneChing: the post quotes or cites another text."}
-  - {teacher: "shi-yongxin", student: "shi-yansi", kind: "disciple", source: "kfm-fundamental-of-shaolin-kung-fu-video", note: "Post 14 by a poster whose name the forum has lost."}
   - {teacher: "shi-yongxin", student: "shi-yanzi", kind: "disciple", source: "kfm-shi-yanzi", note: "Post 10 by GeneChing: the post quotes or cites another text."}
   - {teacher: "sin-kwang-the", student: "bill-leonard", kind: "student", source: "kfm-official-challenge-date-tws-vs-reemul", note: "Post 84 by a poster whose name the forum has lost."}
   - {teacher: "sin-kwang-the", student: "david-soard", kind: "student", source: "kfm-kung-fu-in-denver", note: "Post 5 by BoulderDawg."}
@@ -2442,14 +2430,12 @@ links:
   - {teacher: "sun-yufeng", student: "li-sun-ping", kind: "student", source: "kfm-northern-shaolin-two-man-staff", note: "Post 9 by NorthernShaolin."}
   - {teacher: "sun-yufeng", student: "tsai-tso-shih", kind: "student", source: "kfm-lineage-charts", note: "Post 4 by NorthernShaolin."}
   - {teacher: "sun-yufeng", student: "sun-wen-yang", kind: "student", source: "kfm-lineage-charts", note: "Post 4 by NorthernShaolin."}
-  - {teacher: "sun-yufeng", student: "ma-jian-feng", kind: "student", source: "kfm-origins-of-8-step-mantis-according", note: "Post 7 by buddhapalm."}
   - {teacher: "sun-yufeng", student: "huang-xiao-xia", kind: "disciple", source: "kfm-essay-on-legendary-chinese-swordsmen-and", note: "Post 1 by Thomas_Chen."}
   - {teacher: "tai-yim", student: "calvin-jones-jr", kind: "student", source: "kfm-hung-fut-2", note: "Post 143 by hskwarrior."}
   - {teacher: "tai-yim", student: "danny-gorman", kind: "student", source: "kfm-international-kung-fu-championship-2000", note: "Post 13 by brothernumber9: the poster names their own teacher."}
   - {teacher: "tai-yim", student: "don-niam", kind: "student", source: "kfm-hung-fut", note: "Post 55 by brothernumber9."}
   - {teacher: "tai-yim", student: "john-stewart", kind: "student", source: "kfm-hung-fut-2", note: "Post 45 by brothernumber9."}
   - {teacher: "tai-yim", student: "shelton-lee", kind: "student", source: "kfm-5-tigers-tournament-youtube-vids-2008", note: "Post 10 by UmFu: named in a list."}
-  - {teacher: "wang-dak-hing", student: "ma-jian-feng", kind: "student", source: "kfm-origins-of-8-step-mantis-according", note: "Post 7 by buddhapalm."}
   - {teacher: "kwong-wing-lam", student: "chet-braun", kind: "disciple", source: "kfm-shaolin-vagabond-guy", note: "Post 100 by GeneChing: the poster is not certain."}
   - {teacher: "kwong-wing-lam", student: "jan-har-young", kind: "student", source: "kfm-how-many-variations-of-traditional-tan", note: "Post 18 by GeneChing."}
   - {teacher: "kwong-wing-lam", student: "jaime-tan", kind: "student", source: "kfm-tai-shing-pek-kwar-moon-videos", note: "Post 28 by GeneChing."}
@@ -2467,8 +2453,8 @@ links:
   - {teacher: "wong-jack-man", student: "greg-hayes", kind: "student", source: "kfm-building-a-tcma-library-thread", note: "Post 25 by Foiling_Fist: the post quotes or cites another text."}
   - {teacher: "wong-jack-man", student: "scott-jenson", kind: "student", source: "kfm-bruce-lee-vs-wong-jack-man", note: "Post 138 by Siu_Lum_Fighter."}
   - {teacher: "wong-jack-man", student: "robert-louie", kind: "disciple", source: "kfm-other-s-kung-fu", note: "Post 48 by Fen."}
-  - {teacher: "wong-tim-yuen", student: "robert-richtor", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Post 2 by a poster whose name the forum has lost."}
-  - {teacher: "woo-tchi-nyu", student: "charles-duchaz", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 40 by SaekSan."}
+  - {teacher: "t-y-wong", student: "robert-richtor", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Post 2 by a poster whose name the forum has lost."}
+  - {teacher: "woo-tchi-nyu", student: "dou-wanchun", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 40 by SaekSan."}
   - {teacher: "yan-jiwen", student: "ba-jingxiang", kind: "disciple", source: "kfm-the-only-truly-authentic-shaolin-system", note: "Post 300 by Lokhopkuen."}
   - {teacher: "yen-shang-wo", student: "hu-shaobao", kind: "student", source: "kfm-geneching-about-gan-feng-chi", note: "Post 4 by a poster whose name the forum has lost."}
   - {teacher: "yen-shang-wo", student: "johnny-sole", kind: "student", source: "kfm-northern-shaolin-styles", note: "Post 22 by a poster whose name the forum has lost."}
@@ -2485,7 +2471,6 @@ links:
   - {teacher: "weng-chi-hsiu", student: "john-ervin", kind: "student", source: "kfm-monkey-kung-fu-styles", note: "Post 107 by ginosifu: named in a list."}
   - {teacher: "chiu-yam-cho", student: "gu-ruzhang", kind: "student", source: "kfm-geneching-about-gan-feng-chi", note: "Post 3 by a poster whose name the forum has lost."}
   - {teacher: "chiu-lin-shing", student: "shek-kin", kind: "student", source: "kfm-wah-lum-and-lee-koonhung", note: "Post 6 by NPM."}
-  - {teacher: "wang-chiu-yen", student: "ma-kin-fung", kind: "student", source: "kfm-northern-shaolin-two-man-staff", note: "Post 6 by NorthernShaolin."}
   - {teacher: "li-lien-chuan", student: "shek-kin", kind: "student", source: "kfm-wah-lum-and-lee-koonhung", note: "Post 6 by NPM."}
   - {teacher: "shi-chunqian", student: "zhang-qinghe", kind: "student", source: "kfm-shaolin-pao-quan-what-a-mess", note: "Post 70 by LFJ."}
   - {teacher: "shi-chunzhi", student: "shi-chenxu", kind: "student", source: "kfm-shaolin-pao-quan-what-a-mess", note: "Post 117 by LFJ."}
@@ -2495,10 +2480,9 @@ links:
   - {teacher: "gu-lizhi", student: "gu-ruzhang", kind: "student", source: "kfm-bak-sil-lum-bei-shaolin-10", note: "Post 7 by Lokhopkuen: the post quotes or cites another text."}
   - {teacher: "steve-hamp", student: "dale-dugas", kind: "student", source: "kfm-brian-grey", note: "Post 82 by sanjuro_ronin."}
   - {teacher: "james-yimm-lee", student: "leo-fong", kind: "student", source: "kfm-clf-cheung-kuen", note: "Post 10 by a poster whose name the forum has lost: the post quotes or cites another text."}
-  - {teacher: "shi-jiqin", student: "wang-dingyi", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 22 by LFJ."}
-  - {teacher: "shi-jiqin", student: "wu-shanlin", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 22 by LFJ."}
+  - {teacher: "wu-gulun", student: "wang-dingyi", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 22 by LFJ."}
   - {teacher: "leong-sil-jung", student: "hue-lung-gong", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Post 2 by a poster whose name the forum has lost: the post quotes or cites another text."}
-  - {teacher: "leong-sil-jung", student: "leong-tin-chee", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Post 11 by a poster whose name the forum has lost."}
+  - {teacher: "leong-sil-jung", student: "leung-tien-chiu", kind: "student", source: "kfm-info-on-leung-tin-chiu", note: "Post 11 by a poster whose name the forum has lost."}
   - {teacher: "wan-laisheng", student: "gu-ruzhang", kind: "student", source: "kfm-lineage-charts", note: "Post 4 by NorthernShaolin."}
   - {teacher: "zhao-zhilian", student: "zhao-lianhe", kind: "student", source: "kfm-jet-kuen", note: "Post 10 by a poster whose name the forum has lost."}
   - {teacher: "wang-ziping", student: "gu-ruzhang", kind: "student", source: "kfm-northern-shaolin-styles", note: "Post 19 by a poster whose name the forum has lost."}
@@ -2508,10 +2492,9 @@ links:
   - {teacher: "shi-yanchang", student: "shi-guolin", kind: "student", source: "kfm-shi-hengshan-commits-suicide", note: "Post 27 by _Clean_shaolin."}
   - {teacher: "shi-yanchang", student: "shi-yanming", kind: "student", source: "kfm-shi-hengshan-commits-suicide", note: "Post 27 by _Clean_shaolin."}
   - {teacher: "wan-song", student: "xueting-fuyu", kind: "disciple", source: "kfm-shaolin-martial-arts-mamingda-cctv-10", note: "Post 6 by SPJ."}
-  - {teacher: "t-y-wong", student: "leo-fong", kind: "student", source: "kfm-seeking-info-on-t-y-wong", note: "Post 2 by 5thBrother: the post quotes or cites another text."}
   - {teacher: "yuan-tung-tan", student: "sun-yufeng", kind: "student", source: "kfm-lohan-chuan-buddhist-fist", note: "Post 16 by NorthernShaolin."}
   - {teacher: "ye-yuting", student: "wong-jack-man", kind: "student", source: "kfm-whats-the-difference", note: "Post 24 by NorthernShaolin."}
-  - {teacher: "zhen-xu", student: "shi-degen", kind: "student", source: "kfm-xin-yi-ba", note: "Post 54 by Sal_Canzonieri."}
+  - {teacher: "shi-chenxu", student: "shi-degen", kind: "student", source: "kfm-xin-yi-ba", note: "Post 54 by Sal_Canzonieri."}
   - {teacher: "zhou-you", student: "hong-zhuan", kind: "disciple", source: "kfm-shaolin-martial-arts-mamingda-cctv-10", note: "Post 6 by SPJ."}
   - {teacher: "zhao-yuan", student: "gan-fengchi", kind: "legendary", source: "kfm-decrepancy-in-bei-shaolin-history", note: "Post 1 by Sal_Canzonieri: the poster is not certain."}
   - {teacher: "richard-a-tolson", student: "gino-belfiore", kind: "student", source: "kfm-monkey-kung-fu-styles", note: "Post 31 by MonkeyKingUSA."}
@@ -2523,7 +2506,6 @@ links:
   - {teacher: "woo-chai-meng", student: "robert-hui", kind: "student", source: "kfm-woo-chai-meng-shifu-passed-away", note: "Post 6 by mickey: the poster names their own teacher."}
   - {teacher: "chan-kowk-wai", student: "roberto-baptista", kind: "student", source: "kfm-another-choy-lay-fut-question", note: "Post 34 by Charp_Chui."}
   - {teacher: "chan-kowk-wai", student: "thomas-chan", kind: "student", source: "kfm-chan-kwok-wai", note: "Post 1 by Sow_Choy."}
-  - {teacher: "chan-kowk-wai", student: "charles-duchaz", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 40 by SaekSan."}
   - {teacher: "chan-kowk-wai", student: "claudio-di-renzo", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 22 by Lokhopkuen."}
   - {teacher: "chan-kowk-wai", student: "walter-ferrisi", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 8 by cristiangomez."}
   - {teacher: "chan-kowk-wai", student: "paul-fraga", kind: "student", source: "kfm-bak-siu-lam-tun-da", note: "Post 10 by Sow_Choy."}
@@ -2547,7 +2529,6 @@ links:
   - {teacher: "frank-demaria", student: "jerry-lee", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 19 by cristiangomez."}
   - {teacher: "yan-degong", student: "yan-sansen", kind: "student", source: "kfm-decrepancy-in-bei-shaolin-history", note: "Post 6 by Sal_Canzonieri: given as a line of teachers; the poster is not certain."}
   - {teacher: "shi-deshan", student: "gene-ching", kind: "student", source: "kfm-who-here-has-actually-trained-with", note: "Post 1 by GeneChing: the poster names their own teacher."}
-  - {teacher: "john-h-ervin-jr", student: "gino-belfiore", kind: "student", source: "kfm-17-annual-great-lakes-kung-fu", note: "Post 37 by ginosifu: the poster names their own teacher."}
   - {teacher: "yan-fei", student: "gene-ching", kind: "student", source: "kfm-who-s-going-to-berkeley-cmat", note: "Post 79 by GeneChing."}
   - {teacher: "feeman-ong", student: "don-niam", kind: "student", source: "kfm-praying-mantis-skills", note: "Post 13 by Sifu_Darkfist."}
   - {teacher: "kim-wong-feng", student: "franco-testini", kind: "student", source: "kfm-yanfan-franco-testini", note: "Post 51 by GeneChing: the post quotes or cites another text."}
@@ -2563,8 +2544,8 @@ links:
   - {teacher: "jerry-lee", student: "claudio-di-renzo", kind: "student", source: "kfm-choy-lay-fut-footwork-drills-and", note: "Post 16 by kai_men."}
   - {teacher: "jerry-lee", student: "horacio-di-renzo", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 24 by cristiangomez."}
   - {teacher: "jerry-lee", student: "walter-ferrisi", kind: "student", source: "kfm-differences-in-bak-sil-lum", note: "Post 8 by cristiangomez."}
-  - {teacher: "shi-jiqin", student: "liu-fatai", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 22 by LFJ."}
-  - {teacher: "shi-jiqin", student: "liu-jingwen", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 22 by LFJ."}
+  - {teacher: "wu-gulun", student: "liu-fatai", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 22 by LFJ."}
+  - {teacher: "wu-gulun", student: "liu-jingwen", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 22 by LFJ."}
   - {teacher: "joe-schaefer", student: "jay-boyer", kind: "student", source: "kfm-new-sd-videos-at-shaolin-center", note: "Post 62 by ninthdrunk."}
   - {teacher: "joe-schaefer", student: "ryan-howard", kind: "student", source: "kfm-shaolin-do-and-san-soo", note: "Post 38 by CaptinPickAxe: given as a line of teachers."}
   - {teacher: "joe-schaefer", student: "jason-bratcher", kind: "student", source: "kfm-final-report-thank-you-all", note: "Post 2 by a poster whose name the forum has lost: the poster names their own teacher."}
@@ -2598,7 +2579,6 @@ links:
   - {teacher: "sin-kwang-the", student: "ricky-pickens", kind: "student", source: "kfm-is-ng-family-style-real", note: "Post 31 by MasterKiller: the post quotes or cites another text."}
   - {teacher: "t-y-wong", student: "lee-burchfield", kind: "student", source: "kfm-seeking-info-on-t-y-wong-2", note: "Post 11 by Kin_Mon."}
   - {teacher: "t-y-wong", student: "scott-leslie", kind: "student", source: "kfm-seeking-info-on-t-y-wong-2", note: "Post 11 by Kin_Mon: the poster names their own teacher."}
-  - {teacher: "t-y-wong", student: "robert-richtor", kind: "student", source: "kfm-seeking-info-on-t-y-wong", note: "Post 2 by 5thBrother: the post quotes or cites another text."}
   - {teacher: "t-y-wong", student: "noel-obrien", kind: "student", source: "kfm-bruce-lee-vs-wong-jack-man", note: "Post 557 by GeneChing: the post quotes or cites another text."}
   - {teacher: "andrew-lee", student: "kevin-miller", kind: "student", source: "kfm-who-is-your-teacher", note: "Post 8 by Nevermind."}
   - {teacher: "liu-baoshan", student: "liu-haichao", kind: "informal", source: "kfm-songshan-shaolin-lyrics-xiaohongquan", note: "Post 30 by GeneChing: the post quotes or cites another text."}
@@ -2620,13 +2600,13 @@ links:
   - {teacher: "wang-xinde", student: "ji-chunhua", kind: "student", source: "kfm-wang-xinde-and-ji-chunhua", note: "Post 1 by mickey: the post quotes or cites another text."}
   - {teacher: "shi-su-yuan", student: "jiao-hongbo", kind: "student", source: "kfm-going-to-shaolin-next-month", note: "Post 27 by GeneChing."}
   - {teacher: "wu-jian-hua", student: "wu-chanlong", kind: "student", source: "kfm-hello-everyone-new-to-group", note: "Post 8 by Shaolin_Master: the poster names their own teacher."}
-  - {teacher: "shi-deru", student: "kellen-bassette", kind: "student", source: "kfm-david-carradine-wassup-with-him", note: "Post 37 by Kellen_Bassette: the poster names their own teacher."}
+  - {teacher: "shawn-liu", student: "kellen-bassette", kind: "student", source: "kfm-david-carradine-wassup-with-him", note: "Post 37 by Kellen_Bassette: the poster names their own teacher."}
   - {teacher: "shi-de-feng", student: "brett-russell", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 38 by Shifu_Xing_Wu: the poster names their own teacher."}
   - {teacher: "robert-louie", student: "jason-vanwinkle", kind: "student", source: "kfm-other-s-kung-fu", note: "Post 48 by Fen: the poster names their own teacher."}
   - {teacher: "shi-guolin", student: "eric-hargrove", kind: "student", source: "kfm-shaolin-temple", note: "Post 96 by ngokfei: the poster names their own teacher."}
   - {teacher: "yim-po", student: "yan-jiwen", kind: "student", source: "kfm-bsl-vs-sssl-geneching-s-new", note: "Post 48 by Siu_Lum_Fighter."}
   - {teacher: "t-y-wong", student: "al-novak", kind: "student", source: "kfm-bruce-lee-vs-wong-jack-man", note: "Post 557 by GeneChing: the post quotes or cites another text."}
-  - {teacher: "shi-yanxing", student: "gene-ching", kind: "student", source: "kfm-songshan-shaolin-temple-day", note: "Post 24 by GeneChing: the poster names their own teacher."}
+  - {teacher: "ye-xinglie", student: "gene-ching", kind: "student", source: "kfm-songshan-shaolin-temple-day", note: "Post 24 by GeneChing: the poster names their own teacher."}
   - {teacher: "shi-yongxin", student: "shi-yanxu", kind: "disciple", source: "kfm-songshan-shaolin-temple-day", note: "Post 33 by GeneChing: the post quotes or cites another text."}
   - {teacher: "shi-yanwen", student: "shi-yong-ji", kind: "student", source: "kfm-so-i-just-got-back-from", note: "Post 1 by sha0lin1: the poster names their own teacher."}
   - {teacher: "zhang-qinghe", student: "shi-dejian", kind: "disciple", source: "kfm-shaolin-pao-quan-what-a-mess", note: "Post 91 by MichaBusch."}
@@ -2641,7 +2621,7 @@ links:
   - {teacher: "chen-xiuzhong", student: "gino-belfiore", kind: "student", source: "kfm-matsuda-s-monkey-dvds", note: "Post 30 by ginosifu: the poster names their own teacher."}
   - {teacher: "zhan-mo", student: "wu-gulun", kind: "legendary", source: "kfm-the-link", note: "Post 8 by LFJ: the post quotes or cites another text."}
   - {teacher: "chan-kowk-wai", student: "alex-takahashi-de-moura", kind: "student", source: "kfm-bawang-quan-in-cailifo-choy-lee", note: "Post 34 by Marcelo-RJ."}
-  - {teacher: "shi-deru", student: "mario-salazar", kind: "student", source: "kfm-mt-song-martial-arts-academy", note: "Post 11 by lee_jiaolian."}
+  - {teacher: "shawn-liu", student: "mario-salazar", kind: "student", source: "kfm-mt-song-martial-arts-academy", note: "Post 11 by lee_jiaolian."}
   - {teacher: "kwong-wing-lam", student: "gino-belfiore", kind: "student", source: "kfm-is-there-such-thing-as-a", note: "Post 33 by ginosifu: the poster names their own teacher."}
   - {teacher: "chen-tongshan", student: "gene-ching", kind: "student", source: "kfm-training-at-shaolin", note: "Post 4 by GeneChing: the poster names their own teacher."}
   - {teacher: "shi-deyang", student: "shi-xingpei", kind: "student", source: "kfm-2011-video-shaolin-forms-comp", note: "Post 8 by LFJ."}
@@ -2708,7 +2688,7 @@ links:
   - {teacher: "shi-hengjun", student: "zhu-heming", kind: "student", source: "kfm-real-shaolin", note: "Post 24 by a poster whose name the forum has lost."}
   - {teacher: "hai-deng", student: "fang-yin-lin", kind: "student", source: "kfm-info-on-haideng-fashi", note: "Post 9 by a poster whose name the forum has lost."}
   - {teacher: "hai-deng", student: "li-xing-you", kind: "student", source: "kfm-info-on-haideng-fashi", note: "Post 9 by a poster whose name the forum has lost."}
-  - {teacher: "shi-hengjun", student: "chris-kouris", kind: "disciple", source: "kfm-non-chinese-shaolin-monks", note: "Post 49 by DamoY2K."}
   - {teacher: "shi-wan-heng", student: "uwe-schwenk", kind: "student", source: "kfm-pre-1928-photos", note: "Post 10 by richard_sloan."}
   - {teacher: "shi-sufa", student: "shi-dejun", kind: "disciple", source: "kfm-shaolin-tong-bi-quan", note: "Post 120 by LFJ."}
   - {teacher: "shi-yanqing", student: "mark-steuver", kind: "student", source: "kfm-tai-zu-chang-quan-info", note: "Post 58 by GeneChing: the post quotes or cites another text."}
+  - {teacher: "ho-fatt-nam", student: "wong-kiew-kit", kind: "student", source: "kfm-wong-kiew-kits-perspective-on-hung", note: "Post 1 by a poster whose name the forum has lost: the post quotes his own answers."}
