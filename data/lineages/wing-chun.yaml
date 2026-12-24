@@ -1421,6 +1421,18 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by Bao, 10 April 2020"
     foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=28387"
     changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 20 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 523773 by iota-draconis: Wong Shun Leung taught Steven Girard."
+  - id: "ptt-bcwang-2009-04"
+    title: "[公告] 盧文錦詠春拳授拳教練現況說明 (forum post: the Lo Man Kam Wing Chun association's list of its coaches)"
+    creators: [bcwang]
+    published: "PTT MartialArts board (ptt.cc), 9 April 2009"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1239257249.A.F54.html"
+    changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-uoiea-2010-07"
+    title: "[情報] 台中一個很強的永春老師 (forum post)"
+    creators: [uoiea]
+    published: "PTT MartialArts board (ptt.cc), 14 July 2010"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1279113731.A.EF3.html"
+    changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1850,6 +1862,17 @@ people:
   - {id: "danny-chao"}
   - {id: "aaron-mckillip"}
   - {id: "steven-girard"}
+  - {id: "lu-guojing"}
+  - {id: "li-guyun"}
+  - {id: "lin-xizong"}
+  - {id: "li-yiru"}
+  - {id: "liu-dianyan"}
+  - {id: "wang-boqiang"}
+  - {id: "chen-jianxing"}
+  - {id: "huang-zijian"}
+  - {id: "wu-mingjian"}
+  - {id: "tan-huanbiao"}
+  - {id: "zhang-tingshang"}
 links:
   - {teacher: "ng-mui", student: "yim-wing-chun", kind: "legendary", source: "s2", note: "Also: S3, S6. Judkins argues the story was assembled in the 1930s or later [S2][S4]."}
   - {teacher: "yim-wing-chun", student: "leung-bok-chao", kind: "legendary", source: "s2", note: "Also: S3, S6. Taught her husband."}
@@ -2281,3 +2304,14 @@ links:
   - {teacher: "danny-chao", student: "john-simmons", kind: "student", source: "mt-introduction", note: "Post 1699583 by johnsimmons: The poster's own account; Danny Chao recently deceased (2015)."}
   - {teacher: "benny-meng", student: "aaron-mckillip", kind: "student", source: "mt-help-translation-needed", note: "Post 1322719 by Aaron McKillip: The poster's own account (\"I was a student of Master Benny Meng\"). Questioned in the same thread by Tensei85."}
   - {teacher: "wong-shun-leung", student: "steven-girard", kind: "student", source: "rsf-gm-huang-sheng-shyans-secret", note: "Post 523773 by iota-draconis: Steven Girard of Dragon Hall, London, \"a Wong Shun Leung student in Hong Kong\"."}
+  - {teacher: "lo-man-kam", student: "lu-guojing", kind: "student", source: "ptt-bcwang-2009-04", note: "Family. bcwang: Lo Man Kam's son, a coach of the association."}
+  - {teacher: "lu-guojing", student: "li-guyun", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: Trained by Lu Guojing; Hsinchu."}
+  - {teacher: "lo-man-kam", student: "lin-xizong", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: An early senior coach, listed among those taught and certified by Lo Man Kam himself; Changhua."}
+  - {teacher: "lo-man-kam", student: "li-yiru", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: An early senior coach, listed among those taught and certified by Lo Man Kam himself; Taipei."}
+  - {teacher: "lo-man-kam", student: "liu-dianyan", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: Listed among the coaches taught and certified by Lo Man Kam himself; Taipei."}
+  - {teacher: "lo-man-kam", student: "wang-boqiang", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: Listed among the coaches taught and certified by Lo Man Kam himself; Taipei."}
+  - {teacher: "lo-man-kam", student: "chen-jianxing", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: Studied with Lo Man Kam early on; promotes the style in Kaohsiung and Tainan with his consent."}
+  - {teacher: "lo-man-kam", student: "huang-zijian", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: An early senior coach, later apart from the association."}
+  - {teacher: "lin-xizong", student: "wu-mingjian", kind: "student", source: "ptt-bcwang-2009-04", note: "bcwang: Trained by Lin Xizong; Taichung."}
+  - {teacher: "chan-gar-lim", student: "tan-huanbiao", kind: "uncertain", source: "ptt-uoiea-2010-07", note: "uoiea: Said to be of the Chan Wah Shun, Chan Yiu Min, Chan Gar Lim line, without saying who taught him."}
+  - {teacher: "tan-huanbiao", student: "zhang-tingshang", kind: "student", source: "ptt-uoiea-2010-07", note: "uoiea: Head of a Wing Chun school in Taichung."}
