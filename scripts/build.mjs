@@ -875,7 +875,7 @@ const freeReads = d.reading
 
 
 // ---- Unverified charts ---------------------------------------------------------------------
-// A chart kept whole because nobody has checked it: every link as the chart draws it, each set
+// A chart nobody has checked: every link as the chart draws it that no lineage confirms yet, each set
 // against every lineage in the wiki. Nothing here enters a lineage without a second source.
 
 const charts = d.unverified.filter((c) => c.doc.id);
@@ -938,9 +938,9 @@ function chartPage({ doc: c, file }) {
 <h2>See the original</h2>
 <ul class="reads">${reads}</ul>
 <p class="sub">The chart is linked, never copied. The tree below is the wiki's own, drawn from the links the chart gives.</p>
-<p class="sub">This chart is not part of the wiki's data: it stays out of the downloadable data file, the name search and the lineages. A link marked Confirmed is drawn the same in a lineage of the wiki, from that lineage's own sources${citedCharts.has(c.id) ? ", and there it cites this chart beside them" : ""}.</p>
+<p class="sub">This chart is not part of the wiki's data: it stays out of the downloadable data file, the name search and the lineages. Links that another source confirms have moved into the lineages${citedCharts.has(c.id) ? ", where each cites this chart beside its own sources," : ""} and are no longer listed here. A link marked Confirmed has just been matched and moves next.</p>
 <h2>Who taught whom, as the chart tells it</h2>
-<p class="cmp-sum">Against all lineages in the wiki: <strong>${tally.same}</strong> links confirmed (drawn the same from other sources), <strong class="red">${tally.diff}</strong> differ, <strong>${tally.new}</strong> not drawn there, <strong>${tally.out}</strong> with a name the wiki has no page for. A link from this chart enters a lineage only when another source says the same.</p>
+<p class="cmp-sum">Against all lineages in the wiki: ${tally.same ? `<strong>${tally.same}</strong> links confirmed (drawn the same from other sources), ` : ""}<strong class="red">${tally.diff}</strong> differ, <strong>${tally.new}</strong> not drawn there, <strong>${tally.out}</strong> with a name the wiki has no page for. A link from this chart enters a lineage only when another source says the same.</p>
 ${trees}
 <h2>Sources</h2>
 <ol class="sources">${(c.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;
@@ -967,7 +967,7 @@ d.curricula.forEach(curriculumPage);
 books.forEach(bookPage);
 charts.forEach(chartPage);
 const chartList = `<ul class="reads">${charts.map(({ doc: c }) => `<li><a href="/unverified/${c.id}/">${esc(c.title)}</a>${c.hanzi ? ` <span class="hanzi">${esc(c.hanzi)}</span>` : ""} <span class="sub">${esc(c.author)}, ${esc(c.year)} · ${(c.claims ?? []).length} links</span></li>`).join("")}</ul>`;
-page("unverified", { title: "Unverified", description: "Charts of who taught whom that no second source has checked yet, kept whole with their history and set against the wiki's lineages.", body: `<h1 class="title">Unverified</h1><p class="lead">Charts of who taught whom that no second source has checked yet. Each is kept whole, with its history, and every link is set against the wiki's lineages. A link enters a lineage only when another source says the same.</p><p class="sub">Unverified charts are shown here only: they are not in the downloadable data file, the name search or the lineages.</p>${chartList}` });
+page("unverified", { title: "Unverified", description: "Charts of who taught whom, with the links no second source has confirmed yet, their history and a comparison with the wiki's lineages.", body: `<h1 class="title">Unverified</h1><p class="lead">Charts of who taught whom that no second source has checked yet. Each keeps its history and the links no other source has confirmed yet, every one set against the wiki's lineages. A link enters a lineage only when another source says the same, and then leaves this list.</p><p class="sub">Unverified charts are shown here only: they are not in the downloadable data file, the name search or the lineages.</p>${chartList}` });
 page("books", { title: "Classic texts", description: "Old books and inscriptions behind the internal martial arts: what each says about who taught whom and what was taught, checked against the text.", body: `<h1 class="title">Classic texts</h1><p class="lead">Old books and inscriptions behind the arts: what each one says about who taught whom and what was taught, checked against the text and linked, never copied.</p>${bookList}<h2>Books about the arts</h2><p class="sub">Modern studies and translations that historians and teachers cite as standard references. Each was checked at the linked page.</p>${bibList}<h2>More to read, free</h2><p class="sub">Old texts the wiki has no page for yet, free to read online: originals and translations, linked, never copied.</p><ul class="reads free-reads">${freeReads}</ul><p class="sub">Next: Huang Baijia's Internal School boxing method, each added once checked against the original.</p>` });
 
 const families = new Map();
@@ -1012,7 +1012,7 @@ const curriculaList = famOrder
   .join("");
 const lineageList = `<ul class="cols">${[...lineages].sort((a, b) => a.title.localeCompare(b.title)).map((l) => `<li><a href="/lineages/${l.id}/">${esc(l.title)}</a> <span class="sub">${(l.people ?? []).length} teachers</span></li>`).join("")}</ul>`;
 
-page("lineages", { title: "Lineages", description: `Who taught whom in ${lineages.length} martial arts, art by art. Every teacher and student link names its source.`, body: `<h1 class="title">Lineages</h1><p class="lead">Who taught whom, art by art. Every link names its source.</p>${lineageList}<h2>Unverified</h2><p class="sub">Charts no second source has checked yet, kept whole and set against these lineages.</p>${chartList}` });
+page("lineages", { title: "Lineages", description: `Who taught whom in ${lineages.length} martial arts, art by art. Every teacher and student link names its source.`, body: `<h1 class="title">Lineages</h1><p class="lead">Who taught whom, art by art. Every link names its source.</p>${lineageList}<h2>Unverified</h2><p class="sub">Charts no second source has checked yet: their unconfirmed links, set against these lineages.</p>${chartList}` });
 page("curricula", { title: "Curricula", description: `Outlines of what ${d.curricula.length} martial arts teach: names of practices in groups, from named sources.`, body: `<h1 class="title">Curricula</h1><p class="lead">Outlines of what each art teaches: names of practices in groups, from named sources, without amounts.</p>${curriculaList}` });
 
 const byLetter = new Map();
