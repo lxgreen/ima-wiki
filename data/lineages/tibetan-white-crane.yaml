@@ -63,6 +63,26 @@ sources:
     published: "HK01, 武備志, 2017-10-27"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/128999/%E5%BB%A3%E6%9D%B1%E5%8D%81%E8%99%8E-%E7%8E%8B%E9%9A%B1%E6%9E%97"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "kfm-the-truth-about-chan-tai-sam"
+    title: "The Truth About Chan Tai Sam"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Shaolin_Thunder, 18 August 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/the-truth-about-chan-tai-sam/37121"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 14 by lkfmdc: Chan Tai San taught Paul Vizzio."
+  - id: "kfm-hop-ga-kicks-attn-diego"
+    title: "Hop Ga kicks/ attn: diego"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by jdhowland, 13 June 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/hop-ga-kicks-attn-diego/46081"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 28 by htowndragon: David Chin taught Tony Galvin; post 5 by jdhowland: Wong Lam Hoi taught Ng Yim-ming."
+  - id: "kfm-anyone-changed-from-a-longer-ranged"
+    title: "Anyone changed from a \"longer ranged\" MA to Wing Chun?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 23 October 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/anyone-changed-from-a-longer-ranged-ma-to-wing-chun/3550"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 24 by a poster whose name the forum has lost: Luk Chi Fu taught Samuel Kwok."
+  - id: "kfm-tibetan-kung-fu-styles"
+    title: "Tibetan Kung Fu Styles"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 4 April 2000"
+    foundAt: "https://forum.kungfumagazine.com/t/tibetan-kung-fu-styles/15599"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 47 by a poster whose name the forum has lost: Quentin Fong taught Bryant Fong."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -115,6 +135,9 @@ people:
   - {id: "kuang-zui-han"}
   - {id: "tan-min"}
   - {id: "hong-xi-guan"}
+  - {id: "paul-vizzio"}
+  - {id: "samuel-kwok"}
+  - {id: "bryant-fong"}
 links:
   - {teacher: "wong-lam-hoi", student: "ng-chien-ho", kind: "student", source: "mt-the-essence-of-your-kung", note: "A lesser-known student; training brother of Ng Siu Chung."}
   - {teacher: "ng-siu-chung", student: "luk-chi-fu", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Named one of the \"Three Fus\", his senior disciples [wp-tibetan-white-crane]."}
@@ -154,3 +177,8 @@ links:
   - {teacher: "wu-jian-hua", student: "kuang-zui-han", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Poster's lineage chart."}
   - {teacher: "tan-min", student: "huang-lin-kai", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Huadu Hong Jia Quan line: Hong Xi Guan, Tan Min, Huang Lin Kai."}
   - {teacher: "hong-xi-guan", student: "tan-min", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Huadu Hong Jia Quan line, as the poster gives it."}
+  - {teacher: "chan-tai-san", student: "paul-vizzio", kind: "student", source: "kfm-the-truth-about-chan-tai-sam", note: "Post 14 by lkfmdc: One of the Fu Jow Pai people who studied with him, by the account of his student David Ross."}
+  - {teacher: "david-chin", student: "tony-galvin", kind: "student", source: "kfm-hop-ga-kicks-attn-diego", note: "Post 28 by htowndragon: Trained with him, and with George Long and Ng Yim-ming."}
+  - {teacher: "luk-chi-fu", student: "samuel-kwok", kind: "student", source: "kfm-anyone-changed-from-a-longer-ranged", note: "Post 24 by a poster whose name the forum has lost: His uncle on his mother's side; before he took up Wing Chun."}
+  - {teacher: "quentin-fong", student: "bryant-fong", kind: "student", source: "kfm-tibetan-kung-fu-styles", note: "Family. Post 47 by a poster whose name the forum has lost: His uncle."}
+  - {teacher: "wong-lam-hoi", student: "ng-yim-ming", kind: "student", source: "kfm-hop-ga-kicks-attn-diego", note: "Post 5 by jdhowland."}

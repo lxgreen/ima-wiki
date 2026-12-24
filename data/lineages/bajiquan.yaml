@@ -499,6 +499,21 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 22 August 2012"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1345630483.A.9F7.html"
     changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "kfm-zhao-bao-tai-qi-quan"
+    title: "Zhao Bao Tai Qi Quan"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 15 January 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/zhao-bao-tai-qi-quan/3778"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 27 by RAF: Li Jinglin taught Zhang Xiangwu."
+  - id: "kfm-the-smartest-living-martial-artist"
+    title: "The smartest living martial artist."
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by rogue, 4 December 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/the-smartest-living-martial-artist/34458"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 11 by SPJ: Li Shuwen taught Ma Yingtu."
+  - id: "kfm-baji-2"
+    title: "Baji?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by sanchezero, 26 February 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/baji/9866"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2 by RAF: Li Shuwen taught Zhou Shude."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -843,3 +858,6 @@ links:
   - {teacher: "pan-wenxue", student: "xiao-hecheng", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote."}
   - {teacher: "liu-yunqiao", student: "jin-liyan", kind: "student", source: "ptt-a78615-2016-12", note: "a78615: Quoted report: among the first instructors Liu Yunqiao trained for the presidential guard (1978), studied with him until his death and followed him as bajiquan instructor."}
   - {teacher: "liu-nanyan", student: "wang-zhixun", kind: "student", source: "ptt-rionsan-2012-08", note: "rionsan: Class notice naming the coach's teachers (Wutan)"}
+  - {teacher: "li-jinglin", student: "zhang-xiangwu", kind: "student", source: "kfm-zhao-bao-tai-qi-quan", note: "Post 27 by RAF: The poster's own lineage of Yang taijiquan and sword."}
+  - {teacher: "li-shuwen", student: "ma-yingtu", kind: "student", source: "kfm-the-smartest-living-martial-artist", note: "Post 11 by SPJ."}
+  - {teacher: "li-shuwen", student: "zhou-shude", kind: "student", source: "kfm-baji-2", note: "Post 2 by RAF: From an article the poster quotes: he already practised pigua."}

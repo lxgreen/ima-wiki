@@ -51,6 +51,11 @@ sources:
     published: "Chinese sports intangible heritage database (Shenzhen University)"
     foundAt: "https://fy.szu.edu.cn/fyxm/xmlb/wsl/lsm.htm"
     changes: "Read on 2026-12-23. Facts only; the text stays on the site."
+  - id: "kfm-lan-shou-quan"
+    title: "Lan Shou Quan"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by fragbot, 4 October 2003"
+    foundAt: "https://forum.kungfumagazine.com/t/lan-shou-quan/23236"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 4 by GeneChing: Liu Wanfu taught Scott Jensen."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship."
@@ -82,6 +87,7 @@ people:
   - {id: "susan-matthews", note: "Living."}
 
   - {id: "wu-zhenlong"}
+  - {id: "scott-jensen"}
 links:
   - {teacher: "wang-haishan", student: "li-zhaoxin", kind: "student", source: "kaimen-lan-shou"}
   - {teacher: "wang-haishan", student: "wang-chunhe", kind: "student", source: "kaimen-lan-shou"}
@@ -93,3 +99,4 @@ links:
   - {teacher: "ho-bienquan", student: "george-xu", kind: "student", source: "wacima-george-xu", note: "Lan Shou and push hands."}
   - {teacher: "george-xu", student: "susan-matthews", kind: "student", source: "sm-about", note: "Lan Shou and Chen taiji."}
   - {teacher: "zhang-wenzhong", student: "wu-zhenlong", kind: "disciple", source: "szu-lanshoumen", note: "Founded a martial arts school in Xingtai in the 1980s."}
+  - {teacher: "liu-wanfu", student: "scott-jensen", kind: "student", source: "kfm-lan-shou-quan", note: "Post 4 by GeneChing: From an article by Jane Hallander."}

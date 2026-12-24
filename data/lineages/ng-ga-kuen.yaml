@@ -51,6 +51,16 @@ sources:
     published: "CFW Enterprises"
     foundAt: "https://archive.org/details/inside-kung-fu-vol.-17-no.-9"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "kfm-can-anybody-tell-me-somthing-about"
+    title: "Can anybody tell me somthing about this"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 8 November 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/can-anybody-tell-me-somthing-about-this/791"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 5 by a poster whose name the forum has lost: Ark Yuey Wong taught Carl Totten."
+  - id: "kfm-ark-yuey-wong-list-of-lineage"
+    title: "Ark Yuey Wong- list of lineage/style holders?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by zhangxihuan, 14 May 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/ark-yuey-wong-list-of-lineage-style-holders/39869"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Vajramusti: Ark Yuey Wong taught Pete Robinson; post 28 by Jim_Anestasi: Jim Anestasi taught Ralph Shun; post 23 by kal: Ralph Shun taught James McNeil."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -79,6 +89,7 @@ people:
   - {id: "gary-steuer"}
   - {id: "louis-mo"}
   - {id: "jim-anastasi"}
+  - {id: "pete-robinson"}
 links:
   - {teacher: "ark-yuey-wong", student: "haumea-lefiti", kind: "student", source: "mt-splashing-hands", note: "He knew the \"Splashing Hands\" system from Taiwan before. Also: mt-question-of-lineag."}
   - {teacher: "haumea-lefiti", student: "douglas-wong", kind: "student", source: "mt-splashing-hands", note: "\"For a time.\""}
@@ -97,3 +108,7 @@ links:
   - {teacher: "ark-yuey-wong", student: "gary-steuer", kind: "student", source: "kfm-ng-ga-kuen", note: "An indoor student with a teaching certificate. Also: kfm-."}
   - {teacher: "ark-yuey-wong", student: "louis-mo", kind: "student", source: "kfm-ark-yuey-wong-list-of"}
   - {teacher: "ark-yuey-wong", student: "jim-anastasi", kind: "student", source: "ikf-1990-11", note: "Also in that first group, as Ron Shewmaker's letter says."}
+  - {teacher: "ark-yuey-wong", student: "carl-totten", kind: "student", source: "kfm-can-anybody-tell-me-somthing-about", note: "Post 5 by a poster whose name the forum has lost: Trained him in the 1960s, by the account of a student of Totten."}
+  - {teacher: "ark-yuey-wong", student: "pete-robinson", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 9 by Vajramusti: Student for many years."}
+  - {teacher: "jim-anestasi", student: "ralph-shun", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 28 by Jim_Anestasi: Taught by him as well as by Ark Yuey Wong, by the teacher's own account."}
+  - {teacher: "ralph-shun", student: "james-mcneil", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 23 by kal: After Haumea Lefiti's death, by the account of his student."}
