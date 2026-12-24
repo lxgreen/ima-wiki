@@ -1,0 +1,79 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: yau-kung-mun
+name: Yau Kung Mun
+alsoKnownAs: ["Yau Kung Moon", "YKM"]
+family: Southern arts
+summary: "Ha Hon Hung's school as its members describe it: internal sets he is said to have had from the monk Tit Yan, with Bak Mei and Hung Gar forms as the foundation. The lists are partial."
+taughtIn:
+  - {lineage: bak-mei-lung-ying, person: ha-hon-hung}
+sources:
+  - {kind: forum, title: "YAU KUNG MUN,DRAGON,BAK MEI, MANTIS & BFP similarities", by: "a member whose name the forum has lost (Kung Fu Magazine forum, post 16)", year: 2000, url: "https://forum.kungfumagazine.com/t/yau-kung-mun-dragon-bak-mei-mantis-bfp-similarities/869/16"}
+  - {kind: forum, title: "Are the hakka arts compatible with the internal arts?", by: "fiercest_tiger (Kung Fu Magazine forum, post 2)", year: 2003, url: "https://forum.kungfumagazine.com/t/are-the-hakka-arts-compatible-with-the-internal-arts/18783/2"}
+  - {kind: forum, title: "Yau Kung Moon?", by: "Shaolin_Master (Kung Fu Magazine forum, post 10)", year: 2003, url: "https://forum.kungfumagazine.com/t/yau-kung-moon/20565/10"}
+  - {kind: forum, title: "Yau Kung Mun Website?", by: "fiercest_tiger (Kung Fu Magazine forum, post 59)", year: 2002, url: "https://forum.kungfumagazine.com/t/yau-kung-mun-website/13634/59"}
+  - {kind: forum, title: "weapons vs the li ga gunn?", by: "fiercest_tiger (Kung Fu Magazine forum, post 19)", year: 2002, url: "https://forum.kungfumagazine.com/t/weapons-vs-the-li-ga-gunn/13400/19"}
+  - {kind: forum, title: "Pak Mei Question", by: "extrajoseph (Kung Fu Magazine forum, post 50)", year: 2003, url: "https://forum.kungfumagazine.com/t/pak-mei-question/18503/50"}
+  - {kind: forum, title: "Bak Mei Yau Kung Mun", by: "fiercest_tiger (Kung Fu Magazine forum, post 18)", year: 2002, url: "https://forum.kungfumagazine.com/t/bak-mei-yau-kung-mun/12851/18"}
+sections:
+  - name: "Beginner and intermediate forms"
+    sources: [1]
+    items:
+      - "Tung Jee Kuen"
+      - "Sup Jee Kuen"
+      - "Ying Ching Kuen"
+      - "Sech Zee Kuen (Dai Sup Jee Kuen)"
+      - "Sum Mun Baqua"
+      - "Look Hup Kuen"
+      - "Day Sut Kuen"
+      - "Say Mun Baqua Kuen"
+      - "Sum Mun Kuen"
+      - "Ly Jik Bo Kuen"
+  - name: "Internal sets"
+    sources: [2, 3]
+    note: "The first is said to be for health, the second for fighting, the third for inner strength."
+    items:
+      - "Yau Kung Sup Baat Serng Toy Jeurng (18 Double Pushing Palms)"
+      - "Fighting form"
+      - "Lion Rolling the Ball"
+      - "Soft Skill Matching Hands (two-person)"
+  - name: "Staff"
+    sources: [5]
+    items:
+      - "Beginning staff two-man drill"
+      - "Luk Hup Guan"
+      - "Dai Jung Guan"
+      - "Ng Ma Gwa Choy Guan (Five Horses Return to the Stable)"
+  - name: "Other weapons"
+    sources: [3, 4]
+    items:
+      - "Luk Hop Plum Blossom Left Sided Spear"
+      - "Six Coordinations Sword"
+      - "Single Waist Broadsword"
+      - "Nine Rings Long Handled Broadsword"
+      - "Three-section staff"
+      - "Double broadswords"
+      - "Double daggers"
+      - "Double butterfly swords"
+      - "Bench"
+      - "Double hooks"
+      - "Double axes"
+      - "Nine-section whip"
+      - "Tiger fork"
+      - "Kwan Dao"
+      - "Monk's spade"
+      - "Double-ended spear"
+  - name: "Shown by Ha Hon Hung's school in Guangzhou in 1935"
+    sources: [6]
+    note: "From the programme of a provincial meet, as the poster copies it from a book."
+    items:
+      - "Ng Ying Kuen"
+      - "Seg Si Sup Ji Kuen"
+      - "Sup Ji Yink Jow Kuen"
+      - "Darn Do"
+      - "Sarm Mun Ba Gua"
+      - "Ching Lung Gim"
+      - "Soong Bang Gwai"
+      - "Sai Mun Ba Gwa"
+      - "Omei Lok Hop Mui Fa Cheung"
+      - "Hoe Gee Seung Do"

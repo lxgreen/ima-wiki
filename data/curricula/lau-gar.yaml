@@ -1,0 +1,33 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lau-gar
+name: Lau Gar
+alsoKnownAs: ["Liu Jia Quan", "Lau Gar Kuen"]
+family: Southern arts
+summary: "Two arts share the name. One is the Lau family fist of Guangdong; the other is the syllabus Jeremy Yau teaches in Britain, whose forms have other names."
+taughtIn:
+  - {lineage: lau-gar, person: lam-sam-ngan}
+  - {lineage: lau-gar, person: jeremy-yau}
+sources:
+  - {kind: forum, title: "Guangdong 5 Southern Families Systems", by: "a member whose name the forum has lost (Kung Fu Magazine forum, post 1)", year: 2000, url: "https://forum.kungfumagazine.com/t/guangdong-5-southern-families-systems/872/1"}
+  - {kind: forum, title: "Lau-Gar Kung Fu", by: "DarthGorn (Kung Fu Magazine forum, post 60)", year: 2001, url: "https://forum.kungfumagazine.com/t/lau-gar-kung-fu/7615/60"}
+sections:
+  - name: "Guangdong forms"
+    sources: [1]
+    items:
+      - "Siu Yun Tin (Xiao Yun Tian)"
+      - "Dai Yun Tin (Da Yun Tian)"
+      - "Sup Kuen (Shi Quan)"
+      - "Ng Ying Kuen (Wu Xing Quan)"
+      - "Tin Bin (Tian Bian)"
+      - "Bat Do Gung (Ba Tu Gong)"
+  - name: "Jeremy Yau's syllabus in Britain"
+    sources: [2]
+    items:
+      - "Kay Boon Sau Fa"
+      - "Jorn Sau"
+      - "Charp Choi"
+      - "Far Kuin"
+      - "Fai Loong Gee"
+      - "Lau Gar Luk Hup Kuin"
+      - "Bac Pye Jurn"

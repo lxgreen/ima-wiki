@@ -1,0 +1,44 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: tibetan-white-crane
+name: Tibetan White Crane
+hanzi: 白鶴派
+alsoKnownAs: ["Pak Hok Pai", "Bak Hok Pai", "Baahk Hok Pai"]
+family: Southern arts
+summary: "The hand sets of the White Crane branch set up by Ng Siu-chung. After his death the branches went their own ways; a few sets are common to all, others belong to some."
+taughtIn:
+  - {lineage: tibetan-white-crane, person: ng-siu-chung}
+  - {lineage: tibetan-white-crane, person: luk-chi-fu}
+sources:
+  - {kind: forum, title: "ATTN: LKFMDC, Question for you.", by: "lkfmdc (Kung Fu Magazine forum, post 16)", year: 2004, url: "https://forum.kungfumagazine.com/t/attn-lkfmdc-question-for-you/27461/16"}
+  - {kind: forum, title: "Wite Crane form taught by Gin Foon Mark??", by: "jdhowland (Kung Fu Magazine forum, post 2)", year: 2012, url: "https://forum.kungfumagazine.com/t/wite-crane-form-taught-by-gin-foon-mark/53791/2"}
+sections:
+  - name: "Sets the branches share"
+    sources: [1]
+    note: "The poster notes that the same names can hold quite different sets."
+    items:
+      - "Luk Lik Kyuhn (Six Powers)"
+      - "Chut Yip Bouh (Exit and Enter Step)"
+      - "Tit Lin Kyuhn (Iron Chain)"
+      - "Siu Nhg Yihng Kyuhn (Lesser Five Animals)"
+      - "Tin Gong Kyuhn (Heaven Set)"
+      - "Lo Han Kyuhn"
+      - "Min Loi Jam Kyuhn (Needle in Cotton)"
+  - name: "Sets of some branches"
+    sources: [1]
+    items:
+      - "Siu Gam Gong Kyuhn (Lesser Diamond)"
+      - "Dai Gam Gong Kyuhn (Greater Diamond)"
+      - "Dai Nhg Yihng Kyuhn (Greater Five Animals)"
+      - "Kahn Na Sau Kyuhn (Seizing Hand)"
+      - "Jui Baat Sin Kyuhn (Eight Drunken Immortals)"
+      - "Jui Lo Han Kyuhn (Drunken Lo Han)"
+      - "Lo Han Chut Dong Kyuhn (Lo Han Exits the Cave)"
+      - "Guaai Jih Kyuhn"
+      - "Lo Han Yi Sahp Sae Jaang Kyuhn (Lo Han 24 Elbows)"
+      - "Jui Gam Gong Kyuhn (Drunken Diamond)"
+  - name: "Also taught by Luk Chi Fu"
+    sources: [2]
+    items:
+      - "Dei Saht (Ground Striking)"
+      - "Baahk Hok Kyuhn (White Crane Fists)"

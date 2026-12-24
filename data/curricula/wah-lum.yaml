@@ -1,0 +1,98 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: wah-lum
+name: Wah Lum Praying Mantis
+alsoKnownAs: ["Wah Lum Tam Tui Northern Praying Mantis", "Hua Lin Tang Lang"]
+family: Northern arts
+summary: "Lee Kwan Shan's mix of family Tam Tui and Praying Mantis, and the larger set list taught by his student's student Chan Poi in America. Members disagree on who made the numbered forms."
+taughtIn:
+  - {lineage: praying-mantis, person: lee-kwan-shan}
+  - {lineage: praying-mantis, person: chan-poi}
+sources:
+  - {kind: forum, title: "8 chain punch of Wah Lum Mantis", by: "Tainan_Mantis (Kung Fu Magazine forum, post 42)", year: 2004, url: "https://forum.kungfumagazine.com/t/8-chain-punch-of-wah-lum-mantis/25597/42"}
+  - {kind: forum, title: "Master Zamora's Wah Lum Forms?", by: "ngokfei (Kung Fu Magazine forum, post 3)", year: 2013, url: "https://forum.kungfumagazine.com/t/master-zamoras-wah-lum-forms/55099/3"}
+  - {kind: forum, title: "write a list of wah lum forms that you know", by: "18elders (Kung Fu Magazine forum, post 3)", year: 2003, url: "https://forum.kungfumagazine.com/t/write-a-list-of-wah-lum-forms-that-you-know/24330/3"}
+sections:
+  - name: "Lee Kwan Shan's older forms"
+    sources: [1]
+    note: "As an elder of the line gave them to the poster."
+    items:
+      - "Bung Bo (Big Mantis)"
+      - "Lan Jeet"
+      - "Baht Zhao"
+      - "Tam Toy"
+      - "Lin Wahn Jurng"
+      - "Teet Bay Sow (Iron Door Bolt, Little Mantis)"
+      - "Dai Fan Che"
+      - "Yat Lo Lin Wahn Tam Toy"
+      - "Yee Lo Lin Wahn Tam Toy"
+      - "Saam Lo Lin Wahn Tam Toy"
+      - "Yau Ling Kuen"
+      - "Yin Ji Chuen Lum"
+  - name: "Chan Poi's school, hand forms"
+    sources: [2, 3]
+    note: "From the school's 1983 curriculum, as copied by the poster, and a former teacher's list. Big and Little Mantis are named above."
+    items:
+      - "16 Hands (Sup Bat Sau)"
+      - "Little Open Gate (Siu Moon)"
+      - "Wah Lum First Form"
+      - "Straight Form (Jik Kuen)"
+      - "Seven Kicks (Chut Guerk)"
+      - "Wah Lum Second Form"
+      - "18 Elbows (Sub Bat Dong)"
+      - "Two Person Form (Yee Yan Kuen)"
+      - "Wah Lum Fourth Form"
+      - "36 Hands (Sam Sup Lok Sau)"
+      - "Leopard Form (Pao Kuen)"
+      - "Lo Han Kuen"
+      - "Wah Lum Third Form"
+      - "Buddha Palm (Fut Jeung)"
+      - "Fan Cha Kuen"
+      - "Wah Lum Fifth Form"
+      - "Wah Lum Sixth Form"
+      - "Say Lok"
+      - "Little Fan Cha"
+      - "Lok Low"
+  - name: "Chan Poi's school, advanced sets"
+    sources: [2, 3]
+    items:
+      - "Drunken Form (Jui Yan Kuen)"
+      - "Swallow Fist (Ngan Kuen)"
+      - "Plum Flower (Mui Fah Kuen)"
+      - "Six Corners (Lok Gok Kuen)"
+      - "18 Kicks (Sup Bat Guerk)"
+      - "18 Locking Hands (Sup Bat Sau Sou)"
+      - "Tin Fong Fingers (Tin Fong Ji)"
+      - "So Lo Sow"
+      - "Mantis Exits the Cave (Tong Long Chut Dong)"
+      - "Soft Form (Min Kuen)"
+  - name: "Weapons"
+    sources: [3]
+    items:
+      - "16 Style Stick"
+      - "Right Hand Stick"
+      - "Basic Stick"
+      - "Yin Hand Stick"
+      - "Plum Flower Stick"
+      - "Double daggers"
+      - "Single broadsword"
+      - "Double broadsword"
+      - "Flute"
+      - "Spear"
+      - "Gim"
+      - "Nine Ring Long Handle Sword"
+      - "Nine Ring Short Sword"
+      - "Master Stick"
+      - "Three-section stick"
+      - "Double hook"
+      - "Yin Chin Broadsword"
+      - "Fan"
+      - "Double axe"
+      - "Kwan Do"
+      - "Tiger fork"
+      - "Butterfly knives"
+      - "Army Sword"
+      - "Di So Gee"
+      - "Fire wheels"
+      - "Whip chain"
+      - "Rope dart"

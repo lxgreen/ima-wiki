@@ -1,0 +1,68 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lama-pai
+name: Lama Pai
+hanzi: 喇嘛派
+alsoKnownAs: ["Lion's Roar"]
+family: Southern arts
+summary: "The hand sets and basic fists of Chan Tai San's Lama Pai, in the three levels a student's post gives. White Crane and Hop Gar, its sister branches, have outlines of their own."
+taughtIn:
+  - {lineage: tibetan-white-crane, person: chan-tai-san}
+sources:
+  - {kind: forum, title: "question for coach ross", by: "lkfmdc (Kung Fu Magazine forum, post 4)", year: 2007, url: "https://forum.kungfumagazine.com/t/question-for-coach-ross/41932/4"}
+  - {kind: forum, title: "lkfmc", by: "lkfmdc (Kung Fu Magazine forum, post 2)", year: 2002, url: "https://forum.kungfumagazine.com/t/lkfmc/8474/2"}
+sections:
+  - name: "Basic fists"
+    sources: [2]
+    items:
+      - "Gwa Choih"
+      - "Kahp Choih"
+      - "Paau Choih"
+      - "Bin Choih"
+      - "Chyuhn Choih"
+      - "Gok Choih"
+      - "So Choih"
+      - "Cham Choih"
+      - "Pek Choih"
+      - "Jong Choih"
+      - "Jit Fu Choih"
+      - "Faan Paau Choih"
+      - "Pak Yik Paau"
+      - "Chyuhn Sam Choih"
+      - "Jyuhn Choih"
+      - "Chaap Choih"
+      - "Laahng Choih"
+      - "Jyu Geng Choih"
+  - name: "Beginner hand sets"
+    sources: [1]
+    items:
+      - "Sahp Jih Kyuhn (Cross Pattern)"
+      - "Sahp Jih Kau Dau (Cross Pattern Trapping Strike)"
+      - "Sahp Jih Fuk Luhng Kyuhn (Cross Pattern Subduing a Dragon)"
+      - "Chat Sing Kyuhn (Seven Stars)"
+      - "Chut Yip Bouh (In and Out Stepping)"
+      - "Yun Tan Fuk Fu (Yun Tan Subdues a Tiger)"
+  - name: "Intermediate hand sets"
+    sources: [1]
+    items:
+      - "Siu Lo Han (Lesser Lo Han)"
+      - "Siu Gam Gong (Lesser Diamond)"
+      - "Dat Mo Kyuhn"
+      - "Lin Waan Teui (Continuous Kicks)"
+      - "Nhg Yihng Kyuhn (Five Animals)"
+      - "Gow Jih Lin Waan (Nine Sons Continuous)"
+      - "Tin Maahng Deih Saat (Heaven's Net Ground Fighting)"
+      - "Lo Han Fuk Fu (Lo Han Subdues a Tiger)"
+  - name: "Advanced hand sets"
+    sources: [1]
+    items:
+      - "Lo Han Jeung Kyuhn (Lo Han Palm)"
+      - "Fu Hok Seung Daau (Tiger and Crane Battle)"
+      - "Gam Gong Deih Saat (Diamond Ground Fighting)"
+      - "Deih Maang Deih Saat (Earth's Net Ground Fighting)"
+      - "Dai Lo Han (Greater Lo Han)"
+      - "Dai Gam Gong (Greater Diamond)"
+      - "Chat Sahp Yi Tin Maang Deih Saat (72 Heavenly Net Ground Fighting)"
+      - "Lo Han Teui (Lo Han Kicks)"
+      - "Batt Duhn Go Sau (Eight Section Advanced Hand)"
+      - "Sahp Duhn Go Sau (Ten Section Advanced Hand)"

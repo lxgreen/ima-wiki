@@ -1,0 +1,29 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: hop-gar
+name: Hop Gar
+hanzi: 俠家拳
+alsoKnownAs: ["Hop Ga", "Hap Gar"]
+family: Southern arts
+summary: "Hop Gar, the sister branch of Lama Pai and White Crane, in two short lists: the Deng family's four sets, and the sets of a school that teaches Hop Gar beside White Crane."
+taughtIn:
+  - {lineage: tibetan-white-crane, person: sing-lung}
+sources:
+  - {kind: forum, title: "Lama Pai, Hop Gar, Bak Hok", by: "RisingCrane (Kung Fu Magazine forum, post 217)", year: 2010, url: "https://forum.kungfumagazine.com/t/lama-pai-hop-gar-bak-hok/49491/217"}
+  - {kind: forum, title: "Bak Hok Pai", by: "Jon Moore (Kung Fu Magazine forum, post 138)", year: 2001, url: "https://forum.kungfumagazine.com/t/bak-hok-pai/1536/138"}
+sections:
+  - name: "Deng family sets"
+    sources: [1]
+    note: "Siu Dat Mo is taught first and Dai Law Horn last."
+    items:
+      - "Siu Dat Mo (Gum Gong Kune)"
+      - "Siu Law Horn"
+      - "Tiger and Crane"
+      - "Dai Law Horn"
+  - name: "Jon Moore's school"
+    sources: [2]
+    items:
+      - "Chyrn Why Kuen (Blind Man)"
+      - "Sim Bo Dan Ji (Nomad)"
+      - "Hop Gar Kuen"
+      - "Lion"

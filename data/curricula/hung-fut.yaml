@@ -1,0 +1,55 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: hung-fut
+name: Hung Fut
+alsoKnownAs: ["Hung Fut Pai"]
+family: Southern arts
+summary: "A joining of Hung Kuen and Fut Gar. The names come from members of two branches, one of them passing on a Hong Kong association's page, so the lists overlap."
+taughtIn:
+  - {lineage: shaolin, person: tai-yim}
+sources:
+  - {kind: forum, title: "Mang Fu Ha Sahn ?", by: "brothernumber9 (Kung Fu Magazine forum, post 33)", year: 2002, url: "https://forum.kungfumagazine.com/t/mang-fu-ha-sahn/8750/33"}
+  - {kind: forum, title: "Hung Fut", by: "secretgecko (Kung Fu Magazine forum, post 99)", year: 2007, url: "https://forum.kungfumagazine.com/t/hung-fut/39494/99"}
+  - {kind: forum, title: "Hung Fut Vids", by: "brothernumber9 (Kung Fu Magazine forum, post 14)", year: 2006, url: "https://forum.kungfumagazine.com/t/hung-fut-vids/37538/14"}
+  - {kind: forum, title: "CMA and axe fighting", by: "brothernumber9 (Kung Fu Magazine forum, post 33)", year: 2007, url: "https://forum.kungfumagazine.com/t/cma-and-axe-fighting/39807/33"}
+  - {kind: forum, title: "Tai Yim & Hung Fut", by: "a member whose name the forum has lost (Kung Fu Magazine forum, post 35)", year: 2001, url: "https://forum.kungfumagazine.com/t/tai-yim-hung-fut/1472/35"}
+sections:
+  - name: "Forms in brothernumber9's branch"
+    sources: [1]
+    items:
+      - "Mang Fu Ha Sahn"
+      - "Linh Wan Kow Da Kuen"
+      - "Dai Mm Ying Kuen"
+      - "Siu Mm Ying Kuen"
+      - "Say Fung Kuen"
+      - "Dai Lohan Kuen"
+      - "Double Tiger"
+      - "Tiger-Leopard"
+      - "Iron Tendon"
+      - "One Arm Form"
+  - name: "Core forms by generation"
+    sources: [2]
+    note: "As the poster passes on the Hong Kong page, which credits each to one of the grandmasters."
+    items:
+      - "Five Animal Form"
+      - "Iron Wire Form"
+      - "Sup Gee Kuen (Cross Fist)"
+      - "Transfer Incense Pile Palm Gung"
+      - "Hung Fist Buddha Palm"
+      - "Drunken Eight Immortals"
+      - "14 Elbow form"
+      - "Imitate the Four Grandmasters Fist"
+      - "Four Crippled Fist"
+      - "Bok Mo Kuen"
+  - name: "Staffs"
+    sources: [1, 2, 3]
+    items:
+      - "Hung Je Gwan (first pole set)"
+      - "Siu Fung Mo Gwan (Small Mad Devil Staff)"
+      - "Fung Mo Gwan (Mad Devil Staff)"
+      - "Chun Yung Bat Gua Gwan"
+  - name: "Axes"
+    sources: [4]
+    items:
+      - "Long double axe"
+      - "Short double axe"
