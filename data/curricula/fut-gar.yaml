@@ -1,0 +1,41 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: fut-gar
+name: Fut Gar
+alsoKnownAs: ["Fut Ga", "Fo Jia Quan"]
+family: Southern arts
+summary: "Buddhist-family fist in two lists that hardly meet: what T.Y. Wong taught in San Francisco, and a Guangzhou list from another teacher."
+taughtIn:
+  - {lineage: shaolin, person: t-y-wong}
+  - {lineage: shaolin, person: leung-tien-chiu}
+sources:
+  - {kind: forum, title: "Seeking info on T.Y Wong ( Wong Tim Yuen) or Leung Tien Chu ??", by: "NorthernShaolin, quoted by 5thBrother (Kung Fu Magazine forum, post 1)", year: 2006, url: "https://forum.kungfumagazine.com/t/seeking-info-on-t-y-wong-wong-tim-yuen-or-leung-tien-chu/34812/1"}
+  - {kind: forum, title: "Sek Gok Sum", by: "Shaolin_Master (Kung Fu Magazine forum, post 8)", year: 2002, url: "https://forum.kungfumagazine.com/t/sek-gok-sum/16211/8"}
+sections:
+  - name: "T.Y. Wong's hand sets"
+    sources: [1]
+    items:
+      - "Lin Wan Chuan (Continuous and Returning Fist)"
+      - "Mang Fur Har Shan (Tiger Descending the Mountain)"
+      - "Gul Lung Ju Hoy (Nine Dragons at Sea)"
+      - "Die Lin Wan (Big Returning Fist)"
+      - "Lung Fu Sheong Wuie (Dragon and Tiger in Conference)"
+  - name: "T.Y. Wong's weapons"
+    sources: [1]
+    items:
+      - "Double sabers"
+      - "Double swords"
+      - "Single sword"
+      - "Spear"
+      - "Twin daggers"
+      - "Single point staff"
+      - "Kwan Do"
+  - name: "Guangzhou Fut Ga"
+    sources: [2]
+    items:
+      - "Seung Fei Hu Dit (Double Flying Butterflies)"
+      - "Noi Ga Kuen (Internal Fist)"
+      - "Golden Needle Fist"
+      - "Siu Lin Wan (Small Continuous Fist)"
+      - "Dai Lin Wan (Large Continuous Fist)"
+      - "Fut Ga Tai Zi Kim (Prince Sword)"

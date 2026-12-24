@@ -1,0 +1,59 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: hak-fu-mun
+name: Hak Fu Mun
+alsoKnownAs: ["Black Tiger", "Shaolin Black Tiger", "Hak Fu Pai", "Sil Lum Hak Fu Muhn"]
+family: Southern arts
+summary: "The Black Tiger style of Su Hak Fu, one of the Ten Tigers of Canton, as a member of the Wong Cheung line describes it. Toisan Black Tiger is listed apart, from a member of that school."
+taughtIn:
+  - {lineage: hung-gar, person: su-hak-fu}
+  - {lineage: hung-gar, person: wong-cheung}
+sources:
+  - {kind: forum, title: "Sothern Kung Fu in the Southern Kung Fu Forum.", by: "jmd161 (Kung Fu Magazine forum, post 6)", year: 2003, url: "https://forum.kungfumagazine.com/t/sothern-kung-fu-in-the-southern-kung-fu-forum/22957/6"}
+  - {kind: forum, title: "Shaolin Black Tiger Front Dummy form.", by: "jmd161 (Kung Fu Magazine forum, post 1)", year: 2003, url: "https://forum.kungfumagazine.com/t/shaolin-black-tiger-front-dummy-form/23937/1"}
+  - {kind: forum, title: "Information on Black Tiger style.", by: "jmd161 (Kung Fu Magazine forum, post 10)", year: 2002, url: "https://forum.kungfumagazine.com/t/information-on-black-tiger-style/17091/10"}
+  - {kind: forum, title: "ATTN jmd161 (Hak Fu Mun in Hung Gar)", by: "jmd161 (Kung Fu Magazine forum, post 4)", year: 2007, url: "https://forum.kungfumagazine.com/t/attn-jmd161-hak-fu-mun-in-hung-gar/40874/4"}
+  - {kind: forum, title: "What style?", by: "jmd161 (Kung Fu Magazine forum, post 198)", year: 2002, url: "https://forum.kungfumagazine.com/t/what-style/13135/198"}
+  - {kind: forum, title: "Shaolin Black Tiger staff form.", by: "jmd161 (Kung Fu Magazine forum, post 1)", year: 2003, url: "https://forum.kungfumagazine.com/t/shaolin-black-tiger-staff-form/23944/1"}
+  - {kind: forum, title: "Name all your forms and styles...", by: "WinterPalm (Kung Fu Magazine forum, post 30)", year: 2004, url: "https://forum.kungfumagazine.com/t/name-all-your-forms-and-styles/29165/30"}
+  - {kind: forum, title: "Name all your forms and styles...", by: "WinterPalm (Kung Fu Magazine forum, post 91)", year: 2004, url: "https://forum.kungfumagazine.com/t/name-all-your-forms-and-styles/29165/91"}
+sections:
+  - name: "First forms"
+    sources: [1, 2]
+    items:
+      - "Hak Fu Chin Jhong (Black Tiger Front Dummy)"
+      - "Night Tiger"
+      - "Chin Na forms"
+      - "One Armed form"
+  - name: "Other hand forms"
+    sources: [1, 3, 4]
+    items:
+      - "Iron Wire"
+      - "Dragon Pek Kwar"
+      - "Monkey"
+      - "Golden Buddha"
+      - "Eight Drunken Immortals"
+      - "Kam Kong Kune"
+  - name: "Weapons"
+    sources: [4, 5, 6]
+    items:
+      - "War Cymbals"
+      - "Chinese Handcuffs"
+      - "Horse Bench"
+      - "Chopsticks and Bowl"
+      - "Kwan Do"
+      - "Lee Gar Pole"
+  - name: "Training device"
+    sources: [1]
+    items:
+      - "Nine Armed Grinder Dummy"
+  - name: "Toisan Black Tiger"
+    sources: [7, 8]
+    items:
+      - "Hak Fu Gung Lik Kuen"
+      - "Hak Fu Da Kuen"
+      - "Hak Fu Boc Hok Kuen"
+      - "Hak Fu Teet Huen Da Kuen (Iron Ring)"
+      - "Advanced Gung Lik Kuen"
+      - "Black Tiger Tail Staff"
+      - "Da Mo 12 Routines"

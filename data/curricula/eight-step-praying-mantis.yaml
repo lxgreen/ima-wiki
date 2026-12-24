@@ -1,0 +1,79 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: eight-step-praying-mantis
+name: Eight Step Praying Mantis
+hanzi: 八步螳螂
+alsoKnownAs: ["Ba Bu Tang Lang", "Babu Tanglang", "8 Step Mantis"]
+family: Northern arts
+summary: "Jiang Hualong's style as Wei Xiaotang taught it in Taiwan: a few small boxing forms, their two-person sets, and the six Zhai Yao. Weapons are given as outside the core system by one member and inside it by another."
+taughtIn:
+  - {lineage: praying-mantis, person: jiang-hualong}
+  - {lineage: praying-mantis, person: wei-xiaotang}
+sources:
+  - {kind: forum, title: "Question for 8 Step brothers about a form", by: "PaulLin (Kung Fu Magazine forum, post 13)", year: 2002, url: "https://forum.kungfumagazine.com/t/question-for-8-step-brothers-about-a-form/13545/13"}
+  - {kind: forum, title: "form name information", by: "bokfu (Kung Fu Magazine forum, post 3)", year: 2004, url: "https://forum.kungfumagazine.com/t/form-name-information/29674/3"}
+  - {kind: forum, title: "A tribute to Wei Hsiaotang", by: "Tainan_Mantis (Kung Fu Magazine forum, post 21)", year: 2003, url: "https://forum.kungfumagazine.com/t/a-tribute-to-wei-hsiaotang/18816/21"}
+  - {kind: forum, title: "Some thoughts on PM origin", by: "EARTH_DRAGON (Kung Fu Magazine forum, post 16)", year: 2001, url: "https://forum.kungfumagazine.com/t/some-thoughts-on-pm-origin/7490/16"}
+sections:
+  - name: "Hand forms"
+    sources: [1, 2]
+    items:
+      - "Seven Hands (Chi Shou)"
+      - "Little Cartwheel (Xiao Fan Che)"
+      - "Li Pi (Power Cut)"
+      - "Big Cartwheel (Da Fan Che)"
+      - "First Zhai Yao"
+      - "Second Zhai Yao"
+      - "Third Zhai Yao"
+      - "Fourth Zhai Yao"
+      - "Fifth Zhai Yao"
+      - "Sixth Zhai Yao"
+  - name: "Set outside the core order"
+    sources: [2]
+    items:
+      - "Continuing Palms (Lian Huan Zhang)"
+  - name: "Two-person sets"
+    sources: [1, 2]
+    items:
+      - "Seven Hands two-man"
+      - "Li Pi two-man"
+      - "Po An (Pi An)"
+  - name: "Weapons"
+    sources: [2]
+    note: "PaulLin counts the weapons as Wei's own, not part of the Eight Step system."
+    items:
+      - "Chun Yang Jian"
+      - "A broadsword form"
+      - "A stick form"
+  - name: "Hand methods in Wei Xiaotang's book"
+    sources: [3]
+    items:
+      - "Pa San Shou (Three Climbing Hands)"
+      - "Bi Ji Shou (Closing the Attacking Hand)"
+      - "Po Dao Shou (Knife Hand)"
+      - "Tsai San Shou (Three Plucking Hands)"
+      - "Go Lou Shou (Hook Drag Hands)"
+      - "Die Lien Shou (Continuous Folding Hands)"
+      - "Ying Chue Shou (Eagle Sparrow Hands)"
+  - name: "Long steps"
+    sources: [4]
+    items:
+      - "Ba Bu"
+      - "Chuang Bu"
+      - "Dai Bu"
+      - "Ru Wan Bu"
+      - "Nou Bu"
+      - "Cuan Ta Bu"
+      - "Xin Bu"
+      - "Tuo Bu"
+  - name: "Short steps"
+    sources: [4]
+    items:
+      - "Hen Ye Bu"
+      - "Su Jiao Bu"
+      - "Fang Xing Bu"
+      - "Mei Hua Bu"
+      - "Liu Xing Bu"
+      - "Qi Xing Bu"
+      - "Zou Zhan Bu"
+      - "Ba Gua Bu"

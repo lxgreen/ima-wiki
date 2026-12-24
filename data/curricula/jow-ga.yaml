@@ -1,0 +1,78 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: jow-ga
+name: Jow Ga
+alsoKnownAs: ["Chow Gar (Jow brothers)", "Hung Tao Choy Mei", "Zhou Jia"]
+family: Southern arts
+summary: "The art of the five Jow brothers, a mix of Hung Gar, Choy Gar and Northern Shaolin. Schools order and name the sets differently, so three members' lists stand side by side."
+taughtIn:
+  - {lineage: hung-gar, person: jow-lung}
+  - {lineage: choy-li-fut, person: jow-lung}
+sources:
+  - {kind: forum, title: "Went to the WKF championships last night.", by: "mysteri (Kung Fu Magazine forum, post 34)", year: 2003, url: "https://forum.kungfumagazine.com/t/went-to-the-wkf-championships-last-night/21817/34"}
+  - {kind: forum, title: "Jow Ga", by: "a member whose name the forum has lost (Kung Fu Magazine forum, post 61)", year: 2000, url: "https://forum.kungfumagazine.com/t/jow-ga/1222/61"}
+  - {kind: forum, title: "San Shou, a great thing for stand up fighters!", by: "Sim_Koning (Kung Fu Magazine forum, post 168)", year: 2004, url: "https://forum.kungfumagazine.com/t/san-shou-a-great-thing-for-stand-up-fighters/27464/168"}
+  - {kind: forum, title: "Jow Ga vids", by: "Tai-Lik (Kung Fu Magazine forum, post 1)", year: 2006, url: "https://forum.kungfumagazine.com/t/jow-ga-vids/36493/1"}
+  - {kind: forum, title: "Jow Ga vids", by: "Tai-Lik (Kung Fu Magazine forum, post 25)", year: 2006, url: "https://forum.kungfumagazine.com/t/jow-ga-vids/36493/25"}
+  - {kind: forum, title: "Xingyiquan and Grappling", by: "a member whose name the forum has lost (Kung Fu Magazine forum, post 24)", year: 2000, url: "https://forum.kungfumagazine.com/t/xingyiquan-and-grappling/3724/24"}
+sections:
+  - name: "Chan Man Cheung line"
+    sources: [1]
+    items:
+      - "Sei Ping Kuen (Square Horse Fist)"
+      - "Sai Fu Fok (Subduing Small Tiger)"
+      - "Moi Fa Kuen"
+      - "Siu Hung Kuen (Small Hung Fist)"
+      - "Tiger and Crane"
+      - "Tiger and Leopard"
+      - "Sup Ji Kuen (Cross Hands)"
+      - "Sap Ying Kuen (Five Animals, Five Elements)"
+      - "Fu Mei Dahn Dao (Tiger Tail Broadsword)"
+      - "Seurng Dao Gwan (Double-headed Staff)"
+      - "Moi Fa Churn (Plum Blossom Spear)"
+  - name: "Dean Chin line, first forms"
+    sources: [2]
+    note: "In the order the poster learned them; the poster says the order is not important. Sets already named above are left out."
+    items:
+      - "Gune Lic"
+      - "Small Tiger two-man set"
+      - "First staff"
+      - "Flower Fist"
+      - "Staff against staff"
+      - "Big Tiger"
+      - "Peking Tai Chi"
+      - "Spear against broadsword"
+      - "Iron Arrow"
+      - "Three-section staff"
+      - "Double broadsword"
+      - "Double broadsword against spear"
+      - "Bong Bo Tung Lung"
+      - "Jeet Kune"
+  - name: "Sim Koning's school"
+    sources: [3]
+    note: "Taught by sash levels; only the sets not named above."
+    items:
+      - "Shaolin Eight Stances"
+      - "Hand Sparring Form"
+      - "Sub Dok Sau"
+      - "Iron Wire Fist"
+      - "Sau Hung"
+      - "Flying Mantis"
+      - "Man Chi Form"
+      - "Baton"
+      - "Double knives"
+      - "Jow Ga Staff"
+      - "Wind Sword"
+      - "Eight Diagram Pole"
+      - "Left-handed Pole"
+      - "Tornado Double Swords"
+      - "Double Tiger Head Hooks"
+      - "Nine Ring Broadsword"
+      - "Tiger Fork"
+  - name: "Jow Biu line, sets shown on video"
+    sources: [4]
+    items:
+      - "Man Gee Dsui Chak (two-man set)"
+      - "Sueng Bay Sau Chop Jai (double daggers)"
+      - "Fa Kuen"
+      - "Siu Ying Jow Kuen"

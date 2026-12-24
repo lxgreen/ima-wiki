@@ -1,0 +1,52 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: chi-sim-weng-chun
+name: Chi Sim Weng Chun
+alsoKnownAs: ["Jee Shim Weng Chun", "Siu Lam Weng Chun"]
+family: Southern arts
+summary: "The Weng Chun handed down through Fung Siu-ching and kept by several Hong Kong families. The families share the main sets; some sets belong to one family only."
+taughtIn:
+  - {lineage: wing-chun, person: fung-siu-ching}
+  - {lineage: wing-chun, person: chu-chung-man}
+  - {lineage: wing-chun, person: andreas-hoffmann}
+sources:
+  - {kind: forum, title: "Weng Chun & Ng Jo", by: "Andreas Hoffmann (Kung Fu Magazine forum, post 10)", year: 2003, url: "https://forum.kungfumagazine.com/t/weng-chun-ng-jo/17801/10"}
+  - {kind: forum, title: "Lam Ga Kuen and Gee Sins Yong Chun Hung Kuen/Hwaquan", by: "Xian (Kung Fu Magazine forum, post 23)", year: 2005, url: "https://forum.kungfumagazine.com/t/lam-ga-kuen-and-gee-sins-yong-chun-hung-kuen-hwaquan/30877/23"}
+  - {kind: forum, title: "Mastering Kung Fu", by: "Mustafa Ucozler (Kung Fu Magazine forum, post 37)", year: 2003, url: "https://forum.kungfumagazine.com/t/mastering-kung-fu/22786/37"}
+  - {kind: forum, title: "I want to know everything i can about Hung Fa Yi Wing chun", by: "Andreas Hoffmann (Kung Fu Magazine forum, post 128)", year: 2002, url: "https://forum.kungfumagazine.com/t/i-want-to-know-everything-i-can-about-hung-fa-yi-wing-chun/13783/128"}
+sections:
+  - name: "Sets shared by the families"
+    sources: [1]
+    items:
+      - "Weng Chun Sap Yat Kuen"
+      - "Weng Chun Chong Kuen"
+  - name: "Sets of one family"
+    sources: [1, 2]
+    note: "Hoffmann: Fa Kuen comes from Chu Chung Man, Saam Pai Fat from the Lo family."
+    items:
+      - "Fa Kuen"
+      - "Saam Pai Fat"
+  - name: "Other sets in Xian's and Ucozler's lists"
+    sources: [2, 3]
+    items:
+      - "Dai Fa Kuen"
+      - "Ng Jong Hei Gung"
+  - name: "Wooden dummy"
+    sources: [2, 3]
+    items:
+      - "Heaven Dummy"
+      - "Man Dummy"
+      - "Earth Dummy"
+      - "Kwun Jong (pole dummy)"
+  - name: "Weapons"
+    sources: [2, 3]
+    items:
+      - "Luk Dim Boon Gwun (Six and a Half Point Pole)"
+      - "Fu Mo Siong Dao (Father and Mother Knives)"
+  - name: "Bridge hands and principles"
+    sources: [4]
+    items:
+      - "Tin Dei Yan Kiu Sau (Heaven, Earth, Man Bridges)"
+      - "18 Kiu Sau"
+      - "Seven Principles"
+      - "Ten Wisdoms"

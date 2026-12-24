@@ -1,0 +1,115 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: tai-shing-pek-kwar
+name: Tai Shing Pek Kwar
+alsoKnownAs: ["Monkey style", "Daai Sing Pek Gwa", "Tai Sing Pek Gwar"]
+family: Southern arts
+summary: "Pek Kwar sets and monkey sets as taught in the school of Chan Sau Chung (Chen Xiuzhong). The long list was posted for Chow Keung."
+taughtIn:
+  - {lineage: choy-li-fut, person: chen-xiuzhong}
+  - {lineage: choy-li-fut, person: chow-keurng}
+sources:
+  - {kind: forum, title: "Questions about Tai Shing Pek Kwar", by: "Eddie, for Chow Keung (Kung Fu Magazine forum, post 63)", year: 2005, url: "https://forum.kungfumagazine.com/t/questions-about-tai-shing-pek-kwar/34092/63"}
+  - {kind: forum, title: "Monkey Kung Fu movie by Grandmaster Chan Sau Chung", by: "HungGar123 (Kung Fu Magazine forum, post 1)", year: 2002, url: "https://forum.kungfumagazine.com/t/monkey-kung-fu-movie-by-grandmaster-chan-sau-chung/12365/1"}
+  - {kind: forum, title: "Questions about Tai Shing Pek Kwar", by: "Sow_Choy (Kung Fu Magazine forum, post 14)", year: 2005, url: "https://forum.kungfumagazine.com/t/questions-about-tai-shing-pek-kwar/34092/14"}
+sections:
+  - name: "Pek Kwar hand forms"
+    sources: [1, 2, 3]
+    items:
+      - "Pek Kwar Basic Form"
+      - "Pek Kwar First Fist"
+      - "Pek Kwar Second Fist"
+      - "Pek Kwar Third Fist"
+      - "Ying Yeung Fist"
+      - "Pek Kwar Serial Palm"
+      - "Pek Kwar Fist Shorten Style"
+      - "Pek Kwar Kau Da"
+      - "Pek Kwar Sweeping Step"
+      - "Dun Da (Short Strike)"
+  - name: "Monkey forms"
+    sources: [1, 2]
+    items:
+      - "Lost Monkey"
+      - "Drunken Monkey"
+      - "Stone Monkey"
+  - name: "Other hand forms"
+    sources: [1]
+    note: "Said to come from other styles taken into the school."
+    items:
+      - "Across Fist"
+      - "Mi Chung Fist"
+      - "Serial Fist"
+      - "Black Tiger Fist"
+      - "Cat Fist"
+      - "Soften Palm"
+      - "Ye Long Fist"
+      - "De Tong Combination Fist"
+      - "Wu Son Breaking Manacled Fist"
+  - name: "Internal"
+    sources: [1]
+    items:
+      - "Chan's Old Style Tai Chi"
+      - "Tai Chi Pushing Hand"
+      - "Tai Chi Wooden Ball"
+      - "Stand Iron Piles"
+      - "Ba Gua Palm"
+      - "Ba Chi Fist"
+  - name: "Broadswords"
+    sources: [1]
+    items:
+      - "Two-handed Broadsword"
+      - "Pek Kwar Single Broadsword"
+      - "Ba Gua Double Broadsword"
+      - "Calm Ma Broadsword"
+      - "Chun Char Broadsword"
+      - "Pok Broadsword"
+  - name: "Swords"
+    sources: [1]
+    items:
+      - "Pek Kwar Sword"
+      - "Jin Wu Sword"
+      - "Aun Ying Sword"
+      - "Serial Sword"
+      - "Wu Tong Sword"
+  - name: "Spears"
+    sources: [1]
+    items:
+      - "Serial Spear"
+      - "Two Ways Spear"
+      - "Snake Spear"
+      - "Kei Moon Spear"
+      - "Luk Hop Long Spear"
+  - name: "Staffs"
+    sources: [1]
+    items:
+      - "Kow Chou Staff"
+      - "Pek Kwar Staff"
+      - "Yen Hand Staff"
+      - "Two-section staff"
+      - "Three-section staff"
+      - "Monkey Staff"
+  - name: "Other weapons"
+    sources: [1]
+    items:
+      - "Pek Kwar Silver Hammer"
+      - "Dragon Double Metal Rods"
+      - "Tiger Double Hook"
+      - "Pek Kwar Broadaxe"
+      - "Pek Kwar Half Moon"
+      - "Fong Tin Halberd"
+      - "Nine-section whip"
+      - "Luk Hop Scholar's Brush"
+      - "Lan Ma Rods"
+  - name: "Two-person sets"
+    sources: [1]
+    items:
+      - "Pek Kwar Fist two-person"
+      - "De Tong Fist two-person"
+      - "Monkey Fist two-person"
+      - "Grappling"
+      - "Single broadsword against spear"
+      - "Double broadsword against spear"
+      - "Pok Broadsword against spear"
+      - "Two-section staff against spear"
+      - "Three-section staff against spear"
+      - "Shaolin staff sequence"
