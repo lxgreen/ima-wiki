@@ -15,6 +15,26 @@ sources:
     published: "MartialTalk forum (martialtalk.com), thread started by ronki23, 29 November 2022"
     foundAt: "https://www.martialtalk.com/threads/legitimacy-of-lau-gar-kuen.135982/"
     changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (28 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2095193 by ronki23: Lam Sam Ngan taught Yau Luk Sau, Yau Luk Sau taught Jeremy Yau."
+  - id: "kfm-lau-gar-kung-fu"
+    title: "Lau-Gar Kung Fu"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by DelicateSound, 16 December 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/lau-gar-kung-fu/7615"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 4 by laugarboxer: Jeremy Yau taught Pete Bacon."
+  - id: "kfm-laugar-kungfu-origins-any-evidence"
+    title: "LauGar KungFu Origins - any evidence?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by DaveTart, 6 November 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/laugar-kungfu-origins-any-evidence/37894"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 88 by DaveTart: Jeremy Yau taught Humphrey Broome."
+  - id: "kfm-lau-gar-vs-lau-ga"
+    title: "Lau Gar vs Lau Ga"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Sasha, 31 December 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/lau-gar-vs-lau-ga/17302"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 16 by AndyM: Jeremy Yau taught John Gwilt; post 6 by Colin: Jeremy Yau taught Mark Horton."
+  - id: "kfm-what-is-lau-gar-kung-fu"
+    title: "What is Lau Gar Kung Fu?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 27 April 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/what-is-lau-gar-kung-fu/1160"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 30 by a poster whose name the forum has lost: Jeremy Yau taught Pete Hornby; post 30 by a poster whose name the forum has lost: Jeremy Yau taught John Russell; post 30 by a poster whose name the forum has lost: Jeremy Yau taught Mike Lavender."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -29,6 +49,20 @@ people:
   - {id: "lam-sam-ngan"}
   - {id: "yau-luk-sau"}
   - {id: "jeremy-yau"}
+  - {id: "pete-bacon"}
+  - {id: "humphrey-broome"}
+  - {id: "john-gwilt"}
+  - {id: "pete-hornby"}
+  - {id: "mark-horton"}
+  - {id: "john-russell"}
+  - {id: "mike-lavender"}
 links:
   - {teacher: "lam-sam-ngan", student: "yau-luk-sau", kind: "student", source: "mt-legitimacy-of-lau-gar-kuen"}
   - {teacher: "yau-luk-sau", student: "jeremy-yau", kind: "student", source: "mt-legitimacy-of-lau-gar-kuen", note: "Family. Grandfather."}
+  - {teacher: "jeremy-yau", student: "pete-bacon", kind: "student", source: "kfm-lau-gar-kung-fu", note: "Post 4 by laugarboxer."}
+  - {teacher: "jeremy-yau", student: "humphrey-broome", kind: "student", source: "kfm-laugar-kungfu-origins-any-evidence", note: "Post 88 by DaveTart: the poster is not certain."}
+  - {teacher: "jeremy-yau", student: "john-gwilt", kind: "student", source: "kfm-lau-gar-vs-lau-ga", note: "Post 16 by AndyM."}
+  - {teacher: "jeremy-yau", student: "pete-hornby", kind: "student", source: "kfm-what-is-lau-gar-kung-fu", note: "Post 30 by a poster whose name the forum has lost."}
+  - {teacher: "jeremy-yau", student: "mark-horton", kind: "student", source: "kfm-lau-gar-vs-lau-ga", note: "Post 6 by Colin."}
+  - {teacher: "jeremy-yau", student: "john-russell", kind: "student", source: "kfm-what-is-lau-gar-kung-fu", note: "Post 30 by a poster whose name the forum has lost."}
+  - {teacher: "jeremy-yau", student: "mike-lavender", kind: "student", source: "kfm-what-is-lau-gar-kung-fu", note: "Post 30 by a poster whose name the forum has lost."}

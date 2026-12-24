@@ -87,6 +87,26 @@ sources:
     published: "SG50 Martial Apprentice project (Singapore, 2015), veteran instructors' pages"
     foundAt: "https://www.sg50martialapprentice.info/master-chan-se-meng"
     changes: "Read in full on 2026-12-23. Facts only."
+  - id: "kfm-all-aussies-bak-mei-dinner-again"
+    title: "All Aussies BAK MEI dinner again."
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by fiercest_tiger, 24 June 2003"
+    foundAt: "https://forum.kungfumagazine.com/t/all-aussies-bak-mei-dinner-again/21271"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 12 by joedoe: Chee Kim Thong taught Chee Boon Seng."
+  - id: "kfm-ngo-cho-kun-lineage"
+    title: "Ngo Cho Kun lineage"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by guanyu, 26 May 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/ngo-cho-kun-lineage/27095"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by guanyu: Chee Kim Thong taught Yap Cheng Hai."
+  - id: "kfm-kung-fu-in-london"
+    title: "Kung-Fu in London"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by siu-lam, 16 August 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/kung-fu-in-london/14418"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Ben_Gash: Chee Kim Thong taught Yap Leong."
+  - id: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen"
+    title: "Five Ancestors: Wuzhuquan/Ngo Cho Kuen"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 5 May 2000"
+    foundAt: "https://forum.kungfumagazine.com/t/five-ancestors-wuzhuquan-ngo-cho-kuen/1773"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 97 by joedoe: John Graham taught Eric Alexander; post 31 by guanyu: Tan Ka Hong taught Bonifacio Lim."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -154,6 +174,11 @@ people:
   - {id: "john-graham"}
   - {id: "tom-strong"}
   - {id: "han-kim-sen"}
+  - {id: "chee-boon-seng"}
+  - {id: "yap-cheng-hai"}
+  - {id: "yap-leong"}
+  - {id: "eric-alexander"}
+  - {id: "bonifacio-lim"}
 links:
   - {teacher: "fengyang-po", student: "chua-giok-beng", kind: "student", source: "s11"}
   - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang (also his adoptive father; from Shandong)."}
@@ -200,3 +225,8 @@ links:
   - {teacher: "chee-kim-thong", student: "john-graham", kind: "disciple", source: "kfm-kung-fu-ranks"}
   - {teacher: "john-graham", student: "tom-strong", kind: "disciple", source: "kfm-kung-fu-ranks", note: "The poster's teacher."}
   - {teacher: "chee-kim-thong", student: "han-kim-sen", kind: "disciple", source: "kfm-north-or-south-kungfu"}
+  - {teacher: "chee-kim-thong", student: "chee-boon-seng", kind: "disciple", source: "kfm-all-aussies-bak-mei-dinner-again", note: "Post 12 by joedoe."}
+  - {teacher: "chee-kim-thong", student: "yap-cheng-hai", kind: "informal", source: "kfm-ngo-cho-kun-lineage", note: "Post 1 by guanyu: given as a line of teachers."}
+  - {teacher: "chee-kim-thong", student: "yap-leong", kind: "student", source: "kfm-kung-fu-in-london", note: "Post 9 by Ben_Gash."}
+  - {teacher: "john-graham", student: "eric-alexander", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 97 by joedoe."}
+  - {teacher: "tan-ka-hong", student: "bonifacio-lim", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 31 by guanyu."}

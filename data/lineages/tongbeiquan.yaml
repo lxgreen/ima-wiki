@@ -186,6 +186,21 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by C.J.W., 8 April 2011"
     foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=12355"
     changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 24 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 214178 by NoSword: Kang Guoliang taught Xie Furong, Xie Furong taught Lai Xiangwen."
+  - id: "kfm-how-many-animals-in-song-shan"
+    title: "How many animals in Song Shan - Shaolin?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by thewutangmonk, 15 October 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/how-many-animals-in-song-shan-shaolin/46844"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 8 by Sal_Canzonieri: Bai Yunfeng taught Yi Guan."
+  - id: "kfm-luohan-quan"
+    title: "Luohan Quan"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by RenDaHai, 19 September 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/luohan-quan/46686"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 270 by Sal_Canzonieri: Bai Yunfeng taught Guo Wanqin; post 270 by Sal_Canzonieri: Bai Yunfeng taught Zhang Wenkui."
+  - id: "kfm-tong-bei"
+    title: "Tong Bei"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by PangQuan, 1 May 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/tong-bei/35908"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 19 by Guocheng_Li: Xiu Jianchi taught Yaoting Wang."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -368,6 +383,10 @@ people:
   - {id: "usui-makoto"}
   - {id: "xie-furong"}
   - {id: "lai-xiangwen"}
+  - {id: "yi-guan"}
+  - {id: "guo-wanqin"}
+  - {id: "zhang-wenkui"}
+  - {id: "yaoting-wang"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -529,3 +548,7 @@ links:
   - {teacher: "sha-guozheng", student: "usui-makoto", kind: "student", source: "webhiden-usui-makoto", note: "Studied tongbeiquan and baguazhang under him when he came to Japan as a coach in 1980."}
   - {teacher: "kang-guoliang", student: "xie-furong", kind: "student", source: "rsf-taiwan-tongbei", note: "Post 214178 by NoSword: Xie Furong, Taipei, described as a classmate under Kang Guoliang of the man in the video."}
   - {teacher: "xie-furong", student: "lai-xiangwen", kind: "student", source: "rsf-taiwan-tongbei", note: "Post 214178 by NoSword: Lai Xiangwen (English name Solomon) teaches the day-to-day classes under Xie."}
+  - {teacher: "bai-yunfeng", student: "yi-guan", kind: "legendary", source: "kfm-how-many-animals-in-song-shan", note: "Post 8 by Sal_Canzonieri."}
+  - {teacher: "bai-yunfeng", student: "guo-wanqin", kind: "legendary", source: "kfm-luohan-quan", note: "Post 270 by Sal_Canzonieri."}
+  - {teacher: "bai-yunfeng", student: "zhang-wenkui", kind: "legendary", source: "kfm-luohan-quan", note: "Post 270 by Sal_Canzonieri."}
+  - {teacher: "xu-jianchi", student: "yaoting-wang", kind: "student", source: "kfm-tong-bei", note: "Post 19 by Guocheng_Li."}

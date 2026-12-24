@@ -118,7 +118,27 @@ sources:
     title: "For Sal Canzonieri Re:Tan Tui"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by mickey, 2 July 2008"
     foundAt: "https://forum.kungfumagazine.com/t/for-sal-canzonieri-re-tan-tui/43748"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 37 by Shaolin_Master: Liu Chengyou taught Liu Fameng."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 37 by Shaolin_Master: Liu Chengyou taught Liu Fameng. Also used, read on 2026-12-24: post 27 by Redfish: Chen Zizheng taught Bao Yixiong; post 37 by Shaolin_Master: Liu Chengyou taught Liu Zhanwu; post 37 by Shaolin_Master: Liu Shijun taught Ji De; post 37 by Shaolin_Master: Liu Shijun taught Li Zhengsheng; post 37 by Shaolin_Master: Liu Shijun taught Xu Liu."
+  - id: "kfm-eagle-claw-kung-fu"
+    title: "Eagle claw kung-fu"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Shaolin_Fighter, 26 September 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/eagle-claw-kung-fu/15240"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 18 by dsn: Joel Rodriguez taught Jeremiah Spradlin."
+  - id: "kfm-eagle-claw-in-dallas-tx-area"
+    title: "Eagle Claw in Dallas TX area? or a good DVD instruction?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by xcakid, 29 March 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/eagle-claw-in-dallas-tx-area-or-a-good-dvd-instruction/39320"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 6 by Vajramusti: Leung Shum taught Michael Aronson."
+  - id: "kfm-searching-for-eagle-claw-schools-in"
+    title: "Searching for Eagle Claw schools in Los Angeles"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by YellaDragon, 30 July 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/searching-for-eagle-claw-schools-in-los-angeles/48808"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 3 by ngokfei: Leung Shum taught Benson Lee."
+  - id: "kfm-eagle-claw-information"
+    title: "Eagle Claw information"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 25 May 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/eagle-claw-information/1314"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 17 by ngokfei: Leung Shum taught Eric Hargrove."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -163,6 +183,15 @@ people:
   - {id: "james-yu"}
   - {id: "chung-ho-yin"}
   - {id: "yin-baiquan"}
+  - {id: "bao-yixiong"}
+  - {id: "jeremiah-spradlin"}
+  - {id: "michael-aronson"}
+  - {id: "benson-lee"}
+  - {id: "eric-hargrove"}
+  - {id: "liu-zhanwu"}
+  - {id: "ji-de"}
+  - {id: "li-zhengsheng"}
+  - {id: "xu-liu"}
 links:
   - {teacher: "fa-cheng", student: "liu-shijun", kind: "student", source: "s3"}
   - {teacher: "dao-ji-seng", student: "liu-shijun", kind: "student", source: "s3"}
@@ -196,3 +225,12 @@ links:
   - {teacher: "yin-baiquan", student: "liu-chengyou", kind: "student", source: "brennan-glimpse-eagle-claw-continuous", note: "First teacher."}
   - {teacher: "liu-shijun", student: "chen-zizheng", kind: "disciple", source: "brennan-mantis-tantui"}
   - {teacher: "liu-chengyou", student: "liu-fameng", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master: Yingzhao fanzi, in the poster's account of the style's history."}
+  - {teacher: "chen-zizheng", student: "bao-yixiong", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 27 by Redfish."}
+  - {teacher: "joel-rodriguez", student: "jeremiah-spradlin", kind: "student", source: "kfm-eagle-claw-kung-fu", note: "Post 18 by dsn: the poster names their own teacher."}
+  - {teacher: "leung-shum", student: "michael-aronson", kind: "student", source: "kfm-eagle-claw-in-dallas-tx-area", note: "Post 6 by Vajramusti."}
+  - {teacher: "leung-shum", student: "benson-lee", kind: "student", source: "kfm-searching-for-eagle-claw-schools-in", note: "Post 3 by ngokfei."}
+  - {teacher: "leung-shum", student: "eric-hargrove", kind: "student", source: "kfm-eagle-claw-information", note: "Post 17 by ngokfei: the poster names their own teacher."}
+  - {teacher: "liu-chengyou", student: "liu-zhanwu", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
+  - {teacher: "liu-shijun", student: "ji-de", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
+  - {teacher: "liu-shijun", student: "li-zhengsheng", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
+  - {teacher: "liu-shijun", student: "xu-liu", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
