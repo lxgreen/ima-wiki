@@ -953,7 +953,7 @@ people:
   - {id: "zhang-meiwei"}
   - {id: "john-ss-leong"}
   - {id: "leroy-clark"}
-  - {id: "wai-hong"}
+  - {id: "ng-wai-hong"}
   - {id: "tak-wah-eng"}
   - {id: "leung-wah-chew"}
   - {id: "um-yue-ming"}
@@ -1161,8 +1161,8 @@ links:
   - {teacher: "ou-pingao", student: "li-xiaxiong", kind: "disciple", source: "szu-zhanjiang-hung", note: "Zhanjiang hung kuen (Qunying society)."}
   - {teacher: "li-xiaxiong", student: "zhang-meiwei", kind: "student", source: "szu-zhanjiang-hung", note: "Zhanjiang hung kuen."}
   - {teacher: "john-ss-leong", student: "leroy-clark", kind: "disciple", source: "ch-1991-4", note: "Before taijiquan, a disciple of John SS Leong of the Hung Gar system."}
-  - {teacher: "wai-hong", student: "tak-wah-eng", kind: "student", source: "ikf-1990-11", note: "Fu Jow Pai (tiger claw); Tak Wah Eng dedicated his book to his teacher Wai-Hong (news item)."}
-  - {teacher: "wong-moon-toy", student: "wai-hong", kind: "student", source: "ikf-1990-11", succession: true, note: "Called the only third-generation successor of fu jow pai, after his teacher Wong Moon Toy."}
+  - {teacher: "ng-wai-hong", student: "tak-wah-eng", kind: "student", source: "ikf-1990-11", note: "Fu Jow Pai (tiger claw); Tak Wah Eng dedicated his book to his teacher Wai-Hong (news item)."}
+  - {teacher: "wong-moon-toy", student: "ng-wai-hong", kind: "student", source: "ikf-1990-11", succession: true, note: "Called the only third-generation successor of fu jow pai, after his teacher Wong Moon Toy."}
   - {teacher: "leung-wah-chew", student: "kwong-wing-lam", kind: "student", source: "umae-2000", note: "Ha Say Fu Hung Gar; Wing Lam never learned his teacher's full lineage (Gene Ching's article)."}
   - {teacher: "leung-wah-chew", student: "um-yue-ming", kind: "exchange", source: "umae-2000", note: "Martial brothers; together at the Taiwan Kuoshu invitational (Leung for Ha Say Fu Hung Gar, Um for hop gar)."}
   - {teacher: "fang-qiniang", student: "hung-hei-gun", kind: "legendary", source: "jawp-hung-hei-gun", note: "A traditional attribution."}
@@ -1176,8 +1176,8 @@ links:
   - {teacher: "lam-chun-fai", student: "bucksam-kong", kind: "informal", source: "kfm-new-book-tiger-and-crane-set", note: "Post 19 by The_Great_Sage_of_HU: As the senior student in his father Lam Cho's school."}
   - {teacher: "lam-chun-fai", student: "kwong-wing-lam", kind: "informal", source: "kfm-new-book-tiger-and-crane-set", note: "Post 19 by The_Great_Sage_of_HU: As the senior student in his father Lam Cho's school."}
   - {teacher: "lam-chun-fai", student: "yc-wong", kind: "informal", source: "kfm-new-book-tiger-and-crane-set", note: "Post 19 by The_Great_Sage_of_HU: As the senior student in his father Lam Cho's school."}
-  - {teacher: "wai-hong", student: "paul-vizzio", kind: "student", source: "kfm-black-taoist-to-fight-bill-duff", note: "Post 196 by TenTigers: Fought for his Fu Jow Pai school."}
-  - {teacher: "wai-hong", student: "vingrove-thomas", kind: "student", source: "kfm-shaolin-brothers", note: "Post 12 by doug_maverick: In the school's Chinese class."}
+  - {teacher: "ng-wai-hong", student: "paul-vizzio", kind: "student", source: "kfm-black-taoist-to-fight-bill-duff", note: "Post 196 by TenTigers: Fought for his Fu Jow Pai school."}
+  - {teacher: "ng-wai-hong", student: "vingrove-thomas", kind: "student", source: "kfm-shaolin-brothers", note: "Post 12 by doug_maverick: In the school's Chinese class."}
   - {teacher: "yc-wong", student: "david-ross", kind: "student", source: "kfm-tired-of-it", note: "Post 98 by lkfmdc: By his own account."}
   - {teacher: "yc-wong", student: "peter-pena", kind: "student", source: "kfm-what-to-look-for-in-hung", note: "Post 17 by Southern_Fist: By his own account; Lam family line."}
   - {teacher: "yee-chi-wai", student: "robert-chu", kind: "student", source: "kfm-impressive-hung-gar-fist-form", note: "Post 6 by chusauli: By his own account; Tang Fong line."}
@@ -1245,12 +1245,12 @@ links:
   - {teacher: "tak-wah-eng", student: "paul-koh", kind: "student", source: "kfm-black-tiger", note: "Post 20 by a poster whose name the forum has lost."}
   - {teacher: "tak-wah-eng", student: "rich-spatola", kind: "student", source: "kfm-steve-demasco-left-ussd", note: "Post 61 by 4u2nv."}
   - {teacher: "tak-wah-eng", student: "russell-wong", kind: "student", source: "kfm-fu-jow-pai", note: "Post 7 by kookyguy."}
-  - {teacher: "wai-hong", student: "angel-giboyeaux", kind: "disciple", source: "kfm-fu-jow-pai", note: "Post 51 by Julio Gonzalez: the post quotes or cites another text."}
-  - {teacher: "wai-hong", student: "hui-cambrelen", kind: "student", source: "kfm-fu-jow", note: "Post 10 by Phil_Redmond."}
-  - {teacher: "wai-hong", student: "david-wong", kind: "student", source: "kfm-fu-jow", note: "Post 10 by Phil_Redmond."}
-  - {teacher: "wai-hong", student: "steve-demasco", kind: "informal", source: "kfm-steve-demasco-left-ussd", note: "Post 15 by 4u2nv."}
-  - {teacher: "wai-hong", student: "dewey-fong", kind: "disciple", source: "kfm-fu-jow-pai", note: "Post 51 by Julio Gonzalez: the post quotes or cites another text."}
-  - {teacher: "wai-hong", student: "sidney-ko", kind: "student", source: "kfm-fu-jow", note: "Post 10 by Phil_Redmond."}
+  - {teacher: "ng-wai-hong", student: "angel-giboyeaux", kind: "disciple", source: "kfm-fu-jow-pai", note: "Post 51 by Julio Gonzalez: the post quotes or cites another text."}
+  - {teacher: "ng-wai-hong", student: "hui-cambrelen", kind: "student", source: "kfm-fu-jow", note: "Post 10 by Phil_Redmond."}
+  - {teacher: "ng-wai-hong", student: "david-wong", kind: "student", source: "kfm-fu-jow", note: "Post 10 by Phil_Redmond."}
+  - {teacher: "ng-wai-hong", student: "steve-demasco", kind: "informal", source: "kfm-steve-demasco-left-ussd", note: "Post 15 by 4u2nv."}
+  - {teacher: "ng-wai-hong", student: "dewey-fong", kind: "disciple", source: "kfm-fu-jow-pai", note: "Post 51 by Julio Gonzalez: the post quotes or cites another text."}
+  - {teacher: "ng-wai-hong", student: "sidney-ko", kind: "student", source: "kfm-fu-jow", note: "Post 10 by Phil_Redmond."}
   - {teacher: "kwong-wing-lam", student: "owen-chiu", kind: "student", source: "kfm-kung-fu-magazine-thread-topics-from", note: "Post 46 by herb_ox."}
   - {teacher: "kwong-wing-lam", student: "robert-daniels", kind: "student", source: "kfm-clf-near-redmond", note: "Post 9 by NJM."}
   - {teacher: "kwong-wing-lam", student: "h-l-schauer", kind: "student", source: "kfm-sf-area-tai-chi", note: "Post 7 by GeneChing."}

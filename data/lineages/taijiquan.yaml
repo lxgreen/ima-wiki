@@ -5523,7 +5523,7 @@ people:
   - {id: "xu-ji", note: "Adam Hsu; learned Chen style from Du Yuze [rsf-taiwan-chen]. See the Xingyi lineage."}
   - {id: "wang-jiaxiang", note: "Learned from Du Yuze; taught sword, spear and staff [rsf-taiwan-chen]."}
   - {id: "rock-ng", note: "Student of Wu Gongyi; died 6 February 2019 in China [rsf-rock-ng]. Also called Wu Gaotai [cdk-southern-wu]."}
-  - {id: "han-ching-tang", note: "Northern Shaolin teacher in Taiwan; a student of Yang Chengfu [rsf-kai-chi-leung]. See bajiquan.yaml for his son-in-law Kai Chi Leung."}
+  - {id: "han-qingtang", note: "Northern Shaolin teacher in Taiwan; a student of Yang Chengfu [rsf-kai-chi-leung]. See bajiquan.yaml for his son-in-law Kai Chi Leung."}
   - {id: "chen-panling", note: "Taught Wang Shujin the taiji he later taught, in Taiwan from 1951 [rsf-wang-shujin]."}
   - {id: "wang-shujin", note: "See the Xingyi and Bagua lineages for his other teachers."}
   - {id: "wan-chun", note: "Named with Ling Shan and Quan You as Yang Luchan's diligent students in the banner camp [cdk-wu-quanyou]."}
@@ -6303,8 +6303,8 @@ people:
   - {id: "wen-jenmin"}
   - {id: "paul-tam"}
   - {id: "wing-lam"}
-  - {id: "chiang-chang-ken"}
-  - {id: "shyun-kwan-long"}
+  - {id: "jiang-changgen"}
+  - {id: "james-shyun"}
   - {id: "michael-haley"}
   - {id: "harrison-moretz"}
   - {id: "stephen-chao"}
@@ -7929,7 +7929,6 @@ people:
   - {id: "ronja-jantje-hintze"}
   - {id: "shi-chengzhi"}
   - {id: "zhang-changyi"}
-  - {id: "han-qingtang"}
   - {id: "li-qinglan"}
   - {id: "guo-xiansan"}
   - {id: "zhang-changsheng"}
@@ -8292,7 +8291,7 @@ links:
   - {teacher: "du-yuze", student: "xu-ji", kind: "student", source: "rsf-taiwan-chen", note: "Chen style: a short form, yi lu and er lu."}
   - {teacher: "du-yuze", student: "wang-jiaxiang", kind: "student", source: "rsf-taiwan-chen"}
   - {teacher: "wu-gongyi", student: "rock-ng", kind: "disciple", source: "rsf-rock-ng", note: "Also: cdk-southern-wu (Called an inside student)."}
-  - {teacher: "yang-chengfu", student: "han-ching-tang", kind: "student", source: "rsf-kai-chi-leung"}
+  - {teacher: "yang-chengfu", student: "han-qingtang", kind: "student", source: "rsf-kai-chi-leung", note: "Also: kfm-yang-jwing-ming-s-shaolin-long."}
   - {teacher: "chen-panling", student: "wang-shujin", kind: "student", source: "rsf-wang-shujin", note: "Taught in exchange for Xingyi and Bagua (D_Glenn citing Marnix Wells). Also: jawp-koden-togo-taiji (Wang learned Chen Panling's system and advised on its completion), jawp-wang-shujin (they exchanged their arts in Taiwan)."}
   - {teacher: "yang-luchan", student: "wan-chun", kind: "student", source: "cdk-wu-quanyou", note: "In the banner camp in Beijing."}
   - {teacher: "yang-luchan", student: "ling-shan", kind: "student", source: "cdk-wu-quanyou", note: "In the banner camp in Beijing."}
@@ -9010,7 +9009,7 @@ links:
   - {teacher: "li-shengduan", student: "wu-wenhan", kind: "student", source: "rsf-wu-hao-style-taijiquan", note: "dacheng."}
   - {teacher: "zhai-weichuan", student: "andrzej-kalisz", kind: "student", source: "rsf-wu-yuxiang-s-taijiquan", note: "dacheng: A seminar announcement."}
   - {teacher: "zheng-manqing", student: "ken-wen-chi", kind: "student", source: "rsf-yang-chengfu-comparisons-four", note: "windwalker: An informal student in Taiwan, as the post says."}
-  - {teacher: "han-ching-tang", student: "xu-ji", kind: "disciple", source: "rsf-master-adam-hsu-lifetime", note: "Bob: Quoting a video title."}
+  - {teacher: "han-qingtang", student: "xu-ji", kind: "disciple", source: "rsf-master-adam-hsu-lifetime", note: "Bob: Quoting a video title."}
   - {teacher: "chen-dengke", student: "chen-zhenglei", kind: "student", source: "rsf-comparison-chen-pao-chui", note: "Urs Krebs: Family. His father and teacher, as the post says."}
   - {teacher: "dan-docherty", student: "paul-silfverstrale", kind: "student", source: "rsf-paul-silvferstrale-practical-tcc", note: "Observer: A long-time student, as the seminar announcement says."}
   - {teacher: "li-jinglin", student: "chen-weiming", kind: "student", source: "rsf-chen-yang-tai-chi", note: "salcanzonieri."}
@@ -9236,8 +9235,8 @@ links:
   - {teacher: "john-kells", student: "alan-peck", kind: "student", source: "kfm-ima-in-bristol", note: "A top student."}
   - {teacher: "wen-jenmin", student: "lin-jianhua", kind: "student", source: "kfm-fanzi-system"}
   - {teacher: "paul-tam", student: "wing-lam", kind: "other-art", source: "kfm-how-do-you-know", note: "Sun style taiji."}
-  - {teacher: "han-ching-tang", student: "chiang-chang-ken", kind: "student", source: "kfm-yi-lu-mai-fu-er"}
-  - {teacher: "shyun-kwan-long", student: "michael-haley", kind: "student", source: "kfm-for-those-who-do-qi", note: "The poster himself."}
+  - {teacher: "han-qingtang", student: "jiang-changgen", kind: "student", source: "kfm-yi-lu-mai-fu-er"}
+  - {teacher: "james-shyun", student: "michael-haley", kind: "student", source: "kfm-for-those-who-do-qi", note: "The poster himself."}
   - {teacher: "feng-zhiqiang", student: "harrison-moretz", kind: "student", source: "kfm-kom-fu-jow-biu-jong"}
   - {teacher: "ma-hong", student: "stephen-chao", kind: "student", source: "kfm-is-your-slt-as-good"}
   - {teacher: "waysun-liao", student: "jake-frakin", kind: "student", source: "tdb-bone-breathing-marrow-nei", note: "Bubbles."}
@@ -11055,7 +11054,6 @@ links:
   - {teacher: "william-cc-chen", student: "peter-ralston", kind: "student", source: "kfm-effortless-power-any-one-got-it", note: "Post 9 by cerebus: In 1978 or before."}
   - {teacher: "wang-haoda", student: "george-xu", kind: "student", source: "kfm-george-xu-or-hsu", note: "Post 6 by a poster whose name the forum has lost."}
   - {teacher: "wu-jianquan", student: "dong-yingjie", kind: "student", source: "kfm-taijiquan-question", note: "Post 8 by scholar."}
-  - {teacher: "yang-chengfu", student: "han-qingtang", kind: "student", source: "kfm-yang-jwing-ming-s-shaolin-long", note: "Post 15 by Robert_Young: At the Zhejiang provincial academy in Hangzhou, as a student of his line tells it."}
   - {teacher: "ye-dade", student: "vincent-chu", kind: "student", source: "kfm-tension", note: "Post 2 by yangyang: In his own article."}
   - {teacher: "ben-lo", student: "dalton-e-davis", kind: "informal", source: "kfm-are-you-representative-of-your-style", note: "Post 3 by bamboo_leaf: the poster names their own teacher."}
   - {teacher: "ben-lo", student: "lenzie-williams", kind: "student", source: "kfm-cheng-man-ch-ings-yang-tai", note: "Post 19 by a poster whose name the forum has lost: the post quotes or cites another text."}

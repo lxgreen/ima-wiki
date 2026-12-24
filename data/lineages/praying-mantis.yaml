@@ -1885,7 +1885,6 @@ people:
   - {id: "mike-vendrell"}
   - {id: "rupert-harvey"}
   - {id: "rob-moses"}
-  - {id: "chao-chi-man"}
   - {id: "randy-burly"}
   - {id: "nicolai-schild"}
   - {id: "su-quanming"}
@@ -1933,7 +1932,6 @@ people:
   - {id: "hao-hengyi"}
   - {id: "wang-guodian"}
   - {id: "zhang-fuzhou"}
-  - {id: "chang-te-kuei"}
   - {id: "kurt-wong"}
   - {id: "yuen-man-kai"}
   - {id: "al-cheng"}
@@ -2234,7 +2232,7 @@ people:
   - {id: "giuseppe-bon"}
   - {id: "stefano-dalla-vecchia"}
   - {id: "franco-testini"}
-  - {id: "shyun-kwan-long"}
+  - {id: "james-shyun"}
   - {id: "piotr-jeleniewski"}
   - {id: "martin-karas"}
   - {id: "mika-perkiomaki"}
@@ -2258,11 +2256,9 @@ people:
   - {id: "vincent-chen-guochin"}
   - {id: "chiu-shiung-wang"}
   - {id: "lin-chun-fu"}
-  - {id: "james-shyun"}
   - {id: "wang-jia-lang"}
   - {id: "wong-jie-long"}
   - {id: "paul-lin"}
-  - {id: "shr-zheng-zhong"}
   - {id: "paul-beach"}
   - {id: "steve-demasco"}
   - {id: "wayne-schultz"}
@@ -2419,7 +2415,7 @@ links:
   - {teacher: "chiu-chuk-kai", student: "ng-tai-man", kind: "student", source: "mt-help-a-noobie-out-crane"}
   - {teacher: "mike-vendrell", student: "rupert-harvey", kind: "student", source: "mt-yee-chuan-tao", note: "Yee Chuan Tao."}
   - {teacher: "rob-moses", student: "rupert-harvey", kind: "student", source: "mt-yee-chuan-tao", note: "Tai Mantis and Tai Shan Mantis."}
-  - {teacher: "chao-chi-man", student: "chiu-leung", kind: "student", source: "mt-the-complete-package", note: "Family. Nephew; seven star mantis."}
+  - {teacher: "zhao-zhimin", student: "chiu-leung", kind: "student", source: "mt-the-complete-package", note: "Family. Nephew; seven star mantis. Also: kfm-won-hon-fang-successor."}
   - {teacher: "randy-burly", student: "raymond-fogg", kind: "student", source: "mt-the-complete-package", note: "An elder classmate who taught him; from an article the poster quoted."}
   - {teacher: "chiu-leung", student: "raymond-fogg", kind: "student", source: "mt-the-complete-package", note: "Mantis fighting; from an article the poster quoted."}
   - {teacher: "henry-chung", student: "raymond-fogg", kind: "student", source: "mt-the-complete-package", note: "Mantis boxing; from an article the poster quoted."}
@@ -2471,7 +2467,7 @@ links:
   - {teacher: "hao-lianru", student: "hao-hengyi", kind: "student", source: "kfm-fanche", note: "Family. Son."}
   - {teacher: "ren-fengrui", student: "wang-guodian", kind: "student", source: "kfm-new-book-review"}
   - {teacher: "wang-guodian", student: "zhang-fuzhou", kind: "student", source: "kfm-new-book-review"}
-  - {teacher: "chang-te-kuei", student: "su-yuchang", kind: "student", source: "kfm-your-favorite-mantis-named-set", note: "From his biography, the poster says."}
+  - {teacher: "zhang-dekui", student: "su-yuchang", kind: "student", source: "kfm-your-favorite-mantis-named-set", note: "From his biography, the poster says. Also: ptt-ralphhsu-2006-08."}
   - {teacher: "wei-xiaotang", student: "su-yuchang", kind: "student", source: "kfm-who-were-grandmaster-wei-s", note: "Eight step. Also: ptt-jokker-2009-09 (jokker: Named as a fellow student in a 2009 news report). Also: mantiscave-su-yuchang. Also: webhiden-su-yuchang."}
   - {teacher: "su-yuchang", student: "kurt-wong", kind: "student", source: "kfm-kurt-wong-and-su-yu", note: "Another post (topic 5542) says the same. Also: wutan-alaska-lineage (disciple from 1974)."}
   - {teacher: "huang-hanxun", student: "yuen-man-kai", kind: "student", source: "kfm-ba-zhou-qixing-tanglangquan"}
@@ -2516,7 +2512,6 @@ links:
   - {teacher: "zhao-zhuxi", student: "liu-jintian", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
   - {teacher: "zhao-zhuxi", student: "zhang-piyan", kind: "disciple", source: "ptt-badu-2002-12", note: "badu: One of three formal disciples in Yantai."}
   - {teacher: "chi-shoujin", student: "zhao-zhuxi", kind: "student", source: "ptt-badu-2002-12", note: "badu: Named him seventh head of Taiji Mantis on his deathbed."}
-  - {teacher: "zhang-dekui", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Mantis. Also: mantiscave-su-yuchang. Also: webhiden-su-yuchang (from age seven, secret-door mantis)."}
   - {teacher: "li-kunshan", student: "su-yuchang", kind: "student", source: "ptt-ralphhsu-2006-08", note: "RalphHsu: Meihua mantis. Also: mantiscave-su-yuchang. Also: webhiden-su-yuchang."}
   - {teacher: "wei-xiaotang", student: "wu-erli", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Lives in the United States (Houston)."}
   - {teacher: "wei-xiaotang", student: "lang-xianping", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Named in a 2009 news report."}
@@ -2654,7 +2649,7 @@ links:
   - {teacher: "lee-kwan-shan", student: "chan-poi", kind: "student", source: "kfm-r-i-p-shek-kin-aka", note: "Post 33 by Yao_Sing."}
   - {teacher: "li-enjiu", student: "arthur-d-agostino", kind: "student", source: "kfm-masherdong-s-video", note: "Post 4 by Tainan_Mantis: Plum Blossom forms, learned in Jinan."}
   - {teacher: "li-hongjie", student: "shi-zhengzhong", kind: "student", source: "kfm-important-seminar-change-shr-zhengzhong", note: "Post 6 by 18elders: From a biography the poster quotes."}
-  - {teacher: "wei-xiaotang", student: "shi-zhengzhong", kind: "student", source: "kfm-important-seminar-change-shr-zhengzhong", note: "Post 6 by 18elders: Eight Step mantis; from a biography the poster quotes."}
+  - {teacher: "wei-xiaotang", student: "shi-zhengzhong", kind: "student", source: "kfm-important-seminar-change-shr-zhengzhong", note: "Post 6 by 18elders: Eight Step mantis; from a biography the poster quotes. Also: kfm-the-road-to-being-a-sifu."}
   - {teacher: "liang-shouyu", student: "andrew-yuen", kind: "student", source: "kfm-cck-tcpm-videos-thread", note: "Post 5 by mantis108: In Vancouver, as a young man."}
   - {teacher: "liu-yunqiao", student: "kurt-wong", kind: "student", source: "kfm-northern-sword-play-in-northern-praying", note: "Post 7 by a poster whose name the forum has lost: By the account of his student."}
   - {teacher: "raymond-fogg", student: "jeff-hughes", kind: "student", source: "kfm-lineage", note: "Post 8 by Reggie1: By the account of his student."}
@@ -2807,7 +2802,7 @@ links:
   - {teacher: "shin-dae-woung", student: "giuseppe-bon", kind: "student", source: "kfm-does-any1-know-or-have-a", note: "Post 13 by cerebus."}
   - {teacher: "shin-dae-woung", student: "stefano-dalla-vecchia", kind: "student", source: "kfm-who-s-with-who", note: "Post 12 by cerebus."}
   - {teacher: "shin-dae-woung", student: "franco-testini", kind: "student", source: "kfm-yanfan-franco-testini", note: "Post 79 by cerebus."}
-  - {teacher: "shyun-kwan-long", student: "dean-economos", kind: "disciple", source: "kfm-the-ballot-please", note: "Post 2 by a poster whose name the forum has lost."}
+  - {teacher: "james-shyun", student: "dean-economos", kind: "disciple", source: "kfm-the-ballot-please", note: "Post 2 by a poster whose name the forum has lost."}
   - {teacher: "slawomir-milczarek", student: "piotr-jeleniewski", kind: "student", source: "kfm-mantis-heroes", note: "Post 10 by piotrj: the poster names their own teacher."}
   - {teacher: "slawomir-milczarek", student: "martin-karas", kind: "student", source: "kfm-tang-lang-in-sweden", note: "Post 1 by piotrj."}
   - {teacher: "slawomir-milczarek", student: "mika-perkiomaki", kind: "student", source: "kfm-mantis-body", note: "Post 25 by Mika: the poster names their own teacher."}
@@ -2833,11 +2828,10 @@ links:
   - {teacher: "wei-xiaotang", student: "vincent-chen-guochin", kind: "student", source: "kfm-sweeping-the-tomb-of-two-great", note: "Post 5 by Tainan_Mantis."}
   - {teacher: "wei-xiaotang", student: "chiu-shiung-wang", kind: "student", source: "kfm-los-angeles-mantis-schools", note: "Post 24 by a poster whose name the forum has lost."}
   - {teacher: "wei-xiaotang", student: "lin-chun-fu", kind: "student", source: "kfm-to-all-8-step-students", note: "Post 12 by a poster whose name the forum has lost."}
-  - {teacher: "wei-xiaotang", student: "james-shyun", kind: "student", source: "kfm-8-step-court-judgment", note: "Post 1 by lapu_squared."}
+  - {teacher: "wei-xiaotang", student: "james-shyun", kind: "student", source: "kfm-8-step-court-judgment", note: "Post 1 by lapu_squared. Also: kfm-the-ballot-please."}
   - {teacher: "wei-xiaotang", student: "wang-jia-lang", kind: "student", source: "kfm-to-all-8-step-students", note: "Post 12 by a poster whose name the forum has lost."}
   - {teacher: "wei-xiaotang", student: "wong-jie-long", kind: "student", source: "kfm-los-angeles-mantis-schools", note: "Post 20 by a poster whose name the forum has lost."}
   - {teacher: "wei-xiaotang", student: "paul-lin", kind: "student", source: "kfm-ex-8step-from-a-different-thread", note: "Post 28 by commoner: named in a list."}
-  - {teacher: "wei-xiaotang", student: "shr-zheng-zhong", kind: "student", source: "kfm-the-road-to-being-a-sifu", note: "Post 31 by Pong_Lai."}
   - {teacher: "xu-ji", student: "paul-beach", kind: "student", source: "kfm-dr-su-yu-chang", note: "Post 23 by a poster whose name the forum has lost."}
   - {teacher: "yao-li", student: "steve-demasco", kind: "student", source: "kfm-8-chain-punch-of-wah-lum", note: "Post 36 by TenTigers."}
   - {teacher: "yao-li", student: "wayne-schultz", kind: "student", source: "kfm-who-is-femon-ong", note: "Post 31 by MonkeyKingUSA."}
@@ -2856,7 +2850,6 @@ links:
   - {teacher: "zhang-wanfu", student: "heiko-klisch", kind: "student", source: "kfm-pel-s-email-letter", note: "Post 19 by puja."}
   - {teacher: "zhang-weifu", student: "zhang-maochang", kind: "student", source: "kfm-plum-blossom-w-sun-de-yao", note: "Post 4 by RAF."}
   - {teacher: "zhao-zhimin", student: "shakespear-chan", kind: "student", source: "kfm-shakespeare-chan", note: "Post 3 by a poster whose name the forum has lost."}
-  - {teacher: "zhao-zhimin", student: "chiu-leung", kind: "student", source: "kfm-won-hon-fang-successor", note: "Post 9 by Wang_Rui_Xuan."}
   - {teacher: "zhao-zhimin", student: "choy-wing-sing", kind: "student", source: "kfm-why-so-many-forms", note: "Post 8 by a poster whose name the forum has lost."}
   - {teacher: "zhao-zhimin", student: "jimmy-tsui", kind: "student", source: "kfm-will-the-real-seven-star-mantis", note: "Post 17 by a poster whose name the forum has lost."}
   - {teacher: "zhao-zhimin", student: "kai-uwe-pel", kind: "student", source: "kfm-whf-drunken-sets", note: "Post 2 by Redfish."}
@@ -2885,10 +2878,9 @@ links:
   - {teacher: "vincent-guo", student: "wang-songting", kind: "student", source: "kfm-information-on-john-chang", note: "Post 8 by Tainan_Mantis."}
   - {teacher: "han-te-hsiang", student: "peng-hanping", kind: "student", source: "kfm-what-styles-make-up-8-step", note: "Post 9 by a poster whose name the forum has lost."}
   - {teacher: "hao-zi-xien", student: "sun-deyao", kind: "student", source: "kfm-master-sun-de-yao", note: "Post 4 by RAF: the post quotes or cites another text."}
-  - {teacher: "wei-xiaotang", student: "shyun-kwan-long", kind: "student", source: "kfm-the-ballot-please", note: "Post 2 by a poster whose name the forum has lost."}
   - {teacher: "liang-xuexiang", student: "song-zide", kind: "student", source: "kfm-when-jai-yao-essentials-entered-7", note: "Post 1 by Tainan_Mantis."}
   - {teacher: "louie-jack-man", student: "roger-hagood", kind: "student", source: "kfm-hs-anyone-learned-spm-from-roger", note: "Post 21 by sanjuro_ronin."}
-  - {teacher: "shyun-kwan-long", student: "tony-puyot", kind: "student", source: "kfm-late-grand-master-wei-present-grand", note: "Post 8 by ChaoticMantis."}
+  - {teacher: "james-shyun", student: "tony-puyot", kind: "student", source: "kfm-late-grand-master-wei-present-grand", note: "Post 8 by ChaoticMantis."}
   - {teacher: "jiang-xun-shi", student: "shi-zhengzhong", kind: "student", source: "kfm-important-seminar-change-shr-zhengzhong", note: "Post 6 by 18elders: the post quotes or cites another text."}
   - {teacher: "lin-jingshan", student: "wang-zhuanyi", kind: "student", source: "kfm-wang-rong-sheng", note: "Post 1 by FEELERSTRIKE."}
   - {teacher: "wang-su-jin", student: "tony-yang", kind: "student", source: "kfm-npm-from-hong-kong-and-taiwan", note: "Post 5 by baji-fist."}

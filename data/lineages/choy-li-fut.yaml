@@ -1213,7 +1213,7 @@ people:
   - {id: "chan-leung"}
   - {id: "choy-siu-ming"}
   - {id: "leo-fong"}
-  - {id: "yim-shang-mo"}
+  - {id: "yen-shang-wo"}
   - {id: "li-chun-hung"}
   - {id: "chan-cheong-mo"}
   - {id: "choy-kau"}
@@ -1420,7 +1420,6 @@ people:
   - {id: "so-kam-fook"}
   - {id: "lam-hay"}
   - {id: "li-sik-hoi"}
-  - {id: "to-hon-jerng"}
   - {id: "gu-ruzhang"}
   - {id: "jeung-kwan"}
   - {id: "lun-jia"}
@@ -1478,7 +1477,7 @@ links:
   - {teacher: "jimmy-woo", student: "chuck-cory", kind: "student", source: "mt-san-soo", note: "Kung Fu San Soo."}
   - {teacher: "doc-fai-wong", student: "jane-hallander", kind: "student", source: "mt-doc-fai-wong-anyone"}
   - {teacher: "chan-koon-pak", student: "jyu-chyuhn", kind: "student", source: "kfm-chan-tai-san-stories", note: "Also: kfm-what-is-green-cloud-clf."}
-  - {teacher: "to-hon-cheung", student: "sam-ng", kind: "student", source: "kfm-official-kung-fu-legends-2010"}
+  - {teacher: "to-hon-cheung", student: "sam-ng", kind: "student", source: "kfm-official-kung-fu-legends-2010", note: "Also: kfm-choy-lay-fut-s-hon-jerng."}
   - {teacher: "chan-sai-mo", student: "chan-tai-san", kind: "student", source: "kfm-hung-choy-lay-fut-lama"}
   - {teacher: "chen-xiuzhong", student: "chow-keurng", kind: "student", source: "kfm-videos-sifu-talks", note: "A top student. Also: kfm-tai-shing-pek-kwar-moon."}
   - {teacher: "wong-ha", student: "hilbert-yiu", kind: "student", source: "kfm-looking-for-good-vancouver-school", note: "Spelled Hilbert Yu in the post. Also: kfm-is-this-a-pure-chan."}
@@ -1558,7 +1557,7 @@ links:
   - {teacher: "chan-leung", student: "choy-siu-ming", kind: "student", source: "kfm-hands-sets-and-fighting-techniques"}
   - {teacher: "lau-bun", student: "leo-fong", kind: "student", source: "kfm-leo-fong-choy-lay-fut"}
   - {teacher: "chan-yiu-chi", student: "hu-yuen-chou", kind: "student", source: "kfm-videos-from-germany", note: "Also: kfm-more-on-clf-history."}
-  - {teacher: "yim-shang-mo", student: "li-chun-hung", kind: "student", source: "kfm-clf-umbrella-form"}
+  - {teacher: "yen-shang-wo", student: "li-chun-hung", kind: "student", source: "kfm-clf-umbrella-form"}
   - {teacher: "chan-koon-pak", student: "chan-cheong-mo", kind: "student", source: "kfm-anyone-know-the-choy-lay"}
   - {teacher: "chan-on-pak", student: "chan-cheong-mo", kind: "student", source: "kfm-anyone-know-the-choy-lay"}
   - {teacher: "choy-kau", student: "chow-lung", kind: "student", source: "kfm-jow-gar-and-hung-gar", note: "In Siu Hing County."}
@@ -1788,7 +1787,6 @@ links:
   - {teacher: "wong-gong", student: "john-wai", kind: "student", source: "kfm-hong-kong-world-lee-koon-hung", note: "Post 3 by CLFNole."}
   - {teacher: "lam-hay", student: "tony-chuy", kind: "student", source: "kfm-big-red-flag-staff-form", note: "Post 9 by Young_Mantis."}
   - {teacher: "li-sik-hoi", student: "li-yau-san", kind: "legendary", source: "kfm-one-step-closer", note: "Post 2 by Mantis_Fist: the post quotes or cites another text."}
-  - {teacher: "to-hon-jerng", student: "sam-ng", kind: "disciple", source: "kfm-choy-lay-fut-s-hon-jerng", note: "Post 1 by Shaolindynasty."}
   - {teacher: "howard-lee", student: "frank-primicias", kind: "student", source: "kfm-my-recent-video-s", note: "Post 23 by Jimbo."}
   - {teacher: "lung-tzu-hsiang", student: "tam-sing", kind: "disciple", source: "kfm-buck-sing-choy-lay-fut-dvd", note: "Post 31 by Satori_Science."}
   - {teacher: "gu-ruzhang", student: "kong-on", kind: "student", source: "kfm-traditional-training-method-choy-lay-fut", note: "Post 2 by Hitman: the post quotes or cites another text."}
