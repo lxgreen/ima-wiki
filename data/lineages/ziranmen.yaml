@@ -47,6 +47,11 @@ sources:
     published: "Taiji.net.cn forum, 6 May 2009"
     foundAt: "https://www.taiji.net.cn/forum.php?mod=redirect&goto=findpost&ptid=12615&pid=78736"
     changes: "Read in full on 2026-12-19 in a scan of Chinese-language martial arts forums (taiji.net.cn read in full). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -88,7 +93,7 @@ links:
   - {teacher: "xu-aishi", student: "du-xinwu", kind: "disciple", source: "bdbk-ziranmen", note: "Eight years; said to be his last student. Also: bdbk-du-xinwu, bdbk-ziranquan."}
   - {teacher: "xu-qingxu", student: "du-xinwu", kind: "uncertain", source: "bdbk-du-xinwu", note: "The same article says he learned from this Wudang Daoist on Emei as a youth, and at sixteen went to Emei to study with Xu Aishi."}
   - {teacher: "yan-ke", student: "du-xinwu", kind: "other-art", source: "bdbk-du-xinwu", note: "Southern boxing."}
-  - {teacher: "du-xinwu", student: "wan-laisheng", kind: "disciple", source: "bdbk-wan-laisheng", note: "Also: bdbk-du-xinwu, bdbk-ziranquan."}
+  - {teacher: "du-xinwu", student: "wan-laisheng", kind: "disciple", source: "bdbk-wan-laisheng", note: "Also: bdbk-du-xinwu, bdbk-ziranquan. Also: masters-chart."}
   - {teacher: "zhao-xinzhou", student: "wan-laisheng", kind: "student", source: "bdbk-wan-laisheng", note: "Also introduced him to Du Xinwu."}
   - {teacher: "du-xinwu", student: "guo-qifeng", kind: "student", source: "bdbk-du-xinwu"}
   - {teacher: "du-xinwu", student: "li-lijiu", kind: "student", source: "bdbk-du-xinwu"}

@@ -886,10 +886,15 @@ function compareAll(k) {
   const ls = LBY.get(k.student.id) ?? [];
   if (!ls.length) return { mark: "new", text: "not drawn in any lineage of the wiki" };
   const hit = ls.filter((x) => x.teacher === k.teacher.id);
-  if (hit.length) return { mark: "same", text: "" };
+  if (hit.length) {
+    const ins = [...new Map(hit.map((x) => [x.l.id, x.l])).values()];
+    return { mark: "same", text: `Confirmed: the ${ins.map((l) => `<a href="/lineages/${l.id}/">${esc(l.title)}</a>`).join(" and ")} lineage draws the same link from ${hit.some((x) => x.source || /Also: /.test(x.note ?? "")) ? "its own sources" : "its own source"}` };
+  }
   const at = [...new Map(ls.map((x) => [x.teacher, x])).values()];
   return { mark: "diff", text: `the wiki draws ${people.get(k.student.id)?.name} under ${at.map((x) => `${personLink(x.teacher)}${x.kind !== "disciple" && x.kind !== "student" ? ` (${esc(x.kind)})` : ""}`).join(" and ")}` };
 }
+// Charts whose own sources a lineage cites beside its own ("Also: masters-chart.").
+const citedCharts = new Set(charts.filter(({ doc: c }) => (c.sources ?? []).some((s) => lineages.some((l) => (l.links ?? []).some((x) => x.source === s.id || new RegExp(`\\b${s.id}\\b`).test(x.note ?? ""))))).map(({ doc: c }) => c.id));
 const whoH = (x) => `${who(x)}${!x.id && x.hanzi && x.hanzi !== x.name ? ` <span class="hanzi">${esc(x.hanzi)}</span>` : ""}`;
 
 function chartPage({ doc: c, file }) {
@@ -913,7 +918,7 @@ function chartPage({ doc: c, file }) {
     const ks = up.has(key) ? [] : kids.get(key) ?? [];
     const again = ks.length && shown.has(key);
     shown.add(key);
-    const head = `${whoH(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${via && (c.sources ?? []).length > 1 ? cite(via.source) : ""}${c2 && (c2.mark === "diff" || c2.mark === "new") ? `<div class="cmp cmp-${c2.mark}">${c2.mark === "diff" ? "Differs: " : ""}${c2.text}</div>` : ""}${again ? `<div class="cmp">Students listed above, under the first teacher the chart gives.</div>` : ""}`;
+    const head = `${whoH(x)}${tag}${via?.note ? ` <span class="sub">${esc(via.note)}</span>` : ""}${via && (c.sources ?? []).length > 1 ? cite(via.source) : ""}${c2 && c2.text ? `<div class="cmp cmp-${c2.mark}">${c2.mark === "diff" ? "Differs: " : ""}${c2.text}</div>` : ""}${again ? `<div class="cmp">Students listed above, under the first teacher the chart gives.</div>` : ""}`;
     const sub = again ? "" : ks.map((k) => node(k.student, k, new Set([...up, key]))).join("");
     return `<li class="${via ? `link-${esc(via.kind)}` : ""}${c2 ? ` m-${c2.mark}` : ""}">${head}${sub ? `<ul>${sub}</ul>` : ""}</li>`;
   };
@@ -933,9 +938,9 @@ function chartPage({ doc: c, file }) {
 <h2>See the original</h2>
 <ul class="reads">${reads}</ul>
 <p class="sub">The chart is linked, never copied. The tree below is the wiki's own, drawn from the links the chart gives.</p>
-<p class="sub">This chart is not part of the wiki's data: it stays out of the downloadable data file, the name search and the lineages. Only links that another source confirms are in the data, each citing this chart beside that source.</p>
+<p class="sub">This chart is not part of the wiki's data: it stays out of the downloadable data file, the name search and the lineages. A link marked Confirmed is drawn the same in a lineage of the wiki, from that lineage's own sources${citedCharts.has(c.id) ? ", and there it cites this chart beside them" : ""}.</p>
 <h2>Who taught whom, as the chart tells it</h2>
-<p class="cmp-sum">Against all lineages in the wiki: <strong>${tally.same}</strong> links drawn the same, <strong class="red">${tally.diff}</strong> differ, <strong>${tally.new}</strong> not drawn there, <strong>${tally.out}</strong> with a name the wiki has no page for. A link from this chart enters a lineage only when another source says the same.</p>
+<p class="cmp-sum">Against all lineages in the wiki: <strong>${tally.same}</strong> links confirmed (drawn the same from other sources), <strong class="red">${tally.diff}</strong> differ, <strong>${tally.new}</strong> not drawn there, <strong>${tally.out}</strong> with a name the wiki has no page for. A link from this chart enters a lineage only when another source says the same.</p>
 ${trees}
 <h2>Sources</h2>
 <ol class="sources">${(c.sources ?? []).map((s) => `<li id="src-${esc(s.id)}">${sourceCite(s)}</li>`).join("")}</ol>`;

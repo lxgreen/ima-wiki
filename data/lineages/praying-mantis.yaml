@@ -867,6 +867,11 @@ sources:
     published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
     foundAt: "https://webhiden.jp/master/su_yuzhangso_ikusho/"
     changes: "Read in full on 2026-12-23. Profile of the head of 八極螳螂武藝總舘; gives born 24 June 1940, died 29 April 2019. Facts only; the text stays on the site."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1468,7 +1473,7 @@ links:
   - {teacher: "gin-foon-mark", student: "gary-stier", kind: "student", source: "pkcj-1-4", note: "Southern Praying Mantis (Kwang Sai Jook Lum), also from David Chung and Dick Oliver."}
   - {teacher: "liang-hongzheng", student: "he-tao", kind: "student", source: "kftc-2016-02", note: "Seven Star Praying Mantis under Grandmaster Liang Hongzheng."}
   - {teacher: "ding-zicheng", student: "liu-yunqiao", kind: "student", source: "ikf-1990-02", note: "Six harmony mantis; Ding, a direct-line disciple of the style, first threw the young Liu, then was invited to teach him."}
-  - {teacher: "liu-yunqiao", student: "xu-ji", kind: "student", source: "ikf-1990-02", note: "Hsu was chosen to learn his teacher's six harmony mantis."}
+  - {teacher: "liu-yunqiao", student: "xu-ji", kind: "student", source: "ikf-1990-02", note: "Hsu was chosen to learn his teacher's six harmony mantis. Also: masters-chart."}
   - {teacher: "huang-hanxun", student: "al-cheng", kind: "disciple", source: "ikf-1990-02", note: "Cheng Luen Chuen (Al Cheng), called a disciple of the mantis king Wong Hon Fun (video advertisement)."}
   - {teacher: "jon-funk", student: "tony-e-clark", kind: "disciple", source: "ikf-1994-09", note: "Tony E. Clark, a closed-door disciple, 7-star mantis, Eugene, Oregon (author's note)."}
   - {teacher: "al-cheng", student: "jon-funk", kind: "disciple", source: "ikf-1994-09", note: "Sifu Jon Funk is a disciple of Master Al Cheng (video advertisement)."}
