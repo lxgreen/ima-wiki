@@ -200,7 +200,37 @@ sources:
     title: "New Vids"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Minghequan, 11 May 2013"
     foundAt: "https://forum.kungfumagazine.com/t/new-vids/55131"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 7 by Minghequan: Lucas Law taught Ron Goninan."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 7 by Minghequan: Lucas Law taught Ron Goninan. Also used, read on 2026-12-24: post 28 by Minghequan: Huang Sheng-Shyan taught Lucas Law; post 28 by Minghequan: Ling Jook Pan taught Lucas Law; post 28 by Minghequan: Ling Poh Sing taught Lucas Law."
+  - id: "kfm-discussions-sharing-about-white-crane"
+    title: "Discussions (Sharing) about White Crane"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Minghequan, 25 August 2011"
+    foundAt: "https://forum.kungfumagazine.com/t/discussions-sharing-about-white-crane/51776"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 23 by Minghequan: Xia Mu Tai taught Kein-Chong Lau."
+  - id: "kfm-tibetan-white-crane"
+    title: "Tibetan White Crane"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by jdhowland, 20 June 2012"
+    foundAt: "https://forum.kungfumagazine.com/t/tibetan-white-crane/53590"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 103 by Baihequan: Yuen Tak Wen taught Ruhu Zhu; post 103 by Baihequan: Chen Tin Leung taught Yuen Tak Wen."
+  - id: "kfm-white-crane-kung-fu-in-oz"
+    title: "White Crane Kung Fu in Oz"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Blacktiger, 4 October 2013"
+    foundAt: "https://forum.kungfumagazine.com/t/white-crane-kung-fu-in-oz/55836"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2 by Minghequan: Garry Spencer taught Ron Goninan."
+  - id: "kfm-inside-the-yik-kam-cho-gar"
+    title: "Inside the Yik Kam Cho Gar vs Hendrik Santos CONTROVERSY"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by VT_Andy, 8 May 2014"
+    foundAt: "https://forum.kungfumagazine.com/t/inside-the-yik-kam-cho-gar-vs-hendrik-santos-controversy/56536"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 135 by kentchang: Lee Kong taught Sunny So; post 155 by Daniel_Fong: Sunny So taught Sergio Iadarola."
+  - id: "kfm-an-apology-recommendation"
+    title: "An Apology & Recommendation"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Minghequan, 15 April 2015"
+    foundAt: "https://forum.kungfumagazine.com/t/an-apology-recommendation/57344"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Minghequan: Huang Yixiong taught Ron Goninan."
+  - id: "kfm-let-s-talk-about-tibetan-system"
+    title: "Let's talk about Tibetan System(Lama,BakHok,Hopgar)"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 21 July 2017"
+    foundAt: "https://forum.kungfumagazine.com/t/lets-talk-about-tibetan-system-lama-bakhok-hopgar/1754"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by a poster whose name the forum has lost: Kwong Bon Fu taught Chow Chung Yiu."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -300,6 +330,17 @@ people:
   - {id: "su-yinghan"}
   - {id: "yijun-zheng"}
   - {id: "lucas-law"}
+  - {id: "kein-chong-lau"}
+  - {id: "yuen-tak-wen"}
+  - {id: "ling-jook-pan"}
+  - {id: "ling-poh-sing"}
+  - {id: "garry-spencer"}
+  - {id: "sunny-so"}
+  - {id: "sergio-iadarola"}
+  - {id: "huang-yixiong"}
+  - {id: "chen-tin-leung"}
+  - {id: "kwong-bon-fu"}
+  - {id: "chow-chung-yiu"}
 links:
   - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公). Also: bdbk-fang-qiniang. Also: mt-white-crane-an-overview-part (Family; Daughter)."}
   - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
@@ -374,3 +415,14 @@ links:
   - {teacher: "su-yinghan", student: "ron-goninan", kind: "student", source: "kfm-fukien-fujian-white-crane", note: "Post 97 by Minghequan: the poster names their own teacher."}
   - {teacher: "yijun-zheng", student: "ron-goninan", kind: "student", source: "kfm-hendrick-and-company-tgreads-all-here", note: "Post 120 by Minghequan: the poster names their own teacher."}
   - {teacher: "lucas-law", student: "ron-goninan", kind: "student", source: "kfm-new-vids", note: "Post 7 by Minghequan: the poster names their own teacher."}
+  - {teacher: "xia-mu-tai", student: "kein-chong-lau", kind: "student", source: "kfm-discussions-sharing-about-white-crane", note: "Post 23 by Minghequan."}
+  - {teacher: "yuen-tak-wen", student: "ruhu-zhu", kind: "student", source: "kfm-tibetan-white-crane", note: "Post 103 by Baihequan."}
+  - {teacher: "huang-sheng-shyan", student: "lucas-law", kind: "student", source: "kfm-new-vids", note: "Post 28 by Minghequan."}
+  - {teacher: "ling-jook-pan", student: "lucas-law", kind: "student", source: "kfm-new-vids", note: "Post 28 by Minghequan."}
+  - {teacher: "ling-poh-sing", student: "lucas-law", kind: "student", source: "kfm-new-vids", note: "Post 28 by Minghequan."}
+  - {teacher: "garry-spencer", student: "ron-goninan", kind: "informal", source: "kfm-white-crane-kung-fu-in-oz", note: "Post 2 by Minghequan: the poster names their own teacher."}
+  - {teacher: "lee-kong", student: "sunny-so", kind: "student", source: "kfm-inside-the-yik-kam-cho-gar", note: "Post 135 by kentchang: the post quotes or cites another text."}
+  - {teacher: "sunny-so", student: "sergio-iadarola", kind: "student", source: "kfm-inside-the-yik-kam-cho-gar", note: "Post 155 by Daniel_Fong."}
+  - {teacher: "huang-yixiong", student: "ron-goninan", kind: "disciple", source: "kfm-an-apology-recommendation", note: "Post 9 by Minghequan: the poster names their own teacher."}
+  - {teacher: "chen-tin-leung", student: "yuen-tak-wen", kind: "student", source: "kfm-tibetan-white-crane", note: "Post 103 by Baihequan."}
+  - {teacher: "kwong-bon-fu", student: "chow-chung-yiu", kind: "student", source: "kfm-let-s-talk-about-tibetan-system", note: "Post 1 by a poster whose name the forum has lost."}

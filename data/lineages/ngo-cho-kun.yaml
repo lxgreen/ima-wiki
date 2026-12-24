@@ -132,6 +132,16 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 6 April 2001"
     foundAt: "https://forum.kungfumagazine.com/t/white-crane-okinawan-karate/1263"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 62 by a poster whose name the forum has lost: Yap Leong taught Ron Goninan."
+  - id: "kfm-ngo-cho-kune"
+    title: "Ngo Cho KUne"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Three_Conflicts, 1 December 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/ngo-cho-kune/38110"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Three_Conflicts: Alex Co taught Mark V. Wiley."
+  - id: "kfm-a-discussion-of-fighting-techniques"
+    title: "A Discussion of Fighting Techniques"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Mjmlnsl, 13 August 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/a-discussion-of-fighting-techniques/40773"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 24 by boh: Chee Kim Thong taught Yap Boh Heong."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -216,6 +226,7 @@ people:
   - {id: "sim-yong-tek"}
   - {id: "lo-siauw-gok"}
   - {id: "lo-hak-lun"}
+  - {id: "yap-boh-heong"}
 links:
   - {teacher: "fengyang-po", student: "chua-giok-beng", kind: "student", source: "s11"}
   - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang (also his adoptive father; from Shandong)."}
@@ -277,3 +288,5 @@ links:
   - {teacher: "yap-leong", student: "ron-goninan", kind: "student", source: "kfm-white-crane-okinawan-karate", note: "Post 62 by a poster whose name the forum has lost."}
   - {teacher: "sim-yong-tek", student: "yap-cheng-hai", kind: "student", source: "kfm-ngo-cho-kun-lineage", note: "Post 1 by guanyu: the poster is not certain."}
   - {teacher: "lo-siauw-gok", student: "lo-hak-lun", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 126 by wu-ji: given as a line of teachers."}
+  - {teacher: "alex-co", student: "mark-wiley", kind: "disciple", source: "kfm-ngo-cho-kune", note: "Post 1 by Three_Conflicts."}
+  - {teacher: "chee-kim-thong", student: "yap-boh-heong", kind: "student", source: "kfm-a-discussion-of-fighting-techniques", note: "Post 24 by boh: the poster names their own teacher."}
