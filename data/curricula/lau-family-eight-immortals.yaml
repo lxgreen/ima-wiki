@@ -1,0 +1,47 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: lau-family-eight-immortals
+name: Lau family Eight Immortals
+hanzi: 八仙拳
+alsoKnownAs: [Lau Family Drunken Eight Immortals, Eight Immortals Style, Bot Sin Kuen, Tian Bao Pai]
+family: Southern arts
+summary: The drunken Eight Immortals system as Troy Dunwood (Oakland) gives what his teacher Lau Yee Chan taught. Dunwood traces it to the Bronze Hall of Wudang through the Lau family of Shin Ning, Guangdong; he is the only source for the curriculum. It is taught in three stages, fighting skill, drunken shape and internal cultivation, around eight keywords, each tied to one of the Eight Immortals.
+taughtIn:
+  - {lineage: drunken-boxing, line: lau-family-eight-immortals}
+sources:
+  - {kind: forum, title: "Eight Immortals Style", by: "Troy Dunwood (Kung Fu Magazine forum)", year: 2002, url: "https://forum.kungfumagazine.com/t/eight-immortals-style/11990"}
+  - {kind: forum, title: "The Eight Keywords of Eight Immortals Kung Fu", by: "Troy Dunwood (Kung Fu Magazine forum)", year: 2005, url: "https://forum.kungfumagazine.com/t/the-eight-keywords-of-eight-immortals-kung-fu/33260"}
+  - {kind: forum, title: "Unique Training Skills of the Eight Immortals Style", by: "Troy Dunwood (Kung Fu Magazine forum)", year: 2005, url: "https://forum.kungfumagazine.com/t/unique-training-skills-of-the-eight-immortals-style/33375"}
+  - {kind: forum, title: "Clarification regarding Eight immortals Style", by: "Troy Dunwood (Kung Fu Magazine forum)", year: 2005, url: "https://forum.kungfumagazine.com/t/clarification-regarding-eight-immortals-style/31772"}
+sections:
+  - name: Eight keywords
+    sources: [1, 2]
+    note: "Dunwood: Lau Chan Mee drew the eight core skills from his teacher's teaching; each belongs to one immortal."
+    items:
+      - {name: Escaping (Chuin), note: "Lam Choy Wah; footwork to take position."}
+      - {name: Leaning (Kau), note: "Han Jung Li; closing the distance."}
+      - {name: Intercepting (Jit), note: "Cho Quock Kau; dissolving the attack."}
+      - {name: Closing (Yim), note: "Ho Sen Ku; sealing the line of attack."}
+      - {name: Borrowing (Je), note: "Tit Gwai Li; using the opponent's force."}
+      - {name: Sticking (Chi), note: "Liu Dong Bin."}
+      - {name: Directing (Dou), note: "Chung Guo Lo; luring into a trap."}
+      - {name: Lifting (Toi), note: "Han Sing Tu; opening the guard."}
+  - name: Base sets
+    sources: [1, 4]
+    note: "Not counted as drunken routines, though they hold the cup hand and the hanging and tilting stances. Eight Immortals Fist and Palm are named as the two original sets."
+    items: [Interlocking Fist, Thirteen Style Fist, Eight Immortals Fist, Eight Immortals Palm]
+  - name: Drunken routines
+    sources: [1]
+    items: [Little Drunken Fist, Little Drunken Falling Fist, Drunken Eight Immortals Form, Ho Sen Ku's Flower Fist, Interlocking Drunken Fist]
+  - name: Weapons
+    sources: [1]
+    items: [Drunken Staff, Drunken Broadsword, Drunken Spear, Drunken Sword, Han's Flute, Great Hero Kwan's Knife, Double Drunken Swords]
+  - name: Partner sets
+    sources: [1]
+    items: [Hand Sparring Set, Drunken Spear against Drunken Broadsword, Drunken Staff Sparring Set]
+  - name: Training skills
+    sources: [3]
+    items:
+      - {name: Seven Star Steps, note: "Footwork around seven bowls set on the ground in the pattern of the Dipper."}
+      - {name: Pure Yang Spear, note: "Spear held in one hand, to strengthen the wrist for the sword."}
+      - {name: Eight Immortals Hands, note: "Starts in place and ends in push hands in eight manners, one for each immortal."}
