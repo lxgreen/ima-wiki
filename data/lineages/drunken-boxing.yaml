@@ -159,7 +159,7 @@ sources:
     title: "For Whom DO You TRAIN!!!!!!!!!!"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by DeathTouch, 26 January 2004"
     foundAt: "https://forum.kungfumagazine.com/t/for-whom-do-you-train/25156"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 46 by jmd161: Fred Woo taught Jeff Clark."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 46 by jmd161: Fred Woo taught Jeff Clark. Also used, read on 2026-12-24: post 46 by jmd161: Gus Rubio taught Jeff Clark."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -215,6 +215,7 @@ people:
   - {id: "man-sing", note: "Living. Senior student of Lau Yee Chan, whom he followed from China to the US [kfm-sifu-man-sing]."}
   - {id: "li-siu-hung", note: "Living. Choy Lay Fut, younger brother and student of Lee Koon Hung (see choy-li-fut.yaml). Taught the Drunken Form of Choy Lay Fut at a 2001 seminar, when a cover story on that form showed him [kfm-seminar-li-siu-hung]. Ripski names him for a drunken set [ripski-2026-12-24]."}
   - {id: "jeff-clark"}
+  - {id: "gus-rubio"}
 links:
   - {teacher: "su-can", student: "wong-fei-hung", kind: "legendary", source: "s1", note: "Also: S2. Hung Ga lines from Wong Fei-hung attribute their drunken boxing to So Chan (en.wiki, citation needed) [S1]; zh.wiki calls Su Can's drunken boxing a legend, with sources hard to verify [S2]. Not a stated personal teacher tie."}
   - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s9", note: "Drunken Luohan Boxing 'as taught by Luo Guangyu of Penglai, Shandong' (book, 1959)."}
@@ -245,3 +246,4 @@ links:
   - {teacher: "lau-yee-chan", student: "troy-dunwood", kind: "disciple", source: "kfm-eight-immortals-email-replies", note: "His last disciple, from 1994. Also: kfm-clarification-eight-immortals. Also: kfm-lau-family-eight-immortals."}
   - {teacher: "lau-yee-chan", student: "man-sing", kind: "student", succession: true, source: "kfm-clarification-eight-immortals", note: "Dunwood: Man Sing is the teacher's rightful heir. Also: kfm-sifu-man-sing. Also: kfm-eight-immortals-email-replies."}
   - {teacher: "fred-woo", student: "jeff-clark", kind: "student", source: "kfm-for-whom-do-you-train", note: "Post 46 by jmd161: the poster names their own teacher."}
+  - {teacher: "gus-rubio", student: "jeff-clark", kind: "student", source: "kfm-for-whom-do-you-train", note: "Post 46 by jmd161: the poster names their own teacher."}

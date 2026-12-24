@@ -96,7 +96,7 @@ sources:
     title: "Ngo Cho Kun lineage"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by guanyu, 26 May 2004"
     foundAt: "https://forum.kungfumagazine.com/t/ngo-cho-kun-lineage/27095"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by guanyu: Chee Kim Thong taught Yap Cheng Hai."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by guanyu: Chee Kim Thong taught Yap Cheng Hai. Also used, read on 2026-12-24: post 1 by guanyu: Sim Yong Tek taught Yap Cheng Hai."
   - id: "kfm-kung-fu-in-london"
     title: "Kung-Fu in London"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by siu-lam, 16 August 2002"
@@ -106,7 +106,7 @@ sources:
     title: "Five Ancestors: Wuzhuquan/Ngo Cho Kuen"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 5 May 2000"
     foundAt: "https://forum.kungfumagazine.com/t/five-ancestors-wuzhuquan-ngo-cho-kuen/1773"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 97 by joedoe: John Graham taught Eric Alexander; post 31 by guanyu: Tan Ka Hong taught Bonifacio Lim."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 97 by joedoe: John Graham taught Eric Alexander; post 31 by guanyu: Tan Ka Hong taught Bonifacio Lim. Also used, read on 2026-12-24: post 25 by Sifuuckun: Bonifacio Lim taught Belida Han Uckun; post 172 by taokum: Gui In Lam taught Kenneth Lin; post 126 by wu-ji: Lo Siauw Gok taught Lo Hak Lun."
   - id: "kfm-greetings-from-a-sifu-of-seven"
     title: "Greetings from a Sifu of Seven Star Mantis"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 14 December 1999"
@@ -122,6 +122,16 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 22 October 2001"
     foundAt: "https://forum.kungfumagazine.com/t/can-anyone-tell-me-where-can-i-find-shaolin-schools-in-manila-phil-please/445"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 16 by pitbull: Lo Yan Chu taught Lo King Hui."
+  - id: "kfm-a-brits-encounter-with-cma-connection"
+    title: "A Brits encounter with CMA/connection to OMA"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Nick_Forrer, 31 January 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/a-brits-encounter-with-cma-connection-to-oma/30999"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Nick_Forrer: Yap Cheng Hai taught Yap Leung."
+  - id: "kfm-white-crane-okinawan-karate"
+    title: "White Crane & Okinawan Karate"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 6 April 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/white-crane-okinawan-karate/1263"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 62 by a poster whose name the forum has lost: Yap Leong taught Ron Goninan."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -198,6 +208,14 @@ people:
   - {id: "toh-yit-choon"}
   - {id: "lo-yan-chu"}
   - {id: "lin-xian"}
+  - {id: "belida-han-uckun"}
+  - {id: "yap-leung"}
+  - {id: "gui-in-lam"}
+  - {id: "kenneth-lin"}
+  - {id: "ron-goninan"}
+  - {id: "sim-yong-tek"}
+  - {id: "lo-siauw-gok"}
+  - {id: "lo-hak-lun"}
 links:
   - {teacher: "fengyang-po", student: "chua-giok-beng", kind: "student", source: "s11"}
   - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang (also his adoptive father; from Shandong)."}
@@ -253,3 +271,9 @@ links:
   - {teacher: "toh-yit-choon", student: "chee-kim-thong", kind: "student", source: "kfm-wujiquan", note: "Post 3 by Sal_Canzonieri."}
   - {teacher: "lo-yan-chu", student: "lo-king-hui", kind: "student", source: "kfm-can-anyone-tell-me-where-can", note: "Post 16 by pitbull."}
   - {teacher: "lin-xian", student: "chee-kim-thong", kind: "student", source: "kfm-wujiquan", note: "Post 3 by Sal_Canzonieri."}
+  - {teacher: "bonifacio-lim", student: "belida-han-uckun", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 25 by Sifuuckun."}
+  - {teacher: "yap-cheng-hai", student: "yap-leung", kind: "student", source: "kfm-a-brits-encounter-with-cma-connection", note: "Post 1 by Nick_Forrer: the post quotes or cites another text."}
+  - {teacher: "gui-in-lam", student: "kenneth-lin", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 172 by taokum: given as a line of teachers."}
+  - {teacher: "yap-leong", student: "ron-goninan", kind: "student", source: "kfm-white-crane-okinawan-karate", note: "Post 62 by a poster whose name the forum has lost."}
+  - {teacher: "sim-yong-tek", student: "yap-cheng-hai", kind: "student", source: "kfm-ngo-cho-kun-lineage", note: "Post 1 by guanyu: the poster is not certain."}
+  - {teacher: "lo-siauw-gok", student: "lo-hak-lun", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 126 by wu-ji: given as a line of teachers."}

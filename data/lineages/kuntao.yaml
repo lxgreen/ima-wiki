@@ -46,7 +46,7 @@ sources:
     title: "Poison hands/fingers"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Grinding_Hands, 24 March 2003"
     foundAt: "https://forum.kungfumagazine.com/t/poison-hands-fingers/19230"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 25 by dubj: Willem Reeders taught Art Sikes."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 25 by dubj: Willem Reeders taught Art Sikes. Also used, read on 2026-12-24: post 25 by dubj: Willy Wetzel taught Art Sikes."
   - id: "kfm-green-dragon-studios"
     title: "Green Dragon Studios"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 30 September 2001"
@@ -57,6 +57,31 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by diego, 22 April 2002"
     foundAt: "https://forum.kungfumagazine.com/t/do-pi-the-style-of-the-way/11482"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 56 by md1: Willem Reeders taught Guy Savelli."
+  - id: "kfm-passing-of-master-steven-abbate"
+    title: "Passing of Master Steven Abbate"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by RD_S_Alias_1A, 26 August 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/passing-of-master-steven-abbate/40904"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by RD_S_Alias_1A: Steven G. Abbate taught Mas Judt."
+  - id: "kfm-anyone-familiar-with-this-teacher-shcool"
+    title: "Anyone familiar with this Teacher/Shcool?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Kymus, 10 February 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/anyone-familiar-with-this-teacher-shcool/25393"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Kymus: Art Sikes taught Ismail Saadat."
+  - id: "kfm-ou-der-kun-tao"
+    title: "Ou-Der Kun Tao ???"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Yao_Sing, 10 July 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/ou-der-kun-tao/48646"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 18 by Shaolin: Art Sikes taught Lu Robinson."
+  - id: "kfm-kuntao"
+    title: "KunTao"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by fuhok-kid, 14 May 2003"
+    foundAt: "https://forum.kungfumagazine.com/t/kuntao/20322"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 3 by Stranger: Willem de Thouars taught Don Miller."
+  - id: "kfm-does-anyone-know-anything-about-this"
+    title: "Does anyone know anything about this school?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Royal_Dragon, 16 February 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/does-anyone-know-anything-about-this-school/38888"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 80 by RD_S_Alias_1A: John Tsai taught Mas Judt."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -81,6 +106,12 @@ people:
   - {id: "art-sikes"}
   - {id: "jerry-bradigan"}
   - {id: "guy-savelli"}
+  - {id: "steven-g-abbate"}
+  - {id: "ismail-saadat"}
+  - {id: "lu-robinson"}
+  - {id: "don-miller"}
+  - {id: "john-tsai"}
+  - {id: "willy-wetzel"}
 links:
   - {teacher: "willem-de-thouars", student: "keith-moffett", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
   - {teacher: "willem-de-thouars", student: "stewart-lauper", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
@@ -93,3 +124,9 @@ links:
   - {teacher: "willem-reeders", student: "art-sikes", kind: "student", source: "kfm-poison-hands-fingers", note: "Post 25 by dubj."}
   - {teacher: "willem-reeders", student: "jerry-bradigan", kind: "student", source: "kfm-green-dragon-studios", note: "Post 689 by ChuangkTzu."}
   - {teacher: "willem-reeders", student: "guy-savelli", kind: "student", source: "kfm-do-pi-the-style-of-the", note: "Post 56 by md1."}
+  - {teacher: "steven-g-abbate", student: "mas-judt", kind: "student", source: "kfm-passing-of-master-steven-abbate", note: "Post 1 by RD_S_Alias_1A: the poster names their own teacher."}
+  - {teacher: "art-sikes", student: "ismail-saadat", kind: "student", source: "kfm-anyone-familiar-with-this-teacher-shcool", note: "Post 1 by Kymus: the post quotes or cites another text; the poster is not certain."}
+  - {teacher: "art-sikes", student: "lu-robinson", kind: "student", source: "kfm-ou-der-kun-tao", note: "Post 18 by Shaolin."}
+  - {teacher: "willem-de-thouars", student: "don-miller", kind: "student", source: "kfm-kuntao", note: "Post 3 by Stranger: named in a list."}
+  - {teacher: "john-tsai", student: "mas-judt", kind: "student", source: "kfm-does-anyone-know-anything-about-this", note: "Post 80 by RD_S_Alias_1A: the poster names their own teacher."}
+  - {teacher: "willy-wetzel", student: "art-sikes", kind: "student", source: "kfm-poison-hands-fingers", note: "Post 25 by dubj."}

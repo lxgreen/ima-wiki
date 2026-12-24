@@ -1403,7 +1403,6 @@ people:
   - {id: "chi-lunzhi", name: "Chi Lunzhi", alsoKnownAs: ["遲倫之"]}
   - {id: "chi-nam-kwong", name: "Chi Nam Kwong"}
   - {id: "chi-qingsheng", name: "Chi Qingsheng"}
-  - {id: "chi-sow-jun", name: "Chi Sow Jun"}
   - {id: "chiang-mai-king", name: "Chiang Mai King"}
   - {id: "chiang-yeo-tse", name: "Chiang Yeo Tse"}
   - {id: "ching-yat", name: "Ching Yat"}
@@ -3014,7 +3013,6 @@ people:
   - {id: "keith-moffett", name: "Keith Moffett"}
   - {id: "keith-sonnenberg", name: "Keith Sonnenberg"}
   - {id: "kelvin-ho", name: "Kelvin Ho"}
-  - {id: "ken-chung", name: "Ken Chung"}
   - {id: "ken-duhamel", name: "Ken Duhamel"}
   - {id: "ken-hui", name: "Ken Hui"}
   - {id: "ken-johnston", name: "Ken Johnston"}
@@ -3022,7 +3020,7 @@ people:
   - {id: "ken-ning", name: "Ken Ning", alsoKnownAs: ["Yang Yazhe"]}
   - {id: "ken-van-sickle", name: "Ken Van Sickle"}
   - {id: "ken-wen-chi", name: "Ken Wen Chi", alsoKnownAs: ["亓冠文"]}
-  - {id: "kenneth-chung", name: "Kenneth Chung", alsoKnownAs: ["Kenneth Cheung"]}
+  - {id: "kenneth-chung", name: "Kenneth Chung", alsoKnownAs: ["Kenneth Cheung", "Ken Chung"]}
   - {id: "kenneth-cohen", name: "Kenneth Cohen"}
   - {id: "kenneth-lin-xiang-fuk", name: "Kenneth Lin Xiang Fuk"}
   - {id: "kenneth-wei-s-k", name: "Kenneth Wei S.K."}
@@ -3070,7 +3068,7 @@ people:
   - {id: "kwok-wan-ping", name: "Kwok Wan-Ping"}
   - {id: "kwong-ken-chen", name: "Kwong Ken Chen"}
   - {id: "kwong-poon-fu", name: "Kwong Poon Fu", alsoKnownAs: ["鄺本夫"]}
-  - {id: "kwong-wing-lam", name: "Kwong Wing Lam", born: 1947, died: 2018, yearsSource: "hung-gar/kfm-r-i-p-sifu-kwong"}
+  - {id: "kwong-wing-lam", name: "Kwong Wing Lam", alsoKnownAs: ["Wing Lam"], born: 1947, died: 2018, yearsSource: "hung-gar/kfm-r-i-p-sifu-kwong"}
   - {id: "lai-chunlei", name: "Lai Chunlei"}
   - {id: "lai-hip-chau", name: "Lai Hip Chau"}
   - {id: "lai-kanzhao", name: "Lai Kanzhao"}
@@ -4746,7 +4744,6 @@ people:
   - {id: "wilson-quon", name: "Wilson Quon"}
   - {id: "wilson-wu", name: "Wilson Wu", alsoKnownAs: ["伍世龍"]}
   - {id: "wing-cheung", name: "Wing Cheung"}
-  - {id: "wing-lam", name: "Wing Lam"}
   - {id: "wing-ng", name: "Wing Ng"}
   - {id: "winifred-wong-ching-yee", name: "Winifred Wong Ching Yee"}
   - {id: "winston-wang", name: "Winston Wang", alsoKnownAs: ["王书帆"]}
@@ -6233,12 +6230,12 @@ people:
   - {id: "cheung-ng", name: "Cheung Ng", alsoKnownAs: ["張五", "Tan Sau Ng (攤手五)", "Jeung Ngh"]}
   - {id: "cheung-ping-lam", name: "Cheung Ping Lam", alsoKnownAs: ["張炳林", "Chang Ping Lin"]}
   - {id: "cheung-yiu-chung", name: "Cheung Yiu Chung", alsoKnownAs: ["Chung Yel Jung"]}
-  - {id: "chi-shoujin", name: "Chi Shoujin"}
+  - {id: "chi-shoujin", name: "Chi Shoujin", alsoKnownAs: ["Chi Sow Jun"]}
   - {id: "chin-king-woon", name: "Chin King Woon"}
   - {id: "chin-lik-keong", name: "Chin Lik Keong", born: 1929, died: 2014, yearsSource: "i-liq-chuan/rsf-chin-lik-keong"}
   - {id: "ching-cho", name: "Ching Cho", alsoKnownAs: ["青草和尚"]}
   - {id: "chiu-chi-ling", name: "Chiu Chi-ling"}
-  - {id: "chiu-chuk-kai", name: "Chiu Chuk Kai", born: 1900, died: 1991, yearsSource: "praying-mantis/kfm-cck-tcpm"}
+  - {id: "chiu-chuk-kai", name: "Chiu Chuk Kai", alsoKnownAs: ["Zhao Zhuxi"], born: 1900, died: 1991, yearsSource: "praying-mantis/kfm-cck-tcpm"}
   - {id: "chiu-chung", name: "Chiu Chung"}
   - {id: "chiu-kow", name: "Chiu Kow", alsoKnownAs: ["Chiu Kau", "Chiu Kao"], born: 1895, died: 1995, yearsSource: "hung-gar/cdk-chiu-wai"}
   - {id: "chiu-wai", name: "Chiu Wai", born: 1931, died: 2023, yearsSource: "hung-gar/kfm-chiu-wai"}
@@ -8202,7 +8199,6 @@ people:
   - {id: "zhao-zhihai", name: "Zhao Zhihai"}
   - {id: "zhao-zhimin", name: "Zhao Zhimin", alsoKnownAs: ["趙志民", "Chiu Chi Man", "Chao Chi Man"]}
   - {id: "zhao-zhong", name: "Zhao Zhong"}
-  - {id: "zhao-zhuxi", name: "Zhao Zhuxi", born: 1900, died: 1991, yearsSource: "praying-mantis/kfm-mantis-style-ages-of-origins"}
   - {id: "zheng-boying", name: "Zheng Boying", alsoKnownAs: ["郑伯英", "鄭伯英", "郑佰英"]}
   - {id: "zheng-chong", name: "Zheng Chong", alsoKnownAs: ["鄭寵"]}
   - {id: "zheng-guoxiang", name: "Zheng Guoxiang", alsoKnownAs: ["郑国祥"]}
@@ -9781,3 +9777,1042 @@ people:
   - {id: "zhou-you", name: "Zhou You"}
   - {id: "yu-zhixiu", name: "Yu Zhixiu"}
   - {id: "zhao-yuan", name: "Zhao Yuan"}
+  - {id: "richard-a-tolson", name: "Richard A. Tolson", alsoKnownAs: ["Richard Tolson"]}
+  - {id: "steven-g-abbate", name: "Steven G. Abbate"}
+  - {id: "christopher-gully", name: "Christopher Gully"}
+  - {id: "mike-sheng", name: "Mike Sheng"}
+  - {id: "njko-vita", name: "Njko Vita"}
+  - {id: "lam-ah-hop", name: "Lam Ah Hop"}
+  - {id: "miguel-maya", name: "Miguel Maya"}
+  - {id: "dave-hopkin", name: "Dave Hopkin"}
+  - {id: "alan-lam", name: "Alan Lam"}
+  - {id: "bao-tran", name: "Bao Tran", alsoKnownAs: ["Bao Dinh Tran"]}
+  - {id: "michael-mannsberger", name: "Michael Mannsberger"}
+  - {id: "dave-mead", name: "Dave Mead"}
+  - {id: "chris-gray", name: "Chris Gray"}
+  - {id: "dennis-young", name: "Dennis Young"}
+  - {id: "peter-koo", name: "Peter Koo"}
+  - {id: "li-ma-keh", name: "Li Ma-Keh"}
+  - {id: "richard-allen", name: "Richard Allen"}
+  - {id: "chu-an-nam", name: "Chu An Nam"}
+  - {id: "igor-astashev", name: "Igor Astashev"}
+  - {id: "ismail-saadat", name: "Ismail Saadat"}
+  - {id: "steve-madaffari", name: "Steve Madaffari"}
+  - {id: "allan-neuherr", name: "Allan Neuherr"}
+  - {id: "cesario-di-domenico", name: "Cesario Di Domenico"}
+  - {id: "dave-milner", name: "Dave Milner"}
+  - {id: "derek-rozanski", name: "Derek Rozanski"}
+  - {id: "holger-eckert", name: "Holger Eckert"}
+  - {id: "othal-thomas", name: "Othal Thomas", alsoKnownAs: ["Othal Thomas II"]}
+  - {id: "anthony-chung-che-man", name: "Anthony Chung Che Man"}
+  - {id: "antonio-carrico", name: "Antonio Carrico"}
+  - {id: "david-kash", name: "David Kash"}
+  - {id: "mike-barry", name: "Mike Barry", alsoKnownAs: ["Michael Barry"]}
+  - {id: "daniel-k-lee", name: "Daniel K. Lee"}
+  - {id: "art-dagostino", name: "Art D'Agostino", alsoKnownAs: ["Art D'Agastino"]}
+  - {id: "lu-robinson", name: "Lu Robinson"}
+  - {id: "rodney-lam", name: "Rodney Lam"}
+  - {id: "au-fat", name: "Au Fat"}
+  - {id: "au-wing", name: "Au Wing"}
+  - {id: "robert-moxam", name: "Robert Moxam"}
+  - {id: "tsang-chow-tak", name: "Tsang Chow Tak"}
+  - {id: "wong-tak-chun", name: "Wong Tak Chun"}
+  - {id: "tang-hue-bac", name: "Tang Hue Bac", alsoKnownAs: ["Tang Hue Bach"]}
+  - {id: "omar-hackett", name: "Omar Hackett"}
+  - {id: "chin-din-loi", name: "Chin Din Loi"}
+  - {id: "ching-mao", name: "Ching Mao"}
+  - {id: "chan-siu-bak", name: "Chan Siu-Bak"}
+  - {id: "chan-bak-soon", name: "Chan Bak Soon"}
+  - {id: "ronald-louie", name: "Ronald Louie"}
+  - {id: "eric-lee", name: "Eric Lee"}
+  - {id: "guy-ban-mook", name: "Guy Ban Mook"}
+  - {id: "chen-yo-bang", name: "Chen Yo Bang"}
+  - {id: "bao-wenguang", name: "Bao Wenguang"}
+  - {id: "robert-young", name: "Robert Young"}
+  - {id: "wei-zi-yun", name: "Wei Zi Yun"}
+  - {id: "eduardo-barrios", name: "Eduardo Barrios"}
+  - {id: "anthony-coleman", name: "Anthony Coleman"}
+  - {id: "bill-dowding", name: "Bill Dowding"}
+  - {id: "barry-richardson", name: "Barry Richardson"}
+  - {id: "carlo-bassi", name: "Carlo Bassi"}
+  - {id: "jason-vanwinkle", name: "Jason VanWinkle"}
+  - {id: "gary-bauman", name: "Gary Bauman"}
+  - {id: "glenn-richards", name: "Glenn Richards"}
+  - {id: "andy-diguiseppi", name: "Andy DiGuiseppi"}
+  - {id: "aldo-santorelli", name: "Aldo Santorelli"}
+  - {id: "neil-elliott", name: "Neil Elliott"}
+  - {id: "lorne-bernard", name: "Lorne Bernard"}
+  - {id: "john-springer", name: "John Springer", alsoKnownAs: ["John F. Springer", "JF Springer", "J.F. Springer", "John F Springer"]}
+  - {id: "fu-son-nan", name: "Fu Son Nan"}
+  - {id: "cao-yue", name: "Cao Yue"}
+  - {id: "cui-ya-hui", name: "Cui Ya-Hui"}
+  - {id: "zhang-guifeng", name: "Zhang Guifeng"}
+  - {id: "hao-zhi-hua", name: "Hao Zhi-Hua"}
+  - {id: "li-jinheng", name: "Li Jinheng", alsoKnownAs: ["Li Jin-Heng"]}
+  - {id: "huang-qiu-yan", name: "Huang Qiu-Yan"}
+  - {id: "zhou-jin-ping", name: "Zhou Jin-Ping"}
+  - {id: "wu-jing", name: "Wu Jing"}
+  - {id: "lu-yan", name: "Lu Yan"}
+  - {id: "yu-shao-wen", name: "Yu Shao-Wen"}
+  - {id: "tang-cho-tak", name: "Tang Cho Tak"}
+  - {id: "chau-xuan", name: "Chau Xuan"}
+  - {id: "zheng-bing-dao", name: "Zheng Bing Dao"}
+  - {id: "chan-man-cheung", name: "Chan Man Cheung", alsoKnownAs: ["Chen Man Cheung"]}
+  - {id: "lee-ngau", name: "Lee Ngau", alsoKnownAs: ["Lee Ngou", "Li Ngou"]}
+  - {id: "lau-su-gwan", name: "Lau Su Gwan"}
+  - {id: "bo-song-shan", name: "Bo Song Shan"}
+  - {id: "tai-chek-cam", name: "Tai Chek Cam"}
+  - {id: "carl-moy", name: "Carl Moy"}
+  - {id: "cherry-lou-sy", name: "Cherry Lou Sy"}
+  - {id: "ray-pina", name: "Ray Pina"}
+  - {id: "belida-han-uckun", name: "Belida Han Uckun"}
+  - {id: "henry-suen-wai", name: "Henry Suen Wai"}
+  - {id: "kenton-sefcik", name: "Kenton Sefcik"}
+  - {id: "dave-harris", name: "Dave Harris", alsoKnownAs: ["David Harris"]}
+  - {id: "brian-gray", name: "Brian Gray", alsoKnownAs: ["Brain Grey"]}
+  - {id: "matt-melton", name: "Matt Melton"}
+  - {id: "anthony-chuy", name: "Anthony Chuy"}
+  - {id: "ron-aviles", name: "Ron Aviles"}
+  - {id: "roy-baker", name: "Roy Baker"}
+  - {id: "shen-bao-rui", name: "Shen Bao Rui"}
+  - {id: "eric-ishii", name: "Eric Ishii"}
+  - {id: "oscar-wong", name: "Oscar Wong"}
+  - {id: "phil-weaver", name: "Phil Weaver"}
+  - {id: "david-hannay", name: "David Hannay"}
+  - {id: "alan-kelley", name: "Alan Kelley"}
+  - {id: "mike-bottorff", name: "Mike Bottorff"}
+  - {id: "mark-k-reed-iii", name: "Mark K. Reed III", alsoKnownAs: ["Mark Reed", "Mark R."]}
+  - {id: "dale-mcdonald", name: "Dale McDonald"}
+  - {id: "adrian-paul", name: "Adrian Paul"}
+  - {id: "seng-jeorng-au", name: "Seng Jeorng Au"}
+  - {id: "lee-burchfield", name: "Lee Burchfield"}
+  - {id: "lee-byong-chun", name: "Lee Byong Chun"}
+  - {id: "steve-barowsky", name: "Steve Barowsky"}
+  - {id: "sun-yuan-cai", name: "Sun Yuan Cai"}
+  - {id: "samuel-mendonca", name: "Samuel Mendonça"}
+  - {id: "cai-ying", name: "Cai Ying"}
+  - {id: "shi-changchun", name: "Shi Changchun"}
+  - {id: "shi-jinke", name: "Shi Jinke"}
+  - {id: "zhang-maolong", name: "Zhang Maolong"}
+  - {id: "cao-zhenpeng", name: "Cao Zhenpeng"}
+  - {id: "stephen-elaimy", name: "Stephen Elaimy"}
+  - {id: "robert-lyons", name: "Robert Lyons"}
+  - {id: "woo-chai-meng", name: "Woo Chai Meng", alsoKnownAs: ["Chai Meng Woo"]}
+  - {id: "wu-ching-to", name: "Wu Ching To"}
+  - {id: "chan-chun-yee", name: "Chan Chun Yee"}
+  - {id: "franco-riggio", name: "Franco Riggio"}
+  - {id: "thomas-fuhr", name: "Thomas Fuhr", alsoKnownAs: ["Thoma Fuhr"]}
+  - {id: "markku-sipila", name: "Markku Sipila"}
+  - {id: "martti-sipila", name: "Martti Sipila"}
+  - {id: "chan-win-fah", name: "Chan Win Fah"}
+  - {id: "chan-wei-gwun", name: "Chan Wei-Gwun"}
+  - {id: "chan-kin-man", name: "Chan Kin Man"}
+  - {id: "chu-yu-jong", name: "Chu Yu Jong", alsoKnownAs: ["Chew Yew Jong", "Jew Yew Jong"]}
+  - {id: "chan-siu-fong", name: "Chan Siu-Fong"}
+  - {id: "gong-puiwui", name: "Gong Puiwui"}
+  - {id: "jimmy-chan-wai", name: "Jimmy Chan Wai"}
+  - {id: "chan-sai-yuan", name: "Chan Sai Yuan"}
+  - {id: "richard-morris", name: "Richard Morris"}
+  - {id: "chan-kwan-ng", name: "Chan Kwan Ng"}
+  - {id: "chan-kwok-kwei", name: "Chan Kwok Kwei"}
+  - {id: "roberto-baptista", name: "Roberto Baptista"}
+  - {id: "thomas-chan", name: "Thomas Chan"}
+  - {id: "claudio-di-renzo", name: "Claudio Di Renzo"}
+  - {id: "walter-ferrisi", name: "Walter Ferrisi"}
+  - {id: "paul-fraga", name: "Paul Fraga"}
+  - {id: "nereu-graballos", name: "Nereu Graballos"}
+  - {id: "ma-hei-kao", name: "Ma Hei Kao"}
+  - {id: "plinio-tsai", name: "Plinio Tsai"}
+  - {id: "chan-kar-sun", name: "Chan Kar Sun"}
+  - {id: "ritchie-chow", name: "Ritchie Chow"}
+  - {id: "ki-ping-pun", name: "Ki Ping Pun"}
+  - {id: "arthur-makaris", name: "Arthur Makaris"}
+  - {id: "bob-rosen", name: "Bob Rosen"}
+  - {id: "terry-bryant", name: "Terry Bryant"}
+  - {id: "sean-cochran", name: "Sean Cochran"}
+  - {id: "richard-feagin", name: "Richard Feagin"}
+  - {id: "tracey-fleming", name: "Tracey Fleming", alsoKnownAs: ["Tracey Flemming"]}
+  - {id: "frank-paolillo", name: "Frank Paolillo"}
+  - {id: "george-kee", name: "George Kee"}
+  - {id: "jeff-naayers", name: "Jeff Naayers"}
+  - {id: "jerome-offutt", name: "Jerome Offutt"}
+  - {id: "john-lupos", name: "John Lupos"}
+  - {id: "john-scolaro", name: "John Scolaro"}
+  - {id: "michael-johnson", name: "Michael Johnson"}
+  - {id: "kevin-youngblood", name: "Kevin Youngblood"}
+  - {id: "rikk-mayr", name: "Rikk Mayr"}
+  - {id: "sam-mazzotta", name: "Sam Mazzotta"}
+  - {id: "ryan-watson", name: "Ryan Watson"}
+  - {id: "sam-smith", name: "Sam Smith"}
+  - {id: "tom-turcotte", name: "Tom Turcotte"}
+  - {id: "alexander-co", name: "Alexander Co"}
+  - {id: "franco-rivera", name: "Franco Rivera"}
+  - {id: "tang-dongchen", name: "Tang Dongchen"}
+  - {id: "huang-chang", name: "Huang Chang"}
+  - {id: "chen-xiongzhi", name: "Chen Xiongzhi"}
+  - {id: "cui-zhang", name: "Cui Zhang"}
+  - {id: "yu-gao", name: "Yu Gao"}
+  - {id: "hu-yunchuo", name: "Hu Yunchuo"}
+  - {id: "huang-le", name: "Huang Le"}
+  - {id: "zhang-huo", name: "Zhang Huo"}
+  - {id: "li-wang", name: "Li Wang"}
+  - {id: "tang-xi", name: "Tang Xi"}
+  - {id: "xu-zhao", name: "Xu Zhao"}
+  - {id: "chan-guo-gei", name: "Chan Guo-Gei"}
+  - {id: "stephen-chan", name: "Stephen Chan", alsoKnownAs: ["Stephan Chan"]}
+  - {id: "fong-sung", name: "Fong Sung"}
+  - {id: "chan-tai-ying", name: "Chan Tai Ying"}
+  - {id: "kevin-barkman", name: "Kevin Barkman"}
+  - {id: "woo-yuk-chun", name: "Woo Yuk-Chun"}
+  - {id: "chang-deng-cheng", name: "Chang Deng Cheng"}
+  - {id: "chang-deh-juae", name: "Chang Deh Juae"}
+  - {id: "david-lin", name: "David Lin"}
+  - {id: "liao-guo-zhen", name: "Liao Guo Zhen"}
+  - {id: "tu-han-chang", name: "Tu Han Chang"}
+  - {id: "david-chih-young-lin", name: "David Chih Young Lin"}
+  - {id: "dennis-rovere", name: "Dennis Rovere"}
+  - {id: "hiang-the", name: "Hiang The", alsoKnownAs: ["Hsiang The"]}
+  - {id: "zhu-jing-chang", name: "Zhu Jing Chang", alsoKnownAs: ["Ju Jing Chang"]}
+  - {id: "park-chil-sung", name: "Park Chil Sung"}
+  - {id: "chang-shiang-shan", name: "Chang Shiang Shan"}
+  - {id: "chang-tze", name: "Chang-Tze"}
+  - {id: "lui-chen-sheng", name: "Lui Chen Sheng"}
+  - {id: "chao-lin-ho", name: "Chao Lin Ho"}
+  - {id: "zhang-hongchao", name: "Zhang Hongchao", alsoKnownAs: ["Hong Chao Zhang"]}
+  - {id: "chao-hung", name: "Chao Hung"}
+  - {id: "john-weakland", name: "John Weakland"}
+  - {id: "david-charng", name: "David Charng"}
+  - {id: "cornelius-coelho", name: "Cornelius Coelho"}
+  - {id: "dave-lidell", name: "Dave Lidell"}
+  - {id: "pedro-woodruff", name: "Pedro Woodruff"}
+  - {id: "phu-le", name: "Phu Le"}
+  - {id: "chi-chen-yen", name: "Chi Chen-Yen"}
+  - {id: "yu-chien-zuong", name: "Yu Chien Zuong"}
+  - {id: "dang-xian-lin", name: "Dang Xian Lin"}
+  - {id: "yu-gin-zi", name: "Yu Gin Zi"}
+  - {id: "yuan-gin-zi", name: "Yuan Gin Zi"}
+  - {id: "zhao-su-lin", name: "Zhao Su Lin"}
+  - {id: "chen-dor", name: "Chen Dor"}
+  - {id: "ma-enchen", name: "Ma Enchen", alsoKnownAs: ["Ma En Chen"]}
+  - {id: "arthur-abrahamian", name: "Arthur Abrahamian"}
+  - {id: "alan-baxter", name: "Alan Baxter"}
+  - {id: "daniel-potts", name: "Daniel Potts"}
+  - {id: "lane-louie", name: "Lane Louie"}
+  - {id: "mark-whelan", name: "Mark Whelan"}
+  - {id: "chen-gouxi", name: "Chen Gouxi"}
+  - {id: "chen-gung-li", name: "Chen Gung Li"}
+  - {id: "chen-leung", name: "Chen Leung"}
+  - {id: "chen-tieh-sheng", name: "Chen Tieh Sheng"}
+  - {id: "tony-chen", name: "Tony Chen"}
+  - {id: "chen-yijiu", name: "Chen Yijiu"}
+  - {id: "chen-kesen", name: "Chen Kesen"}
+  - {id: "brian-cheng", name: "Brian Cheng"}
+  - {id: "randy-choy", name: "Randy Choy", alsoKnownAs: ["Randal Choy"]}
+  - {id: "jeff-organ", name: "Jeff Organ"}
+  - {id: "shi-de-cheng", name: "Shi De Cheng"}
+  - {id: "liu-tzu-yang", name: "Liu Tzu Yang"}
+  - {id: "cheng-yui-fu", name: "Cheng Yui-Fu"}
+  - {id: "sun-si-jun", name: "Sun Si Jun"}
+  - {id: "yang-cheng-yun", name: "Yang Ch'eng Yun"}
+  - {id: "lo-chi-cheong", name: "Lo Chi Cheong"}
+  - {id: "cheong-hing", name: "Cheong Hing"}
+  - {id: "ho-cherk-wah", name: "Ho Cherk Wah"}
+  - {id: "chan-wah", name: "Chan Wah"}
+  - {id: "chen-gwoh-wah", name: "Chen Gwoh Wah"}
+  - {id: "kwan-kwok-fai", name: "Kwan Kwok Fai"}
+  - {id: "kwong-man-fong", name: "Kwong Man Fong", alsoKnownAs: ["Man Kwong Fong"]}
+  - {id: "sin-man-ho", name: "Sin Man Ho"}
+  - {id: "so-kim-kwong", name: "So Kim Kwong"}
+  - {id: "yeung-shu", name: "Yeung Shu"}
+  - {id: "stevan-chan", name: "Stevan Chan"}
+  - {id: "don-mak", name: "Don Mak"}
+  - {id: "yau-yan-wah", name: "Yau Yan Wah", alsoKnownAs: ["Yau Yan Ngoh", "Yau Yen Wah", "Yau Yan Woh"]}
+  - {id: "wong-cheun-yip", name: "Wong Cheun Yip"}
+  - {id: "lee-yin-sing", name: "Lee-Yin-Sing"}
+  - {id: "ho-ban-un", name: "Ho Ban Un"}
+  - {id: "chan-seu-do", name: "Chan Seu Do"}
+  - {id: "cheung-lum", name: "Cheung Lum"}
+  - {id: "dou-hong-cheung", name: "Dou Hong-Cheung"}
+  - {id: "chan-woo-lueng", name: "Chan Woo Lueng"}
+  - {id: "ha-tak-kin", name: "Ha Tak Kin"}
+  - {id: "hung-cheung", name: "Hung Cheung"}
+  - {id: "lee-cheung-wah", name: "Lee Cheung Wah"}
+  - {id: "dave-ross", name: "Dave Ross"}
+  - {id: "kin-mak", name: "Kin Mak", alsoKnownAs: ["Kin Shibo"]}
+  - {id: "chou-chew-chou", name: "Chou Chew Chou"}
+  - {id: "cheung-hing", name: "Cheung Hing"}
+  - {id: "chung-yeung", name: "Chung Yeung"}
+  - {id: "chu-chi-yiu", name: "Chu Chi Yiu"}
+  - {id: "chen-shuei-tsai", name: "Chen Shuei Tsai"}
+  - {id: "mike-bingo", name: "Mike Bingo"}
+  - {id: "don-hildenbrant", name: "Don Hildenbrant"}
+  - {id: "kevin-kaley", name: "Kevin Kaley"}
+  - {id: "terry-wisniewski", name: "Terry Wisniewski"}
+  - {id: "lam-chi-ping", name: "Lam Chi Ping"}
+  - {id: "ma-zuo-chi", name: "Ma Zuo-Chi"}
+  - {id: "wan-chi-ming", name: "Wan Chi Ming"}
+  - {id: "pa-ching", name: "Pa Ching"}
+  - {id: "liu-tan-fan", name: "Liu Tan Fan"}
+  - {id: "wan-kuo-wu", name: "Wan Kuo Wu"}
+  - {id: "huo-tung-ko", name: "Huo Tung Ko"}
+  - {id: "hung-chiang", name: "Hung Chiang"}
+  - {id: "david-pickens", name: "David Pickens"}
+  - {id: "mak-ying-po", name: "Mak Ying Po"}
+  - {id: "hsu-yueh-sheng", name: "Hsu Yueh-sheng"}
+  - {id: "sal-canzonieri", name: "Sal Canzonieri"}
+  - {id: "chik-wong", name: "Chik Wong"}
+  - {id: "bill-easlick", name: "Bill Easlick", alsoKnownAs: ["William Easlick"]}
+  - {id: "tehran-brighthaupt", name: "Tehran Brighthaupt"}
+  - {id: "craig-lee", name: "Craig Lee"}
+  - {id: "derek-johnson", name: "Derek Johnson"}
+  - {id: "deric-mimms", name: "Deric Mimms"}
+  - {id: "eugene-mackie", name: "Eugene Mackie"}
+  - {id: "maurice-gatdula", name: "Maurice Gatdula"}
+  - {id: "ricardo-ho", name: "Ricardo Ho"}
+  - {id: "hon-lee", name: "Hon Lee"}
+  - {id: "nan-huai-chin", name: "Nan Huai Chin"}
+  - {id: "chin-siu-hung", name: "Chin Siu Hung"}
+  - {id: "milton-chin", name: "Milton Chin"}
+  - {id: "sam-chin", name: "Sam Chin"}
+  - {id: "michael-louie", name: "Michael Louie"}
+  - {id: "yap-leung", name: "Yap Leung"}
+  - {id: "fan-chih-hsiao", name: "Fan Chih-Hsiao"}
+  - {id: "pan-wen-tou", name: "Pan Wen-Tou"}
+  - {id: "wong-long-ching", name: "Wong Long Ching"}
+  - {id: "ching-wai", name: "Ching Wai"}
+  - {id: "woo-ching", name: "Woo Ching"}
+  - {id: "kan-wah-chit", name: "Kan Wah Chit"}
+  - {id: "leung-lam", name: "Leung Lam"}
+  - {id: "fung-chiu", name: "Fung Chiu"}
+  - {id: "chiu-wei", name: "Chiu Wei"}
+  - {id: "leung-man-faat", name: "Leung Man Faat"}
+  - {id: "chiu-kwok-kei", name: "Chiu Kwok Kei"}
+  - {id: "stephen-hunter-laurette", name: "Stephen Hunter Laurette"}
+  - {id: "chiu-van", name: "Chiu Van"}
+  - {id: "lai-ying-chau", name: "Lai Ying-chau"}
+  - {id: "cho-chuen", name: "Cho Chuen"}
+  - {id: "fung-wun-san", name: "Fung Wun-San"}
+  - {id: "michael-clanton", name: "Michael Clanton"}
+  - {id: "wong-chok", name: "Wong Chok", alsoKnownAs: ["Wong Tsok"]}
+  - {id: "kee-chung-chong", name: "Kee Chung Chong"}
+  - {id: "chung-wei-fei", name: "Chung Wei Fei"}
+  - {id: "wu-changying", name: "Wu Changying"}
+  - {id: "david-chow", name: "David Chow"}
+  - {id: "andria-pivcevic", name: "Andria Pivcevic"}
+  - {id: "tom-laroche", name: "Tom Laroche"}
+  - {id: "william-kwai-sun-chow", name: "William Kwai-Sun Chow", alsoKnownAs: ["William Chow"]}
+  - {id: "segundo-florencio-montoya", name: "Segundo Florencio Montoya"}
+  - {id: "ricardo-leturia", name: "Ricardo Leturia"}
+  - {id: "zopa-gyatso", name: "Zopa Gyatso"}
+  - {id: "yc-yeung", name: "YC Yeung"}
+  - {id: "chris-stamilous", name: "Chris Stamilous"}
+  - {id: "william-fong", name: "William Fong"}
+  - {id: "chu-fa-yun", name: "Chu Fa Yun", alsoKnownAs: ["Monk Chu Fa Yun"]}
+  - {id: "dong-yet-long", name: "Dong Yet Long"}
+  - {id: "chu-kwei", name: "Chu Kwei"}
+  - {id: "lee-sin", name: "Lee Sin"}
+  - {id: "chu-saijen", name: "Chu Saijen"}
+  - {id: "leo-lit", name: "Leo Lit"}
+  - {id: "kung-po-tien", name: "Kung Po Tien"}
+  - {id: "chi-xue-yuan", name: "Chi Xue Yuan"}
+  - {id: "ma-guan-you", name: "Ma Guan You"}
+  - {id: "wang-mao-sheng", name: "Wang Mao Sheng"}
+  - {id: "wong-wen-zhang", name: "Wong Wen Zhang"}
+  - {id: "c-c-liu", name: "C.C. Liu"}
+  - {id: "huang-chien-liang", name: "Huang Chien-Liang", alsoKnownAs: ["Huang ChienLiang"]}
+  - {id: "willy-lin", name: "Willy Lin"}
+  - {id: "wu-mingzhe", name: "Wu Mingzhe"}
+  - {id: "chuek-tse", name: "Chuek Tse", alsoKnownAs: ["Chuek T Tse"]}
+  - {id: "mak-yiu-ming", name: "Mak Yiu Ming"}
+  - {id: "lei-ying-chuen", name: "Lei Ying Chuen"}
+  - {id: "leung-chek-kwan", name: "Leung Chek Kwan"}
+  - {id: "roger-law", name: "Roger Law"}
+  - {id: "peter-haley", name: "Peter Haley"}
+  - {id: "chui-kao", name: "Chui Kao"}
+  - {id: "paul-chu", name: "Paul Chu"}
+  - {id: "carlos-aguilar", name: "Carlos Aguilar"}
+  - {id: "hung-hay-gung", name: "Hung Hay Gung"}
+  - {id: "john-c-pickage", name: "John C. Pickage"}
+  - {id: "alan-lau", name: "Alan Lau"}
+  - {id: "kwong-chun", name: "Kwong Chun"}
+  - {id: "gary-heafield", name: "Gary Heafield"}
+  - {id: "chun-man-sit", name: "Chun Man Sit"}
+  - {id: "no-soo-chun", name: "No Soo Chun"}
+  - {id: "wong-xin-han", name: "Wong Xin Han"}
+  - {id: "wong-chun", name: "Wong Chun"}
+  - {id: "darryl-tam", name: "Darryl Tam"}
+  - {id: "dean-jones", name: "Dean Jones"}
+  - {id: "chang-shan-san", name: "Chang Shan San"}
+  - {id: "hung-oi-kwan", name: "Hung Oi Kwan"}
+  - {id: "yim-tai-loi", name: "Yim Tai Loi"}
+  - {id: "yim-shu-sin", name: "Yim Shu Sin"}
+  - {id: "chung-yau-jung", name: "Chung Yau Jung"}
+  - {id: "francesco-palmieri", name: "Francesco Palmieri"}
+  - {id: "lau-chung", name: "Lau Chung"}
+  - {id: "liu-peichung", name: "Liu PeiChung", alsoKnownAs: ["Liu Pie-Chung", "Liu Pei Tzung"]}
+  - {id: "ngai-yoh-tong", name: "Ngai Yoh Tong"}
+  - {id: "raymond-chung", name: "Raymond Chung"}
+  - {id: "chan-yan-man", name: "Chan Yan Man"}
+  - {id: "chng-ewe-cheng", name: "Ch'ng Ewe-Cheng"}
+  - {id: "cia-fun-tjiao", name: "Cia Fun Tjiao"}
+  - {id: "jim-schwarz", name: "Jim Schwarz"}
+  - {id: "julian-sawyer", name: "Julian Sawyer"}
+  - {id: "henry-cook", name: "Henry Cook"}
+  - {id: "chris-martin", name: "Chris Martin"}
+  - {id: "rustin-coones", name: "Rustin Coones"}
+  - {id: "steve-diaz", name: "Steve Diaz"}
+  - {id: "heath-mcgrady", name: "Heath McGrady"}
+  - {id: "lamar-davis", name: "Lamar Davis"}
+  - {id: "john-crescione", name: "John Crescione", alsoKnownAs: ["John Cresccione"]}
+  - {id: "cui-yu-li", name: "Cui Yu Li", alsoKnownAs: ["Cui Lu Yi"]}
+  - {id: "tony-chan", name: "Tony Chan"}
+  - {id: "arthur-lee", name: "Arthur Lee", alsoKnownAs: ["Art Lee"]}
+  - {id: "li-dalin", name: "Li Dalin"}
+  - {id: "godfrey-dornelly", name: "Godfrey Dornelly"}
+  - {id: "wong-fai", name: "Wong Fai"}
+  - {id: "ho-wah", name: "Ho Wah"}
+  - {id: "glenn-wilson", name: "Glenn Wilson"}
+  - {id: "john-weineger", name: "John Weineger"}
+  - {id: "thomas-turquotte", name: "Thomas Turquotte"}
+  - {id: "edwin-tam", name: "Edwin Tam"}
+  - {id: "brian-scanlon", name: "Brian Scanlon"}
+  - {id: "sam-dart", name: "Sam Dart"}
+  - {id: "dave-hawkins", name: "Dave Hawkins"}
+  - {id: "dixon-fung", name: "Dixon Fung"}
+  - {id: "gary-malia", name: "Gary Malia"}
+  - {id: "gary-shambrooke", name: "Gary Shambrooke"}
+  - {id: "george-michaelson", name: "George Michaelson", alsoKnownAs: ["George Michielson"]}
+  - {id: "nick-lizos", name: "Nick Lizos"}
+  - {id: "victor-low", name: "Victor Low"}
+  - {id: "robert-stevens", name: "Robert Stevens"}
+  - {id: "wade-holmgren", name: "Wade Holmgren"}
+  - {id: "lio-gu", name: "Lio Gu"}
+  - {id: "vic-de-thouars", name: "Vic De Thouars"}
+  - {id: "mike-haley", name: "Mike Haley", alsoKnownAs: ["Mike Haily"]}
+  - {id: "joel-sutton", name: "Joel Sutton"}
+  - {id: "george-lisjak", name: "George Lisjak", alsoKnownAs: ["George Lisjack", "George Listjak"]}
+  - {id: "yan-degong", name: "Yan Degong"}
+  - {id: "eric-sbarge", name: "Eric Sbarge"}
+  - {id: "bob-fermor", name: "Bob Fermor"}
+  - {id: "yang-fengshi", name: "Yang Fengshi"}
+  - {id: "denis-sue-tin", name: "Denis Sue Tin"}
+  - {id: "dennis-salvatera", name: "Dennis Salvatera"}
+  - {id: "derek-flint", name: "Derek Flint"}
+  - {id: "alan-smith", name: "Alan Smith"}
+  - {id: "david-george", name: "David George"}
+  - {id: "michael-farquharson", name: "Michael Farquharson"}
+  - {id: "paul-tennet", name: "Paul Tennet"}
+  - {id: "shi-deshan", name: "Shi Deshan", alsoKnownAs: ["Shi De Shan"]}
+  - {id: "don-miller", name: "Don Miller"}
+  - {id: "tran-ngoc-dinh", name: "Tran Ngoc Dinh"}
+  - {id: "leong-sam-dite", name: "Leong Sam Dite"}
+  - {id: "keith-cullors", name: "Keith Cullors"}
+  - {id: "david-terry", name: "David Terry", alsoKnownAs: ["David Terri"]}
+  - {id: "timothy-layman", name: "Timothy Layman"}
+  - {id: "liang-jie-zhou", name: "Liang Jie Zhou"}
+  - {id: "lo-siu-wan", name: "Lo Siu Wan"}
+  - {id: "dong-he-tuan", name: "Dong He Tuan"}
+  - {id: "richard-m-mooney", name: "Richard M. Mooney"}
+  - {id: "doo-kow", name: "Doo Kow"}
+  - {id: "garry-hearfield", name: "Garry Hearfield"}
+  - {id: "max-gerber", name: "Max Gerber"}
+  - {id: "sam-dot", name: "Sam Dot"}
+  - {id: "doug-lee", name: "Doug Lee"}
+  - {id: "gen-duk-hoi", name: "Gen Duk-Hoi"}
+  - {id: "nick-schifer", name: "Nick Schifer"}
+  - {id: "shelly-durrell", name: "Shelly Durrell", alsoKnownAs: ["Shelly Durrel Huang", "Shelly Huang"]}
+  - {id: "wang-dzjing", name: "Wang Dzjing"}
+  - {id: "robert-mcfield", name: "Robert McField"}
+  - {id: "eric-nessen", name: "Eric Nessen", alsoKnownAs: ["Eric Nesson"]}
+  - {id: "eric-ling", name: "Eric Ling"}
+  - {id: "mike-smith", name: "Mike Smith"}
+  - {id: "john-h-ervin-jr", name: "John H. Ervin Jr"}
+  - {id: "evert-van-der-meulen", name: "Evert Van Der Meulen"}
+  - {id: "chu-meow-eng", name: "Chu Meow Eng"}
+  - {id: "chu-meow-luan", name: "Chu Meow Luan"}
+  - {id: "zhong-ping-fa", name: "Zhong Ping Fa"}
+  - {id: "they-soon-tuan", name: "They Soon Tuan"}
+  - {id: "mak-fai", name: "Mak Fai"}
+  - {id: "tam-fai-pan", name: "Tam Fai Pan"}
+  - {id: "fang-zhongqing", name: "Fang Zhongqing"}
+  - {id: "chin-yuk-din", name: "Chin Yuk Din"}
+  - {id: "wong-fay-hong", name: "Wong Fay Hong"}
+  - {id: "ma-kee-fei", name: "Ma Kee Fei"}
+  - {id: "yan-fei", name: "Yan Fei", alsoKnownAs: ["Shi Yan Fei", "Shi Yanfei"]}
+  - {id: "mike-biggie", name: "Mike Biggie", alsoKnownAs: ["Mike Biggies"]}
+  - {id: "bob-keen", name: "Bob Keen"}
+  - {id: "robert-kruger", name: "Robert Kruger", alsoKnownAs: ["Bob Krueger"]}
+  - {id: "dave-wetzel", name: "Dave Wetzel"}
+  - {id: "ed-niam", name: "Ed Niam"}
+  - {id: "steven-ong", name: "Steven Ong", alsoKnownAs: ["Stephen Ong"]}
+  - {id: "gin-shao-feng", name: "Gin Shao Feng"}
+  - {id: "li-junfeng", name: "Li Junfeng", alsoKnownAs: ["Li Jun Feng"]}
+  - {id: "kim-wong-feng", name: "Kim Wong Feng"}
+  - {id: "jason-meehan", name: "Jason Meehan"}
+  - {id: "lum-yum-shun", name: "Lum Yum-Shun"}
+  - {id: "fong-kit-ting", name: "Fong Kit Ting"}
+  - {id: "jao-wing-duk", name: "Jao Wing Duk"}
+  - {id: "wong-jo", name: "Wong Jo"}
+  - {id: "lau-kai-tong", name: "Lau Kai Tong"}
+  - {id: "ting-fong-wong", name: "Ting Fong Wong", alsoKnownAs: ["Wong Ting Fong"]}
+  - {id: "jim-carroll", name: "Jim Carroll"}
+  - {id: "jamal-al-bakar", name: "Jamal Al Bakar"}
+  - {id: "bill-fong", name: "Bill Fong"}
+  - {id: "fernando-calderon", name: "Fernando Calderon"}
+  - {id: "jessica-calderon", name: "Jessica Calderon"}
+  - {id: "pedro-cepero-yee", name: "Pedro Cepero Yee"}
+  - {id: "lee-gok-chung", name: "Lee Gok Chung"}
+  - {id: "ron-bey", name: "Ron Bey"}
+  - {id: "chaan-tzu-sadaat", name: "Chaan Tzu Sadaat"}
+  - {id: "sam-tripp", name: "Sam Tripp"}
+  - {id: "calvin-chin", name: "Calvin Chin"}
+  - {id: "leh-shing-fu", name: "Leh Shing Fu"}
+  - {id: "leung-dat", name: "Leung Dat"}
+  - {id: "poon-sheung-seu", name: "Poon Sheung-Seu"}
+  - {id: "randy-koller", name: "Randy Koller"}
+  - {id: "paul-gale", name: "Paul Gale"}
+  - {id: "huang-jian-gang", name: "Huang Jian Gang"}
+  - {id: "gao-qi-sheng", name: "Gao Qi Sheng"}
+  - {id: "jim-dees", name: "Jim Dees"}
+  - {id: "lok-gee-hung", name: "Lok Gee Hung"}
+  - {id: "tan-shing", name: "Tan Shing"}
+  - {id: "hao-geng-sheng", name: "Hao Geng Sheng"}
+  - {id: "ron-dong", name: "Ron Dong", alsoKnownAs: ["Ronald Dong"]}
+  - {id: "michael-p-staples", name: "Michael P. Staples"}
+  - {id: "kenny-chen", name: "Kenny Chen"}
+  - {id: "lum-hop", name: "Lum Hop"}
+  - {id: "lee-kok-leung", name: "Lee Kok Leung"}
+  - {id: "koo-kam-sing", name: "Koo Kam Sing"}
+  - {id: "yang-yin", name: "Yang Yin"}
+  - {id: "yeung-kum", name: "Yeung Kum"}
+  - {id: "liu-sung", name: "Liu Sung"}
+  - {id: "brian-lipp", name: "Brian Lipp"}
+  - {id: "michel-boulet", name: "Michel Boulet"}
+  - {id: "tony-yung", name: "Tony Yung"}
+  - {id: "joseph-greenstein", name: "Joseph Greenstein"}
+  - {id: "greg-tsoi", name: "Greg Tsoi"}
+  - {id: "hung-man-ting", name: "Hung Man Ting"}
+  - {id: "gui-in-lam", name: "Gui In Lam"}
+  - {id: "yan-rong-chang", name: "Yan Rong Chang"}
+  - {id: "zhang-guizeng", name: "Zhang Guizeng"}
+  - {id: "lee-gwok-sing", name: "Lee Gwok Sing"}
+  - {id: "chiang-yun-chun", name: "Chiang Yun Chun"}
+  - {id: "paul-guo", name: "Paul Guo"}
+  - {id: "rafael-gomez", name: "Rafael Gomez"}
+  - {id: "ryan-walther", name: "Ryan Walther"}
+  - {id: "mike-beatto", name: "Mike Beatto"}
+  - {id: "david-rapp", name: "David Rapp"}
+  - {id: "gus-rubio", name: "Gus Rubio"}
+  - {id: "kwok-chi-sek", name: "Kwok Chi Sek"}
+  - {id: "gwong-sai-lung", name: "Gwong Sai Lung"}
+  - {id: "gerald-okamura", name: "Gerald Okamura"}
+  - {id: "james-king", name: "James King", alsoKnownAs: ["James P. King", "JP King"]}
+  - {id: "jerry-peterson", name: "Jerry Peterson"}
+  - {id: "russ-williams", name: "Russ Williams"}
+  - {id: "nguyen-zui-hai", name: "Nguyen Zui Hai"}
+  - {id: "xia-hanxiong", name: "Xia Hanxiong"}
+  - {id: "hao-mingjiu", name: "Hao Mingjiu"}
+  - {id: "leung-cheung", name: "Leung Cheung"}
+  - {id: "holger-heek", name: "Holger Heek"}
+  - {id: "derrick-egbert", name: "Derrick Egbert"}
+  - {id: "henry-plee", name: "Henry Plée"}
+  - {id: "henry-suen", name: "Henry Suen"}
+  - {id: "henry-yee", name: "Henry Yee"}
+  - {id: "lum-yui-kwai", name: "Lum Yui Kwai"}
+  - {id: "ho-ngo", name: "Ho Ngo"}
+  - {id: "ho-sing", name: "Ho Sing"}
+  - {id: "ho-ta-sun", name: "Ho Ta-Sun"}
+  - {id: "ho-tim", name: "Ho Tim"}
+  - {id: "jody-cottham", name: "Jody Cottham"}
+  - {id: "jerry-davis", name: "Jerry Davis"}
+  - {id: "sat-hon", name: "Sat Hon"}
+  - {id: "fok-hung", name: "Fok Hung"}
+  - {id: "xiao-mingkui", name: "Xiao Mingkui"}
+  - {id: "wang-tzu-pang", name: "Wang Tzu Pang"}
+  - {id: "marek-klajda", name: "Marek Klajda"}
+  - {id: "zhang-fuchen", name: "Zhang Fuchen"}
+  - {id: "wong-pak-chong", name: "Wong Pak Chong"}
+  - {id: "michael-lee-kok-seng", name: "Michael Lee Kok Seng", alsoKnownAs: ["Lee Kok Seng"]}
+  - {id: "vincent-chen", name: "Vincent Chen"}
+  - {id: "wang-chiu-hsung", name: "Wang Chiu Hsung"}
+  - {id: "dzo-hsien-fu", name: "Dzo Hsien Fu", alsoKnownAs: ["Dzuo Hsien Fu", "Tzou ShianFu"]}
+  - {id: "ernie-wu", name: "Ernie Wu"}
+  - {id: "wang-jia", name: "Wang Jia"}
+  - {id: "cheng-yuen-ming", name: "Cheng Yuen-Ming"}
+  - {id: "james-man-chin", name: "James Man Chin", alsoKnownAs: ["James Chin"]}
+  - {id: "yuan-chu-tsia", name: "Yuan Ch'u Tsia"}
+  - {id: "li-lai-kao", name: "Li Lai Kao"}
+  - {id: "lui-lin-yim", name: "Lui Lin Yim"}
+  - {id: "ron-goninan", name: "Ron Goninan"}
+  - {id: "gonzalo-hernandez-jr", name: "Gonzalo Hernandez Jr"}
+  - {id: "hsu-lui", name: "Hsu Lui"}
+  - {id: "hu-lai-yi", name: "Hu Lai Yi"}
+  - {id: "zhu-hua-ying", name: "Zhu Hua Ying"}
+  - {id: "patrick-hodges", name: "Patrick Hodges"}
+  - {id: "kaveh-tahani", name: "Kaveh Tahani"}
+  - {id: "jerome-majeed", name: "Jerome Majeed"}
+  - {id: "julio-veliz", name: "Julio Veliz"}
+  - {id: "steven-warshaw", name: "Steven Warshaw"}
+  - {id: "hung-kam-poi", name: "Hung Kam Poi", alsoKnownAs: ["Hung Kum Poi", "Hung Kam Pui"]}
+  - {id: "albert-chen", name: "Albert Chen"}
+  - {id: "eric-chen", name: "Eric Chen"}
+  - {id: "mah-hung", name: "Mah Hung"}
+  - {id: "wong-siu-hung", name: "Wong Siu Hung"}
+  - {id: "yuri-babin", name: "Yuri Babin"}
+  - {id: "rob-wheeler", name: "Rob Wheeler"}
+  - {id: "william-kilmer", name: "William Kilmer"}
+  - {id: "maurice-tunstall", name: "Maurice Tunstall", alsoKnownAs: ["Maurice Turnstall"]}
+  - {id: "jack-moy", name: "Jack Moy"}
+  - {id: "rick-jacobs", name: "Rick Jacobs"}
+  - {id: "erik-paulson", name: "Erik Paulson"}
+  - {id: "lau-gar-fai", name: "Lau Gar Fai"}
+  - {id: "lau-gar-wai", name: "Lau Gar Wai"}
+  - {id: "jim-lacy", name: "Jim Lacy", alsoKnownAs: ["James P. Lacy", "Jim Lacey", "James Lacy"]}
+  - {id: "al-novak", name: "Al Novak"}
+  - {id: "richard-baron", name: "Richard Baron"}
+  - {id: "robert-byers", name: "Robert Byers"}
+  - {id: "michael-cimino", name: "Michael Cimino"}
+  - {id: "jack-skutnik", name: "Jack Skutnik", alsoKnownAs: ["Jack Stuknik", "Jack Skutnick"]}
+  - {id: "josh-stone", name: "Josh Stone"}
+  - {id: "kevin-loftus", name: "Kevin Loftus"}
+  - {id: "steve-spoth", name: "Steve Spoth"}
+  - {id: "andy-glover", name: "Andy Glover"}
+  - {id: "richard-mesmer", name: "Richard Mesmer"}
+  - {id: "lau-jan", name: "Lau Jan"}
+  - {id: "student-of-leung-jan", name: "Student Of Leung Jan"}
+  - {id: "ben-tang", name: "Ben Tang"}
+  - {id: "james-israel", name: "James Israel"}
+  - {id: "raymond-chow", name: "Raymond Chow"}
+  - {id: "jiang-qimin", name: "Jiang Qimin"}
+  - {id: "wang-jiay-shun", name: "Wang Jiay Shun"}
+  - {id: "lun-jie", name: "Lun Jie"}
+  - {id: "annibelle-lin", name: "Annibelle Lin"}
+  - {id: "charles-huffman", name: "Charles Huffman"}
+  - {id: "oved-zamora", name: "Oved Zamora"}
+  - {id: "zhou-jinbiao", name: "Zhou Jinbiao"}
+  - {id: "liao-jing-wai", name: "Liao Jing Wai"}
+  - {id: "lu-jinhai", name: "Lu Jinhai"}
+  - {id: "liu-fatai", name: "Liu Fatai"}
+  - {id: "liu-jingwen", name: "Liu Jingwen"}
+  - {id: "li-jiu", name: "Li Jiu"}
+  - {id: "john-leong", name: "John Leong"}
+  - {id: "andre-daniels", name: "Andre Daniels"}
+  - {id: "dale-marsters", name: "Dale Marsters"}
+  - {id: "peter-atkin", name: "Peter Atkin"}
+  - {id: "jay-boyer", name: "Jay Boyer"}
+  - {id: "ryan-howard", name: "Ryan Howard"}
+  - {id: "jason-bratcher", name: "Jason Bratcher"}
+  - {id: "carlos-bunda", name: "Carlos Bunda"}
+  - {id: "billy-barber", name: "Billy Barber"}
+  - {id: "bruce-linville", name: "Bruce Linville"}
+  - {id: "mark-burgher", name: "Mark Burgher"}
+  - {id: "david-white", name: "David White"}
+  - {id: "gary-dezarn", name: "Gary Dezarn"}
+  - {id: "john-dufresne", name: "John Dufresne"}
+  - {id: "frank-sexton", name: "Frank Sexton"}
+  - {id: "rusty-gray", name: "Rusty Gray"}
+  - {id: "tom-pardue", name: "Tom Pardue"}
+  - {id: "ricky-pickens", name: "Ricky Pickens", alsoKnownAs: ["Rick Pickens"]}
+  - {id: "tim-pickens", name: "Tim Pickens", alsoKnownAs: ["Timmy Pickens"]}
+  - {id: "william-quan", name: "William Quan"}
+  - {id: "rey-bowen", name: "Rey Bowen"}
+  - {id: "chaz-wodhard", name: "Chaz Wodhard"}
+  - {id: "wolf-thiel", name: "Wolf Thiel"}
+  - {id: "jeff-bussey", name: "Jeff Bussey"}
+  - {id: "blake-hartzell", name: "Blake Hartzell"}
+  - {id: "gaano-gadson", name: "Gaano Gadson"}
+  - {id: "john-tsai", name: "John Tsai"}
+  - {id: "henry-gong", name: "Henry Gong"}
+  - {id: "kenneth-hui", name: "Kenneth Hui"}
+  - {id: "rocky-lam", name: "Rocky Lam"}
+  - {id: "scott-johnson", name: "Scott Johnson"}
+  - {id: "russell-jones", name: "Russell Jones"}
+  - {id: "lam-chun-chung", name: "Lam Chun Chung"}
+  - {id: "dang-gwokwa", name: "Dang Gwokwa"}
+  - {id: "jow-ju-she", name: "Jow Ju She"}
+  - {id: "yan-ju-lin", name: "Yan Ju Lin"}
+  - {id: "helen-wu", name: "Helen Wu"}
+  - {id: "ben-johnson", name: "Ben Johnson"}
+  - {id: "tim-mcintire", name: "Tim McIntire"}
+  - {id: "law-wei-jung", name: "Law Wei Jung"}
+  - {id: "jung-wa", name: "Jung Wa"}
+  - {id: "bohmmani-magrhibi", name: "Bohmmani Magrhibi"}
+  - {id: "charles-graham", name: "Charles Graham"}
+  - {id: "lucy-wu", name: "Lucy Wu"}
+  - {id: "wang-rui-xuan", name: "Wang Rui Xuan"}
+  - {id: "sam-kaikina", name: "Sam Kaikina"}
+  - {id: "yip-kin", name: "Yip Kin"}
+  - {id: "brendan-tunks", name: "Brendan Tunks"}
+  - {id: "rene-ritchie", name: "Rene Ritchie"}
+  - {id: "wong-kay-yin", name: "Wong Kay Yin"}
+  - {id: "ken-keeler", name: "Ken Keeler"}
+  - {id: "ron-neeley", name: "Ron Neeley"}
+  - {id: "ralph-haenel", name: "Ralph Haenel"}
+  - {id: "jurgen-kestner", name: "Jurgen Kestner"}
+  - {id: "kenneth-liu-ying-wah", name: "Kenneth Liu Ying Wah"}
+  - {id: "parry-fung", name: "Parry Fung"}
+  - {id: "tang-khai-minh", name: "Tang Khai Minh"}
+  - {id: "wong-kin-kong", name: "Wong Kin Kong"}
+  - {id: "tung-ying-kit", name: "Tung Ying Kit"}
+  - {id: "au-chu", name: "Au Chu"}
+  - {id: "choy-chan", name: "Choy Chan"}
+  - {id: "ma-gee-tim", name: "Ma Gee Tim"}
+  - {id: "ngau-gei", name: "Ngau Gei"}
+  - {id: "ng-hee-koon", name: "Ng Hee Koon"}
+  - {id: "lee-jung", name: "Lee Jung"}
+  - {id: "sze-yu-leung", name: "Sze Yu Leung"}
+  - {id: "dick-wachtberger", name: "Dick Wachtberger"}
+  - {id: "g-k-khoe", name: "G.K. Khoe"}
+  - {id: "herbert-maier", name: "Herbert Maier"}
+  - {id: "sek-ko-sam", name: "Sek Ko Sam"}
+  - {id: "chu-nam-chea", name: "Chu Nam Chea"}
+  - {id: "lam-chon-gong", name: "Lam Chon Gong"}
+  - {id: "chiu-chu-man", name: "Chiu Chu Man"}
+  - {id: "lor-kwan-yuk", name: "Lor Kwan Yuk"}
+  - {id: "yon-lee", name: "Yon Lee"}
+  - {id: "winchell-woo", name: "Winchell Woo"}
+  - {id: "chan-kam-fai", name: "Chan Kam-Fai"}
+  - {id: "lee-chun-lam", name: "Lee Chun-lam"}
+  - {id: "sing-lung-lama", name: "Sing Lung Lama"}
+  - {id: "lao-xiu-luang", name: "Lao Xiu Luang"}
+  - {id: "lawrence-rouse", name: "Lawrence Rouse"}
+  - {id: "alvin-raul-cardona", name: "Alvin Raul Cardona"}
+  - {id: "kalman-wong", name: "Kalman Wong"}
+  - {id: "lau-gar-wing", name: "Lau Gar Wing"}
+  - {id: "lau-shing-yuo", name: "Lau Shing Yuo"}
+  - {id: "tony-lau", name: "Tony Lau"}
+  - {id: "lee-lien", name: "Lee-Lien"}
+  - {id: "stan-lee", name: "Stan Lee"}
+  - {id: "lee-sun-wah", name: "Lee Sun Wah", alsoKnownAs: ["Lee Sun-Wah"]}
+  - {id: "wong-siu-hop", name: "Wong Siu-Hop"}
+  - {id: "wong-lek", name: "Wong Lek"}
+  - {id: "leung-gaamgwong", name: "Leung Gaamgwong"}
+  - {id: "mak-kam-sing", name: "Mak Kam Sing"}
+  - {id: "leung-quan", name: "Leung Quan"}
+  - {id: "ernest-rothrock", name: "Ernest Rothrock", alsoKnownAs: ["Ernie Rothrock"]}
+  - {id: "bill-helm", name: "Bill Helm"}
+  - {id: "jeff-nagle", name: "Jeff Nagle"}
+  - {id: "lao-qiang", name: "Lao Qiang"}
+  - {id: "li-lu-ling", name: "Li Lu-Ling"}
+  - {id: "li-shikai", name: "Li Shikai"}
+  - {id: "li-wenzhang", name: "Li Wenzhang"}
+  - {id: "hao-shunchang", name: "Hao Shunchang"}
+  - {id: "wang-yongchun", name: "Wang Yongchun"}
+  - {id: "su-si-xi", name: "Su Si Xi"}
+  - {id: "zhao-guan-yong", name: "Zhao Guan Yong", alsoKnownAs: ["Zhao Guanyong"]}
+  - {id: "san-lii", name: "San Lii"}
+  - {id: "lee-de-jiang", name: "Lee De Jiang"}
+  - {id: "xie-guohui", name: "Xie Guohui"}
+  - {id: "xie-guozheng", name: "Xie Guozheng"}
+  - {id: "wu-xiao-lin", name: "Wu Xiao Lin"}
+  - {id: "lee-mon", name: "Lee Mon"}
+  - {id: "lo-te-sui", name: "Lo Te Sui"}
+  - {id: "brett-fenton", name: "Brett Fenton"}
+  - {id: "tony-jacobs", name: "Tony Jacobs"}
+  - {id: "suki-wan", name: "Suki Wan"}
+  - {id: "lok-so", name: "Lok So"}
+  - {id: "ma-long", name: "Ma Long"}
+  - {id: "cheung-ping-kwon", name: "Cheung Ping Kwon"}
+  - {id: "shak-chun-wah", name: "Shak Chun Wah"}
+  - {id: "kei-lun", name: "Kei Lun"}
+  - {id: "steven-perez", name: "Steven Perez"}
+  - {id: "navin-moteeram", name: "Navin Moteeram"}
+  - {id: "luan-xingfu", name: "Luan Xingfu", alsoKnownAs: ["Luan Xing Fu"]}
+  - {id: "chan-jim", name: "Chan Jim"}
+  - {id: "patrick-chu", name: "Patrick Chu"}
+  - {id: "thomas-lee", name: "Thomas Lee"}
+  - {id: "bruno-lima-rocha", name: "Bruno Lima Rocha", alsoKnownAs: ["Bruno Lima Roch", "Bruno Lima"]}
+  - {id: "lum-chon-wai", name: "Lum Chon Wai"}
+  - {id: "wong-hon-rong", name: "Wong Hon Rong"}
+  - {id: "lee-jing", name: "Lee Jing"}
+  - {id: "lee-lera", name: "Lee Lera"}
+  - {id: "yamel-torres", name: "Yamel Torres"}
+  - {id: "angel-velazquez", name: "Angel Velazquez"}
+  - {id: "george-sanchez", name: "George Sanchez"}
+  - {id: "ruben-vargas", name: "Ruben Vargas"}
+  - {id: "les-williams", name: "Les Williams"}
+  - {id: "manny-rodriguez", name: "Manny Rodriguez"}
+  - {id: "pak-mao-tung", name: "Pak Mao Tung"}
+  - {id: "johnny-mar", name: "Johnny Mar"}
+  - {id: "henrique-mota-de-mesquita", name: "Henrique Mota De Mesquita"}
+  - {id: "ricardo-gancz", name: "Ricardo Gancz"}
+  - {id: "marcos-r-santos", name: "Marcos R. Santos"}
+  - {id: "mark-neidermayer", name: "Mark Neidermayer"}
+  - {id: "matt-corbitt", name: "Matt Corbitt"}
+  - {id: "dave-reeder", name: "Dave Reeder"}
+  - {id: "tom-militello", name: "Tom Militello"}
+  - {id: "tim-santos", name: "Tim Santos"}
+  - {id: "tom-mcgee", name: "Tom McGee"}
+  - {id: "ben-gash", name: "Ben Gash"}
+  - {id: "chad-williams", name: "Chad Williams"}
+  - {id: "greg-knight", name: "Greg Knight"}
+  - {id: "michael-beato", name: "Michael Beato"}
+  - {id: "denise-dipippa", name: "Denise Dipippa"}
+  - {id: "frank-hatsis", name: "Frank Hatsis"}
+  - {id: "joe-rubino", name: "Joe Rubino"}
+  - {id: "mike-reyes", name: "Mike Reyes", alsoKnownAs: ["Mikey Rayas", "Michael Reyes"]}
+  - {id: "michael-staples", name: "Michael Staples"}
+  - {id: "mikio-shiriashi", name: "Mikio Shiriashi"}
+  - {id: "song-xu-ming", name: "Song Xu Ming"}
+  - {id: "tsang-wai-ming", name: "Tsang Wai-Ming"}
+  - {id: "ralph-mitchell", name: "Ralph Mitchell"}
+  - {id: "andy-schirmacher", name: "Andy Schirmacher"}
+  - {id: "wong-ah-keung", name: "Wong Ah Keung"}
+  - {id: "lynn-wong", name: "Lynn Wong"}
+  - {id: "chow-k-chung", name: "Chow K Chung"}
+  - {id: "mike-basvandanoes", name: "Mike Basvandanoes"}
+  - {id: "johnson-thomas", name: "Johnson Thomas"}
+  - {id: "sean-oneil", name: "Sean O'Neil"}
+  - {id: "guelfo-lopez", name: "Guelfo Lopez"}
+  - {id: "victor-roman", name: "Victor Roman"}
+  - {id: "kimathi-innis", name: "Kimathi Innis"}
+  - {id: "shung-fu-chen", name: "Shung Fu-Chen"}
+  - {id: "gong-er-kang", name: "Gong Er-Kang"}
+  - {id: "lan-xuru", name: "Lan Xuru"}
+  - {id: "will-parker", name: "Will Parker"}
+  - {id: "michael-matsuda", name: "Michael Matsuda"}
+  - {id: "vincent-lyn", name: "Vincent Lyn"}
+  - {id: "chris-blake", name: "Chris Blake"}
+  - {id: "carmelino-guiao", name: "Carmelino Guiao"}
+  - {id: "derek-davis", name: "Derek Davis"}
+  - {id: "rahsun-hurkul", name: "Rahsun Hurkul", alsoKnownAs: ["Rahsun Herkul"]}
+  - {id: "joe-marrero", name: "Joe Marrero"}
+  - {id: "ryan-kennedy", name: "Ryan Kennedy"}
+  - {id: "vladimir-munguia", name: "Vladimir Munguia"}
+  - {id: "poo-yee", name: "Poo Yee"}
+  - {id: "chris-ables", name: "Chris Ables"}
+  - {id: "bill-thomson", name: "Bill Thomson"}
+  - {id: "mike-boring", name: "Mike Boring"}
+  - {id: "david-camble", name: "David Camble"}
+  - {id: "tom-murphy", name: "Tom Murphy"}
+  - {id: "qiu-wu", name: "Qiu Wu"}
+  - {id: "hector-villarruel", name: "Hector Villarruel"}
+  - {id: "andrew-williams", name: "Andrew Williams"}
+  - {id: "shen-rong-tzai", name: "Shen Rong Tzai"}
+  - {id: "lau-yau", name: "Lau Yau"}
+  - {id: "tarm-wai", name: "Tarm Wai"}
+  - {id: "tan-feipeng", name: "Tan Feipeng"}
+  - {id: "lai-ganqing", name: "Lai Ganqing"}
+  - {id: "tiet-sim-see", name: "Tiet Sim See"}
+  - {id: "tam-yeung", name: "Tam Yeung"}
+  - {id: "ho-yee", name: "Ho Yee"}
+  - {id: "zheng-yishan", name: "Zheng Yishan", alsoKnownAs: ["Zheng Yi Shan"]}
+  - {id: "davis-jarros", name: "Davis Jarros"}
+  - {id: "marty-anderson", name: "Marty Anderson"}
+  - {id: "shi-de-an", name: "Shi De An"}
+  - {id: "shi-sucheng", name: "Shi Sucheng"}
+  - {id: "shi-sugang", name: "Shi Sugang"}
+  - {id: "shi-xinghao", name: "Shi Xinghao", alsoKnownAs: ["Shi Xing Hao"]}
+  - {id: "shi-xinghong", name: "Shi Xinghong"}
+  - {id: "shi-yanchen", name: "Shi Yanchen"}
+  - {id: "shi-yantuo", name: "Shi Yantuo"}
+  - {id: "wang-shuming", name: "Wang Shuming"}
+  - {id: "sim-yong-tek", name: "Sim Yong Tek"}
+  - {id: "bob-green", name: "Bob Green"}
+  - {id: "david-theroff", name: "David Theroff"}
+  - {id: "song-wen", name: "Song Wen"}
+  - {id: "drew-watkin", name: "Drew Watkin"}
+  - {id: "too-sum", name: "Too Sum"}
+  - {id: "sun-xiaotang", name: "Sun Xiaotang"}
+  - {id: "song-zhenren", name: "Song ZhenRen"}
+  - {id: "yam-fung-din", name: "Yam Fung Din"}
+  - {id: "scott-leslie", name: "Scott Leslie"}
+  - {id: "tony-tang", name: "Tony Tang"}
+  - {id: "santanu-ramen", name: "Santanu Ramen"}
+  - {id: "tsai-ten-tu", name: "Tsai Ten Tu", alsoKnownAs: ["Tsi Tien Tu"]}
+  - {id: "ham-king-koo", name: "Ham King Koo"}
+  - {id: "wang-ting-yuen", name: "Wang Ting Yuen"}
+  - {id: "noel-obrien", name: "Noel O'Brien"}
+  - {id: "mike-young", name: "Mike Young"}
+  - {id: "wang-yan-yi", name: "Wang Yan Yi"}
+  - {id: "guocheng-li", name: "Guocheng Li"}
+  - {id: "patrick-cassam-chenai", name: "Patrick Cassam-Chenai"}
+  - {id: "wang-zhanao", name: "Wang Zhanao"}
+  - {id: "wang-zhiguo", name: "Wang Zhiguo"}
+  - {id: "willy-wetzel", name: "Willy Wetzel"}
+  - {id: "dennis-chau", name: "Dennis Chau"}
+  - {id: "wong-zen-yem", name: "Wong Zen Yem"}
+  - {id: "ma-jingshan", name: "Ma Jingshan"}
+  - {id: "li-xiang", name: "Li Xiang"}
+  - {id: "zhou-yuyang", name: "Zhou Yuyang"}
+  - {id: "zhang-dao-jing", name: "Zhang Dao Jing"}
+  - {id: "zhang-dongling", name: "Zhang Dongling"}
+  - {id: "wang-yongxun", name: "Wang Yongxun"}
+  - {id: "joe-deisher", name: "Joe Deisher"}
+  - {id: "yu-yongsheng", name: "Yu Yongsheng"}
+  - {id: "saleem-alamudeen", name: "Saleem Alamudeen"}
+  - {id: "john-rockwell", name: "John Rockwell"}
+  - {id: "andrew-lee", name: "Andrew Lee"}
+  - {id: "kevin-miller", name: "Kevin Miller"}
+  - {id: "andrew-yee", name: "Andrew Yee"}
+  - {id: "luke-snabaitis", name: "Luke Snabaitis"}
+  - {id: "andy-truong", name: "Andy Truong"}
+  - {id: "sean-marshall", name: "Sean Marshall"}
+  - {id: "chris-au", name: "Chris Au"}
+  - {id: "david-jamieson", name: "David Jamieson"}
+  - {id: "dave-baker", name: "Dave Baker"}
+  - {id: "christopher-birch", name: "Christopher Birch"}
+  - {id: "liu-baoshan", name: "Liu Baoshan"}
+  - {id: "liu-haichao", name: "Liu Haichao"}
+  - {id: "chong-beng-joo", name: "Chong Beng Joo"}
+  - {id: "alex-wall", name: "Alex Wall"}
+  - {id: "mark-s-duhon-jr", name: "Mark S. Duhon Jr"}
+  - {id: "bill-graves", name: "Bill Graves"}
+  - {id: "adam-williss", name: "Adam Williss"}
+  - {id: "shi-yan-bin", name: "Shi Yan Bin"}
+  - {id: "c-p-ong", name: "C.P. Ong"}
+  - {id: "cao-wangting", name: "Cao Wangting"}
+  - {id: "teng-heizi", name: "Teng Heizi"}
+  - {id: "david-carr", name: "David Carr"}
+  - {id: "cedric-grayson", name: "Cedric Grayson"}
+  - {id: "chan-man-keun", name: "Chan Man Keun"}
+  - {id: "michael-watson", name: "Michael Watson"}
+  - {id: "chau-quan-ky", name: "Chau Quan Ky"}
+  - {id: "pham-xuan-tong", name: "Pham Xuan Tong"}
+  - {id: "paul-chau", name: "Paul Chau"}
+  - {id: "simon-mcneil", name: "Simon McNeil"}
+  - {id: "chau-tai", name: "Chau Tai"}
+  - {id: "michael-chau", name: "Michael Chau"}
+  - {id: "jow-sang-che", name: "Jow Sang Che"}
+  - {id: "yang-shao-kuei", name: "Yang Shao Kuei"}
+  - {id: "nhan-chen-fai", name: "Nhan Chen Fai", alsoKnownAs: ["Nian Chen Fai"]}
+  - {id: "ho-cherng", name: "Ho Cherng"}
+  - {id: "lai-chin-wah", name: "Lai Chin Wah"}
+  - {id: "wong-kiew-kit", name: "Wong Kiew Kit"}
+  - {id: "chu-shiu-woon", name: "Chu Shiu Woon"}
+  - {id: "john-farrell", name: "John Farrell"}
+  - {id: "chun-ho", name: "Chun Ho"}
+  - {id: "darrin-coe", name: "Darrin Coe"}
+  - {id: "eric-putkonen", name: "Eric Putkonen"}
+  - {id: "cornell-garrett", name: "Cornell Garrett"}
+  - {id: "cory-nyenhuis", name: "Cory Nyenhuis"}
+  - {id: "gian-lencioni", name: "Gian Lencioni"}
+  - {id: "mark-vuong", name: "Mark Vuong"}
+  - {id: "ye-xinglie", name: "Ye Xinglie"}
+  - {id: "scott-dellinger", name: "Scott Dellinger"}
+  - {id: "mark-dill", name: "Mark Dill"}
+  - {id: "ryan-voss", name: "Ryan Voss"}
+  - {id: "dong-mu-yau", name: "Dong Mu-Yau"}
+  - {id: "lin-yuan-dun", name: "Lin Yuan Dun"}
+  - {id: "dennis-hansen", name: "Dennis Hansen"}
+  - {id: "edmund-ng", name: "Edmund Ng"}
+  - {id: "victor-smith", name: "Victor Smith"}
+  - {id: "lau-fai", name: "Lau Fai"}
+  - {id: "shi-yan-feng", name: "Shi Yan Feng"}
+  - {id: "feng-yan", name: "Feng Yan"}
+  - {id: "niu-hanzhang", name: "Niu Hanzhang"}
+  - {id: "david-garcia", name: "David Garcia"}
+  - {id: "matt-martin", name: "Matt Martin"}
+  - {id: "billy-wong", name: "Billy Wong"}
+  - {id: "jeff-lang", name: "Jeff Lang"}
+  - {id: "leung-lee-fu", name: "Leung Lee Fu"}
+  - {id: "adam-lueb", name: "Adam Lueb"}
+  - {id: "siu-ting-fun", name: "Siu Ting Fun"}
+  - {id: "lau-keung", name: "Lau Keung"}
+  - {id: "roosevelt-gainey", name: "Roosevelt Gainey"}
+  - {id: "go-lo-tin", name: "Go Lo Tin"}
+  - {id: "go-tin-yat", name: "Go Tin Yat"}
+  - {id: "lo-siauw-gok", name: "Lo Siauw Gok"}
+  - {id: "lo-hak-lun", name: "Lo Hak Lun"}
+  - {id: "qin-guihua", name: "Qin Guihua"}
+  - {id: "hamin-rasool", name: "Hamin Rasool"}
+  - {id: "louis-williams", name: "Louis Williams"}
+  - {id: "ng-hao-tak", name: "Ng Hao Tak"}
+  - {id: "alex-morris", name: "Alex Morris"}
+  - {id: "dieter-wagner", name: "Dieter Wagner"}
+  - {id: "wes-hardy", name: "Wes Hardy"}
+  - {id: "sean-daily", name: "Sean Daily"}
+  - {id: "hau-ji-yuen", name: "Hau Ji Yuen"}
+  - {id: "ma-keung", name: "Ma Keung"}
+  - {id: "liu-qingchao", name: "Liu Qingchao"}
+  - {id: "wan-kei-ho", name: "Wan Kei Ho"}
+  - {id: "phil-duffy", name: "Phil Duffy"}
+  - {id: "hokama-masamitsu", name: "Hokama Masamitsu"}
+  - {id: "norm-burland", name: "Norm Burland"}
+  - {id: "hsu-yun", name: "Hsu Yun"}
+  - {id: "leung-chang-sun", name: "Leung Chang Sun"}
+  - {id: "kheng-huan", name: "Kheng Huan"}
+  - {id: "paul-hwang", name: "Paul Hwang"}
+  - {id: "austin-swinburn", name: "Austin Swinburn"}
+  - {id: "pablo-j-zamora", name: "Pablo J. Zamora", alsoKnownAs: ["Pablo Zamora"]}
+  - {id: "tony-jay", name: "Tony Jay"}
+  - {id: "tony-kam", name: "Tony Kam"}
+  - {id: "jesse-vaughn", name: "Jesse Vaughn"}
+  - {id: "kong-shu-jim", name: "Kong Shu Jim"}
+  - {id: "paul-calugaru", name: "Paul Calugaru"}
+  - {id: "jon-mccolum", name: "Jon McColum"}
+  - {id: "dave-cobb", name: "Dave Cobb"}
+  - {id: "tom-lugo", name: "Tom Lugo"}
+  - {id: "zhang-junwei", name: "Zhang Junwei", alsoKnownAs: ["Zhang Junwe"]}
+  - {id: "justin-meehan", name: "Justin Meehan"}
+  - {id: "leung-kwok-keung", name: "Leung Kwok-Keung"}
+  - {id: "suki-gosal", name: "Suki Gosal"}
+  - {id: "law-keung", name: "Law Keung"}
+  - {id: "chan-wai", name: "Chan Wai"}
+  - {id: "leung-shi-heung", name: "Leung Shi Heung"}
+  - {id: "lao-kim", name: "Lao Kim"}
+  - {id: "johnny-chiuten", name: "Johnny Chiuten"}
+  - {id: "rene-navarro", name: "Rene Navarro"}
+  - {id: "kim-law", name: "Kim Law"}
+  - {id: "simon-wong", name: "Simon Wong"}
+  - {id: "roy-skinner", name: "Roy Skinner"}
+  - {id: "lee-kong", name: "Lee Kong"}
+  - {id: "wang-yun-kuo", name: "Wang Yun Kuo"}
+  - {id: "ken-chin", name: "Ken Chin"}
+  - {id: "supandi-kusuma", name: "Supandi Kusuma"}
+  - {id: "lindswell-kwok", name: "Lindswell Kwok"}
+  - {id: "lee-tik", name: "Lee Tik", alsoKnownAs: ["Monk Lee-Tik"]}
+  - {id: "william-lee", name: "William Lee"}
+  - {id: "tyson-durr", name: "Tyson Durr"}
+  - {id: "li-qiyu", name: "Li Qiyu"}
+  - {id: "li-wen-shi", name: "Li Wen Shi"}
+  - {id: "andy-wong", name: "Andy Wong"}
+  - {id: "mike-purnell", name: "Mike Purnell"}
+  - {id: "ming-xia", name: "Ming Xia"}
+  - {id: "dave-hall", name: "Dave Hall"}
+  - {id: "xia-mu-tai", name: "Xia Mu Tai"}
+  - {id: "rick-pacetti", name: "Rick Pacetti"}
+  - {id: "steve-pascoe", name: "Steve Pascoe"}
+  - {id: "peter-ray", name: "Peter Ray"}
+  - {id: "yu-shan", name: "Yu Shan"}
+  - {id: "shi-xingying", name: "Shi Xingying", alsoKnownAs: ["Shi Xing Ying"]}
+  - {id: "shi-xingshu", name: "Shi Xingshu"}
+  - {id: "shi-yongzhi", name: "Shi Yongzhi"}
+  - {id: "shiang-soroastro", name: "Shiang Soroastro"}
+  - {id: "su-yinghan", name: "Su YingHan"}
+  - {id: "eric-hunstad", name: "Eric Hunstad"}
+  - {id: "michael-wang", name: "Michael Wang"}
+  - {id: "wang-xinde", name: "Wang Xinde"}
+  - {id: "ji-chunhua", name: "Ji Chunhua"}
+  - {id: "yijun-zheng", name: "YiJun Zheng"}
+  - {id: "jiao-hongbo", name: "Jiao Hongbo"}
+  - {id: "yancy-orchard", name: "Yancy Orchard"}
+  - {id: "robert-castaldo", name: "Robert Castaldo"}
+  - {id: "keith-myers", name: "Keith Myers"}
+  - {id: "tony-chiu", name: "Tony Chiu"}
+  - {id: "john-howland", name: "John Howland"}
+  - {id: "tse-cheuk-tong", name: "Tse Cheuk Tong"}
+  - {id: "lucas-law", name: "Lucas Law"}
+  - {id: "david-parkes", name: "David Parkes"}
+  - {id: "xu-qinxiu", name: "Xu Qinxiu"}
+  - {id: "sam-shuhan-lin", name: "Sam Shuhan Lin"}
+  - {id: "martin-yoder", name: "Martin Yoder"}
+  - {id: "andy-kalish", name: "Andy Kalish"}
+  - {id: "jose-grados", name: "Jose Grados"}
+  - {id: "anthony-arrigo", name: "Anthony Arrigo"}
+  - {id: "alan-kwong", name: "Alan Kwong"}
+  - {id: "mark-bernard", name: "Mark Bernard"}
+  - {id: "kellen-bassette", name: "Kellen Bassette"}
+  - {id: "tashi-james", name: "Tashi James"}
+  - {id: "joe-ng", name: "Joe Ng"}
+  - {id: "michael-mcilwrath", name: "Michael McIlwrath"}
+  - {id: "john-wicker", name: "John Wicker"}
+  - {id: "brett-russell", name: "Brett Russell"}
+  - {id: "vince-night", name: "Vince Night"}
+  - {id: "carlos-kennerley", name: "Carlos Kennerley"}
+  - {id: "francisco-silva", name: "Francisco Silva"}
+  - {id: "aaron-hee", name: "Aaron Hee"}
+  - {id: "john-winnen", name: "John Winnen"}
+  - {id: "shi-deru", name: "Shi Deru"}
+  - {id: "yau-tim", name: "Yau Tim"}
+  - {id: "wong-tsong-fei", name: "Wong Tsong Fei"}

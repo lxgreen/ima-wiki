@@ -118,7 +118,7 @@ sources:
     title: "For Sal Canzonieri Re:Tan Tui"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by mickey, 2 July 2008"
     foundAt: "https://forum.kungfumagazine.com/t/for-sal-canzonieri-re-tan-tui/43748"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 37 by Shaolin_Master: Liu Chengyou taught Liu Fameng. Also used, read on 2026-12-24: post 27 by Redfish: Chen Zizheng taught Bao Yixiong; post 37 by Shaolin_Master: Liu Chengyou taught Liu Zhanwu; post 37 by Shaolin_Master: Liu Shijun taught Ji De; post 37 by Shaolin_Master: Liu Shijun taught Li Zhengsheng; post 37 by Shaolin_Master: Liu Shijun taught Xu Liu."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 37 by Shaolin_Master: Liu Chengyou taught Liu Fameng. Also used, read on 2026-12-24: post 27 by Redfish: Chen Zizheng taught Bao Yixiong; post 37 by Shaolin_Master: Liu Chengyou taught Liu Zhanwu; post 37 by Shaolin_Master: Liu Shijun taught Ji De; post 37 by Shaolin_Master: Liu Shijun taught Li Zhengsheng; post 37 by Shaolin_Master: Liu Shijun taught Xu Liu. Also used, read on 2026-12-24: post 27 by Redfish: Bao Yixiong taught Bao Wenguang."
   - id: "kfm-eagle-claw-kung-fu"
     title: "Eagle claw kung-fu"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Shaolin_Fighter, 26 September 2002"
@@ -139,6 +139,31 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 25 May 2001"
     foundAt: "https://forum.kungfumagazine.com/t/eagle-claw-information/1314"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 17 by ngokfei: Leung Shum taught Eric Hargrove."
+  - id: "kfm-gung-lik-kuen-and-jeet-kuen"
+    title: "Gung Lik Kuen and Jeet Kuen"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by tparkerkfo, 20 November 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/gung-lik-kuen-and-jeet-kuen/16489"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 25 by dc_jowga: Liu Fameng taught Chin Yuk Din."
+  - id: "kfm-discipleship"
+    title: "Discipleship"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by eric_thomson, 28 January 2003"
+    foundAt: "https://forum.kungfumagazine.com/t/discipleship/46641"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 27 by GeneChing: Lilly Lau taught Alvin Raul Cardona."
+  - id: "kfm-what-do-you-study"
+    title: "what do you study?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by kungfudude14895, 14 January 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/what-do-you-study/24947"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 23 by Jademoon: Lilly Lau taught Kalman Wong."
+  - id: "kfm-ying-jow-pai-different-styles"
+    title: "ying jow pai,  Different styles"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by bodhitree, 20 January 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/ying-jow-pai-different-styles/25048"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2 by ngokfei: Lau Shing Yuo taught Chen Zizheng."
+  - id: "kfm-eagle-claw-claw-technique"
+    title: "Eagle Claw - claw technique"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by soulguy2k, 1 March 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/eagle-claw-claw-technique/31421"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 29 by Shaolinlueb: Leung Lee Fu taught Adam Lueb."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -192,6 +217,13 @@ people:
   - {id: "ji-de"}
   - {id: "li-zhengsheng"}
   - {id: "xu-liu"}
+  - {id: "bao-wenguang"}
+  - {id: "chin-yuk-din"}
+  - {id: "alvin-raul-cardona"}
+  - {id: "kalman-wong"}
+  - {id: "lau-shing-yuo"}
+  - {id: "leung-lee-fu"}
+  - {id: "adam-lueb"}
 links:
   - {teacher: "fa-cheng", student: "liu-shijun", kind: "student", source: "s3"}
   - {teacher: "dao-ji-seng", student: "liu-shijun", kind: "student", source: "s3"}
@@ -235,3 +267,9 @@ links:
   - {teacher: "liu-shijun", student: "li-zhengsheng", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
   - {teacher: "liu-shijun", student: "xu-liu", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
   - {teacher: "liu-chengyou", student: "lau-kai-man", kind: "student", source: "kfm-eagle-claw", note: "Post 9 by NorthernShaolin."}
+  - {teacher: "bao-yixiong", student: "bao-wenguang", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 27 by Redfish."}
+  - {teacher: "liu-fameng", student: "chin-yuk-din", kind: "student", source: "kfm-gung-lik-kuen-and-jeet-kuen", note: "Post 25 by dc_jowga."}
+  - {teacher: "lilly-lau", student: "alvin-raul-cardona", kind: "student", source: "kfm-discipleship", note: "Post 27 by GeneChing."}
+  - {teacher: "lilly-lau", student: "kalman-wong", kind: "student", source: "kfm-what-do-you-study", note: "Post 23 by Jademoon."}
+  - {teacher: "lau-shing-yuo", student: "chen-zizheng", kind: "student", source: "kfm-ying-jow-pai-different-styles", note: "Post 2 by ngokfei."}
+  - {teacher: "leung-lee-fu", student: "adam-lueb", kind: "student", source: "kfm-eagle-claw-claw-technique", note: "Post 29 by Shaolinlueb: the poster names their own teacher."}
