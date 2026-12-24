@@ -538,7 +538,7 @@ sources:
     title: "PiGua Quan"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 22 June 2001"
     foundAt: "https://forum.kungfumagazine.com/t/pigua-quan/7900"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by a poster whose name the forum has lost: Liu Yunqiao taught Ng Choong Fah; post 1 by a poster whose name the forum has lost: Liu Yunqiao taught Yang Shu Ton."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by a poster whose name the forum has lost: Liu Yunqiao taught Ng Choong Fah; post 1 by a poster whose name the forum has lost: Liu Yunqiao taught Yang Shu Ton. Also used, read on 2026-12-24: post 1 by a poster whose name the forum has lost: Jin Dai Sheng taught Li Shuwen."
   - id: "kfm-kung-fu-school-in-toronto-canada"
     title: "kung fu school in Toronto, Canada"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 14 February 2001"
@@ -589,6 +589,21 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by jwvmn, 7 July 2005"
     foundAt: "https://forum.kungfumagazine.com/t/nick-scrima-tournament-videos/32816"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 18 by Three_Harmonies: Tony Yang taught Jake Burroughs."
+  - id: "kfm-xing-yi-5-element-fist-and"
+    title: "Xing Yi - 5 Element Fist and Linking"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by EternalSpring, 29 September 2012"
+    foundAt: "https://forum.kungfumagazine.com/t/xing-yi-5-element-fist-and-linking/54079"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 11 by YouKnowWho: Liu Xiaolan taught Liu Weixiang."
+  - id: "kfm-bajiquan-substiture"
+    title: "Bajiquan Substiture"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Brewha, 15 March 2013"
+    foundAt: "https://forum.kungfumagazine.com/t/bajiquan-substiture/54869"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 4 by taichi4eva: Jason Tsou taught Viet Le."
+  - id: "kfm-10th-tiger-claw-elite-kungfumagazine-com"
+    title: "10th Tiger Claw Elite KungFuMagazine.com Championship - May 19-20 2018, San Jose CA"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 11 September 2017"
+    foundAt: "https://forum.kungfumagazine.com/t/10th-tiger-claw-elite-kungfumagazine-com-championship-may-19-20-2018-san-jose-ca/58837"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 31 by GeneChing: Ted Mancuso taught Nick Hancock."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -789,6 +804,11 @@ people:
   - {id: "li-junfeng"}
   - {id: "xu-zhaoxiong"}
   - {id: "jake-burroughs"}
+  - {id: "jin-dai-sheng"}
+  - {id: "liu-xiaolan"}
+  - {id: "liu-weixiang"}
+  - {id: "viet-le"}
+  - {id: "nick-hancock"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan. Also: masters-chart."}
@@ -983,3 +1003,7 @@ links:
   - {teacher: "xu-zhaoxiong", student: "hu-fengsan", kind: "student", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text."}
   - {teacher: "xu-zhaoxiong", student: "he-hexiang", kind: "student", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text."}
   - {teacher: "tony-yang", student: "jake-burroughs", kind: "student", source: "kfm-nick-scrima-tournament-videos", note: "Post 18 by Three_Harmonies: the poster names their own teacher."}
+  - {teacher: "jin-dai-sheng", student: "li-shuwen", kind: "student", source: "kfm-pigua-quan", note: "Post 1 by a poster whose name the forum has lost."}
+  - {teacher: "liu-xiaolan", student: "liu-weixiang", kind: "student", source: "kfm-xing-yi-5-element-fist-and", note: "Post 11 by YouKnowWho."}
+  - {teacher: "jason-tsou", student: "viet-le", kind: "student", source: "kfm-bajiquan-substiture", note: "Post 4 by taichi4eva: the poster names their own teacher."}
+  - {teacher: "ted-mancuso", student: "nick-hancock", kind: "student", source: "kfm-10th-tiger-claw-elite-kungfumagazine-com", note: "Post 31 by GeneChing: the post quotes or cites another text."}

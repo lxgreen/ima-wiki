@@ -40,6 +40,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 13 February 2000"
     foundAt: "https://forum.kungfumagazine.com/t/the-hakka-arts/15769"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 100 by Colin: Yang Hoi Ching taught Yau Luk Sau; post 100 by Colin: Wan Goon Wing taught Yau Luk Sau."
+  - id: "kfm-jim-uglow-kung-fu-tourist-not"
+    title: "Jim Uglow...kung fu tourist...not!!"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Chris_m, 23 February 2012"
+    foundAt: "https://forum.kungfumagazine.com/t/jim-uglow-kung-fu-tourist-not/52968"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 26 by Martialphoto: Jeremy Yau taught Shabir Akhtar."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -63,6 +68,7 @@ people:
   - {id: "mike-lavender"}
   - {id: "yang-hoi-ching"}
   - {id: "wan-goon-wing"}
+  - {id: "shabir-akhtar"}
 links:
   - {teacher: "lam-sam-ngan", student: "yau-luk-sau", kind: "student", source: "mt-legitimacy-of-lau-gar-kuen"}
   - {teacher: "yau-luk-sau", student: "jeremy-yau", kind: "student", source: "mt-legitimacy-of-lau-gar-kuen", note: "Family. Grandfather."}
@@ -75,3 +81,4 @@ links:
   - {teacher: "jeremy-yau", student: "mike-lavender", kind: "student", source: "kfm-what-is-lau-gar-kung-fu", note: "Post 30 by a poster whose name the forum has lost."}
   - {teacher: "yang-hoi-ching", student: "yau-luk-sau", kind: "student", source: "kfm-the-hakka-arts", note: "Post 100 by Colin: the post quotes or cites another text."}
   - {teacher: "wan-goon-wing", student: "yau-luk-sau", kind: "student", source: "kfm-the-hakka-arts", note: "Post 100 by Colin: the post quotes or cites another text."}
+  - {teacher: "jeremy-yau", student: "shabir-akhtar", kind: "student", source: "kfm-jim-uglow-kung-fu-tourist-not", note: "Post 26 by Martialphoto."}

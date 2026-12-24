@@ -134,6 +134,21 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 26 August 2002"
     foundAt: "https://forum.kungfumagazine.com/t/the-monday-after-the-party/14624"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by GeneChing: Zhong Yunlong taught Yun Xiang Tseng."
+  - id: "kfm-miao-dao"
+    title: "Miao Dao"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Thomas_Chen, 5 June 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/miao-dao/44620"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 6 by RAF: Song Weiyi taught Zhang Xiangwu."
+  - id: "kfm-tai-chi-sword"
+    title: "Tai Chi Sword"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Tai-Jutsuka, 23 September 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/tai-chi-sword/15168"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 3 by RAF: Song Weiyi taught Guo Qifeng; post 3 by RAF: Song Weiyi taught Ding Qi-Rui."
+  - id: "kfm-guandong-quan-mystery"
+    title: "Guandong Quan Mystery"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Royal_Dragon, 1 September 2011"
+    foundAt: "https://forum.kungfumagazine.com/t/guandong-quan-mystery/51839"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 18 by Howard: Zhang Wanqing taught Zhang Dongshu."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -229,6 +244,11 @@ people:
   - {id: "fu-jianqiu"}
   - {id: "yun-xiang-tseng"}
   - {id: "chen-shixing"}
+  - {id: "zhang-xiangwu"}
+  - {id: "guo-qifeng"}
+  - {id: "ding-qi-rui"}
+  - {id: "zhang-wanqing"}
+  - {id: "zhang-dongshu"}
 links:
   - {teacher: "zhang-sanfeng", student: "qiu-xuanqing", kind: "legendary", source: "ovw-sanfeng", note: "Called Zhang's main disciple."}
   - {teacher: "lu-zhizheng", student: "wang-liyang", kind: "student", source: "ovw-sanfeng", note: "The Thirteen Postures."}
@@ -302,3 +322,7 @@ links:
   - {teacher: "li-chengyu", student: "yun-xiang-tseng", kind: "student", source: "kfm-the-first-female-taoist-abbot-in", note: "Post 6 by GeneChing: the post quotes or cites another text."}
   - {teacher: "zhong-yunlong", student: "chen-shixing", kind: "disciple", source: "kfm-wudang-kung-fu", note: "Post 14 by pdf108."}
   - {teacher: "zhong-yunlong", student: "yun-xiang-tseng", kind: "disciple", source: "kfm-the-monday-after-the-party", note: "Post 1 by GeneChing."}
+  - {teacher: "song-weiyi", student: "zhang-xiangwu", kind: "student", source: "kfm-miao-dao", note: "Post 6 by RAF: the post quotes or cites another text."}
+  - {teacher: "song-weiyi", student: "guo-qifeng", kind: "student", source: "kfm-tai-chi-sword", note: "Post 3 by RAF: the post quotes or cites another text."}
+  - {teacher: "song-weiyi", student: "ding-qi-rui", kind: "student", source: "kfm-tai-chi-sword", note: "Post 3 by RAF: the post quotes or cites another text."}
+  - {teacher: "zhang-wanqing", student: "zhang-dongshu", kind: "student", source: "kfm-guandong-quan-mystery", note: "Post 18 by Howard."}

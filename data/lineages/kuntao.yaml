@@ -82,6 +82,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Royal_Dragon, 16 February 2007"
     foundAt: "https://forum.kungfumagazine.com/t/does-anyone-know-anything-about-this-school/38888"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 80 by RD_S_Alias_1A: John Tsai taught Mas Judt."
+  - id: "kfm-kuntao-silat"
+    title: "Kuntao Silat"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 5 November 2014"
+    foundAt: "https://forum.kungfumagazine.com/t/kuntao-silat/1421"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by a poster whose name the forum has lost: Willem de Thouars taught Chas Clements."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -112,6 +117,7 @@ people:
   - {id: "don-miller"}
   - {id: "john-tsai"}
   - {id: "willy-wetzel"}
+  - {id: "chas-clements"}
 links:
   - {teacher: "willem-de-thouars", student: "keith-moffett", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
   - {teacher: "willem-de-thouars", student: "stewart-lauper", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
@@ -130,3 +136,4 @@ links:
   - {teacher: "willem-de-thouars", student: "don-miller", kind: "student", source: "kfm-kuntao", note: "Post 3 by Stranger: named in a list."}
   - {teacher: "john-tsai", student: "mas-judt", kind: "student", source: "kfm-does-anyone-know-anything-about-this", note: "Post 80 by RD_S_Alias_1A: the poster names their own teacher."}
   - {teacher: "willy-wetzel", student: "art-sikes", kind: "student", source: "kfm-poison-hands-fingers", note: "Post 25 by dubj."}
+  - {teacher: "willem-de-thouars", student: "chas-clements", kind: "student", source: "kfm-kuntao-silat", note: "Post 1 by a poster whose name the forum has lost."}
