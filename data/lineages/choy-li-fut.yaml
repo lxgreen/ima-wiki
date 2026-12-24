@@ -537,6 +537,26 @@ sources:
     published: "HK01, 武備志, 2019-06-29, by 李開泰"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/346436/%E5%90%8D%E5%AE%B6-%E5%8C%97%E5%8B%9D%E8%94%A1%E6%9D%8E%E4%BD%9B%E8%AD%9A%E4%B8%89-%E5%A4%96%E8%99%9F-%E7%A5%9E%E6%89%8B-%E6%9B%BE%E8%88%87%E9%A1%A7%E6%B1%9D%E7%AB%A0%E6%98%93%E5%BE%92%E8%80%8C%E6%8E%88"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "lkh-li-siu-hung"
+    title: "Master Li Siu Hung"
+    published: "Lee Koon Hung Choy Lay Fut Kung Fu Association (school site)"
+    foundAt: "https://www.leekoonhungkungfu.com/master-li-siu-hung/"
+    changes: "Read on 2026-12-24. Facts only; the text stays on the site. Used: younger brother of Lee Koon Hung, trained under him from 1963, at seven."
+  - id: "kfm-hung-sing-gwoon-usa"
+    title: "Hung-Sing Gwoon USA"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Troy_Dunwood, 7 January 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/hung-sing-gwoon-usa/8215"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by Troy_Dunwood: head instructor of the Ying-Hung Martial Arts Association, Oakland; Grandmaster Jew Tien Loong of Hung-Sing Gwoon USA has been his Choy Lee Fut teacher for over twenty years."
+  - id: "kfm-futsan-hung-sing-clf-dvd"
+    title: "Futsan Hung Sing Choy Lee Fut DVD"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Troy_Dunwood, 27 May 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/futsan-hung-sing-choy-lee-fut-dvd/27120"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by Troy_Dunwood: Grandmaster Dino (Jew Tien Loong) Salvatera heads the Lau Bun Hung Sing line."
+  - id: "kfm-talking-behind-your-back"
+    title: "Talking Behind Your Back!"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Troy_Dunwood, 25 August 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/talking-behind-your-back/33390"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by Troy_Dunwood: studied the Chan family branch under Choy Siu Ming, student of Chan Leung, besides Sifu Dino's Hung Sing school."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -706,6 +726,8 @@ people:
   - {id: "huang-tao-hungsing"}
   - {id: "nie-zhifei"}
   - {id: "liu-zhong-hungsing"}
+  - {id: "li-siu-hung", note: "Living. Teaches at the Boynton Beach and Sunrise schools of the Lee Koon Hung association [lkh-li-siu-hung]. Drunken Form of Choy Lay Fut: see drunken-boxing.yaml."}
+  - {id: "troy-dunwood", note: "Living. Oakland. Eight Immortals style: see drunken-boxing.yaml."}
 links:
   - {teacher: "chan-yuen-wu", student: "chan-heung", kind: "student", source: "s18", note: "Family. Uncle; Fut Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
   - {teacher: "li-yau-san", student: "chan-heung", kind: "disciple", source: "s18", note: "Li Gar. Also: zhwp-choy-li-fut, bdbk-chan-heung."}
@@ -865,3 +887,6 @@ links:
   - {teacher: "huang-tao-hungsing", student: "nie-zhifei", kind: "student", source: "hk01-346436", note: "The article names Yang Chengfu, Huang Tao, Liu Zhong and Tam Sam among his teachers."}
   - {teacher: "liu-zhong-hungsing", student: "nie-zhifei", kind: "student", source: "hk01-346436", note: "The article names Yang Chengfu, Huang Tao, Liu Zhong and Tam Sam among his teachers."}
   - {teacher: "tam-sam", student: "nie-zhifei", kind: "student", source: "hk01-346436", note: "The article names Yang Chengfu, Huang Tao, Liu Zhong and Tam Sam among his teachers."}
+  - {teacher: "lee-koon-hung", student: "li-siu-hung", kind: "student", source: "lkh-li-siu-hung", note: "Family. Younger brother; from 1963."}
+  - {teacher: "salvatera", student: "troy-dunwood", kind: "student", source: "kfm-hung-sing-gwoon-usa", note: "Hung Sing. 'My Choy Lee Fut Sifu for the last 20+ years' (2002). Also: kfm-futsan-hung-sing-clf-dvd (his names). Also: kfm-talking-behind-your-back."}
+  - {teacher: "choy-siu-ming", student: "troy-dunwood", kind: "student", source: "kfm-talking-behind-your-back", note: "Chan family branch."}
