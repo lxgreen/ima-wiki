@@ -1177,7 +1177,6 @@ people:
   - {id: "chan-poi", name: "Chan Poi"}
   - {id: "chan-pui-wah", name: "Chan Pui Wah"}
   - {id: "chan-sai-mo", name: "Chan Sai Mo"}
-  - {id: "chan-sau-chung", name: "Chan Sau Chung", born: 1934, died: 2020, yearsSource: "choy-li-fut/kfm-rip-gm-chan-sau-chung"}
   - {id: "chan-sau-shing", name: "Chan Sau Shing"}
   - {id: "chan-see-meng", name: "Chan See Meng", alsoKnownAs: ["陈思明"]}
   - {id: "chan-shing", name: "Chan Shing"}
@@ -1760,7 +1759,7 @@ people:
   - {id: "fang-liang-2", name: "Fang Liang", alsoKnownAs: ["方亮"], distinctFrom: ["fang-liang"]}
   - {id: "fanny-liu", name: "Fanny Liu"}
   - {id: "faye-li-yip", name: "Faye Li Yip"}
-  - {id: "feeman-ong", name: "Feeman Ong"}
+  - {id: "feeman-ong", name: "Feeman Ong", alsoKnownAs: ["Femon Ong"]}
   - {id: "fei-guoqing", name: "Fei Guoqing"}
   - {id: "felix-leong", name: "Felix Leong"}
   - {id: "felix-mann", name: "Felix Mann"}
@@ -4090,6 +4089,7 @@ people:
   - {id: "raymond-fogg", name: "Raymond Fogg"}
   - {id: "raymond-leung", name: "Raymond Leung"}
   - {id: "raymond-wong", name: "Raymond Wong"}
+  - {id: "raymond-wong-jow-ga", name: "Raymond Wong (Jow Ga)"}
   - {id: "reiner-steffen", name: "Reiner Steffen"}
   - {id: "ren-genyuan", name: "Ren Genyuan", alsoKnownAs: ["任根源"]}
   - {id: "ren-guangyi", name: "Ren Guangyi"}
@@ -4863,7 +4863,7 @@ people:
   - {id: "xia-shengqian", name: "Xia Shengqian", alsoKnownAs: ["夏升千"]}
   - {id: "xia-tuming", name: "Xia Tuming", alsoKnownAs: ["夏土明"]}
   - {id: "xia-zhaoyue", name: "Xia Zhaoyue", alsoKnownAs: ["夏昭岳"]}
-  - {id: "xian-linwo", name: "Xian Linwo", alsoKnownAs: ["冼林沃"]}
+  - {id: "xian-linwo", name: "Xian Linwo", alsoKnownAs: ["Sin Lam Yuk", "Seen Lum Yuk", "冼林沃"]}
   - {id: "xian-menghao", name: "Xian Menghao", alsoKnownAs: ["冼孟豪"]}
   - {id: "xian-zhiquan", name: "Xian Zhiquan", alsoKnownAs: ["冼志權"]}
   - {id: "xiang-guoyuan", name: "Xiang Guoyuan", alsoKnownAs: ["项国员"]}
@@ -6123,7 +6123,7 @@ people:
   - {id: "chen-jiye", name: "Chen Jiye", alsoKnownAs: ["Чэнь Цзие"]}
   - {id: "chen-kedi", name: "Chen Kedi"}
   - {id: "chen-kezhong", name: "Chen Kezhong", born: 1908, died: 1960, yearsSource: "taijiquan/cfi-small-frame"}
-  - {id: "chen-kwan-tai", name: "Chen Kwan-tai", alsoKnownAs: ["陳觀泰", "Chen Guantai"]}
+  - {id: "chen-kwan-tai", name: "Chen Kwan-tai", alsoKnownAs: ["Chan Koon Tai", "Chan Guen Tai", "Chen Kune Tai", "陳觀泰", "Chen Guantai"]}
   - {id: "chen-lei", name: "Chen Lei", alsoKnownAs: ["陈磊"]}
   - {id: "chen-lianfang", name: "Chen Lianfang", alsoKnownAs: ["陈连芳"]}
   - {id: "chen-liangfang", name: "Chen Liang Fang"}
@@ -6170,7 +6170,7 @@ people:
   - {id: "chen-xiaoxing", name: "Chen Xiaoxing"}
   - {id: "chen-xiaoyin", name: "Chen Xiaoyin"}
   - {id: "chen-xin", name: "Chen Xin", alsoKnownAs: ["陳鑫"], born: 1849, died: 1929, yearsSource: "taijiquan/cfi-small-frame"}
-  - {id: "chen-xiuzhong", name: "Chen Xiuzhong", alsoKnownAs: ["陳秀中"]}
+  - {id: "chen-xiuzhong", name: "Chen Xiuzhong", alsoKnownAs: ["Chan Sau Chung", "陳秀中"], born: 1934, died: 2020, yearsSource: "choy-li-fut/kfm-rip-gm-chan-sau-chung"}
   - {id: "chen-yanlin", name: "Chen Yanlin", alsoKnownAs: ["陳炎林", "Chen Yen-Lin"]}
   - {id: "chen-yanxi", name: "Chen Yanxi", alsoKnownAs: ["陳延熙", "Chen YenShi", "陈延熙"], born: 1848, died: 1929, yearsSource: "taijiquan/rsf-chen-yanxi-chen-fake"}
   - {id: "chen-yingde", name: "Chen Yingde", alsoKnownAs: ["陈应德"]}
@@ -8420,8 +8420,6 @@ people:
   - {id: "wallace-cupp", name: "Wallace Cupp"}
   - {id: "lei-fei-biu", name: "Lei Fei Biu"}
   - {id: "chan-kai-leung", name: "Chan Kai Leung"}
-  - {id: "chan-koon-tai", name: "Chan Koon Tai", alsoKnownAs: ["Chan Guen Tai", "Chen Kune Tai"]}
-  - {id: "sin-lam-yuk", name: "Sin Lam Yuk", alsoKnownAs: ["Seen Lum Yuk"]}
   - {id: "thomas-sin", name: "Thomas Sin"}
   - {id: "carl-albright", name: "Carl Albright"}
   - {id: "anthony-tardy", name: "Anthony Tardy"}
@@ -8620,7 +8618,6 @@ people:
   - {id: "tang-yin-kay", name: "Tang Yin Kay"}
   - {id: "wong-sap-yat", name: "Wong Sap Yat"}
   - {id: "tang-suen", name: "Tang Suen"}
-  - {id: "femon-ong", name: "Femon Ong"}
   - {id: "tim-pugh", name: "Tim Pugh"}
   - {id: "neal-bryant", name: "Neal Bryant"}
   - {id: "matt-kwan", name: "Matt Kwan"}
@@ -9593,3 +9590,206 @@ people:
   - {id: "wu-kuo-chung", name: "Wu Kuo-Chung"}
   - {id: "wong-jin", name: "Wong Jin"}
   - {id: "chen-shixing", name: "Chen Shixing"}
+  - {id: "lin-ah-long", name: "Lin Ah Long"}
+  - {id: "an-lirui", name: "An Lirui"}
+  - {id: "fred-ang-ming-wu", name: "Fred Ang Ming Wu"}
+  - {id: "anthony-chan", name: "Anthony Chan"}
+  - {id: "liu-anzhi", name: "Liu Anzhi"}
+  - {id: "art-k-wong", name: "Art K. Wong"}
+  - {id: "liu-bai-chuan", name: "Liu Bai Chuan"}
+  - {id: "bailong-jiang", name: "Bailong Jiang"}
+  - {id: "bak-yuk-fung", name: "Bak Yuk Fung"}
+  - {id: "yang-bao-chien", name: "Yang Bao-Chien"}
+  - {id: "jiang-benhe", name: "Jiang Benhe"}
+  - {id: "li-bin-ching", name: "Li Bin Ching"}
+  - {id: "zhang-bingzhang", name: "Zhang Bingzhang", alsoKnownAs: ["Chang Bing-Zhang"]}
+  - {id: "chow-gum-biu", name: "Chow Gum Biu"}
+  - {id: "chan-bo-jung", name: "Chan Bo Jung"}
+  - {id: "yip-bo-ching", name: "Yip Bo Ching"}
+  - {id: "boa-guangying", name: "Boa Guangying"}
+  - {id: "bob-louie", name: "Bob Louie"}
+  - {id: "brian-gallagher", name: "Brian Gallagher"}
+  - {id: "cai-ruo-shui", name: "Cai Ruo Shui"}
+  - {id: "cao-peng", name: "Cao Peng"}
+  - {id: "leung-shu-cha", name: "Leung Shu Cha"}
+  - {id: "wu-ching-chan", name: "Wu Ching Chan"}
+  - {id: "chan-yong-fa", name: "Chan Yong Fa"}
+  - {id: "chan-sai-hung", name: "Chan Sai Hung"}
+  - {id: "chan-kwon-ming", name: "Chan Kwon Ming"}
+  - {id: "yuan-chan", name: "Yuan Chan"}
+  - {id: "chang-chen-tang", name: "Chang Chen Tang"}
+  - {id: "chang-yee-cheng", name: "Chang Yee-Cheng"}
+  - {id: "chang-fong-yen", name: "Chang Fong Yen"}
+  - {id: "leung-sang-chang", name: "Leung Sang-Chang"}
+  - {id: "li-changye", name: "Li Changye", alsoKnownAs: ["Li Chang-Ye", "Li Cheng Ye"]}
+  - {id: "chao-kuei-lin", name: "Chao Kuei Lin"}
+  - {id: "law-ting-chau", name: "Law Ting Chau"}
+  - {id: "gene-chen", name: "Gene Chen"}
+  - {id: "chen-guang", name: "Chen Guang"}
+  - {id: "chen-kai", name: "Chen Kai"}
+  - {id: "wei-chen-ni", name: "Wei-Chen Ni"}
+  - {id: "dong-cheng", name: "Dong Cheng"}
+  - {id: "tu-cheng-sheng", name: "Tu Cheng Sheng"}
+  - {id: "hu-chengwu", name: "Hu Chengwu"}
+  - {id: "pak-cheung-kau", name: "Pak Cheung Kau"}
+  - {id: "pak-cheung", name: "Pak Cheung"}
+  - {id: "chiu-chi-yu", name: "Chiu Chi Yu"}
+  - {id: "weng-chi-hsiu", name: "Weng Chi Hsiu"}
+  - {id: "park-chi-mun", name: "Park Chi Mun"}
+  - {id: "chian-yi", name: "Chian Yi"}
+  - {id: "chin-kwok-ching", name: "Chin Kwok Ching"}
+  - {id: "dean-chin", name: "Dean Chin"}
+  - {id: "ping-chin-i", name: "Ping Chin-I"}
+  - {id: "mok-ching-gui", name: "Mok Ching Gui", alsoKnownAs: ["Mok Jing-Kiu"]}
+  - {id: "yang-hoi-ching", name: "Yang Hoi Ching"}
+  - {id: "wong-ching", name: "Wong Ching"}
+  - {id: "chiu-yam-cho", name: "Chiu Yam Cho"}
+  - {id: "chiu-lin-shing", name: "Chiu Lin Shing"}
+  - {id: "lo-chiu-woon", name: "Lo Chiu Woon"}
+  - {id: "wang-chiu-yen", name: "Wang Chiu Yen"}
+  - {id: "fan-chong-yip", name: "Fan Chong Yip"}
+  - {id: "chong-meng-ju", name: "Chong Meng Ju"}
+  - {id: "he-chongyen", name: "He Chongyen"}
+  - {id: "toh-yit-choon", name: "Toh Yit Choon"}
+  - {id: "lui-hing-chow", name: "Lui Hing-Chow"}
+  - {id: "yen-chu-feng", name: "Yen Chu Feng"}
+  - {id: "chu-gong-wah", name: "Chu Gong Wah", alsoKnownAs: ["Chu Kwoon Wah"]}
+  - {id: "lo-yan-chu", name: "Lo Yan Chu", alsoKnownAs: ["Lo Yan Cu"]}
+  - {id: "chu-wan", name: "Chu Wan"}
+  - {id: "chui-chuen-luen", name: "Chui Chuen Luen"}
+  - {id: "li-lien-chuan", name: "Li Lien Ch'uan", alsoKnownAs: ["Lee Lin Chuen"]}
+  - {id: "chui-yan-kai", name: "Chui Yan Kai"}
+  - {id: "yat-chum-um-jee", name: "Yat Chum Um Jee"}
+  - {id: "li-chun-sam", name: "Li Chun Sam"}
+  - {id: "tang-chung-pak", name: "Tang Chung Pak"}
+  - {id: "shi-chunqian", name: "Shi Chunqian"}
+  - {id: "shi-chunzhi", name: "Shi Chunzhi"}
+  - {id: "jyu-jik-chuyhn", name: "Jyu Jik Chuyhn", alsoKnownAs: ["Jyu Jik Chuynn", "Gee Chuyhn", "Jih Chuyhn"]}
+  - {id: "wild-crane-taoist", name: "Wild Crane Taoist"}
+  - {id: "cui-song-shan", name: "Cui Song Shan"}
+  - {id: "gum-yuen-dang", name: "Gum Yuen Dang"}
+  - {id: "dang-yuet-san", name: "Dang Yuet San", alsoKnownAs: ["Dang Yuet Sahn"]}
+  - {id: "wong-dao-yun", name: "Wong Dao Yun"}
+  - {id: "zhang-daojin", name: "Zhang Daojin"}
+  - {id: "gao-dianji", name: "Gao Dianji"}
+  - {id: "diep-quoc-luong", name: "Diep Quoc Luong", alsoKnownAs: ["Yip Kwok Leung"]}
+  - {id: "doo-wai", name: "Doo Wai"}
+  - {id: "gong-wen-dou", name: "Gong Wen Dou"}
+  - {id: "dung-hinchoy", name: "Dung Hinchoy"}
+  - {id: "eugene-holt", name: "Eugene Holt"}
+  - {id: "miu-tsui-fa", name: "Miu Tsui-Fa"}
+  - {id: "fang-yushu", name: "Fang Yushu"}
+  - {id: "wang-yung-feng", name: "Wang Yung Feng", alsoKnownAs: ["Wong Won Fung"]}
+  - {id: "george-fong", name: "George Fong"}
+  - {id: "song-tai-fong", name: "Song Tai Fong"}
+  - {id: "wei-fong", name: "Wei Fong"}
+  - {id: "so-kam-fook", name: "So Kam Fook", alsoKnownAs: ["So Gam Fook"]}
+  - {id: "fook-yeung", name: "Fook Yeung", alsoKnownAs: ["Yueng Fook"]}
+  - {id: "su-hak-fu", name: "Su Hak Fu"}
+  - {id: "fu-jiabin", name: "Fu Jiabin"}
+  - {id: "ma-fu-luo", name: "Ma Fu-Luo"}
+  - {id: "fung-keung", name: "Fung Keung"}
+  - {id: "luk-fung-sei", name: "Luk Fung Sei"}
+  - {id: "moot-ki-fut", name: "Moot Ki Fut"}
+  - {id: "gam-ngau-lei", name: "Gam Ngau Lei"}
+  - {id: "ye-gan-sing", name: "Ye Gan Sing"}
+  - {id: "guangwen-gao", name: "Guangwen Gao"}
+  - {id: "george-ling-hu", name: "George Ling Hu"}
+  - {id: "george-yau", name: "George Yau"}
+  - {id: "liu-ginren", name: "Liu Ginren"}
+  - {id: "yao-lung-gong", name: "Yao Lung Gong"}
+  - {id: "wan-goon-wing", name: "Wan Goon Wing"}
+  - {id: "gu-lizhi", name: "Gu Lizhi"}
+  - {id: "gum-san-hong", name: "Gum San-Hong", alsoKnownAs: ["Gum San Hong"]}
+  - {id: "vincent-guo", name: "Vincent Guo"}
+  - {id: "han-te-hsiang", name: "Han Te-Hsiang"}
+  - {id: "hao-wei-zhi", name: "Hao Wei Zhi"}
+  - {id: "hao-zi-xien", name: "Hao Zi Xien"}
+  - {id: "lam-hay", name: "Lam Hay"}
+  - {id: "li-sik-hoi", name: "Li Sik Hoi"}
+  - {id: "yee-hoi-lung", name: "Yee Hoi-Lung"}
+  - {id: "to-hon-jerng", name: "To Hon Jerng"}
+  - {id: "lo-hong-tai", name: "Lo Hong Tai"}
+  - {id: "wing-hong-yip", name: "Wing Hong Yip"}
+  - {id: "zhang-hong-xiao", name: "Zhang Hong Xiao"}
+  - {id: "huang-pei-lien", name: "Huang Pei-Lien"}
+  - {id: "olive-hui", name: "Olive Hui"}
+  - {id: "john-hum", name: "John Hum"}
+  - {id: "mui-wai-hun", name: "Mui Wai Hun"}
+  - {id: "james-yimm-lee", name: "James Yimm Lee"}
+  - {id: "tam-jan", name: "Tam Jan"}
+  - {id: "lee-jen-shen", name: "Lee Jen-shen"}
+  - {id: "jeung-kwan", name: "Jeung Kwan"}
+  - {id: "jiang-xun-shi", name: "Jiang Xun Shi"}
+  - {id: "wang-su-jin", name: "Wang Su Jin"}
+  - {id: "xie-jinfen", name: "Xie Jinfen"}
+  - {id: "ping-jing-yi", name: "Ping Jing Yi"}
+  - {id: "shi-jiqin", name: "Shi Jiqin"}
+  - {id: "jiu-jook-kite", name: "Jiu Jook Kite"}
+  - {id: "john-newberry", name: "John Newberry"}
+  - {id: "john-winglok-ng", name: "John Winglok Ng"}
+  - {id: "kwan-jong-yuen", name: "Kwan Jong-Yuen"}
+  - {id: "leung-sui-jong", name: "Leung Sui Jong"}
+  - {id: "zhong-min-ju", name: "Zhong Min Ju"}
+  - {id: "wang-juezhen", name: "Wang Juezhen", alsoKnownAs: ["Wang Juejun", "Wang Jue Zhen"]}
+  - {id: "leong-sil-jung", name: "Leong Sil Jung"}
+  - {id: "share-k-lew", name: "Share K. Lew", alsoKnownAs: ["Share K Lew"]}
+  - {id: "so-kai-ming", name: "So Kai Ming"}
+  - {id: "yik-kam", name: "Yik Kam"}
+  - {id: "kang-zhiqiang", name: "Kang Zhiqiang"}
+  - {id: "law-kay", name: "Law Kay"}
+  - {id: "wong-kay", name: "Wong Kay"}
+  - {id: "keith-weiner", name: "Keith Weiner"}
+  - {id: "liang-shih-khan", name: "Liang Shih-khan"}
+  - {id: "tam-kong", name: "Tam Kong"}
+  - {id: "leung-siu-kueng", name: "Leung Siu Kueng", alsoKnownAs: ["Leung Siu Kuen"]}
+  - {id: "wuk-kwong-wong", name: "Wuk-Kwong Wong"}
+  - {id: "larry-wikel", name: "Larry Wikel"}
+  - {id: "lau-ngan", name: "Lau Ngan"}
+  - {id: "lee-poyon", name: "Lee Poyon"}
+  - {id: "lee-yee", name: "Lee Yee", alsoKnownAs: ["Li Yi"]}
+  - {id: "york-y-lew", name: "York Y. Lew"}
+  - {id: "li-mingge", name: "Li Mingge"}
+  - {id: "zhao-zhilian", name: "Zhao Zhilian", alsoKnownAs: ["Zhao Zhi Lian"]}
+  - {id: "zhou-yu-liang", name: "Zhou Yu Liang"}
+  - {id: "sun-maolin", name: "Sun Maolin", alsoKnownAs: ["Sun Mao Lin"]}
+  - {id: "lin-xian", name: "Lin Xian"}
+  - {id: "ng-man-long", name: "Ng Man-Long"}
+  - {id: "ma-sek", name: "Ma Sek"}
+  - {id: "ma-xiang", name: "Ma Xiang"}
+  - {id: "mak-yan", name: "Mak Yan"}
+  - {id: "mao-yimin", name: "Mao Yimin"}
+  - {id: "ng-tsung-meng", name: "Ng Tsung Meng"}
+  - {id: "so-su-ming", name: "So Su Ming"}
+  - {id: "trinidad-mok", name: "Trinidad Mok"}
+  - {id: "yu-mui", name: "Yu Mui"}
+  - {id: "nan-shan-zheng-shi", name: "Nan Shan Zheng Shi"}
+  - {id: "wu-ti-pang", name: "Wu Ti-Pang"}
+  - {id: "paulie-zink", name: "Paulie Zink"}
+  - {id: "peter-yu", name: "Peter Yu"}
+  - {id: "wong-ping", name: "Wong Ping"}
+  - {id: "qian-zhansheng", name: "Qian Zhansheng"}
+  - {id: "qiu-taisheng", name: "Qiu Taisheng"}
+  - {id: "yan-sansen", name: "Yan Sansen"}
+  - {id: "shanshan-wu", name: "Shanshan Wu"}
+  - {id: "shao-yinhuan", name: "Shao Yinhuan"}
+  - {id: "zhuang-zi-shen", name: "Zhuang Zi Shen"}
+  - {id: "shi-yanchang", name: "Shi Yanchang"}
+  - {id: "shi-zhipu", name: "Shi Zhipu"}
+  - {id: "wan-song", name: "Wan Song"}
+  - {id: "sonny-whitmore", name: "Sonny Whitmore"}
+  - {id: "yuan-tung-tan", name: "Yuan Tung T'an", alsoKnownAs: ["Yuan Tung T'san"]}
+  - {id: "tang-yick", name: "Tang Yick"}
+  - {id: "wang-ting", name: "Wang Ting", alsoKnownAs: ["Wong Ting", "Want Ting"]}
+  - {id: "tit-yun", name: "Tit Yun", alsoKnownAs: ["Tiat Yun", "Tait Yan", "Tit Yan"]}
+  - {id: "zhou-tong", name: "Zhou Tong"}
+  - {id: "walter-wong-2", name: "Walter Wong"}
+  - {id: "wang-yuanchien", name: "Wang Yuanchien"}
+  - {id: "zhou-xiande", name: "Zhou Xiande"}
+  - {id: "xu-zhaoxiong", name: "Xu Zhaoxiong"}
+  - {id: "zhen-xu", name: "Zhen Xu"}
+  - {id: "zhou-xunde", name: "Zhou Xunde"}
+  - {id: "yim-yee", name: "Yim Yee"}
+  - {id: "zhou-you", name: "Zhou You"}
+  - {id: "yu-zhixiu", name: "Yu Zhixiu"}
+  - {id: "zhao-yuan", name: "Zhao Yuan"}

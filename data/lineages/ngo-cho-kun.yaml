@@ -107,6 +107,21 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 5 May 2000"
     foundAt: "https://forum.kungfumagazine.com/t/five-ancestors-wuzhuquan-ngo-cho-kuen/1773"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 97 by joedoe: John Graham taught Eric Alexander; post 31 by guanyu: Tan Ka Hong taught Bonifacio Lim."
+  - id: "kfm-greetings-from-a-sifu-of-seven"
+    title: "Greetings from a Sifu of Seven Star Mantis"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 14 December 1999"
+    foundAt: "https://forum.kungfumagazine.com/t/greetings-from-a-sifu-of-seven-star-mantis/5542"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 21 by a poster whose name the forum has lost: Shakespear Chan taught Alex Ko."
+  - id: "kfm-wujiquan"
+    title: "wujiquan ?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Aslan78, 2 December 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/wujiquan/47071"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 3 by Sal_Canzonieri: Toh Yit Choon taught Chee Kim Thong; post 3 by Sal_Canzonieri: Lin Xian taught Chee Kim Thong."
+  - id: "kfm-can-anyone-tell-me-where-can"
+    title: "Can anyone tell me where can I find Shaolin schools in MANILA, PHIL.? PLEASE!!!"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 22 October 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/can-anyone-tell-me-where-can-i-find-shaolin-schools-in-manila-phil-please/445"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 16 by pitbull: Lo Yan Chu taught Lo King Hui."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -179,6 +194,10 @@ people:
   - {id: "yap-leong"}
   - {id: "eric-alexander"}
   - {id: "bonifacio-lim"}
+  - {id: "shakespear-chan"}
+  - {id: "toh-yit-choon"}
+  - {id: "lo-yan-chu"}
+  - {id: "lin-xian"}
 links:
   - {teacher: "fengyang-po", student: "chua-giok-beng", kind: "student", source: "s11"}
   - {teacher: "heyang-shi", student: "chua-giok-beng", kind: "student", source: "s11", note: "Also: bdbk-wuzu-heyang (also his adoptive father; from Shandong)."}
@@ -230,3 +249,7 @@ links:
   - {teacher: "chee-kim-thong", student: "yap-leong", kind: "student", source: "kfm-kung-fu-in-london", note: "Post 9 by Ben_Gash."}
   - {teacher: "john-graham", student: "eric-alexander", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 97 by joedoe."}
   - {teacher: "tan-ka-hong", student: "bonifacio-lim", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 31 by guanyu."}
+  - {teacher: "shakespear-chan", student: "alex-ko", kind: "student", source: "kfm-greetings-from-a-sifu-of-seven", note: "Post 21 by a poster whose name the forum has lost."}
+  - {teacher: "toh-yit-choon", student: "chee-kim-thong", kind: "student", source: "kfm-wujiquan", note: "Post 3 by Sal_Canzonieri."}
+  - {teacher: "lo-yan-chu", student: "lo-king-hui", kind: "student", source: "kfm-can-anyone-tell-me-where-can", note: "Post 16 by pitbull."}
+  - {teacher: "lin-xian", student: "chee-kim-thong", kind: "student", source: "kfm-wujiquan", note: "Post 3 by Sal_Canzonieri."}
