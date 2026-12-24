@@ -487,6 +487,18 @@ sources:
     published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
     foundAt: "https://webhiden.jp/master/matsuda_ryuchi/"
     changes: "Read in full on 2026-12-23. Profile; gives 1938–2013. Facts only; the text stays on the site."
+  - id: "ptt-a78615-2016-12"
+    title: "[新聞] 皇室祕傳武功在我國總統府流傳 卻在大陸 (forum post quoting an Epoch Times weekly report)"
+    creators: [a78615]
+    published: "PTT MartialArts board (ptt.cc), 14 December 2016"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1481724550.A.4E3.html"
+    changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). The post is a news report, reposted; a forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-rionsan-2012-08"
+    title: "[情報] 中市傳統國術推手訓練課程招生中 (forum post with a class notice)"
+    creators: [rionsan]
+    published: "PTT MartialArts board (ptt.cc), 22 August 2012"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1345630483.A.9F7.html"
+    changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -661,6 +673,9 @@ people:
   - {id: "zhao-shikui"}
   - {id: "pan-wenxue"}
   - {id: "li-yunbiao"}
+  - {id: "jin-liyan"}
+  - {id: "liu-nanyan"}
+  - {id: "wang-zhixun"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan. Also: masters-chart."}
@@ -826,3 +841,5 @@ links:
   - {teacher: "zhuo-baomei", student: "pan-wenxue", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote: Yanshan pigua; Zuo Baomei 1753-1818; Pan Wenxue also named Shikui."}
   - {teacher: "pan-wenxue", student: "li-yunbiao", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote."}
   - {teacher: "pan-wenxue", student: "xiao-hecheng", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote."}
+  - {teacher: "liu-yunqiao", student: "jin-liyan", kind: "student", source: "ptt-a78615-2016-12", note: "a78615: Quoted report: among the first instructors Liu Yunqiao trained for the presidential guard (1978), studied with him until his death and followed him as bajiquan instructor."}
+  - {teacher: "liu-nanyan", student: "wang-zhixun", kind: "student", source: "ptt-rionsan-2012-08", note: "rionsan: Class notice naming the coach's teachers (Wutan)"}

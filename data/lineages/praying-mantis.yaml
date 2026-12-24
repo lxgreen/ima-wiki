@@ -892,6 +892,12 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by guobaolo, 9 April 2010"
     foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=8642"
     changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 145936 by Michael Dasargo: Tony Puyot taught Michael Dasargo."
+  - id: "ptt-chind-2010-04"
+    title: "Re: [請益] 如果只是想學打套路，哪個武術較好？ (forum post)"
+    creators: [chind]
+    published: "PTT MartialArts board (ptt.cc), 26 April 2010"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1272217081.A.A1E.html"
+    changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1240,6 +1246,7 @@ people:
   - {id: "liu-dianshun"}
   - {id: "liu-dechong"}
   - {id: "liu-peiyi"}
+  - {id: "lin-changxiang"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "disciple", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie. Also: cdk-taiji-mantis (Called his best disciple)."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
@@ -1555,3 +1562,4 @@ links:
   - {teacher: "jiang-hualong", student: "liu-dianshun", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description: Liu Peiyi - Liu Dechong - Liu Dianshun - Jiang Hualong."}
   - {teacher: "liu-dianshun", student: "liu-dechong", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
   - {teacher: "liu-dechong", student: "liu-peiyi", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "gao-daosheng", student: "lin-changxiang", kind: "student", source: "ptt-chind-2010-04", note: "chind: Head of the Qingdao school (Tamsui)"}

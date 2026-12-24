@@ -1785,6 +1785,18 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by JAB, 23 April 2010"
     foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=8762"
     changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 50 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 148685 by middleway: he-fusheng taught Su Dongchen."
+  - id: "ptt-rionsan-2012-08"
+    title: "[情報] 中市傳統國術推手訓練課程招生中 (forum post with a class notice)"
+    creators: [rionsan]
+    published: "PTT MartialArts board (ptt.cc), 22 August 2012"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1345630483.A.9F7.html"
+    changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "ptt-iamice-2011-08"
+    title: "[閒聊] 狂飆拳學 (forum post quoting a teacher's profile)"
+    creators: [iamice]
+    published: "PTT MartialArts board (ptt.cc), 2 August 2011"
+    foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1312216098.A.78D.html"
+    changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -2906,6 +2918,10 @@ people:
   - {id: "wu-zizhen"}
   - {id: "niu-baogui"}
   - {id: "wang-zonggao"}
+  - {id: "wang-zhixun"}
+  - {id: "liu-guoliang"}
+  - {id: "wang-yongchang"}
+  - {id: "shi-wenzhuo"}
 links:
   - {teacher: "unnamed-daoist", student: "dong-haichuan", kind: "legendary", source: "s4", note: "1883 stele, the earliest written record. Rival versions: an old monk [S14]; Bi Chengxia [S8][S21]; Guo Yuanji [S11]; Kang Gewu's Quanzhen hypothesis [S9][S17]."}
   - {teacher: "unnamed-old-monk", student: "dong-haichuan", kind: "legendary", source: "s14", note: "Yin Yuzhang (1932). Wan Yongshou's preface in the same book instead says Dong learned from an unnamed man he fought at night in the palace [S14]."}
@@ -4129,3 +4145,7 @@ links:
   - {teacher: "wu-zizhen", student: "niu-baogui", kind: "student", source: "rsf-liu-de-kuan-big", note: "Post 490397 by nicklinjm: Simin Martial Society, Beijing: Geng Jishan / Liu Dekuan > Deng Yunfeng > Wu Zizhen > Niu Baogui."}
   - {teacher: "qiu-zhihe", student: "wang-zonggao", kind: "student", source: "rsf-bagua-in-southern-france", note: "Post 265529 by ghostface: Wang Zonggao teaches in Marseille; lineage given as Zhang Zhaodong > Qiu Zhihe > Wang Zonggao."}
   - {teacher: "he-fusheng", student: "su-dongchen", kind: "disciple", source: "rsf-su-dong-chen-will-blow", note: "Post 148685 by middleway: Quotes Su Dongchen's biography: became official disciple of Master Ho Fu-Sheng in Japan in 1986 (bagua, taiji)."}
+  - {teacher: "lai-tianzhao", student: "wang-zhixun", kind: "student", source: "ptt-rionsan-2012-08", note: "rionsan: Class notice naming the coach's teachers (xingyi and bagua); Lai Tianzhao is called Wang Shujin's student."}
+  - {teacher: "di-zhaolong", student: "liu-guoliang", kind: "student", source: "ptt-iamice-2011-08", note: "iamice: Quoted profile: Shi style bagua, taught by Di Zhaolong and Wang Yongchang together."}
+  - {teacher: "wang-yongchang", student: "liu-guoliang", kind: "student", source: "ptt-iamice-2011-08", note: "iamice: Quoted profile: Shi style bagua, taught by Di Zhaolong and Wang Yongchang together."}
+  - {teacher: "liu-guoliang", student: "shi-wenzhuo", kind: "disciple", source: "ptt-iamice-2011-08", note: "iamice: Quoted profile: became his disciple in 1995 and took over Shi style bagua."}
