@@ -76,6 +76,31 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Keboh, 2 November 2007"
     foundAt: "https://forum.kungfumagazine.com/t/splashing-hands-from-northern-shaolin-temple-or-southern/41635"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 14 by SIFU_RON: Ralph Shun taught Rick Zanotti."
+  - id: "kfm-southern-chinese-kung-fu-ed-parker"
+    title: "Southern Chinese Kung Fu + Ed Parker = American Kenpo"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by tattooedmonk, 16 June 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/southern-chinese-kung-fu-ed-parker-american-kenpo/48451"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 13 by Kevin73: Art K. Wong taught Ed Parker."
+  - id: "kfm-white-lotus"
+    title: "White Lotus"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by BruceSteveRoy, 2 September 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/white-lotus/37287"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 16 by jigahus: Xu Hongji taught Douglas Wong; post 16 by jigahus: Share K. Lew taught Douglas Wong."
+  - id: "kfm-5-ancestors-5-elders-question"
+    title: "5 Ancestors / 5 Elders Question"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Ao_Qin, 20 May 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/5-ancestors-5-elders-question/27025"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 10 by Brad: Doo Wai taught Douglas Wong."
+  - id: "kfm-tao-ahn-pai"
+    title: "Tao ahn pai"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by hskwarrior, 28 October 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/tao-ahn-pai/46923"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 5 by TenTigers: Share K. Lew taught Carl Totten."
+  - id: "kfm-ng-chan-wing-chun"
+    title: "Ng chan wing chun"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by MOSHE, 1 April 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/ng-chan-wing-chun/47941"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 36 by chusauli: Walter Wong taught Douglas Wong."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -128,6 +153,11 @@ people:
   - {id: "giacomo-knox"}
   - {id: "seming-ma"}
   - {id: "rick-zanotti"}
+  - {id: "art-k-wong"}
+  - {id: "xu-hongji"}
+  - {id: "doo-wai"}
+  - {id: "share-k-lew"}
+  - {id: "walter-wong-2"}
 links:
   - {teacher: "ark-yuey-wong", student: "haumea-lefiti", kind: "student", source: "mt-splashing-hands", note: "He knew the \"Splashing Hands\" system from Taiwan before. Also: mt-question-of-lineag."}
   - {teacher: "haumea-lefiti", student: "douglas-wong", kind: "student", source: "mt-splashing-hands", note: "\"For a time.\""}
@@ -173,3 +203,9 @@ links:
   - {teacher: "carl-totten", student: "giacomo-knox", kind: "student", source: "kfm-just-a-little-about-my-art", note: "Post 28 by African_Tiger: the poster names their own teacher."}
   - {teacher: "ho-yeng", student: "seming-ma", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 490 by NGKSMM."}
   - {teacher: "ralph-shun", student: "rick-zanotti", kind: "student", source: "kfm-splashing-hands-from-northern-shaolin-temple", note: "Post 14 by SIFU_RON."}
+  - {teacher: "art-k-wong", student: "ed-parker", kind: "student", source: "kfm-southern-chinese-kung-fu-ed-parker", note: "Post 13 by Kevin73."}
+  - {teacher: "xu-hongji", student: "douglas-wong", kind: "student", source: "kfm-white-lotus", note: "Post 16 by jigahus: the post quotes or cites another text."}
+  - {teacher: "doo-wai", student: "douglas-wong", kind: "student", source: "kfm-5-ancestors-5-elders-question", note: "Post 10 by Brad: the post quotes or cites another text."}
+  - {teacher: "share-k-lew", student: "carl-totten", kind: "student", source: "kfm-tao-ahn-pai", note: "Post 5 by TenTigers."}
+  - {teacher: "share-k-lew", student: "douglas-wong", kind: "student", source: "kfm-white-lotus", note: "Post 16 by jigahus: the post quotes or cites another text."}
+  - {teacher: "walter-wong-2", student: "douglas-wong", kind: "student", source: "kfm-ng-chan-wing-chun", note: "Post 36 by chusauli."}
