@@ -141,10 +141,11 @@ with the chapter it is read from.
 
 ## `unverified/<id>.yaml`: a chart nobody has checked yet
 
-A whole chart kept as it draws its links, for charts with no author or sources (for example an
+A chart's links as it draws them, for charts with no author or sources (for example an
 anonymous web page). Fields: `id`, `title`, `hanzi`, `author`, `year` with `yearSource`, `summary`,
 `history` (`{text, source}`: where the chart appeared and when, in the wiki's own words), `read`
 (links to the original, never a copy), `sources`, and `claims` shaped like a book's
 (`{teacher, student, kind, note, source}`, a person by `id` or by `name` and `hanzi`). Shown at
 `/unverified/<id>/`, each link set against every lineage. A link moves into a lineage only when
-another source says the same; it then cites the chart with "Also:".
+another source says the same; it then cites the chart with "Also:" (an open source only, never a
+members-only one) and is removed from the chart's file.
