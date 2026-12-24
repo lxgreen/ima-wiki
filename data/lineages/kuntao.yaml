@@ -26,12 +26,37 @@ sources:
     title: "Up coming Knife fighting seminar!!"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by RD_S_Alias_1A, 14 January 2009"
     foundAt: "https://forum.kungfumagazine.com/t/up-coming-knife-fighting-seminar/45020"
-    changes: "Read in full on 2026-12-18 with the whole forum (1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by RD_S_Alias_1A: Steve Gartin taught Joe Judt."
+    changes: "Read in full on 2026-12-18 with the whole forum (1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #1 by RD_S_Alias_1A: Steve Gartin taught Joe Judt. Also used, read on 2026-12-24: post 1 by RD_S_Alias_1A: Steve Gartin taught Mas Judt."
   - id: "kfm-mid-life-crisis"
     title: "Mid Life Crisis"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Mas_Judt, 21 January 2008"
     foundAt: "https://forum.kungfumagazine.com/t/mid-life-crisis/42444"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 12 by Mas_Judt: Willem de Thouars taught Steve Gartin."
+  - id: "kfm-what-s-your-age-and-experience"
+    title: "what's your age and experience ?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by SIFU_RON, 7 May 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/whats-your-age-and-experience/45856"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 14 by Water_Dragon: Joe Judt taught Myoung-Jae Im."
+  - id: "kfm-indonesian-tiger-kuntao"
+    title: "indonesian tiger kuntao"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 16 August 2000"
+    foundAt: "https://forum.kungfumagazine.com/t/indonesian-tiger-kuntao/1875"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 10 by a poster whose name the forum has lost: Willem de Thouars taught Tuan Goodwin."
+  - id: "kfm-poison-hands-fingers"
+    title: "Poison hands/fingers"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Grinding_Hands, 24 March 2003"
+    foundAt: "https://forum.kungfumagazine.com/t/poison-hands-fingers/19230"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 25 by dubj: Willem Reeders taught Art Sikes."
+  - id: "kfm-green-dragon-studios"
+    title: "Green Dragon Studios"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 30 September 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/green-dragon-studios/637"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 689 by ChuangkTzu: Willem Reeders taught Jerry Bradigan."
+  - id: "kfm-do-pi-the-style-of-the"
+    title: "DO PI\" The Style Of The Way\""
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by diego, 22 April 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/do-pi-the-style-of-the-way/11482"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 56 by md1: Willem Reeders taught Guy Savelli."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -50,9 +75,21 @@ people:
   - {id: "willem-reeders"}
   - {id: "steve-gartin"}
   - {id: "joe-judt"}
+  - {id: "myoung-jae-im"}
+  - {id: "mas-judt"}
+  - {id: "tuan-goodwin"}
+  - {id: "art-sikes"}
+  - {id: "jerry-bradigan"}
+  - {id: "guy-savelli"}
 links:
   - {teacher: "willem-de-thouars", student: "keith-moffett", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
   - {teacher: "willem-de-thouars", student: "stewart-lauper", kind: "student", source: "mt-jiulong-bagua", note: "Trained with."}
   - {teacher: "liu-seong", student: "willem-reeders", kind: "student", source: "wp-liu-seong-kuntao", note: "Family. His great-uncle and main teacher; the family kuntao."}
   - {teacher: "steve-gartin", student: "joe-judt", kind: "student", source: "kfm-up-coming-knife-fighting-seminar", note: "His senior student; American Kuntao Silat (de Thouars)."}
   - {teacher: "willem-de-thouars", student: "steve-gartin", kind: "student", source: "kfm-mid-life-crisis", note: "Post 12 by Mas_Judt: Senior student, by the account of his own student."}
+  - {teacher: "joe-judt", student: "myoung-jae-im", kind: "student", source: "kfm-what-s-your-age-and-experience", note: "Post 14 by Water_Dragon."}
+  - {teacher: "steve-gartin", student: "mas-judt", kind: "student", source: "kfm-up-coming-knife-fighting-seminar", note: "Post 1 by RD_S_Alias_1A."}
+  - {teacher: "willem-de-thouars", student: "tuan-goodwin", kind: "student", source: "kfm-indonesian-tiger-kuntao", note: "Post 10 by a poster whose name the forum has lost."}
+  - {teacher: "willem-reeders", student: "art-sikes", kind: "student", source: "kfm-poison-hands-fingers", note: "Post 25 by dubj."}
+  - {teacher: "willem-reeders", student: "jerry-bradigan", kind: "student", source: "kfm-green-dragon-studios", note: "Post 689 by ChuangkTzu."}
+  - {teacher: "willem-reeders", student: "guy-savelli", kind: "student", source: "kfm-do-pi-the-style-of-the", note: "Post 56 by md1."}

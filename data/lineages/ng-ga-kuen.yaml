@@ -60,7 +60,22 @@ sources:
     title: "Ark Yuey Wong- list of lineage/style holders?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by zhangxihuan, 14 May 2007"
     foundAt: "https://forum.kungfumagazine.com/t/ark-yuey-wong-list-of-lineage-style-holders/39869"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Vajramusti: Ark Yuey Wong taught Pete Robinson; post 28 by Jim_Anestasi: Jim Anestasi taught Ralph Shun; post 23 by kal: Ralph Shun taught James McNeil."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Vajramusti: Ark Yuey Wong taught Pete Robinson; post 28 by Jim_Anestasi: Jim Anestasi taught Ralph Shun; post 23 by kal: Ralph Shun taught James McNeil. Also used, read on 2026-12-24: post 554 by NGKSMM: Ark Yuey Wong taught Abel Crespo; post 483 by Mike_Sheng: Ark Yuey Wong taught Larry Adams; post 554 by NGKSMM: Ark Yuey Wong taught Albert Leung; post 554 by NGKSMM: Ark Yuey Wong taught Alfred Martinez; post 554 by NGKSMM: Ark Yuey Wong taught Melvin Armstrong; post 554 by NGKSMM: Ark Yuey Wong taught George Castro; post 45 by kal: Ark Yuey Wong taught Ron Chapel; post 490 by NGKSMM: Ark Yuey Wong taught Lee Chen Tai; post 554 by NGKSMM: Ark Yuey Wong taught David Cruz; post 554 by NGKSMM: Ark Yuey Wong taught Ed Torres; post 554 by NGKSMM: Ark Yuey Wong taught Ernest Louie; post 554 by NGKSMM: Ark Yuey Wong taught Frank Servillo; post 554 by NGKSMM: Ark Yuey Wong taught Gary Gee; post 554 by NGKSMM: Ark Yuey Wong taught James Louie; post 554 by NGKSMM: Ark Yuey Wong taught Paul Jay; post 13 by ShaoliNeophyte: Ark Yuey Wong taught Louie Martinez; post 13 by ShaoliNeophyte: Ark Yuey Wong taught Manuel Marquez; post 416 by Cambrais: Ark Yuey Wong taught Richard Vera; post 554 by NGKSMM: Ark Yuey Wong taught Stanley Walker; post 490 by NGKSMM: Ho Yeng taught Seming Ma."
+  - id: "kfm-what-styles-make-up-kempo"
+    title: "What styles make up Kempo?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by RD_S_Alias_1A, 13 March 2008"
+    foundAt: "https://forum.kungfumagazine.com/t/what-styles-make-up-kempo/42909"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 13 by bakxierboxer: Ark Yuey Wong taught John Leoning."
+  - id: "kfm-just-a-little-about-my-art"
+    title: "Just a little about my art."
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by don_bohrer, 4 January 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/just-a-little-about-my-art/8153"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 28 by African_Tiger: Carl Totten taught Giacomo Knox."
+  - id: "kfm-splashing-hands-from-northern-shaolin-temple"
+    title: "Splashing Hands from Northern Shaolin temple or Southern?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Keboh, 2 November 2007"
+    foundAt: "https://forum.kungfumagazine.com/t/splashing-hands-from-northern-shaolin-temple-or-southern/41635"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 14 by SIFU_RON: Ralph Shun taught Rick Zanotti."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -90,6 +105,29 @@ people:
   - {id: "louis-mo"}
   - {id: "jim-anastasi"}
   - {id: "pete-robinson"}
+  - {id: "abel-crespo"}
+  - {id: "larry-adams"}
+  - {id: "albert-leung"}
+  - {id: "alfred-martinez"}
+  - {id: "melvin-armstrong"}
+  - {id: "george-castro"}
+  - {id: "ron-chapel"}
+  - {id: "lee-chen-tai"}
+  - {id: "david-cruz"}
+  - {id: "ed-torres"}
+  - {id: "ernest-louie"}
+  - {id: "frank-servillo"}
+  - {id: "gary-gee"}
+  - {id: "james-louie"}
+  - {id: "paul-jay"}
+  - {id: "john-leoning"}
+  - {id: "louie-martinez"}
+  - {id: "manuel-marquez"}
+  - {id: "richard-vera"}
+  - {id: "stanley-walker"}
+  - {id: "giacomo-knox"}
+  - {id: "seming-ma"}
+  - {id: "rick-zanotti"}
 links:
   - {teacher: "ark-yuey-wong", student: "haumea-lefiti", kind: "student", source: "mt-splashing-hands", note: "He knew the \"Splashing Hands\" system from Taiwan before. Also: mt-question-of-lineag."}
   - {teacher: "haumea-lefiti", student: "douglas-wong", kind: "student", source: "mt-splashing-hands", note: "\"For a time.\""}
@@ -112,3 +150,26 @@ links:
   - {teacher: "ark-yuey-wong", student: "pete-robinson", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 9 by Vajramusti: Student for many years."}
   - {teacher: "jim-anestasi", student: "ralph-shun", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 28 by Jim_Anestasi: Taught by him as well as by Ark Yuey Wong, by the teacher's own account."}
   - {teacher: "ralph-shun", student: "james-mcneil", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 23 by kal: After Haumea Lefiti's death, by the account of his student."}
+  - {teacher: "ark-yuey-wong", student: "abel-crespo", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "larry-adams", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 483 by Mike_Sheng."}
+  - {teacher: "ark-yuey-wong", student: "albert-leung", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "alfred-martinez", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "melvin-armstrong", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM."}
+  - {teacher: "ark-yuey-wong", student: "george-castro", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "ron-chapel", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 45 by kal: the post quotes or cites another text."}
+  - {teacher: "ark-yuey-wong", student: "lee-chen-tai", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 490 by NGKSMM: the post quotes or cites another text."}
+  - {teacher: "ark-yuey-wong", student: "david-cruz", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "ed-torres", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "ernest-louie", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "frank-servillo", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "gary-gee", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "james-louie", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "paul-jay", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "ark-yuey-wong", student: "john-leoning", kind: "student", source: "kfm-what-styles-make-up-kempo", note: "Post 13 by bakxierboxer."}
+  - {teacher: "ark-yuey-wong", student: "louie-martinez", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 13 by ShaoliNeophyte."}
+  - {teacher: "ark-yuey-wong", student: "manuel-marquez", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 13 by ShaoliNeophyte."}
+  - {teacher: "ark-yuey-wong", student: "richard-vera", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 416 by Cambrais: the post quotes or cites another text; reported as a claim."}
+  - {teacher: "ark-yuey-wong", student: "stanley-walker", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 554 by NGKSMM: named in a list."}
+  - {teacher: "carl-totten", student: "giacomo-knox", kind: "student", source: "kfm-just-a-little-about-my-art", note: "Post 28 by African_Tiger: the poster names their own teacher."}
+  - {teacher: "ho-yeng", student: "seming-ma", kind: "student", source: "kfm-ark-yuey-wong-list-of-lineage", note: "Post 490 by NGKSMM."}
+  - {teacher: "ralph-shun", student: "rick-zanotti", kind: "student", source: "kfm-splashing-hands-from-northern-shaolin-temple", note: "Post 14 by SIFU_RON."}

@@ -121,6 +121,11 @@ sources:
     published: "PTT MartialArts board (ptt.cc), 18 December 2022"
     foundAt: "https://www.ptt.cc/bbs/MartialArts/M.1671353458.A.314.html"
     changes: "Read in full on 2026-12-24 in a re-read of the PTT MartialArts board copy (first-person accounts, school notices and lineage chains). A forum member's account: attributed, not asserted. Facts only; the text stays on the forum."
+  - id: "kfm-attn-gene"
+    title: "ATTN:  Gene"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by WanderingMonk, 15 July 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/attn-gene/27835"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by WanderingMonk: Pan Chengmiao taught Pan Chang-An."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -196,6 +201,7 @@ people:
   - {id: "liu-chengjia"}
   - {id: "chen-minglun"}
   - {id: "hu-jia"}
+  - {id: "pan-chang-an"}
 links:
   - {teacher: "fang-zhonggong", student: "fang-qiniang", kind: "legendary", source: "s1", note: "Also: S2, S3. Shaolin father; heads the Pan family line as 方掌光 [S1]. Character corrected in research (方中公 → 方種公). Also: bdbk-fang-qiniang. Also: mt-white-crane-an-overview-part (Family; Daughter)."}
   - {teacher: "chen-yonghua", student: "fang-qiniang", kind: "legendary", source: "s3", note: "zh.wikipedia variant story."}
@@ -250,3 +256,4 @@ links:
   - {teacher: "liu-yinshan", student: "liu-chengjia", kind: "student", source: "ptt-himan912-2007-06", note: "Family. himan912: Class notice: his son, third generation of shihe quan (eating crane) in Taiwan. Also: ptt-mbio-2010-01."}
   - {teacher: "zhang-changqiu", student: "chen-minglun", kind: "student", source: "ptt-jokker-2009-09", note: "jokker: Quoted 2009 report: Chen Minglun, the noted student of Zhang Changqiu (\"Er Gao Shi\")"}
   - {teacher: "chen-minglun", student: "hu-jia", kind: "student", source: "ptt-purue-2022-12", note: "purue: Class notice: monkey-crane (hou he shuang xing), nineteen years with him."}
+  - {teacher: "pan-chengmiao", student: "pan-chang-an", kind: "student", source: "kfm-attn-gene", note: "Post 1 by WanderingMonk."}

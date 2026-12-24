@@ -30,7 +30,7 @@ sources:
     title: "Wan Lai Sheng and 1928 National arts tournament"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Kennyfist, 17 March 2004"
     foundAt: "https://forum.kungfumagazine.com/t/wan-lai-sheng-and-1928-national-arts-tournament/26024"
-    changes: "Read in full on 2026-12-18 with the whole forum (43 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #4 by fanzi: Wan Laisheng taught Chen Ying."
+    changes: "Read in full on 2026-12-18 with the whole forum (43 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #4 by fanzi: Wan Laisheng taught Chen Ying. Also used, read on 2026-12-24: post 28 by Blacktiger: Wan Laisheng taught Hong Zheng Fu."
   - id: "kfm-natural-boxing-article"
     title: "Natural Boxing Article"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Blacktiger, 20 December 2005"
@@ -52,6 +52,21 @@ sources:
     published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
     foundAt: "https://www.geocities.ws/echaecha/masters.html"
     changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "kfm-hello-everyone-new-to-group"
+    title: "Hello Everyone (new to group)."
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Citong_Shifu, 14 December 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/hello-everyone-new-to-group/34565"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 4 by Citong_Shifu: Cai Ying Xia taught Ron Davenport."
+  - id: "kfm-liu-he-men-shaolin"
+    title: "Liu He Men @ Shaolin"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Blacktiger, 26 May 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/liu-he-men-shaolin/32441"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 24 by NorthernShaolin: Wan Laisheng taught Gao Jianqing; post 24 by NorthernShaolin: Wan Laisheng taught Hu Jinhuan; post 24 by NorthernShaolin: Wan Laisheng taught Huang Xiuyu; post 24 by NorthernShaolin: Wan Laisheng taught Sun Zongxiong; post 20 by NorthernShaolin: Zhao Xinzhou taught He Zhigui; post 20 by NorthernShaolin: Zhao Xinzhou taught Liu Xianwu; post 20 by NorthernShaolin: Zhao Xinzhou taught Zhao Pulin; post 20 by NorthernShaolin: Zhao Xinzhou taught Zhou Yaqing."
+  - id: "kfm-swedish-open-2006-tcc-njq"
+    title: "Swedish Open 2006 - TCC & NJQ"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by ripat, 2 February 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/swedish-open-2006-tcc-njq/35038"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2 by ripat: Wan Laisheng taught Wu Xue Guang; post 3 by ripat: Wan Laisheng taught Zheng Zhong Guo; post 3 by ripat: Wan Laisheng taught Weng Hui Yong."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -89,6 +104,19 @@ people:
   - {id: "cai-ying-xia"}
   - {id: "chen-ying"}
   - {id: "jiang-yukun"}
+  - {id: "ron-davenport"}
+  - {id: "hong-zheng-fu"}
+  - {id: "gao-jianqing"}
+  - {id: "wu-xue-guang"}
+  - {id: "zheng-zhong-guo"}
+  - {id: "hu-jinhuan"}
+  - {id: "huang-xiuyu"}
+  - {id: "weng-hui-yong"}
+  - {id: "sun-zongxiong"}
+  - {id: "he-zhigui"}
+  - {id: "liu-xianwu"}
+  - {id: "zhao-pulin"}
+  - {id: "zhou-yaqing"}
 links:
   - {teacher: "xu-aishi", student: "du-xinwu", kind: "disciple", source: "bdbk-ziranmen", note: "Eight years; said to be his last student. Also: bdbk-du-xinwu, bdbk-ziranquan."}
   - {teacher: "xu-qingxu", student: "du-xinwu", kind: "uncertain", source: "bdbk-du-xinwu", note: "The same article says he learned from this Wudang Daoist on Emei as a youth, and at sixteen went to Emei to study with Xu Aishi."}
@@ -110,3 +138,16 @@ links:
   - {teacher: "wan-laisheng", student: "cai-ying-xia", kind: "disciple", source: "kfm-natural-boxing-article", note: "A private disciple, in Fujian."}
   - {teacher: "wan-laisheng", student: "chen-ying", kind: "student", source: "kfm-wan-lai-sheng-and-1928"}
   - {teacher: "du-xinwu", student: "jiang-yukun", kind: "student", source: "taijinet-12615-78736", note: "洪洞移民: Ziranmen."}
+  - {teacher: "cai-ying-xia", student: "ron-davenport", kind: "student", source: "kfm-hello-everyone-new-to-group", note: "Post 4 by Citong_Shifu: the poster names their own teacher."}
+  - {teacher: "wan-laisheng", student: "hong-zheng-fu", kind: "student", source: "kfm-wan-lai-sheng-and-1928", note: "Post 28 by Blacktiger."}
+  - {teacher: "wan-laisheng", student: "gao-jianqing", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 24 by NorthernShaolin."}
+  - {teacher: "wan-laisheng", student: "wu-xue-guang", kind: "disciple", source: "kfm-swedish-open-2006-tcc-njq", note: "Post 2 by ripat."}
+  - {teacher: "wan-laisheng", student: "zheng-zhong-guo", kind: "student", source: "kfm-swedish-open-2006-tcc-njq", note: "Post 3 by ripat."}
+  - {teacher: "wan-laisheng", student: "hu-jinhuan", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 24 by NorthernShaolin."}
+  - {teacher: "wan-laisheng", student: "huang-xiuyu", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 24 by NorthernShaolin."}
+  - {teacher: "wan-laisheng", student: "weng-hui-yong", kind: "student", source: "kfm-swedish-open-2006-tcc-njq", note: "Post 3 by ripat."}
+  - {teacher: "wan-laisheng", student: "sun-zongxiong", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 24 by NorthernShaolin."}
+  - {teacher: "zhao-xinzhou", student: "he-zhigui", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 20 by NorthernShaolin: the post quotes or cites another text."}
+  - {teacher: "zhao-xinzhou", student: "liu-xianwu", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 20 by NorthernShaolin: the post quotes or cites another text."}
+  - {teacher: "zhao-xinzhou", student: "zhao-pulin", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 20 by NorthernShaolin: the post quotes or cites another text."}
+  - {teacher: "zhao-xinzhou", student: "zhou-yaqing", kind: "student", source: "kfm-liu-he-men-shaolin", note: "Post 20 by NorthernShaolin: the post quotes or cites another text."}
