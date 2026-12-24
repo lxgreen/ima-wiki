@@ -1931,7 +1931,7 @@ sources:
     title: "Help! A Recomendation Please!"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Kram1, 3 December 2001"
     foundAt: "https://forum.kungfumagazine.com/t/help-a-recomendation-please/7123"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 4 by brucelee2: Park Bok Nam taught Peter Buckman."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 4 by Kram1: Park Bok Nam taught Peter Buckman."
   - id: "kfm-portland-oregon-bagua"
     title: "Portland Oregon Bagua"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by wushu_chik, 30 November 2003"
@@ -2182,11 +2182,6 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Ao_Qin, 28 June 2002"
     foundAt: "https://forum.kungfumagazine.com/t/ba-gwa-question/13269"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 12 by blacktaoist: Roosevelt Gainey taught Lao Qiang."
-  - id: "kfm-muay-thai-vs-bagua-nak-vs"
-    title: "Muay Thai vs Bagua/ Nak vs Maoshan"
-    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by cerebus, 16 April 2010"
-    foundAt: "https://forum.kungfumagazine.com/t/muay-thai-vs-bagua-nak-vs-maoshan/48033"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 236 by BGZ_BadBoy: William Lee taught Tyson Durr."
   - id: "kfm-att-black-taoist-and-crew"
     title: "ATT: Black Taoist (and crew)"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Water_Dragon, 24 June 2002"
@@ -2242,6 +2237,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by wiz_cool_c, 28 February 2012"
     foundAt: "https://forum.kungfumagazine.com/t/finnally-a-good-bagua-fighting-video/52993"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 92 by wiz_cool_c: Zhang Sheng Li taught Chris Friedman."
+  - id: "kfm-who-is-the-bad-boy-of"
+    title: "Who is the Bad Boy of KFM?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by MasterKiller, 20 April 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/who-is-the-bad-boy-of-kfm/48051"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 236 by BGZ_BadBoy: William Lee taught Tyson Durr."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -4780,7 +4780,7 @@ links:
   - {teacher: "ming-qianbo", student: "william-oliveri", kind: "student", source: "kfm-the-system-of-imperial-style-bagua", note: "Post 3 by woliveri: the poster names their own teacher."}
   - {teacher: "park-bok-nam", student: "ray-ahles", kind: "student", source: "kfm-in-park-s-defense", note: "Post 74 by blacktaoist."}
   - {teacher: "park-bok-nam", student: "steve-bonzak", kind: "student", source: "kfm-park-bok-nam-study-group-in", note: "Post 4 by a poster whose name the forum has lost: the poster names their own teacher."}
-  - {teacher: "park-bok-nam", student: "peter-buckman", kind: "student", source: "kfm-help-a-recomendation-please", note: "Post 4 by brucelee2."}
+  - {teacher: "park-bok-nam", student: "peter-buckman", kind: "student", source: "kfm-help-a-recomendation-please", note: "Post 4 by Kram1."}
   - {teacher: "park-bok-nam", student: "jessie-cole", kind: "student", source: "kfm-portland-oregon-bagua", note: "Post 3 by wushu_chik."}
   - {teacher: "park-bok-nam", student: "glenn-moore", kind: "student", source: "kfm-important-words-on-martial-applications", note: "Post 17 by a poster whose name the forum has lost: the post quotes or cites another text."}
   - {teacher: "park-bok-nam", student: "glenn-wright", kind: "student", source: "kfm-park-s-pakua", note: "Post 104 by Raiden."}
@@ -4859,7 +4859,7 @@ links:
   - {teacher: "cornell-garrett", student: "cory-nyenhuis", kind: "student", source: "kfm-good-kung-fu-schools-or-private", note: "Post 4 by Cory_Nyenhuis: the poster names their own teacher."}
   - {teacher: "frank-sexton", student: "mark-k-reed-iii", kind: "student", source: "kfm-is-ng-family-style-real", note: "Post 99 by mkriii: the poster names their own teacher."}
   - {teacher: "roosevelt-gainey", student: "lao-qiang", kind: "student", source: "kfm-ba-gwa-question", note: "Post 12 by blacktaoist: the poster names their own teacher."}
-  - {teacher: "william-lee", student: "tyson-durr", kind: "student", source: "kfm-muay-thai-vs-bagua-nak-vs", note: "Post 236 by BGZ_BadBoy: the poster names their own teacher."}
+  - {teacher: "william-lee", student: "tyson-durr", kind: "student", source: "kfm-who-is-the-bad-boy-of", note: "Post 236 by BGZ_BadBoy: the poster names their own teacher."}
   - {teacher: "su-si-xi", student: "lao-qiang", kind: "student", source: "kfm-att-black-taoist-and-crew", note: "Post 7 by blacktaoist: the poster names their own teacher."}
   - {teacher: "wong-tsong-fei", student: "chan-bong", kind: "student", source: "kfm-new-sheriff-in-town", note: "Post 125 by Ray_Pina."}
   - {teacher: "gong-baotian", student: "wong-tsong-fei", kind: "student", source: "kfm-new-sheriff-in-town", note: "Post 125 by Ray_Pina."}

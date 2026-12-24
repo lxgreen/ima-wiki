@@ -2775,11 +2775,6 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 23 July 2001"
     foundAt: "https://forum.kungfumagazine.com/t/who-is-femon-ong/2207"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 19 by Gongli: Feeman Ong taught Richard Pitts; post 16 by MonkeyKingUSA: Richard Pitts taught Richard A. Tolson."
-  - id: "kfm-nei-jia-quan-book-is-complete"
-    title: "Nei Jia Quan book is complete"
-    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Rockwood, 19 November 2004"
-    foundAt: "https://forum.kungfumagazine.com/t/nei-jia-quan-book-is-complete/29962"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 34 by Rockwood: Paul Gale taught Jess O'Brien."
   - id: "kfm-dai-xin-yi-gm-yan-rong"
     title: "Dai Xin Yi (GM Yan Rong Chang)"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Xin_Yi_Liu_He, 30 April 2007"
@@ -2915,6 +2910,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by bawang, 19 March 2015"
     foundAt: "https://forum.kungfumagazine.com/t/the-most-secret-skill-in-kung-fu/57278"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 43 by Brat: Gao Daiming taught Gao Shanlan; post 56 by Brat: Gao Shanlan taught Dragon Cho."
+  - id: "kfm-nei-jia-quan-book-is-complete-2"
+    title: "Nei Jia Quan book is complete"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Rockwood, 19 November 2004"
+    foundAt: "https://forum.kungfumagazine.com/t/nei-jia-quan-book-is-complete/29963"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 34 by Rockwood: Paul Gale taught Jess O'Brien."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -7095,7 +7095,7 @@ links:
   - {teacher: "paul-dong", student: "richard-m-mooney", kind: "student", source: "kfm-i-have-been-honored-by-combat", note: "Post 78 by a poster whose name the forum has lost: the poster names their own teacher."}
   - {teacher: "eric-tuttle", student: "mike-smith", kind: "student", source: "kfm-baguazhang", note: "Post 10 by Kevin_Wallbridge."}
   - {teacher: "feeman-ong", student: "richard-pitts", kind: "student", source: "kfm-who-is-femon-ong", note: "Post 19 by Gongli."}
-  - {teacher: "paul-gale", student: "jess-obrien", kind: "student", source: "kfm-nei-jia-quan-book-is-complete", note: "Post 34 by Rockwood: the poster names their own teacher."}
+  - {teacher: "paul-gale", student: "jess-obrien", kind: "student", source: "kfm-nei-jia-quan-book-is-complete-2", note: "Post 34 by Rockwood: the poster names their own teacher."}
   - {teacher: "yue-guining", student: "yan-rong-chang", kind: "student", source: "kfm-dai-xin-yi-gm-yan-rong", note: "Post 1 by Xin_Yi_Liu_He."}
   - {teacher: "zhang-guizeng", student: "zhang-xinbin", kind: "student", source: "kfm-mike-martello-stateside", note: "Post 5 by Three_Harmonies."}
   - {teacher: "hao-mingjiu", student: "yu-boqian", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
