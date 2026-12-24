@@ -594,6 +594,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by wiz_cool_c, 16 July 2009"
     foundAt: "https://forum.kungfumagazine.com/t/taught-a-shuai-jiao-class-in-china/46253"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by wiz_cool_c: Yao Hong Gang taught Chris Friedman."
+  - id: "kfm-monkey-kung-fu-styles"
+    title: "Monkey Kung Fu Styles"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by The_Xia, 22 November 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/monkey-kung-fu-styles/38026"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 107 by ginosifu: Chang Tung Sheng taught Weng Chi Hsiu."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -739,7 +744,7 @@ people:
   - {id: "jason-tsou"}
   - {id: "brian-wu"}
   - {id: "david-c-k-lin"}
-  - {id: "lin-chih-young"}
+  - {id: "david-lin"}
   - {id: "frank-demaria"}
   - {id: "jeng-hsin-ping"}
   - {id: "roger-soo"}
@@ -790,13 +795,11 @@ people:
   - {id: "wu-jing"}
   - {id: "lu-yan"}
   - {id: "yu-shao-wen"}
-  - {id: "david-lin"}
   - {id: "david-charng"}
   - {id: "ma-enchen"}
   - {id: "chen-shuei-tsai"}
   - {id: "lin-chun-fu"}
   - {id: "eric-sbarge"}
-  - {id: "wang-tzu-pang"}
   - {id: "james-man-chin"}
   - {id: "ron-goninan"}
   - {id: "gonzalo-hernandez-jr"}
@@ -832,6 +835,7 @@ people:
   - {id: "liu-hao-xue"}
   - {id: "cai-jin-tian"}
   - {id: "yao-hong-gang"}
+  - {id: "weng-chi-hsiu"}
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -941,7 +945,7 @@ links:
   - {teacher: "xu-ji", student: "tony-yang", kind: "student", source: "kfm-han-ch-ing-tang", note: "Post 14 by a poster whose name the forum has lost: A saber form and a two-man set."}
   - {teacher: "chang-tung-sheng", student: "brian-wu", kind: "student", source: "kfm-attn-sevenstar", note: "Post 8 by MonkeySlap_Too."}
   - {teacher: "chang-tung-sheng", student: "david-c-k-lin", kind: "student", source: "kfm-ho-chun", note: "Post 45 by Ho_Chun."}
-  - {teacher: "chang-tung-sheng", student: "lin-chih-young", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 1 by silent_assasin: reported as a claim."}
+  - {teacher: "chang-tung-sheng", student: "david-lin", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 1 by silent_assasin: reported as a claim."}
   - {teacher: "chang-tung-sheng", student: "frank-demaria", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 54 by Sal_Canzonieri."}
   - {teacher: "chang-tung-sheng", student: "jeng-hsin-ping", kind: "student", source: "kfm-what-s-the-difference-between-shuai", note: "Post 7 by lkfmdc."}
   - {teacher: "chang-tung-sheng", student: "roger-soo", kind: "student", source: "kfm-ho-chun", note: "Post 27 by stonewarrior67."}
@@ -994,15 +998,13 @@ links:
   - {teacher: "wu-bin", student: "wu-jing", kind: "student", source: "kfm-shaolin-fighter-yi-long", note: "Post 72 by GeneChing: the post quotes or cites another text."}
   - {teacher: "wu-bin", student: "lu-yan", kind: "student", source: "kfm-wu-bin-ko-s-anthony-goh", note: "Post 1 by Silumkid."}
   - {teacher: "wu-bin", student: "yu-shao-wen", kind: "student", source: "kfm-wu-bin-ko-s-anthony-goh", note: "Post 1 by Silumkid."}
-  - {teacher: "chang-tung-sheng", student: "david-lin", kind: "student", source: "kfm-shuai-chiao-controversy-continues", note: "Post 3 by a poster whose name the forum has lost."}
   - {teacher: "chang-tung-sheng", student: "david-charng", kind: "student", source: "kfm-kung-fu-vurs-jujitsu", note: "Post 83 by GeneChing."}
   - {teacher: "ma-enchen", student: "ma-zhenbang", kind: "student", source: "kfm-bsl-lyrics-tom-toy", note: "Post 45 by r_shaolin."}
   - {teacher: "fan-chi-sau", student: "chen-shuei-tsai", kind: "student", source: "kfm-traditional-long-fist", note: "Post 13 by xcakid: given as a line of teachers."}
   - {teacher: "wu-zhiqing", student: "wang-shaozhou", kind: "student", source: "kfm-northern-expeditions-kyc-northern-shaolin-le", note: "Post 3 by a poster whose name the forum has lost."}
   - {teacher: "lin-chun-fu", student: "david-c-k-lin", kind: "student", source: "kfm-what-style", note: "Post 42 by PaulLin."}
   - {teacher: "frank-demaria", student: "eric-sbarge", kind: "student", source: "kfm-busted-martial-artists", note: "Post 692 by curiositycat."}
-  - {teacher: "yang-hongxiu", student: "wang-tzu-pang", kind: "student", source: "kfm-lineage-charts", note: "Post 11 by NorthernShaolin."}
-  - {teacher: "jeng-hsin-ping", student: "lin-chih-young", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 8 by lkfmdc."}
+  - {teacher: "jeng-hsin-ping", student: "david-lin", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 8 by lkfmdc."}
   - {teacher: "jeng-hsin-ping", student: "james-man-chin", kind: "student", source: "kfm-shuai-jiao-in-america-and-china", note: "Post 14 by lkfmdc."}
   - {teacher: "jeng-hsin-ping", student: "ron-goninan", kind: "student", source: "kfm-want-to-start-a-shuai-jiao", note: "Post 9 by Mr_C: the poster names their own teacher."}
   - {teacher: "jeng-hsin-ping", student: "gonzalo-hernandez-jr", kind: "student", source: "kfm-want-to-start-a-shuai-jiao", note: "Post 3 by Mr_C."}
@@ -1015,7 +1017,6 @@ links:
   - {teacher: "shen-maohui", student: "robert-young", kind: "student", source: "kfm-gm-han-s-si-lo-pen", note: "Post 8 by Robert_Young: the poster names their own teacher."}
   - {teacher: "sun-xiaotang", student: "tang-kejie", kind: "student", source: "kfm-gm-han-s-si-lo-pen", note: "Post 13 by Fengzi."}
   - {teacher: "huo-yuanjia", student: "huo-dongge", kind: "student", source: "kfm-any-chin-woo-kung-fu-practitioners", note: "Family. Post 6 by GeneChing: the post quotes or cites another text."}
-  - {teacher: "wang-tzu-pang", student: "wang-jurong", kind: "student", source: "kfm-is-wushu-effective", note: "Family. Post 1 by Dai_Yoshida."}
   - {teacher: "george-ling-hu", student: "tayari-casel", kind: "student", source: "kfm-anyone-know-dog-style", note: "Post 44 by mickey."}
   - {teacher: "tung-songyi", student: "david-chow", kind: "student", source: "kfm-help-me-identify-these-pictures", note: "Post 12 by mickey."}
   - {teacher: "jeng-hsin-ping", student: "franc-gomez", kind: "student", source: "kfm-ny-shuai-jiao-seminar", note: "Post 5 by NYShuaiJiao: the poster names their own teacher."}
@@ -1037,3 +1038,4 @@ links:
   - {teacher: "liu-hao-xue", student: "chris-friedman", kind: "student", source: "kfm-i-started-doing-shuai-jiao-in", note: "Post 1 by wiz_cool_c: the poster names their own teacher."}
   - {teacher: "cai-jin-tian", student: "tong-zhongyi", kind: "student", source: "kfm-looking-for-bio-info-on-some", note: "Post 1 by Sal_Canzonieri."}
   - {teacher: "yao-hong-gang", student: "chris-friedman", kind: "student", source: "kfm-taught-a-shuai-jiao-class-in", note: "Post 1 by wiz_cool_c: the poster names their own teacher."}
+  - {teacher: "chang-tung-sheng", student: "weng-chi-hsiu", kind: "student", source: "kfm-monkey-kung-fu-styles", note: "Post 107 by ginosifu: the poster gives it as their own line."}

@@ -563,7 +563,7 @@ sources:
     title: "Body Mechanics of Baji's Stomping Method?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Water_Dragon, 27 February 2002"
     foundAt: "https://forum.kungfumagazine.com/t/body-mechanics-of-bajis-stomping-method/9900"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 19 by Daredevil: Zhang Xuchu taught Lu Baochen."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 19 by Daredevil: Zhang Xuchu taught Lu Baochen. Also used, read on 2026-12-24: post 19 by Daredevil: Han Longquan taught Lu Baochen."
   - id: "kfm-bagua-or-others-in-los-angeles"
     title: "Bagua (or others) in Los Angeles?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by KinCross, 16 September 2003"
@@ -787,7 +787,6 @@ people:
   - {id: "charles-chen"}
   - {id: "ng-choong-fah"}
   - {id: "james-guo"}
-  - {id: "yang-shu-ton"}
   - {id: "cheng-qingchun"}
   - {id: "hu-fengsan"}
   - {id: "he-hexiang"}
@@ -985,7 +984,6 @@ links:
   - {teacher: "liu-yunqiao", student: "charles-chen", kind: "disciple", source: "kfm-tai-chi-or-bagua-schools-in", note: "Post 10 by a poster whose name the forum has lost."}
   - {teacher: "liu-yunqiao", student: "ng-choong-fah", kind: "student", source: "kfm-pigua-quan", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "liu-yunqiao", student: "james-guo", kind: "disciple", source: "kfm-kung-fu-school-in-toronto-canada", note: "Post 5 by a poster whose name the forum has lost."}
-  - {teacher: "liu-yunqiao", student: "yang-shu-ton", kind: "student", source: "kfm-pigua-quan", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "ma-fengtu", student: "cheng-qingchun", kind: "exchange", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text."}
   - {teacher: "ma-fengtu", student: "hu-fengsan", kind: "exchange", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text."}
   - {teacher: "ma-fengtu", student: "he-hexiang", kind: "exchange", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text."}
@@ -1007,3 +1005,4 @@ links:
   - {teacher: "liu-xiaolan", student: "liu-weixiang", kind: "student", source: "kfm-xing-yi-5-element-fist-and", note: "Post 11 by YouKnowWho."}
   - {teacher: "jason-tsou", student: "viet-le", kind: "student", source: "kfm-bajiquan-substiture", note: "Post 4 by taichi4eva: the poster names their own teacher."}
   - {teacher: "ted-mancuso", student: "nick-hancock", kind: "student", source: "kfm-10th-tiger-claw-elite-kungfumagazine-com", note: "Post 31 by GeneChing: the post quotes or cites another text."}
+  - {teacher: "han-longquan", student: "lu-baochen", kind: "student", source: "kfm-body-mechanics-of-baji-s-stomping", note: "Post 19 by Daredevil."}

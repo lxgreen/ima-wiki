@@ -518,7 +518,7 @@ sources:
     title: "Nick Cerio Ed Parker"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by sun_dragon, 29 July 2007"
     foundAt: "https://forum.kungfumagazine.com/t/nick-cerio-ed-parker/40630"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 13 by Kung_Who: Bucksam Kong taught Don Morrison. Also used, read on 2026-12-24: post 13 by Kung_Who: Don Morrison taught David Terry."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 13 by Kung_Who: Bucksam Kong taught Don Morrison. Also used, read on 2026-12-24: post 13 by Kung_Who: Don Morrison taught David Terry. Also used, read on 2026-12-24: post 13 by Kung_Who: David Terry taught Keith Cullors."
   - id: "kfm-hung-gar-2"
     title: "Hung Gar"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 14 March 2001"
@@ -1058,7 +1058,7 @@ sources:
     title: "Southern Mantis - Why so secret?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by jon, 17 December 2001"
     foundAt: "https://forum.kungfumagazine.com/t/southern-mantis-why-so-secret/7637"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 190 by Steven_T_Richards: Law Keung taught Chan Wai."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 190 by Steven_T_Richards: Law Keung taught Chan Wai. Also used, read on 2026-12-24: post 190 by Steven_T_Richards: Fung Hok Biu taught Law Keung."
   - id: "kfm-chan-tai-san-boxing"
     title: "chan tai san boxing"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Green_Cloud, 16 December 2005"
@@ -1301,7 +1301,7 @@ people:
   - {id: "ou-pingao"}
   - {id: "li-xiaxiong"}
   - {id: "zhang-meiwei"}
-  - {id: "john-ss-leong"}
+  - {id: "john-leong"}
   - {id: "leroy-clark"}
   - {id: "ng-wai-hong"}
   - {id: "tak-wah-eng"}
@@ -1422,7 +1422,7 @@ people:
   - {id: "lee-ngau"}
   - {id: "paulie-zink"}
   - {id: "gong-puiwui"}
-  - {id: "jimmy-chan-wai"}
+  - {id: "chan-wai"}
   - {id: "steve-richards"}
   - {id: "franco-rivera"}
   - {id: "chan-tai-ying"}
@@ -1458,18 +1458,16 @@ people:
   - {id: "fernando-calderon"}
   - {id: "jessica-calderon"}
   - {id: "pedro-cepero-yee"}
-  - {id: "lee-gok-chung"}
+  - {id: "thomas-lee"}
   - {id: "dixon-fung"}
   - {id: "calvin-chin"}
   - {id: "hung-man-ting"}
   - {id: "john-gwilt"}
   - {id: "hung-kam-poi"}
-  - {id: "lau-gar-fai"}
   - {id: "lau-gar-wai"}
   - {id: "lau-jan"}
   - {id: "ben-tang"}
   - {id: "james-israel"}
-  - {id: "john-leong"}
   - {id: "lam-chun-chung"}
   - {id: "dang-gwokwa"}
   - {id: "lau-jukfung"}
@@ -1507,7 +1505,6 @@ people:
   - {id: "billy-wong"}
   - {id: "go-lo-tin"}
   - {id: "law-keung"}
-  - {id: "chan-wai"}
   - {id: "thomas-yeung"}
   - {id: "michael-parrella"}
   - {id: "ho-kam-wai"}
@@ -1643,7 +1640,7 @@ links:
   - {teacher: "chan-hon-chung", student: "jiang-peiwei", kind: "student", source: "szu-hung-kuen-hk", note: "The page writes 陈汉宗. Also: [szu-jiang-peiwei]."}
   - {teacher: "ou-pingao", student: "li-xiaxiong", kind: "disciple", source: "szu-zhanjiang-hung", note: "Zhanjiang hung kuen (Qunying society)."}
   - {teacher: "li-xiaxiong", student: "zhang-meiwei", kind: "student", source: "szu-zhanjiang-hung", note: "Zhanjiang hung kuen."}
-  - {teacher: "john-ss-leong", student: "leroy-clark", kind: "disciple", source: "ch-1991-4", note: "Before taijiquan, a disciple of John SS Leong of the Hung Gar system."}
+  - {teacher: "john-leong", student: "leroy-clark", kind: "disciple", source: "ch-1991-4", note: "Before taijiquan, a disciple of John SS Leong of the Hung Gar system."}
   - {teacher: "ng-wai-hong", student: "tak-wah-eng", kind: "student", source: "ikf-1990-11", note: "Fu Jow Pai (tiger claw); Tak Wah Eng dedicated his book to his teacher Wai-Hong (news item)."}
   - {teacher: "wong-moon-toy", student: "ng-wai-hong", kind: "student", source: "ikf-1990-11", succession: true, note: "Called the only third-generation successor of fu jow pai, after his teacher Wong Moon Toy."}
   - {teacher: "leung-wah-chew", student: "kwong-wing-lam", kind: "student", source: "umae-2000", note: "Ha Say Fu Hung Gar; Wing Lam never learned his teacher's full lineage (Gene Ching's article)."}
@@ -1700,7 +1697,7 @@ links:
   - {teacher: "lam-cho", student: "lee-yat-ming", kind: "student", source: "kfm-logo-lam-sai-wing", note: "Post 6 by SiJiHao."}
   - {teacher: "lam-chun-fai", student: "hing-chao", kind: "student", source: "kfm-what-is-gung-ji-fook-fu", note: "Post 15 by GeneChing: the post quotes or cites another text."}
   - {teacher: "lam-chun-fai", student: "don-hamby", kind: "student", source: "kfm-coming-out-of-the-closet-not", note: "Post 20 by Nick_Lo."}
-  - {teacher: "lam-chun-fai", student: "john-ss-leong", kind: "informal", source: "kfm-john-leong", note: "Post 18 by SiJiHao."}
+  - {teacher: "lam-chun-fai", student: "john-leong", kind: "informal", source: "kfm-john-leong", note: "Post 18 by SiJiHao."}
   - {teacher: "lam-chun-sing", student: "michael-goodwin", kind: "student", source: "kfm-laugar-kungfu-origins-any-evidence", note: "Post 10 by The_Great_Sage_of_HU."}
   - {teacher: "lam-sai-wing", student: "bun-gwaiyat", kind: "student", source: "kfm-hung-gar-mui-fah-kuen", note: "Post 38 by PM1."}
   - {teacher: "lam-sai-wing", student: "tang-hin-choi", kind: "student", source: "kfm-hung-gar-historic-clarification", note: "Post 29 by a poster whose name the forum has lost."}
@@ -1786,7 +1783,7 @@ links:
   - {teacher: "chan-man-cheung", student: "randy-bennett", kind: "student", source: "kfm-jow-ga-forms-jow-people", note: "Post 6 by RENEGADE_MONK."}
   - {teacher: "chan-man-cheung", student: "dean-chin", kind: "student", source: "kfm-jow-ga", note: "Post 15 by a poster whose name the forum has lost."}
   - {teacher: "chan-hon-chung", student: "gong-puiwui", kind: "student", source: "kfm-hungga-website-updated-and-solution-for", note: "Post 1 by a poster whose name the forum has lost."}
-  - {teacher: "jimmy-chan-wai", student: "steve-richards", kind: "student", source: "kfm-bak-hok-pai", note: "Post 62 by a poster whose name the forum has lost."}
+  - {teacher: "chan-wai", student: "steve-richards", kind: "student", source: "kfm-bak-hok-pai", note: "Post 62 by a poster whose name the forum has lost."}
   - {teacher: "shakespear-chan", student: "franco-rivera", kind: "student", source: "kfm-shakespeare-chan-2", note: "Post 7 by Laukarbo."}
   - {teacher: "chan-tai-ying", student: "curtis-kautzman", kind: "student", source: "kfm-students-of-other-hung-gar-grandmasters", note: "Post 8 by David_Jamieson: given as a line of teachers; reported as a claim."}
   - {teacher: "colin-chau", student: "joseph-awad", kind: "student", source: "kfm-who-here-studys-hungga", note: "Post 3 by jon: given as a line of teachers."}
@@ -1825,13 +1822,12 @@ links:
   - {teacher: "yee-chi-wai", student: "fernando-calderon", kind: "student", source: "kfm-queens-brooklyn-long-island-kf-schools", note: "Post 5 by norther_practitioner."}
   - {teacher: "yee-chi-wai", student: "jessica-calderon", kind: "student", source: "kfm-queens-brooklyn-long-island-kf-schools", note: "Post 5 by norther_practitioner."}
   - {teacher: "yee-chi-wai", student: "pedro-cepero-yee", kind: "student", source: "kfm-the-economy-and-kung-fu", note: "Post 87 by GeneChing: the post quotes or cites another text."}
-  - {teacher: "yee-chi-wai", student: "lee-gok-chung", kind: "student", source: "kfm-here-s-an-interesting-chinese-stick", note: "Post 1 by carly: the post quotes or cites another text."}
+  - {teacher: "yee-chi-wai", student: "thomas-lee", kind: "student", source: "kfm-here-s-an-interesting-chinese-stick", note: "Post 1 by carly: the post quotes or cites another text."}
   - {teacher: "yee-chi-wai", student: "dixon-fung", kind: "student", source: "kfm-queens-brooklyn-long-island-kf-schools", note: "Post 5 by norther_practitioner."}
   - {teacher: "kwong-tit-fu", student: "calvin-chin", kind: "student", source: "kfm-nick-scrima-tournament-videos", note: "Post 60 by fuhok-kid."}
   - {teacher: "hung-hei-gun", student: "hung-man-ting", kind: "student", source: "kfm-hung-gar-mui-fah-kuen", note: "Post 31 by a poster whose name the forum has lost."}
   - {teacher: "john-gwilt", student: "graham-mckenzie", kind: "student", source: "kfm-lau-gar-semi-contact-woth-doing", note: "Post 9 by AndyM."}
   - {teacher: "hung-kam-poi", student: "leung-gwok-fung", kind: "student", source: "kfm-master-leung-gwok-fung", note: "Post 1 by mokkori."}
-  - {teacher: "lau-cham", student: "lau-gar-fai", kind: "student", source: "kfm-hung-gar-the-legend-continues", note: "Post 15 by a poster whose name the forum has lost."}
   - {teacher: "lau-cham", student: "lau-gar-wai", kind: "student", source: "kfm-hung-gar-the-legend-continues", note: "Post 15 by a poster whose name the forum has lost."}
   - {teacher: "lau-jan", student: "lau-kar-leung", kind: "student", source: "kfm-logo-lam-sai-wing", note: "Post 33 by SiJiHao."}
   - {teacher: "johnny-jang", student: "ben-tang", kind: "student", source: "kfm-iron-chopsticks-tie-t-kuai-zi", note: "Post 5 by GeneChing."}
@@ -1891,7 +1887,7 @@ links:
   - {teacher: "yee-chi-wai", student: "arnaldo-nunez", kind: "student", source: "kfm-searching-for-hung-ga-in-the", note: "Post 6 by ngokfei."}
   - {teacher: "stephen-chang", student: "ken-low", kind: "student", source: "kfm-hung-gar-in-vancouver-2", note: "Post 4 by Happy_Tiger."}
   - {teacher: "paul-koh", student: "douglas-ferguson", kind: "student", source: "kfm-double-staff-vs-horse-bench", note: "Post 1 by doug_maverick: the poster names their own teacher."}
-  - {teacher: "john-ss-leong", student: "robin-leong", kind: "student", source: "kfm-seattle-kung-fu-club-50th-anniversary", note: "Post 2 by GeneChing: the post quotes or cites another text."}
+  - {teacher: "john-leong", student: "robin-leong", kind: "student", source: "kfm-seattle-kung-fu-club-50th-anniversary", note: "Post 2 by GeneChing: the post quotes or cites another text."}
   - {teacher: "yc-wong", student: "aaron-wong", kind: "student", source: "kfm-2014-tiger-claw-elite-5-17", note: "Post 32 by wgeelai."}
   - {teacher: "tony-wong", student: "megan-wong", kind: "student", source: "kfm-2014-tiger-claw-elite-5-17", note: "Post 32 by wgeelai."}
   - {teacher: "yc-wong", student: "darryl-wong", kind: "student", source: "kfm-2014-tiger-claw-elite-5-17", note: "Post 32 by wgeelai."}
@@ -1908,3 +1904,5 @@ links:
   - {teacher: "darryl-wong", student: "megan-wong", kind: "student", source: "kfm-2014-tiger-claw-elite-5-17", note: "Post 32 by wgeelai."}
   - {teacher: "deng-jan-gong", student: "david-rogers", kind: "student", source: "kfm-a-ny-gwailo-in-kowloon-park", note: "Post 10 by TenTigers."}
   - {teacher: "stephen-chang", student: "raymond-cheung", kind: "student", source: "kfm-stephen-chang-10-animal-hung-gar", note: "Post 11 by firepalm."}
+  - {teacher: "david-terry", student: "keith-cullors", kind: "student", source: "kfm-nick-cerio-ed-parker", note: "Post 13 by Kung_Who: the poster gives it as their own line."}
+  - {teacher: "fung-hok-biu", student: "law-keung", kind: "student", source: "kfm-southern-mantis-why-so-secret", note: "Post 190 by Steven_T_Richards: the poster gives it as their own line."}

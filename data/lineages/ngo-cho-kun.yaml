@@ -177,7 +177,6 @@ people:
   - {id: "chen-jingming", note: "Called a famed master of Wu Zu Quan (Five Ancestors Boxing 五祖拳) [cdk-bp-chan]."}
   - {id: "bp-chan", note: "See xingyi-xinyi for his years."}
 
-  - {id: "alex-ko"}
   - {id: "mark-wiley"}
   - {id: "qiu-sizhi"}
   - {id: "qiu-jiangang", note: "Founded the Xinjiang martial arts hall and set down a teaching method for Sanzhan [bdbk-wuzu-heyang]."}
@@ -245,7 +244,7 @@ links:
   - {teacher: "lu-wanding", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Nephew. The source states the family tie and that he founded the Surakarta line; teaching is implied, not stated."}
   - {teacher: "shen-yangde", student: "lin-shui-gang", kind: "student", source: "s9", note: "Family. Adopted son. Teaching is implied by the branch account, not stated."}
   - {teacher: "chen-jingming", student: "bp-chan", kind: "student", source: "cdk-bp-chan", note: "Five Ancestors Boxing."}
-  - {teacher: "alex-ko", student: "mark-wiley", kind: "student", source: "daoi-wiley"}
+  - {teacher: "alex-co", student: "mark-wiley", kind: "student", source: "daoi-wiley"}
   - {teacher: "chua-giok-beng", student: "shen-yangde", kind: "student", source: "bdbk-wuzu-heyang", note: "Named with Lin Jiuru as a follower who spread the art in southern Fujian and Southeast Asia [bdbk-wuzu-heyang]."}
   - {teacher: "shen-yangde", student: "qiu-sizhi", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
   - {teacher: "shen-yangde", student: "qiu-jiangang", kind: "disciple", source: "bdbk-wuzu-heyang", note: "One of his Ten Tigers [bdbk-wuzu-heyang]."}
@@ -278,7 +277,7 @@ links:
   - {teacher: "chee-kim-thong", student: "yap-leong", kind: "student", source: "kfm-kung-fu-in-london", note: "Post 9 by Ben_Gash."}
   - {teacher: "john-graham", student: "eric-alexander", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 97 by joedoe."}
   - {teacher: "tan-ka-hong", student: "bonifacio-lim", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 31 by guanyu."}
-  - {teacher: "shakespear-chan", student: "alex-ko", kind: "student", source: "kfm-greetings-from-a-sifu-of-seven", note: "Post 21 by a poster whose name the forum has lost."}
+  - {teacher: "shakespear-chan", student: "alex-co", kind: "student", source: "kfm-greetings-from-a-sifu-of-seven", note: "Post 21 by a poster whose name the forum has lost."}
   - {teacher: "toh-yit-choon", student: "chee-kim-thong", kind: "student", source: "kfm-wujiquan", note: "Post 3 by Sal_Canzonieri."}
   - {teacher: "lo-yan-chu", student: "lo-king-hui", kind: "student", source: "kfm-can-anyone-tell-me-where-can", note: "Post 16 by pitbull."}
   - {teacher: "lin-xian", student: "chee-kim-thong", kind: "student", source: "kfm-wujiquan", note: "Post 3 by Sal_Canzonieri."}
@@ -288,5 +287,4 @@ links:
   - {teacher: "yap-leong", student: "ron-goninan", kind: "student", source: "kfm-white-crane-okinawan-karate", note: "Post 62 by a poster whose name the forum has lost."}
   - {teacher: "sim-yong-tek", student: "yap-cheng-hai", kind: "student", source: "kfm-ngo-cho-kun-lineage", note: "Post 1 by guanyu: the poster is not certain."}
   - {teacher: "lo-siauw-gok", student: "lo-hak-lun", kind: "student", source: "kfm-five-ancestors-wuzhuquan-ngo-cho-kuen", note: "Post 126 by wu-ji: given as a line of teachers."}
-  - {teacher: "alex-co", student: "mark-wiley", kind: "disciple", source: "kfm-ngo-cho-kune", note: "Post 1 by Three_Conflicts."}
   - {teacher: "chee-kim-thong", student: "yap-boh-heong", kind: "student", source: "kfm-a-discussion-of-fighting-techniques", note: "Post 24 by boh: the poster names their own teacher."}

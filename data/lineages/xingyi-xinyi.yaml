@@ -2709,7 +2709,7 @@ sources:
     title: "Shaolin Xin Yi related sets"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Sal_Canzonieri, 22 October 2009"
     foundAt: "https://forum.kungfumagazine.com/t/shaolin-xin-yi-related-sets/46883"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Sal_Canzonieri: Nan Shan Zheng Shi taught Li Shiming."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Sal_Canzonieri: Nan Shan Zheng Shi taught Li Shiming. Also used, read on 2026-12-24: post 1 by Sal_Canzonieri: Ji Longfeng taught Nan Shan Zheng Shi."
   - id: "kfm-are-there-any-frauds-teaching-in"
     title: "Are there any frauds teaching in the West?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by diego, 2 July 2007"
@@ -2915,6 +2915,11 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Rockwood, 19 November 2004"
     foundAt: "https://forum.kungfumagazine.com/t/nei-jia-quan-book-is-complete/29963"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 34 by Rockwood: Paul Gale taught Jess O'Brien."
+  - id: "kfm-combat-vs-health"
+    title: "Combat vs. Health"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by YouKnowWho, 15 June 2012"
+    foundAt: "https://forum.kungfumagazine.com/t/combat-vs-health/53561"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 83 by YouKnowWho: Liu Weixiang taught Ma Litang."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -3894,7 +3899,7 @@ people:
   - {id: "jia-chunyue"}
   - {id: "xing-guobiao"}
   - {id: "yuan-yuan"}
-  - {id: "liang-tung-tsai"}
+  - {id: "tt-liang"}
   - {id: "chat-yuet-sun"}
   - {id: "chris-bates"}
   - {id: "paul-ramos"}
@@ -4830,7 +4835,7 @@ people:
   - {id: "paulie-zink"}
   - {id: "wang-rongtang"}
   - {id: "shanshan-wu"}
-  - {id: "yang-shu-ton"}
+  - {id: "tony-yang"}
   - {id: "zhou-tong"}
   - {id: "gary-bauman"}
   - {id: "samuel-mendonca"}
@@ -4852,7 +4857,6 @@ people:
   - {id: "mike-smith"}
   - {id: "feeman-ong"}
   - {id: "paul-gale"}
-  - {id: "yan-rong-chang"}
   - {id: "zhang-guizeng"}
   - {id: "hao-mingjiu"}
   - {id: "david-chih-young-lin"}
@@ -6046,7 +6050,7 @@ links:
   - {teacher: "li-zhenbang", student: "jia-chunyue", kind: "student", source: "rsf-original-3-fists-taiji", note: "Josealb."}
   - {teacher: "guo-yunshen", student: "xing-guobiao", kind: "student", source: "rsf-studying-martial-arts-taiwan", note: "bailewen."}
   - {teacher: "zhou-jingxuan", student: "yuan-yuan", kind: "student", source: "rsf-spear", note: "jonathan.bluestein."}
-  - {teacher: "yang-shen", student: "liang-tung-tsai", kind: "student", source: "rsf-nine-dragon-bagua-zhang", note: "D_Glenn: Daoist meditation."}
+  - {teacher: "yang-shen", student: "tt-liang", kind: "student", source: "rsf-nine-dragon-bagua-zhang", note: "D_Glenn: Daoist meditation."}
   - {teacher: "lee-ying-ang", student: "chat-yuet-sun", kind: "student", source: "rsf-c-s-tsang-s", note: "tanglang."}
   - {teacher: "hong-yixiang", student: "chris-bates", kind: "student", source: "rsf-hiyaa-podcast-update", note: "Cryptohominid: Long-time student; the post names no art."}
   - {teacher: "liu-xiaoling", student: "paul-ramos", kind: "student", source: "rsf-bridging-gap-between-push", note: "daniel pfister: Senior student."}
@@ -7074,7 +7078,7 @@ links:
   - {teacher: "paulie-zink", student: "jake-burroughs", kind: "student", source: "kfm-are-there-any-frauds-teaching-in", note: "Post 11 by Three_Harmonies: the poster names their own teacher."}
   - {teacher: "wang-rongtang", student: "li-tailiang", kind: "disciple", source: "kfm-li-tailiang-xinyi-seminar-in-bay", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "shanshan-wu", student: "guo-jianhua", kind: "student", source: "kfm-il-chicago-peeps-some-schools", note: "Post 23 by MasterKiller: the post quotes or cites another text."}
-  - {teacher: "yang-shu-ton", student: "jake-burroughs", kind: "student", source: "kfm-for-those-who-do-qi", note: "Post 16 by Three_Harmonies: the poster names their own teacher."}
+  - {teacher: "tony-yang", student: "jake-burroughs", kind: "student", source: "kfm-for-those-who-do-qi", note: "Post 16 by Three_Harmonies: the poster names their own teacher."}
   - {teacher: "zhou-tong", student: "yue-fei", kind: "student", source: "kfm-the-mysterious-transmission-of-zhao-s", note: "Post 14 by Sal_Canzonieri."}
   - {teacher: "gary-bauman", student: "brad-bauman", kind: "student", source: "kfm-who-is-your-teacher", note: "Post 17 by Brad: the poster names their own teacher."}
   - {teacher: "cai-wen-yu", student: "samuel-mendonca", kind: "student", source: "kfm-taiji-mantis-and-zhan-zhuang", note: "Post 8 by Brazil_Mantis: the poster names their own teacher."}
@@ -7096,7 +7100,6 @@ links:
   - {teacher: "eric-tuttle", student: "mike-smith", kind: "student", source: "kfm-baguazhang", note: "Post 10 by Kevin_Wallbridge."}
   - {teacher: "feeman-ong", student: "richard-pitts", kind: "student", source: "kfm-who-is-femon-ong", note: "Post 19 by Gongli."}
   - {teacher: "paul-gale", student: "jess-obrien", kind: "student", source: "kfm-nei-jia-quan-book-is-complete-2", note: "Post 34 by Rockwood: the poster names their own teacher."}
-  - {teacher: "yue-guining", student: "yan-rong-chang", kind: "student", source: "kfm-dai-xin-yi-gm-yan-rong", note: "Post 1 by Xin_Yi_Liu_He."}
   - {teacher: "zhang-guizeng", student: "zhang-xinbin", kind: "student", source: "kfm-mike-martello-stateside", note: "Post 5 by Three_Harmonies."}
   - {teacher: "hao-mingjiu", student: "yu-boqian", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master."}
   - {teacher: "he-shunding", student: "david-chih-young-lin", kind: "student", source: "kfm-please-come-to-shuai-jiao-tong", note: "Post 1 by Sal_Canzonieri."}
@@ -7158,3 +7161,5 @@ links:
   - {teacher: "wai-lunchoi", student: "daniel-pesina", kind: "student", source: "kfm-seminar-by-master-daniel-pesina", note: "Post 1 by GGarcia_SLMA."}
   - {teacher: "gao-daiming", student: "gao-shanlan", kind: "student", source: "kfm-the-most-secret-skill-in-kung", note: "Post 43 by Brat."}
   - {teacher: "gao-shanlan", student: "dragon-cho", kind: "student", source: "kfm-the-most-secret-skill-in-kung", note: "Family. Post 56 by Brat."}
+  - {teacher: "liu-weixiang", student: "ma-litang", kind: "student", source: "kfm-combat-vs-health", note: "Post 83 by YouKnowWho."}
+  - {teacher: "ji-longfeng", student: "nan-shan-zheng-shi", kind: "student", source: "kfm-shaolin-xin-yi-related-sets", note: "Post 1 by Sal_Canzonieri: the post cites a book."}

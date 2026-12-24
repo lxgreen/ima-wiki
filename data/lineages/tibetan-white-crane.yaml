@@ -92,7 +92,7 @@ sources:
     title: "Bak Hok Pai"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 12 August 2001"
     foundAt: "https://forum.kungfumagazine.com/t/bak-hok-pai/1536"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 36 by a poster whose name the forum has lost: Chan Hak Fu taught Peter Kuo. Also used, read on 2026-12-24: post 68 by a poster whose name the forum has lost: Ku Chi Wai taught Kevin Kaley; post 160 by a poster whose name the forum has lost: Ku Chi Wai taught Terry Wisniewski."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 36 by a poster whose name the forum has lost: Chan Hak Fu taught Peter Kuo. Also used, read on 2026-12-24: post 68 by a poster whose name the forum has lost: Ku Chi Wai taught Kevin Kaley; post 160 by a poster whose name the forum has lost: Ku Chi Wai taught Terry Wisniewski. Also used, read on 2026-12-24: post 163 by a poster whose name the forum has lost: Chan Hak Fu taught George Long; post 163 by a poster whose name the forum has lost: George Long taught Terry Wisniewski."
   - id: "kfm-is-your-art-legit"
     title: "Is Your Art Legit?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Fook_Kuil, 28 November 2006"
@@ -411,7 +411,7 @@ people:
   - {id: "jyu-chyuhn"}
   - {id: "wong-hong-wing"}
   - {id: "chan-hak-fu"}
-  - {id: "kwong-poon-fu"}
+  - {id: "kwong-bon-fu"}
   - {id: "chan-tai-san"}
   - {id: "ng-yim-ming"}
   - {id: "david-chin"}
@@ -461,14 +461,12 @@ people:
   - {id: "ku-chi-wai"}
   - {id: "cliff-lok"}
   - {id: "george-long"}
-  - {id: "kim-tung"}
   - {id: "wai-lunchoi"}
   - {id: "jack-soderberg"}
   - {id: "lei-sing-gon"}
   - {id: "leung-ji-hoi"}
   - {id: "ng-sek-kai"}
   - {id: "chiu-chi-yu"}
-  - {id: "chin-kwok-ching"}
   - {id: "mok-ching-gui"}
   - {id: "wong-ching"}
   - {id: "fan-chong-yip"}
@@ -501,7 +499,6 @@ people:
   - {id: "steve-richards"}
   - {id: "parry-fung"}
   - {id: "marek-klajda"}
-  - {id: "sing-lung-lama"}
   - {id: "leung-quan"}
   - {id: "wong-hon-rong"}
   - {id: "lee-jing"}
@@ -514,7 +511,6 @@ people:
   - {id: "tony-jay"}
   - {id: "tony-kam"}
   - {id: "john-howland"}
-  - {id: "tse-cheuk-tong"}
   - {id: "ho-ngau"}
   - {id: "mike-parrella"}
   - {id: "chris-heintzman"}
@@ -530,7 +526,6 @@ people:
   - {id: "wong-hop-lui"}
   - {id: "kong-tow"}
   - {id: "dennis-apele"}
-  - {id: "kwong-bon-fu"}
   - {id: "gong-yit-gay"}
   - {id: "cheung-kwok-wah"}
 links:
@@ -546,7 +541,7 @@ links:
   - {teacher: "wong-yan-lam", student: "wong-hong-wing", kind: "disciple", source: "wp-tibetan-white-crane", note: "Founded Hop Gar."}
   - {teacher: "wong-lam-hoi", student: "ng-siu-chung", kind: "disciple", source: "wp-tibetan-white-crane", note: "Founded Bak Hok Pai."}
   - {teacher: "ng-siu-chung", student: "chan-hak-fu", kind: "disciple", source: "wp-tibetan-white-crane", note: "One of the \"Three Fus\", his senior disciples."}
-  - {teacher: "ng-siu-chung", student: "kwong-poon-fu", kind: "disciple", source: "wp-tibetan-white-crane", note: "One of the \"Three Fus\", his senior disciples."}
+  - {teacher: "ng-siu-chung", student: "kwong-bon-fu", kind: "disciple", source: "wp-tibetan-white-crane", note: "One of the \"Three Fus\", his senior disciples."}
   - {teacher: "jyu-chyuhn", student: "chan-tai-san", kind: "disciple", source: "wp-tibetan-white-crane"}
   - {teacher: "wong-yan-lam", student: "ng-yim-ming", kind: "student", source: "wp-tibetan-white-crane", note: "Hop Gar."}
   - {teacher: "wong-hong-wing", student: "ng-yim-ming", kind: "disciple", source: "wp-tibetan-white-crane", note: "Hop Gar; brought it outside mainland China."}
@@ -593,7 +588,7 @@ links:
   - {teacher: "cheuk-tse", student: "steven-nacua", kind: "student", source: "kfm-lama-pai-history", note: "Post 11 by unyma."}
   - {teacher: "choi-yit-gung", student: "lo-wai-keung", kind: "student", source: "kfm-chan-tai-san-stories", note: "Post 1002 by lkfmdc: the post quotes or cites another text."}
   - {teacher: "david-chin", student: "robert-kimes", kind: "student", source: "kfm-my-student-wins-his-first-sanda", note: "Post 5 by htowndragon."}
-  - {teacher: "kwong-poon-fu", student: "vincent-chow", kind: "student", source: "kfm-kung-fu-in-vancouver-b-c", note: "Post 6 by firepalm."}
+  - {teacher: "kwong-bon-fu", student: "vincent-chow", kind: "student", source: "kfm-kung-fu-in-vancouver-b-c", note: "Post 6 by firepalm."}
   - {teacher: "ng-siu-chung", student: "au-wing-nin", kind: "student", source: "kfm-relationships-between-different-southern-sty", note: "Post 39 by jdhowland."}
   - {teacher: "ng-siu-chung", student: "tang-jok-ming", kind: "student", source: "kfm-relationships-between-different-southern-sty", note: "Post 39 by jdhowland."}
   - {teacher: "ng-yim-ming", student: "alexander-polintain", kind: "student", source: "kfm-ng-yim-ming-famous-tibetan-hop", note: "Post 5 by a poster whose name the forum has lost."}
@@ -601,14 +596,12 @@ links:
   - {teacher: "ng-yim-ming", student: "ku-chi-wai", kind: "student", source: "kfm-let-s-talk-about-tibetan-system", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "ng-yim-ming", student: "cliff-lok", kind: "disciple", source: "kfm-lama-style", note: "Post 13 by htowndragon."}
   - {teacher: "ng-yim-ming", student: "george-long", kind: "disciple", source: "kfm-hop-ga-kicks-attn-diego", note: "Post 25 by htowndragon."}
-  - {teacher: "ng-yim-ming", student: "kim-tung", kind: "student", source: "kfm-ng-yim-ming-famous-tibetan-hop", note: "Post 6 by a poster whose name the forum has lost."}
   - {teacher: "wai-lunchoi", student: "jack-soderberg", kind: "student", source: "kfm-wai-lun-choi-s-liu-ho", note: "Post 2 by a poster whose name the forum has lost."}
   - {teacher: "wong-lam-hoi", student: "lei-sing-gon", kind: "disciple", source: "kfm-let-s-talk-about-tibetan-system", note: "Post 7 by a poster whose name the forum has lost."}
   - {teacher: "wong-lam-hoi", student: "leung-ji-hoi", kind: "disciple", source: "kfm-let-s-talk-about-tibetan-system", note: "Post 7 by a poster whose name the forum has lost."}
   - {teacher: "wong-lam-hoi", student: "ng-sek-kai", kind: "disciple", source: "kfm-let-s-talk-about-tibetan-system", note: "Post 7 by a poster whose name the forum has lost."}
   - {teacher: "au-wing-nin", student: "cheuk-tse", kind: "student", source: "kfm-hop-ga-history-confusion-deng-lineage", note: "Post 17 by jdhowland."}
   - {teacher: "chiu-chi-yu", student: "wong-lam-hoi", kind: "student", source: "kfm-lama-pai-history", note: "Post 7 by jdhowland."}
-  - {teacher: "chin-kwok-ching", student: "jason-liao", kind: "student", source: "kfm-what-line-of-clf-is", note: "Post 4 by htowndragon: the poster names their own teacher."}
   - {teacher: "mok-ching-gui", student: "chan-tai-san", kind: "student", source: "kfm-chan-tai-san-stories", note: "Post 123 by lkfmdc."}
   - {teacher: "wong-ching", student: "david-ross", kind: "informal", source: "kfm-lama-hop-ga-resources", note: "Post 15 by lkfmdc: the poster names their own teacher."}
   - {teacher: "fan-chong-yip", student: "tony-galvin", kind: "student", source: "kfm-hop-ga-kicks-attn-diego", note: "Post 30 by htowndragon."}
@@ -644,7 +637,6 @@ links:
   - {teacher: "kenneth-liu-ying-wah", student: "steve-richards", kind: "student", source: "kfm-choih-lei-faht-or-tibetan-lama", note: "Post 7 by Steven_T_Richards: the poster names their own teacher."}
   - {teacher: "lo-wai-keung", student: "parry-fung", kind: "student", source: "kfm-choy-lee-fut-vancouver-founders-dinner", note: "Post 1 by aktionmancer."}
   - {teacher: "marek-klajda", student: "chris-jurak", kind: "student", source: "kfm-ckf-application-clips", note: "Post 179 by taaigihk: the poster names their own teacher."}
-  - {teacher: "sing-lung-lama", student: "wong-yan-lam", kind: "student", source: "kfm-the-interwoven-history-of-hung-ga", note: "Post 15 by Tao-Yin-Lee: given as a line of teachers."}
   - {teacher: "leung-quan", student: "john-cole", kind: "student", source: "kfm-tibetan-kung-fu-styles", note: "Post 41 by a poster whose name the forum has lost."}
   - {teacher: "wong-yan-lam", student: "wong-hon-rong", kind: "student", source: "kfm-jumping-ship", note: "Post 8 by htowndragon."}
   - {teacher: "wong-yan-lam", student: "lee-jing", kind: "student", source: "kfm-what-line-of-clf-is", note: "Post 4 by htowndragon."}
@@ -655,9 +647,8 @@ links:
   - {teacher: "tiet-sim-see", student: "au-wing-nin", kind: "student", source: "kfm-au-wing-nin-s-teachers", note: "Post 1 by jdhowland."}
   - {teacher: "tony-jay", student: "tony-kam", kind: "student", source: "kfm-southern-in-vancouver", note: "Post 11 by a poster whose name the forum has lost."}
   - {teacher: "quentin-fong", student: "john-howland", kind: "student", source: "kfm-what-have-you-seen-felt", note: "Post 28 by jdhowland: the poster names their own teacher."}
-  - {teacher: "tse-cheuk-tong", student: "john-howland", kind: "student", source: "kfm-wite-crane-form-taught-by", note: "Post 20 by jdhowland: the poster names their own teacher."}
-  - {teacher: "ho-ngau", student: "tse-cheuk-tong", kind: "student", source: "kfm-clf-5-wheel-stance", note: "Post 6 by jdhowland."}
-  - {teacher: "tse-cheuk-tong", student: "pat-ling", kind: "student", source: "kfm-clf-stylings", note: "Post 17 by jdhowland."}
+  - {teacher: "cheuk-tse", student: "john-howland", kind: "student", source: "kfm-wite-crane-form-taught-by", note: "Post 20 by jdhowland: the poster names their own teacher."}
+  - {teacher: "ho-ngau", student: "cheuk-tse", kind: "student", source: "kfm-clf-5-wheel-stance", note: "Post 6 by jdhowland."}
   - {teacher: "chan-tai-san", student: "mike-parrella", kind: "student", source: "kfm-chan-tai-san", note: "Post 53 by lkfmdc."}
   - {teacher: "tang-jok-ming", student: "quentin-fong", kind: "student", source: "kfm-lama-pai-hop-gar-bak-hok", note: "Post 122 by jdhowland."}
   - {teacher: "chris-heintzman", student: "veron-webb", kind: "student", source: "kfm-legends-of-kung-fu-2011", note: "Post 82 by GeneChing."}
@@ -665,8 +656,6 @@ links:
   - {teacher: "au-wing-nin", student: "chan-tat-fu", kind: "student", source: "kfm-how-much-hop-ga-is-in", note: "Post 41 by Indrafist."}
   - {teacher: "lam-dai-young", student: "ming-lum", kind: "student", source: "kfm-rip-grandmaster-ming-lum", note: "Post 2 by hskwarrior."}
   - {teacher: "david-rogers", student: "rik-kellerman", kind: "student", source: "kfm-tcma-or-mma", note: "Post 11 by TenTigers: the poster names their own teacher."}
-  - {teacher: "ng-siu-chung", student: "tse-cheuk-tong", kind: "student", source: "kfm-baahk-hok-paai-king-gong", note: "Post 6 by jdhowland."}
-  - {teacher: "au-wing-nin", student: "tse-cheuk-tong", kind: "student", source: "kfm-baahk-hok-paai-king-gong", note: "Post 6 by jdhowland."}
   - {teacher: "au-wing-nin", student: "lo-wing-chung", kind: "disciple", source: "kfm-important-pak-hok-pai-news-given", note: "Post 1 by Yaushifu15."}
   - {teacher: "lok-chee-fu", student: "quentin-fong", kind: "student", source: "kfm-tibetan-white-crane", note: "Post 22 by jdhowland."}
   - {teacher: "luk-chi-fu", student: "luk-chung-mau", kind: "student", source: "kfm-tibetan-white-crane", note: "Post 23 by jdhowland."}
@@ -676,7 +665,8 @@ links:
   - {teacher: "kong-tow", student: "chan-tat-fu", kind: "disciple", source: "kfm-wite-crane-form-taught-by", note: "Post 34 by TauDar."}
   - {teacher: "wong-yan-lam", student: "kong-tow", kind: "disciple", source: "kfm-wite-crane-form-taught-by", note: "Post 34 by TauDar."}
   - {teacher: "cheuk-tse", student: "dennis-apele", kind: "student", source: "kfm-lee-koon-hung-s-fu-mei", note: "Post 25 by lance."}
-  - {teacher: "ng-siu-chung", student: "kwong-bon-fu", kind: "student", source: "kfm-let-s-talk-about-tibetan-system-2", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "choi-yit-gung", student: "gong-yit-gay", kind: "student", source: "kfm-let-s-talk-about-tibetan-system-2", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "gong-yit-gay", student: "tony-jay", kind: "student", source: "kfm-let-s-talk-about-tibetan-system-2", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "cheung-kwok-wah", student: "david-ross", kind: "student", source: "kfm-anyone-in-sydney-australia-interested-in", note: "Post 2 by friday: the poster names their own teacher."}
+  - {teacher: "chan-hak-fu", student: "george-long", kind: "student", source: "kfm-bak-hok-pai", note: "Post 163 by a poster whose name the forum has lost."}
+  - {teacher: "george-long", student: "terry-wisniewski", kind: "student", source: "kfm-bak-hok-pai", note: "Post 163 by a poster whose name the forum has lost."}
