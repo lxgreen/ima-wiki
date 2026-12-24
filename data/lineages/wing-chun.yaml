@@ -1396,6 +1396,11 @@ sources:
     published: "Chiu Lau Kung Fu College, Edmonton, page \"Instructors\", as archived 2023-06-10"
     foundAt: "https://web.archive.org/web/20230610052127/https://chiulau.com/index.php/chiulau-instructors/"
     changes: "Read on 2026-12-24 in a browser (whole page text, archived copy). Facts only; the text stays on the site. The school's lineage line and its three instructors."
+  - id: "masters-chart"
+    title: "中國武藝師傳系統表 (Famous Masters), a chart of teacher lines in baguazhang, taijiquan, xingyiquan, bajiquan and other arts"
+    published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
+    foundAt: "https://www.geocities.ws/echaecha/masters.html"
+    changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1826,11 +1831,11 @@ links:
   - {teacher: "leung-lan-kwai", student: "wong-wah-bo", kind: "legendary", source: "s2", note: "Also: S3, S6. Also: kfm-new-video-master-sifu-fung (Leung Lon Gwai was Yim Wing Chun's godson by the post)."}
   - {teacher: "wong-wah-bo", student: "leung-jan", kind: "student", source: "s2", note: "Also: S4, S6. Judkins: 'reasonable to assume' / plausible but not independently documented [S2][S4]. zh.wikipedia: Leung Jan learned Wing Chun secretly from Wong Wah-bo [S6]."}
   - {teacher: "leung-yee-tai", student: "leung-jan", kind: "student", source: "s2", note: "Also: S4, S6. zh.wikipedia: Leung Jan first learned Qinzhou snake-style hung kuen 欽州蛇形洪拳 from Leung Yee-tai [S6]; Judkins: plausible but not independently documented [S2][S4]."}
-  - {teacher: "leung-jan", student: "chan-wah-shun", kind: "student", source: "s2", note: "Also: S6. Also: cdk-first-wc-school, cdk-wc-history. Also: zhwp-chan-wah-shun, bdbk-chan-wah-shun."}
+  - {teacher: "leung-jan", student: "chan-wah-shun", kind: "student", source: "s2", note: "Also: S6. Also: cdk-first-wc-school, cdk-wc-history. Also: zhwp-chan-wah-shun, bdbk-chan-wah-shun. Also: masters-chart."}
   - {teacher: "leung-jan", student: "leung-bik", kind: "student", source: "s7", note: "Family. Son. Family. Also: bdbk-leung-bik (his eldest son)."}
-  - {teacher: "chan-wah-shun", student: "ng-chung-so", kind: "student", source: "s5", note: "Senior student. Also: zhwp-chan-wah-shun, bdbk-ng-chung-so."}
+  - {teacher: "chan-wah-shun", student: "ng-chung-so", kind: "student", source: "s5", note: "Senior student. Also: zhwp-chan-wah-shun, bdbk-ng-chung-so. Also: masters-chart."}
   - {teacher: "chan-wah-shun", student: "chan-yiu-min", kind: "student", source: "s6", note: "Family. Son. Family. Also: zhwp-chan-wah-shun, bdbk-chan-wah-shun (his son)."}
-  - {teacher: "chan-wah-shun", student: "ip-man", kind: "disciple", source: "s2", note: "Also: S5. Started about age 9 or 13 [S5]. Also: cdk-wc-history (his final disciple). Also: zhwp-ip-man, zhwp-chan-wah-shun (from 1906, his last student)."}
+  - {teacher: "chan-wah-shun", student: "ip-man", kind: "disciple", source: "s2", note: "Also: S5. Started about age 9 or 13 [S5]. Also: cdk-wc-history (his final disciple). Also: zhwp-ip-man, zhwp-chan-wah-shun (from 1906, his last student). Also: masters-chart."}
   - {teacher: "ng-chung-so", student: "ip-man", kind: "student", source: "s5", note: "Ip Man learned most of his skill from him per en.wikipedia. Also: zhwp-ip-man, bdbk-ng-chung-so."}
   - {teacher: "leung-bik", student: "ip-man", kind: "student", source: "s5", note: "Also: S7. In Hong Kong. Also: bdbk-leung-bik (from 1908), zhwp-ip-man (from 1909, in Hong Kong)."}
   - {teacher: "ip-man", student: "leung-sheung", kind: "student", source: "s3", note: "Also: S5. Also: bdbk-leung-sheung (his first student in Hong Kong, 1950)."}
@@ -1839,8 +1844,8 @@ links:
   - {teacher: "ip-man", student: "ho-kam-ming", kind: "student", source: "s3", note: "Also: S5. Also: bdbk-ho-kam-ming."}
   - {teacher: "ip-man", student: "lo-man-kam", kind: "student", source: "s3", note: "Also: S5. Also: bdbk-lo-man-kam (his nephew)."}
   - {teacher: "ip-man", student: "wong-shun-leung", kind: "student", source: "s3", note: "Also: S5. Also: bdbk-wong-shun-leung (from 1953)."}
-  - {teacher: "ip-man", student: "william-cheung", kind: "student", source: "s3", note: "Also: S5."}
-  - {teacher: "ip-man", student: "bruce-lee", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun (taught for less than three years, as a teenager). Also: zhwp-ip-man."}
+  - {teacher: "ip-man", student: "william-cheung", kind: "student", source: "s3", note: "Also: S5. Also: masters-chart."}
+  - {teacher: "ip-man", student: "bruce-lee", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun (taught for less than three years, as a teenager). Also: zhwp-ip-man. Also: masters-chart."}
   - {teacher: "wong-shun-leung", student: "bruce-lee", kind: "student", source: "s1", note: "Bruce Lee was taught mainly by Wong Shun-leung."}
   - {teacher: "ip-man", student: "victor-kan", kind: "student", source: "s3", note: "Also: S5."}
   - {teacher: "ip-man", student: "hawkins-cheung", kind: "student", source: "s3", note: "Also: S5. Also: cdk-hawkins-cheung (about 1954-1959 and 1962-1972)."}
@@ -1848,7 +1853,7 @@ links:
   - {teacher: "ip-man", student: "leung-ting", kind: "student", source: "s3", note: "Also: S5. Also: cdk-wing-chun. Also: bdbk-leung-ting (his closing disciple)."}
   - {teacher: "ip-man", student: "jiu-wan", kind: "disciple", source: "s3", note: "Also: S5. Also: bdbk-jiu-wan, zhwp-ip-man (his only indoor disciple, by Chinese Wikipedia)."}
   - {teacher: "ip-man", student: "ip-chun", kind: "student", source: "s2", note: "Family. Also: S3, S5. Eldest son; joined him in Hong Kong in 1962 [S2][S5]."}
-  - {teacher: "ip-man", student: "ip-ching", kind: "student", source: "s2", note: "Family. Also: S3, S5. Son; joined him in Hong Kong in 1962 [S2][S5]. Family. Also: bdbk-ip-ching (from 1943)."}
+  - {teacher: "ip-man", student: "ip-ching", kind: "student", source: "s2", note: "Family. Also: S3, S5. Son; joined him in Hong Kong in 1962 [S2][S5]. Family. Also: bdbk-ip-ching (from 1943). Also: masters-chart."}
   - {teacher: "ng-chung-so", student: "yiu-choi", kind: "student", source: "s6", note: "Also: kfm-yiu-choi (for a decade). Also: zhwp-yiu-choi, bdbk-yiu-choi. Also: kfm-nice-version-of-vinh-xuan (Chum Kiu)."}
   - {teacher: "ng-chung-so", student: "yuen-kay-san", kind: "uncertain", source: "s6", note: "Disputed. Differing accounts: zh.wikipedia has him learn from Ng Chung-so and also names Fok Bo-chuen and Fung Siu-ching [S6]; en.wikipedia names only those two as his teachers [S3]."}
   - {teacher: "fok-bo-chuen", student: "yuen-kay-san", kind: "uncertain", source: "s3", note: "Disputed. en.wikipedia [S3]. zh.wikipedia has both: Fok Bo-chuen passed the art to Yuen, and in another passage Yuen and Yiu Choi learn from Ng Chung-so [S6]. Also: bdbk-yuen-kay-san, zhwp-wing-chun."}

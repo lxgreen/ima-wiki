@@ -40,18 +40,18 @@ claims:
   - {teacher: {id: yin-yuzhang}, student: {name: "Wang Jingshan", hanzi: "王景山"}, kind: informal, source: masters-chart}
   - {teacher: {id: yin-fu}, student: {name: "Yin Jinyu", hanzi: "尹金玉"}, kind: student, source: masters-chart}
   - {teacher: {name: "Yin Jinyu", hanzi: "尹金玉"}, student: {name: "He Jinkui", hanzi: "何金魁"}, kind: informal, source: masters-chart}
-  - {teacher: {id: yin-fu}, student: {name: "Yang Junfeng", hanzi: "楊俊峰"}, kind: student, source: masters-chart}
+  - {teacher: {id: yin-fu}, student: {id: yang-junfeng}, kind: student, source: masters-chart}
   - {teacher: {id: yin-fu}, student: {id: ma-gui}, kind: student, source: masters-chart}
   - {teacher: {id: ma-gui}, student: {name: "He Jinkui", hanzi: "何金魁"}, kind: informal, source: masters-chart}
   - {teacher: {id: ma-gui}, student: {id: fu-zhensong}, kind: informal, note: "the chart prints 傅震嵩", source: masters-chart}
-  - {teacher: {id: ma-gui}, student: {name: "Liu Hongjie", hanzi: "劉洪傑"}, kind: informal, source: masters-chart}
+  - {teacher: {id: ma-gui}, student: {id: liu-hongjie}, kind: informal, note: "the chart prints 劉洪傑", source: masters-chart}
   - {teacher: {id: yin-fu}, student: {id: ju-qingyuan}, kind: student, source: masters-chart}
   - {teacher: {id: yin-fu}, student: {id: li-yongqing}, kind: student, source: masters-chart}
   - {teacher: {id: yin-fu}, student: {id: ma-shiqing}, kind: student, source: masters-chart}
-  - {teacher: {id: yin-fu}, student: {name: "He Jinkui", hanzi: "何金魁"}, kind: student, source: masters-chart}
-  - {teacher: {name: "He Jinkui", hanzi: "何金魁"}, student: {id: he-zhongqi}, kind: student, source: masters-chart}
+  - {teacher: {id: yin-fu}, student: {id: he-jinkui}, kind: student, note: "the chart prints 何金魁", source: masters-chart}
+  - {teacher: {id: he-jinkui}, student: {id: he-zhongqi}, kind: student, note: "the chart prints 何金魁", source: masters-chart}
   - {teacher: {id: yin-fu}, student: {id: men-baozhen}, kind: student, source: masters-chart}
-  - {teacher: {id: men-baozhen}, student: {name: "Xie Peiqi", hanzi: "解佩啟"}, kind: student, source: masters-chart}
+  - {teacher: {id: men-baozhen}, student: {id: xie-peiqi}, kind: student, note: "the chart prints 解佩啟", source: masters-chart}
   - {teacher: {name: "Xie Peiqi", hanzi: "解佩啟"}, student: {name: "He Jingbao", hanzi: "何靜寶"}, kind: student, source: masters-chart}
   - {teacher: {id: men-baozhen}, student: {name: "Wang Jingshan", hanzi: "王景山"}, kind: student, source: masters-chart}
   - {teacher: {name: "Wang Jingshan", hanzi: "王景山"}, student: {name: "Liu Yongchun", hanzi: "劉永椿"}, kind: student, source: masters-chart}
@@ -63,7 +63,7 @@ claims:
   - {teacher: {id: yin-fu}, student: {id: gong-baoshan}, kind: student, source: masters-chart}
   - {teacher: {id: gong-baoshan}, student: {name: "Gong Maoyi", hanzi: "宮茂一"}, kind: student, source: masters-chart}
   - {teacher: {id: gong-baoshan}, student: {name: "Gong Zhenshan", hanzi: "宮震山"}, kind: student, source: masters-chart}
-  - {teacher: {id: gong-baoshan}, student: {name: "Gong Tuzi", hanzi: "宮禿子"}, kind: student, source: masters-chart}
+  - {teacher: {id: gong-baoshan}, student: {id: gong-tuzi}, kind: student, note: "the chart prints 宮禿子", source: masters-chart}
   - {teacher: {id: gong-baoshan}, student: {name: "Gong Boran", hanzi: "宮伯然"}, kind: student, source: masters-chart}
   - {teacher: {id: gong-baoshan}, student: {name: "Gong Shuan", hanzi: "宮拴"}, kind: student, source: masters-chart}
   - {teacher: {id: yin-fu}, student: {id: gong-baotian}, kind: student, source: masters-chart}
@@ -92,7 +92,7 @@ claims:
   - {teacher: {id: liu-yunqiao}, student: {id: xu-ji}, kind: student, source: masters-chart}
   - {teacher: {id: dong-haichuan}, student: {id: cheng-tinghua}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: cheng-youlong}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-youlong}, student: {name: "Liu Hongjie", hanzi: "劉洪傑"}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-youlong}, student: {id: liu-hongjie}, kind: student, note: "the chart prints 劉洪傑", source: masters-chart}
   - {teacher: {name: "Liu Hongjie", hanzi: "劉洪傑"}, student: {name: "Bai Hua", hanzi: "白樺"}, kind: student, source: masters-chart}
   - {teacher: {name: "Liu Hongjie", hanzi: "劉洪傑"}, student: {name: "Fan Qinren", hanzi: "范親仁"}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-youlong}, student: {name: "Chen Banling", hanzi: "陳伴嶺"}, kind: student, source: masters-chart}
@@ -102,36 +102,36 @@ claims:
   - {teacher: {id: cheng-tinghua}, student: {id: sun-lutang}, kind: student, source: masters-chart}
   - {teacher: {id: sun-lutang}, student: {id: fu-zhensong}, kind: student, note: "the chart prints 傅震嵩", source: masters-chart}
   - {teacher: {id: fu-zhensong}, student: {id: lin-chaozhen}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Liu Bin", hanzi: "劉斌"}, kind: student, source: masters-chart}
-  - {teacher: {name: "Liu Bin", hanzi: "劉斌"}, student: {name: "Liu Xinghan", hanzi: "劉興漢"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Yang Mingshan", hanzi: "楊明山"}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: liu-bin}, kind: student, source: masters-chart}
+  - {teacher: {id: liu-bin}, student: {id: liu-xinghan}, kind: student, note: "the chart prints 劉興漢", source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: yang-mingshan}, kind: student, note: "the chart prints 楊明山", source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: li-wenbiao}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Zhang Yongde", hanzi: "張永德"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Ji Fengxiang", hanzi: "姬鳳祥"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Liu Zhenzong", hanzi: "劉振宗"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Wang Danlin", hanzi: "王丹林"}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: zhang-yongde}, kind: student, note: "the chart prints 張永德", source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: ji-fengxiang}, kind: student, note: "the chart prints 姬鳳祥", source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: liu-zhenzong}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: wang-danlin}, kind: student, note: "the chart prints 王丹林", source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: feng-junyi}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Zhang Yukui", hanzi: "張玉奎"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Guo Fengde", hanzi: "郭鳳德"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Cui Zhenxi", hanzi: "崔振喜"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Zhang Chengfa", hanzi: "張承發"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Zhou Xiang", hanzi: "周祥"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Li Haoting", hanzi: "李豪庭"}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: zhang-yukui}, kind: student, note: "the chart prints 張玉奎", source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: guo-fengde}, kind: student, note: "the chart prints 郭鳳德", source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: cui-zhenxi}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: zhang-chengfa}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: zhou-xiang}, kind: student, note: "the chart prints 周祥", source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: li-haoting}, kind: student, note: "the chart prints 李豪庭", source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {name: "Li Tiezhong", hanzi: "李鐵中"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Chen Mao", hanzi: "陳茂"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Li Hanzhang", hanzi: "李漢章"}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Guan Lingfeng", hanzi: "關岭峰"}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: chen-mao}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: li-hanzhang}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: guan-lingfeng}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: gao-yisheng}, kind: student, source: masters-chart}
-  - {teacher: {id: gao-yisheng}, student: {name: "Liu Fengcai", hanzi: "劉鳳彩"}, kind: student, source: masters-chart}
+  - {teacher: {id: gao-yisheng}, student: {id: liu-fengcai}, kind: student, note: "the chart prints 劉鳳彩", source: masters-chart}
   - {teacher: {id: gao-yisheng}, student: {id: zhang-junfeng}, kind: student, source: masters-chart}
   - {teacher: {id: gao-yisheng}, student: {id: he-kecai}, kind: student, source: masters-chart}
   - {teacher: {id: gao-yisheng}, student: {id: wu-mengxia}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "He Jinkui", hanzi: "何金奎"}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: he-jinkui}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {name: "Jin Mengrui", hanzi: "金夢瑞"}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: jiang-xinshan}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: guo-zhushan}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: cheng-yousheng}, kind: student, source: masters-chart}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Hu Fengyang", hanzi: "胡鳳陽"}, kind: student, source: masters-chart}
+  - {teacher: {id: cheng-tinghua}, student: {id: hu-fengyang}, kind: student, source: masters-chart}
   - {teacher: {id: cheng-tinghua}, student: {id: zhou-yuxiang}, kind: student, source: masters-chart}
   - {teacher: {id: zhou-yuxiang}, student: {id: gao-yisheng}, kind: student, source: masters-chart}
   - {teacher: {id: dong-haichuan}, student: {id: shi-jidong}, kind: student, note: "the chart prints 史紀棟", source: masters-chart}
@@ -143,10 +143,10 @@ claims:
   - {teacher: {id: li-ziming}, student: {id: ma-chuanxu}, kind: student, source: masters-chart}
   - {teacher: {id: li-ziming}, student: {id: sui-yunjiang}, kind: student, source: masters-chart}
   - {teacher: {id: li-ziming}, student: {name: "Vincent Black"}, kind: student, source: masters-chart}
-  - {teacher: {id: li-ziming}, student: {name: "佐藤金兵衛"}, kind: student, source: masters-chart}
+  - {teacher: {id: li-ziming}, student: {id: sato-kinbei}, kind: student, source: masters-chart}
   - {teacher: {name: "佐藤金兵衛"}, student: {name: "佐藤千鶴子"}, kind: student, source: masters-chart}
   - {teacher: {id: liang-zhenpu}, student: {id: tian-jinfeng}, kind: student, source: masters-chart}
-  - {teacher: {id: liang-zhenpu}, student: {name: "Li Tongtai", hanzi: "李通泰"}, kind: student, source: masters-chart}
+  - {teacher: {id: liang-zhenpu}, student: {id: li-tongtai}, kind: student, source: masters-chart}
   - {teacher: {id: liang-zhenpu}, student: {name: "Fu Zhenlun", hanzi: "傅振倫"}, kind: student, source: masters-chart}
   - {teacher: {id: dong-haichuan}, student: {id: zhang-zhankui}, kind: student, source: masters-chart}
   - {teacher: {id: zhang-zhankui}, student: {id: han-muxia}, kind: student, source: masters-chart}
@@ -155,10 +155,10 @@ claims:
   - {teacher: {id: zhang-zhankui}, student: {id: zhao-daoxin}, kind: student, source: masters-chart}
   - {teacher: {id: zhang-zhankui}, student: {id: wang-shujin}, kind: student, source: masters-chart}
   - {teacher: {id: wang-shujin}, student: {id: wang-fulai}, kind: student, source: masters-chart}
-  - {teacher: {id: wang-shujin}, student: {name: "地曳秀峰"}, kind: student, source: masters-chart}
+  - {teacher: {id: wang-shujin}, student: {id: hidemine-jibiki}, kind: student, source: masters-chart}
   - {teacher: {id: dong-haichuan}, student: {id: liu-dekuan}, kind: student, source: masters-chart}
   - {teacher: {id: dong-haichuan}, student: {id: song-changrong}, kind: student, source: masters-chart}
-  - {teacher: {id: song-changrong}, student: {name: "Zhao Yanrong", hanzi: "趙彥榮"}, kind: student, source: masters-chart}
+  - {teacher: {id: song-changrong}, student: {id: zhao-yanrong}, kind: student, note: "the chart prints 趙彥榮", source: masters-chart}
   - {teacher: {id: song-changrong}, student: {id: gao-yisheng}, kind: student, source: masters-chart}
   - {teacher: {id: dong-haichuan}, student: {id: song-yongxiang}, kind: student, source: masters-chart}
   - {teacher: {id: dong-haichuan}, student: {id: wei-jixiang}, kind: student, source: masters-chart}
@@ -178,9 +178,9 @@ claims:
   - {teacher: {id: chen-gengyun}, student: {id: chen-yanxi}, kind: student, source: masters-chart}
   - {teacher: {id: chen-yanxi}, student: {id: chen-fake}, kind: student, source: masters-chart}
   - {teacher: {id: chen-fake}, student: {id: chen-zhaokui}, kind: student, source: masters-chart}
-  - {teacher: {id: chen-zhaokui}, student: {name: "Zhou Yuanlong", hanzi: "周元龍"}, kind: student, source: masters-chart}
-  - {teacher: {id: chen-fake}, student: {name: "Chen Zhaoxu", hanzi: "陳照旭"}, kind: student, source: masters-chart}
-  - {teacher: {name: "Chen Zhaoxu", hanzi: "陳照旭"}, student: {id: chen-xiaowang}, kind: student, source: masters-chart}
+  - {teacher: {id: chen-zhaokui}, student: {id: zhou-yuanlong}, kind: student, note: "the chart prints 周元龍", source: masters-chart}
+  - {teacher: {id: chen-fake}, student: {id: chen-zhaoxu}, kind: student, source: masters-chart}
+  - {teacher: {id: chen-zhaoxu}, student: {id: chen-xiaowang}, kind: student, source: masters-chart}
   - {teacher: {id: chen-fake}, student: {id: hong-junsheng}, kind: student, source: masters-chart}
   - {teacher: {id: chen-fake}, student: {id: tian-xiuchen}, kind: student, source: masters-chart}
   - {teacher: {id: chen-fake}, student: {id: feng-zhiqiang}, kind: student, source: masters-chart}
@@ -188,7 +188,7 @@ claims:
   - {teacher: {name: "Chen Yannian", hanzi: "陳延年"}, student: {name: "Chen Dengke", hanzi: "陳登科"}, kind: student, source: masters-chart}
   - {teacher: {name: "Chen Dengke", hanzi: "陳登科"}, student: {name: "Chen Zhaohai", hanzi: "陳照海"}, kind: student, source: masters-chart}
   - {teacher: {name: "Chen Dengke", hanzi: "陳登科"}, student: {name: "Chen Zhaopu", hanzi: "陳照普"}, kind: student, source: masters-chart}
-  - {teacher: {name: "Chen Dengke", hanzi: "陳登科"}, student: {id: chen-zhaopi}, kind: student, source: masters-chart}
+  - {teacher: {id: chen-dengke}, student: {id: chen-zhaopi}, kind: student, source: masters-chart}
   - {teacher: {id: chen-zhaopi}, student: {id: wang-xian}, kind: student, source: masters-chart}
   - {teacher: {id: chen-zhaopi}, student: {id: zhu-tiancai}, kind: student, source: masters-chart}
   - {teacher: {id: chen-zhaopi}, student: {id: chen-zhenglei}, kind: student, source: masters-chart}
@@ -204,7 +204,7 @@ claims:
   - {teacher: {id: yang-luchan}, student: {id: yang-banhou}, kind: student, note: "the chart prints 楊鈺", source: masters-chart}
   - {teacher: {id: yang-banhou}, student: {name: "Quan You", hanzi: "全佑"}, kind: student, source: masters-chart}
   - {teacher: {name: "Quan You", hanzi: "全佑"}, student: {id: wu-jianquan}, kind: student, source: masters-chart}
-  - {teacher: {id: wu-jianquan}, student: {name: "Liu Hongjie", hanzi: "劉洪傑"}, kind: student, source: masters-chart}
+  - {teacher: {id: wu-jianquan}, student: {id: liu-hongjie}, kind: student, note: "the chart prints 劉洪傑", source: masters-chart}
   - {teacher: {id: yang-banhou}, student: {id: niu-lianyuan}, kind: student, source: masters-chart}
   - {teacher: {id: niu-lianyuan}, student: {id: wu-mengxia}, kind: student, source: masters-chart}
   - {teacher: {id: yang-luchan}, student: {id: yang-jianhou}, kind: student, note: "the chart prints 楊鑒", source: masters-chart}
@@ -214,14 +214,14 @@ claims:
   - {teacher: {id: yang-chengfu}, student: {id: yang-shouzhong}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: yang-zhenji}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: yang-zhenduo}, kind: student, source: masters-chart}
-  - {teacher: {id: yang-chengfu}, student: {name: "Yang Zhenguo", hanzi: "楊振國"}, kind: student, source: masters-chart}
+  - {teacher: {id: yang-chengfu}, student: {id: yang-zhenguo}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: chen-weiming}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: cui-yishi}, kind: student, source: masters-chart}
   - {teacher: {id: cui-yishi}, student: {name: "Cui Xiuchen", hanzi: "崔秀辰"}, kind: student, source: masters-chart}
-  - {teacher: {id: cui-yishi}, student: {name: "Cui Zhongsan", hanzi: "崔仲三"}, kind: student, source: masters-chart}
+  - {teacher: {id: cui-yishi}, student: {id: cui-zhongsan}, kind: student, source: masters-chart}
   - {teacher: {id: cui-yishi}, student: {name: "Zhang Yongtao", hanzi: "張勇濤"}, kind: student, source: masters-chart}
   - {teacher: {id: cui-yishi}, student: {name: "Ji Liangchen", hanzi: "吉良晨"}, kind: student, source: masters-chart}
-  - {teacher: {id: cui-yishi}, student: {name: "Liu Gaoming", hanzi: "劉高明"}, kind: student, source: masters-chart}
+  - {teacher: {id: cui-yishi}, student: {id: liu-gaoming}, kind: student, note: "the chart prints 劉高明", source: masters-chart}
   - {teacher: {name: "Liu Gaoming", hanzi: "劉高明"}, student: {name: "Bai Shuping", hanzi: "白淑萍"}, kind: student, source: masters-chart}
   - {teacher: {id: cui-yishi}, student: {name: "Wu Wenkao", hanzi: "吳文考"}, kind: student, source: masters-chart}
   - {teacher: {id: cui-yishi}, student: {name: "Yin Jianni", hanzi: "殷建尼"}, kind: student, source: masters-chart}
@@ -243,13 +243,13 @@ claims:
   - {teacher: {id: cui-yishi}, student: {name: "Teng Maotong", hanzi: "騰茂桐"}, kind: student, source: masters-chart}
   - {teacher: {id: cui-yishi}, student: {name: "Wang Shouli", hanzi: "王守禮"}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: zheng-manqing}, kind: student, source: masters-chart}
-  - {teacher: {id: yang-chengfu}, student: {name: "Xu Yusheng", hanzi: "許禹生"}, kind: student, source: masters-chart}
+  - {teacher: {id: yang-chengfu}, student: {id: xu-yusheng}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: cheng-youlong}, kind: informal, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: fu-zhongwen}, kind: student, source: masters-chart}
   - {teacher: {id: fu-zhongwen}, student: {name: "Zhou Yuanlong", hanzi: "周元龍"}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: dong-yingjie}, kind: student, source: masters-chart}
   - {teacher: {id: yang-chengfu}, student: {id: chu-guiting}, kind: student, source: masters-chart}
-  - {teacher: {id: yang-chengfu}, student: {name: "Lü Dianchen", hanzi: "呂殿臣"}, kind: student, source: masters-chart}
+  - {teacher: {id: yang-chengfu}, student: {id: lu-dianchen}, kind: student, source: masters-chart}
   - {teacher: {id: yang-jianhou}, student: {id: liu-dekuan}, kind: student, source: masters-chart}
   - {teacher: {id: chen-changxing}, student: {name: "Chen Youheng", hanzi: "陳有恆"}, kind: student, source: masters-chart}
   - {teacher: {name: "Chen Youheng", hanzi: "陳有恆"}, student: {name: "Chen Boshen", hanzi: "陳伯甡"}, kind: student, source: masters-chart}
@@ -270,26 +270,26 @@ claims:
   - {teacher: {id: sun-lutang}, student: {id: fu-zhensong}, kind: student, note: "the chart prints 傅震嵩", source: masters-chart}
   - {teacher: {id: ji-longfeng}, student: {id: cao-jiwu}, kind: student, note: "the chart prints 曹繼武", source: masters-chart}
   - {teacher: {id: cao-jiwu}, student: {id: dai-longbang}, kind: student, source: masters-chart}
-  - {teacher: {id: dai-longbang}, student: {name: "Dai Wenliang", hanzi: "戴文量"}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-longbang}, student: {id: dai-dalu}, kind: student, note: "the chart prints 戴文量", source: masters-chart}
   - {teacher: {name: "Dai Wenliang", hanzi: "戴文量"}, student: {id: dai-liangdong}, kind: student, source: masters-chart}
   - {teacher: {id: dai-liangdong}, student: {id: dai-hongxun}, kind: student, source: masters-chart}
   - {teacher: {id: dai-liangdong}, student: {id: dai-kui}, kind: student, source: masters-chart}
-  - {teacher: {id: dai-kui}, student: {name: "Yue Yunzhong", hanzi: "岳蘊忠"}, kind: student, source: masters-chart}
-  - {teacher: {id: dai-kui}, student: {name: "Wang Buchang", hanzi: "王步昌"}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-kui}, student: {id: yue-yunzhong}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-kui}, student: {id: wang-buchang}, kind: student, note: "the chart prints 王步昌", source: masters-chart}
   - {teacher: {id: dai-kui}, student: {id: wang-yinghai}, kind: student, source: masters-chart}
   - {teacher: {id: wang-yinghai}, student: {name: "北西勝海"}, kind: student, source: masters-chart}
-  - {teacher: {id: dai-kui}, student: {name: "Shi Xiongba", hanzi: "史雄霸"}, kind: student, source: masters-chart}
-  - {teacher: {id: dai-kui}, student: {name: "Guo Yingtian", hanzi: "郭應天"}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-kui}, student: {id: shi-xiongba}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-kui}, student: {id: guo-yingtian}, kind: student, note: "the chart prints 郭應天", source: masters-chart}
   - {teacher: {id: dai-kui}, student: {id: ma-erniu}, kind: student, source: masters-chart}
   - {teacher: {id: dai-kui}, student: {id: duan-xifu}, kind: student, source: masters-chart}
-  - {teacher: {id: dai-kui}, student: {name: "Gao Shengzhen", hanzi: "高昇禎"}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-kui}, student: {id: gao-shengzhen}, kind: student, source: masters-chart}
   - {teacher: {id: dai-kui}, student: {name: "Liu Hongyuan", hanzi: "柳洪元"}, kind: student, source: masters-chart}
-  - {teacher: {id: dai-kui}, student: {name: "Ren Dahua", hanzi: "任大華"}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-kui}, student: {id: ren-dahua}, kind: student, note: "the chart prints 任大華", source: masters-chart}
   - {teacher: {name: "Dai Wenliang", hanzi: "戴文量"}, student: {name: "Peng Tingchun", hanzi: "彭庭春"}, kind: student, source: masters-chart}
   - {teacher: {name: "Peng Tingchun", hanzi: "彭庭春"}, student: {id: hu-yaozhen}, kind: student, source: masters-chart}
   - {teacher: {id: hu-yaozhen}, student: {id: feng-zhiqiang}, kind: student, source: masters-chart}
   - {teacher: {name: "Dai Wenliang", hanzi: "戴文量"}, student: {name: "Dai Wenxun", hanzi: "戴文勛"}, kind: student, source: masters-chart}
-  - {teacher: {name: "Dai Wenxun", hanzi: "戴文勛"}, student: {id: dai-wuchang}, kind: student, source: masters-chart}
+  - {teacher: {id: dai-erlu}, student: {id: dai-wuchang}, kind: student, note: "the chart prints 戴文勛", source: masters-chart}
   - {teacher: {name: "Dai Wenxun", hanzi: "戴文勛"}, student: {id: guo-weihan}, kind: student, source: masters-chart}
   - {teacher: {name: "Dai Wenliang", hanzi: "戴文量"}, student: {id: ma-xueli}, kind: student, source: masters-chart}
   - {teacher: {id: dai-longbang}, student: {id: li-luoneng}, kind: student, note: "the chart prints 李能然", source: masters-chart}
@@ -298,8 +298,8 @@ claims:
   - {teacher: {id: li-luoneng}, student: {id: bai-xiyuan}, kind: student, source: masters-chart}
   - {teacher: {id: li-luoneng}, student: {id: liu-qilan}, kind: student, source: masters-chart}
   - {teacher: {id: liu-qilan}, student: {id: liu-wenhua}, kind: student, source: masters-chart}
-  - {teacher: {id: liu-qilan}, student: {name: "Liu Jintang", hanzi: "劉錦堂"}, kind: student, source: masters-chart}
-  - {teacher: {id: liu-qilan}, student: {name: "Liu Rongtang", hanzi: "劉榮堂"}, kind: student, source: masters-chart}
+  - {teacher: {id: liu-qilan}, student: {id: liu-jintang}, kind: student, note: "the chart prints 劉錦堂", source: masters-chart}
+  - {teacher: {id: liu-qilan}, student: {id: liu-rongtang}, kind: student, note: "the chart prints 劉榮堂", source: masters-chart}
   - {teacher: {id: liu-qilan}, student: {id: wang-fuyuan}, kind: student, source: masters-chart}
   - {teacher: {id: wang-fuyuan}, student: {id: wang-jiwu}, kind: student, source: masters-chart}
   - {teacher: {id: wang-fuyuan}, student: {name: "Peng Yingxi", hanzi: "彭映璽"}, kind: student, source: masters-chart}
@@ -308,8 +308,8 @@ claims:
   - {teacher: {id: liu-qilan}, student: {id: li-cunyi}, kind: student, source: masters-chart}
   - {teacher: {id: li-cunyi}, student: {id: shang-yunxiang}, kind: student, source: masters-chart}
   - {teacher: {id: shang-yunxiang}, student: {name: "Shang Yirong", hanzi: "尚義蓉"}, kind: student, source: masters-chart}
-  - {teacher: {id: shang-yunxiang}, student: {name: "Chen Zijiang", hanzi: "陳子江"}, kind: student, source: masters-chart}
-  - {teacher: {id: shang-yunxiang}, student: {name: "Xu Xiaoyu", hanzi: "許笑羽"}, kind: student, source: masters-chart}
+  - {teacher: {id: shang-yunxiang}, student: {id: chen-zijiang}, kind: student, source: masters-chart}
+  - {teacher: {id: shang-yunxiang}, student: {id: xu-xiaoyu}, kind: student, source: masters-chart}
   - {teacher: {id: shang-yunxiang}, student: {name: "Wang Fengzhang", hanzi: "王鳳章"}, kind: student, source: masters-chart}
   - {teacher: {id: shang-yunxiang}, student: {name: "Gao Xiuting", hanzi: "高秀亭"}, kind: student, source: masters-chart}
   - {teacher: {id: shang-yunxiang}, student: {id: li-wenbin}, kind: student, source: masters-chart}
@@ -327,11 +327,11 @@ claims:
   - {teacher: {id: li-wenting}, student: {name: "Li Chunbo", hanzi: "李春博"}, kind: student, source: masters-chart}
   - {teacher: {id: li-wenting}, student: {name: "Li Chunfang", hanzi: "李春防"}, kind: student, source: masters-chart}
   - {teacher: {id: li-cunyi}, student: {id: li-yueting}, kind: student, source: masters-chart}
-  - {teacher: {id: li-cunyi}, student: {name: "Huang Bainian", hanzi: "黃柏年"}, kind: student, source: masters-chart}
-  - {teacher: {id: li-cunyi}, student: {name: "Ma Yutang", hanzi: "馬玉堂"}, kind: student, source: masters-chart}
+  - {teacher: {id: li-cunyi}, student: {id: huang-bonian}, kind: student, source: masters-chart}
+  - {teacher: {id: li-cunyi}, student: {id: ma-yutang}, kind: student, source: masters-chart}
   - {teacher: {id: li-cunyi}, student: {id: zhou-yuxiang}, kind: student, source: masters-chart}
-  - {teacher: {id: li-cunyi}, student: {name: "Li Yunshan", hanzi: "李雲山"}, kind: student, source: masters-chart}
-  - {teacher: {name: "Li Yunshan", hanzi: "李雲山"}, student: {name: "Li Jianqiu", hanzi: "李劍秋"}, kind: student, source: masters-chart}
+  - {teacher: {id: li-cunyi}, student: {id: li-yunshan}, kind: student, source: masters-chart}
+  - {teacher: {id: li-yunshan}, student: {id: li-jianqiu}, kind: student, source: masters-chart}
   - {teacher: {name: "Li Jianqiu", hanzi: "李劍秋"}, student: {name: "Liu Hongjie", hanzi: "劉洪傑"}, kind: student, source: masters-chart}
   - {teacher: {name: "Li Yunshan", hanzi: "李雲山"}, student: {name: "Zhu Guofu", hanzi: "朱國福"}, kind: student, source: masters-chart}
   - {teacher: {name: "Li Yunshan", hanzi: "李雲山"}, student: {name: "Zhu Guozhai", hanzi: "朱國債"}, kind: student, source: masters-chart}
@@ -341,7 +341,7 @@ claims:
   - {teacher: {id: liu-qilan}, student: {id: geng-jishan}, kind: student, source: masters-chart}
   - {teacher: {id: geng-jishan}, student: {id: geng-xiaguang}, kind: student, source: masters-chart}
   - {teacher: {id: geng-xiaguang}, student: {id: geng-defu}, kind: student, source: masters-chart}
-  - {teacher: {id: geng-jishan}, student: {name: "Liu Caichen", hanzi: "劉彩臣"}, kind: student, source: masters-chart}
+  - {teacher: {id: geng-jishan}, student: {id: liu-caichen}, kind: student, source: masters-chart}
   - {teacher: {name: "Liu Caichen", hanzi: "劉彩臣"}, student: {name: "Liu Qingquan", hanzi: "劉清泉"}, kind: student, source: masters-chart}
   - {teacher: {id: geng-jishan}, student: {id: teng-yun-feng}, kind: student, source: masters-chart}
   - {teacher: {id: teng-yun-feng}, student: {name: "Deng Wenying", hanzi: "鄧文英"}, kind: student, source: masters-chart}
@@ -356,7 +356,7 @@ claims:
   - {teacher: {id: wu-zizhen}, student: {name: "Zang Yuhe", hanzi: "臧玉和"}, kind: student, source: masters-chart}
   - {teacher: {id: teng-yun-feng}, student: {name: "Li Gang", hanzi: "李綱"}, kind: student, source: masters-chart}
   - {teacher: {id: teng-yun-feng}, student: {name: "Zhang Wenyuan", hanzi: "張文元"}, kind: student, source: masters-chart}
-  - {teacher: {id: geng-jishan}, student: {name: "Zhao Dexiang", hanzi: "趙德祥"}, kind: student, source: masters-chart}
+  - {teacher: {id: geng-jishan}, student: {id: zhao-dexiang}, kind: student, source: masters-chart}
   - {teacher: {id: liu-qilan}, student: {id: zhou-mingtai}, kind: student, source: masters-chart}
   - {teacher: {id: liu-qilan}, student: {id: liu-fengchun}, kind: student, source: masters-chart}
   - {teacher: {id: liu-qilan}, student: {name: "Tian Jingjie", hanzi: "田靜杰"}, kind: student, source: masters-chart}
@@ -367,9 +367,9 @@ claims:
   - {teacher: {id: sun-lutang}, student: {id: sun-cunzhou}, kind: student, source: masters-chart}
   - {teacher: {id: sun-lutang}, student: {name: "Sun Huanmin", hanzi: "孫煥敏"}, kind: student, source: masters-chart}
   - {teacher: {id: sun-lutang}, student: {id: sun-jianyun}, kind: student, source: masters-chart}
-  - {teacher: {id: sun-lutang}, student: {name: "Sun Zhenchuan", hanzi: "孫振川"}, kind: student, source: masters-chart}
+  - {teacher: {id: sun-lutang}, student: {id: sun-zhenchuan}, kind: student, source: masters-chart}
   - {teacher: {id: sun-lutang}, student: {id: sun-zhendai}, kind: student, source: masters-chart}
-  - {teacher: {id: sun-lutang}, student: {name: "Qi Gongbo", hanzi: "齊公博"}, kind: student, source: masters-chart}
+  - {teacher: {id: sun-lutang}, student: {id: qi-gongbo}, kind: student, source: masters-chart}
   - {teacher: {id: sun-lutang}, student: {id: zheng-huaixian}, kind: student, source: masters-chart}
   - {teacher: {id: sun-lutang}, student: {id: li-yulin}, kind: student, source: masters-chart}
   - {teacher: {id: sun-lutang}, student: {name: "Yang Shiyuan", hanzi: "楊世垣"}, kind: student, source: masters-chart}
@@ -391,24 +391,24 @@ claims:
   - {teacher: {id: wang-xiangzhai}, student: {name: "Zhao Zuoyao", hanzi: "趙佐堯"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: zhang-entong}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: gao-zhendong}, kind: student, source: masters-chart}
-  - {teacher: {id: wang-xiangzhai}, student: {name: "Zhu Guolu", hanzi: "朱國祿"}, kind: student, source: masters-chart}
+  - {teacher: {id: wang-xiangzhai}, student: {id: zhu-guolu}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Zhu Guozhen", hanzi: "朱國禎"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Zhang Changyi", hanzi: "張長儀"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: zhang-changxin}, kind: student, source: masters-chart}
-  - {teacher: {id: wang-xiangzhai}, student: {name: "You Pengxi", hanzi: "尤澎熙"}, kind: student, source: masters-chart}
+  - {teacher: {id: wang-xiangzhai}, student: {id: yu-pengshi}, kind: student, note: "the chart prints 尤澎熙", source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: han-xingqiao}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: han-xingyuan}, kind: student, source: masters-chart}
-  - {teacher: {id: wang-xiangzhai}, student: {name: "Bo Enfu", hanzi: "卜恩富"}, kind: student, source: masters-chart}
+  - {teacher: {id: wang-xiangzhai}, student: {id: bu-enfu}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Ma Jianchao", hanzi: "馬建超"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Ning Dachun", hanzi: "宁大椿"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: hong-lianshun}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: yao-zongxun}, kind: student, source: masters-chart}
-  - {teacher: {id: wang-xiangzhai}, student: {name: "Li Yongcong", hanzi: "李永琮"}, kind: student, source: masters-chart}
+  - {teacher: {id: wang-xiangzhai}, student: {id: li-yongzong}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: dou-shiming}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Ao Shuopeng", hanzi: "敖碩朋"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Zhang Zhong", hanzi: "張中"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Zhang Fu", hanzi: "張孚"}, kind: student, source: masters-chart}
-  - {teacher: {id: wang-xiangzhai}, student: {name: "Wang Binkui", hanzi: "王斌魁"}, kind: student, source: masters-chart}
+  - {teacher: {id: wang-xiangzhai}, student: {id: wang-binkui}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Yang Shaogeng", hanzi: "楊紹庚"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {name: "Li Wentao", hanzi: "李文濤"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: li-jianyu}, kind: student, source: masters-chart}
@@ -416,9 +416,9 @@ claims:
   - {teacher: {id: wang-xiangzhai}, student: {name: "Jiao Jingang", hanzi: "焦金剛"}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: yu-yongnian}, kind: student, source: masters-chart}
   - {teacher: {id: wang-xiangzhai}, student: {id: wang-yufang}, kind: student, source: masters-chart}
-  - {teacher: {id: wang-xiangzhai}, student: {name: "澤井健一"}, kind: student, source: masters-chart}
+  - {teacher: {id: wang-xiangzhai}, student: {id: kenichi-sawai}, kind: student, source: masters-chart}
   - {teacher: {name: "澤井健一"}, student: {name: "久保勇人"}, kind: student, source: masters-chart}
-  - {teacher: {name: "Du Xinwu", hanzi: "杜心五"}, student: {id: wan-laisheng}, kind: student, source: masters-chart}
+  - {teacher: {id: du-xinwu}, student: {id: wan-laisheng}, kind: student, source: masters-chart}
   - {teacher: {id: wu-zhong}, student: {id: wu-rong}, kind: student, source: masters-chart}
   - {teacher: {id: jin-diansheng}, student: {id: li-shuwen}, kind: student, source: masters-chart}
   - {teacher: {id: li-shuwen}, student: {id: huo-diange}, kind: student, source: masters-chart}

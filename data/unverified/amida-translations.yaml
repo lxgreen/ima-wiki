@@ -420,19 +420,19 @@ claims:
   - {teacher: {id: liang-zhenpu}, student: {name: "Liang Baoyan", hanzi: "梁宝炎"}, kind: student, note: "Baguazhang. Family. His son", source: tg-amida-8073}
   - {teacher: {name: "Liang Baoyan", hanzi: "梁宝炎"}, student: {name: "Liang Zhenjia", hanzi: "梁振家"}, kind: student, note: "Baguazhang. Family. His son; the text names him today's continuer of Liang family bagua", source: tg-amida-8073}
   - {teacher: {id: liang-zhenpu}, student: {id: li-shaoan}, kind: disciple, note: "Baguazhang. Formal bow (baishi) in 1911", source: tg-amida-9889}
-  - {teacher: {id: liang-zhenpu}, student: {name: "Li Tongtai", hanzi: "李通泰"}, kind: student, note: "Baguazhang. His senior student", source: tg-amida-9662}
+  - {teacher: {id: liang-zhenpu}, student: {id: li-tongtai}, kind: student, note: "Baguazhang. His senior student", source: tg-amida-9662}
   - {teacher: {id: guo-gumin}, student: {id: zhuge-jiabao}, kind: student, note: "Baguazhang. One of his first students (interview)", source: tg-amida-8171}
   - {teacher: {id: guo-gumin}, student: {name: "Jiao Yonggui", hanzi: "焦永贵"}, kind: student, note: "Baguazhang. Senior student", source: tg-amida-8171}
-  - {teacher: {id: guo-gumin}, student: {name: "Du Yunting", hanzi: "杜云亭"}, kind: student, note: "Baguazhang. Guo lived in Du's household", source: tg-amida-8171}
+  - {teacher: {id: guo-gumin}, student: {id: du-yunting}, kind: student, note: "Baguazhang. Guo lived in Du's household", source: tg-amida-8171}
   - {teacher: {id: zhao-dayuan}, student: {name: "Yang Shiming", hanzi: "杨十明"}, kind: student, note: "Baguazhang. The eight single-practice forms passed from Li Ziming through Zhao and others to Yang, fifth generation", source: tg-amida-7299}
-  - {teacher: {name: "Gao Kexing", hanzi: "高克兴"}, student: {id: wang-peisheng}, kind: student, note: "Baguazhang. The straight-line 64 palms, in the 1930s", source: tg-amida-8347}
-  - {teacher: {id: cheng-tinghua}, student: {name: "Gao Kexing", hanzi: "高克兴"}, kind: student, note: "Baguazhang", source: tg-amida-8353}
-  - {teacher: {id: liu-dekuan}, student: {name: "Gao Kexing", hanzi: "高克兴"}, kind: student, note: "Baguazhang", source: tg-amida-8353}
-  - {teacher: {id: wang-peisheng}, student: {name: "Zhang Yaozhong", hanzi: "张耀忠"}, kind: student, note: "Baguazhang. Published a book on the straight-line 64 palms in 1998", source: tg-amida-8347}
-  - {teacher: {id: wang-peisheng}, student: {name: "Wang Naizhao", hanzi: "王乃昭"}, kind: student, note: "Baguazhang", source: tg-amida-8347}
+  - {teacher: {id: gao-kexing}, student: {id: wang-peisheng}, kind: student, note: "Baguazhang. The straight-line 64 palms, in the 1930s", source: tg-amida-8347}
+  - {teacher: {id: cheng-tinghua}, student: {id: gao-kexing}, kind: student, note: "Baguazhang", source: tg-amida-8353}
+  - {teacher: {id: liu-dekuan}, student: {id: gao-kexing}, kind: student, note: "Baguazhang", source: tg-amida-8353}
+  - {teacher: {id: wang-peisheng}, student: {id: zhang-yaozhong}, kind: student, note: "Baguazhang. Published a book on the straight-line 64 palms in 1998", source: tg-amida-8347}
+  - {teacher: {id: wang-peisheng}, student: {id: wang-naizhao}, kind: student, note: "Baguazhang", source: tg-amida-8347}
   - {teacher: {id: yin-fu}, student: {id: ju-qingyuan}, kind: student, note: "Baguazhang", source: tg-amida-9608}
   - {teacher: {id: yin-fu}, student: {id: zeng-xingsan}, kind: student, note: "Baguazhang. Also called Zeng Zengqi, a scholar", source: tg-amida-9608}
-  - {teacher: {id: yin-fu}, student: {name: "Yang Junfeng", hanzi: "杨俊峰"}, kind: student, note: "Baguazhang", source: tg-amida-9685}
+  - {teacher: {id: yin-fu}, student: {id: yang-junfeng}, kind: student, note: "Baguazhang", source: tg-amida-9685}
   - {teacher: {id: yin-fu}, student: {id: gao-wencheng}, kind: student, note: "Baguazhang. Gao learned both from Yin Fu and from Cheng Tinghua", source: tg-amida-9721}
   - {teacher: {id: cheng-tinghua}, student: {id: gao-wencheng}, kind: student, note: "Baguazhang", source: tg-amida-9721}
   - {teacher: {id: gao-wencheng}, student: {id: gao-ziying}, kind: student, note: "Baguazhang. Family. His father", source: tg-amida-9721}
@@ -460,17 +460,17 @@ claims:
   - {teacher: {id: liu-dekuan}, student: {id: xu-yusheng}, kind: student, note: "Baguazhang", source: tg-amida-8722}
   - {teacher: {name: "Liu Deyu", hanzi: "刘德玉"}, student: {name: "Jiao Jianguo", hanzi: "焦建国"}, kind: disciple, note: "Baguazhang", source: tg-amida-7993}
   - {teacher: {name: "Shi Ze", hanzi: "石泽"}, student: {name: "Jiao Jianguo", hanzi: "焦建国"}, kind: disciple, note: "Baguazhang. Shi family secret art", source: tg-amida-7993}
-  - {teacher: {id: song-changrong}, student: {name: "Zhao Yanrong", hanzi: "赵彦荣"}, kind: student, note: "Baguazhang. Song style in the Northeast", source: tg-amida-9192}
-  - {teacher: {name: "Zhao Yanrong", hanzi: "赵彦荣"}, student: {name: "Wei Jianfeng", hanzi: "魏建峰"}, kind: student, note: "Baguazhang. Wei, fourth generation of Song style", source: tg-amida-9192}
-  - {teacher: {name: "Wei Jianfeng", hanzi: "魏建峰"}, student: {name: "Yu Hechuan", hanzi: "俞鹤川"}, kind: student, note: "Baguazhang", source: tg-amida-9192}
-  - {teacher: {name: "Wei Jianfeng", hanzi: "魏建峰"}, student: {name: "Ren Hemin", hanzi: "任和民"}, kind: student, note: "Baguazhang", source: tg-amida-9192}
-  - {teacher: {name: "Wei Jianfeng", hanzi: "魏建峰"}, student: {name: "Zhang Licheng", hanzi: "张立成"}, kind: student, note: "Baguazhang", source: tg-amida-9192}
-  - {teacher: {name: "Wei Jianfeng", hanzi: "魏建峰"}, student: {name: "Li Zhiyi", hanzi: "李志义"}, kind: student, note: "Baguazhang", source: tg-amida-9192}
-  - {teacher: {name: "Yu Hechuan", hanzi: "俞鹤川"}, student: {name: "Zheng Zhihong", hanzi: "郑志宏"}, kind: student, note: "Baguazhang. His senior student", source: tg-amida-9192}
+  - {teacher: {id: song-changrong}, student: {id: zhao-yanrong}, kind: student, note: "Baguazhang. Song style in the Northeast; printed 赵彦荣", source: tg-amida-9192}
+  - {teacher: {id: zhao-yanrong}, student: {id: wei-jianfeng}, kind: student, note: "Baguazhang. Wei, fourth generation of Song style; printed 赵彦荣; printed 魏建峰", source: tg-amida-9192}
+  - {teacher: {id: wei-jianfeng}, student: {id: yu-hechuan}, kind: student, note: "Baguazhang; printed 魏建峰; printed 俞鹤川", source: tg-amida-9192}
+  - {teacher: {id: wei-jianfeng}, student: {id: ren-hemin}, kind: student, note: "Baguazhang; printed 魏建峰; printed 任和民", source: tg-amida-9192}
+  - {teacher: {id: wei-jianfeng}, student: {id: zhang-licheng}, kind: student, note: "Baguazhang; printed 魏建峰; printed 张立成", source: tg-amida-9192}
+  - {teacher: {id: wei-jianfeng}, student: {id: li-zhiyi}, kind: student, note: "Baguazhang; printed 魏建峰; printed 李志义", source: tg-amida-9192}
+  - {teacher: {id: yu-hechuan}, student: {id: zheng-zhihong}, kind: student, note: "Baguazhang. His senior student; printed 俞鹤川; printed 郑志宏", source: tg-amida-9192}
   - {teacher: {id: song-yongxiang}, student: {name: "Liu Wancang", hanzi: "刘万仓"}, kind: student, note: "Baguazhang. Song Yongxiang's bagua passed through Liu Wancang in Beijing", source: tg-amida-9192}
   - {teacher: {id: shi-jidong}, student: {id: zhang-dexiu}, kind: student, note: "Baguazhang. Also called Zhang Shanting", source: tg-amida-7860}
   - {teacher: {id: cui-zhendong}, student: {id: ji-jinshan}, kind: student, note: "Baguazhang", source: tg-amida-7800}
-  - {teacher: {id: ren-zhicheng}, student: {name: "Gao Zhikai", hanzi: "高植楷"}, kind: student, note: "Baguazhang. Also called Gao Junkui; wrote down Ren's book of 1937", source: tg-amida-7808}
+  - {teacher: {id: ren-zhicheng}, student: {id: gao-junkui}, kind: student, note: "Baguazhang. Also called Gao Junkui; wrote down Ren's book of 1937; printed 高植楷", source: tg-amida-7808}
   - {teacher: {id: liu-baozhen}, student: {id: guo-mengshen}, kind: student, note: "Baguazhang", source: tg-amida-7808}
   - {teacher: {id: wang-tong}, student: {name: "Luo Fuqing", hanzi: "罗富庆"}, kind: student, note: "Baguazhang", source: tg-amida-9333}
   - {teacher: {id: wang-tong}, student: {name: "Zhang Xiaofeng", hanzi: "张晓峰"}, kind: student, note: "Baguazhang. Not the Zhang Xiaofeng of Southern Shaolin Wuzuquan", source: tg-amida-9333}
@@ -480,7 +480,7 @@ claims:
   - {teacher: {id: yin-yuzhang}, student: {id: pei-xirong}, kind: student, note: "Baguazhang. In Shanghai", source: tg-amida-5585}
   - {teacher: {id: dong-wenxiu}, student: {id: pei-xirong}, kind: student, note: "Baguazhang. In Shanghai", source: tg-amida-5585}
   - {teacher: {id: liang-zhenpu}, student: {id: dong-wenxiu}, kind: student, note: "Baguazhang. Dong also had instruction from Liu Fengchun, Li Cunyi and Zhang Zhaodong", source: tg-amida-5585}
-  - {teacher: {name: "Jiang Huating", hanzi: "姜华亭"}, student: {id: sha-guozheng}, kind: student, note: "Baguazhang", source: tg-amida-8092}
+  - {teacher: {id: jiang-huating}, student: {id: sha-guozheng}, kind: student, note: "Baguazhang; printed 姜华亭", source: tg-amida-8092}
   - {teacher: {name: "Liu Guangxing", hanzi: "刘光兴"}, student: {id: sha-guozheng}, kind: student, note: "Baguazhang", source: tg-amida-8092}
   - {teacher: {id: jiang-rongqiao}, student: {id: sha-guozheng}, kind: disciple, note: "Baguazhang", source: tg-amida-8092}
   - {teacher: {id: sha-guozheng}, student: {id: sha-junjie}, kind: student, note: "Baguazhang. Family. His son", source: tg-amida-8092}
