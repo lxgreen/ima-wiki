@@ -548,7 +548,7 @@ sources:
     title: "northern shaolin vs wushu"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by jun_erh, 2 February 2003"
     foundAt: "https://forum.kungfumagazine.com/t/northern-shaolin-vs-wushu/18075"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 24 by buddhapalm: Ma Fengtu taught Cheng Qingchun; post 24 by buddhapalm: Ma Fengtu taught Hu Fengsan; post 24 by buddhapalm: Ma Fengtu taught He Hexiang."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 24 by buddhapalm: Ma Fengtu taught Cheng Qingchun; post 24 by buddhapalm: Ma Fengtu taught Hu Fengsan; post 24 by buddhapalm: Ma Fengtu taught He Hexiang. Also used, read on 2026-12-24: post 24 by buddhapalm: Xu Zhaoxiong taught Cheng Qingchun; post 24 by buddhapalm: Xu Zhaoxiong taught Hu Fengsan; post 24 by buddhapalm: Xu Zhaoxiong taught He Hexiang."
   - id: "kfm-ma-style-tongbei-baji"
     title: "Ma Style Tongbei Baji"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by taiji1, 31 December 2006"
@@ -574,6 +574,21 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Thomas_Chen, 5 June 2002"
     foundAt: "https://forum.kungfumagazine.com/t/miao-dao/44620"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Thomas_Chen: Xie Jinfen taught Liu Yuchun."
+  - id: "kfm-baji"
+    title: "Baji"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 31 October 2001"
+    foundAt: "https://forum.kungfumagazine.com/t/baji/28952"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 83 by GeneChing: Tony Chen taught Gene Ching."
+  - id: "kfm-celebraties-martial-art-syles"
+    title: "Celebraties Martial Art Syles"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Master_Mike, 23 January 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/celebraties-martial-art-syles/8860"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 8 by firepalm: Li Junfeng taught Jet Li."
+  - id: "kfm-nick-scrima-tournament-videos"
+    title: "Nick Scrima Tournament Videos"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by jwvmn, 7 July 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/nick-scrima-tournament-videos/32816"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 18 by Three_Harmonies: Tony Yang taught Jake Burroughs."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -686,7 +701,7 @@ people:
   - {id: "li-xueyi"}
   - {id: "zhao-ronglin"}
   - {id: "li-yuanzhi"}
-  - {id: "han-ching-tang"}
+  - {id: "han-qingtang"}
   - {id: "zhou-shude"}
   - {id: "han-longquan"}
   - {id: "xiao-hecheng"}
@@ -769,6 +784,11 @@ people:
   - {id: "chang-yee-cheng"}
   - {id: "xie-jinfen"}
   - {id: "wu-ti-pang"}
+  - {id: "tony-chen"}
+  - {id: "gene-ching"}
+  - {id: "li-junfeng"}
+  - {id: "xu-zhaoxiong"}
+  - {id: "jake-burroughs"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan. Also: masters-chart."}
@@ -866,7 +886,7 @@ links:
   - {teacher: "han-huachen", student: "li-xueyi", kind: "disciple", source: "rsf-most-complete-tcma-striking", note: "wuwei sifu: In the 1920s; quoting a translated article."}
   - {teacher: "han-huachen", student: "zhao-ronglin", kind: "disciple", source: "rsf-most-complete-tcma-striking", note: "wuwei sifu: Quoting a translated article."}
   - {teacher: "han-huachen", student: "li-yuanzhi", kind: "student", source: "rsf-most-complete-tcma-striking", note: "wuwei sifu: Quoting a translated article."}
-  - {teacher: "han-ching-tang", student: "xu-ji", kind: "student", source: "rsf-change-from-horse-stance", note: "johnwang; the post names no art."}
+  - {teacher: "han-qingtang", student: "xu-ji", kind: "student", source: "rsf-change-from-horse-stance", note: "johnwang; the post names no art."}
   - {teacher: "huang-sihai", student: "ma-yingtu", kind: "student", source: "rsf-li-shu-wen-spearman", note: "Bob."}
   - {teacher: "huang-sihai", student: "ma-fengtu", kind: "student", source: "rsf-li-shu-wen-spearman", note: "Bob: Written Ma Fong Tzu."}
   - {teacher: "huang-sihai", student: "zhou-shude", kind: "student", source: "rsf-li-shu-wen-spearman", note: "Bob: Written Zhou Shu De."}
@@ -957,3 +977,9 @@ links:
   - {teacher: "chang-yee-cheng", student: "jason-tsou", kind: "student", source: "kfm-bagua-or-others-in-los-angeles", note: "Post 4 by count: named in a list."}
   - {teacher: "xie-jinfen", student: "liu-yuchun", kind: "student", source: "kfm-miao-dao", note: "Post 1 by Thomas_Chen: given as a line of teachers."}
   - {teacher: "wu-ti-pang", student: "jason-tsou", kind: "student", source: "kfm-bagua-or-others-in-los-angeles", note: "Post 4 by count: named in a list."}
+  - {teacher: "tony-chen", student: "gene-ching", kind: "student", source: "kfm-baji", note: "Post 83 by GeneChing."}
+  - {teacher: "li-junfeng", student: "jet-li", kind: "student", source: "kfm-celebraties-martial-art-syles", note: "Post 8 by firepalm."}
+  - {teacher: "xu-zhaoxiong", student: "cheng-qingchun", kind: "student", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text; the poster is not certain."}
+  - {teacher: "xu-zhaoxiong", student: "hu-fengsan", kind: "student", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text."}
+  - {teacher: "xu-zhaoxiong", student: "he-hexiang", kind: "student", source: "kfm-northern-shaolin-vs-wushu", note: "Post 24 by buddhapalm: the post quotes or cites another text."}
+  - {teacher: "tony-yang", student: "jake-burroughs", kind: "student", source: "kfm-nick-scrima-tournament-videos", note: "Post 18 by Three_Harmonies: the poster names their own teacher."}

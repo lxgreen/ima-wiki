@@ -23,6 +23,21 @@ sources:
     published: "CFW Enterprises"
     foundAt: "https://archive.org/details/inside-kung-fu-vol.-21-no.-9-september-1994-cfw-enterprises-usa"
     changes: "Read on 2026-12-23 (archive.org OCR text). Facts only; the text stays with the magazine."
+  - id: "kfm-anyone-know-anything-about-pai-lum"
+    title: "anyone know anything about Pai Lum?"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by TenTigers, 26 September 2006"
+    foundAt: "https://forum.kungfumagazine.com/t/anyone-know-anything-about-pai-lum/37530"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 5 by Iron_Eagle_76: Daniel K. Pai taught Glenn Wilson; post 5 by Iron_Eagle_76: Daniel K. Pai taught John Weineger."
+  - id: "kfm-iron-wire-verison-question"
+    title: "Iron wire verison question"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by sanjuro_ronin, 1 April 2008"
+    foundAt: "https://forum.kungfumagazine.com/t/iron-wire-verison-question/43051"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 43 by SoCo_KungFu: Daniel K. Pai taught Thomas Turquotte."
+  - id: "kfm-suction-palm"
+    title: "Suction Palm"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by woliveri, 13 September 2010"
+    foundAt: "https://forum.kungfumagazine.com/t/suction-palm/49121"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 18 by Eric_Hunstad: Daniel K. Pai taught Tom Turcotte."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -41,6 +56,10 @@ people:
   - {id: "pai-po-fong"}
   - {id: "lum-tai-yung"}
   - {id: "lee-cheung-pai"}
+  - {id: "glenn-wilson"}
+  - {id: "john-weineger"}
+  - {id: "thomas-turquotte"}
+  - {id: "tom-turcotte"}
 links:
   - {teacher: "daniel-k-pai", student: "pai-li-lung", kind: "student", source: "mt-daniel-k-pai", note: "Senior student."}
   - {teacher: "daniel-k-pai", student: "david-everett", kind: "student", source: "mt-daniel-k-pai", note: "Live-in student."}
@@ -48,3 +67,7 @@ links:
   - {teacher: "pai-po-fong", student: "daniel-k-pai", kind: "student", source: "usadojo-pai-lum", note: "Family. His grandfather; the Pai family system."}
   - {teacher: "lum-tai-yung", student: "daniel-k-pai", kind: "other-art", source: "usadojo-pai-lum", note: "Fut Gar."}
   - {teacher: "daniel-k-pai", student: "lee-cheung-pai", kind: "student", source: "ikf-1994-09", note: "Learned Dr. Pai's closest Chinese boxing techniques; said to be the first to receive a Chinese name from him (news item)."}
+  - {teacher: "daniel-k-pai", student: "glenn-wilson", kind: "informal", source: "kfm-anyone-know-anything-about-pai-lum", note: "Post 5 by Iron_Eagle_76: reported as a claim."}
+  - {teacher: "daniel-k-pai", student: "john-weineger", kind: "informal", source: "kfm-anyone-know-anything-about-pai-lum", note: "Post 5 by Iron_Eagle_76: reported as a claim."}
+  - {teacher: "daniel-k-pai", student: "thomas-turquotte", kind: "student", source: "kfm-iron-wire-verison-question", note: "Post 43 by SoCo_KungFu."}
+  - {teacher: "daniel-k-pai", student: "tom-turcotte", kind: "student", source: "kfm-suction-palm", note: "Post 18 by Eric_Hunstad."}

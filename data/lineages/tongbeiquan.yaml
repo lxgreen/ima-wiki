@@ -200,7 +200,12 @@ sources:
     title: "Tong Bei"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by PangQuan, 1 May 2006"
     foundAt: "https://forum.kungfumagazine.com/t/tong-bei/35908"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 19 by Guocheng_Li: Xiu Jianchi taught Yaoting Wang."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 19 by Guocheng_Li: Xiu Jianchi taught Yaoting Wang. Also used, read on 2026-12-24: post 19 by Guocheng_Li: Yaoting Wang taught Guocheng Li."
+  - id: "kfm-please-come-to-shuai-jiao-tong"
+    title: "Please come to Shuai Jiao / Tong Bei seminar"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Sal_Canzonieri, 18 February 2005"
+    foundAt: "https://forum.kungfumagazine.com/t/please-come-to-shuai-jiao-tong-bei-seminar/31311"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Sal_Canzonieri: Chang-Tze taught Zhang Dunxi."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -387,6 +392,8 @@ people:
   - {id: "guo-wanqin"}
   - {id: "zhang-wenkui"}
   - {id: "yaoting-wang"}
+  - {id: "chang-tze"}
+  - {id: "guocheng-li"}
 links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
@@ -552,3 +559,5 @@ links:
   - {teacher: "bai-yunfeng", student: "guo-wanqin", kind: "legendary", source: "kfm-luohan-quan", note: "Post 270 by Sal_Canzonieri."}
   - {teacher: "bai-yunfeng", student: "zhang-wenkui", kind: "legendary", source: "kfm-luohan-quan", note: "Post 270 by Sal_Canzonieri."}
   - {teacher: "xu-jianchi", student: "yaoting-wang", kind: "student", source: "kfm-tong-bei", note: "Post 19 by Guocheng_Li."}
+  - {teacher: "chang-tze", student: "zhang-dunxi", kind: "student", source: "kfm-please-come-to-shuai-jiao-tong", note: "Post 1 by Sal_Canzonieri: named in a list."}
+  - {teacher: "yaoting-wang", student: "guocheng-li", kind: "student", source: "kfm-tong-bei", note: "Post 19 by Guocheng_Li: named in a list."}

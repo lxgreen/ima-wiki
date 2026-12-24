@@ -82,6 +82,21 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by jimmy23, 23 August 2002"
     foundAt: "https://forum.kungfumagazine.com/t/kung-fu-article/14559"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by jimmy23: Liu Ginren taught Wan Laisheng."
+  - id: "kfm-lineage-charts"
+    title: "lineage charts"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by r_shaolin, 23 July 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/lineage-charts/13858"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by NorthernShaolin: Yang Ch'eng Yun taught Liu Bai Chuan; post 4 by NorthernShaolin: Chou Chew Chou taught Wan Laisheng."
+  - id: "kfm-deadly-kung-fu"
+    title: "Deadly Kung Fu"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Tai-Jutsuka, 22 February 2002"
+    foundAt: "https://forum.kungfumagazine.com/t/deadly-kung-fu/9738"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 17 by NorthernShaolin: Du Xinwu taught Yuan Ch'u Tsia; post 17 by NorthernShaolin: Du Xinwu taught Li Lai Kao; post 17 by NorthernShaolin: Du Xinwu taught Lui Lin Yim; post 17 by NorthernShaolin: Hsu Lui taught Du Xinwu."
+  - id: "kfm-shaolin-temple-buddhism"
+    title: "Shaolin Temple & Buddhism"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by blooming_lotus, 16 August 2003"
+    foundAt: "https://forum.kungfumagazine.com/t/shaolin-temple-buddhism/41523"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 23 by Citong_Shifu: Zheng Yishan taught Zhuang Zi Shen."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -136,6 +151,13 @@ people:
   - {id: "cai-ruo-shui"}
   - {id: "liu-ginren"}
   - {id: "zhuang-zi-shen"}
+  - {id: "yang-cheng-yun"}
+  - {id: "chou-chew-chou"}
+  - {id: "yuan-chu-tsia"}
+  - {id: "li-lai-kao"}
+  - {id: "lui-lin-yim"}
+  - {id: "hsu-lui"}
+  - {id: "zheng-yishan"}
 links:
   - {teacher: "xu-aishi", student: "du-xinwu", kind: "disciple", source: "bdbk-ziranmen", note: "Eight years; said to be his last student. Also: bdbk-du-xinwu, bdbk-ziranquan."}
   - {teacher: "xu-qingxu", student: "du-xinwu", kind: "uncertain", source: "bdbk-du-xinwu", note: "The same article says he learned from this Wudang Daoist on Emei as a youth, and at sixteen went to Emei to study with Xu Aishi."}
@@ -175,3 +197,10 @@ links:
   - {teacher: "hong-zheng-fu", student: "liu-deming", kind: "student", source: "kfm-nature-fist", note: "Post 9 by illusionfist."}
   - {teacher: "liu-ginren", student: "wan-laisheng", kind: "disciple", source: "kfm-kung-fu-article", note: "Post 1 by jimmy23: the post quotes or cites another text."}
   - {teacher: "zhuang-zi-shen", student: "cai-ying-xia", kind: "disciple", source: "kfm-hello-everyone-new-to-group", note: "Post 4 by Citong_Shifu."}
+  - {teacher: "yang-cheng-yun", student: "liu-bai-chuan", kind: "student", source: "kfm-lineage-charts", note: "Post 9 by NorthernShaolin."}
+  - {teacher: "chou-chew-chou", student: "wan-laisheng", kind: "student", source: "kfm-lineage-charts", note: "Post 4 by NorthernShaolin."}
+  - {teacher: "du-xinwu", student: "yuan-chu-tsia", kind: "student", source: "kfm-deadly-kung-fu", note: "Post 17 by NorthernShaolin."}
+  - {teacher: "du-xinwu", student: "li-lai-kao", kind: "student", source: "kfm-deadly-kung-fu", note: "Post 17 by NorthernShaolin."}
+  - {teacher: "du-xinwu", student: "lui-lin-yim", kind: "student", source: "kfm-deadly-kung-fu", note: "Post 17 by NorthernShaolin."}
+  - {teacher: "hsu-lui", student: "du-xinwu", kind: "student", source: "kfm-deadly-kung-fu", note: "Post 17 by NorthernShaolin."}
+  - {teacher: "zheng-yishan", student: "zhuang-zi-shen", kind: "student", source: "kfm-shaolin-temple-buddhism", note: "Post 23 by Citong_Shifu."}
