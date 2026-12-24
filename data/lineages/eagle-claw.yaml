@@ -114,6 +114,11 @@ sources:
     published: "Brennan Translation, 2025-04-28"
     foundAt: "https://brennantranslation.wordpress.com/2025/04/28/mantis-tantui/"
     changes: "Read in full on 2026-12-21 with every post of the site (translation with the Chinese text; names checked against the Chinese). Facts only; the translation stays on the site."
+  - id: "kfm-for-sal-canzonieri-re-tan-tui"
+    title: "For Sal Canzonieri Re:Tan Tui"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by mickey, 2 July 2008"
+    foundAt: "https://forum.kungfumagazine.com/t/for-sal-canzonieri-re-tan-tui/43748"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 37 by Shaolin_Master: Liu Chengyou taught Liu Fameng."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -190,3 +195,4 @@ links:
   - {teacher: "liu-fameng", student: "chung-ho-yin", kind: "student", source: "kfm-whf-drunken-sets", note: "Eagle claw."}
   - {teacher: "yin-baiquan", student: "liu-chengyou", kind: "student", source: "brennan-glimpse-eagle-claw-continuous", note: "First teacher."}
   - {teacher: "liu-shijun", student: "chen-zizheng", kind: "disciple", source: "brennan-mantis-tantui"}
+  - {teacher: "liu-chengyou", student: "liu-fameng", kind: "student", source: "kfm-for-sal-canzonieri-re-tan-tui", note: "Post 37 by Shaolin_Master: Yingzhao fanzi, in the poster's account of the style's history."}

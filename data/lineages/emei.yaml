@@ -66,7 +66,7 @@ sources:
     title: "Emei Fire Dragon in San Da"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Wood_Dragon, 13 October 2006"
     foundAt: "https://forum.kungfumagazine.com/t/emei-fire-dragon-in-san-da/37683"
-    changes: "Read in full on 2026-12-18 with the whole forum (21 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #8 by Shaolin_Master: Pan Jinshan taught Pan Feng."
+    changes: "Read in full on 2026-12-18 with the whole forum (21 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post #8 by Shaolin_Master: Pan Jinshan taught Pan Feng. Also used, read on 2026-12-24: post 8 by Shaolin_Master: Pan Feng taught Wu Chanlong."
   - id: "tyxk-2016-emei-history"
     title: "“断裂”抑或“连续”：明清之际峨嵋武术史再讨论 (Rupture or continuity: Emei martial arts history in the Ming–Qing transition)"
     creators: [王小兵]
@@ -97,6 +97,11 @@ sources:
     published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), May 2008"
     foundAt: "https://rumsoakedfist.org/viewtopic.php?t=84"
     changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p484118 (lightingbolt, 13 November 2019); p68172 (oldtyger, 15 March 2009). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
+  - id: "kfm-yip-kin-wing-chun"
+    title: "yip kin wing chun"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by punchdrunk, 13 July 2009"
+    foundAt: "https://forum.kungfumagazine.com/t/yip-kin-wing-chun/46228"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 27 by Jim_Roselando: Fu Weizhong taught Jim Roselando."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -175,6 +180,9 @@ people:
   - {id: "scott-pennykid"}
   - {id: "liu-baozhen"}
   - {id: "guo-yushen"}
+  - {id: "fu-weizhong"}
+  - {id: "jim-roselando"}
+  - {id: "wu-chanlong"}
 links:
   - {teacher: "situ-xuankong", student: "yue-nu", kind: "legendary", source: "bdbk-emei-pai"}
   - {teacher: "ma-chaozhu", student: "wei-dengyun", kind: "student", source: "sohu-sengmen"}
@@ -234,3 +242,5 @@ links:
   - {teacher: "liang-shouyu", student: "scott-pennykid", kind: "informal", source: "rsf-welcome-rum-soaked-fist-3", note: "Post 17143 by Pennykid: The poster about himself: qigong methods \"when my finances allowed it\"."}
   - {teacher: "liu-baozhen", student: "guo-yushen", kind: "student", source: "rsf-nice-xing-yi-practice-and", note: "Post 230389 by neijia_boxer: The poster's teacher's xingyi and bagua line: Liu Baozhen > Guo Yushen and Guo Mengshen > Wang Shutian of Chengdu."}
   - {teacher: "guo-yushen", student: "wang-shutian", kind: "student", source: "rsf-nice-xing-yi-practice-and", note: "Post 230389 by neijia_boxer: As above."}
+  - {teacher: "fu-weizhong", student: "jim-roselando", kind: "student", source: "kfm-yip-kin-wing-chun", note: "Post 27 by Jim_Roselando: Trained with him in Emei qigong, by his own account."}
+  - {teacher: "pan-feng", student: "wu-chanlong", kind: "student", source: "kfm-emei-fire-dragon-in-san", note: "Post 8 by Shaolin_Master: Sengmen, by his own account."}

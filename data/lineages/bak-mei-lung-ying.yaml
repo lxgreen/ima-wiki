@@ -202,6 +202,11 @@ sources:
     published: "HK01, 武備志, 2020-12-18, by 賴家俊"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/563493/%E5%82%B3%E6%89%BF%E6%AD%A6%E5%AE%B6%E9%86%AB%E5%AD%B8%E5%89%B5%E6%96%B0%E7%99%82%E6%B3%95-%E4%B8%AD%E9%86%AB%E8%94%A3%E8%B6%85%E5%81%89%E6%8E%A8%E5%8B%95%E6%95%99%E5%AD%B8%E7%9B%BC%E6%9B%B4%E5%A4%9A%E9%9D%92%E5%B9%B4%E5%AD%B8%E9%86%AB%E6%BF%9F%E4%B8%96"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "kfm-the-hakka-arts"
+    title: "The Hakka Arts"
+    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 13 February 2000"
+    foundAt: "https://forum.kungfumagazine.com/t/the-hakka-arts/15769"
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by a poster whose name the forum has lost: Chow Fook taught CS Tang."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -295,6 +300,7 @@ people:
   - {id: "ng-nam-king"}
   - {id: "zheng-weiru"}
   - {id: "jiang-chaowei"}
+  - {id: "cs-tang"}
 links:
   - {teacher: "bak-mei-monk", student: "gwong-wai", kind: "legendary", source: "s17", note: "Claimed chain; en.wikipedia says it is not supported by contemporary sources."}
   - {teacher: "gwong-wai", student: "juk-faat-wan", kind: "legendary", source: "s17", note: "Claimed chain; not supported by contemporary sources [S17]."}
@@ -370,3 +376,4 @@ links:
   - {teacher: "cheung-lai-chuen", student: "ng-nam-king", kind: "student", source: "ikf-1994-09", note: "(same news item)"}
   - {teacher: "cheung-bing-fat", student: "zheng-weiru", kind: "student", source: "hk01-153610"}
   - {teacher: "zang-wai-bok", student: "jiang-chaowei", kind: "student", source: "hk01-563493", note: "In Vietnam."}
+  - {teacher: "chow-fook", student: "cs-tang", kind: "student", source: "kfm-the-hakka-arts", note: "Post 1 by a poster whose name the forum has lost: In Hong Kong; author of a book on Lung Ying Mor Kiu."}
