@@ -656,6 +656,11 @@ people:
   - {id: "ehara-akihiro"}
   - {id: "sahara-humiharu"}
   - {id: "li-ying"}
+  - {id: "guo-changrong"}
+  - {id: "guo-xiuting"}
+  - {id: "zhao-shikui"}
+  - {id: "pan-wenxue"}
+  - {id: "li-yunbiao"}
 links:
   - {teacher: "lai", student: "pi", kind: "legendary", source: "s22", note: "Rival origin accounts: Zhang Yueshan of Yueshan Temple taught the great spear [S22]; Ming 巴子拳棍 in the Jixiao Xinshu [S22][S23]; practitioners' claim of descent from Zhou Changchun \"Demon Zhou\" (Xu Zhen 1934) [S15]. zh.wikipedia: no reliably accepted account [S23]."}
   - {teacher: "wu-zhong", student: "wu-rong", kind: "student", source: "s23", note: "Family. Passed the art to his daughter [S23]. Also: zhwp-wu-zhong, zhwp-bajiquan. Also: masters-chart."}
@@ -815,3 +820,9 @@ links:
   - {teacher: "zhang-xuchu", student: "sahara-humiharu", kind: "student", source: "webhiden-sahara-humiharu", note: "Learned from him too; the profile names him as Nakagawa Fumio's teacher."}
   - {teacher: "huo-qingyun", student: "tan-jitang", kind: "student", source: "webhiden-tyosyunhakkyokuken", note: "The school says Tan Jitang was taught by Huo Qingyun."}
   - {teacher: "tan-jitang", student: "li-ying", kind: "disciple", source: "webhiden-tyosyunhakkyokuken", note: "The school calls Li Ying a formal disciple (正式弟子) of Tan Jitang; Changchun bajiquan of the Li Shuwen and Huo Diange line."}
+  - {teacher: "guo-dafa", student: "guo-changrong", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Family. Post 150100 by Bob: Quoted from satirio.com: Guo Dafa passed his skills to his son Guo Changrong (Nanpi pigua)."}
+  - {teacher: "guo-dafa", student: "guo-xiuting", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Family. Post 150100 by Bob: Same quote: his grandson Guo Xiuting."}
+  - {teacher: "zhao-shikui", student: "guo-changsheng", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote: Zhao Shikui, third generation of the Zhao family of Zanzhuang, taught Guo Changsheng."}
+  - {teacher: "zhuo-baomei", student: "pan-wenxue", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote: Yanshan pigua; Zuo Baomei 1753-1818; Pan Wenxue also named Shikui."}
+  - {teacher: "pan-wenxue", student: "li-yunbiao", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote."}
+  - {teacher: "pan-wenxue", student: "xiao-hecheng", kind: "student", source: "rsf-pigua-huo-diange-line-2", note: "Post 150100 by Bob: Same quote."}

@@ -193,6 +193,12 @@ sources:
     published: "HK01, 武備志, 2021-04-15, by 衛爾良"
     foundAt: "https://www.hk01.com/%E6%AD%A6%E5%82%99%E5%BF%97/612782/%E7%A7%8B%E7%91%BE-%E6%B8%85%E6%9C%AB%E5%A5%B3%E6%80%A7%E9%9D%A9%E5%91%BD%E7%83%88%E5%A3%AB%E6%9B%BE%E7%BF%92%E8%8F%AF%E6%8B%B3%E5%B7%AB%E5%AE%B6%E6%8B%B3-%E5%A5%BD%E5%88%80%E5%8A%8D%E5%B0%84%E6%93%8A%E5%B7%BE%E5%B9%97%E4%B8%8D%E8%AE%93%E9%AC%9A%E7%9C%89"
     changes: "Read on 2026-12-23 in a browser (whole article text through the HK01 web API). Facts only; the text stays on the site."
+  - id: "rsf-che-style-prohibitions-no"
+    title: "Che style prohibitions. No.1 (forum thread)"
+    creators: [Jarek]
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), January 2010"
+    foundAt: "https://rumsoakedfist.org/viewtopic.php?t=7618"
+    changes: "Read in full on 2026-12-18 with the whole forum, through the maintainer's browser (the forum is not reachable from the agent's network). Posts used: p134129 (Jarek, 9 February 2010); p137415 (Jarek, 24 February 2010). Forum members' own accounts: attributed, not asserted. Facts only; the posts stay on the forum."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -316,6 +322,13 @@ people:
   - {id: "ma-xifu"}
   - {id: "ma-yangzhi"}
   - {id: "qiu-jin"}
+  - {id: "zhang-jinghe"}
+  - {id: "zhang-demao"}
+  - {id: "zuo-changde"}
+  - {id: "zuo-binxin"}
+  - {id: "li-yuxiu"}
+  - {id: "chen-junhao"}
+  - {id: "wang-zhengqing"}
 links:
   - {teacher: "bai-zijing", student: "ma-jinbiao", kind: "student", source: "s30"}
   - {teacher: "sai-hehong", student: "ma-jinbiao", kind: "student", source: "s30"}
@@ -403,3 +416,9 @@ links:
   - {teacher: "ma-xifu", student: "ma-jialin", kind: "student", source: "tyxk-2020-chaquan-hui", note: "A Hui boxing teacher from Henan who taught at the Huaisheng mosque, Guangzhou."}
   - {teacher: "ma-yangzhi", student: "ma-jialin", kind: "student", source: "tyxk-2020-chaquan-hui", note: "A Hui boxing teacher from Sichuan who taught at the Huaisheng mosque, Guangzhou."}
   - {teacher: "cai-guiqin", student: "qiu-jin", kind: "student", source: "hk01-612782", note: "Huaquan, 1906."}
+  - {teacher: "zhang-jinghe", student: "zhang-demao", kind: "student", source: "rsf-che-style-prohibitions-no", note: "Family. Post 139160 by D_Glenn: Quoted article \"History of Mian Zhang Quan\": father and son; Zhang Demao called the White Eyebrow Taoist."}
+  - {teacher: "zhang-demao", student: "zuo-changde", kind: "student", source: "rsf-che-style-prohibitions-no", note: "Post 139160 by D_Glenn: Quoted article: Zuo Changde (Zuo Erba, born 1809, Wenshui, Shanxi) studied Mian Zhang Quan with him for eight years in Beijing; Shanxi branch of Mian Zhang Quan."}
+  - {teacher: "zuo-changde", student: "zuo-binxin", kind: "student", source: "rsf-che-style-prohibitions-no", note: "Family. Post 139160 by D_Glenn: Quoted article: his grandson and best student."}
+  - {teacher: "zuo-binxin", student: "li-yuxiu", kind: "student", source: "rsf-che-style-prohibitions-no", note: "Post 139160 by D_Glenn: Quoted article: Li Yuxiu won a prize at the 1931 national competition."}
+  - {teacher: "li-yuxiu", student: "chen-junhao", kind: "student", source: "rsf-che-style-prohibitions-no", note: "Post 139160 by D_Glenn: Quoted article: Tan Tui and Mian Zhang Quan, 1950s."}
+  - {teacher: "zuo-changde", student: "wang-zhengqing", kind: "exchange", source: "rsf-che-style-prohibitions-no", note: "Post 139160 by D_Glenn: Quoted article: sworn brothers who traded arts; Wang learned Tan Tui and Mian Zhang Quan from Zuo, Zuo learned spear from Wang."}

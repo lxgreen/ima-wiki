@@ -872,6 +872,26 @@ sources:
     published: "GeoCities page echaecha/masters.html, reposted on the PTT YangTaiChi board on 30 December 2003"
     foundAt: "https://www.geocities.ws/echaecha/masters.html"
     changes: "Read in full on 2026-12-09 (the nested lists, and the PTT repost without indentation: https://www.ptt.cc/bbs/YangTaiChi/M.1072717895.A.C69.html). Anonymous; the page itself calls the chart unverified. Used only where another source agrees; each such link cites it as Also."
+  - id: "mt-southern-praying-mantis-kungfu"
+    title: "southern praying mantis kungfu (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by yudhajit, 29 March 2017"
+    foundAt: "https://www.martialtalk.com/threads/southern-praying-mantis-kungfu.123993/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1826327 by yudhajit: Chen Kiu taught K.S. Hsuing, K.S. Hsuing taught Abhijit Mukerji, K.S. Hsuing taught Lee Kuo Sen, K.S. Hsuing taught Akbar Khan Thikari."
+  - id: "rsf-soft-mantis"
+    title: "Soft Mantis (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by kenneth fish, 21 July 2013"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=19814"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 10 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 330486 by wushutiger: Ren Baichuan taught Hou Jiuru, Hou Jiuru taught Li Shushen, Li Shushen taught Yang Longfei."
+  - id: "rsf-old-mantis-master"
+    title: "Old Mantis Master (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by Greg J, 13 March 2018"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=26886"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 4 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 457868 by marvin8: Lin Tangfang taught Lin Runzhu, Xiu Kunshan taught Lin Tangfang, Xiu Kunshan taught Mi Zuofu, Mi Zuofu taught Wang Shenqi, Xiu Kunshan taught Mi Huancai, Mi Huancai taught Mi Guangliang, Xiu Kunshan taught Li Shizhen, Li Shizhen taught Xiu Meishan, Liang Xuexiang taught Zhu Yongxiu, Zhu Yongxiu taught Zhu Yongdian, Zhu Yongdian taught Zhu Weishan, Zhu Yongdian taught Zhu Weiming, ren-fengrui taught Ren Dianyao, Jiang Hualong taught Liu Dianshun, Liu Dianshun taught Liu Dechong, Liu Dechong taught Liu Peiyi."
+  - id: "rsf-vincent-chen-8-step-mantis"
+    title: "Vincent Chen 8 Step Mantis and other things (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by guobaolo, 9 April 2010"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=8642"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 5 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 145936 by Michael Dasargo: Tony Puyot taught Michael Dasargo."
 linkKinds:
   disciple: "Formal teacher and disciple tie, as a source states it."
   student: "Taught by; the source does not say formal discipleship. Also teaching within a family, marked \"Family.\" in the note."
@@ -1191,6 +1211,35 @@ people:
   - {id: "yoshida-naotsugu"}
   - {id: "nemoto-kazumi"}
   - {id: "daigo-iyoku"}
+  - {id: "chen-kiu"}
+  - {id: "k-s-hsuing"}
+  - {id: "abhijit-mukerji"}
+  - {id: "lee-kuo-sen"}
+  - {id: "akbar-khan-thikari"}
+  - {id: "slawomir-milczarek"}
+  - {id: "paavo-sjoblom"}
+  - {id: "tony-puyot"}
+  - {id: "michael-dasargo"}
+  - {id: "ren-baichuan"}
+  - {id: "hou-jiuru"}
+  - {id: "li-shushen"}
+  - {id: "yang-longfei"}
+  - {id: "lin-tangfang"}
+  - {id: "lin-runzhu"}
+  - {id: "mi-zuofu"}
+  - {id: "wang-shenqi"}
+  - {id: "mi-huancai"}
+  - {id: "mi-guangliang"}
+  - {id: "li-shizhen"}
+  - {id: "xiu-meishan"}
+  - {id: "zhu-yongxiu"}
+  - {id: "zhu-yongdian"}
+  - {id: "zhu-weishan"}
+  - {id: "zhu-weiming"}
+  - {id: "ren-dianyao"}
+  - {id: "liu-dianshun"}
+  - {id: "liu-dechong"}
+  - {id: "liu-peiyi"}
 links:
   - {teacher: "li-bingxiao", student: "zhao-qilu", kind: "disciple", source: "s5", note: "Also: S22. Core early chain [S5]. The ✔ marks on this chain cover the reign periods, not the teacher tie. Also: cdk-taiji-mantis (Called his best disciple)."}
   - {teacher: "zhao-qilu", student: "liang-xuexiang", kind: "student", source: "s5", note: "Also: S26. Liang's own manuscripts do not name his teacher; Zhao Zhu as his teacher comes from later sources [S26]. Also: bdbk-liang-xuexiang (which names the teacher Zhao Zhu)."}
@@ -1480,3 +1529,29 @@ links:
   - {teacher: "gao-daosheng", student: "yoshida-naotsugu", kind: "disciple", source: "webhiden-yoshida-naotsugu", note: "Went to Taiwan in 1996 and entered as his live-in disciple (内弟子), training mantis boxing in his school for ten years."}
   - {teacher: "nemoto-kazumi", student: "daigo-iyoku", kind: "student", source: "webhiden-iyoku-matsukaze", note: "Met him in high school and began Chinese martial arts with him (taiji mantis boxing); the profile spells his name 根本一巳."}
   - {teacher: "wang-yuanliang", student: "nemoto-kazumi", kind: "disciple", source: "webhiden-nemoto-kazumi", note: "Learned Wang Yushan's taiji mantis boxing from him from 1989 and became his disciple (入門) in 1993."}
+  - {teacher: "chen-kiu", student: "k-s-hsuing", kind: "student", source: "mt-southern-praying-mantis-kungfu", note: "Post 1826327 by yudhajit: Southern praying mantis brought to Calcutta (Tangra); Chen Kiu learned it at sea from a ship's cook, Yaap Mune, said to have been a monk (about 1903)."}
+  - {teacher: "k-s-hsuing", student: "abhijit-mukerji", kind: "disciple", source: "mt-southern-praying-mantis-kungfu", note: "Post 1826327 by yudhajit: One of three disciples left at Hsuing's death (2000), fifth generation; Pei Moi School, Calcutta."}
+  - {teacher: "k-s-hsuing", student: "lee-kuo-sen", kind: "disciple", source: "mt-southern-praying-mantis-kungfu", note: "Post 1826327 by yudhajit: One of three disciples left at Hsuing's death (2000), fifth generation."}
+  - {teacher: "k-s-hsuing", student: "akbar-khan-thikari", kind: "disciple", source: "mt-southern-praying-mantis-kungfu", note: "Post 1826327 by yudhajit: One of three disciples left at Hsuing's death (2000), fifth generation."}
+  - {teacher: "yu-tiancheng", student: "slawomir-milczarek", kind: "student", source: "mt-what-cma-do-you-practice", note: "Post 1242155 by Hakkapeliitta: Seven star praying mantis, Yantai; said to be the only Western student Yu Tiancheng taught this style."}
+  - {teacher: "slawomir-milczarek", student: "paavo-sjoblom", kind: "student", source: "mt-what-cma-do-you-practice", note: "Post 1242155 by Hakkapeliitta: Seven star praying mantis; Sjöblom teaches in Finland."}
+  - {teacher: "tony-puyot", student: "michael-dasargo", kind: "student", source: "rsf-vincent-chen-8-step-mantis", note: "Post 145936 by Michael Dasargo: The poster about himself (\"my teacher, Tony Puyot\"), in a thread on Vincent Chen's Eight Step Mantis."}
+  - {teacher: "ren-baichuan", student: "hou-jiuru", kind: "student", source: "rsf-soft-mantis", note: "Post 330486 by wushutiger: Ren Baichuan (born 1858, Shanxi), founder of Ren style Seven Star mantis in Hohhot; one of his seven students."}
+  - {teacher: "hou-jiuru", student: "li-shushen", kind: "student", source: "rsf-soft-mantis", note: "Post 330486 by wushutiger: Li Shushen (Li Su Sen), the current lineage holder in Hohhot; the poster studied with him in 2002."}
+  - {teacher: "li-shushen", student: "yang-longfei", kind: "student", source: "rsf-soft-mantis", note: "Post 330486 by wushutiger: A 4th generation practitioner, the first to teach the style outside China."}
+  - {teacher: "lin-tangfang", student: "lin-runzhu", kind: "student", source: "rsf-old-mantis-master", note: "Family. Post 457868 by marvin8: Quoted video description (meihuatanglangquan channel): Lin Runzhu, son of Lin Tangfang (1920-2009)."}
+  - {teacher: "xiu-kunshan", student: "lin-tangfang", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description: Lin Tangfang - Xiu Kunshan (1864-1947) - Liang Xuexiang."}
+  - {teacher: "xiu-kunshan", student: "mi-zuofu", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "mi-zuofu", student: "wang-shenqi", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "xiu-kunshan", student: "mi-huancai", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "mi-huancai", student: "mi-guangliang", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "xiu-kunshan", student: "li-shizhen", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "li-shizhen", student: "xiu-meishan", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "liang-xuexiang", student: "zhu-yongxiu", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description: Zhu Yongxiu 1861-1946."}
+  - {teacher: "zhu-yongxiu", student: "zhu-yongdian", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "zhu-yongdian", student: "zhu-weishan", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description: Zhu Weishan 1914-2006."}
+  - {teacher: "zhu-yongdian", student: "zhu-weiming", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "ren-fengrui", student: "ren-dianyao", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description (spelled Ren Fengzhui there): Ren Dianyao born 1919."}
+  - {teacher: "jiang-hualong", student: "liu-dianshun", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description: Liu Peiyi - Liu Dechong - Liu Dianshun - Jiang Hualong."}
+  - {teacher: "liu-dianshun", student: "liu-dechong", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}
+  - {teacher: "liu-dechong", student: "liu-peiyi", kind: "student", source: "rsf-old-mantis-master", note: "Post 457868 by marvin8: Same description."}

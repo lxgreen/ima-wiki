@@ -109,6 +109,12 @@ people:
   - {id: "cai-yigong"}
   - {id: "pan-jian"}
   - {id: "wang-linkai"}
+  - {id: "huang-lin-kai"}
+  - {id: "wu-jian-hua"}
+  - {id: "sheng-long-lao-zong"}
+  - {id: "kuang-zui-han"}
+  - {id: "tan-min"}
+  - {id: "hong-xi-guan"}
 links:
   - {teacher: "wong-lam-hoi", student: "ng-chien-ho", kind: "student", source: "mt-the-essence-of-your-kung", note: "A lesser-known student; training brother of Ng Siu Chung."}
   - {teacher: "ng-siu-chung", student: "luk-chi-fu", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Named one of the \"Three Fus\", his senior disciples [wp-tibetan-white-crane]."}
@@ -143,3 +149,8 @@ links:
   - {teacher: "wong-yan-lam", student: "cai-yigong", kind: "student", source: "hk01-128999", note: "One of his seven students in Guangzhou."}
   - {teacher: "wong-yan-lam", student: "pan-jian", kind: "student", source: "hk01-128999", note: "One of his seven students in Guangzhou."}
   - {teacher: "wong-yan-lam", student: "wang-linkai", kind: "student", source: "hk01-128999", note: "One of his seven students in Guangzhou."}
+  - {teacher: "huang-lin-kai", student: "wu-jian-hua", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Poster's lineage chart: Sheng Long Lao Zong, Huang Lin Kai, Wu Jian Hua, Kuang Zui Han."}
+  - {teacher: "sheng-long-lao-zong", student: "huang-lin-kai", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Poster's lineage chart (the Reverend Sheng Long Lao Zong as the starting point)."}
+  - {teacher: "wu-jian-hua", student: "kuang-zui-han", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Poster's lineage chart."}
+  - {teacher: "tan-min", student: "huang-lin-kai", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Huadu Hong Jia Quan line: Hong Xi Guan, Tan Min, Huang Lin Kai."}
+  - {teacher: "hong-xi-guan", student: "tan-min", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Post 1686306 by dlcox: Huadu Hong Jia Quan line, as the poster gives it."}

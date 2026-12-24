@@ -2305,6 +2305,46 @@ sources:
     published: "BAB Japan, web秘伝 (site of the magazine 月刊秘伝)"
     foundAt: "https://webhiden.jp/master/su-syukukan/"
     changes: "Read in full on 2026-12-23. Profile of the second-generation head of the Jiang school; gives 1925–2026 (died 2 January 2026, aged 101). Facts only; the text stays on the site."
+  - id: "mt-sun-style-xing-yi-bashi"
+    title: "Sun style Xing Yi Bashi - Deng Fu Ming (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 8 March 2014"
+    foundAt: "https://www.martialtalk.com/threads/sun-style-xing-yi-bashi-deng-fu-ming.113993/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1625909 by Xue Sheng: Liu Guoxin taught Deng Fuming, Zhang Dehai taught Deng Fuming, Sun Changrui taught Deng Fuming, Zhang Yushu taught Deng Fuming, Sun Yuren taught Deng Fuming, Sun Jianyun taught Deng Fuming."
+  - id: "mt-boston-area-in-person-xingyi"
+    title: "Boston area in-person Xingyi quan? (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by Julinho A, 19 December 2023"
+    foundAt: "https://www.martialtalk.com/threads/boston-area-in-person-xingyi-quan.138049/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 13 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2129048 by Julinho A: Tom Bisio taught Wes Tasker, Tom Bisio taught JohnPaul Magenis."
+  - id: "mt-internal-martial-arts"
+    title: "Internal Martial Arts (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 16 June 2006"
+    foundAt: "https://www.martialtalk.com/threads/internal-martial-arts.35205/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 20 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 562060 by vincehardy3: Pete Starr taught Vince Hardy."
+  - id: "mt-stand-stakes"
+    title: "stand stakes"
+    published: "MartialTalk forum (martialtalk.com), thread started by ggg214, 30 January 2008"
+    foundAt: "https://www.martialtalk.com/threads/stand-stakes.59553/"
+    changes: "Read in full on 2026-12-18 with the whole Chinese arts boards of the forum (20 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 923350 by East Winds: Yu Yongnian taught Lam Kam Chuen, Chen Xiaowang taught Karel Koskuba."
+  - id: "mt-standing-practice"
+    title: "Standing Practice (forum thread)"
+    published: "MartialTalk forum (martialtalk.com), thread started by Xue Sheng, 10 July 2008"
+    foundAt: "https://www.martialtalk.com/threads/standing-practice.65395/"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 21 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1007900 by East Winds: Lam Kam Chuen taught Alistair Sutherland."
+  - id: "rsf-all-the-masters-on-the"
+    title: "\"All the masters on the mainland were killed\" (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by wushutiger, 1 June 2012"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=16772"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 95 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 282816 by Leishen: Zhao Runting taught Wang Peisheng."
+  - id: "rsf-the-drunken-boxing-podcast-033"
+    title: "The Drunken Boxing Podcast #033 - Raphael Smith (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by Taste of Death, 18 February 2022"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=29413"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 3 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 506889 by wushutiger: Li Yujie taught Raphael Smith."
+  - id: "rsf-xingyi-liuhe-quan-boston"
+    title: "Xingyi Liuhe Quan - Boston (forum thread)"
+    published: "the rum soaked fist: internal martial arts forum (rumsoakedfist.org), thread started by somatai, 26 May 2009"
+    foundAt: "https://www.rumsoakedfist.org/viewtopic.php?t=4842"
+    changes: "Read in full on 2026-12-24 from the whole-forum copy (re-read for first-person accounts and lineage chains; 1 posts in this thread). A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 83378 by somatai: Lu Songgao taught Sun Shaopu, Sun Shaopu taught Xie Wenxiu, Xie Wenxiu taught Peng Shuisheng."
 linkKinds:
   disciple: "Solid line. The chart's legend: \"Teacher, Disciple\"."
   student: "Dashed or dotted line. The chart's legend: \"Teacher, Student\"."
@@ -4109,6 +4149,27 @@ people:
   - {id: "eguchi-hiroshi"}
   - {id: "iwama-norimasa"}
   - {id: "amano-satoshi"}
+  - {id: "wes-tasker"}
+  - {id: "johnpaul-magenis"}
+  - {id: "dale-dugas"}
+  - {id: "alistair-sutherland"}
+  - {id: "karel-koskuba"}
+  - {id: "pete-starr"}
+  - {id: "vince-hardy"}
+  - {id: "liu-guoxin"}
+  - {id: "deng-fuming"}
+  - {id: "zhang-dehai"}
+  - {id: "sun-changrui"}
+  - {id: "zhang-yushu"}
+  - {id: "sun-yuren"}
+  - {id: "y-p-dong"}
+  - {id: "pan-xinzi"}
+  - {id: "damon-smith"}
+  - {id: "paul-andrews"}
+  - {id: "xie-wenxiu"}
+  - {id: "peng-shuisheng"}
+  - {id: "li-yujie"}
+  - {id: "raphael-smith"}
 links:
   - {teacher: yue-fei, student: ji-longfeng, kind: legendary}
   - {teacher: ji-longfeng, student: the-shaolin-temple, kind: exchange, note: "Two-way arrow marked \"Knowledge exchange\"."}
@@ -6146,3 +6207,23 @@ links:
   - {teacher: "wang-yinghai", student: "eguchi-hiroshi", kind: "disciple", source: "webhiden-eguchi-hiroshi", note: "Became his disciple (拝師) in 2008; the profile calls him a sixth-generation heir of Dai-family xinyiquan."}
   - {teacher: "kenichi-sawai", student: "iwama-norimasa", kind: "student", source: "webhiden-iwama-norimasa", note: "Learned taikiken from him from his university years; Sawai gave him the highest grade."}
   - {teacher: "kenichi-sawai", student: "amano-satoshi", kind: "student", source: "webhiden-amano-satoshi", note: "Entered his school through Shimada Michio and received the fifth-dan renshi grade from him."}
+  - {teacher: "tom-bisio", student: "wes-tasker", kind: "student", source: "mt-boston-area-in-person-xingyi", note: "Post 2129048 by Julinho A: Shanxi xingyi instructor under Tom Bisio, Somerville, Massachusetts."}
+  - {teacher: "tom-bisio", student: "johnpaul-magenis", kind: "student", source: "mt-boston-area-in-person-xingyi", note: "Post 2129048 by Julinho A: Shanxi xingyi instructor under Tom Bisio, Great Barrington, Massachusetts."}
+  - {teacher: "gene-chicoine", student: "dale-dugas", kind: "student", source: "mt-green-dragon-kung-fu", note: "Post 1187059 by DaleDugas: The poster's own account (\"I have trained with Master Gene Chicoine\")."}
+  - {teacher: "lam-kam-chuen", student: "alistair-sutherland", kind: "student", source: "mt-standing-practice", note: "Post 1007900 by East Winds: The poster's own account (signs as Alistair Sutherland): basic zhan zhuang and Da Cheng Chuan."}
+  - {teacher: "karel-koskuba", student: "alistair-sutherland", kind: "student", source: "mt-stand-stakes", note: "Post 923337 by East Winds: The poster's own account (signs as Alistair Sutherland): yiquan."}
+  - {teacher: "pete-starr", student: "vince-hardy", kind: "student", source: "mt-internal-martial-arts", note: "Post 562060 by vincehardy3: The poster's own account: xingyi, bagua and taiji under him."}
+  - {teacher: "liu-guoxin", student: "deng-fuming", kind: "student", source: "mt-sun-style-xing-yi-bashi", note: "Post 1625909 by Xue Sheng: Quoted bio: Deng Fuming (born 1955, Tangshan) studied Sun style xingyi, bagua and taiji with him for eight years from age 16."}
+  - {teacher: "zhang-dehai", student: "deng-fuming", kind: "student", source: "mt-sun-style-xing-yi-bashi", note: "Post 1625909 by Xue Sheng: Quoted bio: bagua sword, 64 hands, xingyi twelve animals, bagua broadsword."}
+  - {teacher: "sun-changrui", student: "deng-fuming", kind: "student", source: "mt-sun-style-xing-yi-bashi", note: "Post 1625909 by Xue Sheng: Quoted bio, with Zhang Dehai."}
+  - {teacher: "zhang-yushu", student: "deng-fuming", kind: "student", source: "mt-sun-style-xing-yi-bashi", note: "Post 1625909 by Xue Sheng: Quoted bio: xingyi staff and sword."}
+  - {teacher: "sun-yuren", student: "deng-fuming", kind: "student", source: "mt-sun-style-xing-yi-bashi", note: "Post 1625909 by Xue Sheng: Quoted bio: xingyi spear, Chunyang sword, taiji sword."}
+  - {teacher: "sun-jianyun", student: "deng-fuming", kind: "student", source: "mt-sun-style-xing-yi-bashi", note: "Post 1625909 by Xue Sheng: Quoted bio: several short stays in Beijing."}
+  - {teacher: "zhang-changxin", student: "y-p-dong", kind: "disciple", source: "rsf-zhan-zhuang-long", note: "Post 80433 by jjy5016: Dong a third-generation yiquan master; the poster calls himself his last baishi student."}
+  - {teacher: "pan-xinzi", student: "gong-zhongxiang", kind: "student", source: "rsf-gong-zhongxiang", note: "Post 365565 by Franklin: Interview by Franklin with Gong Zhongxiang: taiji and xingyi before he met Chu Guiting."}
+  - {teacher: "jin-yunting", student: "pan-xinzi", kind: "student", source: "rsf-gong-zhongxiang", note: "Post 365565 by Franklin: Interview with Gong Zhongxiang; Jin was Shang Yunxiang's student."}
+  - {teacher: "damon-smith", student: "paul-andrews", kind: "student", source: "rsf-free-xing-yi-chinese", note: "Post 429824 by Pandrews1982: The poster about himself (signs Paul Andrews): Hebei xingyi for over 12 years; Damon Smith of the Yongquan Association."}
+  - {teacher: "sun-shaofu", student: "xie-wenxiu", kind: "student", source: "rsf-xingyi-liuhe-quan-boston", note: "Post 83378 by somatai: Xie Wenxiu of Yangzhou."}
+  - {teacher: "xie-wenxiu", student: "peng-shuisheng", kind: "student", source: "rsf-xingyi-liuhe-quan-boston", note: "Post 83378 by somatai: Peng Shuisheng (Peng Peng) of Shanghai, teaching in Boston in 2009."}
+  - {teacher: "zhao-runting", student: "wang-peisheng", kind: "student", source: "rsf-all-the-masters-on-the", note: "Post 282816 by Leishen: The poster's teacher's lineage: Shanxi xingyi from Bu Xuekuan to Zhao Runting to Wang Peisheng to Zhang Yun."}
+  - {teacher: "li-yujie", student: "raphael-smith", kind: "student", source: "rsf-the-drunken-boxing-podcast-033", note: "Post 506889 by wushutiger: Podcast introduction: Raphael (Ralph) Smith, 5th generation Song style xingyi under Li Yujie; cofounder of Jing Wu Pai."}
