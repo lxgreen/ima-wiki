@@ -9,6 +9,12 @@ id: praying-mantis
 title: "Praying Mantis (Tanglangquan)"
 
 sources:
+  - id: "davis-site"
+    title: "About, Empty Circle Taiji (David Davis's own site)"
+    creators: [David Davis]
+    published: "emptycircletaiji.com"
+    foundAt: "https://emptycircletaiji.com/about/"
+    changes: "Read on 2026-12-28 after his request in issue 222. His own account of his teachers: attributed, not asserted. Facts only."
   - id: s2
     title: "Northern Praying Mantis, English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Northern_Praying_Mantis"
@@ -3227,6 +3233,7 @@ people:
   - {id: "chan-kwon-ming"}
   - {id: "chen-kai"}
   - {id: "park-chi-mun"}
+  - {id: "dalton-e-davis"}
   - {id: "he-chongyen"}
   - {id: "chu-gong-wah"}
   - {id: "chui-chuen-luen"}
@@ -4095,6 +4102,7 @@ links:
   - {teacher: "gene-chen", student: "roger-hagood", kind: "disciple", source: "kfm-the-best-article-on-southern-mantis", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "chen-kai", student: "shi-zhengzhong", kind: "student", source: "kfm-important-seminar-change-shr-zhengzhong", note: "Post 6 by 18elders."}
   - {teacher: "park-chi-mun", student: "roger-hagood", kind: "student", source: "kfm-korean-mantis", note: "Post 4 by a poster whose name the forum has lost."}
+  - {teacher: "park-chi-mun", student: "dalton-e-davis", kind: "student", source: "davis-site", note: "His own account: Plum Flower Mantis, South Korea, in his Army years. Also: kfm-korean-mantis."}
   - {teacher: "he-chongyen", student: "paul-sun", kind: "student", source: "kfm-7-14-road-tan-tui-9", note: "Post 23 by Tainan_Mantis: named in a list."}
   - {teacher: "chu-gong-wah", student: "cheng-wan", kind: "student", source: "kfm-to-handsome-about-chu-gar-southern", note: "Post 10 by a poster whose name the forum has lost."}
   - {teacher: "chui-chuen-luen", student: "raymond-fogg", kind: "student", source: "kfm-american-national-treasures", note: "Post 22 by SanHeChuan."}

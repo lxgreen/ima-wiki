@@ -67,7 +67,9 @@ export function loadData() {
       // A source that backed only hidden links goes with them (its notes name the hidden person).
       const first = doc.sources?.[0]?.id;
       const rest = JSON.stringify([doc.links, doc.people, doc.lines]);
-      const gone = new Set(off.map((l) => l.source ?? first).filter((id) => id && !doc.links.some((l) => (l.source ?? first) === id) && !rest.includes(id)));
+      const offText = JSON.stringify(off);
+      const used = (id) => off.some((l) => (l.source ?? first) === id) || offText.includes(`"${id}"`) || new RegExp(`\\b${id.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(offText);
+      const gone = new Set((doc.sources ?? []).map((src) => src?.id).filter((id) => id && used(id) && !doc.links.some((l) => (l.source ?? first) === id) && !rest.includes(id)));
       if (gone.size && Array.isArray(doc.sources)) doc.sources = doc.sources.filter((src) => !gone.has(src?.id));
     }
   }
