@@ -2893,7 +2893,6 @@ people:
   - {id: "du-yunting"}
   - {id: "li-lianxing"}
   - {id: "liu-zhiqing"}
-  - {id: "cheng-haiting"}
   - {id: "liang-zhanbiao"}
   - {id: "guo-yuqi"}
   - {id: "qi-deyuan"}
@@ -3457,8 +3456,6 @@ people:
   - {id: "kung-po-tien"}
   - {id: "no-soo-chun"}
   - {id: "chun-dai-soung"}
-  - {id: "dong-he-tuan"}
-  - {id: "chaan-tzu-sadaat"}
   - {id: "gao-qi-sheng"}
   - {id: "paul-guo"}
   - {id: "zhu-hua-ying"}
@@ -3507,7 +3504,7 @@ links:
   - {teacher: "guo-yuanji", student: "dong-haichuan", kind: "legendary", source: "s11", note: "Low-reliability aggregate site, unsourced."}
   - {teacher: "quanzhen-longmen", student: "dong-haichuan", kind: "uncertain", source: "s9", note: "Disputed. Also: S17. Kang Gewu's field research (1979–81 [S7] / 1980–82 [S9]): Dong may have joined the school; called the most widely accepted reconstruction [S17], \"not without gaps\" [S17]; Kang could not determine where Dong went [S9]."}
   - {teacher: "dong-haichuan", student: "yin-fu", kind: "disciple", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: ihchina-baguazhang. Also: zbz-chuantong. Also: masters-chart."}
-  - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-cheng-tinghua. Also: ihchina-baguazhang. Also: zbz-chuantong. Also: masters-chart."}
+  - {teacher: "dong-haichuan", student: "cheng-tinghua", kind: "student", source: "s1", note: "Also: S2, S14. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-cheng-tinghua. Also: ihchina-baguazhang. Also: zbz-chuantong. Also: masters-chart. Also: kfm-cross-training-differnet-kung-fu-styles (Post 13 by Waidan)."}
   - {teacher: "dong-haichuan", student: "liang-zhenpu", kind: "disciple", source: "s1", note: "Also: S28. Disciple from 1877 [S28]. Also: cfi-ma-chuanxu. Also: tl-liang-zhenpu, tl-tradition. Also: bdbk-liang-zhenpu, bdbk-liang-style. Also: ihchina-baguazhang. Also: masters-chart."}
   - {teacher: "dong-haichuan", student: "ma-weiqi", kind: "student", source: "s1", note: "Also: S8. Also: cfi-fan-bagua (named in Lu Jinggui's Complete Manual of Cao's Baguazhang, as the article cites it). Also: bdbk-ma-weiqi. Also: zbz-chuantong. Also: masters-chart."}
   - {teacher: "dong-haichuan", student: "shi-jidong", kind: "student", source: "s1", note: "Also: S8. Also: zhwp-shi-jidong, bdbk-shi-jidong. Also: ihchina-baguazhang. Also: masters-chart."}
@@ -3532,7 +3529,7 @@ links:
   - {teacher: "liu-fengchun", student: "liang-zhenpu", kind: "student", source: "s28", note: "\"Also learned from\" [S28]."}
   - {teacher: "jia-qishan", student: "fu-zhensong", kind: "student", source: "zhwp-fu-zhensong", note: "Also: bdbk-fu-zhensong, S16. en.wikipedia instead lists him as taught by Dong [S3]. Also: hk01-fu-zhensong, hk01-fu-bagua-book. Also: [pkcj-1-3] (Chia Feng-Meng (also Chia Ching-Ta), from age eight for eight years in Ma Pei village)."}
   - {teacher: "ma-gui", student: "fu-zhensong", kind: "student", source: "s16", note: "Later studied with Ma Gui [S16]. Also: cdk-fu-biography (in Beijing; Ma Gui called a senior disciple of Yin Fu). Also: masters-chart (as an informal tie)."}
-  - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (eldest son). Also: zhihu-shenzhen-juyou-bagua (chart). Also: masters-chart."}
+  - {teacher: "cheng-tinghua", student: "cheng-youlong", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (eldest son). Also: zhihu-shenzhen-juyou-bagua (chart). Also: masters-chart. Also: hk01-117860 (Family)."}
   - {teacher: "cheng-tinghua", student: "cheng-youxin", kind: "student", source: "s2", note: "Family. Son; listed under the Cheng line [S2]. Also: ljr-wuhun-cheng (second son). Also: wx-jiudalei-xu-fanzeng-bagua. Also: zhihu-shenzhen-juyou-bagua (chart). Also: masters-chart."}
   - {teacher: "cheng-tinghua", student: "li-wenbiao", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: cfi-liu-jingru. Also: ljr-wuhun-cheng. Also: sinicus-li-wenbiao. Also: [pkcj-4-4] (One of Cheng Ting Hua's top disciples). Also: zhihu-shenzhen-juyou-bagua (chart). Also: masters-chart."}
   - {teacher: "cheng-tinghua", student: "zhou-yuxiang", kind: "student", source: "s2", note: "Listed under the Cheng line (second/third generation) [S2]; the source does not say Cheng taught him directly. Also: [pkcj-3-6] (Chou Yu-Hsiang studied Pa Kua with Ch'eng T'ing-Hua; Chang's boxing brother). Also: masters-chart."}
@@ -4244,7 +4241,6 @@ links:
   - {teacher: "guo-gumin", student: "li-lianxing", kind: "student", source: "jawp-guo-gumin"}
   - {teacher: "liu-baozhen", student: "liu-zhiqing", kind: "student", source: "jawp-liu-baozhen"}
   - {teacher: "dong-haichuan", student: "zhao-xinzhou", kind: "student", source: "hk01-530617", note: "Picture caption: one of his teachers."}
-  - {teacher: "cheng-tinghua", student: "cheng-haiting", kind: "student", source: "hk01-117860", note: "Family."}
   - {teacher: "sun-lutang", student: "liang-zhanbiao", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "Learned baguazhang from him in Tianjin."}
   - {teacher: "sun-lutang", student: "guo-yuqi", kind: "student", source: "wx-yishiguang-qiao-xingyi", note: "Learned baguazhang from him in Tianjin."}
   - {teacher: "dong-haichuan", student: "qi-deyuan", kind: "student", source: "wx-lianquanji-bai-xiyuan", note: "Together with Liu Dekuan and Li Cunyi."}
@@ -4829,8 +4825,7 @@ links:
   - {teacher: "david-lin", student: "sal-canzonieri", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 50 by Sal_Canzonieri: the poster names their own teacher."}
   - {teacher: "dong-haichuan", student: "kung-po-tien", kind: "student", source: "kfm-legend-of-dong-hai-chuan-vs", note: "Post 10 by Ray_Pina: given as a line of teachers."}
   - {teacher: "no-soo-chun", student: "chun-dai-soung", kind: "student", source: "kfm-request-info-re-korean-lineage", note: "Post 1 by Steronius."}
-  - {teacher: "dong-he-tuan", student: "cheng-tinghua", kind: "student", source: "kfm-cross-training-differnet-kung-fu-styles", note: "Post 13 by Waidan."}
-  - {teacher: "fred-wu", student: "chaan-tzu-sadaat", kind: "student", source: "kfm-tong-bei-nan-ch-uan-jung", note: "Post 4 by mickey."}
+  - {teacher: "fred-wu", student: "ismail-saadat", kind: "student", source: "kfm-tong-bei-nan-ch-uan-jung", note: "Post 4 by mickey."}
   - {teacher: "gao-qi-sheng", student: "zhao-wei-dong", kind: "student", source: "kfm-is-doug-wylie-a-wanker", note: "Post 17 by Vapour: the post quotes or cites another text."}
   - {teacher: "paul-guo", student: "robert-smith", kind: "student", source: "kfm-what-is-linear-pakua", note: "Post 12 by a poster whose name the forum has lost."}
   - {teacher: "zhu-hua-ying", student: "zhao-wei-dong", kind: "student", source: "kfm-is-doug-wylie-a-wanker", note: "Post 17 by Vapour: the post quotes or cites another text."}
@@ -4864,6 +4859,6 @@ links:
   - {teacher: "jiang-yin", student: "lu-zijian", kind: "disciple", source: "kfm-lu-zijian-baguazhang", note: "Post 5 by GeneChing: the post quotes or cites another text."}
   - {teacher: "hsu-tzu-chang", student: "wong-her-yue", kind: "student", source: "kfm-ching-yi-kung-fu-association", note: "Post 8 by Lucas: the post quotes or cites another text."}
   - {teacher: "jin-ping-pu", student: "wong-her-yue", kind: "student", source: "kfm-ching-yi-kung-fu-association", note: "Post 8 by Lucas: the post quotes or cites another text."}
-  - {teacher: "chaan-tzu-sadaat", student: "john-rivera", kind: "student", source: "kfm-mma-fighter-with-choy-lee-fut", note: "Post 9 by Frost: the post quotes or cites another text."}
+  - {teacher: "ismail-saadat", student: "john-rivera", kind: "student", source: "kfm-mma-fighter-with-choy-lee-fut", note: "Post 9 by Frost: the post quotes or cites another text."}
   - {teacher: "henry-look", student: "martin-wong", kind: "student", source: "kfm-does-anyone-here-practice-yi-quan", note: "Post 1 by Taste_of_Death."}
   - {teacher: "zhang-sheng-li", student: "chris-friedman", kind: "student", source: "kfm-finnally-a-good-bagua-fighting-video", note: "Post 92 by wiz_cool_c: the poster names their own teacher."}

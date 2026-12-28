@@ -358,7 +358,7 @@ sources:
     title: "Who's with who?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by sifudrew4870, 1 November 2010"
     foundAt: "https://forum.kungfumagazine.com/t/whos-with-who/49560"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 12 by cerebus: Giuseppe Bon taught David Ross; post 12 by cerebus: Stefano Dalla Vecchia taught David Ross."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 12 by cerebus: Giuseppe Bon taught David Ross; post 12 by cerebus: Stefano Dalla Vecchia taught David Ross. Removed on 2026-12-28 after the audit: the link giuseppe-bon > david-ross (the poster (cerebus) is not David Ross). Removed on 2026-12-28 after the audit: the link stefano-dalla-vecchia > david-ross (the poster (cerebus) is not David Ross)."
   - id: "kfm-video-of-me-doing-bung-bo"
     title: "video of me doing  bung bo!"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Chief_Fox, 6 August 2005"
@@ -478,7 +478,7 @@ sources:
     title: "want to start a shuai jiao club in new york"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by wiz_cool_c, 12 May 2008"
     foundAt: "https://forum.kungfumagazine.com/t/want-to-start-a-shuai-jiao-club-in-new-york/43391"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Mr_C: Jeng Hsin Ping taught Ron Goninan; post 3 by Mr_C: Jeng Hsin Ping taught Gonzalo Hernandez Jr."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Mr_C: Jeng Hsin Ping taught Ron Goninan; post 3 by Mr_C: Jeng Hsin Ping taught Gonzalo Hernandez Jr. Removed on 2026-12-28 after the audit: the link jeng-hsin-ping > ron-goninan (the poster (Mr_C) is not Ron Goninan; he addresses him)."
   - id: "kfm-a-version-18-styles-poem"
     title: "A version 18 Styles Poem"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 31 October 2001"
@@ -528,7 +528,7 @@ sources:
     title: "Internal and Combat"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by YouKnowWho, 4 May 2013"
     foundAt: "https://forum.kungfumagazine.com/t/internal-and-combat/55097"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 141 by bawang: Tang Youxin taught David Ross."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 141 by bawang: Tang Youxin taught David Ross. Removed on 2026-12-28 after the audit: the link tang-youxin > david-ross (the poster (bawang) is not David Ross)."
   - id: "kfm-this-forms-style"
     title: "This forms / style"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by HmorenoM, 9 October 2013"
@@ -543,7 +543,7 @@ sources:
     title: "A question of Ming era Red Fist"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Tainan_Mantis, 11 October 2014"
     foundAt: "https://forum.kungfumagazine.com/t/a-question-of-ming-era-red-fist/56950"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 21 by bawang: Ma Yuan taught David Ross."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 21 by bawang: Ma Yuan taught David Ross. Removed on 2026-12-28 after the audit: the link ma-yuan > david-ross (the poster (bawang) is not David Ross)."
   - id: "kfm-which-kung-fu-styles-are-on"
     title: "Which kung fu styles are on the verge of becoming extinct?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by LaterthanNever, 13 April 2017"
@@ -816,10 +816,8 @@ people:
   - {id: "tung-songyi"}
   - {id: "david-chow"}
   - {id: "franc-gomez"}
-  - {id: "tang-youxin"}
   - {id: "jie-wanshan"}
   - {id: "paul-wayne-gerald"}
-  - {id: "ma-yuan"}
   - {id: "daniel-huang"}
   - {id: "wu-chengde"}
   - {id: "liu-fei"}
@@ -968,14 +966,12 @@ links:
   - {teacher: "zhang-wenguang", student: "wu-bin", kind: "student", source: "kfm-zhang-wenguang", note: "Post 1 by GeneChing."}
   - {teacher: "jiang-benhe", student: "han-qingtang", kind: "student", source: "kfm-shaolin-pao-quan-what-a-mess", note: "Post 89 by Sal_Canzonieri: the post quotes or cites another text."}
   - {teacher: "zhang-bingzhang", student: "han-qingtang", kind: "student", source: "kfm-tai-zu-chang-quan-info", note: "Post 14 by Sal_Canzonieri."}
-  - {teacher: "giuseppe-bon", student: "david-ross", kind: "student", source: "kfm-who-s-with-who", note: "Post 12 by cerebus: the poster names their own teacher."}
   - {teacher: "brandan-lai", student: "john-wang", kind: "student", source: "kfm-video-of-me-doing-bung-bo", note: "Post 18 by YouKnowWho: the poster names their own teacher."}
   - {teacher: "chang-chen-tang", student: "yang-hongxiu", kind: "student", source: "kfm-who-is", note: "Post 2 by NorthernShaolin."}
   - {teacher: "chang-fong-yen", student: "chang-tung-sheng", kind: "student", source: "kfm-ping-jing-yee", note: "Post 1 by mickey."}
   - {teacher: "wei-chen-ni", student: "john-wang", kind: "student", source: "kfm-i-m-looking-for-some-forms", note: "Post 6 by a poster whose name the forum has lost."}
   - {teacher: "ho-chi-yu", student: "david-ross", kind: "student", source: "kfm-chan-tai-san-stories", note: "Post 341 by lkfmdc: the poster names their own teacher."}
   - {teacher: "ping-chin-i", student: "chang-tung-sheng", kind: "student", source: "kfm-please-come-to-shuai-jiao-tong", note: "Post 1 by Sal_Canzonieri: named in a list."}
-  - {teacher: "stefano-dalla-vecchia", student: "david-ross", kind: "student", source: "kfm-who-s-with-who", note: "Post 12 by cerebus: the poster names their own teacher."}
   - {teacher: "yee-chi-wai", student: "david-ross", kind: "student", source: "kfm-dave-ross-s-young-student-threatens", note: "Post 40 by Frost."}
   - {teacher: "fu-jiabin", student: "li-mao-ching", kind: "student", source: "kfm-yu-hai-s-teacher-lin-jing", note: "Post 3 by Ren_Blade."}
   - {teacher: "george-ling-hu", student: "jason-liao", kind: "student", source: "kfm-kung-fu-restaurants-bars", note: "Post 168 by GeneChing: the post quotes or cites another text."}
@@ -1006,7 +1002,6 @@ links:
   - {teacher: "frank-demaria", student: "eric-sbarge", kind: "student", source: "kfm-busted-martial-artists", note: "Post 692 by curiositycat."}
   - {teacher: "jeng-hsin-ping", student: "david-lin", kind: "student", source: "kfm-david-lin-controversy-ended", note: "Post 8 by lkfmdc."}
   - {teacher: "jeng-hsin-ping", student: "james-man-chin", kind: "student", source: "kfm-shuai-jiao-in-america-and-china", note: "Post 14 by lkfmdc."}
-  - {teacher: "jeng-hsin-ping", student: "ron-goninan", kind: "student", source: "kfm-want-to-start-a-shuai-jiao", note: "Post 9 by Mr_C: the poster names their own teacher."}
   - {teacher: "jeng-hsin-ping", student: "gonzalo-hernandez-jr", kind: "student", source: "kfm-want-to-start-a-shuai-jiao", note: "Post 3 by Mr_C."}
   - {teacher: "shen-maohui", student: "patrick-hodges", kind: "student", source: "kfm-a-version-18-styles-poem", note: "Post 9 by mantis108."}
   - {teacher: "ping-jing-yi", student: "chang-fong-yen", kind: "student", source: "kfm-green-dragon-studios", note: "Post 653 by Akronviper."}
@@ -1020,11 +1015,9 @@ links:
   - {teacher: "george-ling-hu", student: "tayari-casel", kind: "student", source: "kfm-anyone-know-dog-style", note: "Post 44 by mickey."}
   - {teacher: "tung-songyi", student: "david-chow", kind: "student", source: "kfm-help-me-identify-these-pictures", note: "Post 12 by mickey."}
   - {teacher: "jeng-hsin-ping", student: "franc-gomez", kind: "student", source: "kfm-ny-shuai-jiao-seminar", note: "Post 5 by NYShuaiJiao: the poster names their own teacher."}
-  - {teacher: "tang-youxin", student: "david-ross", kind: "student", source: "kfm-internal-and-combat", note: "Post 141 by bawang: the poster names their own teacher."}
   - {teacher: "han-qingtang", student: "fu-son-nan", kind: "disciple", source: "kfm-this-forms-style", note: "Post 6 by YouKnowWho."}
   - {teacher: "jie-wanshan", student: "fu-jiabin", kind: "student", source: "kfm-this-forms-style", note: "Post 19 by YouKnowWho."}
   - {teacher: "john-wang", student: "paul-wayne-gerald", kind: "student", source: "kfm-wing-chun-long-medium-or-short", note: "Post 77 by YouKnowWho."}
-  - {teacher: "ma-yuan", student: "david-ross", kind: "student", source: "kfm-a-question-of-ming-era-red", note: "Post 21 by bawang: the poster names their own teacher."}
   - {teacher: "xu-ji", student: "daniel-huang", kind: "student", source: "kfm-which-kung-fu-styles-are-on", note: "Post 9 by GeneChing: the post quotes or cites another text."}
   - {teacher: "wang-ziping", student: "wu-chengde", kind: "student", source: "kfm-rip-dr-wu-chengde", note: "Post 3 by GeneChing."}
   - {teacher: "wu-chengde", student: "grace-wu", kind: "student", source: "kfm-rip-dr-wu-chengde", note: "Family. Post 3 by GeneChing."}

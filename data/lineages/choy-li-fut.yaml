@@ -616,7 +616,7 @@ sources:
     title: "what's your age and experience ?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by SIFU_RON, 7 May 2009"
     foundAt: "https://forum.kungfumagazine.com/t/whats-your-age-and-experience/45856"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 20 by banditshaw: Bucksam Kong taught Rik Kellerman."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 20 by banditshaw: Bucksam Kong taught Rik Kellerman. Removed on 2026-12-28 after the audit: the link bucksam-kong > rik-kellerman (the poster (banditshaw) is not Rik Kellerman)."
   - id: "kfm-people-should-respect-their-elders"
     title: "People should respect their elders"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Lama_Pai_Sifu, 12 November 2008"
@@ -1441,7 +1441,7 @@ sources:
     title: "CLF Samples from San Diego"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Hebrew_Hammer, 15 January 2010"
     foundAt: "https://forum.kungfumagazine.com/t/clf-samples-from-san-diego/47370"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Hebrew_Hammer: Thomas Fuhr taught Phil Redmond."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Hebrew_Hammer: Thomas Fuhr taught Phil Redmond. Removed on 2026-12-28 after the audit: the link thomas-fuhr > phil-redmond (the poster (Hebrew_Hammer) is not Phil Redmond)."
   - id: "kfm-fob-monks"
     title: "FOB monks"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by GeneChing, 4 May 2010"
@@ -2274,7 +2274,6 @@ links:
   - {teacher: "tam-fei-pang", student: "tam-sing", kind: "disciple", source: "kfm-buck-sing-choy-lay-fut-dvd", note: "Post 31 by Satori_Science: Buk Sing; the poster adds that he was not a relative of Tam Sam."}
   - {teacher: "t-y-wong", student: "james-wing-woo", kind: "student", source: "kfm-lau-bun-stories", note: "Post 65 by Rockwood: In his youth in the Hop Sing Tong; the poster interviewed him for a book."}
   - {teacher: "yan-you-chin", student: "chan-kowk-wai", kind: "student", source: "kfm-choy-lay-fat-buk-sing", note: "Post 17 by pablitop: By the account of a student of his branch."}
-  - {teacher: "bucksam-kong", student: "rik-kellerman", kind: "student", source: "kfm-what-s-your-age-and-experience", note: "Post 20 by banditshaw: the poster names their own teacher."}
   - {teacher: "chan-cheong-mo", student: "wong-gong", kind: "student", source: "kfm-people-should-respect-their-elders", note: "Post 17 by Ben_Gash: named in a list."}
   - {teacher: "chan-heung", student: "chan-din-foon", kind: "student", source: "kfm-so-you-want-a-debate-huh", note: "Post 119 by Kennyfist."}
   - {teacher: "chan-heung", student: "chan-din-yao", kind: "student", source: "kfm-so-you-want-a-debate-huh", note: "Post 119 by Kennyfist."}
@@ -2538,7 +2537,7 @@ links:
   - {teacher: "dave-lacey", student: "gary-malia", kind: "student", source: "kfm-southern-styles-in-melbourne-australia", note: "Post 2 by anton: given as a line of teachers."}
   - {teacher: "dave-lacey", student: "gary-shambrooke", kind: "student", source: "kfm-clf-literature", note: "Post 19 by anton."}
   - {teacher: "dave-lacey", student: "george-michaelson", kind: "student", source: "kfm-does-anyone-know-the-chinese-sifu", note: "Post 17 by hskwarrior."}
-  - {teacher: "dave-lacey", student: "nick-lizos", kind: "student", source: "kfm-the-chui-nau-technique-of-choy", note: "Post 28 by k-no: the poster names their own teacher."}
+  - {teacher: "dave-lacey", student: "nick-lizos", kind: "disciple", source: "kfm-buk-sing-clf-vs-muay-thai", note: "Post 11 by Buck_Sing_Gwoon: the post quotes or cites another text."}
   - {teacher: "dave-lacey", student: "victor-low", kind: "student", source: "kfm-the-wing-chun-technician", note: "Post 71 by russellsherry."}
   - {teacher: "dennis-salvatera", student: "frank-mccarthy", kind: "student", source: "kfm-just-to-inform-you", note: "Post 1 by hskwarrior."}
   - {teacher: "don-morrison", student: "timothy-layman", kind: "student", source: "kfm-hello-from-oklahoma", note: "Post 25 by Kung_Who."}
@@ -2619,7 +2618,6 @@ links:
   - {teacher: "jeong-yim", student: "jeong-sam-bing", kind: "student", source: "kfm-the-fut-san-hung-sing-kwoon", note: "Post 1 by hskwarrior."}
   - {teacher: "jeong-yim", student: "chun-mien", kind: "student", source: "kfm-the-fut-san-hung-sing-kwoon", note: "Post 1 by hskwarrior."}
   - {teacher: "jeong-yim", student: "lee-so", kind: "student", source: "kfm-the-fut-san-hung-sing-kwoon", note: "Post 1 by hskwarrior."}
-  - {teacher: "thomas-fuhr", student: "phil-redmond", kind: "student", source: "kfm-clf-samples-from-san-diego", note: "Post 1 by Hebrew_Hammer: the poster names their own teacher."}
   - {teacher: "shi-xing-xue", student: "chris-childs", kind: "student", source: "kfm-fob-monks", note: "Post 11 by Shaolindynasty: the poster names their own teacher."}
   - {teacher: "chan-yiu-chi", student: "chan-fu-yeen", kind: "student", source: "kfm-nyc-choy-li-fut-school", note: "Post 35 by extrajoseph."}
   - {teacher: "rose-chan", student: "mario-neumeier", kind: "student", source: "kfm-manhunt-in-germany", note: "Post 1 by Violent_Designs."}
