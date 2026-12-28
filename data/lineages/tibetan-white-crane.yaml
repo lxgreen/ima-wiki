@@ -248,7 +248,7 @@ sources:
     title: "On Behalf of Grandmaster Doo Wai"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Dr.Harut, 3 November 2006"
     foundAt: "https://forum.kungfumagazine.com/t/on-behalf-of-grandmaster-doo-wai/37877"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 49 by Ironman: Doo Wai taught Chris Jurak."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 49 by Ironman: Doo Wai taught Chris Jurak. Removed on 2026-12-28 after the audit: the link doo-wai > chris-jurak (the poster (Ironman) is not Chris Jurak; he argues with him)."
   - id: "kfm-michael-p-staples"
     title: "Michael P. Staples???"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by TenTigers, 6 October 2009"
@@ -263,7 +263,7 @@ sources:
     title: "Lama Sup Ji"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by fu_kok, 19 November 2007"
     foundAt: "https://forum.kungfumagazine.com/t/lama-sup-ji/41812"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 35 by perpetualstudnt: Gus Kaparos taught Michael Parrella."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 35 by perpetualstudnt: Gus Kaparos taught Michael Parrella. Removed on 2026-12-28 after the audit: the link gus-kaparos > michael-parrella (the poster (perpetualstudnt) is not Michael Parrella)."
   - id: "kfm-raymond-wong-s-tournament-in-dc"
     title: "Raymond Wong's Tournament in DC"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by BruceSteveRoy, 30 July 2007"
@@ -293,7 +293,7 @@ sources:
     title: "CKF Application Clips."
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Eric_Ling, 6 August 2006"
     foundAt: "https://forum.kungfumagazine.com/t/ckf-application-clips/36992"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 179 by taaigihk: Marek Klajda taught Chris Jurak."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 179 by taaigihk: Marek Klajda taught Chris Jurak. Removed on 2026-12-28 after the audit: the link marek-klajda > chris-jurak (nothing ties the poster (taaigihk) to Chris Jurak)."
   - id: "kfm-the-interwoven-history-of-hung-ga"
     title: "The Interwoven History of Hung Ga and CLF"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Fu-Pow, 13 September 2002"
@@ -383,7 +383,7 @@ sources:
     title: "Anyone in Sydney, Australia interested in learning Pak Hok Pai?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by friday, 23 March 2009"
     foundAt: "https://forum.kungfumagazine.com/t/anyone-in-sydney-australia-interested-in-learning-pak-hok-pai/45582"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2 by friday: Cheung Kwok Wah taught David Ross."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2 by friday: Cheung Kwok Wah taught David Ross. Removed on 2026-12-28 after the audit: the link cheung-kwok-wah > david-ross (the poster (friday) is not David Ross)."
   - id: "kfm-let-s-talk-about-tibetan-system-2"
     title: "Let's talk about Tibetan System(Lama,BakHok,Hopgar)"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 21 July 2017"
@@ -532,7 +532,6 @@ people:
   - {id: "kong-tow"}
   - {id: "dennis-apele"}
   - {id: "gong-yit-gay"}
-  - {id: "cheung-kwok-wah"}
 links:
   - {teacher: "wong-lam-hoi", student: "ng-chien-ho", kind: "student", source: "mt-the-essence-of-your-kung", note: "A lesser-known student; training brother of Ng Siu Chung."}
   - {teacher: "ng-siu-chung", student: "luk-chi-fu", kind: "student", source: "mt-tibetan-white-crane-and-related", note: "Named one of the \"Three Fus\", his senior disciples [wp-tibetan-white-crane]."}
@@ -630,18 +629,15 @@ links:
   - {teacher: "vincent-chow", student: "tom-laroche", kind: "student", source: "kfm-southern-in-vancouver", note: "Post 13 by firepalm."}
   - {teacher: "lei-ying-chuen", student: "choi-yit-gung", kind: "student", source: "kfm-choy-yit-gung-lama-master-attn", note: "Post 1 by htowndragon: the post quotes or cites another text."}
   - {teacher: "ng-siu-chung", student: "ngai-yoh-tong", kind: "student", source: "kfm-attn-lkfmdc-question-for-you", note: "Post 16 by lkfmdc."}
-  - {teacher: "doo-wai", student: "chris-jurak", kind: "student", source: "kfm-on-behalf-of-grandmaster-doo-wai", note: "Post 49 by Ironman: the poster names their own teacher."}
   - {teacher: "george-long", student: "ron-dong", kind: "student", source: "kfm-hop-ga-kicks-attn-diego", note: "Post 17 by jdhowland."}
   - {teacher: "george-long", student: "michael-p-staples", kind: "student", source: "kfm-michael-p-staples", note: "Post 17 by mpstaples: the poster names their own teacher."}
   - {teacher: "gum-san-hong", student: "kwan-tak-hing", kind: "student", source: "kfm-kwan-tak-hing-s-kung-fu", note: "Post 5 by htowndragon."}
-  - {teacher: "gus-kaparos", student: "michael-parrella", kind: "student", source: "kfm-lama-sup-ji", note: "Post 35 by perpetualstudnt: the poster names their own teacher."}
   - {teacher: "gus-kaparos", student: "mike-beatto", kind: "student", source: "kfm-raymond-wong-s-tournament-in-dc", note: "Post 18 by TenTigers."}
   - {teacher: "sat-hon", student: "chris-jurak", kind: "student", source: "kfm-green-dragon-studios", note: "Post 680 by a poster whose name the forum has lost: the poster names their own teacher."}
   - {teacher: "wong-hong-wing", student: "fok-hung", kind: "student", source: "kfm-hop-ga-kicks-attn-diego", note: "Post 28 by htowndragon: given as a line of teachers."}
   - {teacher: "jack-soderberg", student: "jeff-kabaker", kind: "student", source: "kfm-question-for-the-count", note: "Post 2 by count: the poster names their own teacher."}
   - {teacher: "kenneth-liu-ying-wah", student: "steve-richards", kind: "student", source: "kfm-choih-lei-faht-or-tibetan-lama", note: "Post 7 by Steven_T_Richards: the poster names their own teacher."}
   - {teacher: "lo-wai-keung", student: "parry-fung", kind: "student", source: "kfm-choy-lee-fut-vancouver-founders-dinner", note: "Post 1 by aktionmancer."}
-  - {teacher: "marek-klajda", student: "chris-jurak", kind: "student", source: "kfm-ckf-application-clips", note: "Post 179 by taaigihk: the poster names their own teacher."}
   - {teacher: "leung-quan", student: "john-cole", kind: "student", source: "kfm-tibetan-kung-fu-styles", note: "Post 41 by a poster whose name the forum has lost."}
   - {teacher: "wong-yan-lam", student: "wong-hon-rong", kind: "student", source: "kfm-jumping-ship", note: "Post 8 by htowndragon."}
   - {teacher: "wong-yan-lam", student: "lee-jing", kind: "student", source: "kfm-what-line-of-clf-is", note: "Post 4 by htowndragon."}
@@ -672,6 +668,5 @@ links:
   - {teacher: "cheuk-tse", student: "dennis-apele", kind: "student", source: "kfm-lee-koon-hung-s-fu-mei", note: "Post 25 by lance."}
   - {teacher: "choi-yit-gung", student: "gong-yit-gay", kind: "student", source: "kfm-let-s-talk-about-tibetan-system-2", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "gong-yit-gay", student: "tony-jay", kind: "student", source: "kfm-let-s-talk-about-tibetan-system-2", note: "Post 1 by a poster whose name the forum has lost."}
-  - {teacher: "cheung-kwok-wah", student: "david-ross", kind: "student", source: "kfm-anyone-in-sydney-australia-interested-in", note: "Post 2 by friday: the poster names their own teacher."}
   - {teacher: "chan-hak-fu", student: "george-long", kind: "student", source: "kfm-bak-hok-pai", note: "Post 163 by a poster whose name the forum has lost."}
   - {teacher: "george-long", student: "terry-wisniewski", kind: "student", source: "kfm-bak-hok-pai", note: "Post 163 by a poster whose name the forum has lost."}

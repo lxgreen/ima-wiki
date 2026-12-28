@@ -5477,7 +5477,7 @@ sources:
     title: "Who is your teacher?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by KC_Elbows, 10 July 2002"
     foundAt: "https://forum.kungfumagazine.com/t/who-is-your-teacher/13508"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 17 by Brad: Rick Jacobs taught Brad Bauman; post 1 by KC_Elbows: Tom McGee taught Gene Ching."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 17 by Brad: Rick Jacobs taught Brad Bauman; post 1 by KC_Elbows: Tom McGee taught Gene Ching. Removed on 2026-12-28 after the audit: the link tom-mcgee > gene-ching (the poster (KC_Elbows) is not Gene Ching)."
   - id: "kfm-is-ng-family-style-real"
     title: "Is Ng Family Style real?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by mkriii, 2 May 2008"
@@ -5597,7 +5597,7 @@ sources:
     title: "Making a living teaching IMA"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Hau_Tien, 8 December 2004"
     foundAt: "https://forum.kungfumagazine.com/t/making-a-living-teaching-ima/30259"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Mighty_Mungbean: Ming Xia taught Dave Hall."
+    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 9 by Mighty_Mungbean: Ming Xia taught Dave Hall. Removed on 2026-12-28 after the audit: the link ming-xia > dave-hall (the post says only 'Ming')."
   - id: "kfm-gene-why-no-link-s-page"
     title: "GENE, Why no Link's Page??"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by diego, 13 March 2002"
@@ -6819,7 +6819,7 @@ people:
   - {id: "paul-tam"}
   - {id: "jiang-changgen"}
   - {id: "james-shyun"}
-  - {id: "michael-haley"}
+  - {id: "mike-haley"}
   - {id: "harrison-moretz"}
   - {id: "stephen-chao"}
   - {id: "jake-frakin"}
@@ -8624,7 +8624,6 @@ people:
   - {id: "gene-chen"}
   - {id: "chu-saijen"}
   - {id: "chu-yu-hing"}
-  - {id: "peter-haley"}
   - {id: "raymond-chung"}
   - {id: "chan-yan-man"}
   - {id: "chng-ewe-cheng"}
@@ -8673,7 +8672,6 @@ people:
   - {id: "leung-shum"}
   - {id: "ernest-rothrock"}
   - {id: "lum-yum-tong"}
-  - {id: "tom-mcgee"}
   - {id: "greg-knight"}
   - {id: "mikio-shiriashi"}
   - {id: "lynn-wong"}
@@ -8707,7 +8705,6 @@ people:
   - {id: "supandi-kusuma"}
   - {id: "lindswell-kwok"}
   - {id: "andy-wong"}
-  - {id: "ming-xia"}
   - {id: "dave-hall"}
   - {id: "joe-keit"}
   - {id: "xu-qinxiu"}
@@ -9915,7 +9912,7 @@ links:
   - {teacher: "wen-jenmin", student: "lin-jianhua", kind: "student", source: "kfm-fanzi-system"}
   - {teacher: "paul-tam", student: "kwong-wing-lam", kind: "other-art", source: "kfm-how-do-you-know", note: "Sun style taiji."}
   - {teacher: "han-qingtang", student: "jiang-changgen", kind: "student", source: "kfm-yi-lu-mai-fu-er"}
-  - {teacher: "james-shyun", student: "michael-haley", kind: "student", source: "kfm-for-those-who-do-qi", note: "The poster himself."}
+  - {teacher: "james-shyun", student: "mike-haley", kind: "student", source: "kfm-for-those-who-do-qi", note: "The poster himself."}
   - {teacher: "feng-zhiqiang", student: "harrison-moretz", kind: "student", source: "kfm-kom-fu-jow-biu-jong"}
   - {teacher: "ma-hong", student: "stephen-chao", kind: "student", source: "kfm-is-your-slt-as-good"}
   - {teacher: "waysun-liao", student: "jake-frakin", kind: "student", source: "tdb-bone-breathing-marrow-nei", note: "Bubbles."}
@@ -11840,19 +11837,19 @@ links:
   - {teacher: "dong-cheng", student: "dong-bingqian", kind: "student", source: "kfm-luohan-quan", note: "Post 256 by Sal_Canzonieri."}
   - {teacher: "pak-cheung", student: "andreas-hoffmann", kind: "student", source: "kfm-chi-sim-weng-chun-video-clips", note: "Post 1 by Andreas_Hoffman."}
   - {teacher: "yang-jianhou", student: "lee-wingwah", kind: "student", source: "kfm-legend-of-dong-hai-chuan-vs", note: "Post 24 by chud."}
-  - {teacher: "yen-chu-feng", student: "michael-haley", kind: "student", source: "kfm-pics-of-mantis-moves", note: "Post 9 by EarthDragon: the poster names their own teacher."}
+  - {teacher: "yen-chu-feng", student: "mike-haley", kind: "student", source: "kfm-pics-of-mantis-moves", note: "Post 9 by EarthDragon: the poster names their own teacher. Also: kfm-the-masters-and-phonies-you-have (Post 31 by EarthDragon: the poster names their own teacher)."}
   - {teacher: "lin-chun-fu", student: "lou-sacharske", kind: "student", source: "kfm-8-step-masters-anyone-know", note: "Post 1 by old8step."}
   - {teacher: "wild-crane-taoist", student: "song-weiyi", kind: "legendary", source: "kfm-info-on-wudang", note: "Post 50 by Tea_Serpent."}
   - {teacher: "lum-tai-yung", student: "andrew-lum", kind: "disciple", source: "kfm-kung-fu-in-las-vegas-nv", note: "Post 86 by lance."}
   - {teacher: "luo-dexiu", student: "walter-joyce", kind: "student", source: "kfm-gao-bagua", note: "Post 2 by Walter_Joyce: the poster names their own teacher."}
-  - {teacher: "dean-economos", student: "michael-haley", kind: "student", source: "kfm-george-lisjak", note: "Post 20 by EarthDragon: the poster names their own teacher."}
+  - {teacher: "dean-economos", student: "mike-haley", kind: "student", source: "kfm-george-lisjak", note: "Post 20 by EarthDragon: the poster names their own teacher."}
   - {teacher: "doo-wai", student: "terry-dunn", kind: "student", source: "kfm-5-ancestors-5-elders-question", note: "Post 10 by Brad: the post quotes or cites another text."}
   - {teacher: "fu-wingfay", student: "victor-fu", kind: "student", source: "kfm-wing-chun-scandal", note: "Post 57 by Patrick_Gordon."}
   - {teacher: "george-long", student: "michael-p-staples", kind: "student", source: "kfm-this-is-a-long-shot-anybody-2", note: "Post 4 by bamboo_leaf: the post quotes or cites another text."}
   - {teacher: "zhang-hong-xiao", student: "chris-mckinley", kind: "informal", source: "kfm-bagua-training", note: "Post 21 by Chris_McKinley: the poster names their own teacher."}
   - {teacher: "ip-shui", student: "choy-kam-man", kind: "disciple", source: "kfm-white-tiger-kung-fu", note: "Post 316 by Dale_Dugas."}
   - {teacher: "yu-zhensheng", student: "xu-gongwei", kind: "student", source: "kfm-cha-chuan-4", note: "Post 15 by Fei_jiao."}
-  - {teacher: "john-newberry", student: "michael-haley", kind: "student", source: "kfm-we-did-some-filming-yeaterday", note: "Post 20 by EarthDragon: the poster names their own teacher."}
+  - {teacher: "john-newberry", student: "mike-haley", kind: "student", source: "kfm-we-did-some-filming-yeaterday", note: "Post 20 by EarthDragon: the poster names their own teacher."}
   - {teacher: "john-winglok-ng", student: "tom-phillips", kind: "student", source: "kfm-in-search-of-dr-ng", note: "Post 2 by RAF."}
   - {teacher: "liang-shih-khan", student: "erle-montaigue", kind: "student", source: "kfm-old-yang-versus-new-yang", note: "Post 12 by a poster whose name the forum has lost."}
   - {teacher: "york-y-lew", student: "terry-dunn", kind: "student", source: "kfm-liu-he-ba-fa-and-water", note: "Post 10 by a poster whose name the forum has lost."}
@@ -11883,7 +11880,6 @@ links:
   - {teacher: "nan-huai-chin", student: "lin-chin-fu", kind: "student", source: "kfm-ride-the-tiger-overturn-the-chariot", note: "Post 33 by PaulLin."}
   - {teacher: "choy-kam-man", student: "gene-chen", kind: "student", source: "kfm-the-best-article-on-southern-mantis", note: "Post 1 by a poster whose name the forum has lost."}
   - {teacher: "chu-saijen", student: "chu-yu-hing", kind: "student", source: "kfm-yuk-hing-my-fathers-old-notes", note: "Post 50 by Chu."}
-  - {teacher: "yen-chu-feng", student: "peter-haley", kind: "student", source: "kfm-the-masters-and-phonies-you-have", note: "Post 31 by EarthDragon: the poster names their own teacher."}
   - {teacher: "raymond-chung", student: "brian-gallagher", kind: "student", source: "kfm-today-grappers-vs-today-internal-martial", note: "Post 14 by Kevin_Wallbridge."}
   - {teacher: "yang-shouzhong", student: "chan-yan-man", kind: "student", source: "kfm-what-is-silk-reeling", note: "Post 3 by YongChun: given as a line of teachers."}
   - {teacher: "yang-shouzhong", student: "howard-choy", kind: "student", source: "kfm-my-clf-sihang", note: "Post 4 by extrajoseph."}
@@ -11933,7 +11929,6 @@ links:
   - {teacher: "sek-ko-sam", student: "png-chye-khim", kind: "student", source: "kfm-crimson-phoenix-here-is-information-on", note: "Post 5 by a poster whose name the forum has lost: the post quotes or cites another text."}
   - {teacher: "leung-shum", student: "ernest-rothrock", kind: "student", source: "kfm-a-problem-exclusive-to-yang-style", note: "Post 8 by a poster whose name the forum has lost."}
   - {teacher: "lum-yum-tong", student: "lin-zhong-wei", kind: "student", source: "kfm-any-information-on-mokgar-gung-fu", note: "Post 7 by FIRE_HAWK: the post quotes or cites another text."}
-  - {teacher: "tom-mcgee", student: "gene-ching", kind: "student", source: "kfm-who-is-your-teacher", note: "Post 1 by KC_Elbows: the poster names their own teacher."}
   - {teacher: "nathan-menaged", student: "greg-knight", kind: "student", source: "kfm-water-dragon", note: "Post 8 by Water_Dragon."}
   - {teacher: "mikio-shiriashi", student: "bob-waers", kind: "student", source: "kfm-body-mechanics-of-baji-s-stomping", note: "Post 9 by TaiChiBob: the poster names their own teacher."}
   - {teacher: "paul-ng", student: "lynn-wong", kind: "student", source: "kfm-attn-firepalm", note: "Post 10 by firepalm."}
@@ -11960,7 +11955,6 @@ links:
   - {teacher: "justin-meehan", student: "jason-meehan", kind: "student", source: "kfm-tai-chi-poster-child", note: "Post 1 by jjustinmeehan: the post quotes or cites another text."}
   - {teacher: "supandi-kusuma", student: "lindswell-kwok", kind: "student", source: "kfm-wushu-style-tai-chi", note: "Post 17 by GeneChing: the post quotes or cites another text."}
   - {teacher: "mak-ying-po", student: "andy-wong", kind: "student", source: "kfm-internal-arts-in-edmonton-canada", note: "Post 10 by a poster whose name the forum has lost."}
-  - {teacher: "ming-xia", student: "dave-hall", kind: "student", source: "kfm-making-a-living-teaching-ima", note: "Post 9 by Mighty_Mungbean: the poster names their own teacher."}
   - {teacher: "paul-tam", student: "gene-ching", kind: "student", source: "kfm-gene-why-no-link-s-page", note: "Post 12 by GeneChing: the poster names their own teacher."}
   - {teacher: "james-cravens", student: "joe-keit", kind: "student", source: "kfm-does-cbii-know-their-stuff", note: "Post 2 by Sow_Choy: the poster names their own teacher."}
   - {teacher: "fu-zhensong", student: "xu-qinxiu", kind: "student", source: "kfm-develop-fajin-in-wing-chun", note: "Post 59 by Yoshiyahu."}
