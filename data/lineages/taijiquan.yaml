@@ -4158,7 +4158,7 @@ sources:
   - id: "pm-people"
     title: "\"People in our system\", Chen Zhonghua Taiji Academy (practicalmethod.com)"
     foundAt: "https://practicalmethod.com/category/people-in-our-system/"
-    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Category pages 1 to 5 (posts on ceremonies, resumes, masters). Used: ceremonies and teachers named in the posts (see each link)."
+    changes: "Read on 2026-12-23 (page text through a fetch tool; extract kept in the research archive). Category pages 1 to 5 (posts on ceremonies, resumes, masters). Used: ceremonies and teachers named in the posts (see each link). Removed on 2026-12-28 after the audit: the link giuseppe-bon > massimo-neresini (the post names Giuseppe Bon as a witness of the ceremony, not as a teacher)."
   - id: "ctnd-chen-yu"
     title: "Chen-Stil Taijiquan Netzwerk Deutschland (CTND), English page on Chen Yu and Chen Zhaokui"
     foundAt: "https://www.ctnd.de/english"
@@ -10981,7 +10981,6 @@ links:
   - {teacher: "xu-gongwei", student: "nicholas-fung", kind: "student", source: "pm-people"}
   - {teacher: "li-enjiu", student: "danny-abrahms", kind: "student", source: "pm-people", note: "Chen style at Wah Lum Temple, Orlando."}
   - {teacher: "ronnie-yee", student: "sean-moxley", kind: "student", source: "pm-people"}
-  - {teacher: "giuseppe-bon", student: "massimo-neresini", kind: "student", source: "pm-people"}
   - {teacher: "james-fletcher", student: "vincent-den-hengst", kind: "student", source: "pm-people", note: "Hunyuan taiji from 2007."}
   - {teacher: "chen-zhaokui", student: "chen-dewang", kind: "student", source: "ctnd-chen-yu", note: "Learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978)."}
   - {teacher: "chen-zhaokui", student: "chen-suying", kind: "student", source: "ctnd-chen-yu", note: "Learned from him in Chenjiagou (he taught there in 1973, 1974 and 1978)."}
