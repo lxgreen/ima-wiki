@@ -303,11 +303,6 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Lama_Pai_Sifu, 4 February 2008"
     foundAt: "https://forum.kungfumagazine.com/t/1993-aau-tourney-chan-tai-san-footage/42612"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 1 by Lama_Pai_Sifu: Michael Parrella taught Michael Beato; post 1 by Lama_Pai_Sifu: Michael Parrella taught Joe Rubino."
-  - id: "kfm-rare-hop-gar-book-and-other"
-    title: "Rare Hop Gar book (and other rare) on eBay"
-    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by PHILBERT, 8 March 2005"
-    foundAt: "https://forum.kungfumagazine.com/t/rare-hop-gar-book-and-other-rare-on-ebay/31516"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 8 by bamboo_leaf: Michael Staples taught Dalton E. Davis."
   - id: "kfm-what-have-you-seen-felt"
     title: "What Have You Seen/Felt???"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by TenTigers, 31 October 2008"
@@ -505,8 +500,6 @@ people:
   - {id: "michael-beato"}
   - {id: "denise-dipippa"}
   - {id: "joe-rubino"}
-  - {id: "michael-staples"}
-  - {id: "dalton-e-davis"}
   - {id: "tiet-sim-see"}
   - {id: "tony-jay"}
   - {id: "tony-kam"}
@@ -643,7 +636,6 @@ links:
   - {teacher: "michael-parrella", student: "michael-beato", kind: "student", source: "kfm-1993-aau-tourney-chan-tai-san", note: "Post 1 by Lama_Pai_Sifu."}
   - {teacher: "michael-parrella", student: "denise-dipippa", kind: "student", source: "kfm-chan-tai-san-stories", note: "Post 898 by Lama_Pai_Sifu."}
   - {teacher: "michael-parrella", student: "joe-rubino", kind: "student", source: "kfm-1993-aau-tourney-chan-tai-san", note: "Post 1 by Lama_Pai_Sifu."}
-  - {teacher: "michael-staples", student: "dalton-e-davis", kind: "student", source: "kfm-rare-hop-gar-book-and-other", note: "Post 8 by bamboo_leaf: the poster names their own teacher."}
   - {teacher: "tiet-sim-see", student: "au-wing-nin", kind: "student", source: "kfm-au-wing-nin-s-teachers", note: "Post 1 by jdhowland."}
   - {teacher: "tony-jay", student: "tony-kam", kind: "student", source: "kfm-southern-in-vancouver", note: "Post 11 by a poster whose name the forum has lost."}
   - {teacher: "quentin-fong", student: "john-howland", kind: "student", source: "kfm-what-have-you-seen-felt", note: "Post 28 by jdhowland: the poster names their own teacher."}
