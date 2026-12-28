@@ -2629,7 +2629,6 @@ people:
   - {id: "tian-keyan"}
   - {id: "wang-fengming"}
   - {id: "zhang-yunlong"}
-  - {id: "aarvo-tacker"}
   - {id: "peng-xinyuan"}
   - {id: "zou-zenghua"}
   - {id: "zhang-shouheng"}
@@ -3820,9 +3819,9 @@ links:
   - {teacher: "rose-li", student: "alan-peatfield", kind: "student", source: "rsf-yin-style-baguazhang-dublin", note: "Alan Peatfield: his own post; also Bruce Frantzis, Dr Xie (Yin bagua qigong)."}
   - {teacher: "bruce-frantzis", student: "alan-peatfield", kind: "student", source: "rsf-yin-style-baguazhang-dublin", note: "Alan Peatfield."}
   - {teacher: "tim-cartmell", student: "shane-lindsay", kind: "student", source: "rsf-baguazhang-nm-or-el", note: "Shane_Lindsay: his own post, about 8 years."}
-  - {teacher: "wang-wenkui", student: "wang-zhengting", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui."}
+  - {teacher: "wang-wenkui", student: "wang-zhengting", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm."}
   - {teacher: "wang-wenkui", student: "bai-yucai", kind: "disciple", source: "rsf-cheng-bagua-would-be", note: "nicklinjm."}
-  - {teacher: "liu-bin", student: "wang-wenkui", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui. Also: zhihu-shenzhen-juyou-bagua (chart)."}
+  - {teacher: "liu-bin", student: "wang-wenkui", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm. Also: zhihu-shenzhen-juyou-bagua (chart)."}
   - {teacher: "liu-bin", student: "xu-zhenbiao", kind: "student", source: "rsf-s-this-baguazhang-master", note: "meeks: \"Xu Zhen Biu (or perhaps Xu Zhen Biao)\"."}
   - {teacher: "xu-zhenbiao", student: "yang-guotai", kind: "student", source: "rsf-s-this-baguazhang-master", note: "meeks."}
   - {teacher: "li-ziming", student: "gu-jianqiang", kind: "student", source: "rsf-bagua-zhang-xian", note: "edededed: From a web search; earlier Cheng Tinghua and Liu Fengchun lines."}
@@ -3833,7 +3832,7 @@ links:
   - {teacher: "hong-yixiang", student: "marcus-brinkman", kind: "student", source: "rsf-recommend-taiwan-2", note: "bandoeagle."}
   - {teacher: "luo-dexiu", student: "marcus-brinkman", kind: "student", source: "rsf-recommend-taiwan-2", note: "bandoeagle."}
   - {teacher: "liu-dekuan", student: "li-yuanzhi", kind: "student", source: "rsf-ba-gua-taiji-quan", note: "Bao: Bagua taiji."}
-  - {teacher: "cheng-tinghua", student: "liu-bin", kind: "student", source: "rsf-cheng-bagua-would-be", note: "nicklinjm: Line Cheng Tinghua, Liu Bin, Wang Wenkui. Also: ljr-wuhun-cheng. Also: zhihu-shenzhen-juyou-bagua (chart). Also: masters-chart."}
+  - {teacher: "cheng-tinghua", student: "liu-bin", kind: "student", source: "ljr-wuhun-cheng", note: "Also: zhihu-shenzhen-juyou-bagua (chart). Also: masters-chart."}
   - {teacher: "liu-bin", student: "liu-xinghan", kind: "disciple", source: "rsf-which-masters-wrote-books", note: "edededed: Cheng style. Also: zhihu-shenzhen-juyou-bagua (chart). Also: masters-chart."}
   - {teacher: "liu-bin", student: "sun-lutang", kind: "student", source: "rsf-chuan-zhang-piercing-palm", note: "neijia_boxer: Under both Cheng and Liu Bin."}
   - {teacher: "bruce-frantzis", student: "bernie-langan", kind: "student", source: "rsf-greatest-taiji-skill-i", note: "escrima: \"Former student of BKF\"; the post names no art."}
@@ -3916,7 +3915,6 @@ links:
   - {teacher: "tian-hui", student: "tian-keyan", kind: "student", source: "rsf-make-introductory-clip-art", note: "D_Glenn: Family. His son, as the post says."}
   - {teacher: "liu-xinghan", student: "wang-fengming", kind: "disciple", source: "rsf-chen-style-taijiquan-silk", note: "charles: Quoting a teacher's profile."}
   - {teacher: "yang-hongchen", student: "zhang-yunlong", kind: "student", source: "rsf-xin-yi-liu-he-2", note: "dacheng: Wang Xuanjie from 1990, Yang Hongchen from 2004, as the post says."}
-  - {teacher: "luo-dexiu", student: "aarvo-tacker", kind: "student", source: "rsf-gao-style-bgz-new", note: "Hanan: One of his first-generation students in Taiwan, as the post says."}
   - {teacher: "wang-zhuangfei", student: "peng-xinyuan", kind: "student", source: "rsf-bagua-from-gong-baotian", note: "thebaguakid: A lineage the poster gives."}
   - {teacher: "wang-hanzhi", student: "zou-zenghua", kind: "student", source: "rsf-bagua-from-gong-baotian", note: "thebaguakid: A lineage the poster gives."}
   - {teacher: "peng-xinyuan", student: "zou-zenghua", kind: "student", source: "rsf-bagua-from-gong-baotian", note: "thebaguakid: A lineage the poster gives."}
