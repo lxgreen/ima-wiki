@@ -18,7 +18,7 @@ sources:
   - id: s2
     title: "Northern Praying Mantis, English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Northern_Praying_Mantis"
-    changes: "Read for the lineage research (encyclopedia, full-text)."
+    changes: "Read for the lineage research (encyclopedia, full-text). Checked again on 2026-12-28: the page does not name Ma Chengxin, Huang Jinhong or Lin Shichun, so four links (Luo Guangyu to Ma Chengxin and to Huang Jinhong, Wei San to Lin Shichun, Lin Shichun to Ding Zicheng) no longer cite it and rest on the other sources that state them."
   - id: s5
     title: "螳螂拳, zh.wikipedia"
     foundAt: "https://zh.wikipedia.org/wiki/螳螂拳"
@@ -3579,11 +3579,11 @@ links:
   - {teacher: "fan-xudong", student: "wang-zhuanyi", kind: "disciple", source: "s25"}
   - {teacher: "luo-guangyu", student: "huang-hanxun", kind: "student", source: "s2", note: "Also: S24, S25. The ✔(S2) on this claim checks the characters 羅光玉, not the students. Also: mt-mantis-kung-fu."}
   - {teacher: "luo-guangyu", student: "zhao-zhimin", kind: "disciple", source: "s2", note: "Also: S24, S25. Also: kfm-whf-students."}
-  - {teacher: "luo-guangyu", student: "ma-chengxin", kind: "student", source: "s2", note: "Also: S24, S25."}
-  - {teacher: "luo-guangyu", student: "huang-jinhong", kind: "student", source: "s2", note: "Also: S24, S25."}
+  - {teacher: "luo-guangyu", student: "ma-chengxin", kind: "student", source: "s24", note: "Also: S25."}
+  - {teacher: "luo-guangyu", student: "huang-jinhong", kind: "student", source: "s24", note: "Also: S25."}
   - {teacher: "li-bingxiao", student: "wei-san", kind: "informal", source: "s22", note: "Wei San 'reportedly met' Li Bingxiao; this rests only on an oral lineage note [S22]."}
-  - {teacher: "wei-san", student: "lin-shichun", kind: "student", source: "s2", note: "Also: S22."}
-  - {teacher: "lin-shichun", student: "ding-zicheng", kind: "student", source: "s2", note: "Also: S22."}
+  - {teacher: "wei-san", student: "lin-shichun", kind: "student", source: "s22"}
+  - {teacher: "lin-shichun", student: "ding-zicheng", kind: "student", source: "s22"}
   - {teacher: "jiang-hualong", student: "feng-huanyi", kind: "uncertain", source: "s2", note: "Disputed. Also: S27. Eight Step origin DISPUTED. Profatilov (JAMA, quoted on the forum): Jiang Hualong blended Mantis, Bagua, Xingyi and Tongbei c. 1912 as 'Liuhe Quan', and Feng Huanyi renamed it [S27]. Other posters dispute this [S27]. English Wikipedia calls the Jiang Hualong origin weaker than the Wei Xiaotang line [S2]. Also: [ikf-1990-02] (Feng was the direct inheritor of eight step from its founder Jiang Hua Long)."}
   - {teacher: "feng-huanyi", student: "wei-xiaotang", kind: "student", source: "s2", note: "Also: S27. Also: bdbk-wei-xiaotang. Also: [ikf-1990-02] (Wei and his father learned eight step under Feng Huan Yi)."}
   - {teacher: "chow-ah-naam", student: "wong-fook-go", kind: "student", source: "s28", note: "Also: rsf-chow-gar-southern-praying (Doc Stier: Best student and successor)."}

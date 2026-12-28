@@ -12,7 +12,7 @@ sources:
   - id: s24
     title: "\"Tongbeiquan\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Tongbeiquan"
-    changes: "Read for the lineage research (encyclopedia, full-text)."
+    changes: "Read for the lineage research (encyclopedia, full-text). Checked again on 2026-12-28: the page does not name Ma Xiaohe, so the link from Shi Hongsheng to him no longer cites it."
   - id: s25
     title: "\"Tongbei Quan\", Yin Cheng Gong Fa Association (Zhang Yun), c. 2000"
     foundAt: "https://www.ycgf.org/Articles/Tongbei_JAMA/arti_TB.html"
@@ -398,7 +398,7 @@ links:
   - {teacher: "qi-xin", student: "qi-taichang", kind: "student", source: "s24", note: "Family. Also: S25. Son [S24][S25]. Also: zhwp-tongbei."}
   - {teacher: "lu-yunqing", student: "shi-hongsheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
   - {teacher: "shi-hongsheng", student: "zhang-wencheng", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei. Also: wx-dichuan-baiyuan-beijing (the three students were cousins)."}
-  - {teacher: "shi-hongsheng", student: "ma-xiaohe", kind: "student", source: "s24", note: "Also: S25. Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
+  - {teacher: "shi-hongsheng", student: "ma-xiaohe", kind: "student", source: "s25", note: "Also: bdbk-tongbei, bdbk-baiyuan-tongbei."}
   - {teacher: "lu-yunqing", student: "qi-xin", kind: "uncertain", source: "s25", note: "Disputed. Some Qi practitioners doubt Qi Xin learned from Lu Yunqing [S25]."}
   - {teacher: "ma-fengtu", student: "ma-yue", kind: "student", source: "cdk-ma-family", note: "Family. His son; teaching is not stated separately."}
   - {teacher: "ma-fengtu", student: "ma-mingda", kind: "student", source: "cdk-ma-family", note: "Family. His youngest son; teaching is not stated separately. Also: zhwp-ma-fengtu."}
