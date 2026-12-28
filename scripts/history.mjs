@@ -5,7 +5,10 @@
 // that cannot be deepened) it returns no entries, and the build still works.
 import { execFileSync } from "node:child_process";
 import { parse } from "yaml";
-import { ROOT } from "./data.mjs";
+import { ROOT, hiddenIds } from "./data.mjs";
+
+// People in data/hidden.yaml never show in the history either (not as added, not as a merged-away name).
+const HIDDEN = hiddenIds();
 
 const git = (...args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8", maxBuffer: 64 << 20, stdio: ["ignore", "pipe", "ignore"] });
 const tryGit = (...args) => {
@@ -28,7 +31,7 @@ function idsAt(commit) {
   const yaml = tryGit("show", `${commit}:data/people.yaml`);
   if (yaml) {
     try {
-      for (const p of parse(yaml)?.people ?? []) if (p?.id) out.people.set(p.id, p.name);
+      for (const p of parse(yaml)?.people ?? []) if (p?.id && !HIDDEN.has(p.id)) out.people.set(p.id, p.name);
     } catch {}
   }
   const files = (tryGit("ls-tree", "-r", "--name-only", commit, "data/") ?? "").split("\n");

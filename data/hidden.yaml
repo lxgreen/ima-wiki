@@ -1,0 +1,18 @@
+# People kept in the data but not shown anywhere: no page, no search entry, no place on a chart, not
+# in /data/v1.json or /data/v2.json, not in /recent/ or the sitemap. Their records and links stay in
+# people.yaml and the lineage files, untouched, so they can come back by removing the entry here.
+# Used while a person's request is being settled with the maintainer (for example a correction they
+# will send). Every link that touches a hidden person is hidden with them.
+hidden:
+  - id: "dalton-e-davis"
+    since: 2026-12-28
+    reason: "The person asked to be taken off the wiki (issue 222); corrections from them are expected."
+  - id: "chuek-tse"
+    since: 2026-12-28
+    reason: "Known only from the same person's own posts (their teacher); hidden with them."
+  - id: "michael-staples"
+    since: 2026-12-28
+    reason: "Known only from the same person's own posts (their teacher); hidden with them."
+  - id: "sam-kaikina"
+    since: 2026-12-28
+    reason: "Known only from the same person's own posts (their teacher); hidden with them."

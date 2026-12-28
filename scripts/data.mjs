@@ -18,7 +18,18 @@ function read(file, errors) {
   }
 }
 
-/** { people, lineages, curricula, books, unverified, reading, bios, errors } with files as paths relative to the repo. */
+/** Ids of the people listed in data/hidden.yaml: kept in the data, never shown or exported. */
+export function hiddenIds(errors = []) {
+  const file = join(DATA, "hidden.yaml");
+  if (!existsSync(file)) return new Set();
+  const list = read(file, errors)?.hidden ?? [];
+  for (const h of list) if (!h?.id || !h.reason) errors.push(`data/hidden.yaml: every entry needs an id and a reason`);
+  return new Set(list.map((h) => h?.id).filter(Boolean));
+}
+
+/** { people, lineages, curricula, books, unverified, reading, bios, errors } with files as paths relative to the repo.
+ * People in data/hidden.yaml are left out here, with every link and membership that names them, so no
+ * page, search entry, chart or data file shows them; their records stay in the YAML files. */
 export function loadData() {
   const errors = [];
   const rel = (f) => f.replace(ROOT, "");
@@ -43,9 +54,27 @@ export function loadData() {
   const bios = yamlFiles(join(DATA, "bios"))
     .map((f) => ({ file: rel(f), slug: basename(f, ".yaml"), doc: read(f, errors) }))
     .filter((b) => b.doc);
+  const hidden = hiddenIds(errors);
+  const allPeople = peopleDoc.people ?? [];
+  for (const id of hidden) if (!allPeople.some((p) => p?.id === id)) errors.push(`data/hidden.yaml: "${id}" is not in people.yaml`);
+  if (hidden.size) {
+    for (const { doc } of lineages) {
+      if (Array.isArray(doc.people)) doc.people = doc.people.filter((m) => !hidden.has(m?.id));
+      if (!Array.isArray(doc.links)) continue;
+      const off = doc.links.filter((l) => hidden.has(l?.teacher) || hidden.has(l?.student));
+      if (!off.length) continue;
+      doc.links = doc.links.filter((l) => !off.includes(l));
+      // A source that backed only hidden links goes with them (its notes name the hidden person).
+      const first = doc.sources?.[0]?.id;
+      const rest = JSON.stringify([doc.links, doc.people, doc.lines]);
+      const gone = new Set(off.map((l) => l.source ?? first).filter((id) => id && !doc.links.some((l) => (l.source ?? first) === id) && !rest.includes(id)));
+      if (gone.size && Array.isArray(doc.sources)) doc.sources = doc.sources.filter((src) => !gone.has(src?.id));
+    }
+  }
   return {
     peopleFile: rel(peopleFile),
-    people: peopleDoc.people ?? [],
+    people: allPeople.filter((p) => !hidden.has(p?.id)),
+    hidden,
     peopleSources: peopleDoc.sources ?? [],
     lineages,
     curricula,
@@ -55,7 +84,7 @@ export function loadData() {
     bibliography,
     bibliographyFile: rel(bibliographyFile),
     readingFile: rel(readingFile),
-    bios,
+    bios: bios.filter((b) => !hidden.has(b.doc.id ?? b.slug)),
     errors,
   };
 }

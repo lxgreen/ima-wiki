@@ -149,3 +149,12 @@ anonymous web page). Fields: `id`, `title`, `hanzi`, `author`, `year` with `year
 `/unverified/<id>/`, each link set against every lineage. A link moves into a lineage only when
 another source says the same; it then cites the chart with "Also:" (an open source only, never a
 members-only one) and is removed from the chart's file.
+
+## `hidden.yaml`: people kept in the data but not shown
+
+`hidden: [{id, since, reason}]`. A listed person keeps their record and links in `people.yaml` and the
+lineage files, but the build leaves them out of everything: no page, no search entry, no place on a
+chart, not in `/data/v1.json` or `/data/v2.json`, `/recent/` or the sitemap. Every link that names
+them goes with them, and so does a source that backed only those links. `scripts/check-text.mjs`
+fails if a built page or data file still names them. Removing the entry brings them back unchanged.
+Used while a person's request (a correction, a removal) is being settled with the maintainer.

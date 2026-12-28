@@ -6,9 +6,10 @@
 // reads the same, a small number that opens the source.
 // And it fails when a page says how or where the data was read (see HOW_READ below).
 // Run after the build: node scripts/check-text.mjs [dist]
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { parse } from "yaml";
 import { join } from "node:path";
-import { loadData, ROOT } from "./data.mjs";
+import { loadData, hiddenIds, ROOT } from "./data.mjs";
 
 const DIST = process.argv[2] ?? join(ROOT, "dist");
 const d = loadData();
@@ -42,6 +43,18 @@ const visible = (html) =>
 const HOW_READ = /\b(?:infobox|article body|lead section|research file|verification log|maintainer'?s (?:browser|decision)|(?:in|through) (?:a|the|his|my) (?:local )?browser|saved copy|offline (?:copy|site)|page summary|link-following scan|logged-in session|agent'?s network|read (?:in full )?on \d{4}-\d\d-\d\d)\b/gi;
 
 const hits = [];
+
+// People in data/hidden.yaml: no page of theirs, and their name and id appear on no page and in no data file.
+const hidden = hiddenIds();
+const hiddenNames = (parse(readFileSync(join(ROOT, "data", "people.yaml"), "utf8")).people ?? [])
+  .filter((p) => hidden.has(p.id)).flatMap((p) => [p.id, p.name, ...(p.alsoKnownAs ?? [])]).filter((n) => n && n.length > 3);
+for (const id of hidden) if (existsSync(join(DIST, "people", id))) hits.push(`dist/people/${id}/: a page for a hidden person`);
+for (const f of ["data/v1.json", "data/v2.json", "sitemap.xml", "recent.xml"]) {
+  const p = join(DIST, f);
+  if (!existsSync(p)) continue;
+  const text = readFileSync(p, "utf8");
+  for (const n of hiddenNames) if (text.includes(n)) hits.push(`dist/${f}: names a hidden person ("${n}")`);
+}
 const walk = (dir) => {
   for (const f of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, f.name);
@@ -52,6 +65,7 @@ const walk = (dir) => {
       for (const m of bare.matchAll(/<a [^>]*href="[^"]*#(?:src|bio)-[^"]*"[^>]*>([\s\S]*?)<\/a>/g))
         if (!/class="ref-all"/.test(m[0])) hits.push(`${p.replace(DIST, "dist")}: source link not shown as a superscript number: "${m[1].replace(/<[^>]+>/g, "").slice(0, 60)}"`);
       const text = visible(html);
+      for (const n of hiddenNames) if (html.includes(n)) hits.push(`${p.replace(DIST, "dist")}: names a hidden person ("${n}")`);
       if (!/[\\/]recent[\\/]/.test(p))
         for (const m of text.matchAll(HOW_READ)) {
           const at = text.slice(Math.max(0, m.index - 50), m.index + m[0].length + 30).replace(/\u0000/g, "").replace(/\s+/g, " ");
