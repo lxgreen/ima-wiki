@@ -4650,6 +4650,18 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by CottonQuan, 22 June 2002"
     foundAt: "https://forum.kungfumagazine.com/t/best-teaching-in-london-any-style/13086"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 15 by Kaitain_UK: Chu King Hung taught John Ding. Also used, read on 2026-12-24: post 26 by Walter_Joyce: Gin Soon Chu taught John Conroy."
+  - id: "suggestion-215"
+    title: "Suggestion through the Neijia Wiki form: John Conroy learned from Gin Soon Chu"
+    creators: ["a reader"]
+    published: "Neijia Wiki suggestion, issue 215, 24 December 2026"
+    foundAt: "https://github.com/lxgreen/ima-wiki/issues/215"
+    changes: "Read on 2026-12-28. A reader's own account, sent through the suggestion form: attributed, not asserted. Used: John Conroy learned from Gin Soon Chu and was his first disciple; the sender says they know it because Steven Brooks is John Conroy's disciple."
+  - id: "suggestion-224"
+    title: "Suggestion through the Neijia Wiki form: Steven Brooks learned from John Conroy"
+    creators: ["a reader"]
+    published: "Neijia Wiki suggestion, issue 224, 26 December 2026"
+    foundAt: "https://github.com/lxgreen/ima-wiki/issues/224"
+    changes: "Read on 2026-12-28. Sent by the student, who says they are John Conroy's disciple: attributed, not asserted. Used: Steven Brooks learned from John Conroy as a disciple."
   - id: "kfm-reference-for-chen-style-compulsory-form"
     title: "Reference for Chen Style compulsory form?"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by gnugear, 4 April 2002"
@@ -8502,6 +8514,7 @@ people:
   - {id: "sam-wiley"}
   - {id: "k-c-mao"}
   - {id: "john-conroy"}
+  - {id: "steven-brooks"}
   - {id: "luo-ji-hong"}
   - {id: "eric-olson"}
   - {id: "richard-dunn"}
@@ -9475,8 +9488,7 @@ links:
   - {teacher: "chen-zhaokui", student: "yang-wenhu", kind: "student", source: "rsf-hunt-chen-references", note: "twocircles13."}
   - {teacher: "chen-fake", student: "wang-mengbi", kind: "student", source: "rsf-hunt-chen-references", note: "Bob: Early 1930s, to Taiwan; called his form xiao jia."}
   - {teacher: "tian-xiuchen", student: "tian-qiumo", kind: "student", source: "rsf-hunt-chen-references", note: "twocircles13: Son. Family."}
-  - {teacher: "chen-fake", student: "wang-helin", kind: "student", source: "rsf-hunt-chen-references", note: "Graculus: Asked Chen Ziming for xiaojia."}
-  - {teacher: "chen-ziming", student: "wang-helin", kind: "student", source: "rsf-hunt-chen-references", note: "Graculus: Asked Chen Ziming for xiaojia."}
+  - {teacher: "chen-fake", student: "wang-helin", kind: "student", source: "rsf-hunt-chen-references", note: "Graculus: As a young man he asked Chen Ziming to teach him xiaojia; Chen Ziming sent him back to Chen Fake. He did not learn from Chen Ziming (Graculus, issue 223)."}
   - {teacher: "chen-xin", student: "chen-zhaopi", kind: "student", source: "rsf-hunt-chen-references", note: "twocircles13."}
   - {teacher: "feng-zhiqiang", student: "yaron-seidman", kind: "disciple", source: "rsf-thoughts-m-n-diligence", note: "Appledog: Also twocircles13."}
   - {teacher: "chen-zhaokui", student: "zhou-yuanlong", kind: "student", source: "rsf-part-2-chen-style", note: "Bob: Direct student; artist of Chen Zhaokui's texts. Also: masters-chart."}
@@ -11743,7 +11755,8 @@ links:
   - {teacher: "erle-montaigue", student: "matt-delaney", kind: "student", source: "kfm-the-demise-of-taiijquan", note: "Post 43 by a poster whose name the forum has lost."}
   - {teacher: "erle-montaigue", student: "sam-wiley", kind: "student", source: "kfm-iron-fist", note: "Post 3 by Sam_Wiley: the poster names their own teacher."}
   - {teacher: "fu-zhongwen", student: "k-c-mao", kind: "student", source: "kfm-taiji-who-knows-el-paso-center", note: "Post 1 by Tomhands."}
-  - {teacher: "zhu-zhenshun", student: "john-conroy", kind: "disciple", source: "kfm-best-teaching-in-london-any-style", note: "Post 26 by Walter_Joyce."}
+  - {teacher: "zhu-zhenshun", student: "john-conroy", kind: "disciple", source: "kfm-best-teaching-in-london-any-style", note: "Post 26 by Walter_Joyce. Also: suggestion-215 (a reader calls him Gin Soon Chu's first disciple)."}
+  - {teacher: "john-conroy", student: "steven-brooks", kind: "disciple", source: "suggestion-224", note: "The student's own account. Also: suggestion-215."}
   - {teacher: "hao-shaoru", student: "luo-ji-hong", kind: "student", source: "kfm-attn-wujidude", note: "Post 2 by a poster whose name the forum has lost: the post quotes or cites another text."}
   - {teacher: "harrison-moretz", student: "eric-olson", kind: "student", source: "kfm-martial-arts-and-weight-training-revisited", note: "Post 36 by Fu-Pow: the poster names their own teacher."}
   - {teacher: "john-ding", student: "richard-dunn", kind: "student", source: "kfm-chen-style-taijiquan", note: "Post 41 by QuaiJohnCain."}
