@@ -9,6 +9,12 @@ id: taijiquan
 title: "Taijiquan"
 
 sources:
+  - id: "davis-site"
+    title: "About, Empty Circle Taiji (David Davis's own site)"
+    creators: [David Davis]
+    published: "emptycircletaiji.com"
+    foundAt: "https://emptycircletaiji.com/about/"
+    changes: "Read on 2026-12-28 after his request in issue 222. His own account of his teachers: attributed, not asserted. Facts only."
   - id: s1
     title: "\"Tai chi\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Tai_chi"
@@ -4767,11 +4773,6 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by gabe, 31 July 2006"
     foundAt: "https://forum.kungfumagazine.com/t/tension/36917"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 2 by yangyang: Ye Dade taught Vincent Chu. Also used, read on 2026-12-24: post 3 by yangyang: Cui Yishi taught Fang Ning."
-  - id: "kfm-are-you-representative-of-your-style"
-    title: "are you representative of your style?"
-    published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by bamboo_leaf, 7 January 2002"
-    foundAt: "https://forum.kungfumagazine.com/t/are-you-representative-of-your-style/8246"
-    changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 3 by bamboo_leaf: Ben Lo taught Dalton E. Davis."
   - id: "kfm-cheng-man-ch-ings-yang-tai"
     title: "Cheng Man ch'ings/Yang Tai Chi"
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by a poster whose name the forum has lost, 21 June 2001"
@@ -8488,6 +8489,8 @@ people:
   - {id: "sun-deyao"}
   - {id: "victor-leow"}
   - {id: "dalton-e-davis"}
+  - {id: "peter-tam-hoy"}
+  - {id: "zhang-yongliang-beijing"}
   - {id: "lenzie-williams"}
   - {id: "buddy-tripp"}
   - {id: "david-simeone"}
@@ -11729,7 +11732,6 @@ links:
   - {teacher: "wang-haoda", student: "george-xu", kind: "student", source: "kfm-george-xu-or-hsu", note: "Post 6 by a poster whose name the forum has lost."}
   - {teacher: "wu-jianquan", student: "dong-yingjie", kind: "student", source: "kfm-taijiquan-question", note: "Post 8 by scholar."}
   - {teacher: "ye-dade", student: "vincent-chu", kind: "student", source: "kfm-tension", note: "Post 2 by yangyang: In his own article."}
-  - {teacher: "ben-lo", student: "dalton-e-davis", kind: "informal", source: "kfm-are-you-representative-of-your-style", note: "Post 3 by bamboo_leaf: the poster names their own teacher."}
   - {teacher: "ben-lo", student: "lenzie-williams", kind: "student", source: "kfm-cheng-man-ch-ings-yang-tai", note: "Post 19 by a poster whose name the forum has lost: the post quotes or cites another text."}
   - {teacher: "bow-sim-mark", student: "buddy-tripp", kind: "student", source: "kfm-bow-sim-mark-s-approach-to", note: "Post 54 by Buddy: the poster names their own teacher."}
   - {teacher: "bow-sim-mark", student: "david-simeone", kind: "student", source: "kfm-just-met-this-guy", note: "Post 1 by uncle: named in a list."}
@@ -11923,7 +11925,10 @@ links:
   - {teacher: "john-winglok-ng", student: "tim-pickens", kind: "student", source: "kfm-is-ng-family-style-real", note: "Post 41 by mkriii."}
   - {teacher: "john-winglok-ng", student: "william-quan", kind: "student", source: "kfm-is-ng-family-style-real", note: "Post 183 by mkriii."}
   - {teacher: "wang-jurong", student: "lucy-wu", kind: "student", source: "kfm-recommended-teachers-in-houston-texas", note: "Post 4 by flying_phoenix."}
-  - {teacher: "sam-kaikina", student: "dalton-e-davis", kind: "student", source: "kfm-tung-dong-families-yang-taijiquan", note: "Post 3 by bamboo_leaf: the poster names their own teacher."}
+  - {teacher: "sam-kaikina", student: "dalton-e-davis", kind: "student", source: "davis-site", note: "His own account: Hawaii, about 1980; his first taiji teacher. Also: kfm-tung-dong-families-yang-taijiquan."}
+  - {teacher: "peter-tam-hoy", student: "dalton-e-davis", kind: "student", source: "davis-site", note: "His own account: Dong family taiji, Hawaii, about 1980."}
+  - {teacher: "ken-wen-chi", student: "dalton-e-davis", kind: "student", source: "davis-site", note: "His own account: Huntsville, Alabama."}
+  - {teacher: "zhang-yongliang-beijing", student: "dalton-e-davis", kind: "student", source: "davis-site", note: "His own account: Beijing, from 2002, about ten years; his last teacher. Not the Zhang Yongliang of Taiwan."}
   - {teacher: "tung-ying-kit", student: "dong-huling", kind: "student", source: "kfm-yang-in-hawaii", note: "Post 2 by bamboo_leaf."}
   - {teacher: "sek-ko-sam", student: "png-chye-khim", kind: "student", source: "kfm-crimson-phoenix-here-is-information-on", note: "Post 5 by a poster whose name the forum has lost: the post quotes or cites another text."}
   - {teacher: "leung-shum", student: "ernest-rothrock", kind: "student", source: "kfm-a-problem-exclusive-to-yang-style", note: "Post 8 by a poster whose name the forum has lost."}

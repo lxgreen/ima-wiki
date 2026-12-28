@@ -46,8 +46,12 @@ const hits = [];
 
 // People in data/hidden.yaml: no page of theirs, and their name and id appear on no page and in no data file.
 const hidden = hiddenIds();
-const hiddenNames = (parse(readFileSync(join(ROOT, "data", "people.yaml"), "utf8")).people ?? [])
-  .filter((p) => hidden.has(p.id)).flatMap((p) => [p.id, p.name, ...(p.alsoKnownAs ?? [])]).filter((n) => n && n.length > 3);
+const allPeople = parse(readFileSync(join(ROOT, "data", "people.yaml"), "utf8")).people ?? [];
+const namesOf = (p) => [p.name, ...(p.alsoKnownAs ?? [])];
+// A name a shown person also carries (two people called Zhang Yongliang) is not counted.
+const shownNames = new Set(allPeople.filter((p) => !hidden.has(p.id)).flatMap(namesOf));
+const hiddenNames = allPeople.filter((p) => hidden.has(p.id))
+  .flatMap((p) => [p.id, ...namesOf(p).filter((n) => !shownNames.has(n))]).filter((n) => n && n.length > 3);
 for (const id of hidden) if (existsSync(join(DIST, "people", id))) hits.push(`dist/people/${id}/: a page for a hidden person`);
 for (const f of ["data/v1.json", "data/v2.json", "sitemap.xml", "recent.xml"]) {
   const p = join(DIST, f);

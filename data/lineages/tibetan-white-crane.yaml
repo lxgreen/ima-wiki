@@ -9,6 +9,12 @@ id: tibetan-white-crane
 title: "Tibetan White Crane (Lama Pai, Hop Gar, Bak Hok Pai)"
 
 sources:
+  - id: "davis-site"
+    title: "About, Empty Circle Taiji (David Davis's own site)"
+    creators: [David Davis]
+    published: "emptycircletaiji.com"
+    foundAt: "https://emptycircletaiji.com/about/"
+    changes: "Read on 2026-12-28 after his request in issue 222. His own account of his teachers: attributed, not asserted. Facts only."
   - id: "wp-tibetan-white-crane"
     title: "\"Tibetan White Crane\", English Wikipedia"
     foundAt: "https://en.wikipedia.org/wiki/Tibetan_White_Crane"
@@ -505,7 +511,7 @@ people:
   - {id: "michael-beato"}
   - {id: "denise-dipippa"}
   - {id: "joe-rubino"}
-  - {id: "michael-staples"}
+  - {id: "mike-staples"}
   - {id: "dalton-e-davis"}
   - {id: "tiet-sim-see"}
   - {id: "tony-jay"}
@@ -643,7 +649,7 @@ links:
   - {teacher: "michael-parrella", student: "michael-beato", kind: "student", source: "kfm-1993-aau-tourney-chan-tai-san", note: "Post 1 by Lama_Pai_Sifu."}
   - {teacher: "michael-parrella", student: "denise-dipippa", kind: "student", source: "kfm-chan-tai-san-stories", note: "Post 898 by Lama_Pai_Sifu."}
   - {teacher: "michael-parrella", student: "joe-rubino", kind: "student", source: "kfm-1993-aau-tourney-chan-tai-san", note: "Post 1 by Lama_Pai_Sifu."}
-  - {teacher: "michael-staples", student: "dalton-e-davis", kind: "student", source: "kfm-rare-hop-gar-book-and-other", note: "Post 8 by bamboo_leaf: the poster names their own teacher."}
+  - {teacher: "mike-staples", student: "dalton-e-davis", kind: "student", source: "davis-site", note: "His own account: San Francisco, from 1973. Also: kfm-rare-hop-gar-book-and-other (the post says \"Mike\")."}
   - {teacher: "tiet-sim-see", student: "au-wing-nin", kind: "student", source: "kfm-au-wing-nin-s-teachers", note: "Post 1 by jdhowland."}
   - {teacher: "tony-jay", student: "tony-kam", kind: "student", source: "kfm-southern-in-vancouver", note: "Post 11 by a poster whose name the forum has lost."}
   - {teacher: "quentin-fong", student: "john-howland", kind: "student", source: "kfm-what-have-you-seen-felt", note: "Post 28 by jdhowland: the poster names their own teacher."}

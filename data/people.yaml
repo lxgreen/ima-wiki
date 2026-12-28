@@ -8599,7 +8599,9 @@ people:
   - {id: "steve-leung", name: "Steve Leung"}
   - {id: "michael-quijano", name: "Michael Quijano"}
   - {id: "sandy-wong", name: "Sandy Wong"}
-  - {id: "dalton-e-davis", name: "Dalton E. Davis"}
+  - {id: "dalton-e-davis", name: "David Davis", alsoKnownAs: ["Dalton E. Davis"]}
+  - {id: "peter-tam-hoy", name: "Peter Tam Hoy"}
+  - {id: "zhang-yongliang-beijing", name: "Zhang Yongliang", alsoKnownAs: ["Zhang Youngliang"]}
   - {id: "lenzie-williams", name: "Lenzie Williams"}
   - {id: "marcelo-a-c-santos", name: "Marcelo A C Santos"}
   - {id: "alex-magnos", name: "Alex Magnos"}
@@ -9860,7 +9862,7 @@ people:
   - {id: "pak-cheung", name: "Pak Cheung", alsoKnownAs: ["Pak Tscheong"]}
   - {id: "chiu-chi-yu", name: "Chiu Chi Yu"}
   - {id: "weng-chi-hsiu", name: "Weng Chi Hsiu"}
-  - {id: "park-chi-mun", name: "Park Chi Mun"}
+  - {id: "park-chi-mun", name: "Park Chi Mun", alsoKnownAs: ["Park Chi Moon"]}
   - {id: "chian-yi", name: "Chian Yi"}
   - {id: "dean-chin", name: "Dean Chin", alsoKnownAs: ["Chin Yuk Din"], born: 1950, died: 1985, yearsSource: "kfm-risk-management-longevity"}
   - {id: "ping-chin-i", name: "Ping Chin-I"}
@@ -10343,7 +10345,6 @@ people:
   - {id: "huang-chien-liang", name: "Huang Chien-Liang", alsoKnownAs: ["Huang ChienLiang"]}
   - {id: "willy-lin", name: "Willy Lin"}
   - {id: "wu-mingzhe", name: "Wu Mingzhe"}
-  - {id: "chuek-tse", name: "Chuek Tse", alsoKnownAs: ["Chuek T Tse"]}
   - {id: "mak-yiu-ming", name: "Mak Yiu Ming", alsoKnownAs: ["May Yow Ming"]}
   - {id: "lei-ying-chuen", name: "Lei Ying Chuen"}
   - {id: "leung-chek-kwan", name: "Leung Chek Kwan"}
@@ -10642,7 +10643,7 @@ people:
   - {id: "bohmmani-magrhibi", name: "Bohmmani Magrhibi"}
   - {id: "charles-graham", name: "Charles Graham"}
   - {id: "lucy-wu", name: "Lucy Wu", alsoKnownAs: ["Xiaoping Wu"]}
-  - {id: "sam-kaikina", name: "Sam Kaikina"}
+  - {id: "sam-kaikina", name: "Sam Kaikina", alsoKnownAs: ["Sam Kakina"]}
   - {id: "yip-kin", name: "Yip Kin", died: 1968, yearsSource: "wing-chun/kfm-leung-ting-articles-yip-kin"}
   - {id: "brendan-tunks", name: "Brendan Tunks", alsoKnownAs: ["Bai Renda"]}
   - {id: "rene-ritchie", name: "Rene Ritchie"}
@@ -10746,7 +10747,6 @@ people:
   - {id: "frank-hatsis", name: "Frank Hatsis"}
   - {id: "joe-rubino", name: "Joe Rubino"}
   - {id: "mike-reyes", name: "Mike Reyes", alsoKnownAs: ["Mikey Rayas", "Michael Reyes"]}
-  - {id: "michael-staples", name: "Michael Staples"}
   - {id: "mikio-shiriashi", name: "Mikio Shiriashi"}
   - {id: "song-xu-ming", name: "Song Xu Ming"}
   - {id: "tsang-wai-ming", name: "Tsang Wai-Ming"}
