@@ -4,11 +4,24 @@
 // Built from git only, so contributors keep nothing by hand. Without git history (a shallow clone
 // that cannot be deepened) it returns no entries, and the build still works.
 import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { parse } from "yaml";
 import { ROOT, hiddenIds } from "./data.mjs";
 
 // People in data/hidden.yaml never show in the history either (not as added, not as a merged-away name).
 const HIDDEN = hiddenIds();
+// Their names (other than names a shown person also has): a change whose title names them is left out.
+const HIDDEN_NAMES = (() => {
+  try {
+    const all = parse(readFileSync(join(ROOT, "data", "people.yaml"), "utf8"))?.people ?? [];
+    const namesOf = (p) => [p.name, ...(p.alsoKnownAs ?? [])].filter(Boolean);
+    const shown = new Set(all.filter((p) => !HIDDEN.has(p.id)).flatMap(namesOf));
+    return all.filter((p) => HIDDEN.has(p.id)).flatMap(namesOf).filter((n) => n.length > 3 && !shown.has(n));
+  } catch {
+    return [];
+  }
+})();
 
 const git = (...args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8", maxBuffer: 64 << 20, stdio: ["ignore", "pipe", "ignore"] });
 const tryGit = (...args) => {
@@ -83,7 +96,7 @@ export function readHistory() {
       changed[kind] = touched.filter((f) => f.startsWith(dir) && f.endsWith(".yaml")).map((f) => f.slice(dir.length, -5)).filter((id) => now[kind].has(id) && !added[kind].includes(id));
     for (const [id, name] of prev.people) if (!now.people.has(id)) gone.set(id, name);
     for (const id of added.people) gone.delete(id);
-    entries.push({ ...c, added, changed, people: touched.includes("data/people.yaml") });
+    if (!HIDDEN_NAMES.some((n) => c.title.includes(n))) entries.push({ ...c, added, changed, people: touched.includes("data/people.yaml") });
     prev = now;
   }
 
