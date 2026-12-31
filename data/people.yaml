@@ -6917,7 +6917,7 @@ people:
   - {id: "huang-xuanming", name: "Huang Xuanming", alsoKnownAs: ["黄玄明"]}
   - {id: "huang-zhicheng", name: "Huang Zhicheng", died: 2008, yearsSource: "baguazhang/rsf-huang-zhicheng"}
   - {id: "hung-gun-biu", name: "Hung Gun-biu"}
-  - {id: "hung-hei-gun", name: "Hung Hei-gun", alsoKnownAs: ["洪熙官"]}
+  - {id: "hung-hei-gun", name: "Hung Hei-gun", alsoKnownAs: ["洪熙官", "Hung Hei-kwun"]}
   - {id: "hung-mei", name: "Hung Mei", alsoKnownAs: ["San De"]}
   - {id: "huo-diange", name: "Huo Diange", alsoKnownAs: ["霍殿閣", "霍殿阁"], born: 1886, died: 1942, yearsSource: "bajiquan/zhwp-huo-diange"}
   - {id: "huo-endi", name: "Huo Endi", alsoKnownAs: ["霍恩第"], born: 1836, died: 1917, yearsSource: "wd-Q5946008"}
@@ -6962,7 +6962,7 @@ people:
   - {id: "jarek-jodzis", name: "Jarek Jodzis"}
   - {id: "jarek-szymanski", name: "Jarek Szymanski", alsoKnownAs: ["Jaroslaw Szymanski"]}
   - {id: "jason-argos", name: "Jason Argos", alsoKnownAs: ["Kip Athan"]}
-  - {id: "jee-sin", name: "Jee Sin", alsoKnownAs: ["至善", "至善禪師", "Chi Sim", "Jee Shim"]}
+  - {id: "jee-sin", name: "Jee Sin", alsoKnownAs: ["至善", "至善禪師", "Chi Sim", "Jee Shim", "Chi Zin"]}
   - {id: "jeff-reid", name: "Jeff Reid", alsoKnownAs: ["Zi He"]}
   - {id: "jeong-yim", name: "Jeong Yim", alsoKnownAs: ["張炎", "Cheung Hung-sing (張鴻勝)", "Cheung Hung Sing", "Jeung Hung Sing", "Jeung Yim", "Jeung Ah Yim", "Jeong Hung Sing", "Cheung Yim", "Cheong Yim", "Cheong Hung Sing", "Jeong Ah Yim"], born: 1824, died: 1893, yearsSource: "choy-li-fut/s19"}
   - {id: "jeran-cho", name: "Jeran Cho"}
@@ -7091,6 +7091,7 @@ people:
     born: 1860
     died: 1943
     yearsSource: "wp-lam-sai-wing"
+    otherYears: [{born: 1861, died: 1942, sources: ["hung-gar/skfc-history"]}]
     facts:
       - {text: "Hung Gar martial artist from Nanhai, Guangdong, who learned from his family and from other masters including Wong Fei-hung.", sources: [wp-lam-sai-wing]}
       - {text: "Founded the Wu Ben Tang school in Guangzhou.", sources: [wp-lam-sai-wing]}
@@ -7466,7 +7467,7 @@ people:
   - {id: "lu-zhizheng", name: "Lu Zhizheng", alsoKnownAs: ["吕至正"]}
   - {id: "lu-zhongren", name: "Lu Zhongren", born: 1930, died: 2014, yearsSource: "baguazhang/rsf-lu-zhongren"}
   - {id: "lui-charn", name: "Lui Charn", alsoKnownAs: ["雷粲", "Lui Chang"]}
-  - {id: "luk-ah-choi", name: "Luk Ah-choi", alsoKnownAs: ["陸阿采"]}
+  - {id: "luk-ah-choi", name: "Luk Ah-choi", alsoKnownAs: ["陸阿采", "陸亞采", "Luk Ah-choy"]}
   - {id: "lum-sang", name: "Lum Sang", alsoKnownAs: ["Lin Sheng", "Li Ronghui", "Lam Sang", "Lam Wing Fay", "Lum Wing Fai", "Lum Wing Fay", "Lum Wing Fei"]}
   - {id: "lung-tze-choi", name: "Lung Tze-choi", alsoKnownAs: ["龙子才"]}
   - {id: "luo-dacheng", name: "Luo Dacheng"}
@@ -7997,7 +7998,7 @@ people:
     born: 1847
     died: 1925
     yearsSource: "wp-wong-fei-hung"
-    otherYears: [{died: 1924, sources: ["hung-gar/rsf-working-ima-fighter-hall-4"]}]
+    otherYears: [{died: 1924, sources: ["hung-gar/rsf-working-ima-fighter-hall-4", "hung-gar/skfc-history"]}]
     facts:
       - {text: "19th-century Chinese martial artist and physician, born Wong Sek-cheung, who practised in Guangzhou; considered an expert in Hung Ga kung fu.", sources: [wp-wong-fei-hung]}
       - {text: "Practised and taught acupuncture, Dit Da and other traditional Chinese medicine at his family's Po Chi Lam clinic.", sources: [wp-wong-fei-hung]}
@@ -8006,7 +8007,7 @@ people:
   - {id: "wong-jack-man", name: "Wong Jack Man", alsoKnownAs: ["黃澤民", "Wong Jac Man"], born: 1941, died: 2018, yearsSource: "praying-mantis/kfm-wong-jack-man", facts: [{text: "Wikidata gives 1946–2018.", sources: [wd-Q3569800]}]}
   - id: wong-kei-ying
     name: "Wong Kei-ying"
-    alsoKnownAs: ["黃麒英"]
+    alsoKnownAs: ["黃麒英", "Wong Kay-ying"]
     born: 1815
     died: 1886
     yearsSource: "wd-Q716555"
@@ -9164,7 +9165,7 @@ people:
   - {id: "dang-yee", name: "Dang Yee"}
   - {id: "jeung-saibiu", name: "Jeung Saibiu"}
   - {id: "wong-man-kai", name: "Wong Man Kai"}
-  - {id: "wong-lee", name: "Wong Lee", alsoKnownAs: ["Wong Lei"]}
+  - {id: "wong-lee", name: "Wong Lee", alsoKnownAs: ["Wong Lei", "王利"]}
   - {id: "lei-saifai", name: "Lei Saifai"}
   - {id: "chu-chong", name: "Chu Chong"}
   - {id: "adriano-emperado", name: "Adriano Emperado"}
@@ -10591,7 +10592,7 @@ people:
   - {id: "liu-fatai", name: "Liu Fatai"}
   - {id: "liu-jingwen", name: "Liu Jingwen"}
   - {id: "li-jiu", name: "Li Jiu"}
-  - {id: "john-leong", name: "John Leong", alsoKnownAs: ["John SS Leong", "John S.S. Leong", "S.S. Leong"]}
+  - {id: "john-leong", name: "John Leong", alsoKnownAs: ["John SS Leong", "John S.S. Leong", "S.S. Leong", "梁崇"]}
   - {id: "andre-daniels", name: "Andre Daniels"}
   - {id: "dale-marsters", name: "Dale Marsters"}
   - {id: "peter-atkin", name: "Peter Atkin"}
@@ -11477,3 +11478,4 @@ people:
   - {id: "shi-sufa", name: "Shi Sufa"}
   - {id: "mark-steuver", name: "Mark Steuver", alsoKnownAs: ["Shi Yan Jian"]}
   - {id: "monica-duran", name: "Monica Duran"}
+  - {id: "sam-tak", name: "Sam Tak"}
