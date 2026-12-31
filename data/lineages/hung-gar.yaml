@@ -629,6 +629,24 @@ sources:
     published: "Kung Fu Magazine forum (forum.kungfumagazine.com), thread started by Jan_Seung, 19 July 2003"
     foundAt: "https://forum.kungfumagazine.com/t/john-leong/21797"
     changes: "Read on 2026-12-24 from the whole-forum copy made on 2026-12-18. A member post, not a published source: each claim is attributed to its poster. Facts only. Used: post 18 by SiJiHao: Lam Chun-fai taught John SS Leong. Also used, read on 2026-12-31 on the forum itself: posts 2 (CLFNole), 3 (Golden_Arms), 18 (SiJiHao) and 20 (C_J): Wong Lee (also written Wong Lei) taught John Leong."
+  - id: "skfc-flickr"
+    title: "About Seattle Kung Fu Club"
+    creators: ["Seattle Kung Fu Club"]
+    published: "The club's own profile on Flickr"
+    foundAt: "https://www.flickr.com/people/seattlekungfuclub/"
+    changes: "Read on 2026-12-31. The school's own account. Facts only. Used: Wong Lee taught John S.S. Leong Hung Gar in Hong Kong; Wong Lee was a disciple of Lam Sai Wing."
+  - id: "skfc-tradition"
+    title: "Tradition"
+    creators: ["Seattle Kung Fu Club"]
+    published: "Seattle Kung Fu Club (seattlekungfuclub.com)"
+    foundAt: "http://www.seattlekungfuclub.com/tradition.html"
+    changes: "Read on 2026-12-31 in a stored copy, through a page reader; the site itself did not answer. Facts only. Used: the legend that Chi Zin of the Fukien Shaolin Temple taught Hung Hei-kwun, who added his wife's White Crane."
+  - id: "usadojo-john-leong"
+    title: "Respect and Discipline: Grandmaster John Leong Honors Tradition"
+    creators: ["Gene Ching"]
+    published: "Written for KungFuMagazine.com, republished by USAdojo.com"
+    foundAt: "https://www.usadojo.com/john-leong/"
+    changes: "Read in full on 2026-12-31. Facts only. Used: John Leong studied Hung Gar under Wong Lee, a student of Lam Sai Wing (printed Lam Tsai Wing); John Leong trains his son Robin Leong."
   - id: "suggestion-233"
     title: "Suggestion through the Neijia Wiki form: John S.S. Leong learned from Wong Lee"
     creators: ["a reader"]
@@ -1549,8 +1567,8 @@ people:
   - {id: "david-rogers"}
   - {id: "raymond-cheung"}
 links:
-  - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13."}
-  - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife."}
+  - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13. Also: skfc-tradition."}
+  - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife. Also: skfc-tradition (his wife, not named)."}
   - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia. Luk Ah-choi is semi-legendary (not marked LEGEND)."}
   - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found'). Also: cdk-wfh-legacy (the author's view)."}
   - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5. Also: zhwp-wong-fei-hung."}
@@ -1711,7 +1729,7 @@ links:
   - {teacher: "lam-sai-wing", student: "jeung-saibiu", kind: "student", source: "kfm-here-s-my-xmas-present-for", note: "Post 35 by PM1: the post quotes or cites another text."}
   - {teacher: "lam-sai-wing", student: "wong-man-kai", kind: "student", source: "kfm-hung-gar", note: "Post 147 by The_Great_Sage_of_HU: the post quotes or cites another text."}
   - {teacher: "lam-sai-wing", student: "lee-yat-ming", kind: "student", source: "kfm-logo-lam-sai-wing", note: "Post 29 by Buddy."}
-  - {teacher: "lam-sai-wing", student: "wong-lee", kind: "student", source: "kfm-hung-gar-tang-fong-lineage", note: "Post 7 by Southern_Fist."}
+  - {teacher: "lam-sai-wing", student: "wong-lee", kind: "student", source: "kfm-hung-gar-tang-fong-lineage", note: "Post 7 by Southern_Fist. Also: skfc-flickr (the club of his student John Leong; calls him a disciple). Also: usadojo-john-leong."}
   - {teacher: "lam-sai-wing", student: "lei-saifai", kind: "student", source: "kfm-here-s-my-xmas-present-for", note: "Post 35 by PM1: the post quotes or cites another text."}
   - {teacher: "lam-sai-wing", student: "wong-moon-toy", kind: "student", source: "kfm-early-fu-jow-p-ai", note: "Post 5 by PM1: the post quotes or cites another text."}
   - {teacher: "lau-kar-leung", student: "alexander-fu-sheng", kind: "student", source: "kfm-choy-lee-fut-news-5", note: "Post 16 by CLFNole."}
@@ -1859,7 +1877,7 @@ links:
   - {teacher: "lau-cham", student: "lau-gar-wing", kind: "student", source: "kfm-what-is-lau-gar-kung-fu", note: "Post 7 by a poster whose name the forum has lost."}
   - {teacher: "tony-lau", student: "paul-koh", kind: "student", source: "kfm-black-tiger", note: "Post 43 by a poster whose name the forum has lost: reported as a claim."}
   - {teacher: "stan-lee", student: "chan-yin-wah", kind: "student", source: "kfm-hung-gar-2", note: "Post 8 by a poster whose name the forum has lost."}
-  - {teacher: "wong-lee", student: "john-leong", kind: "student", source: "kfm-john-leong", note: "Posts 2, 3, 18 and 20. C_J, who writes as John Leong's student, says he credits Wong Lee as his source of Hung Gar; SiJiHao says he learned only part of the system from Wong Lee before moving to the US. Also: suggestion-233 (a reader taught by John Leong)."}
+  - {teacher: "wong-lee", student: "john-leong", kind: "student", source: "kfm-john-leong", note: "Posts 2, 3, 18 and 20. C_J, who writes as John Leong's student, says he credits Wong Lee as his source of Hung Gar; SiJiHao says he learned only part of the system from Wong Lee before moving to the US. Also: suggestion-233 (a reader taught by John Leong). Also: skfc-flickr (the club John Leong founded; in Hong Kong). Also: usadojo-john-leong."}
   - {teacher: "wong-lee", student: "leung-gaamgwong", kind: "student", source: "kfm-rare-video-old-hung-kyun", note: "Post 1 by PM1."}
   - {teacher: "wong-lee", student: "mak-kam-sing", kind: "student", source: "kfm-attn-jmd161-hak-fu-mun-in", note: "Post 22 by The_Great_Sage_of_HU."}
   - {teacher: "yuen-ling", student: "yee-chi-wai", kind: "student", source: "kfm-question-to-lam-s-hung-gar", note: "Post 40 by a poster whose name the forum has lost: given as a line of teachers."}
@@ -1894,7 +1912,7 @@ links:
   - {teacher: "yee-chi-wai", student: "arnaldo-nunez", kind: "student", source: "kfm-searching-for-hung-ga-in-the", note: "Post 6 by ngokfei."}
   - {teacher: "stephen-chang", student: "ken-low", kind: "student", source: "kfm-hung-gar-in-vancouver-2", note: "Post 4 by Happy_Tiger."}
   - {teacher: "paul-koh", student: "douglas-ferguson", kind: "student", source: "kfm-double-staff-vs-horse-bench", note: "Post 1 by doug_maverick: the poster names their own teacher."}
-  - {teacher: "john-leong", student: "robin-leong", kind: "student", source: "kfm-seattle-kung-fu-club-50th-anniversary", note: "Post 2 by GeneChing: the post quotes or cites another text."}
+  - {teacher: "john-leong", student: "robin-leong", kind: "student", source: "kfm-seattle-kung-fu-club-50th-anniversary", note: "Family. Son. Post 2 by GeneChing: the post quotes or cites another text. Also: usadojo-john-leong."}
   - {teacher: "yc-wong", student: "aaron-wong", kind: "student", source: "kfm-2014-tiger-claw-elite-5-17", note: "Post 32 by wgeelai."}
   - {teacher: "tony-wong", student: "megan-wong", kind: "student", source: "kfm-2014-tiger-claw-elite-5-17", note: "Post 32 by wgeelai."}
   - {teacher: "yc-wong", student: "darryl-wong", kind: "student", source: "kfm-2014-tiger-claw-elite-5-17", note: "Post 32 by wgeelai."}

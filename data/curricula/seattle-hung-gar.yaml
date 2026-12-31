@@ -1,0 +1,38 @@
+# Curriculum outline: names and their grouping only, read from the sources below; no amounts (CC0).
+schema: 1
+id: seattle-hung-gar
+name: Hung Gar of the Seattle Kung Fu Club
+alsoKnownAs: [Hung Gar Kuen]
+family: Southern arts
+summary: The Hung Gar taught at John Leong's school, as its own site describes it. The site gives most weapons and paired sets as examples in English, not a full list, and names hand forms only under its clips of John Leong performing.
+taughtIn:
+  - {lineage: hung-gar, person: john-leong}
+sources:
+  - {kind: school, title: Tradition, by: Seattle Kung Fu Club, url: "http://www.seattlekungfuclub.com/tradition.html"}
+  - {kind: school, title: Gallery, by: Seattle Kung Fu Club, url: "http://www.seattlekungfuclub.com/gallery.html"}
+sections:
+  - name: Hand forms
+    sources: [2]
+    note: "Named under clips of John Leong; the site does not say they are the whole set."
+    items:
+      - Gung Chi Fook Fu Kuen
+      - Fu Hok Seong Ying Kuen
+      - Lau Ga Kuen
+  - name: Weapons
+    sources: [1]
+    items:
+      - Staff
+      - Broadsword
+      - Spear
+      - Straight sword
+      - Long pole
+      - Hoe
+      - Double butterfly knives
+      - Chain whip
+      - Trident
+  - name: Sparring sets
+    sources: [1]
+    items:
+      - Tiger and Crane Sparring Set
+      - Sword versus spear
+      - Spear versus butterfly knives
