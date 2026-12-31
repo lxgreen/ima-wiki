@@ -635,12 +635,24 @@ sources:
     published: "The club's own profile on Flickr"
     foundAt: "https://www.flickr.com/people/seattlekungfuclub/"
     changes: "Read on 2026-12-31. The school's own account. Facts only. Used: Wong Lee taught John S.S. Leong Hung Gar in Hong Kong; Wong Lee was a disciple of Lam Sai Wing."
+  - id: "skfc-about"
+    title: "About"
+    creators: ["Seattle Kung Fu Club"]
+    published: "Seattle Kung Fu Club (seattlekungfuclub.com)"
+    foundAt: "http://www.seattlekungfuclub.com/about.html"
+    changes: "Read on 2026-12-31 from the page's text as the maintainer sent it; the agent could not open the page. The school's own account. Facts only. Used: Wong Lei (王利) taught John S.S. Leong (梁崇) Hung Gar in Hong Kong, and both Chinese names. The year of birth it gives is left out (living person)."
+  - id: "skfc-history"
+    title: "History"
+    creators: ["Seattle Kung Fu Club"]
+    published: "Seattle Kung Fu Club (seattlekungfuclub.com)"
+    foundAt: "http://www.seattlekungfuclub.com/history.html"
+    changes: "Read on 2026-12-31 from the page's text as the maintainer sent it; the agent could not open the page. The school's own account. Facts only. Used: the chain Chi Zin and Sam Tak, Hung Hei-kwun, Luk Ah-choy, Wong Tai, Wong Kay-ying, Wong Fei-hung, Lam Sai-wing, Wong Lei, John S.S. Leong, with the years it gives for the dead and the Chinese names. John Leong's year of birth is left out (living person)."
   - id: "skfc-tradition"
     title: "Tradition"
     creators: ["Seattle Kung Fu Club"]
     published: "Seattle Kung Fu Club (seattlekungfuclub.com)"
     foundAt: "http://www.seattlekungfuclub.com/tradition.html"
-    changes: "Read on 2026-12-31 in a stored copy, through a page reader; the site itself did not answer. Facts only. Used: the legend that Chi Zin of the Fukien Shaolin Temple taught Hung Hei-kwun, who added his wife's White Crane."
+    changes: "Read in full on 2026-12-31 from the page's text as the maintainer sent it; the agent could not open the page. The school's own account. Facts only. Used: the legend that Chi Zin of the Fukien Shaolin Temple taught Hung Hei-kwun, who added his wife's White Crane."
   - id: "usadojo-john-leong"
     title: "Respect and Discipline: Grandmaster John Leong Honors Tradition"
     creators: ["Gene Ching"]
@@ -1231,15 +1243,16 @@ lines:
 
 people:
   - {id: "jee-sin", note: "Legendary figure. LEGEND: monk at a Southern Shaolin temple (characters from [S13])."}
-  - {id: "hung-hei-gun", note: "Legendary figure. LEGEND: combined tiger with the crane learned from his wife, giving 'Tiger-Crane' [S12]. zh.wikipedia: the claim that he founded the style 'began as a legend' [S13]. Baidu Baike names Cai Jiuyi as his teacher, and also cites the historian Tang Hao, who traced him to the novel Wan Nian Qing; a search of the Hong clan of Huadu found no such man [bdbk-hung-hei-gun]."}
+  - {id: "sam-tak", note: "Legendary figure. LEGEND: monk of the Fukien Shaolin Temple who survived its burning [skfc-history]."}
+  - {id: "hung-hei-gun", yearsNote: "1745–1825 [skfc-history]", note: "Legendary figure. LEGEND: combined tiger with the crane learned from his wife, giving 'Tiger-Crane' [S12]. zh.wikipedia: the claim that he founded the style 'began as a legend' [S13]. Baidu Baike names Cai Jiuyi as his teacher, and also cites the historian Tang Hao, who traced him to the novel Wan Nian Qing; a search of the Hong clan of Huadu found no such man [bdbk-hung-hei-gun]."}
   - {id: "fong-wing-chun", note: "Legendary figure. LEGEND: Hung Hei-gun's wife; equated with Fang Qiniang of the White Crane story [S12]."}
   - {id: "luk-ah-choi", yearsNote: "1796–1864 [bdbk-luk-ah-choi]", note: "Semi-legendary: en.wikipedia lists him among legendary Shaolin students [S12]; zh.wikipedia says he taught Wong Tai at Hoi Tong temple in old age [S13]. Baidu Baike: born Huang Xicai, a student of Jee Sin at the Southern Shaolin guided by his senior Hung Hei-gun, who taught Wong Kei-ying in Guangzhou for ten years [bdbk-luk-ah-choi]."}
-  - {id: "wong-tai", years: "c. 1782–1867", yearsNote: "c. 1782–1867, given without a source of its own [S13]"}
+  - {id: "wong-tai", years: "c. 1782–1867", yearsNote: "c. 1782–1867, given without a source of its own [S13]; 1782–1867 [skfc-history]"}
   - {id: "wong-kei-ying", born: 1810, died: 1886, note: "The dates are given without a source of their own [S13]. One of the 'Ten Tigers of Canton' [S12][S14]; credited with the Tiger-Crane Double Form 虎鶴雙形拳 [S13]."}
   - {id: "tit-kiu-saam", yearsNote: "1813–1886 [zhwp-leung-kwan]", born: 1813, died: 1886, note: "Bridge-hand master from Nanhai. Chinese Wikipedia names two teachers: the Putian Shaolin monk Jueyin, with whom he spent seven years at Nengren temple, and Li Suicheng [zhwp-leung-kwan]."}
   - {id: "lam-fuk-sing", note: "Passed the Iron Wire form 鐵線拳 to Wong Fei-hung."}
-  - {id: "wong-fei-hung", years: "1847–1925", yearsNote: "9 July 1847 – 17 April 1925 [S14]; 1847–1924 [S13][S15]; 19 August 1847 or 9 August 1856 [zhwp-wong-fei-hung]", note: "Po Chi Lam 寶芝林 clinic opened 1886, destroyed 1924 [S14]. Systematised four core routines: Taming the Tiger, Tiger-Crane, Five Animals, Iron Wire [S12]. Wife Mok Kwai-lan 莫桂蘭 [S14]. Judkins: very little concrete information a historian would accept; fame mostly posthumous, his popular image largely a media creation [S15]. 'Tiger after the Ten Tigers' title sourced only to a self-published book [S14]. Chinese Wikipedia: tiger and crane from his father, drunken boxing from So Chan, the iron wire set from Lam Fuk-sing and the no-shadow kick from Song Huitang [zhwp-wong-fei-hung]."}
-  - {id: "lam-sai-wing", years: "1860–1943", yearsNote: "1860–1943 [S16]; 1861–1943 [S13]; 1861–1943 [zhwp-lam-sai-wing]", note: "Taught the Butchers' Association in Hong Kong from 1922; founded Nam Mou Athletic Association 1934 [S17]. Expanded Five Animals into the Ten Form fist [S12]. Chinese Wikipedia: first trained in the family art under his grandfather Lam Baakshin and great-uncle Lam Chechung, then with Wu Kam-sing, a northern teacher named Kang, Chung Hung-saan (Fut Gar) and finally Wong Fei-hung; published the Gung Gee, Tit Sin and Fu Hok manuals in Hong Kong [zhwp-lam-sai-wing]."}
+  - {id: "wong-fei-hung", years: "1847–1925", yearsNote: "9 July 1847 – 17 April 1925 [S14]; 1847–1924 [S13][S15][skfc-history]; 19 August 1847 or 9 August 1856 [zhwp-wong-fei-hung]", note: "Po Chi Lam 寶芝林 clinic opened 1886, destroyed 1924 [S14]. Systematised four core routines: Taming the Tiger, Tiger-Crane, Five Animals, Iron Wire [S12]. Wife Mok Kwai-lan 莫桂蘭 [S14]. Judkins: very little concrete information a historian would accept; fame mostly posthumous, his popular image largely a media creation [S15]. 'Tiger after the Ten Tigers' title sourced only to a self-published book [S14]. Chinese Wikipedia: tiger and crane from his father, drunken boxing from So Chan, the iron wire set from Lam Fuk-sing and the no-shadow kick from Song Huitang [zhwp-wong-fei-hung]."}
+  - {id: "lam-sai-wing", years: "1860–1943", yearsNote: "1860–1943 [S16]; 1861–1943 [S13]; 1861–1943 [zhwp-lam-sai-wing]; 1861–1942 [skfc-history]", note: "Taught the Butchers' Association in Hong Kong from 1922; founded Nam Mou Athletic Association 1934 [S17]. Expanded Five Animals into the Ten Form fist [S12]. Chinese Wikipedia: first trained in the family art under his grandfather Lam Baakshin and great-uncle Lam Chechung, then with Wu Kam-sing, a northern teacher named Kang, Chung Hung-saan (Fut Gar) and finally Wong Fei-hung; published the Gung Gee, Tit Sin and Fu Hok manuals in Hong Kong [zhwp-lam-sai-wing]."}
   - {id: "leung-foon", note: "Student of Wong Fei-hung."}
   - {id: "dang-fong", note: "Student of Wong Fei-hung; a branch bears his name [S12]. Baidu Baike gives 1879–1955; of Sanshui; learned first under Lam Sai-wing, then under Wong Fei-hung [bdbk-dang-fong]."}
   - {id: "ling-wan-kai", note: "Student of Wong Fei-hung."}
@@ -1567,14 +1580,15 @@ people:
   - {id: "david-rogers"}
   - {id: "raymond-cheung"}
 links:
-  - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13. Also: skfc-tradition."}
+  - {teacher: "jee-sin", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "Also: S13. Also: skfc-tradition. Also: skfc-history (taught him in person)."}
+  - {teacher: "sam-tak", student: "hung-hei-gun", kind: "legendary", source: "skfc-history", note: "Named with Jee Sin as his teacher at the Fukien Shaolin Temple."}
   - {teacher: "fong-wing-chun", student: "hung-hei-gun", kind: "legendary", source: "s12", note: "He combined tiger with crane learned from his wife. Also: skfc-tradition (his wife, not named)."}
-  - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia. Luk Ah-choi is semi-legendary (not marked LEGEND)."}
-  - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found'). Also: cdk-wfh-legacy (the author's view)."}
-  - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5. Also: zhwp-wong-fei-hung."}
+  - {teacher: "luk-ah-choi", student: "wong-tai", kind: "student", source: "s13", note: "zh.wikipedia. Luk Ah-choi is semi-legendary (not marked LEGEND). Also: skfc-history."}
+  - {teacher: "wong-tai", student: "wong-kei-ying", kind: "student", source: "s13", note: "Given as 'Wong Tai → Wong Kei-ying'; the relationship is not described. The row's mark on S13 is ✎ (dates corrected from 'not found'). Also: cdk-wfh-legacy (the author's view). Also: skfc-history (father and son; names Luk Ah-choi as the teacher)."}
+  - {teacher: "wong-kei-ying", student: "wong-fei-hung", kind: "student", source: "s14", note: "Family. Father; from age 5. Also: zhwp-wong-fei-hung. Also: skfc-history (father and son)."}
   - {teacher: "tit-kiu-saam", student: "lam-fuk-sing", kind: "disciple", source: "s12", note: "Also: S13. Also: bdbk-lam-fuk-sing."}
   - {teacher: "lam-fuk-sing", student: "wong-fei-hung", kind: "disciple", source: "s12", note: "Also: S13, S14. Iron Wire form at age 13 [S14]. Also: zhwp-wong-fei-hung, bdbk-lam-fuk-sing (in 1871, in thanks for being rescued)."}
-  - {teacher: "wong-fei-hung", student: "lam-sai-wing", kind: "student", source: "s14", note: "Also: zhwp-lam-sai-wing. Also: phk-hing-chao-lam-family (called his closed-door student; the translator's note doubts a formal tie)."}
+  - {teacher: "wong-fei-hung", student: "lam-sai-wing", kind: "student", source: "s14", note: "Also: zhwp-lam-sai-wing. Also: phk-hing-chao-lam-family (called his closed-door student; the translator's note doubts a formal tie). Also: skfc-history (his top student)."}
   - {teacher: "wong-fei-hung", student: "leung-foon", kind: "student", source: "s14", note: "Also: bdbk-leung-foon (his first student)."}
   - {teacher: "wong-fei-hung", student: "dang-fong", kind: "student", source: "s14", note: "Also: bdbk-dang-fong. Also: ysg-tang-fung (called his close disciple)."}
   - {teacher: "wong-fei-hung", student: "ling-wan-kai", kind: "student", source: "s14"}
@@ -1587,18 +1601,18 @@ links:
   - {teacher: "chiu-kow", student: "chiu-wai", kind: "student", source: "s12", note: "Family. Also: S16. Named as his son in the Chiu branch; teaching is implied by the branch, not described. Also: cdk-chiu-wai (Family; His father, from age seven)."}
   - {teacher: "lau-cham", student: "lau-kar-leung", kind: "student", source: "s12", note: "Family. Also: S16. Lau family line. Family. Also: bdbk-lau-cham, bdbk-lau-kar-leung (his son). Also: laufamily-hk (taught his son from the age of seven)."}
   - {teacher: "lam-sai-wing", student: "zhu-yuzhai", kind: "disciple", source: "s13", note: "Also: S16. Also: bdbk-zhu-yuzhai. Also: kfm-wong-fei-hung (Wrote a biography of Wong Fei Hung in the 1930s)."}
-  - {teacher: "luk-ah-choi", student: "wong-kei-ying", kind: "student", source: "cdk-wfh-legacy", note: "The view of most historians, as the post says; its author himself favours Wong Tai as the teacher. Also: bdbk-luk-ah-choi (ten years, in Guangzhou)."}
+  - {teacher: "luk-ah-choi", student: "wong-kei-ying", kind: "student", source: "cdk-wfh-legacy", note: "The view of most historians, as the post says; its author himself favours Wong Tai as the teacher. Also: bdbk-luk-ah-choi (ten years, in Guangzhou). Also: skfc-history."}
   - {teacher: "lam-sai-wing", student: "siu-ying", kind: "disciple", source: "cdk-chiu-wai"}
   - {teacher: "siu-ying", student: "chiu-wai", kind: "student", source: "cdk-chiu-wai", note: "Family. His mother, from age seven."}
   - {teacher: "mok-kwai-lan", student: "lee-chan-wor", kind: "student", source: "kft-mok-kwai-lan", note: "Called her best-known student [kft-mok-kwai-lan]."}
   - {teacher: "wong-fei-hung", student: "wong-bil-hong", kind: "student", source: "kfm-hung-gar-lineage"}
   - {teacher: "wong-bil-hong", student: "wong-moon-toy", kind: "student", source: "kfm-hung-gar-lineage"}
   - {teacher: "dang-fong", student: "chau-wing-tak", kind: "disciple", source: "kfm-chau-wing-tak", note: "Called his last student. Also: kfm-hung-ga-grandmaster-chow-wing."}
-  - {teacher: "jee-sin", student: "luk-ah-choi", kind: "legendary", source: "wikidata", note: "Wikidata: Q3264574 \"student of\" Q859691."}
+  - {teacher: "jee-sin", student: "luk-ah-choi", kind: "legendary", source: "wikidata", note: "Wikidata: Q3264574 \"student of\" Q859691. Also: skfc-history (calls Luk his follower)."}
   - {teacher: "lam-sai-wing", student: "lau-cham", kind: "student", source: "wikidata", note: "Wikidata: Q9468604 \"student of\" Q717597; Q717597 \"student\" Q9468604. Also: bdbk-lau-cham. Also: laufamily-hk (accepted him as disciple in a baai si ceremony)."}
   - {teacher: "lam-fuk-sing", student: "lam-sai-wing", kind: "student", source: "zhwp-lam-fuk-sing", note: "The article says Wong Fei-hung and his student Lam Sai-wing were both students of Lam Fuk-sing. Also: zhwp-lam-sai-wing."}
   - {teacher: "lam-sai-wing", student: "dang-fong", kind: "student", source: "zhwp-dang-fong", note: "Learned from Lam Sai-wing before studying with Wong Fei-hung. Also: bdbk-dang-fong."}
-  - {teacher: "hung-hei-gun", student: "luk-ah-choi", kind: "legendary", source: "zhwp-hung-hei-gun", note: "The article gives this as tradition (\"相傳\")."}
+  - {teacher: "hung-hei-gun", student: "luk-ah-choi", kind: "legendary", source: "zhwp-hung-hei-gun", note: "The article gives this as tradition (\"相傳\"). Also: skfc-history (sent by Jee Sin to Hung's school)."}
   - {teacher: "cai-jiuyi", student: "hung-hei-gun", kind: "legendary", source: "bdbk-hung-hei-gun"}
   - {teacher: "song-huitang", student: "wong-fei-hung", kind: "student", source: "zhwp-wong-fei-hung", note: "The no-shadow kick [zhwp-wong-fei-hung]."}
   - {teacher: "jue-yin", student: "tit-kiu-saam", kind: "disciple", source: "zhwp-leung-kwan"}
@@ -1729,7 +1743,7 @@ links:
   - {teacher: "lam-sai-wing", student: "jeung-saibiu", kind: "student", source: "kfm-here-s-my-xmas-present-for", note: "Post 35 by PM1: the post quotes or cites another text."}
   - {teacher: "lam-sai-wing", student: "wong-man-kai", kind: "student", source: "kfm-hung-gar", note: "Post 147 by The_Great_Sage_of_HU: the post quotes or cites another text."}
   - {teacher: "lam-sai-wing", student: "lee-yat-ming", kind: "student", source: "kfm-logo-lam-sai-wing", note: "Post 29 by Buddy."}
-  - {teacher: "lam-sai-wing", student: "wong-lee", kind: "student", source: "kfm-hung-gar-tang-fong-lineage", note: "Post 7 by Southern_Fist. Also: skfc-flickr (the club of his student John Leong; calls him a disciple). Also: usadojo-john-leong."}
+  - {teacher: "lam-sai-wing", student: "wong-lee", kind: "disciple", source: "skfc-history", note: "One of his top disciples, by the account of the club his student John Leong founded. Also: skfc-flickr (a disciple). Also: usadojo-john-leong (a student). Also: kfm-hung-gar-tang-fong-lineage (post 7 by Southern_Fist)."}
   - {teacher: "lam-sai-wing", student: "lei-saifai", kind: "student", source: "kfm-here-s-my-xmas-present-for", note: "Post 35 by PM1: the post quotes or cites another text."}
   - {teacher: "lam-sai-wing", student: "wong-moon-toy", kind: "student", source: "kfm-early-fu-jow-p-ai", note: "Post 5 by PM1: the post quotes or cites another text."}
   - {teacher: "lau-kar-leung", student: "alexander-fu-sheng", kind: "student", source: "kfm-choy-lee-fut-news-5", note: "Post 16 by CLFNole."}
@@ -1877,7 +1891,7 @@ links:
   - {teacher: "lau-cham", student: "lau-gar-wing", kind: "student", source: "kfm-what-is-lau-gar-kung-fu", note: "Post 7 by a poster whose name the forum has lost."}
   - {teacher: "tony-lau", student: "paul-koh", kind: "student", source: "kfm-black-tiger", note: "Post 43 by a poster whose name the forum has lost: reported as a claim."}
   - {teacher: "stan-lee", student: "chan-yin-wah", kind: "student", source: "kfm-hung-gar-2", note: "Post 8 by a poster whose name the forum has lost."}
-  - {teacher: "wong-lee", student: "john-leong", kind: "student", source: "kfm-john-leong", note: "Posts 2, 3, 18 and 20. C_J, who writes as John Leong's student, says he credits Wong Lee as his source of Hung Gar; SiJiHao says he learned only part of the system from Wong Lee before moving to the US. Also: suggestion-233 (a reader taught by John Leong). Also: skfc-flickr (the club John Leong founded; in Hong Kong). Also: usadojo-john-leong."}
+  - {teacher: "wong-lee", student: "john-leong", kind: "disciple", source: "skfc-history", note: "A senior disciple, by the account of the club John Leong founded; in Hong Kong. Also: skfc-about. Also: skfc-flickr. Also: usadojo-john-leong. Also: kfm-john-leong (posts 2, 3, 18 and 20). C_J, who writes as John Leong's student, says he credits Wong Lee as his source of Hung Gar; SiJiHao says he learned only part of the system from Wong Lee before moving to the US. Also: suggestion-233 (a reader taught by John Leong)."}
   - {teacher: "wong-lee", student: "leung-gaamgwong", kind: "student", source: "kfm-rare-video-old-hung-kyun", note: "Post 1 by PM1."}
   - {teacher: "wong-lee", student: "mak-kam-sing", kind: "student", source: "kfm-attn-jmd161-hak-fu-mun-in", note: "Post 22 by The_Great_Sage_of_HU."}
   - {teacher: "yuen-ling", student: "yee-chi-wai", kind: "student", source: "kfm-question-to-lam-s-hung-gar", note: "Post 40 by a poster whose name the forum has lost: given as a line of teachers."}
